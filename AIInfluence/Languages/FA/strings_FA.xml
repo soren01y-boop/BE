@@ -1647,5 +1647,54 @@
     <string id="AIInfluence_DiseaseMaxDeathChance_Hint" text="بیشترین احتمال روزانهٔ مرگ بر اثر بیماری‌های هوش مصنوعی. برای بیماری‌های با شدت ۳ تا ۵ و پیشرفت ۸۰٪ به بالا اعمال می‌شود؛ مقدارهای بیشتر از این سقف کاهش می‌یابند. مقدار پیش‌فرض: ۰٫۳ (۳۰٪)."/>
     <string id="AIInfluence_DiseaseMinCombatModifier" text="حداقل ضریب ویژگی‌های نبرد"/>
     <string id="AIInfluence_DiseaseMinCombatModifier_Hint" text="حد پایین ضرایب نبرد، از جمله آسیب، دفاع و سرعت، برای بیماری‌های هوش مصنوعی. مقدار ۰٫۵ یعنی بیماری نمی‌تواند ویژگی‌های نبرد را به کمتر از ۵۰٪ مقدار عادی کاهش دهد. مقدار پیش‌فرض: ۰٫۵."/>
+      <string id="AIInfluence_DiseaseMinMapSpeedModifier" text="حداقل ضریب سرعت روی نقشه"/>
+    <string id="AIInfluence_DiseaseMinMapSpeedModifier_Hint" text="حد پایین ضریب سرعت حرکت روی نقشهٔ جهان برای بیماری‌های هوش مصنوعی. مقدار ۰٫۵ یعنی بیماری نمی‌تواند گروه را به کمتر از ۵۰٪ سرعت عادی برساند. مقدار پیش‌فرض: ۰٫۵."/>
+    <string id="AIInfluence_DiseaseMaxMoralePenalty" text="حداکثر جریمهٔ روحیه"/>
+    <string id="AIInfluence_DiseaseMaxMoralePenalty_Hint" text="بیشترین جریمهٔ مجاز برای روحیه بر اثر بیماری‌های هوش مصنوعی. مقدار ۳۰- یعنی هیچ بیماری‌ای نمی‌تواند بیش از ۳۰ امتیاز از روحیه کم کند. مقدار پیش‌فرض: ۳۰-."/>
+    <string id="AIInfluence_DiseaseMaxPhysicalSkillPenalty" text="حداکثر جریمهٔ مهارت‌های جسمی"/>
+    <string id="AIInfluence_DiseaseMaxPhysicalSkillPenalty_Hint" text="بیشترین جریمهٔ مجاز برای مهارت‌های جسمی بر اثر بیماری‌های هوش مصنوعی. این مقدار برای همهٔ مهارت‌های نبرد اعمال می‌شود. مقدار پیش‌فرض: ۳۰-."/>
+    <string id="AIInfluence_EnableDiseaseOutbreakEvents" text="فعال‌کردن رویدادهای شیوع بیماری"/>
+    <string id="AIInfluence_EnableDiseaseOutbreakEvents_Hint" text="ساخت رویدادهای مربوط به شیوع بیماری، مثل همه‌گیری، طاعون و عفونت را فعال می‌کند."/>
+    <string id="AIInfluence_DiseaseOutbreakEventsChance" text="احتمال رویداد شیوع بیماری (%)"/>
+    <string id="AIInfluence_DiseaseOutbreakEventsChance_Hint" text="اگر این گزینه فعال باشد، احتمال ساخته‌شدن رویداد شیوع بیماری را تعیین می‌کند. مقدار پیش‌فرض: ۱۰٪."/>
+    <string id="AIInfluence_EnableNPCLastMessageHistory" text="نمایش آخرین پیام شخصیت در گفت‌وگو"/>
+    <string id="AIInfluence_EnableNPCLastMessageHistory_Hint" text="اگر روشن باشد، آخرین پیام شخصیت غیرقابل‌بازی در پنجرهٔ ورود متن نمایش داده می‌شود تا گفت‌وگوی قبلی را به یاد بیاورید."/>
+    <string id="AIInfluence_EnableAmbientNpcConversationTTS" text="فعال‌کردن TTS برای گفت‌وگوهای خودجوش شخصیت‌ها"/>
+    <string id="AIInfluence_EnableAmbientNpcConversationTTS_Hint" text="به گفت‌وگوهای خودجوش میان شخصیت‌های غیرقابل‌بازی اجازه می‌دهد در صورت فعال‌بودن TTS سراسری، از صدا استفاده کنند."/>
+    <string id="AIInfluence_EnableConversationOverheadText" text="نمایش متن گفت‌وگو بالای سر شخصیت‌ها"/>
+    <string id="AIInfluence_EnableConversationOverheadText_Hint" text="جمله‌های گفت‌وگوهای گروهی، گفت‌وگوهای میان شخصیت‌ها و گفت‌وگوهای خودجوش را وقتی بازیکن به‌اندازهٔ کافی نزدیک باشد، بالای سر افراد نمایش می‌دهد."/>
+    <string id="AIInfluence_ShowNpcThinkingIndicator" text="نمایش نشانگر آماده‌سازی پاسخ شخصیت"/>
+    <string id="AIInfluence_ShowNpcThinkingIndicator_Hint" text="وقتی هوش مصنوعی در حال نوشتن جملهٔ یک شخصیت در حلقهٔ گفت‌وگو است، کادری با نقطه‌های متحرک بالای سر او نمایش داده می‌شود تا مشخص باشد چه کسی قرار است صحبت کند. این گزینه همراه با «نمایش متن گفت‌وگو بالای سر شخصیت‌ها» کار می‌کند."/>
+    <string id="AIInfluence_ConversationHearingRadius" text="شعاع شنیدن گفت‌وگوها"/>
+    <string id="AIInfluence_ConversationHearingRadius_Hint" text="حداکثر فاصله‌ای که گفتار معمولی شنیده می‌شود؛ هم برای شما (صدا، متن بالای سر و اعلان‌های محلی) و هم برای شخصیت‌هایی که به گفت‌وگوی دیگران گوش می‌دهند. نجوا از فاصله‌ای چهار برابر نزدیک‌تر و فریاد از فاصله‌ای دو برابر دورتر شنیده می‌شود؛ دیوارها صدا را خفه می‌کنند. بیرون از این محدوده، شخصیت‌ها از دستورالعمل‌های کوتاه‌تر و بدون TTS استفاده می‌کنند. مقدار پیش‌فرض: ۱۰."/>
+    <string id="AIInfluence_ConversationOverheadTextRadius" text="شعاع نمایش متن بالای سر"/>
+    <string id="AIInfluence_ConversationOverheadTextRadius_Hint" text="حداکثر فاصله از بازیکن که متن گفت‌وگو بالای سر شخصیت‌ها دیده می‌شود. مقدار پیش‌فرض: ۵."/>
+    <string id="AIInfluence_AmbientNpcConversationChance" text="احتمال گفت‌وگوی خودجوش"/>
+    <string id="AIInfluence_AmbientNpcConversationChance_Hint" text="احتمال اینکه هر بار بررسی گفت‌وگوهای خودجوش انجام می‌شود، در صورت وجود دو شخصیت مناسب، گفت‌وگویی میان آن‌ها آغاز شود. مقدار پیش‌فرض: ۰٫۲۰."/>
+    <string id="AIInfluence_RenownGain" text="شهرت خاندان به‌اندازهٔ {renown} افزایش یافت."/>
+    <string id="AIInfluence_QuestGiverDied" text="مأموریت شکست خورد: مأموریت‌دهنده کشته شد."/>
+    <string id="AIInfluence_ArenaTrainTroops" text="آموزش نیروها در میدان مسابقه"/>
+    <string id="AIInfluence_ArenaTrainMyTroops" text="آموزش جنگجویان من"/>
+    <string id="AIInfluence_ArenaTrainCompanion" text="آموزش نیروهای همراه"/>
+    <string id="AIInfluence_ArenaTrainAll" text="آموزش همه با هم"/>
+    <string id="AIInfluence_ArenaTrainBack" text="بازگشت به میدان مسابقه"/>
+    <string id="AIInfluence_ArenaTrainLeave" text="پایان آموزش و خروج"/>
+    <string id="AIInfluence_ArenaTrainCancelled" text="آموزش لغو شد. نیروها بدون دریافت تجربهٔ اضافی بازمی‌گردند."/>
+    <string id="AIInfluence_ArenaNoTroops" text="نیرویی برای آموزش ندارید (نیروهای بالاترین رده نیازی به آموزش ندارند)."/>
+    <string id="AIInfluence_ArenaCooldownTip" text="نیروهای شما هنوز پس از آخرین جلسهٔ آموزش در حال استراحت‌اند. ساعت باقی‌مانده: {HOURS}."/>
+    <string id="AIInfluence_ArenaNoCompanion" text="در این شهر هیچ گروه همراهی وجود ندارد."/>
+    <string id="AIInfluence_ArenaNoCompanionAvailable" text="در حال حاضر نیرویی از همراهان برای آموزش در دسترس نیست."/>
+    <string id="AIInfluence_ArenaNoTroopsAll" text="هیچ نیرویی برای آموزش در دسترس نیست."/>
+    <string id="AIInfluence_ArenaNoCompanionsForAll" text="گزینهٔ «آموزش همه با هم» فقط زمانی در دسترس است که گروه‌های دیگری از خاندان شما در شهر حضور داشته باشند. برای آموزش نیروهای خودتان از گزینهٔ «آموزش جنگجویان من» استفاده کنید."/>
+    <string id="AIInfluence_ArenaSelectCompanion" text="انتخاب گروه همراه"/>
+    <string id="AIInfluence_ArenaSelectCompanionDesc" text="انتخاب کنید نیروهای کدام همراه به آموزش فرستاده شوند:"/>
+    <string id="AIInfluence_ArenaConfirm" text="تأیید"/>
+    <string id="AIInfluence_ArenaCancel" text="لغو"/>
+    <string id="AIInfluence_ArenaNotEnoughGold" text="برای آموزش طلای کافی ندارید."/>
+    <string id="AIInfluence_ArenaTournamentBlockTip" text="در طول مسابقات، میدان مسابقه مشغول است و نمی‌توان آموزش برگزار کرد. تا پایان رقابت‌ها صبر کنید."/>
+    <string id="AIInfluence_ArenaMenuText" text="میدان مسابقه محل تمرین نیروهای شما را فراهم می‌کند. استادکاران باتجربهٔ میدان، تمرین‌های رزمی فشرده‌ای برگزار می‌کنند.\n\nتعداد جنگجویان شما که می‌توانند آموزش ببینند: {PLAYER_TROOPS} نفر. هزینهٔ کل این جلسه: {PLAYER_COST} دینار.{COMPANION_INFO}\n\nمحاسبهٔ هزینه: نرخ پایه برای هر جنگجوی عادی {BASE} دینار است و با هر رده افزایش می‌یابد. حداقل هزینه: {MIN} دینار.\n\nمدت آموزش: {DURATION} ساعت. در تمرین‌های رزمی احتمال آسیب‌دیدگی وجود دارد."/>
+    <string id="AIInfluence_ArenaCompanionInfo" text="\n\nهمراهان خاندان شما در این شهر: {COMP_COUNT} گروه، در مجموع {COMP_TROOPS} جنگجو برای آموزش."/>
+    <string id="AIInfluence_ArenaTrainTargetPlayer" text="نیروهای شما"/>
+    <string id="AIInfluence_ArenaTrainTargetCompanion" text="نیروهای {LEADER}"/>
   </strings>
 </base>
