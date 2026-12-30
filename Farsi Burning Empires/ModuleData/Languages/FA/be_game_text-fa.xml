@@ -1320,5 +1320,80 @@
         <string id="BEWonderTropaeaDrusiLandmarkBankoftheVisurgis" text="کرانهٔ رود ویزورگیس" />
         <string id="BEWonderTropaeaDrusiLandmarkCamp" text="اردوگاه" />
         <string id="BEWonderTropaeaDrusiLandmarkMonumentofDrusus" text="یادمان دروسوس" />
+        <string id="BEArmorCraftingAbandon" text="رها کردن" />
+        <string id="BEArmorCraftingAbandonBody" text="با این کار، کالای نیمه‌کاره از بین می‌رود. فقط به اندازهٔ کفِ نسبتِ (مواد پیش‌پرداخت‌شده × کار باقی‌مانده ÷ کل کار) از مواد پس داده می‌شود." />
+        <string id="BEArmorCraftingAbandonConfirm" text="اگر {ITEM} را رها کنی، کار نیمه‌تمام آن از بین می‌رود و فقط بخشی از مواد، متناسب با مقدار کار باقی‌مانده، پس داده می‌شود. ادامه می‌دهی؟" />
+        <string id="BEArmorCraftingAbandonTitle" text="رها کردن {ITEM}؟" />
+        <string id="BEArmorCraftingArmorTab" text="زره" />
+        <string id="BEArmorCraftingBody" text="زره بالاتنه" />
+        <string id="BEArmorCraftingCamel" text="زره شتر" />
+        <string id="BEArmorCraftingCancel" text="لغو" />
+        <string id="BEArmorCraftingChooseCraftspeopleBody" text="{PRIMARY} ساخت {ITEM} را بر عهده می‌گیرد. می‌توانی استادکاران کمکی انتخاب کنی یا همه را خالی بگذاری تا {PRIMARY} به‌تنهایی آن را بسازد. با تأیید سفارش، مواد مصرف می‌شوند. کار فقط وقتی زمان در حال گذر است و در شهرها، از ساعت ۰۹:۰۰ تا ۲۰:۰۰ پیش می‌رود." />
+        <string id="BEArmorCraftingChooseProject" text="برای ادامه، واگذاری دوباره یا رها کردن، یکی از پروژه‌ها را انتخاب کن." />
+        <string id="BEArmorCraftingConfirmTeam" text="تأیید گروه" />
+        <string id="BEArmorCraftingContinue" text="ادامه" />
+        <string id="BEArmorCraftingElephant" text="زره فیل" />
+        <string id="BEArmorCraftingHand" text="دستکش و ساعدبند" />
+        <string id="BEArmorCraftingHelmet" text="کلاهخود" />
+        <string id="BEArmorCraftingHeroLeft" text="{HERO} دیگر نمی‌تواند روی {ITEM} کار کند و از این پروژهٔ زره‌سازی کنار کشیده است." />
+        <string id="BEArmorCraftingHorse" text="زره اسب" />
+        <string id="BEArmorCraftingInterruptedBody" text="هیچ جایگزینی انتخاب نشد. کار روی {ITEM} متوقف شده، اما مواد، میزان پیشرفت و کالای نیمه‌تمام همچنان ذخیره شده‌اند." />
+        <string id="BEArmorCraftingInterruptedTitle" text="ساخت زره متوقف شد" />
+        <string id="BEArmorCraftingInvestment" text="میزان سرمایه‌گذاری روی مواد" />
+        <string id="BEArmorCraftingInvestmentDescription" text="مقداری بین ۱۰۰ تا ۲۰۰ درصد انتخاب کن. مواد بیشتر، احتمال دریافت ویژگیِ بهتر را افزایش می‌دهند؛ اما نتیجه تضمین‌شده نیست." />
+        <string id="BEArmorCraftingLeg" text="چکمه و زره پا" />
+        <string id="BEArmorCraftingManage" text="مدیریت پروژه‌ها" />
+        <string id="BEArmorCraftingNoArtisans" text="هیچ استادکاری به پروژه اختصاص داده نشده است" />
+        <string id="BEArmorCraftingNoProjectsBody" text="هیچ پروژهٔ زره‌سازی‌ای برای مدیریت وجود ندارد." />
+        <string id="BEArmorCraftingNoProjectsTitle" text="بدون پروژهٔ زره‌سازی" />
+        <string id="BEArmorCraftingProjectActions" text="پروژه: {ITEM}" />
+        <string id="BEArmorCraftingProjectActionsBody" text="برای جایگزین‌کردن یک‌جای کل گروه، «ادامه / واگذاری دوباره» را انتخاب کن؛ یا با انتخاب «رها کردن»، کار نیمه‌تمام را از بین ببر و مواد را متناسب با کار باقی‌مانده پس بگیر." />
+        <string id="BEArmorCraftingReassign" text="ادامه / واگذاری دوباره" />
+        <string id="BEArmorCraftingReassignBody" text="گروه کامل را انتخاب کن. تا زمانی که تأیید با موفقیت انجام نشود، گروه فعلی بدون تغییر باقی می‌ماند." />
+        <string id="BEArmorCraftingRecipe" text="مهارت آهنگری لازم: {SKILL} | ساعت‌های مفید پایه: {HOURS}&#xA;مواد: {MATERIALS}" />
+        <string id="BEArmorCraftingReplacementBody" text="هیچ‌یک از افرادی که روی {ITEM} کار می‌کردند در دسترس نیستند. برای ادامه، یک یا چند قهرمانِ در دسترس انتخاب کن؛ یا برای متوقف‌کردن پروژه، لغو را بزن." />
+        <string id="BEArmorCraftingReplacementTitle" text="انتخاب استادکاران جایگزین" />
+        <string id="BEArmorCraftingSelect" text="انتخاب" />
+        <string id="BEArmorCraftingSelectedSmithUnavailable" text="آهنگر انتخاب‌شده دیگر برای این پروژهٔ زره‌سازی در دسترس نیست." />
+        <string id="BEArmorCraftingShoulder" text="شنل و ردا" />
+        <string id="BEArmorCraftingSkill" text="آهنگری {SKILL}" />
+        <string id="BEArmorCraftingSkip" text="فعلاً رد کن" />
+        <string id="BEArmorCraftingStarted" text="کار روی {ITEM} شروع شد." />
+        <string id="BEArmorCraftingTier" text="ردهٔ {TIER}" />
+        <string id="BEArmorCraftingTooltipArtisans" text="استادکاران" />
+        <string id="BEArmorCraftingTooltipProgress" text="میزان پیشرفت" />
+        <string id="BEArmorCraftingTooltipRemaining" text="ساعت‌های مفید باقی‌مانده" />
+        <string id="BEArmorCraftingTooltipState" text="وضعیت پروژه" />
+        <string id="BEArmorCraftingTooltipTown" text="محل شروع" />
+        <string id="BEArmorCraftingUnfinishedBody" text="چند پروژهٔ زره‌سازی نیمه‌تمام داری. می‌خواهی همین حالا آن‌ها را مدیریت کنی؟" />
+        <string id="BEArmorCraftingUnfinishedTitle" text="پروژه‌های زره‌سازی نیمه‌تمام" />
+        <string id="BEArmorCraftingUnknownHero" text="یک استادکار" />
+        <string id="BEArmorCraftingWipDetails" text="{ITEM}&#xA;پیشرفت: {PROGRESS}%&#xA;ساعت‌های مفید باقی‌مانده: {HOURS}&#xA;محل شروع: {TOWN}&#xA;استادکاران: {ARTISANS}" />
+        <string id="BEArmorCraftingWipProtected" text="این کالای نیمه‌تمام را نمی‌توان فروخت، دور انداخت، منتقل کرد، پوشید، اهدا کرد، ذبح کرد یا ذوب کرد." />
+        <string id="BEArmorCraftingWipProxy" text="زره نیمه‌تمام" />
+        <string id="BEArmorCraftingWorkStartedNotification" text="زره‌سازی: {ITEM} - {PROGRESS}% تکمیل شده است." />
+        <string id="BEHistoricalBackgroundUnavailable" text="تصویر پس‌زمینهٔ تاریخیِ تعیین‌شده در دسترس نیست." />
+        <string id="BEHistoricalBackstoryTitle" text="پیشینه" />
+        <string id="BEHistoricalCampaignGoalQuestTitle" text="هدف‌های کارزاری {HERO}" />
+        <string id="BEHistoricalCampaignMenuEntry" text="برنینگ امپایرز: کارزار تاریخی" />
+        <string id="BEHistoricalCampaignMenuHint" text="کارزار را در نقش یکی از شخصیت‌های تاریخیِ ازپیش‌تعریف‌شده آغاز کن." />
+        <string id="BEHistoricalCampaignTitle" text="کارزار تاریخی" />
+        <string id="BEHistoricalConfirm" text="آغاز کارزار" />
+        <string id="BEHistoricalErrorNoCandidates" text="هیچ شخصیتی برای کارزار تاریخی تعریف نشده است." />
+        <string id="BEHistoricalErrorTextMissing" text="متن ترجمه‌شدهٔ لازم برای این شخصیت پیدا نشد." />
+        <string id="BEHistoricalFeatsTitle" text="ویژگی‌های فرهنگی" />
+        <string id="BEHistoricalGoalsTitle" text="هدف‌ها" />
+        <string id="BEHistoricalPreviewConfigErrorBody" text="این خطا به پیکربندی تجهیزاتِ پیش‌نمایش هنگام انتخاب شخصیت در کارزار تاریخی مربوط است.&#xA;&#xA;**معنی خطا:**&#xA;بازی نتوانست یک یا چند آیتمِ پیش‌نمایش یا فهرست تجهیزاتِ تعریف‌شده برای {CHARACTER_NAME} ({HERO_ID}) را در فایل BE ModuleData Source Files/BEData/be_historical_campaign.json پیدا کند.&#xA;&#xA;**علت احتمالی:**&#xA;یک itemId یا equipmentRosterId وجود ندارد، اشتباه نوشته شده یا در ModuleData فعلی بارگذاری نشده است. این مشکل فقط مدل موقتیِ شخصیت را که در صفحهٔ انتخاب کارزار تاریخی نمایش داده می‌شود، تحت تأثیر قرار می‌دهد و سن، تجهیزات، خانواده یا داده‌های کارزارِ قهرمان واقعی را تغییر نمی‌دهد.&#xA;&#xA;**کاری که برنامه انجام داد:**&#xA;مقدار نامعتبر به‌شکل ایمن جایگزین شد. اگر جایگاه یک آیتم نامعتبر باشد، همان جایگاه از قالب تجهیزات فرهنگِ تعریف‌شده استفاده می‌شود. اگر فهرست تجهیزات نامعتبر باشد، تجهیزات فعلیِ نبردِ خود قهرمان جایگزین آن می‌شود. همچنان می‌توانی این شخصیت را انتخاب کنی و کارزار را آغاز کنی.&#xA;&#xA;**جزئیات پیکربندی:**&#xA;{ISSUES}&#xA;&#xA;**روش رفع مشکل:**&#xA;فایل BE ModuleData Source Files/BEData/be_historical_campaign.json را باز کن و فیلد، جایگاه یا شناسهٔ شیء ذکرشده را اصلاح کن. سپس این فرمان‌ها را به‌ترتیب اجرا کن: validate، dry-run و pack با ابزار BE ModuleData Builder/BEModuleDataBuilder.exe. دوباره وارد بخش کارزار تاریخی شو و پیش‌نمایش را بررسی کن." />
+        <string id="BEHistoricalPreviewConfigErrorTitle" text="پیکربندی تجهیزات پیش‌نمایش کارزار تاریخی نیاز به بررسی دارد" />
+        <string id="BEHistoricalPreviewConfigIssueLine" text="فیلد یا جایگاه: {FIELD}&#xA;شناسهٔ شیء تعریف‌شده: {OBJECT_ID}&#xA;جایگزین استفاده‌شده: {FALLBACK}" />
+        <string id="BEHistoricalPreviewUnavailable" text="پیش‌نمایش شخصیت در دسترس نیست:" />
+        <string id="BEHistoricalRetirementSettlementName" text="ویلای استانی" />
+        <string id="BESandboxCampaignMenuEntry" text="برنینگ امپایرز: حالت سندباکس" />
+        <string id="BETempleSceneConfigurationErrorBody" text="ورودی معبد غیرفعال شده است، چون Burning Empires نتوانست صحنهٔ معبدِ متناسب با فرهنگ و سطح نمایش مذهب را بارگذاری کند.&#xA;&#xA;**چه اتفاقی افتاده؟**&#xA;{REASON}&#xA;&#xA;**تنظیمات مربوط:**&#xA;سکونتگاه: {SETTLEMENT}&#xA;فرهنگ: {CULTURE}&#xA;مذهب: {RELIGION}&#xA;صحنه: {SCENE}&#xA;سطح درخواستی: {LEVEL}&#xA;سطح جایگزین: {FALLBACK}&#xA;&#xA;**برنامه چه کاری انجام داده؟**&#xA;گزینهٔ ورود به معبد پنهان شد تا بازیکن وارد صحنه‌ای خالی یا نامعتبر نشود. هیچ تغییری در داده‌های سکونتگاه، مذهب، جمعیت، فایل ذخیره یا صحنه ایجاد نشده است.&#xA;&#xA;**روش رفع مشکل:**&#xA;فایل BE ModuleData Source Files/BEData/be_temple_scenes.json را باز کن و نگاشت فرهنگ، مذهب، صحنه یا سطح ذکرشده را اصلاح کن. مطمئن شو فایل SceneObj/{SCENE}/scene.xscene سطح درخواستی را دارد؛ سپس با ابزار BE ModuleData Builder/BEModuleDataBuilder.exe فرمان‌های validate، dry-run و pack را به‌ترتیب اجرا کن. یک جلسهٔ آزمایشی تازه آغاز کن و دوباره ورودی معبد را بررسی کن." />
+        <string id="BETempleSceneConfigurationErrorTitle" text="خطا در پیکربندی صحنهٔ معبد" />
+        <string id="BE_MCM_HistoricalCampaignLog" text="گزارش کارزار تاریخی" />
+        <string id="BE_MCM_HistoricalCampaignLogHint" text="گزارش‌های فنیِ زمان اجرا را دربارهٔ داده‌های نامزد، پیش‌نمایش‌ها، اعتبارسنجی، ظاهرشدن ایمن شخصیت‌ها و انتقال هویت بازیکن ثبت کن." />
+        <string id="BE_MCM_WonderSystemLog" text="گزارش سامانهٔ شگفتی‌ها" />
+        <string id="BE_MCM_WonderSystemLogHint" text="گزارش‌های فنیِ زمان اجرا را دربارهٔ کشف شگفتی‌ها، صحنه‌ها، ساکنان، جانوران، مکان‌های دیدنی و مخفیگاه‌ها ثبت کن." />
     </strings>
 </base>
