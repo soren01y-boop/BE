@@ -424,5 +424,85 @@
     <string id="AIInfluence_Player2ModelUniqueCharacters" text="شخصیت‌های منحصربه‌فرد"/>
     <string id="AIInfluence_Player2ModelUniqueCharacters_Hint" text="مدل Player2 برای ساخت شخصیت‌های منحصربه‌فرد هوش مصنوعی. فقط وقتی کار می‌کند که «موتور هوش مصنوعی برای شخصیت‌های منحصربه‌فرد» روی Player2 باشد. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
     <string id="AIInfluence_Player2ModelDiplomacy" text="دیپلماسی"/>
+      <string id="AIInfluence_Player2ModelDiplomacy_Hint" text="مدل Player2 برای دیپلماسی؛ از جمله اعلامیه‌های فرمانروایان، بررسی اعلامیه‌های بازیکن و قوانین پادشاهی. فقط وقتی کار می‌کند که «موتور هوش مصنوعی دیپلماسی» روی Player2 باشد. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelBattleTactics" text="تاکتیک‌های نبرد"/>
+    <string id="AIInfluence_Player2ModelBattleTactics_Hint" text="مدل Player2 برای تاکتیک‌های نبرد. فقط وقتی کار می‌کند که «موتور هوش مصنوعی تاکتیک نبرد» روی Player2 باشد. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelMemoryBook" text="دفتر خاطرات"/>
+    <string id="AIInfluence_Player2ModelMemoryBook_Hint" text="مدل Player2 برای نوشتن خاطرات در دفتر خاطرات. فقط وقتی کار می‌کند که «موتور هوش مصنوعی دفتر خاطرات» روی Player2 باشد. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelLetters" text="نامه‌های شخصیت‌ها"/>
+    <string id="AIInfluence_Player2ModelLetters_Hint" text="مدل Player2 برای نامه‌هایی که شخصیت‌ها با پیک می‌فرستند و پاسخ‌هایی که به نامه‌های شما می‌دهند. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelInitiative" text="ابتکار عمل شخصیت‌ها"/>
+    <string id="AIInfluence_Player2ModelInitiative_Hint" text="مدل Player2 برای ابتکار عمل شخصیت‌ها؛ یعنی وقتی یک لرد خودش تصمیم می‌گیرد در نقشه به شما نزدیک شود، چه با نیت دوستانه و چه خصمانه. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelSceneFights" text="درگیری‌های خیابانی"/>
+    <string id="AIInfluence_Player2ModelSceneFights_Hint" text="مدل Player2 برای جمله‌های کوتاه در درگیری‌های خیابانی و تصمیم‌گیری دربارهٔ اینکه هر شخصیت طرف چه کسی را بگیرد. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelCharacterDevelopment" text="رشد شخصیت"/>
+    <string id="AIInfluence_Player2ModelCharacterDevelopment_Hint" text="مدل Player2 که پس از رویدادهای مهم، ویژگی‌های شخصیتی افراد را تغییر می‌دهد. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelContentEditor" text="ویرایشگر محتوا"/>
+    <string id="AIInfluence_Player2ModelContentEditor_Hint" text="مدل Player2 برای تولید محتوای هوش مصنوعی در ویرایشگر محتوا؛ از جمله جهان، خانواده‌ها و شخصیت‌های غیرقابل‌بازی. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelPlayerLessons" text="درس‌های بازیکن"/>
+    <string id="AIInfluence_Player2ModelPlayerLessons_Hint" text="مدل Player2 که شکایت شما («گزارش اشتباه به هوش مصنوعی») را بررسی و فهرست درس‌ها را بازنویسی می‌کند. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelActions" text="اقدام‌ها"/>
+    <string id="AIInfluence_Player2ModelActions_Hint" text="این مدل Player2 برای اجرای اقدام‌ها استفاده می‌شود؛ تصمیم شخصیت را به فرمان‌های داخل بازی تبدیل می‌کند، مثل سفر، واگذاری و تصمیم‌های پادشاهی. مدل پیش‌فرض: GPT 5.6 Luna. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelDiplomacyActions" text="اقدام‌های دیپلماتیک"/>
+    <string id="AIInfluence_Player2ModelDiplomacyActions_Hint" text="این مدل Player2 برای اجرای اقدام‌های دیپلماتیک استفاده می‌شود؛ تصمیمی را که فرمانروا در اعلامیه‌اش مطرح کرده به فرمان‌های داخل بازی تبدیل می‌کند، مثل جنگ، صلح، اتحاد، خراج، واگذاری زمین و مالیات. فقط وقتی فراخوانی می‌شود که فرمانروا مشخص کرده باشد اعلامیه‌اش پیامد اجرایی دارد. فقط وقتی کار می‌کند که «موتور هوش مصنوعی دیپلماسی» روی Player2 باشد. مدل پیش‌فرض: GPT 5.6 Luna. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelQuests" text="مأموریت‌ها"/>
+    <string id="AIInfluence_Player2ModelQuests_Hint" text="این مدل Player2 برای ساخت مأموریت استفاده می‌شود؛ وقتی شخصیتی به بازیکن کاری می‌سپارد، مدل مأموریت را طراحی می‌کند. مدل پیش‌فرض: GPT 5.6 Luna. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2PatronModelsDropped" text="Player2: مدل‌های {MODELS} فقط برای کاربران حامی Player2 در دسترس‌اند. وظایفی که این مدل‌ها برایشان انتخاب شده بودند، اکنون از مدل پیش‌فرض برنامهٔ Player2 استفاده می‌کنند."/>
+    <string id="AIInfluence_EnableTTSAnimations" text="فعال‌کردن انیمیشن‌های TTS (هماهنگی لب‌ها)"/>
+    <string id="AIInfluence_EnableTTSAnimations_Hint" text="هنگام پخش متنِ تبدیل‌شده به گفتار (TTS)، حرکت لب‌ها را با صدا هماهنگ می‌کند. اگر خاموش باشد، فقط صدا پخش می‌شود و دهان حرکت نمی‌کند. ژست‌ها و حالت چهره جداگانه و از تنظیمات دستورالعمل فعال می‌شوند."/>
+    <string id="AIInfluence_EnableSTT" text="فعال‌کردن تشخیص گفتار (STT)"/>
+    <string id="AIInfluence_EnableSTT_Hint" text="تشخیص گفتار را از طریق Player2 فعال می‌کند. هنگام صحبت‌کردن، کلید تعیین‌شده را نگه دارید و برای تشخیص گفتار آن را رها کنید."/>
+    <string id="AIInfluence_STTHoldKey" text="کلید نگه‌داشتن برای STT"/>
+    <string id="AIInfluence_STTHoldKey_Hint" text="هنگام صحبت‌کردن این کلید را نگه دارید. با رهاکردن آن، ضبط متوقف می‌شود و متن تشخیص‌داده‌شده وارد یا ارسال خواهد شد."/>
+    <string id="AIInfluence_Group_AIConnection" text="اتصال به هوش مصنوعی"/>
+    <string id="AIInfluence_Group_Voice" text="صدا و گفتار"/>
+    <string id="AIInfluence_Group_STT" text="تشخیص گفتار (STT)"/>
+    <string id="AIInfluence_Group_Dialogue" text="گفت‌وگوها"/>
+    <string id="AIInfluence_Group_PromptContent" text="محتوای دستورالعمل"/>
+    <string id="AIInfluence_Group_TrustLies" text="اعتماد و دروغ"/>
+    <string id="AIInfluence_Group_AdvancedTrust" text="سیستم پیشرفتهٔ اعتماد"/>
+    <string id="AIInfluence_Group_RelationChanges" text="تغییر رابطه‌ها"/>
+    <string id="AIInfluence_Group_Recognition" text="شناخت بازیکن"/>
+    <string id="AIInfluence_Group_DialogueVideo" text="ویدئوی گفت‌وگو (Player2)"/>
+    <string id="AIInfluence_DialogueVideoResolution" text="کیفیت ویدئو"/>
+    <string id="AIInfluence_DialogueVideoResolution_Hint" text="وضوح ویدئو برای گزینهٔ «صحبت‌کردن همراه با ساخت ویدئو». کیفیت ۴۸۰p برای پنجرهٔ صحنه کافی و ارزان‌تر است؛ ۷۲۰p تصویر واضح‌تری می‌دهد. ساخت ویدئو از اعتبار Player2 استفاده می‌کند: ابتدا از مدل انتخاب‌شدهٔ ساخت تصویر، تصویری از صحنه گرفته می‌شود و بعد آن تصویر به مدل ساخت ویدئو داده می‌شود. این فرایند ممکن است دو دقیقه یا بیشتر طول بکشد."/>
+    <string id="AIInfluence_DialogueVideoDuration" text="مدت ویدئو"/>
+    <string id="AIInfluence_DialogueVideoDuration_Hint" text="مدت ویدئوی صحنه بر حسب ثانیه (۵ تا ۳۰). هرچه طولانی‌تر باشد، هزینه و زمان ساخت بیشتر می‌شود. ساخت ویدئو از اعتبار Player2 استفاده می‌کند: ابتدا از مدل انتخاب‌شدهٔ ساخت تصویر، تصویری از صحنه گرفته می‌شود و بعد آن تصویر به مدل ساخت ویدئو داده می‌شود. این فرایند ممکن است دو دقیقه یا بیشتر طول بکشد."/>
+    <string id="AIInfluence_DialogueVideoAudio" text="صدای ویدئو"/>
+    <string id="AIInfluence_DialogueVideoAudio_Hint" text="از Player2 بخواهید ویدئو را همراه با صدای زمینه بسازد و صدا را هم‌زمان با ویدئو پخش کنید. وجود صدا ممکن است هزینهٔ ساخت ویدئو را افزایش دهد. صدا از طریق ویندوز پخش می‌شود و صدای بازی روی آن تأثیری ندارد."/>
+    <string id="AIInfluence_Group_MemoryRag" text="حافظه و RAG"/>
+    <string id="AIInfluence_Group_AmbientConversations" text="گفت‌وگوهای خودجوش شخصیت‌ها"/>
+    <string id="AIInfluence_Group_MapInitiative" text="ابتکار عمل روی نقشه"/>
+    <string id="AIInfluence_Group_HostileInitiative" text="ابتکار عمل خصمانه"/>
+    <string id="AIInfluence_Group_Messengers" text="نامه‌های شما به شخصیت‌ها"/>
+    <string id="AIInfluence_Group_NpcLetters" text="نامه‌های شخصیت‌ها و درخواست گفت‌وگو"/>
+    <string id="AIInfluence_Group_Intimacy" text="صمیمیت و بارداری"/>
+    <string id="AIInfluence_Group_NewsDistance" text="محدودهٔ انتشار خبرها"/>
+    <string id="AIInfluence_Group_SocialFilters" text="فیلترهای اجتماعی"/>
+    <string id="AIInfluence_Group_InfoExchange" text="تبادل اطلاعات میان شخصیت‌ها"/>
+    <string id="AIInfluence_Group_EventTypes" text="انواع رویدادها"/>
+    <string id="AIInfluence_Group_WarFatigue" text="فرسودگی جنگ"/>
+    <string id="AIInfluence_Group_Maintenance" text="نگهداری و داده‌ها"/>
+    <string id="AIInfluence_OpenRouterModel" text="مدل OpenRouter"/>
+    <string id="AIInfluence_OpenRouterModel_Hint" text="مدل هوش مصنوعی برای گفت‌وگوها؛ برای نمونه gpt-3.5-turbo یا gpt-4."/>
+    <string id="AIInfluence_TestOpenRouter" text="آزمایش اتصال به OpenRouter"/>
+    <string id="AIInfluence_TestOpenRouter_Hint" text="اتصال به OpenRouter را آزمایش می‌کند. نتیجه در پیام‌های داخل بازی نمایش داده می‌شود."/>
+    <string id="AIInfluence_DeepSeekModel" text="مدل DeepSeek"/>
+    <string id="AIInfluence_DeepSeekModel_Hint" text="مدل DeepSeek؛ برای نمونه deepseek-chat."/>
+    <string id="AIInfluence_DeepSeekApiKey" text="کلید API دیپ‌سیک"/>
+    <string id="AIInfluence_DeepSeekApiKey_Hint" text="کلید API دیپ‌سیک شما؛ فقط برای استفاده از DeepSeek لازم است."/>
+    <string id="AIInfluence_TestDeepSeek" text="آزمایش اتصال به DeepSeek"/>
+    <string id="AIInfluence_TestDeepSeek_Hint" text="اتصال به DeepSeek را آزمایش می‌کند. نتیجه در پیام‌های داخل بازی نمایش داده می‌شود."/>
+    <string id="AIInfluence_TestPlayer2" text="آزمایش اتصال به Player2"/>
+    <string id="AIInfluence_TestPlayer2_Hint" text="اتصال به Player2 را آزمایش می‌کند. نتیجه در پیام‌های داخل بازی نمایش داده می‌شود."/>
+    <string id="AIInfluence_DownloadPlayer2" text="دریافت Player2"/>
+    <string id="AIInfluence_DownloadPlayer2_Button" text="بازکردن وب‌سایت Player2"/>
+    <string id="AIInfluence_DownloadPlayer2_Hint" text="دانلود Player2؛ سرویس رایگان ارائهٔ API برای هوش مصنوعی."/>
+    <string id="AIInfluence_OllamaModel" text="مدل Ollama"/>
+    <string id="AIInfluence_OllamaModel_Hint" text="نام مدل Ollama؛ برای نمونه llama2، mistral یا codellama."/>
+    <string id="AIInfluence_TestOllama" text="آزمایش اتصال به Ollama"/>
+    <string id="AIInfluence_TestOllama_Hint" text="اتصال به Ollama را آزمایش می‌کند. نتیجه در پیام‌های داخل بازی نمایش داده می‌شود."/>
+    <string id="AIInfluence_TestKoboldCpp" text="آزمایش اتصال به KoboldCpp"/>
+    <string id="AIInfluence_TestKoboldCpp_Hint" text="اتصال به KoboldCpp را آزمایش می‌کند. نتیجه در پیام‌های داخل بازی نمایش داده می‌شود."/>
   </strings>
 </base>
