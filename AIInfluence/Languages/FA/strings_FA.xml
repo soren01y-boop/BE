@@ -1451,5 +1451,50 @@
     <string id="AIInfluence_DiseaseSeasonal_HeadCold" text="گرفتگی بینی"/>
     <string id="AIInfluence_DiseaseSeasonal_HeadColdDesc" text="آبریزش بینی، سردرد و خستگی. اغلب در هوای مرطوب یا بادخیز رخ می‌دهد."/>
     <string id="AIInfluence_DiseaseSeasonal_SeasonalCough" text="سرفهٔ فصلی"/>
+      <string id="AIInfluence_DiseaseSeasonal_SeasonalCoughDesc" text="سرفهٔ خشک یا خلط‌دار همراه با ضعف خفیف."/>
+    <string id="AIInfluence_DiseaseSeasonal_SoreThroat" text="گلودرد"/>
+    <string id="AIInfluence_DiseaseSeasonal_SoreThroatDesc" text="سوزش گلو و دشواری در بلع. اغلب پس از قرارگرفتن در معرض سرمای شدید رخ می‌دهد."/>
+    <string id="AIInfluence_DiseaseSeasonal_MildFever" text="تب خفیف"/>
+    <string id="AIInfluence_DiseaseSeasonal_MildFeverDesc" text="لرز، تب و ضعف. معمولاً طی چند روز برطرف می‌شود."/>
+    <string id="AIInfluence_DiseaseSeasonal_Bronchitis" text="برونشیت"/>
+    <string id="AIInfluence_DiseaseSeasonal_BronchitisDesc" text="سرفه، تنگی نفس و خستگی. اغلب در هوای سرد و مرطوب ایجاد می‌شود."/>
+    <string id="AIInfluence_DiseaseSeasonal_WinterCold" text="سرماخوردگی زمستانی"/>
+    <string id="AIInfluence_DiseaseSeasonal_WinterColdDesc" text="سرماخوردگی شدیدی که بر اثر سرمای زمستان ایجاد می‌شود و باعث لرز، سرفه و ضعف عمومی است."/>
+    <string id="AIInfluence_DiseaseSeasonal_HeatExhaustion" text="گرمازدگی و فرسودگی ناشی از گرما"/>
+    <string id="AIInfluence_DiseaseSeasonal_HeatExhaustionDesc" text="ضعف، سرگیجه و سردرد بر اثر ماندن طولانی‌مدت در گرما."/>
+    <string id="AIInfluence_DiseaseSeasonal_SummerFever" text="تب تابستانی"/>
+    <string id="AIInfluence_DiseaseSeasonal_SummerFeverDesc" text="تب و ضعف ناشی از گرم‌شدن بیش از حد بدن و کم‌آبی."/>
+    <string id="AIInfluence_DiseaseSeasonal_AutumnCold" text="سرماخوردگی پاییزی"/>
+    <string id="AIInfluence_DiseaseSeasonal_AutumnColdDesc" text="سرماخوردگی خفیفی که در هوای پاییزی رایج است و با آبریزش بینی و خستگی همراه می‌شود."/>
+    <string id="AIInfluence_DiseaseSeasonal_SpringCold" text="سرماخوردگی بهاری"/>
+    <string id="AIInfluence_DiseaseSeasonal_SpringColdDesc" text="سرماخوردگی خفیفی که در هوای بهاری رایج است و با عطسه و خستگی همراه می‌شود."/>
+    <string id="AIInfluence_DiseaseSeasonal_SeasonalMalaise" text="ناخوشی فصلی"/>
+    <string id="AIInfluence_DiseaseSeasonal_SeasonalMalaiseDesc" text="ناخوشی خفیفی که با تغییر فصل ارتباط دارد."/>
+    <string id="AIInfluence_Season_Spring" text="بهار"/>
+    <string id="AIInfluence_Season_Summer" text="تابستان"/>
+    <string id="AIInfluence_Season_Autumn" text="پاییز"/>
+    <string id="AIInfluence_Season_Winter" text="زمستان"/>
+    <string id="AIInfluence_Season_Unknown" text="نامشخص"/>
+    <string id="AIInfluence_DiseaseRisk_VeryHigh" text="بسیار بالا"/>
+    <string id="AIInfluence_DiseaseRisk_High" text="بالا"/>
+    <string id="AIInfluence_DiseaseRisk_Medium" text="متوسط"/>
+    <string id="AIInfluence_DiseaseRisk_Low" text="پایین"/>
+    <string id="AIInfluence_SeasonRiskFormat" text="فصل: {SEASON} (خطر بیماری: {RISK})"/>
+    <string id="AIInfluence_Herb_Common" text="گیاهان دارویی معمولی"/>
+    <string id="AIInfluence_Herb_CommonDesc" text="گیاهان دارویی ساده‌ای که در هر منطقه‌ای پیدا می‌شوند و محافظت اندکی در برابر بیماری‌ها فراهم می‌کنند."/>
+    <string id="AIInfluence_Herb_Rare" text="گیاهان دارویی کمیاب"/>
+    <string id="AIInfluence_Herb_RareDesc" text="گیاهانی که به‌ندرت پیدا می‌شوند، بدن را تقویت می‌کنند و به مقابله با بیماری‌ها کمک می‌کنند."/>
+    <string id="AIInfluence_Herb_Valuable" text="گیاهان دارویی ارزشمند"/>
+    <string id="AIInfluence_Herb_ValuableDesc" text="این گیاهان را گیاه‌درمانگران باتجربه جمع‌آوری می‌کنند و خاصیت درمانی نیرومندی دارند."/>
+    <string id="AIInfluence_Herb_Exceptional" text="گیاهان دارویی بسیار کمیاب"/>
+    <string id="AIInfluence_Herb_ExceptionalDesc" text="گیاهانی بسیار کمیاب با خواص منحصربه‌فرد که دستگاه ایمنی بدن را به‌طور چشمگیری تقویت می‌کنند."/>
+    <string id="AIInfluence_Herb_Legendary" text="گیاهان دارویی افسانه‌ای"/>
+    <string id="AIInfluence_Herb_LegendaryDesc" text="کمیاب‌ترین گیاهان از سرزمین‌های دوردست. می‌گویند حتی در برابر هولناک‌ترین بیماری‌ها هم از بدن محافظت می‌کنند."/>
+    <string id="AIInfluence_HerbImmunityHint" text="+{BONUS}٪ ایمنی بدن به‌مدت {DAYS} روز"/>
+    <string id="AIInfluence_DeathReasonFromDisease" text="بر اثر {DISEASE_NAME} درگذشت. {DESCRIPTION}"/>
+    <string id="AIInfluence_Herb_Strength" text="قدرت"/>
+    <string id="AIInfluence_Herb_ImmunityBonus" text="افزایش ایمنی بدن"/>
+    <string id="AIInfluence_Herb_Duration" text="مدت"/>
+    <string id="AIInfluence_Herb_DurationDays" text="{DAYS} روز"/>
   </strings>
 </base>
