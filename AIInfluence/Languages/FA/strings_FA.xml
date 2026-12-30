@@ -709,7 +709,6 @@
     <string id="AIInfluence_TestPartyMemberInitiative_Hint" text="به‌اجبار یک عضو تصادفی گروه را وادار می‌کند برای آزمایش، گفت‌وگو با شما را آغاز کند."/>
     <string id="AIInfluence_TestMessengerInitiative" text="آزمایش ابتکار عمل پیک"/>
     <string id="AIInfluence_TestMessengerInitiative_Hint" text="به‌اجبار یک شخصیت تصادفی را وادار می‌کند برای آزمایش، پیکی نزد شما بفرستد."/>
-    <string id="AIInfluence_RelationWorsenedTone" text="{npcName} از لحن شما خوشش نیامده است."/>
     <string id="AIInfluence_NPCSurrender" text="{npcName} نمی‌خواهد با نیروهای شما روبه‌رو شود و تسلیم می‌شود."/>
     <string id="AIInfluence_RelationImprovedSurrender" text="رابطهٔ شما با {npcName} به‌دلیل تسلیم‌شدن او بدتر شد."/>
     <string id="AIInfluence_PersuasionFailure" text="{npcName} حاضر نیست عقب‌نشینی کند!"/>
@@ -1513,9 +1512,6 @@
     <string id="AIInfluence_Disease_ActualPartyPenalties" text="جریمه‌های فعلی گروه ({PERCENT}٪ مبتلا هستند)"/>
     <string id="AIInfluence_Disease_ActualNow" text="مقدار واقعی"/>
     <string id="AIInfluence_SelectTreatmentMethod" text="سطح پزشکی: {TIER_NAME} ({TIER} از ۴). روش درمان را انتخاب کنید:"/>
-    <string id="AIInfluence_SelectCompanionTreatmentDesc" text="روش درمان {NAME} را انتخاب کنید:"/>
-    <string id="AIInfluence_TroopTreatmentMethodDesc" text="در حال درمان {COUNT} سرباز. روش درمان را انتخاب کنید:"/>
-    <string id="AIInfluence_TreatAllTroops" text="همهٔ بیماری‌ها ({COUNT} سرباز)"/>
     <string id="AIInfluence_DiseaseTreatmentExpense" text="هزینهٔ درمان بیماری‌ها"/>
     <string id="AIInfluence_HospitalTreatment" text="درمان در بیمارستان (سطح {TIER} از ۴) — {COST} {GOLD} (×{BONUS})"/>
     <string id="AIInfluence_ChangeTroopTreatment" text="تغییر روش درمان نیروها ({COUNT})"/>
