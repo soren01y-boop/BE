@@ -331,5 +331,60 @@
     <string id="AIInfluence_MaxDialogueMessages_Hint" text="بیشترین تعداد پیام‌های پایانی گفت‌وگو که برای تحلیل در نظر گرفته می‌شوند. فقط پیام‌های جدیدتر، تا رسیدن به این سقف، تحلیل خواهند شد."/>
     <string id="AIInfluence_MinEventImportance" text="حداقل اهمیت رویداد"/>
     <string id="AIInfluence_MinEventImportance_Hint" text="حداقل سطح اهمیت (۱ تا ۱۰) لازم برای ساخت یک رویداد پویا از گفت‌وگو. مقدار بالاتر یعنی فقط گفت‌وگوهای مهم‌تر به رویداد تبدیل می‌شوند."/>
+      <string id="AIInfluence_EnableEventSpreading" text="فعال‌کردن انتشار رویدادها"/>
+    <string id="AIInfluence_EnableEventSpreading_Hint" text="انتشار رویدادهای پویا میان شخصیت‌های غیرقابل‌بازی را روشن یا خاموش می‌کند. اگر روشن باشد، رویدادهایی که از تحلیل گفت‌وگوها ساخته شده‌اند، بر اساس سطح دسترسی اطلاعاتی به شخصیت‌های مرتبط منتقل می‌شوند."/>
+    <string id="AIInfluence_MaxEventsPerNPC" text="حداکثر تعداد رویداد برای هر شخصیت"/>
+    <string id="AIInfluence_MaxEventsPerNPC_Hint" text="بیشترین تعداد رویدادهایی که می‌توان برای هر شخصیت غیرقابل‌بازی ذخیره کرد."/>
+    <string id="AIInfluence_ForceEventAnalysis" text="تحلیل اجباری رویدادها"/>
+    <string id="AIInfluence_ForceEventAnalysis_Hint" text="تحلیل گفت‌وگوهای اخیر را برای ساخت رویدادهای پویای تازه به‌اجبار اجرا می‌کند. همهٔ گفت‌وگوهای شخصیت‌ها بررسی می‌شوند و بر اساس تنظیمات فعلی، رویداد ساخته می‌شود."/>
+    <string id="AIInfluence_ForceEventSpreading" text="انتشار اجباری رویدادها"/>
+    <string id="AIInfluence_ForceEventSpreading_Hint" text="همهٔ رویدادهای پویای فعال را بدون توجه به تأخیرهای زمانی، به‌اجبار میان شخصیت‌های غیرقابل‌بازی منتشر می‌کند. همهٔ رویدادهای در انتظار بلافاصله با شخصیت‌های مرتبط به اشتراک گذاشته می‌شوند."/>
+    <string id="AIInfluence_ViewActiveEvents" text="دیدن رویدادهای فعال"/>
+    <string id="AIInfluence_ViewActiveEvents_Hint" text="همهٔ رویدادهای پویای فعال فعلی را همراه با جزئیات در پیام‌های داخل بازی نمایش می‌دهد."/>
+    <string id="AIInfluence_ClearAllDynamicEvents" text="پاک‌کردن همهٔ رویدادهای پویا"/>
+    <string id="AIInfluence_ClearAllDynamicEvents_Hint" text="همهٔ رویدادهای پویا و سیستم دیپلماسی را به‌طور کامل پاک می‌کند: رویدادهای فعال، ادعاهای برنامه‌ریزی‌شده، تحلیل‌ها، صف رویدادها و داده‌های مرتبط در شخصیت‌ها حذف می‌شوند. این کار قابل بازگشت نیست!"/>
+    <string id="AIInfluence_UseWorldEventsWebUi" text="استفاده از رابط وب برای رویدادهای جهان"/>
+    <string id="AIInfluence_UseWorldEventsWebUi_Hint" text="گزارش رویدادهای جهان را به‌جای پنجرهٔ داخل بازی، در رابطی مبتنی بر مرورگر باز می‌کند. اگر خاموش باشد، همان پنجرهٔ معمول بازی نمایش داده می‌شود. در حالت تمام‌صفحهٔ انحصاری کار نمی‌کند."/>
+    <string id="AIInfluence_WorldEventsPort" text="درگاه رابط وب رویدادهای جهان"/>
+    <string id="AIInfluence_WorldEventsPort_Hint" text="درگاه محلی‌ای که رابط وب رویدادهای جهان از آن استفاده می‌کند."/>
+    <string id="AIInfluence_ForceGenerateEvent" text="ساخت اجباری رویدادها"/>
+    <string id="AIInfluence_ForceGenerateEvent_Hint" text="ساخت رویدادهای پویای تازه را بلافاصله و بر اساس وضعیت فعلی جهان و گفت‌وگوها اجرا می‌کند."/>
+    <string id="AIInfluence_Group_UniqueAiCharacters" text="شخصیت‌های منحصربه‌فرد هوش مصنوعی"/>
+    <string id="AIInfluence_UniqueAiCharactersAIBackend" text="موتور هوش مصنوعی برای شخصیت‌های منحصربه‌فرد"/>
+    <string id="AIInfluence_UniqueAiCharactersAIBackend_Hint" text="موتور هوش مصنوعی مورد استفاده برای ساخت شخصیت‌های غیرقابل‌بازیِ منحصربه‌فرد را انتخاب کنید. این موتور می‌تواند با هوش مصنوعی گفت‌وگوها متفاوت باشد. در Player2، مدل را از مسیر «اتصال به هوش مصنوعی ← Player2 ← مدل‌ها بر اساس وظیفه» انتخاب کنید."/>
+    <string id="AIInfluence_EnableUniqueAiCharacters" text="فعال‌کردن شخصیت‌های منحصربه‌فرد هوش مصنوعی"/>
+    <string id="AIInfluence_EnableUniqueAiCharacters_Hint" text="هر از گاهی از هوش مصنوعی می‌خواهد در نزدیکی بازیکن و در محدودهٔ ایجاد شخصیت، یک شخصیت غیرقابل‌بازیِ منحصربه‌فرد با نقش، ویژگی‌ها و مهارت‌های مخصوص خودش بسازد."/>
+    <string id="AIInfluence_UniqueAiCharactersIntervalDays" text="فاصلهٔ زمانی ساخت (روز)"/>
+    <string id="AIInfluence_UniqueAiCharactersIntervalDays_Hint" text="هر چند روزِ داخل بازی یک شخصیت منحصربه‌فرد تازه ساخته شود. بازه: ۳ تا ۶۰ روز. مقدار پیش‌فرض: ۱۰ روز."/>
+    <string id="AIInfluence_PurgeUniqueAiCharacters" text="حذف همهٔ شخصیت‌های ساخته‌شده"/>
+    <string id="AIInfluence_PurgeUniqueAiCharacters_Button" text="حذف همه"/>
+    <string id="AIInfluence_PurgeUniqueAiCharacters_Hint" text="دکمهٔ ایمنی: همهٔ شخصیت‌های غیرقابل‌بازیِ منحصربه‌فردی را که AI Influence در کارزار فعلی ساخته است، برای همیشه حذف می‌کند؛ خود شخصیت از بازی، زمینهٔ هوش مصنوعی و فایل ذخیرهٔ او پاک می‌شوند. این کار قابل بازگشت نیست."/>
+    <string id="AIInfluence_PurgeUniqueAiCharacters_NoCampaign" text="این کار فقط در یک کارزار فعال در دسترس است."/>
+    <string id="AIInfluence_PurgeUniqueAiCharacters_None" text="در کارزار فعلی هیچ شخصیت منحصربه‌فردی با هوش مصنوعی ساخته نشده است."/>
+    <string id="AIInfluence_PurgeUniqueAiCharacters_ConfirmTitle" text="حذف همهٔ شخصیت‌های منحصربه‌فرد هوش مصنوعی"/>
+    <string id="AIInfluence_PurgeUniqueAiCharacters_ConfirmDesc" text="همهٔ {COUNT} شخصیت منحصربه‌فردی را که AI Influence در این کارزار ساخته است، برای همیشه حذف می‌کنید؟ آن‌ها همراه با داده‌های ذخیره‌شده‌شان از بازی پاک می‌شوند. این کار قابل بازگشت نیست!"/>
+    <string id="AIInfluence_PurgeUniqueAiCharacters_ConfirmYes" text="بله، همه را حذف کن"/>
+    <string id="AIInfluence_PurgeUniqueAiCharacters_ConfirmCancel" text="لغو"/>
+    <string id="AIInfluence_PurgeUniqueAiCharacters_Done" text="تعداد شخصیت‌های منحصربه‌فرد حذف‌شده از کارزار: {COUNT}."/>
+    <string id="AIInfluence_NPC_Erase_No_NPCs_Found" text="هیچ شخصیت راه‌اندازی‌شده‌ای پیدا نشد. هنوز هیچ شخصیتی ساخته نشده است."/>
+    <string id="AIInfluence_NPC_Erase_Select_Title" text="انتخاب شخصیت برای حذف"/>
+    <string id="AIInfluence_NPC_Erase_Select_Description" text="شخصیت‌هایی را انتخاب کنید که می‌خواهید برای همیشه از حافظه و فایل‌های ذخیره حذف شوند. این کار قابل بازگشت نیست!"/>
+    <string id="AIInfluence_NPC_Erase_Available_NPCs" text="شخصیت‌های موجود (در مجموع {COUNT}):"/>
+    <string id="AIInfluence_NPC_Erase_Page_Title" text="انتخاب شخصیت برای حذف (صفحهٔ {PAGE} از {TOTAL})"/>
+    <string id="AIInfluence_NPC_Erase_Select_NPC_Button" text="انتخاب شخصیت"/>
+    <string id="AIInfluence_NPC_Erase_Next_Page_Button" text="صفحهٔ بعد"/>
+    <string id="AIInfluence_NPC_Erase_Previous_Page_Button" text="صفحهٔ قبل"/>
+    <string id="AIInfluence_NPC_Erase_Cancel_Button" text="لغو"/>
+    <string id="AIInfluence_NPC_Erase_Enter_Number_Title" text="واردکردن شمارهٔ شخصیت"/>
+    <string id="AIInfluence_NPC_Erase_Enter_Number_Description" text="شمارهٔ شخصیتی را که می‌خواهید حذف کنید وارد کنید (۱ تا {COUNT}):"/>
+    <string id="AIInfluence_NPC_Erase_Erase_Button" text="حذف"/>
+    <string id="AIInfluence_NPC_Erase_Confirm_Title" text="تأیید حذف شخصیت"/>
+    <string id="AIInfluence_NPC_Erase_Confirm_Description" text="مطمئن هستید که می‌خواهید {NAME} را برای همیشه حذف کنید؟ این شخصیت به‌طور کامل از بازی پاک می‌شود. این کار قابل بازگشت نیست!"/>
+    <string id="AIInfluence_NPC_Erase_Confirm_Yes_Button" text="بله، حذف کن"/>
+    <string id="AIInfluence_NPC_Erase_Confirm_Cancel_Button" text="لغو"/>
+    <string id="AIInfluence_NPC_Erase_Success_Message" text="{NAME} با موفقیت از حافظه و فایل‌های ذخیره حذف شد."/>
+    <string id="AIInfluence_NPC_Erase_Failed_Message" text="حذف {NAME} ممکن نشد. برای دیدن جزئیات، گزارش‌ها را بررسی کنید."/>
+    <string id="AIInfluence_NPC_Erase_Invalid_Number_Message" text="شمارهٔ شخصیت نامعتبر است. عددی بین ۱ تا {COUNT} وارد کنید."/>
+    <string id="AIInfluence_NPC_Erase_Error_Message" text="خطا در نمایش پنجرهٔ انتخاب شخصیت: {ERROR}"/>
   </strings>
 </base>
