@@ -1896,5 +1896,62 @@
     <string id="AIInfluence_CompanionSelection_Description" text="انتخاب کنید کدام همراهان و اعضای خانواده از گروه شما وارد این مکان شوند. کسانی که بازی از قبل در سکونتگاه مستقر کرده است، در فهرست نمایش داده نمی‌شوند."/>
     <string id="AIInfluence_CompanionSelection_Affirmative" text="برداشتن افراد انتخاب‌شده"/>
     <string id="AIInfluence_CompanionSelection_Negative" text="تنها واردشدن"/>
+      <string id="AIInfluence_CompanionSelection_FollowHint" text="این همراه اکنون شما را دنبال می‌کند، اما می‌توانید او را از این صحنه بیرون بگذارید."/>
+    <string id="AIInfluence_Group_Rag" text="RAG تاریخچهٔ گفت‌وگوها"/>
+    <string id="AIInfluence_EnableConversationRag" text="فعال‌کردن RAG تاریخچه"/>
+    <string id="AIInfluence_EnableConversationRag_Hint" text="وقتی تاریخچه از «حداکثر طول تاریخچهٔ گفت‌وگو» در تنظیمات دستورالعمل طولانی‌تر شود، بخش‌های مرتبط از گفت‌وگوهای قدیمی‌تر همراه با پنجرهٔ پیام‌های اخیر به دستورالعمل اضافه می‌شوند. به موتور گفت‌وگوی Player2 نیاز دارد؛ جست‌وجو بر اساس بردارهای معنایی Player2 انجام می‌شود، بنابراین با تغییر موتور، این گزینه به‌طور خودکار خاموش می‌شود."/>
+    <string id="AIInfluence_Group_DeedsRag" text="RAG فهرست اقدام‌ها"/>
+    <string id="AIInfluence_EnableDeedsRag" text="فعال‌کردن RAG اقدام‌ها"/>
+    <string id="AIInfluence_EnableDeedsRag_Hint" text="فهرست اقدام‌هایی که شخصیت‌ها می‌توانند انجام دهند طولانی است. اگر این گزینه روشن باشد، اقدام‌های روزمره، مثل رابطه، اعتماد، علاقهٔ عاشقانه و ترک مکان، همیشه به‌طور کامل نمایش داده می‌شوند؛ اما اقدام‌های کم‌کاربرد، مثل انتقال کالا و نیرو، فرمان‌های نقشه، ارتش، امور پادشاهی، دوئل، ازدواج، مأموریت و نامه، فقط وقتی کامل نمایش داده می‌شوند که از نظر معنایی به پیام‌های اخیر گفت‌وگو نزدیک باشند. در غیر این صورت وارد دستورالعمل نمی‌شوند. این کار دستورالعمل را کوتاه‌تر می‌کند و احتمال انتخاب اقدام نامرتبط را پایین می‌آورد. فقط همراه با RAG تاریخچه و موتور گفت‌وگوی Player2 کار می‌کند؛ جست‌وجو بر اساس بردارهای معنایی Player2 انجام می‌شود."/>
+    <string id="AIInfluence_Group_MemoryTop" text="حافظه"/>
+    <string id="AIInfluence_Group_RagTop" text="RAG"/>
+    <string id="AIInfluence_DeedsRagMaxFields" text="تعداد گروه‌های اقدام که کامل نمایش داده شوند"/>
+    <string id="AIInfluence_DeedsRagMaxFields_Hint" text="تعداد گروه‌های کم‌کاربرد اقدام، مثل انتقال کالا و نیرو، فرمان‌های نقشه، ارتش، امور پادشاهی، دوئل، ازدواج و مأموریت، که جست‌وجو می‌تواند در هر نوبت به‌طور کامل باز کند. فقط گروه‌هایی باز می‌شوند که از نظر معنایی به پیام‌های اخیر نزدیک باشند؛ بنابراین اغلب هیچ گروهی یا فقط یک گروه باز می‌شود. این مقدار فقط سقف را تعیین می‌کند. گروه‌هایی که باز نشوند وارد دستورالعمل نمی‌شوند. مقدار بالاتر، دستورالعمل را طولانی‌تر می‌کند. مقدار پیش‌فرض: ۳."/>
+    <string id="AIInfluence_RagTopK" text="تعداد بخش‌های تاریخچه در دستورالعمل (Top-K)"/>
+    <string id="AIInfluence_RagTopK_Hint" text="تعداد بخش‌های مرتبط از گفت‌وگوهای گذشته که در دستورالعمل گنجانده می‌شوند. مقدار پیش‌فرض: ۵."/>
+    <string id="AIInfluence_RagChunkSize" text="اندازهٔ هر بخش (تعداد جمله‌ها)"/>
+    <string id="AIInfluence_RagChunkSize_Hint" text="تعداد خط‌های گفت‌وگو که هنگام نمایه‌سازی در یک بخش ادغام می‌شوند. مقدار پیش‌فرض: ۶."/>
+    <string id="AIInfluence_RagEmbeddingDimensions" text="ابعاد بردار معنایی (Player2)"/>
+    <string id="AIInfluence_RagEmbeddingDimensions_Hint" text="اندازهٔ بردارهای معنایی Player2؛ مقدار ۰ یعنی اندازهٔ بومی مدل انتخاب‌شده در راه‌انداز. این تنظیم هم برای جست‌وجوی تاریخچهٔ گفت‌وگو و هم برای انتخاب اقدام‌ها اعمال می‌شود. مقدارهای کوچک‌تر، مثل ۵۱۲، فضای دیسک کمتری مصرف می‌کنند. با تغییر این مقدار، نمایه‌سازی دوباره انجام می‌شود."/>
+    <string id="AIInfluence_Group_DiplomacyRag" text="RAG دیپلماسی"/>
+    <string id="AIInfluence_EnableDiplomacyRag" text="فعال‌کردن RAG دیپلماسی"/>
+    <string id="AIInfluence_EnableDiplomacyRag_Hint" text="برای اعلامیه‌های فرمانروایان و سازندهٔ رویدادهای جهان: فقط آخرین موقعیت‌ها به‌طور کامل در خط زمانی نمایش داده می‌شوند و موقعیت‌های قدیمی‌تر با جست‌وجو در بایگانی پیدا می‌شوند. به این ترتیب، فرمانروایان و سازندهٔ رویدادها حتی موقعیت‌هایی را که مدت نمایششان تمام شده به یاد می‌آورند. اگر خاموش باشد، خط زمانی همهٔ موقعیت‌های فعال را نشان می‌دهد و جست‌وجویی انجام نمی‌شود. به موتور گفت‌وگوی Player2 نیاز دارد؛ جست‌وجو بر اساس بردارهای معنایی Player2 است و با تغییر موتور، این گزینه خودکار خاموش می‌شود."/>
+    <string id="AIInfluence_DiplomacyChronologySituations" text="تعداد موقعیت‌ها در خط زمانی"/>
+    <string id="AIInfluence_DiplomacyChronologySituations_Hint" text="تعداد آخرین موقعیت‌های جهان که فرمانروایان و سازندهٔ رویدادها با همهٔ اعلامیه‌های مربوط به آن‌ها به‌طور کامل می‌بینند. مقدار پیش‌فرض: ۵. «آخرین» بر اساس تازه‌ترین اظهار نظر دربارهٔ موقعیت تعیین می‌شود؛ بنابراین موضوعی که هنوز درباره‌اش بحث می‌شود در دید باقی می‌ماند. موقعیت‌های قدیمی‌تر از خط زمانی خارج و از طریق جست‌وجوی بایگانی پیدا می‌شوند. این گزینه مانند «حداکثر طول تاریخچهٔ گفت‌وگو» عمل می‌کند: هرچه مقدار کمتر باشد، دستورالعمل کوتاه‌تر می‌شود."/>
+    <string id="AIInfluence_DiplomacyArchiveRecords" text="تعداد رکوردهای بایگانی"/>
+    <string id="AIInfluence_DiplomacyArchiveRecords_Hint" text="تعداد رکوردهای قدیمی‌ای که جست‌وجو پس از خط زمانی اضافه می‌کند. مقدار پیش‌فرض: ۳. هر رکورد یک موقعیت یا یک اعلامیهٔ فرمانرواست که دیگر در خط زمانی نمایش داده نمی‌شود؛ از جمله موقعیت‌هایی که مدت نمایششان تمام شده است. جست‌وجو رکوردهایی را انتخاب می‌کند که از نظر معنایی به موضوع فعلی نزدیک‌ترند. در کارزار تازه، بایگانی برای نخستین بار در پس‌زمینه نمایه‌سازی می‌شود؛ بنابراین ممکن است نخستین دستورالعمل‌ها بدون آن ارسال شوند."/>
+    <string id="AIInfluence_Group_ActionRag" text="RAG اقدام‌ها"/>
+    <string id="AIInfluence_EnableActionRag" text="فعال‌کردن RAG اقدام‌ها"/>
+    <string id="AIInfluence_EnableActionRag_Hint" text="به‌جای فهرست کامل، فقط اقدام‌های مرتبط با موضوع فعلی گفت‌وگو را در دستورالعمل نمایش می‌دهد. اقدام‌های پایه، مثل اجتماعی، عاشقانه و درگیری، همیشه دیده می‌شوند؛ فرمان‌های عملی، اقتصاد، اقدام‌های پادشاهی و مأموریت‌ها بر اساس ارتباط انتخاب می‌شوند و پس از تاریخچهٔ گفت‌وگو قرار می‌گیرند. به موتور گفت‌وگوی Player2 نیاز دارد؛ انتخاب بر اساس بردارهای معنایی Player2 انجام می‌شود و با تغییر موتور، این گزینه خودکار خاموش می‌شود و مانند قبل همهٔ اقدام‌های موجود در ابتدای دستورالعمل فهرست می‌شوند."/>
+    <string id="AIInfluence_ActionRagTopK" text="تعداد اقدام‌ها در دستورالعمل (Top-K)"/>
+    <string id="AIInfluence_ActionRagTopK_Hint" text="تعداد اقدام‌های غیرپایه و مرتبطی که در دستورالعمل گنجانده می‌شوند. مقدار پیش‌فرض: ۷. اقدام‌های پایه در این سقف حساب نمی‌شوند."/>
+    <string id="AIInfluence_RagPlayer2Only" text="RAG فقط با موتور Player2 در دسترس است؛ برای جست‌وجوی معنایی به بردارهای معنایی Player2 نیاز دارد. در تنظیمات API، گزینهٔ «موتور هوش مصنوعی» را روی Player2 قرار دهید."/>
+    <string id="AIInfluence_RagDisabledByBackend" text="تنظیمات RAG خاموش شدند: جست‌وجوی معنایی بر اساس بردارهای Player2 انجام می‌شود، اما موتور گفت‌وگو دیگر Player2 نیست. تاریخچهٔ گفت‌وگو و فهرست اقدام‌ها به‌طور کامل وارد دستورالعمل می‌شوند."/>
+    <string id="AIInfluence_ScenePromotionFailed" text="تبدیل این ساکن به یک شخصیت دائمی ممکن نشد. استخدام یا ازدواج انجام نشد."/>
+    <string id="AIInfluence_NPCAction_Recruit" text="گروه {NPC_NAME} آمادهٔ پیوستن به شماست... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_FamilyGrandfather" text="پدربزرگ"/>
+    <string id="AIInfluence_FamilyGrandmother" text="مادربزرگ"/>
+    <string id="AIInfluence_FamilyGreatGrandfather" text="پدرِ پدربزرگ"/>
+    <string id="AIInfluence_FamilyGreatGrandmother" text="مادرِ پدربزرگ"/>
+    <string id="AIInfluence_FamilyGreatGrandson" text="نتیجهٔ نوه"/>
+    <string id="AIInfluence_FamilyGreatGranddaughter" text="نتیجهٔ نوهٔ دختری"/>
+    <string id="AIInfluence_FamilyCousinMale" text="پسرعمو / پسرخاله / پسرعمه / پسردایی"/>
+    <string id="AIInfluence_FamilyCousinFemale" text="دخترعمو / دخترخاله / دخترعمه / دختردایی"/>
+    <string id="AIInfluence_FamilyHalfBrother" text="برادر ناتنی"/>
+    <string id="AIInfluence_FamilyHalfSister" text="خواهر ناتنی"/>
+    <string id="AIInfluence_FamilyStepfather" text="ناپدری"/>
+    <string id="AIInfluence_FamilyStepmother" text="نامادری"/>
+    <string id="AIInfluence_FamilyStepson" text="پسر همسر"/>
+    <string id="AIInfluence_FamilyStepdaughter" text="دختر همسر"/>
+    <string id="AIInfluence_FamilyStepbrother" text="برادر ناتنی از ازدواج والدین دیگر"/>
+    <string id="AIInfluence_FamilyStepsister" text="خواهر ناتنی از ازدواج والدین دیگر"/>
+    <string id="AIInfluence_FamilyBrother" text="برادر"/>
+    <string id="AIInfluence_FamilySister" text="خواهر"/>
+    <string id="AIInfluence_FamilyUncle" text="عمو / دایی"/>
+    <string id="AIInfluence_FamilyAunt" text="عمه / خاله"/>
+    <string id="AIInfluence_FamilyNephew" text="برادرزاده / خواهرزادهٔ پسر"/>
+    <string id="AIInfluence_FamilyNiece" text="برادرزاده / خواهرزادهٔ دختر"/>
+    <string id="AIInfluence_FamilyBrotherInLaw" text="باجناق / شوهرخواهر"/>
+    <string id="AIInfluence_FamilySisterInLaw" text="زن‌برادر / خواهرزن"/>
   </strings>
 </base>
