@@ -170,5 +170,79 @@
     <string id="AIInfluence_MinLieRelationPenalty_Hint" text="حداقل میزان کاهش رابطه هنگام تشخیص دروغ (۱ تا ۵)."/>
     <string id="AIInfluence_MaxLieRelationPenalty" text="حداکثر جریمهٔ رابطه برای دروغ"/>
     <string id="AIInfluence_MaxLieRelationPenalty_Hint" text="حداکثر میزان کاهش رابطه هنگام تشخیص دروغ (۵ تا ۱۰)."/>
+      <string id="AIInfluence_AIError" text="{npcName} ساکت مانده؛ انگار در فکر فرو رفته است. بعداً دوباره امتحان کنید."/>
+    <string id="AIInfluence_TextInputTitle" text="گفت‌وگوی AI Influence"/>
+    <string id="AIInfluence_TextInputSend" text="گفتن"/>
+    <string id="AIInfluence_TextInputCancel" text="لغو"/>
+    <string id="AIInfluence_NPCReady" text="{npcName} آمادهٔ پاسخ‌دادن است."/>
+    <string id="AIInfluence_CombatError" text="{npcName} برای نبرد آماده می‌شود، اما مشکلی پیش آمده است!"/>
+    <string id="AIInfluence_ConflictError" text="به نظر می‌رسد {npcName} نگران است."/>
+    <string id="AIInfluence_RelationImproved" text="رابطهٔ شما با {npcName} بهتر شد."/>
+    <string id="AIInfluence_RelationWorsened" text="رابطهٔ شما با {npcName} بدتر شد."/>
+    <string id="AIInfluence_RelationReduced" text="رابطهٔ شما با {npcName} به‌دلیل شک به دروغ‌گویی کاهش یافت."/>
+    <string id="AIInfluence_RelationWorsenedCombat" text="رابطهٔ شما با {npcName} به‌دلیل درگیری به‌شدت بدتر شد."/>
+    <string id="AIInfluence_NPCRelationImprovedDirected" text="{npcName}: رابطه‌اش با {otherNpcName} بهتر شد."/>
+    <string id="AIInfluence_NPCRelationWorsenedDirected" text="{npcName}: رابطه‌اش با {otherNpcName} بدتر شد."/>
+    <string id="AIInfluence_NPCRelationWorsenedLieDirected" text="{npcName}: رابطه‌اش با {otherNpcName} به‌دلیل شک به دروغ‌گویی بدتر شد."/>
+    <string id="AIInfluence_DefaultResponse" text="فعلاً حرفی برای گفتن ندارم."/>
+    <string id="AIInfluence_PlayerStart" text="صحبت‌کردن [AI Influence]"/>
+    <string id="AIInfluence_NPCResponse" text="گوش می‌کنم."/>
+    <string id="AIInfluence_PlayerThink" text="صحبت‌کردن"/>
+    <string id="AIInfluence_PlayerThinkWithSceneImage" text="صحبت‌کردن همراه با ساخت تصویر از صحنه"/>
+    <string id="AIInfluence_PlayerThinkWithSceneVideo" text="صحبت‌کردن همراه با ساخت ویدئو از صحنه"/>
+    <string id="AIInfluence_DialogueVideoStarted" text="ویدئوی صحنه در حال ساخته‌شدن است. ممکن است دو دقیقه یا بیشتر طول بکشد."/>
+    <string id="AIInfluence_DialogueVideoFailed" text="ویدئوی صحنه ساخته نشد: {REASON}"/>
+    <string id="AIInfluence_TestFollow" text="[آزمایش] دنبال‌کردن بازیکن"/>
+    <string id="AIInfluence_TestStopFollow" text="[آزمایش] متوقف‌کردن دنبال‌کردن"/>
+    <string id="AIInfluence_TestActionResult" text="[آزمایش] فرمان اجرا شد. گزارش‌ها را بررسی کنید."/>
+    <string id="AIInfluence_TestFollowFailed" text="[آزمایش] تغییر وضعیت دنبال‌کردن {NPC_NAME} ممکن نشد. گزارش‌ها را بررسی کنید."/>
+    <string id="AIInfluence_PlayerExit" text="بازگشت"/>
+    <string id="AIInfluence_EndConversation" text="..."/>
+    <string id="AIInfluence_NPCProcessing" text="(پیامتان را بفرستید و منتظر پاسخ شخصیت بمانید)"/>
+    <string id="AIInfluence_PlayerAsk" text="دیدن پاسخ شخصیت"/>
+    <string id="AIInfluence_NPCContinue" text="..."/>
+    <string id="HermitEasterEgg_PlayerStart" text="پرسیدن پرسشی عمیق از گوشه‌نشین [AI Influence]"/>
+    <string id="HermitEasterEgg_NPCListening" text="پیرمرد یک چشمش را کمی باز می‌کند. «بگو، ای رهگذر. کوه همه‌چیز را می‌شنود.»"/>
+    <string id="HermitEasterEgg_DynamicResponse" text="{DYNAMIC_HERMIT_RESPONSE}"/>
+    <string id="HermitEasterEgg_DefaultResponse" text="گوشه‌نشین در سکوت به شما نگاه می‌کند."/>
+    <string id="HermitEasterEgg_InputTitle" text="حرف‌هایتان را به گوشه‌نشین بگویید:"/>
+    <string id="HermitEasterEgg_InputDesc" text="پیرمرد در سکوت منتظر می‌ماند."/>
+    <string id="HermitEasterEgg_PlayerSilent" text="سکوت می‌کنید. باد به‌جای شما پاسخ می‌دهد."/>
+    <string id="HermitEasterEgg_AIError" text="صدای گوشه‌نشین در مه کوهستان محو می‌شود. بعداً دوباره امتحان کنید."/>
+    <string id="HermitEasterEgg_ModDisabled" text="گوشه‌نشین فقط زیر لب وزوز می‌کند و چیزی نمی‌گوید."/>
+    <string id="HermitEasterEgg_PlayerAsk" text="دیدن پاسخ گوشه‌نشین"/>
+    <string id="HermitEasterEgg_NPCReady" text="گوشه‌نشین آمادهٔ پاسخ‌دادن است."/>
+    <string id="AIInfluence_Group_Romance" text="تنظیمات رابطهٔ عاشقانه"/>
+    <string id="AIInfluence_FemaleNPCRomanceInitiative" text="پیش‌قدم‌شدن شخصیت‌های زن در رابطهٔ عاشقانه"/>
+    <string id="AIInfluence_FemaleNPCRomanceInitiative_Hint" text="احتمال (۰ تا ۱) اینکه شخصیت‌های زن، تعامل عاشقانه با بازیکن مرد را آغاز کنند."/>
+    <string id="AIInfluence_MaleNPCRomanceInitiative" text="پیش‌قدم‌شدن شخصیت‌های مرد در رابطهٔ عاشقانه"/>
+    <string id="AIInfluence_MaleNPCRomanceInitiative_Hint" text="احتمال (۰ تا ۱) اینکه شخصیت‌های مرد، تعامل عاشقانه با بازیکن زن را آغاز کنند."/>
+    <string id="AIInfluence_MinRomanceChange" text="حداقل تغییر میزان علاقه"/>
+    <string id="AIInfluence_MinRomanceChange_Hint" text="حداقل میزان تغییری که پس از تعامل عاشقانهٔ موفق در سطح علاقه ایجاد می‌شود."/>
+    <string id="AIInfluence_MaxRomanceChange" text="حداکثر تغییر میزان علاقه"/>
+    <string id="AIInfluence_MaxRomanceChange_Hint" text="حداکثر میزان تغییری که پس از تعامل عاشقانهٔ موفق در سطح علاقه ایجاد می‌شود."/>
+    <string id="AIInfluence_RomanceDecayDays" text="روزهای لازم تا فروکش‌کردن علاقه"/>
+    <string id="AIInfluence_RomanceDecayDays_Hint" text="تعداد روزهایی که اگر تعامل عاشقانه‌ای انجام نشود، پس از آن سطح علاقه شروع به کاهش می‌کند."/>
+    <string id="AIInfluence_RomanceDecayAmount" text="میزان کاهش علاقه"/>
+    <string id="AIInfluence_RomanceDecayAmount_Hint" text="تعداد امتیازهایی که پس از پایان مهلت، هر روز از سطح علاقه کم می‌شود."/>
+    <string id="AIInfluence_MinRomanceToAcceptMarriage" text="حداقل علاقه برای پذیرفتن ازدواج"/>
+    <string id="AIInfluence_MinRomanceToAcceptMarriage_Hint" text="حداقل سطح علاقه (۰ تا ۱۰۰) که شخصیت باید داشته باشد تا پیشنهاد ازدواج بازیکن را بپذیرد. اگر علاقهٔ عاشقانه کمتر از این حد باشد، پیشنهاد را رد می‌کند."/>
+    <string id="AIInfluence_AllowRomanceWithMarried" text="اجازهٔ رابطهٔ عاشقانه با افراد متأهل"/>
+    <string id="AIInfluence_AllowRomanceWithMarried_Hint" text="تعامل عاشقانه با شخصیت‌های متأهل را مجاز می‌کند؛ چه بازیکن متأهل باشد و چه شخصیت غیرقابل‌بازی. توجه: این گزینه ممکن است به خیانت و طلاق منجر شود."/>
+    <string id="AIInfluence_IntimacyConceptionChance" text="احتمال بارداری در تعامل صمیمانه"/>
+    <string id="AIInfluence_IntimacyConceptionChance_Hint" text="احتمال (۰ تا ۱) باردارشدن در جریان تعامل‌های صمیمانه و نقش‌آفرینانه. مقدار پیش‌فرض: ۰٫۱۵ (۱۵٪)."/>
+    <string id="AIInfluence_IntimacyRomanceIncrease" text="افزایش علاقه پس از تعامل صمیمانه"/>
+    <string id="AIInfluence_IntimacyRomanceIncrease_Hint" text="تعداد امتیازهایی که پس از یک تعامل صمیمانه به سطح علاقه اضافه می‌شود. مقدار پیش‌فرض: ۱۵٫۰. حداکثر سطح علاقه: ۱۰۰."/>
+    <string id="AIInfluence_IntimacyOccurred" text="شما لحظاتی صمیمانه با {npcName} داشتید."/>
+    <string id="AIInfluence_DisableVanillaPlayerPregnancy" text="غیرفعال‌کردن بارداری پیش‌فرض بازیکن"/>
+    <string id="AIInfluence_DisableVanillaPlayerPregnancy_Hint" text="بارداری خودکار روزانه را برای شما و همسر یا همسرتان، فارغ از جنسیت بازیکن، غیرفعال می‌کند. بارداری از طریق تعامل صمیمانهٔ AI Influence، بارداری‌های فعلی و بارداری سایر زوج‌های غیرقابل‌بازی تحت تأثیر قرار نمی‌گیرند. مقدار پیش‌فرض: خاموش."/>
+    <string id="AIInfluence_PregnancyAwarenessMinDays" text="حداقل روزها تا آگاه‌شدن از بارداری"/>
+    <string id="AIInfluence_PregnancyAwarenessMinDays_Hint" text="حداقل تعداد روزهای داخل بازی پس از لقاح که باید بگذرد تا شخصیت از بارداری باخبر شود. برای هر بارداری تازه، این مدت یک‌بار و در بازهٔ بین دو حد انتخاب می‌شود. مقدار پیش‌فرض: ۷. اگر حدها جابه‌جا وارد شوند، جای آن‌ها عوض می‌شود."/>
+    <string id="AIInfluence_PregnancyAwarenessMaxDays" text="حداکثر روزها تا آگاه‌شدن از بارداری"/>
+    <string id="AIInfluence_PregnancyAwarenessMaxDays_Hint" text="حداکثر تعداد روزهای داخل بازی پس از لقاح که باید بگذرد تا شخصیت از بارداری باخبر شود. برای هر بارداری تازه، این مدت یک‌بار و در بازهٔ بین دو حد انتخاب می‌شود. مقدار پیش‌فرض: ۱۱. اگر حدها جابه‌جا وارد شوند، جای آن‌ها عوض می‌شود."/>
+    <string id="AIInfluence_Group_InfoLogic" text="خبرها و اطلاعات"/>
+    <string id="AIInfluence_CompanionAutoRecognize" text="همراهان به‌طور خودکار بازیکن را می‌شناسند"/>
+    <string id="AIInfluence_CompanionAutoRecognize_Hint" text="شخصیت‌های غیرقابل‌بازی اگر از همراهان شما باشند، به‌طور خودکار شما را می‌شناسند."/>
+    <string id="AIInfluence_KingdomAutoRecognize" text="اعضای پادشاهی به‌طور خودکار بازیکن را می‌شناسند"/>
   </strings>
 </base>
