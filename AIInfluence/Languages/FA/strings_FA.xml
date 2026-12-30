@@ -1152,5 +1152,50 @@
     <string id="AIInfluence_Category_Rumor" text="شایعه"/>
     <string id="AIInfluence_Category_DiseaseOutbreak" text="شیوع بیماری"/>
     <string id="AIInfluence_Category_Other" text="سایر"/>
+      <string id="AIInfluence_WorldEventsTitle" text="رویدادهای جهان"/>
+    <string id="AIInfluence_CloseButton" text="بستن"/>
+    <string id="AIInfluence_WorldEventsButton" text="رویدادهای جهان"/>
+    <string id="AIInfluence_DiplomaticStatementButton" text="صدور اعلامیهٔ دیپلماتیک"/>
+    <string id="AIInfluence_Group_Memory" text="دفتر خاطرات"/>
+    <string id="AIInfluence_EnableMemoryBook" text="فعال‌کردن دفتر خاطرات"/>
+    <string id="AIInfluence_EnableMemoryBook_Hint" text="از گفت‌وگوها خاطرات تصویری بسازید، اعلان نمایش دهید و دفتر خاطرات را در دسترس قرار دهید. اگر خاموش باشد، خاطرات تازه ساخته نمی‌شوند و دفتر پنهان می‌ماند. تاریخچهٔ گفت‌وگو در فایل ذخیره کوتاه نمی‌شود؛ RAG زمینهٔ لازم را برای هوش مصنوعی فراهم می‌کند (به موتور Player2 نیاز دارد)."/>
+    <string id="AIInfluence_MemoryBookButton" text="دفتر خاطرات"/>
+    <string id="AIInfluence_MemoryBookMapBarDisabledHint" text="برای استفاده از نوار دفتر خاطرات روی نقشه، دفتر را از تنظیمات مود (MCM) فعال کنید."/>
+    <string id="AIInfluence_MemoryBookAIBackend" text="موتور هوش مصنوعی دفتر خاطرات"/>
+    <string id="AIInfluence_MemoryBookAIBackend_Hint" text="انتخاب کنید کدام موتور هوش مصنوعی خلاصهٔ خاطرات شخصیت‌ها را بسازد. این موتور می‌تواند با موتور گفت‌وگوها متفاوت باشد. در Player2، مدل را از مسیر «اتصال به هوش مصنوعی ← Player2 ← مدل‌ها بر اساس وظیفه» انتخاب کنید."/>
+    <string id="AIInfluence_MemoryMessagesThreshold" text="تعداد پیام‌ها"/>
+    <string id="AIInfluence_MemoryMessagesThreshold_Hint" text="تعداد پیام‌های تازهٔ گفت‌وگو با یک شخصیت که باید جمع شود تا خاطرهٔ تصویری ساخته شود. مقدار پیش‌فرض: ۲۰. پیام‌های تاریخچه حذف نمی‌شوند. جمله‌های شنیده‌شدهٔ مخدوش‌شده در این شمارش حساب نمی‌شوند."/>
+    <string id="AIInfluence_MemoryBookOpenKey" text="کلید میانبر دفتر خاطرات"/>
+    <string id="AIInfluence_MemoryBookOpenKey_Hint" text="برای باز یا بسته‌کردن دفتر خاطرات، یکی از کلیدهای F1 تا F12 را فشار دهید. برای غیرفعال‌کردن میانبر، گزینهٔ Invalid را انتخاب کنید."/>
+    <string id="AIInfluence_MemoryBookScope" text="خاطرات چه کسانی؟"/>
+    <string id="AIInfluence_MemoryBookScope_Hint" text="گفت‌وگوهای چه کسانی به خاطره تبدیل شوند؟ فقط بازیکن (پیش‌فرض): فقط گفت‌وگوهایی که بازیکن در آن‌ها حضور داشته است؛ شخصیت‌هایی که هرگز با بازیکن حرف نزده‌اند اصلاً پردازش نمی‌شوند. بازیکن و خانواده: علاوه بر آن، همهٔ گفت‌وگوهای اعضای خانوادهٔ بازیکن، از جمله همسر، فرزندان، والدین، خواهر و برادر و دیگر خویشاوندان، حتی بدون حضور بازیکن. همه: مانند قبل، همهٔ شخصیت‌ها و تمام گفت‌وگوهایشان؛ اگر قهرمانان زیادی وجود داشته باشند، تعداد رکوردها و درخواست‌های هوش مصنوعی بسیار زیاد می‌شود."/>
+    <string id="AIInfluence_EnableMemoryBookNotifications" text="اعلان‌های دفتر خاطرات"/>
+    <string id="AIInfluence_EnableMemoryBookNotifications_Hint" text="هنگام ساخته‌شدن خاطرهٔ تازه، اعلان‌های فوری و اعلان‌های روی نقشه را نمایش می‌دهد."/>
+    <string id="AIInfluence_MemoryBookPort" text="درگاه دفتر خاطرات"/>
+    <string id="AIInfluence_MemoryBookPort_Hint" text="درگاه محلی (localhost) برای رابط وب دفتر خاطرات داخل بازی."/>
+    <string id="AIInfluence_MemoryBookPageInHistory" text="آخرین صفحهٔ دفتر در تاریخچهٔ شخصیت"/>
+    <string id="AIInfluence_MemoryBookPageInHistory_Hint" text="هرکسی که در گفت‌وگو شرکت داشته باشد، صفحهٔ دفتر خاطرات را دریافت می‌کند. اگر این گزینه روشن باشد، صفحه هنگام ثبت‌شدن در تاریخچهٔ گفت‌وگوی همهٔ شرکت‌کنندگان هم قرار می‌گیرد؛ جمله‌های تازه زیر آن اضافه می‌شوند و همراه آن به بالا می‌روند. صفحهٔ تازه جای صفحهٔ قبلی را می‌گیرد و دستورالعمل‌های هوش مصنوعی یک صفحه طولانی‌تر می‌شوند. اگر خاموش باشد، صفحه‌ها در دفتر باقی می‌مانند، اما به شخصیت‌ها نشان داده نمی‌شوند. مقدار پیش‌فرض: خاموش."/>
+    <string id="AIInfluence_EncyclopediaReligion" text="مذهب:"/>
+    <string id="AIInfluence_MemoryBookGenerateImages" text="ساخت تصویر برای دفتر خاطرات (فقط Player2)"/>
+    <string id="AIInfluence_MemoryBookGenerateImages_Hint" text="پس از ساخته‌شدن یک خاطره، از طریق Player2 تصویری از صحنه بسازید و تصویر چهره و اندام حداکثر چهار شخصیت نام‌برده‌شده را به‌عنوان مرجع در اختیار مدل قرار دهید."/>
+    <string id="AIInfluence_Today" text="امروز"/>
+    <string id="AIInfluence_1DayAgo" text="۱ روز پیش"/>
+    <string id="AIInfluence_DaysAgoFew" text="{DAYS} روز پیش"/>
+    <string id="AIInfluence_DaysAgoMany" text="{DAYS} روز پیش"/>
+    <string id="AIInfluence_DaysAgo" text="{DAYS} روز پیش"/>
+    <string id="AIInfluence_WorldEvent" text="رویداد جهانی"/>
+    <string id="AIInfluence_AllKingdoms" text="همهٔ پادشاهی‌ها"/>
+    <string id="AIInfluence_Unknown" text="نامشخص"/>
+    <string id="AIInfluence_Participants" text="شرکت‌کنندگان"/>
+    <string id="AIInfluence_MultipleFactions" text="چندین جناح"/>
+    <string id="AIInfluence_RulerStatement" text="اعلامیهٔ فرمانروا"/>
+    <string id="AIInfluence_UnknownRuler" text="فرمانروای ناشناس"/>
+    <string id="AIInfluence_ErrorLoadingEvents" text="خطا در بارگذاری رویدادها"/>
+    <string id="AIInfluence_ActionHeader" text="اقدام‌ها:"/>
+    <string id="AIInfluence_Action_DeclareWar" text="{SOURCE} به {TARGETS} اعلان جنگ می‌کند"/>
+    <string id="AIInfluence_Action_ProposePeace" text="{SOURCE} به {TARGETS} پیشنهاد صلح می‌دهد"/>
+    <string id="AIInfluence_Action_AcceptPeace" text="{SOURCE} با {TARGETS} صلح می‌کند"/>
+    <string id="AIInfluence_Action_ProposePeaceTerms" text="{SOURCE} به {TARGETS} پیشنهاد صلح می‌دهد، به‌شرط آنکه آن‌ها این موارد را بپردازند: {TERMS}"/>
+    <string id="AIInfluence_Action_AcceptPeaceTerms" text="{SOURCE} با {TARGETS} صلح می‌کند و این موارد را می‌پردازد: {TERMS}"/>
   </strings>
 </base>
