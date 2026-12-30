@@ -1297,5 +1297,54 @@
     <string id="AIInfluence_DurationDaysMax_Hint" text="حداکثر مدت تأثیرهای اقتصادی بر حسب روز. مقدار پیش‌فرض: ۹۰ روز."/>
     <string id="AIInfluence_TalkDisabled" text="گفت‌وگو توسط مود AI Influence غیرفعال شده است."/>
     <string id="AIInfluence_NonCombatantWarning" text="{HERO_NAME} در میدان نبرد شرکت نمی‌کند، اما برای اجرای اقدام «{ACTION}» فرماندهی یک گروه را بر عهده دارد. پس از پایان مأموریت، ممکن است بازی اصلی این گروه را منحل کند یا فرمانده‌اش را تغییر دهد."/>
+      <string id="AIAction_WaitNearLeaderReplaced" text="{HERO_NAME} از سمت فرماندهی گروه برکنار شد. اقدام متوقف شد."/>
+    <string id="AIAction_GoToLeaderReplaced" text="{HERO_NAME} از سمت فرماندهی گروه برکنار شد. اقدام متوقف شد."/>
+    <string id="AIAction_PatrolLeaderReplaced" text="{HERO_NAME} از سمت فرماندهی گروه برکنار شد. اقدام متوقف شد."/>
+    <string id="AIAction_FollowLeaderReplaced" text="{HERO_NAME} از سمت فرماندهی گروه برکنار شد. اقدام متوقف شد."/>
+    <string id="AIAction_WaitNearNoClan" text="{HERO_NAME} نمی‌تواند نزدیک سکونتگاه منتظر بماند؛ فقط اعضای خاندان‌ها و لردها می‌توانند بیرون از سکونتگاه‌ها منتظر بمانند."/>
+    <string id="AIAction_WaitNearSettlementNotFound" text="{HERO_NAME} نمی‌تواند منتظر بماند؛ سکونتگاه مقصد پیدا نشد."/>
+    <string id="AIAction_WaitNearNoParty" text="{HERO_NAME} نمی‌تواند منتظر بماند؛ ساخت گروه ممکن نشد."/>
+    <string id="AIAction_WaitNearCompleted" text="{HERO_NAME} انتظار در نزدیکی {SETTLEMENT_NAME} را به پایان رساند."/>
+    <string id="AIAction_WaitNearArrived" text="{HERO_NAME} در نزدیکی {SETTLEMENT_NAME} موضع خود را حفظ می‌کند (شعاع: {RADIUS})."/>
+    <string id="AIAction_RPItemCreated" text="{HERO_NAME}، {ITEM_NAME} را به شما داد."/>
+    <string id="AIAction_TransferTroops_NPCToPlayer" text="{NPC_NAME} نیروهایش را به شما واگذار کرد."/>
+    <string id="AIAction_TransferPrisoners_NPCToPlayer" text="{NPC_NAME} اسیرانش را به شما واگذار کرد."/>
+    <string id="AIAction_TransferTroops_PlayerToNPC" text="شما نیروهایتان را به {NPC_NAME} واگذار کردید."/>
+    <string id="AIAction_TransferPrisoners_PlayerToNPC" text="شما اسیرانتان را به {NPC_NAME} واگذار کردید."/>
+    <string id="AIAction_TransferBoth_NPCToPlayer" text="{NPC_NAME} نیروها و اسیرانش را به شما واگذار کرد."/>
+    <string id="AIAction_TransferBoth_PlayerToNPC" text="شما نیروها و اسیرانتان را به {NPC_NAME} واگذار کردید."/>
+    <string id="AIAction_TransferTroops_HeroToHero" text="{SOURCE_NAME} نیروهایش را به {TARGET_NAME} واگذار کرد."/>
+    <string id="AIAction_TransferPrisoners_HeroToHero" text="{SOURCE_NAME} اسیرانش را به {TARGET_NAME} واگذار کرد."/>
+    <string id="AIAction_TransferBoth_HeroToHero" text="{SOURCE_NAME} نیروها و اسیرانش را به {TARGET_NAME} واگذار کرد."/>
+    <string id="AIAction_TransferTroops_Agreed" text="{SOURCE_NAME} پس از پایان گفت‌وگو نیروهایش را به {TARGET_NAME} واگذار می‌کند."/>
+    <string id="AIAction_TransferPrisoners_Agreed" text="{SOURCE_NAME} پس از پایان گفت‌وگو اسیرانش را به {TARGET_NAME} واگذار می‌کند."/>
+    <string id="AIAction_TransferBoth_Agreed" text="{SOURCE_NAME} پس از پایان گفت‌وگو نیروها و اسیرانش را به {TARGET_NAME} واگذار می‌کند."/>
+    <string id="AIAction_TransferTroops_Dropped" text="واگذاری نیروها از {SOURCE_NAME} به {TARGET_NAME} انجام نشد."/>
+    <string id="AIAction_TransferPrisoners_Dropped" text="واگذاری اسیران از {SOURCE_NAME} به {TARGET_NAME} انجام نشد."/>
+    <string id="AIAction_TransferBoth_Dropped" text="واگذاری نیروها و اسیران از {SOURCE_NAME} به {TARGET_NAME} انجام نشد."/>
+    <string id="AIInfluence_VisitHospital" text="مراجعه به بیمارستان"/>
+    <string id="AIInfluence_VisitedHospitalLog" text="به بیمارستان مراجعه کرد"/>
+    <string id="AIInfluence_VisitedHealerLog" text="به درمانگر مراجعه کرد"/>
+    <string id="AIInfluence_GarrisonTreatedLog" text="پادگان در حال درمان است"/>
+    <string id="AIInfluence_MilitiaTreatedLog" text="شبه‌نظامیان در حال درمان‌اند"/>
+    <string id="AIInfluence_VillageDefendersTreatedLog" text="مدافعان در حال درمان‌اند"/>
+    <string id="AIInfluence_PartyTreatedLog" text="گروه در حال درمان است"/>
+    <string id="AIInfluence_PartyTreatedActionLog" text="گروه در حال درمان است"/>
+    <string id="AIInfluence_PartyTreatedWithLordLog" text="گروه {HERO_NAME} در حال درمان است"/>
+    <string id="AIInfluence_VisitHealer" text="مراجعه به درمانگر"/>
+    <string id="AIInfluence_ManageQuarantine" text="مدیریت قرنطینه"/>
+    <string id="AIInfluence_DiseaseSpeedPenalty" text="بیماری"/>
+    <string id="AIInfluence_DiseaseMoralePenalty" text="بیماری در گروه"/>
+    <string id="AIInfluence_DiseaseCombatAtk" text="بیماری (مهاجم)"/>
+    <string id="AIInfluence_DiseaseCombatDef" text="بیماری (مدافع)"/>
+    <string id="AIInfluence_Disease_PlayerFeelsUnwell" text="حال‌تان چندان خوب نیست..."/>
+    <string id="AIInfluence_Disease_TroopsSick" text="به نظر می‌رسد سربازان گروهتان بیمار شده‌اند."/>
+    <string id="AIInfluence_Disease_CompanionFeelsUnwell" text="به نظر می‌رسد یکی از همراهانتان در گروه حال خوبی ندارد..."/>
+    <string id="AIInfluence_Disease_PlayerRecovered" text="کاملاً بهبود پیدا کردید."/>
+    <string id="AIInfluence_Disease_TroopsRecovered" text="نیروهای شما کاملاً بهبود پیدا کردند."/>
+    <string id="AIInfluence_LordDeathFromDisease" text="{HERO_NAME} بر اثر {DISEASE_NAME} درگذشت."/>
+    <string id="AIInfluence_str_died_of_disease" text="در روز {DAY_OF_YEAR} از سال {YEAR}، {NAME} بر اثر بیماری {DISEASE_NAME} {?NAME.GENDER}درگذشت{?}درگذشت{\?}."/>
+    <string id="AIInfluence_HeroDiedFromDisease" text="{VICTIM.NAME} بر اثر {DISEASE_NAME} درگذشت. خانواده و دوستان {?VICTIM.GENDER}او{?}او{\?} را به یاد خواهند داشت."/>
+    <string id="AIInfluence_HeroDiedFromDiseaseEnc" text="{VICTIM.LINK} بر اثر {DISEASE_NAME} درگذشت."/>
   </strings>
 </base>
