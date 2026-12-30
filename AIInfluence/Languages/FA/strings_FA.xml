@@ -2198,5 +2198,54 @@
     <string id="AIInfluence_Item_Rose_Wilting" text="گل‌های سرخ"/>
     <string id="AIInfluence_Item_Rose_Wilted" text="گل سرخ پژمرده"/>
     <string id="AIInfluence_Item_RoseBouquet" text="گل‌های سرخ پژمرده"/>
+      <string id="AIInfluence_Item_RoseBouquet_Wilting" text="دسته‌گل سرخ پژمرده{@Plural}دسته‌گل‌های سرخ پژمرده{\@}"/>
+    <string id="AIInfluence_Item_RoseBouquet_Wilted" text="دسته‌گل سرخ خشک‌شده{@Plural}دسته‌گل‌های سرخ خشک‌شده{\@}"/>
+    <string id="AIInfluence_Bouquet_Make" text="بستن دسته‌گل: {COUNT} شاخه → ۱ دسته‌گل (Shift برای ۵ دسته‌گل، Ctrl برای هر تعداد که می‌شود)"/>
+    <string id="AIInfluence_Bouquet_NotEnough" text="برای بستن دسته‌گل به {COUNT} شاخه با تازگی یکسان نیاز دارید؛ موجودی: {HAVE}"/>
+    <string id="AIInfluence_Bouquet_Button" text="دسته‌گل"/>
+    <string id="AIInfluence_Item_Dandelion" text="قاصدک{@Plural}قاصدک‌ها{\@}"/>
+    <string id="AIInfluence_Item_Dandelion_Wilting" text="قاصدک پژمرده{@Plural}قاصدک‌های پژمرده{\@}"/>
+    <string id="AIInfluence_Item_Dandelion_Wilted" text="قاصدک خشک‌شده{@Plural}قاصدک‌های خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_DandelionBouquet" text="دسته‌گل قاصدک{@Plural}دسته‌گل‌های قاصدک{\@}"/>
+    <string id="AIInfluence_Item_DandelionBouquet_Wilting" text="دسته‌گل قاصدک پژمرده{@Plural}دسته‌گل‌های قاصدک پژمرده{\@}"/>
+    <string id="AIInfluence_Item_DandelionBouquet_Wilted" text="دسته‌گل قاصدک خشک‌شده{@Plural}دسته‌گل‌های قاصدک خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_Daisy" text="گل مینا{@Plural}گل‌های مینا{\@}"/>
+    <string id="AIInfluence_Item_Daisy_Wilting" text="گل مینای پژمرده{@Plural}گل‌های مینای پژمرده{\@}"/>
+    <string id="AIInfluence_Item_Daisy_Wilted" text="گل مینای خشک‌شده{@Plural}گل‌های مینای خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_DaisyBouquet" text="دسته‌گل مینا{@Plural}دسته‌گل‌های مینا{\@}"/>
+    <string id="AIInfluence_Item_DaisyBouquet_Wilting" text="دسته‌گل مینای پژمرده{@Plural}دسته‌گل‌های مینای پژمرده{\@}"/>
+    <string id="AIInfluence_Item_DaisyBouquet_Wilted" text="دسته‌گل مینای خشک‌شده{@Plural}دسته‌گل‌های مینای خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_Cornflower" text="گل گندم آبی{@Plural}گل‌های گندم آبی{\@}"/>
+    <string id="AIInfluence_Item_Cornflower_Wilting" text="گل گندم آبی پژمرده{@Plural}گل‌های گندم آبی پژمرده{\@}"/>
+    <string id="AIInfluence_Item_Cornflower_Wilted" text="گل گندم آبی خشک‌شده{@Plural}گل‌های گندم آبی خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_CornflowerBouquet" text="دسته‌گل گل گندم آبی{@Plural}دسته‌گل‌های گل گندم آبی{\@}"/>
+    <string id="AIInfluence_Item_CornflowerBouquet_Wilting" text="دسته‌گل گل گندم آبی پژمرده{@Plural}دسته‌گل‌های گل گندم آبی پژمرده{\@}"/>
+    <string id="AIInfluence_Item_CornflowerBouquet_Wilted" text="دسته‌گل گل گندم آبی خشک‌شده{@Plural}دسته‌گل‌های گل گندم آبی خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_Poppy" text="شقایق وحشی{@Plural}شقایق‌های وحشی{\@}"/>
+    <string id="AIInfluence_Item_Poppy_Wilting" text="شقایق وحشی پژمرده{@Plural}شقایق‌های وحشی پژمرده{\@}"/>
+    <string id="AIInfluence_Item_Poppy_Wilted" text="شقایق وحشی خشک‌شده{@Plural}شقایق‌های وحشی خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_PoppyBouquet" text="دسته‌گل شقایق{@Plural}دسته‌گل‌های شقایق{\@}"/>
+    <string id="AIInfluence_Item_PoppyBouquet_Wilting" text="دسته‌گل شقایق پژمرده{@Plural}دسته‌گل‌های شقایق پژمرده{\@}"/>
+    <string id="AIInfluence_Item_PoppyBouquet_Wilted" text="دسته‌گل شقایق خشک‌شده{@Plural}دسته‌گل‌های شقایق خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_Heather" text="شاخهٔ خلنگ{@Plural}شاخه‌های خلنگ{\@}"/>
+    <string id="AIInfluence_Item_Heather_Wilting" text="شاخهٔ خلنگ پژمرده{@Plural}شاخه‌های خلنگ پژمرده{\@}"/>
+    <string id="AIInfluence_Item_Heather_Wilted" text="شاخهٔ خلنگ خشک‌شده{@Plural}شاخه‌های خلنگ خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_HeatherBouquet" text="دستهٔ خلنگ{@Plural}دسته‌های خلنگ{\@}"/>
+    <string id="AIInfluence_Item_HeatherBouquet_Wilting" text="دستهٔ خلنگ پژمرده{@Plural}دسته‌های خلنگ پژمرده{\@}"/>
+    <string id="AIInfluence_Item_HeatherBouquet_Wilted" text="دستهٔ خلنگ خشک‌شده{@Plural}دسته‌های خلنگ خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_SteppeTulip" text="لالهٔ دشتی{@Plural}لاله‌های دشتی{\@}"/>
+    <string id="AIInfluence_Item_SteppeTulip_Wilting" text="لالهٔ دشتی پژمرده{@Plural}لاله‌های دشتی پژمرده{\@}"/>
+    <string id="AIInfluence_Item_SteppeTulip_Wilted" text="لالهٔ دشتی خشک‌شده{@Plural}لاله‌های دشتی خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_SteppeTulipBouquet" text="دسته‌گل لالهٔ دشتی{@Plural}دسته‌گل‌های لالهٔ دشتی{\@}"/>
+    <string id="AIInfluence_Item_SteppeTulipBouquet_Wilting" text="دسته‌گل لالهٔ دشتی پژمرده{@Plural}دسته‌گل‌های لالهٔ دشتی پژمرده{\@}"/>
+    <string id="AIInfluence_Item_SteppeTulipBouquet_Wilted" text="دسته‌گل لالهٔ دشتی خشک‌شده{@Plural}دسته‌گل‌های لالهٔ دشتی خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_BlueIris" text="زنبق آبی{@Plural}زنبق‌های آبی{\@}"/>
+    <string id="AIInfluence_Item_BlueIris_Wilting" text="زنبق آبی پژمرده{@Plural}زنبق‌های آبی پژمرده{\@}"/>
+    <string id="AIInfluence_Item_BlueIris_Wilted" text="زنبق آبی خشک‌شده{@Plural}زنبق‌های آبی خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_BlueIrisBouquet" text="دسته‌گل زنبق آبی{@Plural}دسته‌گل‌های زنبق آبی{\@}"/>
+    <string id="AIInfluence_Item_BlueIrisBouquet_Wilting" text="دسته‌گل زنبق آبی پژمرده{@Plural}دسته‌گل‌های زنبق آبی پژمرده{\@}"/>
+    <string id="AIInfluence_Item_BlueIrisBouquet_Wilted" text="دسته‌گل زنبق آبی خشک‌شده{@Plural}دسته‌گل‌های زنبق آبی خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_WhiteLily" text="سوسن سفید{@Plural}سوسن‌های سفید{\@}"/>
+    <string id="AIInfluence_Item_WhiteLily_Wilting" text="سوسن سفید پژمرده{@Plural}سوسن‌های سفید پژمرده{\@}"/>
   </strings>
 </base>
