@@ -28,6 +28,12 @@
       </IncludedGameTypes>
     </XmlNode>
     <XmlNode>
+      <XmlName id="Heroes" path="be_generated/heroes"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/><GameType value="CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
       <XmlName id="GameText" path="be_generated/game_text"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/><GameType value="CampaignStoryMode"/><GameType value="CustomGame"/>
