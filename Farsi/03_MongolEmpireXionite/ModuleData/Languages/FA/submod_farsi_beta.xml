@@ -4,17 +4,17 @@
     <tag language="Farsi"/>
   </tags>
   <strings>
-    <string id="AfricanHeroHeritageBoth" text="فرزند {FATHER} و {MOTHER} از خاندانی در میان مردم {CULTURE} است. او با خدمت به خاندان و سرزمینش برای خود نامی به دست آورد."/>
-    <string id="AfricanHeroHeritageFather" text="فرزند {FATHER} و از همان خاندان در میان مردم {CULTURE} است. او با خدمت به خاندان و سرزمینش برای خود نامی به دست آورد."/>
-    <string id="AfricanHeroHeritageMother" text="فرزند {MOTHER} و از همان خاندان در میان مردم {CULTURE} است. او با خدمت به خاندان و سرزمینش برای خود نامی به دست آورد."/>
-    <string id="AfricanHeroHeritageNone" text="در میان مردم {CULTURE} بزرگ شد و با خدمت به خاندان و سرزمینش برای خود نامی به دست آورد."/>
+    <string id="AfricanHeroHeritageBoth" text="فرزند {FATHER} و {MOTHER} از یک خاندان در میان مردم {CULTURE} است؛ او با خدمت به خاندان و سرزمینش نامی برای خودش دست‌وپا کرد. {?GENDER}او{?}او{\?}"/>
+    <string id="AfricanHeroHeritageFather" text="فرزند {FATHER} از همان خاندان در میان مردم {CULTURE} است؛ او با خدمت به خاندان و سرزمینش نامی برای خودش دست‌وپا کرد. {?GENDER}او{?}او{\?}"/>
+    <string id="AfricanHeroHeritageMother" text="فرزند {MOTHER} از همان خاندان در میان مردم {CULTURE} است؛ او با خدمت به خاندان و سرزمینش نامی برای خودش دست‌وپا کرد. {?GENDER}او{?}او{\?}"/>
+    <string id="AfricanHeroHeritageNone" text="در میان مردم {CULTURE} بزرگ شد و با خدمت به خاندان و سرزمینش نامی برای خودش دست‌وپا کرد. {?GENDER}او{?}او{\?}"/>
     <string id="MongolClanStandingMinor" text="خاندانی که تازه به قدرت رسیده"/>
     <string id="MongolClanStandingNoble" text="خاندانی از اشراف قدیمی"/>
     <string id="MongolClanStandingNomad" text="خاندانی از کوچ‌نشینان استپ"/>
     <string id="MongolCultureTermFallback" text="مغول"/>
-    <string id="MongolHeritageBoth" text="فرزند {FATHER} و {MOTHER} از یک خاندان است؛ کمانداری سواره و شیوهٔ نگهداری از گله را در اردوگاه آموخت."/>
-    <string id="MongolHeritageFather" text="فرزند {FATHER} از همان خاندان است؛ کمانداری سواره و شیوهٔ نگهداری از گله را در اردوگاه آموخت."/>
-    <string id="MongolHeritageMother" text="فرزند {MOTHER} از همان خاندان است؛ کمانداری سواره و شیوهٔ نگهداری از گله را در اردوگاه آموخت."/>
+    <string id="MongolHeritageBoth" text="فرزند {FATHER} و {MOTHER} از یک خاندان است؛ کمانداری سواره و نگهداری از گله را کنار آتش اردوگاه یاد گرفت. {?GENDER}او{?}او{\?}"/>
+    <string id="MongolHeritageFather" text="فرزند {FATHER} از همان خاندان است؛ کمانداری سواره و نگهداری از گله را کنار آتش اردوگاه یاد گرفت. {?GENDER}او{?}او{\?}"/>
+    <string id="MongolHeritageMother" text="فرزند {MOTHER} از همان خاندان است؛ کمانداری سواره و نگهداری از گله را کنار آتش اردوگاه یاد گرفت. {?GENDER}او{?}او{\?}"/>
     <string id="MongolHeritageNone" text="تیراندازی از روی زین و نگهداری از گله را کنار آتش اردوگاه یاد گرفت."/>
     <string id="MongolHeroIntroJoin" text="{INTRO}{HERITAGE}"/>
     <string id="MongolHeroIntroLeader" text="{NAME} سرپرست خاندان {CLAN_NAME} است؛ {CLAN_STANDING} از {FACTION_NAME}. "/>
