@@ -1,0 +1,658 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Heroes>
+  <Hero id="alanian_lady_1_1" spouse="Hero.alanian_lord_1_1" faction="Faction.clan_alanian_1" text="{=be_hero_title_Mada}"/>
+  <Hero id="alanian_lady_1_2" father="Hero.alanian_lord_1_1" mother="Hero.alanian_lady_1_1" faction="Faction.clan_alanian_1" text="{=be_hero_title_Storane}"/>
+  <Hero id="alanian_lady_2_1" spouse="Hero.alanian_lord_2_2" faction="Faction.clan_alanian_1" text="{=be_hero_title_Saruke}"/>
+  <Hero id="alanian_lady_2_2" faction="Faction.clan_alanian_2" text="{=be_hero_title_Tamura}"/>
+  <Hero id="alanian_lady_2_3" mother="Hero.alanian_lady_2_2" faction="Faction.clan_alanian_2" text="{=be_hero_title_Amage}"/>
+  <Hero id="alanian_lady_2_4" mother="Hero.alanian_lady_2_2" faction="Faction.clan_alanian_2" text="{=be_hero_title_Opis}"/>
+  <Hero id="alanian_lord_1_1" faction="Faction.clan_alanian_1" text="{=be_hero_title_Beler}King of the Alans"/>
+  <Hero id="alanian_lord_2_1" faction="Faction.clan_alanian_2" text="{=be_hero_title_Boz-Uruz}"/>
+  <Hero id="alanian_lord_2_2" father="Hero.alanian_lord_2_1" faction="Faction.clan_alanian_2" text="{=be_hero_title_Saros}"/>
+  <Hero id="alanian_lord_3_1" faction="Faction.clan_alanian_3" text="{=be_hero_title_Goar}"/>
+  <Hero id="alanian_lord_4_1" father="Hero.alanian_lord_1_1" mother="Hero.alanian_lady_1_1" faction="Faction.clan_alanian_4" text="{=be_hero_title_Respendial}"/>
+  <Hero id="alanian_lord_4_2" father="Hero.alanian_lord_1_1" mother="Hero.alanian_lady_1_1" faction="Faction.clan_alanian_4" text="{=be_hero_title_Attaces}"/>
+  <Hero id="alemannic_lady_1_1" spouse="Hero.lord_2_1" faction="Faction.clan_alemannic_1" text="{=be_hero_title_Erminhilt}"/>
+  <Hero id="alemannic_lady_1_2" spouse="Hero.alemannic_lord_1_2" faction="Faction.clan_alemannic_1" text="{=be_hero_title_Oda}"/>
+  <Hero id="alemannic_lady_1_3" father="Hero.alemannic_lord_1_2" mother="Hero.alemannic_lady_1_2" faction="Faction.clan_alemannic_1" text="{=be_hero_title_Auda}"/>
+  <Hero id="alemannic_lady_1_4" spouse="Hero.alemannic_lord_1_3" faction="Faction.clan_alemannic_1" text="{=be_hero_title_Herleva}"/>
+  <Hero id="alemannic_lady_1_5" father="Hero.alemannic_lord_1_3" mother="Hero.alemannic_lady_1_4" faction="Faction.clan_alemannic_1" text="{=be_hero_title_Odila}"/>
+  <Hero id="alemannic_lady_2_1" spouse="Hero.alemannic_lord_2_1" faction="Faction.clan_alemannic_2" text="{=be_hero_title_Walderudis}"/>
+  <Hero id="alemannic_lady_2_2" father="Hero.alemannic_lord_2_1" mother="Hero.alemannic_lady_2_1" faction="Faction.clan_alemannic_2" text="{=be_hero_title_Aveza}"/>
+  <Hero id="alemannic_lady_2_3" spouse="Hero.alemannic_lord_2_2" faction="Faction.clan_alemannic_2" text="{=be_hero_title_Hrodohaidis}"/>
+  <Hero id="alemannic_lady_2_4" father="Hero.alemannic_lord_2_2" mother="Hero.alemannic_lady_2_3" faction="Faction.clan_alemannic_2" text="{=be_hero_title_Irma}"/>
+  <Hero id="alemannic_lord_1_2" faction="Faction.clan_alemannic_1" text="{=be_hero_title_Hariobaud}"/>
+  <Hero id="alemannic_lord_1_3" faction="Faction.clan_alemannic_1" text="{=be_hero_title_Vestralp}"/>
+  <Hero id="alemannic_lord_1_4" father="Hero.alemannic_lord_1_3" mother="Hero.alemannic_lady_1_4" faction="Faction.clan_alemannic_1" text="{=be_hero_title_Bitherid}"/>
+  <Hero id="alemannic_lord_2_1" faction="Faction.clan_alemannic_2" text="{=be_hero_title_Urius}"/>
+  <Hero id="alemannic_lord_2_2" faction="Faction.clan_alemannic_2" text="{=be_hero_title_Ursicin}"/>
+  <Hero id="alemannic_lord_3_1" faction="Faction.clan_alemannic_3" text="{=be_hero_title_Rando}"/>
+  <Hero id="alemannic_lord_4_1" faction="Faction.clan_alemannic_4" text="{=Piarius}"/>
+  <Hero id="alemannic_lord_4_2" father="Hero.alemannic_lord_4_1" faction="Faction.clan_alemannic_4" text="{=be_hero_title_Agenarich}"/>
+  <Hero id="angle_lady_1_1" father="Hero.angle_lord_1_1" faction="Faction.clan_angle_1" text="{=be_hero_title_Eoforhild}"/>
+  <Hero id="angle_lady_1_2" spouse="Hero.angle_lord_1_3" faction="Faction.clan_angle_1" text="{=be_hero_title_Alfgifu}"/>
+  <Hero id="angle_lady_1_3" father="Hero.angle_lord_1_3" mother="Hero.angle_lady_1_2" faction="Faction.clan_angle_1" text="{=be_hero_title_Aelind}"/>
+  <Hero id="angle_lady_2_1" faction="Faction.clan_angle_2" text="{=be_hero_title_Dagrun}"/>
+  <Hero id="angle_lady_2_2" spouse="Hero.angle_lord_2_4" faction="Faction.clan_angle_2" text="{=be_hero_title_Torhild}"/>
+  <Hero id="angle_lady_2_3" father="Hero.angle_lord_2_4" mother="Hero.angle_lady_2_2" faction="Faction.clan_angle_2" text="{=be_hero_title_Valdis}"/>
+  <Hero id="angle_lord_1_1" faction="Faction.clan_angle_1" text="{=be_hero_title_Wihtlaeg}King of the Angles and Jutes"/>
+  <Hero id="angle_lord_1_2" father="Hero.angle_lord_1_1" faction="Faction.clan_angle_1" text="{=be_hero_title_Wermund}"/>
+  <Hero id="angle_lord_1_3" faction="Faction.clan_angle_1" text="{=be_hero_title_Sigegeat}"/>
+  <Hero id="angle_lord_1_4" father="Hero.angle_lord_1_3" mother="Hero.angle_lady_1_2" faction="Faction.clan_angle_1" text="{=be_hero_title_Saebald}"/>
+  <Hero id="angle_lord_1_5" father="Hero.angle_lord_1_2" faction="Faction.clan_angle_1" text="{=be_hero_title_Offa}"/>
+  <Hero id="angle_lord_2_1" faction="Faction.clan_angle_2" text="{=be_hero_title_Thrym}"/>
+  <Hero id="angle_lord_2_2" father="Hero.angle_lord_2_1" mother="Hero.angle_lady_2_1" faction="Faction.clan_angle_2" text="{=be_hero_title_Getwulf}"/>
+  <Hero id="angle_lord_2_3" faction="Faction.clan_angle_2" text="{=be_hero_title_Wehta}"/>
+  <Hero id="angle_lord_2_4" father="Hero.angle_lord_2_3" faction="Faction.clan_angle_2" text="{=be_hero_title_Witta}"/>
+  <Hero id="antean_lady_1_1" father="Hero.antean_lord_1_1" faction="Faction.clan_antean_1" text="{=be_hero_title_Lybid}"/>
+  <Hero id="antean_lady_1_2" faction="Faction.clan_antean_1" text="{=be_hero_title_Radmila}"/>
+  <Hero id="antean_lady_2_1" father="Hero.antean_lord_2_3" faction="Faction.clan_antean_2" text="{=be_hero_title_Mira}"/>
+  <Hero id="antean_lady_2_2" faction="Faction.clan_antean_2" text="{=be_hero_title_Dusa}"/>
+  <Hero id="antean_lord_1_1" faction="Faction.clan_antean_1" text="{=be_hero_title_Bozh}King of the Antes"/>
+  <Hero id="antean_lord_1_2" father="Hero.antean_lord_1_1" faction="Faction.clan_antean_1" text="{=be_hero_title_Kiy}"/>
+  <Hero id="antean_lord_1_3" father="Hero.antean_lord_1_1" faction="Faction.clan_antean_1" text="{=be_hero_title_Shchek}"/>
+  <Hero id="antean_lord_1_4" father="Hero.antean_lord_1_1" faction="Faction.clan_antean_1" text="{=be_hero_title_Khoriv}"/>
+  <Hero id="antean_lord_2_1" faction="Faction.clan_antean_2" text="{=be_hero_title_Ardagast}"/>
+  <Hero id="antean_lord_2_2" faction="Faction.clan_antean_2" text="{=be_hero_title_Pirogast}"/>
+  <Hero id="antean_lord_2_3" faction="Faction.clan_antean_2" text="{=be_hero_title_Mezamir}"/>
+  <Hero id="armenian_lady_1_1" spouse="Hero.armenian_lord_1_1" faction="Faction.clan_armenian_1" text="{=be_hero_title_Manishak}"/>
+  <Hero id="armenian_lady_1_2" spouse="Hero.armenian_lord_dead" faction="Faction.clan_armenian_1" text="{=be_hero_title_Zarmandukht}"/>
+  <Hero id="armenian_lady_1_3" father="Hero.armenian_lord_1_6" faction="Faction.clan_armenian_1" text="{=be_hero_title_Sahakanoysh}"/>
+  <Hero id="armenian_lady_2_1" spouse="Hero.armenian_lord_2_1" faction="Faction.clan_armenian_2" text="{=be_hero_title_Pergrouhi}"/>
+  <Hero id="armenian_lady_2_2" father="Hero.armenian_lord_2_1" mother="Hero.armenian_lady_2_1" faction="Faction.clan_armenian_2" text="{=be_hero_title_Sevan}"/>
+  <Hero id="armenian_lady_2_3" spouse="Hero.armenian_lord_2_2" faction="Faction.clan_armenian_2" text="{=be_hero_title_Vardanoys}"/>
+  <Hero id="armenian_lady_3_1" father="Hero.armenian_lord_3_1" faction="Faction.clan_armenian_3" text="{=be_hero_title_Shushan}"/>
+  <Hero id="armenian_lady_4_1" spouse="Hero.armenian_lord_4_2" faction="Faction.clan_armenian_4" text="{=be_hero_title_Sirvart}"/>
+  <Hero id="armenian_lady_5_1" spouse="Hero.armenian_lord_5_1" faction="Faction.clan_armenian_5" text="{=be_hero_title_Arsanous}"/>
+  <Hero id="armenian_lady_6_1" father="Hero.armenian_lord_2_2" mother="Hero.armenian_lady_2_3" faction="Faction.clan_armenian_6" text="{=be_hero_title_Vardandukht}"/>
+  <Hero id="armenian_lord_1_1" faction="Faction.clan_armenian_1" text="{=be_hero_title_Varazdat}King of Armenia"/>
+  <Hero id="armenian_lord_1_2" father="Hero.armenian_lord_1_1" mother="Hero.armenian_lady_1_1" faction="Faction.clan_armenian_1" text="{=be_hero_title_Khosrov}"/>
+  <Hero id="armenian_lord_1_3" father="Hero.armenian_lord_1_1" mother="Hero.armenian_lady_1_1" faction="Faction.clan_armenian_1" text="{=be_hero_title_Vramshapuh}"/>
+  <Hero id="armenian_lord_1_4" father="Hero.armenian_lord_dead" mother="Hero.armenian_lady_1_2" faction="Faction.clan_armenian_1" text="{=be_hero_title_Arshak}"/>
+  <Hero id="armenian_lord_1_5" father="Hero.armenian_lord_dead" mother="Hero.armenian_lady_1_2" faction="Faction.clan_armenian_1" text="{=be_hero_title_Vagharsh}"/>
+  <Hero id="armenian_lord_1_6" faction="Faction.clan_armenian_1" text="{=be_hero_title_Isaac the Great}"/>
+  <Hero id="armenian_lord_2_1" father="Hero.armenian_lord_dead_2" faction="Faction.clan_armenian_2" text="{=be_hero_title_Mushegh}"/>
+  <Hero id="armenian_lord_2_2" father="Hero.armenian_lord_dead_2" faction="Faction.clan_armenian_2" text="{=be_hero_title_Manuel}"/>
+  <Hero id="armenian_lord_3_1" faction="Faction.clan_armenian_3" text="{=be_hero_title_Sahak}"/>
+  <Hero id="armenian_lord_3_2" father="Hero.armenian_lord_3_1" faction="Faction.clan_armenian_3" text="{=be_hero_title_Smbat}"/>
+  <Hero id="armenian_lord_4_1" faction="Faction.clan_armenian_4" text="{=be_hero_title_Andok}"/>
+  <Hero id="armenian_lord_4_2" father="Hero.armenian_lord_4_1" faction="Faction.clan_armenian_4" text="{=be_hero_title_Babik}"/>
+  <Hero id="armenian_lord_4_3" father="Hero.armenian_lord_4_2" mother="Hero.armenian_lady_4_1" faction="Faction.clan_armenian_4" text="{=be_hero_title_Valinak}"/>
+  <Hero id="armenian_lord_5_1" faction="Faction.clan_armenian_5" text="{=be_hero_title_Spandarat}"/>
+  <Hero id="armenian_lord_5_2" father="Hero.armenian_lord_5_1" mother="Hero.armenian_lady_5_1" faction="Faction.clan_armenian_5" text="{=be_hero_title_Gazavon}"/>
+  <Hero id="armenian_lord_5_3" father="Hero.armenian_lord_5_1" mother="Hero.armenian_lady_5_1" faction="Faction.clan_armenian_5" text="{=be_hero_title_Savars}"/>
+  <Hero id="armenian_lord_6_1" father="Hero.armenian_lord_2_2" mother="Hero.armenian_lady_2_3" faction="Faction.clan_armenian_6" text="{=be_hero_title_Hamazasp}"/>
+  <Hero id="armenian_lord_6_2" father="Hero.armenian_lord_2_2" mother="Hero.armenian_lady_2_3" faction="Faction.clan_armenian_6" text="{=be_hero_title_Hemaiak}"/>
+  <Hero id="armenian_lord_6_3" father="Hero.armenian_lord_2_2" mother="Hero.armenian_lady_2_3" faction="Faction.clan_armenian_6" text="{=be_hero_title_Artashes}"/>
+  <Hero id="armenian_lord_dead" alive="false" faction="Faction.clan_armenian_1"/>
+  <Hero id="armenian_lord_dead_2" alive="false" faction="Faction.clan_armenian_2"/>
+  <Hero id="arran_lady_1_1" spouse="Hero.arran_lord_1_1" faction="Faction.clan_arran_1" text="{=be_hero_title_Gvantsa}"/>
+  <Hero id="arran_lady_1_2" father="Hero.arran_lord_1_1" mother="Hero.arran_lady_1_1" faction="Faction.clan_arran_1" text="{=be_hero_title_Tamta}"/>
+  <Hero id="arran_lady_1_3" spouse="Hero.arran_lord_1_3" faction="Faction.clan_arran_1" text="{=be_hero_title_Ivdit}"/>
+  <Hero id="arran_lady_1_4" father="Hero.arran_lord_1_3" mother="Hero.arran_lady_1_3" faction="Faction.clan_arran_1" text="{=be_hero_title_Iya}"/>
+  <Hero id="arran_lady_1_5" spouse="Hero.arran_lord_dead" father="Hero.sassanid_lord_dead" faction="Faction.clan_arran_1" text="{=be_hero_title_Asay}"/>
+  <Hero id="arran_lady_2_1" spouse="Hero.arran_lord_2_1" faction="Faction.clan_arran_2" text="{=be_hero_title_Anao}"/>
+  <Hero id="arran_lord_1_1" father="Hero.arran_lord_dead" faction="Faction.clan_arran_1" text="{=be_hero_title_Vachagan II}King of Arran"/>
+  <Hero id="arran_lord_1_2" father="Hero.arran_lord_1_1" mother="Hero.arran_lady_1_1" faction="Faction.clan_arran_1" text="{=be_hero_title_Sargavan}"/>
+  <Hero id="arran_lord_1_3" father="Hero.arran_lord_dead" faction="Faction.clan_arran_1" text="{=be_hero_title_Mirhavan}"/>
+  <Hero id="arran_lord_1_4" father="Hero.arran_lord_dead" faction="Faction.clan_arran_1" text="{=be_hero_title_Satoy}"/>
+  <Hero id="arran_lord_1_5" father="Hero.arran_lord_dead" faction="Faction.clan_arran_1" text="{=be_hero_title_Aswagen}"/>
+  <Hero id="arran_lord_2_1" faction="Faction.clan_arran_2" text="{=be_hero_title_Khurs}"/>
+  <Hero id="arran_lord_2_2" father="Hero.arran_lord_2_1" mother="Hero.arran_lady_2_1" faction="Faction.clan_arran_2" text="{=be_hero_title_Barzabod}"/>
+  <Hero id="arran_lord_dead" alive="false" faction="Faction.clan_arran_1"/>
+  <Hero id="bosporan_lady_1_1" spouse="Hero.bosporan_lord_1_1" faction="Faction.clan_bosporan_1" text="{=be_hero_title_Ourania}"/>
+  <Hero id="bosporan_lady_1_2" father="Hero.bosporan_lord_1_1" mother="Hero.bosporan_lady_1_1" faction="Faction.clan_bosporan_1" text="{=be_hero_title_Aella}"/>
+  <Hero id="bosporan_lady_1_3" father="Hero.bosporan_lord_1_1" mother="Hero.bosporan_lady_1_1" faction="Faction.clan_bosporan_1" text="{=be_hero_title_Dynamis}"/>
+  <Hero id="bosporan_lady_1_4" spouse="Hero.bosporan_lord_1_2" faction="Faction.clan_bosporan_1" text="{=be_hero_title_Iola}"/>
+  <Hero id="bosporan_lady_1_5" father="Hero.bosporan_lord_1_2" mother="Hero.bosporan_lady_1_4" faction="Faction.clan_bosporan_1" text="{=be_hero_title_Elpis}"/>
+  <Hero id="bosporan_lord_1_1" faction="Faction.clan_bosporan_1" text="{=Sauromates V}King of the Bosporans"/>
+  <Hero id="bosporan_lord_1_2" faction="Faction.clan_bosporan_1" text="{=be_hero_title_Pharsanzes}"/>
+  <Hero id="bosporan_lord_1_3" faction="Faction.clan_bosporan_1" text="{=be_hero_title_Rhoimetalces}"/>
+  <Hero id="bosporan_lord_1_4" father="Hero.bosporan_lord_1_3" faction="Faction.clan_bosporan_1" text="{=be_hero_title_Chedosbius}"/>
+  <Hero id="burgundian_lady_1_1" spouse="Hero.burgundian_lord_1_1" faction="Faction.clan_burgundian_1" text="{=be_hero_title_Grimhild}"/>
+  <Hero id="burgundian_lady_1_2" father="Hero.burgundian_lord_1_1" mother="Hero.burgundian_lady_1_1" faction="Faction.clan_burgundian_1" text="{=be_hero_title_Brynhild}"/>
+  <Hero id="burgundian_lady_1_3" father="Hero.burgundian_lord_1_1" mother="Hero.burgundian_lady_1_1" faction="Faction.clan_burgundian_1" text="{=be_hero_title_Gudrun}"/>
+  <Hero id="burgundian_lady_2_1" father="Hero.burgundian_lord_2_2" faction="Faction.clan_burgundian_2" text="{=be_hero_title_Alda}"/>
+  <Hero id="burgundian_lord_1_1" faction="Faction.clan_burgundian_1" text="{=be_hero_title_Gebicca}King of the Burgundians"/>
+  <Hero id="burgundian_lord_1_2" father="Hero.burgundian_lord_1_1" mother="Hero.burgundian_lady_1_1" faction="Faction.clan_burgundian_1" text="{=be_hero_title_Gundomar}"/>
+  <Hero id="burgundian_lord_1_3" father="Hero.burgundian_lord_1_1" mother="Hero.burgundian_lady_1_1" faction="Faction.clan_burgundian_1" text="{=be_hero_title_Giselher}"/>
+  <Hero id="burgundian_lord_1_4" father="Hero.burgundian_lord_1_1" mother="Hero.burgundian_lady_1_1" faction="Faction.clan_burgundian_1" text="{=be_hero_title_Gundahar}"/>
+  <Hero id="burgundian_lord_2_1" faction="Faction.clan_burgundian_2" text="{=be_hero_title_Reuglo}"/>
+  <Hero id="burgundian_lord_2_2" faction="Faction.clan_burgundian_2" text="{=be_hero_title_Hanhavald}"/>
+  <Hero id="burgundian_lord_2_3" father="Hero.burgundian_lord_2_2" faction="Faction.clan_burgundian_2" text="{=be_hero_title_Hariulf}"/>
+  <Hero id="burgundian_lord_3_1" faction="Faction.clan_burgundian_3" text="{=be_hero_title_Gotthorm}"/>
+  <Hero id="danish_lady_1_1" father="Hero.danish_lord_1_1" faction="Faction.clan_danish_1" text="{=be_hero_title_Dana}"/>
+  <Hero id="danish_lady_1_2" spouse="Hero.danish_lord_1_4" faction="Faction.clan_danish_1" text="{=be_hero_title_Alfhildr}"/>
+  <Hero id="danish_lady_1_3" father="Hero.danish_lord_1_4" mother="Hero.danish_lady_1_2" faction="Faction.clan_danish_1" text="{=be_hero_title_Gulla}"/>
+  <Hero id="danish_lady_1_4" father="Hero.danish_lord_1_4" mother="Hero.danish_lady_1_2" faction="Faction.clan_danish_1" text="{=be_hero_title_Brynhildr}"/>
+  <Hero id="danish_lady_2_1" father="Hero.danish_lord_2_1" faction="Faction.clan_danish_2" text="{=be_hero_title_Torvi}"/>
+  <Hero id="danish_lady_2_2" spouse="Hero.danish_lord_2_2" faction="Faction.clan_danish_2" text="{=be_hero_title_Aslaug}"/>
+  <Hero id="danish_lord_1_1" faction="Faction.clan_danish_1" text="{=be_hero_title_Dan}King of the Danes"/>
+  <Hero id="danish_lord_1_2" father="Hero.danish_lord_1_1" mother="Hero.danish_lady_1_1" faction="Faction.clan_danish_1" text="{=be_hero_title_Halfdan}"/>
+  <Hero id="danish_lord_1_3" faction="Faction.clan_danish_1" text="{=be_hero_title_Havar}"/>
+  <Hero id="danish_lord_1_4" father="Hero.danish_lord_1_3" faction="Faction.clan_danish_1" text="{=be_hero_title_Skjold}"/>
+  <Hero id="danish_lord_2_1" faction="Faction.clan_danish_2" text="{=be_hero_title_Fridlief}"/>
+  <Hero id="danish_lord_2_2" father="Hero.danish_lord_2_1" faction="Faction.clan_danish_2" text="{=be_hero_title_Frodhi}"/>
+  <Hero id="danish_lord_2_3" faction="Faction.clan_danish_2" text="{=be_hero_title_Scaef}"/>
+  <Hero id="ere_lady_10_1" father="Hero.ere_lord_10_1" faction="Faction.clan_ere_10" text="{=be_hero_title_Ignia}"/>
+  <Hero id="ere_lady_11_1" father="Hero.ere_lord_11_1" faction="Faction.clan_ere_11" text="{=be_hero_title_Caria}"/>
+  <Hero id="ere_lady_12_1" father="Hero.ere_lord_12_1" faction="Faction.clan_ere_12" text="{=be_hero_title_Carvilia}"/>
+  <Hero id="ere_lady_14_1" spouse="Hero.ere_lord_14_1" faction="Faction.clan_ere_14" text="{=be_hero_title_Basianilla}"/>
+  <Hero id="ere_lady_1_1" spouse="Hero.ere_lord_1_2" father="Hero.wre_lord_1_7" faction="Faction.clan_ere_1" text="{=aelia flacilia}"/>
+  <Hero id="ere_lady_1_2" spouse="Hero.ere_lord_1_1" faction="Faction.clan_ere_1" text="{=albia domnica}"/>
+  <Hero id="ere_lady_1_3" father="Hero.ere_lord_1_1" faction="Faction.clan_ere_1" text="{=be_hero_title_Anastasia}"/>
+  <Hero id="ere_lady_1_4" father="Hero.ere_lord_1_1" faction="Faction.clan_ere_1" text="{=be_hero_title_Carosa}"/>
+  <Hero id="ere_lady_1_5" father="Hero.ere_lord_1_3" faction="Faction.clan_ere_1" text="{=be_hero_title_Serena}"/>
+  <Hero id="ere_lady_2_1" father="Hero.ere_lord_2_1" faction="Faction.clan_ere_2" text="{=be_hero_title_Barbara}"/>
+  <Hero id="ere_lady_3_1" father="Hero.ere_lord_3_1" faction="Faction.clan_ere_3" text="{=be_hero_title_Licinia}"/>
+  <Hero id="ere_lady_5_1" father="Hero.ere_lord_5_1" faction="Faction.clan_ere_5" text="{=be_hero_title_Candida}"/>
+  <Hero id="ere_lady_6_1" father="Hero.ere_lord_6_1" faction="Faction.clan_ere_6" text="{=be_hero_title_Septicia}"/>
+  <Hero id="ere_lady_dead" spouse="Hero.ere_lord_dead" alive="false" faction="Faction.clan_ere_15" text="{=be_hero_title_Lucina}Mother of Anthemius"/>
+  <Hero id="ere_lord_10_1" faction="Faction.clan_ere_10" text="{=be_hero_title_Heraclianus}Comes Aegypti"/>
+  <Hero id="ere_lord_11_1" faction="Faction.clan_ere_11" text="{=be_hero_title_Hormisdas}Comes rei Militaris"/>
+  <Hero id="ere_lord_12_1" faction="Faction.clan_ere_12" text="{=be_hero_title_Urbicius}Dux Mesopotamiae"/>
+  <Hero id="ere_lord_13_1" faction="Faction.clan_ere_13" text="{=be_hero_title_Demonicus}Comes"/>
+  <Hero id="ere_lord_14_1" faction="Faction.clan_ere_14" text="{=be_hero_title_Candidianus}Comes"/>
+  <Hero id="ere_lord_15_1" father="Hero.ere_lord_dead" mother="Hero.ere_lady_dead" faction="Faction.clan_ere_15" text="{=be_hero_title_Flavius Anthemius}"/>
+  <Hero id="ere_lord_15_2" father="Hero.ere_lord_dead" mother="Hero.ere_lady_dead" faction="Faction.clan_ere_15" text="{=be_hero_title_Flavius Philippus}Brother of Anthemius"/>
+  <Hero id="ere_lord_1_1" father="Hero.wre_lord_dead" faction="Faction.clan_ere_1" text="{=Valens}Emperor of the Eastern Roman Empire."/>
+  <Hero id="ere_lord_1_2" father="Hero.wre_lord_1_6" faction="Faction.clan_ere_1" text="{=Theodosius}"/>
+  <Hero id="ere_lord_1_3" father="Hero.wre_lord_1_6" faction="Faction.clan_ere_1" text="{=Honorius}"/>
+  <Hero id="ere_lord_2_1" faction="Faction.clan_ere_2" text="{=be_hero_title_Julius}Magister Militum"/>
+  <Hero id="ere_lord_3_1" faction="Faction.clan_ere_3" text="{=be_hero_title_Lupicinus}Comes rei Militaris"/>
+  <Hero id="ere_lord_4_1" faction="Faction.clan_ere_4" text="{=be_hero_title_Victor}Magister Equitum"/>
+  <Hero id="ere_lord_5_1" faction="Faction.clan_ere_5" text="{=be_hero_title_Traianus}Comes rei Militaris"/>
+  <Hero id="ere_lord_6_1" faction="Faction.clan_ere_6" text="{=be_hero_title_Profuturus}Comes rei Militaris"/>
+  <Hero id="ere_lord_7_1" faction="Faction.clan_ere_7" text="{=be_hero_title_Danielus}Comes"/>
+  <Hero id="ere_lord_8_1" faction="Faction.clan_ere_8" text="{=be_hero_title_Maurus}Dux"/>
+  <Hero id="ere_lord_9_1" faction="Faction.clan_ere_9" text="{=be_hero_title_Silvinus}Comes et Dux Phoenices"/>
+  <Hero id="ere_lord_dead" alive="false" faction="Faction.clan_ere_15" text="{=be_hero_title_Simplicius}Father of Anthemius. Exiled in 358 by Paulus ‘Catena’ at Scythopolis for having consulted an oracle on his chances of becoming emperor."/>
+  <Hero id="frankish_lady_1_1" spouse="Hero.frankish_lord_1_1" faction="Faction.clan_frankish_1" text="{=be_hero_title_Luitgard}"/>
+  <Hero id="frankish_lady_1_2" father="Hero.frankish_lord_1_1" mother="Hero.frankish_lady_1_1" faction="Faction.clan_frankish_1" text="{=be_hero_title_Rosilindis}"/>
+  <Hero id="frankish_lady_1_3" spouse="Hero.frankish_lord_1_2" faction="Faction.clan_frankish_1" text="{=be_hero_title_Frida}"/>
+  <Hero id="frankish_lady_1_4" father="Hero.frankish_lord_1_2" mother="Hero.frankish_lady_1_3" faction="Faction.clan_frankish_1" text="{=be_hero_title_Odilia}"/>
+  <Hero id="frankish_lady_1_5" spouse="Hero.frankish_lord_1_3" faction="Faction.clan_frankish_1" text="{=be_hero_title_Adelais}"/>
+  <Hero id="frankish_lady_1_6" father="Hero.frankish_lord_1_3" mother="Hero.frankish_lady_1_5" faction="Faction.clan_frankish_1" text="{=be_hero_title_Mathildis}"/>
+  <Hero id="frankish_lord_1_1" faction="Faction.clan_frankish_1" text="{=be_hero_title_Genobaud}King of the Franks"/>
+  <Hero id="frankish_lord_1_2" faction="Faction.clan_frankish_1" text="{=be_hero_title_Sunno}"/>
+  <Hero id="frankish_lord_1_3" faction="Faction.clan_frankish_1" text="{=marcomer}"/>
+  <Hero id="frankish_lord_1_4" father="Hero.frankish_lord_1_3" mother="Hero.frankish_lady_1_5" faction="Faction.clan_frankish_1" text="{=be_hero_title_Faramund}"/>
+  <Hero id="frankish_lord_2_1" faction="Faction.clan_frankish_2" text="{=be_hero_title_Dagobert}"/>
+  <Hero id="frankish_lord_2_2" father="Hero.frankish_lord_2_1" faction="Faction.clan_frankish_2" text="{=be_hero_title_Chlodio}"/>
+  <Hero id="frankish_lord_3_1" faction="Faction.clan_frankish_3" text="{=be_hero_title_Barther}"/>
+  <Hero id="frankish_lord_3_2" father="Hero.wre_lord_3_3" faction="Faction.clan_frankish_3" text="{=be_hero_title_Theodemer}"/>
+  <Hero id="geatish_lady_1_1" spouse="Hero.geatish_lord_1_1" faction="Faction.clan_geatish_1" text="{=be_hero_title_Unnar}"/>
+  <Hero id="geatish_lady_1_2" father="Hero.geatish_lord_1_1" mother="Hero.geatish_lady_1_1" spouse="Hero.geatish_lord_1_1" faction="Faction.clan_geatish_1" text="{=be_hero_title_Solveig}"/>
+  <Hero id="geatish_lady_1_3" spouse="Hero.geatish_lord_1_3" faction="Faction.clan_geatish_1" text="{=be_hero_title_Hreidunn}"/>
+  <Hero id="geatish_lady_1_4" father="Hero.geatish_lord_1_3" mother="Hero.geatish_lady_1_3" faction="Faction.clan_geatish_1" text="{=be_hero_title_Jorunn}"/>
+  <Hero id="geatish_lady_2_1" spouse="Hero.geatish_lord_2_2" faction="Faction.clan_geatish_2" text="{=be_hero_title_Gunna}"/>
+  <Hero id="geatish_lady_2_2" father="Hero.geatish_lord_2_2" mother="Hero.geatish_lady_2_1" faction="Faction.clan_geatish_2" text="{=be_hero_title_Signy}"/>
+  <Hero id="geatish_lord_1_1" faction="Faction.clan_geatish_1" text="{=be_hero_title_Gissur}King of the Geats"/>
+  <Hero id="geatish_lord_1_2" faction="Faction.clan_geatish_1" text="{=be_hero_title_Swerting}"/>
+  <Hero id="geatish_lord_1_3" father="Hero.geatish_lord_1_2" faction="Faction.clan_geatish_1" text="{=be_hero_title_Hrethel}"/>
+  <Hero id="geatish_lord_2_1" faction="Faction.clan_geatish_2" text="{=be_hero_title_Ungvin}"/>
+  <Hero id="geatish_lord_2_2" spouse="Hero.geatish_lady_2_1" father="Hero.geatish_lord_2_1" faction="Faction.clan_geatish_2" text="{=be_hero_title_Siggeir}"/>
+  <Hero id="geatish_lord_2_3" father="Hero.geatish_lord_2_2" mother="Hero.geatish_lady_2_1" faction="Faction.clan_geatish_2" text="{=be_hero_title_Fitela}"/>
+  <Hero id="gepid_lady_1_1" spouse="Hero.gepid_lord_1_1" faction="Faction.clan_gepid_1" text="{=be_hero_title_Radegond}"/>
+  <Hero id="gepid_lady_1_2" father="Hero.gepid_lord_1_1" mother="Hero.gepid_lady_1_1" faction="Faction.clan_gepid_1" text="{=be_hero_title_Amalina}"/>
+  <Hero id="gepid_lady_1_3" spouse="Hero.gepid_lord_1_3" faction="Faction.clan_gepid_1" text="{=be_hero_title_Gerlind}"/>
+  <Hero id="gepid_lady_1_4" father="Hero.gepid_lord_1_3" mother="Hero.gepid_lady_1_3" faction="Faction.clan_gepid_1" text="{=be_hero_title_Ava}"/>
+  <Hero id="gepid_lady_2_1" faction="Faction.clan_gepid_2" text="{=be_hero_title_Ermingard}"/>
+  <Hero id="gepid_lady_2_2" mother="Hero.gepid_lady_2_1" faction="Faction.clan_gepid_2" text="{=be_hero_title_Saxa}"/>
+  <Hero id="gepid_lady_2_3" father="Hero.gepid_lord_2_3" faction="Faction.clan_gepid_2" text="{=be_hero_title_Adosinda}"/>
+  <Hero id="gepid_lord_1_1" faction="Faction.clan_gepid_1" text="{=be_hero_title_Cibidus}King of the Gepids"/>
+  <Hero id="gepid_lord_1_2" father="Hero.gepid_lord_1_1" mother="Hero.gepid_lady_1_1" faction="Faction.clan_gepid_1" text="{=be_hero_title_Gunderit}"/>
+  <Hero id="gepid_lord_1_3" faction="Faction.clan_gepid_1" text="{=be_hero_title_Gelemund}"/>
+  <Hero id="gepid_lord_2_1" mother="Hero.gepid_lady_2_1" faction="Faction.clan_gepid_2" text="{=be_hero_title_Thrasaric}"/>
+  <Hero id="gepid_lord_2_2" mother="Hero.gepid_lady_2_1" faction="Faction.clan_gepid_2" text="{=be_hero_title_Aoric}"/>
+  <Hero id="gepid_lord_2_3" faction="Faction.clan_gepid_2" text="{=be_hero_title_Wila}"/>
+  <Hero id="greuthungian_lady_1_1" father="Hero.greuthungian_lord_1_2" faction="Faction.clan_greuthungian_1" text="{=be_hero_title_Avina}"/>
+  <Hero id="greuthungian_lady_2_1" spouse="Hero.greuthungian_lord_2_1" faction="Faction.clan_greuthungian_2" text="{=be_hero_title_Chlodoswintha}"/>
+  <Hero id="greuthungian_lady_2_2" spouse="Hero.greuthungian_lord_2_3" faction="Faction.clan_greuthungian_2" text="{=be_hero_title_Hermangild}"/>
+  <Hero id="greuthungian_lady_2_3" father="Hero.greuthungian_lord_2_3" mother="Hero.greuthungian_lady_2_2" faction="Faction.clan_greuthungian_2" text="{=be_hero_title_Vadamerca}"/>
+  <Hero id="greuthungian_lord_1_1" faction="Faction.clan_greuthungian_1" text="{=be_hero_title_Ermanaric}King of the Greuthungians"/>
+  <Hero id="greuthungian_lord_1_2" father="Hero.greuthungian_lord_1_1" faction="Faction.clan_greuthungian_1" text="{=be_hero_title_Hunimund}"/>
+  <Hero id="greuthungian_lord_1_3" father="Hero.greuthungian_lord_1_2" faction="Faction.clan_greuthungian_1" text="{=be_hero_title_Thorismund}"/>
+  <Hero id="greuthungian_lord_1_4" father="Hero.greuthungian_lord_1_2" faction="Faction.clan_greuthungian_1" text="{=be_hero_title_Gesimund}"/>
+  <Hero id="greuthungian_lord_2_1" faction="Faction.clan_greuthungian_2" text="{=be_hero_title_Vithimir}"/>
+  <Hero id="greuthungian_lord_2_2" faction="Faction.clan_greuthungian_2" text="{=be_hero_title_Valaravans}"/>
+  <Hero id="greuthungian_lord_2_3" father="Hero.greuthungian_lord_2_2" faction="Faction.clan_greuthungian_2" text="{=be_hero_title_Vinitharius}"/>
+  <Hero id="greuthungian_lord_3_1" faction="Faction.clan_greuthungian_3" text="{=be_hero_title_Halaricus}"/>
+  <Hero id="greuthungian_lord_3_2" father="Hero.greuthungian_lord_3_1" faction="Faction.clan_greuthungian_3" text="{=be_hero_title_Halaricus}"/>
+  <Hero id="greuthungian_lord_4_1" faction="Faction.clan_greuthungian_4" text="{=be_hero_title_Alatheus}"/>
+  <Hero id="greuthungian_lord_4_2" faction="Faction.clan_greuthungian_4" text="{=be_hero_title_Saphrax}"/>
+  <Hero id="greuthungian_lord_4_3" father="Hero.greuthungian_lord_2_1" faction="Faction.clan_greuthungian_4" text="{=be_hero_title_Vitheric}"/>
+  <Hero id="hunnic_lady_1_1" father="Hero.hunnic_lord_2_1" spouse="Hero.lord_6_1" faction="Faction.clan_hunnic_1" text="{=be_hero_title_Turanbika}"/>
+  <Hero id="hunnic_lady_1_2" spouse="Hero.hunnic_lord_1_2" faction="Faction.clan_hunnic_1" text="{=be_hero_title_Ulaga}"/>
+  <Hero id="hunnic_lady_1_3" father="Hero.hunnic_lord_1_2" mother="Hero.hunnic_lady_1_2" faction="Faction.clan_hunnic_1" text="{=be_hero_title_Ariya}"/>
+  <Hero id="hunnic_lady_1_4" spouse="Hero.hunnic_lord_1_3" faction="Faction.clan_hunnic_1" text="{=be_hero_title_Chakchak}"/>
+  <Hero id="hunnic_lady_2_1" father="Hero.hunnic_lord_2_2" faction="Faction.clan_hunnic_2" text="{=be_hero_title_Zuhra}"/>
+  <Hero id="hunnic_lady_2_2" spouse="Hero.hunnic_lord_2_3" faction="Faction.clan_hunnic_2" text="{=be_hero_title_Uzbika}"/>
+  <Hero id="hunnic_lady_3_1" spouse="Hero.hunnic_lord_3_1" faction="Faction.clan_hunnic_3" text="{=be_hero_title_Tzitzak}"/>
+  <Hero id="hunnic_lady_3_2" father="Hero.hunnic_lord_3_1" mother="Hero.hunnic_lady_3_1" faction="Faction.clan_hunnic_3" text="{=be_hero_title_Erekan}"/>
+  <Hero id="hunnic_lady_3_3" father="Hero.hunnic_lord_3_3" faction="Faction.clan_hunnic_3" text="{=be_hero_title_Sifka}"/>
+  <Hero id="hunnic_lady_4_1" spouse="Hero.hunnic_lord_4_1" faction="Faction.clan_hunnic_4" text="{=be_hero_title_Saklan}"/>
+  <Hero id="hunnic_lady_4_2" father="Hero.hunnic_lord_4_1" mother="Hero.hunnic_lady_4_1" faction="Faction.clan_hunnic_4" text="{=be_hero_title_Akjan}"/>
+  <Hero id="hunnic_lady_5_1" father="Hero.hunnic_lord_5_1" faction="Faction.clan_hunnic_5" text="{=be_hero_title_Boarez}"/>
+  <Hero id="hunnic_lady_dead" alive="false" faction="Faction.clan_hunnic_4"/>
+  <Hero id="hunnic_lord_1_2" spouse="Hero.hunnic_lady_1_2" father="Hero.lord_6_1" mother="Hero.hunnic_lady_1_1" faction="Faction.clan_hunnic_1" text="{=be_hero_title_Basik}"/>
+  <Hero id="hunnic_lord_1_3" father="Hero.lord_6_1" mother="Hero.hunnic_lady_1_1" faction="Faction.clan_hunnic_1" text="{=be_hero_title_Kursik}"/>
+  <Hero id="hunnic_lord_1_4" father="Hero.hunnic_lord_1_3" mother="Hero.hunnic_lady_1_4" faction="Faction.clan_hunnic_1" text="{=be_hero_title_Karaton}"/>
+  <Hero id="hunnic_lord_2_1" father="Hero.hunnic_lord_dead" faction="Faction.clan_hunnic_2" text="{=be_hero_title_Kama}"/>
+  <Hero id="hunnic_lord_2_2" father="Hero.hunnic_lord_dead" faction="Faction.clan_hunnic_2" text="{=be_hero_title_Takanysh}"/>
+  <Hero id="hunnic_lord_2_3" father="Hero.hunnic_lord_2_1" faction="Faction.clan_hunnic_2" text="{=be_hero_title_Karadan}"/>
+  <Hero id="hunnic_lord_3_1" faction="Faction.clan_hunnic_3" text="{=be_hero_title_Kadar}"/>
+  <Hero id="hunnic_lord_3_2" faction="Faction.clan_hunnic_3" text="{=be_hero_title_Taros}"/>
+  <Hero id="hunnic_lord_3_3" faction="Faction.clan_hunnic_3" text="{=Humla}"/>
+  <Hero id="hunnic_lord_4_1" mother="Hero.hunnic_lady_dead" faction="Faction.clan_hunnic_4" text="{=be_hero_title_Uldin}"/>
+  <Hero id="hunnic_lord_4_2" mother="Hero.hunnic_lady_dead" faction="Faction.clan_hunnic_4" text="{=be_hero_title_Galan}"/>
+  <Hero id="hunnic_lord_4_3" faction="Faction.clan_hunnic_4" text="{=be_hero_title_Aksungur}"/>
+  <Hero id="hunnic_lord_5_1" faction="Faction.clan_hunnic_5" text="{=be_hero_title_Kun}"/>
+  <Hero id="hunnic_lord_5_2" father="Hero.hunnic_lord_5_1" faction="Faction.clan_hunnic_5" text="{=be_hero_title_Kuve}"/>
+  <Hero id="hunnic_lord_5_3" faction="Faction.clan_hunnic_5" text="{=be_hero_title_Kadutsa}"/>
+  <Hero id="hunnic_lord_6_1" faction="Faction.clan_hunnic_6" text="{=be_hero_title_Uzor}"/>
+  <Hero id="hunnic_lord_6_2" father="Hero.hunnic_lord_6_1" faction="Faction.clan_hunnic_6" text="{=be_hero_title_Mohar}"/>
+  <Hero id="hunnic_lord_6_3" faction="Faction.clan_hunnic_6" text="{=be_hero_title_Donat}"/>
+  <Hero id="hunnic_lord_7_1" faction="Faction.clan_hunnic_7" text="{=be_hero_title_Ziezi}"/>
+  <Hero id="hunnic_lord_7_2" father="Hero.hunnic_lord_7_1" faction="Faction.clan_hunnic_7" text="{=be_hero_title_Vund}"/>
+  <Hero id="hunnic_lord_7_3" faction="Faction.clan_hunnic_7" text="{=Avitohol}"/>
+  <Hero id="hunnic_lord_8_1" father="Hero.hunnic_lord_4_1" faction="Faction.clan_hunnic_8" text="{=be_hero_title_Mundzuk}"/>
+  <Hero id="hunnic_lord_8_2" father="Hero.hunnic_lord_4_1" faction="Faction.clan_hunnic_8" text="{=be_hero_title_Oktar}Brother of Mundzuk"/>
+  <Hero id="hunnic_lord_8_3" father="Hero.hunnic_lord_4_1" faction="Faction.clan_hunnic_8" text="{=be_hero_title_Ruga}Brother of Mundzuk"/>
+  <Hero id="hunnic_lord_8_4" father="Hero.hunnic_lord_4_1" faction="Faction.clan_hunnic_8" text="{=be_hero_title_Aybars}Brother of Mundzuk"/>
+  <Hero id="hunnic_lord_dead" alive="false" faction="Faction.clan_hunnic_2"/>
+  <Hero id="jazyg_lady_1_1" spouse="Hero.jazyg_lord_1_1" faction="Faction.clan_jazyg_1" text="{=be_hero_title_Marpeisa}"/>
+  <Hero id="jazyg_lady_1_2" father="Hero.jazyg_lord_1_1" mother="Hero.jazyg_lady_1_1" faction="Faction.clan_jazyg_1" text="{=be_hero_title_Eurayle}"/>
+  <Hero id="jazyg_lady_1_3" spouse="Hero.jazyg_lord_1_2" faction="Faction.clan_jazyg_1" text="{=be_hero_title_Leiemie}"/>
+  <Hero id="jazyg_lady_1_4" father="Hero.jazyg_lord_1_2" mother="Hero.jazyg_lady_1_3" faction="Faction.clan_jazyg_1" text="{=be_hero_title_Opoin}"/>
+  <Hero id="jazyg_lady_2_1" spouse="Hero.jazyg_lord_2_1" faction="Faction.clan_jazyg_2" text="{=be_hero_title_Maiosara}"/>
+  <Hero id="jazyg_lady_2_2" father="Hero.jazyg_lord_2_1" mother="Hero.jazyg_lady_2_1" faction="Faction.clan_jazyg_2" text="{=be_hero_title_Aldi}"/>
+  <Hero id="jazyg_lady_3_1" father="Hero.jazyg_lord_3_1" faction="Faction.clan_jazyg_3" text="{=be_hero_title_Arite}"/>
+  <Hero id="jazyg_lord_1_1" faction="Faction.clan_jazyg_1" text="{=be_hero_title_Zizais}King of the Jazyges"/>
+  <Hero id="jazyg_lord_1_2" faction="Faction.clan_jazyg_1" text="{=be_hero_title_Fragiledus}"/>
+  <Hero id="jazyg_lord_2_1" faction="Faction.clan_jazyg_2" text="{=be_hero_title_Usafer}"/>
+  <Hero id="jazyg_lord_2_2" father="Hero.jazyg_lord_2_1" mother="Hero.jazyg_lady_2_1" faction="Faction.clan_jazyg_2" text="{=be_hero_title_Zinafer}"/>
+  <Hero id="jazyg_lord_3_1" faction="Faction.clan_jazyg_3" text="{=be_hero_title_Rumo}"/>
+  <Hero id="kartli_lady_1_1" spouse="Hero.kartli_lord_1_1" faction="Faction.clan_kartli_1" text="{=be_hero_title_Epraksia}"/>
+  <Hero id="kartli_lady_1_2" spouse="Hero.kartli_lord_1_2" father="Hero.kartli_lord_1_6" mother="Hero.kartli_lady_1_4" faction="Faction.clan_kartli_1" text="{=be_hero_title_Baia}"/>
+  <Hero id="kartli_lady_1_3" father="Hero.kartli_lord_1_2" mother="Hero.kartli_lady_1_2" faction="Faction.clan_kartli_1" text="{=be_hero_title_Osdukhtia}"/>
+  <Hero id="kartli_lady_1_4" spouse="Hero.kartli_lord_1_6" faction="Faction.clan_kartli_1" text="{=be_hero_title_Nutsa}"/>
+  <Hero id="kartli_lady_1_5" father="Hero.kartli_lord_1_7" faction="Faction.clan_kartli_1" text="{=be_hero_title_Tsira}"/>
+  <Hero id="kartli_lady_2_1" spouse="Hero.kartli_lord_2_1" faction="Faction.clan_kartli_2" text="{=be_hero_title_Epemia}"/>
+  <Hero id="kartli_lord_1_1" faction="Faction.clan_kartli_1" text="{=be_hero_title_Mihrdat}King of Kartli"/>
+  <Hero id="kartli_lord_1_2" father="Hero.kartli_lord_1_1" mother="Hero.kartli_lady_1_1" faction="Faction.clan_kartli_1" text="{=be_hero_title_Varaz-Bakur}"/>
+  <Hero id="kartli_lord_1_3" father="Hero.kartli_lord_1_1" mother="Hero.kartli_lady_1_1" faction="Faction.clan_kartli_1" text="{=be_hero_title_Vitra}"/>
+  <Hero id="kartli_lord_1_4" father="Hero.kartli_lord_1_2" mother="Hero.kartli_lady_1_2" faction="Faction.clan_kartli_1" text="{=be_hero_title_Parsman}"/>
+  <Hero id="kartli_lord_1_5" father="Hero.kartli_lord_1_2" mother="Hero.kartli_lady_1_2" faction="Faction.clan_kartli_1" text="{=be_hero_title_Mihrdat IV}"/>
+  <Hero id="kartli_lord_1_6" father="Hero.kartli_lord_dead" faction="Faction.clan_kartli_1" text="{=be_hero_title_Trdat}"/>
+  <Hero id="kartli_lord_1_7" father="Hero.kartli_lord_dead" faction="Faction.clan_kartli_1" text="{=be_hero_title_Saurmag II}"/>
+  <Hero id="kartli_lord_2_1" faction="Faction.clan_kartli_2" text="{=be_hero_title_Bakur}"/>
+  <Hero id="kartli_lord_2_2" father="Hero.kartli_lord_2_1" mother="Hero.kartli_lady_2_1" faction="Faction.clan_kartli_2" text="{=be_hero_title_Arsusha}"/>
+  <Hero id="kartli_lord_dead" alive="false" faction="Faction.clan_kartli_1"/>
+  <Hero id="kushan_lady_1_1" spouse="Hero.kushan_lord_1_1" faction="Faction.clan_kushan_1" text="{=be_hero_title_Nana}"/>
+  <Hero id="kushan_lady_1_2" father="Hero.kushan_lord_1_1" mother="Hero.kushan_lady_1_1" faction="Faction.clan_kushan_1" text="{=be_hero_title_Yoba}"/>
+  <Hero id="kushan_lady_1_3" spouse="Hero.kushan_lord_1_3" faction="Faction.clan_kushan_1" text="{=be_hero_title_Dukhtanosh}"/>
+  <Hero id="kushan_lady_1_4" father="Hero.kushan_lord_1_3" mother="Hero.kushan_lady_1_3" faction="Faction.clan_kushan_1" text="{=be_hero_title_Zeran}"/>
+  <Hero id="kushan_lord_1_1" faction="Faction.clan_kushan_1" text="{=be_hero_title_Kipunada}King of the Kushans"/>
+  <Hero id="kushan_lord_1_2" faction="Faction.clan_kushan_1" text="{=be_hero_title_Vasudeva}"/>
+  <Hero id="kushan_lord_1_3" faction="Faction.clan_kushan_1" text="{=be_hero_title_Gadahara}"/>
+  <Hero id="lakhmid_lady_1_1" spouse="Hero.lakhmid_lord_1_1" faction="Faction.clan_lakhmid_1" text="{=be_hero_title_Badra}"/>
+  <Hero id="lakhmid_lady_1_2" spouse="Hero.lakhmid_lord_1_2" faction="Faction.clan_lakhmid_1" text="{=be_hero_title_Hind}"/>
+  <Hero id="lakhmid_lady_1_3" spouse="Hero.lakhmid_lord_1_4" faction="Faction.clan_lakhmid_1" text="{=be_hero_title_Noor}"/>
+  <Hero id="lakhmid_lady_1_4" father="Hero.lakhmid_lord_1_4" mother="Hero.lakhmid_lady_1_3" faction="Faction.clan_lakhmid_1" text="{=be_hero_title_Farah}"/>
+  <Hero id="lakhmid_lady_1_5" faction="Faction.clan_lakhmid_1" text="{=be_hero_title_Ghaliyah}"/>
+  <Hero id="lakhmid_lady_2_1" spouse="Hero.lakhmid_lord_2_1" faction="Faction.clan_lakhmid_2" text="{=be_hero_title_Thara}"/>
+  <Hero id="lakhmid_lady_2_2" father="Hero.lakhmid_lord_2_1" mother="Hero.lakhmid_lady_2_1" faction="Faction.clan_lakhmid_2" text="{=be_hero_title_Ghadah}"/>
+  <Hero id="lakhmid_lady_2_3" father="Hero.lakhmid_lord_2_1" mother="Hero.lakhmid_lady_2_1" faction="Faction.clan_lakhmid_2" text="{=be_hero_title_Faizah}"/>
+  <Hero id="lakhmid_lord_1_1" faction="Faction.clan_lakhmid_1" text="{=be_hero_title_Imru al-Qays II}King of the Lakhmids"/>
+  <Hero id="lakhmid_lord_1_2" father="Hero.lakhmid_lord_1_1" mother="Hero.lakhmid_lady_1_1" faction="Faction.clan_lakhmid_1" text="{=be_hero_title_Al-Nu'man}"/>
+  <Hero id="lakhmid_lord_1_3" faction="Faction.clan_lakhmid_1" text="{=be_hero_title_Juhjuban}"/>
+  <Hero id="lakhmid_lord_1_4" faction="Faction.clan_lakhmid_1" text="{=be_hero_title_Uday}"/>
+  <Hero id="lakhmid_lord_2_1" faction="Faction.clan_lakhmid_2" text="{=be_hero_title_Podosaces}"/>
+  <Hero id="lakhmid_lord_2_2" father="Hero.lakhmid_lord_2_1" mother="Hero.lakhmid_lady_2_1" faction="Faction.clan_lakhmid_2" text="{=be_hero_title_Malechus}"/>
+  <Hero id="langobard_lady_1_1" spouse="Hero.langobard_lord_1_1" faction="Faction.clan_langobard_1" text="{=be_hero_title_Alfhild}"/>
+  <Hero id="langobard_lady_1_2" spouse="Hero.langobard_lord_1_2" faction="Faction.clan_langobard_1" text="{=be_hero_title_Isolda}"/>
+  <Hero id="langobard_lady_1_3" father="Hero.langobard_lord_1_1" mother="Hero.langobard_lady_1_1" faction="Faction.clan_langobard_1" text="{=be_hero_title_Linza}"/>
+  <Hero id="langobard_lady_1_4" father="Hero.langobard_lord_1_2" mother="Hero.langobard_lady_1_2" faction="Faction.clan_langobard_1" text="{=be_hero_title_Ingvild}"/>
+  <Hero id="langobard_lady_2_1" faction="Faction.clan_langobard_2" text="{=be_hero_title_Gambara}"/>
+  <Hero id="langobard_lady_2_2" mother="Hero.langobard_lady_2_1" faction="Faction.clan_langobard_2" text="{=be_hero_title_Allovera}"/>
+  <Hero id="langobard_lord_1_1" faction="Faction.clan_langobard_1" text="{=be_hero_title_Agelmund}King of the Langobards"/>
+  <Hero id="langobard_lord_1_2" father="Hero.langobard_lord_1_1" mother="Hero.langobard_lady_1_1" faction="Faction.clan_langobard_1" text="{=be_hero_title_Lamicho}"/>
+  <Hero id="langobard_lord_1_3" father="Hero.langobard_lord_1_2" mother="Hero.langobard_lady_1_2" faction="Faction.clan_langobard_1" text="{=be_hero_title_Lethuc}"/>
+  <Hero id="langobard_lord_2_1" mother="Hero.langobard_lady_2_1" faction="Faction.clan_langobard_2" text="{=be_hero_title_Ybor}"/>
+  <Hero id="langobard_lord_2_2" mother="Hero.langobard_lady_2_1" faction="Faction.clan_langobard_2" text="{=be_hero_title_Aio}"/>
+  <Hero id="langobard_lord_3_1" faction="Faction.clan_langobard_3" text="{=be_hero_title_Sceafa}"/>
+  <Hero id="lazica_lady_1_1" spouse="Hero.lazica_lord_1_1" faction="Faction.clan_lazica_1" text="{=be_hero_title_Mediko}"/>
+  <Hero id="lazica_lady_1_2" father="Hero.lazica_lord_1_1" mother="Hero.lazica_lady_1_1" faction="Faction.clan_lazica_1" text="{=be_hero_title_Khvaram}"/>
+  <Hero id="lazica_lady_1_3" spouse="Hero.lazica_lord_1_3" faction="Faction.clan_lazica_1" text="{=be_hero_title_Anuki}"/>
+  <Hero id="lazica_lady_1_4" father="Hero.lazica_lord_1_3" mother="Hero.lazica_lady_1_3" faction="Faction.clan_lazica_1" text="{=be_hero_title_Alde}"/>
+  <Hero id="lazica_lady_2_1" spouse="Hero.lazica_lord_2_2" faction="Faction.clan_lazica_2" text="{=be_hero_title_Khatia}"/>
+  <Hero id="lazica_lady_2_2" father="Hero.lazica_lord_2_2" mother="Hero.lazica_lady_2_1" faction="Faction.clan_lazica_2" text="{=be_hero_title_Mtvarisa}"/>
+  <Hero id="lazica_lady_2_3" father="Hero.lazica_lord_2_2" mother="Hero.lazica_lady_2_1" faction="Faction.clan_lazica_2" text="{=be_hero_title_Tamuna}"/>
+  <Hero id="lazica_lord_1_1" faction="Faction.clan_lazica_1" text="{=be_hero_title_Opsites}King of Lazica"/>
+  <Hero id="lazica_lord_1_2" father="Hero.lazica_lord_1_1" mother="Hero.lazica_lady_1_1" faction="Faction.clan_lazica_1" text="{=be_hero_title_Malassas}"/>
+  <Hero id="lazica_lord_1_3" faction="Faction.clan_lazica_1" text="{=be_hero_title_Tzath}"/>
+  <Hero id="lazica_lord_1_4" faction="Faction.clan_lazica_1" text="{=be_hero_title_Gubazes}"/>
+  <Hero id="lazica_lord_2_1" faction="Faction.clan_lazica_2" text="{=be_hero_title_Stratophilus}"/>
+  <Hero id="lazica_lord_2_2" father="Hero.lazica_lord_2_1" faction="Faction.clan_lazica_2" text="{=be_hero_title_Agros}"/>
+  <Hero id="lord_2_1" faction="Faction.clan_alemannic_1" text="{=be_hero_title_Makrian}High King of the Alemannic tribes"/>
+  <Hero id="lord_4_1" mother="Hero.venedian_lady_1_1" faction="Faction.clan_slavic_1" text="{=be_hero_title_Lekh}King of the Venedians."/>
+  <Hero id="lord_5_1" father="Hero.pict_lord_1_2" faction="Faction.clan_caledonian_1" text="{=8SiW73EF}High King of the Picts"/>
+  <Hero id="lord_6_1" faction="Faction.clan_hunnic_1" text="{=be_hero_title_Balamber}King of the Huns."/>
+  <Hero id="marcomannic_lady_1_1" faction="Faction.clan_marcomannic_1" text="{=be_hero_title_Fritigil}Queen of the Marcomans"/>
+  <Hero id="marcomannic_lady_1_2" mother="Hero.marcomannic_lady_1_1" faction="Faction.clan_marcomannic_1" text="{=be_hero_title_Erminlinda}"/>
+  <Hero id="marcomannic_lady_1_3" faction="Faction.clan_marcomannic_1" text="{=be_hero_title_Waldeburg}"/>
+  <Hero id="marcomannic_lady_1_4" mother="Hero.marcomannic_lady_1_3" faction="Faction.clan_marcomannic_1" text="{=be_hero_title_Cunigunda}"/>
+  <Hero id="marcomannic_lady_2_1" father="Hero.marcomannic_lord_2_1" faction="Faction.clan_marcomannic_2" text="{=be_hero_title_Adela}"/>
+  <Hero id="marcomannic_lord_1_1" faction="Faction.clan_marcomannic_1" text="{=be_hero_title_Vannius}"/>
+  <Hero id="marcomannic_lord_2_1" faction="Faction.clan_marcomannic_2" text="{=be_hero_title_Attalus}"/>
+  <Hero id="marcomannic_lord_2_2" father="Hero.marcomannic_lord_2_1" faction="Faction.clan_marcomannic_2" text="{=be_hero_title_Sido}"/>
+  <Hero id="marcomannic_lord_3_1" faction="Faction.clan_marcomannic_3" text="{=be_hero_title_Catualda}"/>
+  <Hero id="marcomannic_lord_dead" alive="false" spouse="Hero.marcomannic_lady_1_1" faction="Faction.clan_marcomannic_1" text="{=be_hero_title_Ranarius}Former King of the Marcomans"/>
+  <Hero id="maskut_lady_1_1" spouse="Hero.maskut_lord_1_1" faction="Faction.clan_maskut_1" text="{=be_hero_title_Boraspis}"/>
+  <Hero id="maskut_lady_1_2" father="Hero.maskut_lord_1_1" faction="Faction.clan_maskut_1" text="{=be_hero_title_Pateis}"/>
+  <Hero id="maskut_lady_1_3" father="Hero.maskut_lord_1_4" faction="Faction.clan_maskut_1" text="{=be_hero_title_Irganis}"/>
+  <Hero id="maskut_lord_1_1" faction="Faction.clan_maskut_1" text="{=be_hero_title_Sanatruk}King of the Maskut"/>
+  <Hero id="maskut_lord_1_2" father="Hero.maskut_lord_1_1" mother="Hero.maskut_lady_1_1" faction="Faction.clan_maskut_1" text="{=be_hero_title_Askadar}"/>
+  <Hero id="maskut_lord_1_3" father="Hero.maskut_lord_1_4" mother="Hero.maskut_lady_1_1" faction="Faction.clan_maskut_1" text="{=be_hero_title_Phodakos}"/>
+  <Hero id="maskut_lord_1_4" father="Hero.maskut_lord_dead" faction="Faction.clan_maskut_1" text="{=be_hero_title_Xobas}"/>
+  <Hero id="maskut_lord_dead" alive="false" faction="Faction.clan_maskut_1" text="{=be_hero_title_Sanesan}Former King of the Maskut"/>
+  <Hero id="pict_lady_1_1" father="Hero.pict_lord_1_3" faction="Faction.clan_caledonian_1" text="{=be_hero_title_Yseult}"/>
+  <Hero id="pict_lady_1_2" father="Hero.pict_lord_1_2" faction="Faction.clan_caledonian_1" text="{=be_hero_title_Maeve}"/>
+  <Hero id="pict_lady_1_3" spouse="Hero.lord_5_1" faction="Faction.clan_caledonian_1" text="{=be_hero_title_Treasa}"/>
+  <Hero id="pict_lady_1_4" father="Hero.lord_5_1" faction="Faction.clan_caledonian_1" text="{=be_hero_title_Rionach}"/>
+  <Hero id="pict_lady_2_1" spouse="Hero.pict_lord_2_2" faction="Faction.clan_caledonian_1" text="{=be_hero_title_Treasa}"/>
+  <Hero id="pict_lady_3_1" faction="Faction.clan_caledonian_3" text="{=be_hero_title_Wony}"/>
+  <Hero id="pict_lady_3_2" mother="Hero.pict_lady_3_1" faction="Faction.clan_caledonian_3" text="{=be_hero_title_Cera}"/>
+  <Hero id="pict_lady_3_3" faction="Faction.clan_caledonian_3" text="{=be_hero_title_Theneva}"/>
+  <Hero id="pict_lord_1_2" faction="Faction.clan_caledonian_1" text="{=Vuradech}"/>
+  <Hero id="pict_lord_1_3" faction="Faction.clan_caledonian_1" text="{=Vipoig}"/>
+  <Hero id="pict_lord_2_1" faction="Faction.clan_caledonian_2" text="{=be_hero_title_keother}"/>
+  <Hero id="pict_lord_2_2" father="Hero.pict_lord_2_1" faction="Faction.clan_caledonian_2" text="{=be_hero_title_talorg}"/>
+  <Hero id="pict_lord_2_3" father="Hero.pict_lord_2_1" faction="Faction.clan_caledonian_2" text="{=Aniel}"/>
+  <Hero id="pict_lord_3_1" faction="Faction.clan_caledonian_3" text="{=canatulachma}"/>
+  <Hero id="pict_lord_3_2" mother="Hero.pict_lady_3_1" faction="Faction.clan_caledonian_3" text="{=be_hero_title_Erp}"/>
+  <Hero id="pict_lord_3_3" mother="Hero.pict_lady_3_3" faction="Faction.clan_caledonian_3" text="{=be_hero_title_Drust}"/>
+  <Hero id="quadian_lady_1_1" spouse="Hero.quadian_lord_1_1" faction="Faction.clan_quadian_1" text="{=be_hero_title_Berhta}"/>
+  <Hero id="quadian_lady_1_2" father="Hero.quadian_lord_1_1" mother="Hero.quadian_lady_1_1" faction="Faction.clan_quadian_1" text="{=be_hero_title_Gisila}"/>
+  <Hero id="quadian_lady_1_3" mother="Hero.quadian_lady_1_2" faction="Faction.clan_quadian_1" text="{=be_hero_title_Brunhilde}"/>
+  <Hero id="quadian_lady_2_1" spouse="Hero.quadian_lord_2_1" faction="Faction.clan_quadian_2" text="{=be_hero_title_Mahthildis}"/>
+  <Hero id="quadian_lady_2_2" father="Hero.quadian_lord_2_1" mother="Hero.quadian_lady_2_1" faction="Faction.clan_quadian_2" text="{=be_hero_title_Sigihild}"/>
+  <Hero id="quadian_lord_1_1" faction="Faction.clan_quadian_1" text="{=be_hero_title_Viduarius}King of the Quadians"/>
+  <Hero id="quadian_lord_1_2" father="Hero.quadian_lord_1_1" mother="Hero.quadian_lady_1_1" faction="Faction.clan_quadian_1" text="{=be_hero_title_Vitrodorus}"/>
+  <Hero id="quadian_lord_1_3" faction="Faction.clan_quadian_1" text="{=be_hero_title_Furtius}"/>
+  <Hero id="quadian_lord_2_1" faction="Faction.clan_quadian_2" text="{=be_hero_title_Agilimundus}"/>
+  <Hero id="quadian_lord_2_2" father="Hero.quadian_lord_2_1" mother="Hero.quadian_lady_2_1" faction="Faction.clan_quadian_2" text="{=be_hero_title_Tudrus}"/>
+  <Hero id="quadian_lord_3_1" faction="Faction.clan_quadian_3" text="{=be_hero_title_Araharius}"/>
+  <Hero id="quadian_lord_4_1" father="Hero.quadian_lord_dead_2" faction="Faction.clan_quadian_4" text="{=be_hero_title_Hermeric}"/>
+  <Hero id="quadian_lord_4_2" father="Hero.quadian_lord_dead_2" faction="Faction.clan_quadian_4" text="{=be_hero_title_Hermigar}"/>
+  <Hero id="quadian_lord_dead" alive="false" faction="Faction.clan_quadian_1" text="{=be_hero_title_Gabinius}Former King of the Quadians"/>
+  <Hero id="quadian_lord_dead_2" alive="false" faction="Faction.clan_quadian_4" text="{=be_hero_title_Sigeric}"/>
+  <Hero id="sabir_lady_1_1" spouse="Hero.sabir_lord_1_1" faction="Faction.clan_sabir_1" text="{=be_hero_title_Muge}"/>
+  <Hero id="sabir_lady_1_2" father="Hero.sabir_lord_1_1" faction="Faction.clan_sabir_1" text="{=be_hero_title_Yonca}"/>
+  <Hero id="sabir_lady_2_1" father="Hero.sabir_lord_2_1" faction="Faction.clan_sabir_2" text="{=be_hero_title_Akkaga}"/>
+  <Hero id="sabir_lord_1_1" faction="Faction.clan_sabir_1" text="{=be_hero_title_Kutilzis}King of the Sabirs"/>
+  <Hero id="sabir_lord_1_2" father="Hero.sabir_lord_1_1" mother="Hero.sabir_lady_1_1" faction="Faction.clan_sabir_1" text="{=be_hero_title_Tyranx}"/>
+  <Hero id="sabir_lord_1_3" father="Hero.sabir_lord_1_1" mother="Hero.sabir_lady_1_1" faction="Faction.clan_sabir_1" text="{=be_hero_title_Glonis}"/>
+  <Hero id="sabir_lord_2_1" faction="Faction.clan_sabir_2" text="{=be_hero_title_Ilitver}"/>
+  <Hero id="sabir_lord_2_2" faction="Faction.clan_sabir_2" text="{=be_hero_title_Khozarig}"/>
+  <Hero id="salihid_lady_1_1" spouse="Hero.salihid_lord_1_2" faction="Faction.clan_salihid_1" text="{=be_hero_title_Ahd}"/>
+  <Hero id="salihid_lady_1_2" spouse="Hero.salihid_lord_1_3" faction="Faction.clan_salihid_1" text="{=be_hero_title_Mufidah}"/>
+  <Hero id="salihid_lady_1_3" father="Hero.salihid_lord_1_2" mother="Hero.salihid_lady_1_1" faction="Faction.clan_salihid_1" text="{=be_hero_title_Samiyah}"/>
+  <Hero id="salihid_lady_2_1" spouse="Hero.salihid_lord_2_2" faction="Faction.clan_salihid_2" text="{=be_hero_title_Khulud}"/>
+  <Hero id="salihid_lady_2_2" father="Hero.salihid_lord_2_2" mother="Hero.salihid_lady_2_1" faction="Faction.clan_salihid_2" text="{=be_hero_title_Hana}"/>
+  <Hero id="salihid_lord_1_1" faction="Faction.clan_salihid_1" text="{=be_hero_title_Zokomos the Mighty}King of the Salihids"/>
+  <Hero id="salihid_lord_1_2" faction="Faction.clan_salihid_1" text="{=be_hero_title_Amr}"/>
+  <Hero id="salihid_lord_1_3" faction="Faction.clan_salihid_1" text="{=be_hero_title_Awf}"/>
+  <Hero id="salihid_lord_1_4" father="Hero.salihid_lord_1_2" mother="Hero.salihid_lady_1_1" faction="Faction.clan_salihid_1" text="{=be_hero_title_Mundir}"/>
+  <Hero id="salihid_lord_1_5" father="Hero.salihid_lord_1_3" mother="Hero.salihid_lady_1_2" faction="Faction.clan_salihid_1" text="{=be_hero_title_Habala}"/>
+  <Hero id="salihid_lord_1_6" father="Hero.salihid_lord_1_3" mother="Hero.salihid_lady_1_2" faction="Faction.clan_salihid_1" text="{=be_hero_title_Hawthara}"/>
+  <Hero id="salihid_lord_1_7" father="Hero.salihid_lord_1_3" mother="Hero.salihid_lady_1_2" faction="Faction.clan_salihid_1" text="{=be_hero_title_Habula}"/>
+  <Hero id="salihid_lord_2_1" faction="Faction.clan_salihid_2" text="{=be_hero_title_Al-Hidrijan}"/>
+  <Hero id="salihid_lord_2_2" father="Hero.salihid_lord_2_1" faction="Faction.clan_salihid_2" text="{=be_hero_title_Labid}"/>
+  <Hero id="sarmatian_lady_1_1" spouse="Hero.sarmatian_lord_1_1" faction="Faction.clan_sarmatian_1" text="{=be_hero_title_Thalestris}Queen of the Sarmatians"/>
+  <Hero id="sarmatian_lady_1_2" father="Hero.sarmatian_lord_1_1" mother="Hero.sarmatian_lady_1_1" faction="Faction.clan_sarmatian_1" text="{=be_hero_title_Orithia}"/>
+  <Hero id="sarmatian_lady_1_3" father="Hero.sarmatian_lord_1_3" faction="Faction.clan_sarmatian_1" text="{=be_hero_title_Badagis}"/>
+  <Hero id="sarmatian_lady_1_4" mother="Hero.sarmatian_lady_1_3" faction="Faction.clan_sarmatian_1" text="{=be_hero_title_Radamasis}"/>
+  <Hero id="sarmatian_lady_2_1" spouse="Hero.sarmatian_lord_2_1" faction="Faction.clan_sarmatian_2" text="{=be_hero_title_Zabagis}"/>
+  <Hero id="sarmatian_lady_2_2" father="Hero.sarmatian_lord_2_1" mother="Hero.sarmatian_lady_2_1" faction="Faction.clan_sarmatian_2" text="{=be_hero_title_Pagis}"/>
+  <Hero id="sarmatian_lady_2_3" father="Hero.sarmatian_lord_2_1" mother="Hero.sarmatian_lady_2_1" faction="Faction.clan_sarmatian_2" text="{=be_hero_title_Sauromatis}"/>
+  <Hero id="sarmatian_lady_3_1" father="Hero.sarmatian_lord_dead" faction="Faction.clan_sarmatian_3" text="{=be_hero_title_Sunilda}"/>
+  <Hero id="sarmatian_lord_1_1" faction="Faction.clan_sarmatian_1" text="{=be_hero_title_Kasagos}"/>
+  <Hero id="sarmatian_lord_1_2" father="Hero.sarmatian_lord_1_1" mother="Hero.sarmatian_lady_1_1" faction="Faction.clan_sarmatian_1" text="{=be_hero_title_Kattas}"/>
+  <Hero id="sarmatian_lord_1_3" faction="Faction.clan_sarmatian_1" text="{=be_hero_title_Pharnox}"/>
+  <Hero id="sarmatian_lord_2_1" faction="Faction.clan_sarmatian_2" text="{=be_hero_title_Siranos}"/>
+  <Hero id="sarmatian_lord_2_2" father="Hero.sarmatian_lord_2_1" mother="Hero.sarmatian_lady_2_1" faction="Faction.clan_sarmatian_2" text="{=be_hero_title_Radamsadios}"/>
+  <Hero id="sarmatian_lord_3_1" father="Hero.sarmatian_lord_dead" faction="Faction.clan_sarmatian_3" text="{=be_hero_title_Ammius}"/>
+  <Hero id="sarmatian_lord_3_2" father="Hero.sarmatian_lord_dead" faction="Faction.clan_sarmatian_3" text="{=be_hero_title_Sarus}"/>
+  <Hero id="sarmatian_lord_dead" alive="false" faction="Faction.clan_sarmatian_3" text="{=be_hero_title_Kuluk}"/>
+  <Hero id="sassanid_lady_1_1" spouse="Hero.sassanid_lord_1_1" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Sithil-Horak}"/>
+  <Hero id="sassanid_lady_1_2" father="Hero.sassanid_lord_1_1" mother="Hero.sassanid_lady_1_1" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Yubeh}"/>
+  <Hero id="sassanid_lady_1_3" father="Hero.sassanid_lord_1_1" mother="Hero.sassanid_lady_1_1" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Zruanduxt}"/>
+  <Hero id="sassanid_lady_1_4" spouse="Hero.sassanid_lord_1_6" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Yazdan-Friy-Shabur}"/>
+  <Hero id="sassanid_lady_1_5" father="Hero.sassanid_lord_1_2" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Aspas}"/>
+  <Hero id="sassanid_lady_1_6" father="Hero.sassanid_lord_1_9" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Shushandukht}"/>
+  <Hero id="sassanid_lady_2_1" spouse="Hero.sassanid_lord_2_2" faction="Faction.clan_sassanid_2" text="{=be_hero_title_Roxshanda}"/>
+  <Hero id="sassanid_lady_3_1" spouse="Hero.sassanid_lord_3_1" faction="Faction.clan_sassanid_3" text="{=be_hero_title_Parvona}"/>
+  <Hero id="sassanid_lady_3_2" spouse="Hero.sassanid_lord_3_2" faction="Faction.clan_sassanid_3" text="{=be_hero_title_Katin}"/>
+  <Hero id="sassanid_lady_3_3" father="Hero.sassanid_lord_3_2" mother="Hero.sassanid_lady_3_2" faction="Faction.clan_sassanid_3" text="{=be_hero_title_Dawla}"/>
+  <Hero id="sassanid_lady_4_1" spouse="Hero.sassanid_lord_4_2" faction="Faction.clan_sassanid_4" text="{=be_hero_title_Irundoxt}"/>
+  <Hero id="sassanid_lady_4_2" father="Hero.sassanid_lord_4_2" mother="Hero.sassanid_lady_4_1" faction="Faction.clan_sassanid_4" text="{=be_hero_title_Perengis}"/>
+  <Hero id="sassanid_lady_5_1" father="Hero.sassanid_lord_5_1" faction="Faction.clan_sassanid_5" text="{=be_hero_title_Rudova}"/>
+  <Hero id="sassanid_lady_6_1" father="Hero.sassanid_lord_6_1" faction="Faction.clan_sassanid_6" text="{=be_hero_title_Boran}"/>
+  <Hero id="sassanid_lady_7_1" father="Hero.sassanid_lord_7_1" faction="Faction.clan_sassanid_7" text="{=be_hero_title_Niwandukht}"/>
+  <Hero id="sassanid_lady_8_1" father="Hero.sassanid_lord_8_1" faction="Faction.clan_sassanid_8" text="{=be_hero_title_Gordiya}"/>
+  <Hero id="sassanid_lord_1_1" father="Hero.sassanid_lord_dead" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Shapur II}Shahanshah of the Sassanid Empire"/>
+  <Hero id="sassanid_lord_1_2" father="Hero.sassanid_lord_dead" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Ardashir}"/>
+  <Hero id="sassanid_lord_1_3" father="Hero.sassanid_lord_dead" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Adurfrazgird}"/>
+  <Hero id="sassanid_lord_1_4" father="Hero.sassanid_lord_dead" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Zamasp}"/>
+  <Hero id="sassanid_lord_1_5" father="Hero.sassanid_lord_dead" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Shapur Sakanshah}"/>
+  <Hero id="sassanid_lord_1_6" father="Hero.sassanid_lord_1_1" mother="Hero.sassanid_lady_1_1" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Shapur III}"/>
+  <Hero id="sassanid_lord_1_8" father="Hero.sassanid_lord_1_4" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Peroz-Gushnasp}"/>
+  <Hero id="sassanid_lord_1_9" faction="Faction.clan_sassanid_1" text="{=be_hero_title_Natan}"/>
+  <Hero id="sassanid_lord_2_1" faction="Faction.clan_sassanid_2" text="{=be_hero_title_Suren}"/>
+  <Hero id="sassanid_lord_2_2" faction="Faction.clan_sassanid_2" text="{=be_hero_title_Boraza}"/>
+  <Hero id="sassanid_lord_2_3" father="Hero.sassanid_lord_2_2" mother="Hero.sassanid_lady_2_1" faction="Faction.clan_sassanid_2" text="{=be_hero_title_Mihr-Narseh}"/>
+  <Hero id="sassanid_lord_3_1" faction="Faction.clan_sassanid_3" text="{=be_hero_title_Mihran}"/>
+  <Hero id="sassanid_lord_3_2" faction="Faction.clan_sassanid_3" text="{=be_hero_title_Ashtat}"/>
+  <Hero id="sassanid_lord_4_1" faction="Faction.clan_sassanid_4" text="{=be_hero_title_Narses}"/>
+  <Hero id="sassanid_lord_4_2" faction="Faction.clan_sassanid_4" text="{=Antonius}"/>
+  <Hero id="sassanid_lord_5_1" faction="Faction.clan_sassanid_5" text="{=be_hero_title_Burzmihr}"/>
+  <Hero id="sassanid_lord_5_2" faction="Faction.clan_sassanid_5" text="{=be_hero_title_Tamsapor}"/>
+  <Hero id="sassanid_lord_6_1" faction="Faction.clan_sassanid_6" text="{=be_hero_title_Pigranes}"/>
+  <Hero id="sassanid_lord_7_1" faction="Faction.clan_sassanid_7" text="{=be_hero_title_Varaz}"/>
+  <Hero id="sassanid_lord_7_2" faction="Faction.clan_sassanid_7" text="{=be_hero_title_Atasxoday}"/>
+  <Hero id="sassanid_lord_8_1" faction="Faction.clan_sassanid_8" text="{=be_hero_title_Zik}"/>
+  <Hero id="sassanid_lord_8_2" faction="Faction.clan_sassanid_8" text="{=be_hero_title_Arraces}"/>
+  <Hero id="sassanid_lord_9_1" father="Hero.sassanid_lord_1_6" mother="Hero.sassanid_lady_1_4" faction="Faction.clan_sassanid_9" text="{=be_hero_title_Yazdegerd}"/>
+  <Hero id="sassanid_lord_9_2" father="Hero.sassanid_lord_1_6" mother="Hero.sassanid_lady_1_4" faction="Faction.clan_sassanid_9" text="{=be_hero_title_Bahram}"/>
+  <Hero id="sassanid_lord_dead" alive="false" faction="Faction.clan_sassanid_1"/>
+  <Hero id="saxon_lady_1_1" spouse="Hero.saxon_lord_1_1" faction="Faction.clan_saxon_1" text="{=be_hero_title_Cyneburga}"/>
+  <Hero id="saxon_lady_1_2" father="Hero.saxon_lord_1_1" mother="Hero.saxon_lady_1_1" faction="Faction.clan_saxon_1" text="{=be_hero_title_Erna}"/>
+  <Hero id="saxon_lady_2_1" spouse="Hero.saxon_lord_2_1" faction="Faction.clan_saxon_1" text="{=be_hero_title_Godgifu}"/>
+  <Hero id="saxon_lady_2_2" father="Hero.saxon_lord_2_1" mother="Hero.saxon_lady_2_1" faction="Faction.clan_saxon_2" text="{=be_hero_title_Wilburh}"/>
+  <Hero id="saxon_lady_2_3" father="Hero.saxon_lord_2_2" faction="Faction.clan_saxon_2" text="{=be_hero_title_Hild}"/>
+  <Hero id="saxon_lord_1_1" father="Hero.saxon_lord_1_2" faction="Faction.clan_saxon_1" text="{=be_hero_title_Freawine}King of the Saxons"/>
+  <Hero id="saxon_lord_1_2" faction="Faction.clan_saxon_1" text="{=be_hero_title_Frithugar}"/>
+  <Hero id="saxon_lord_1_3" father="Hero.saxon_lord_1_1" mother="Hero.saxon_lady_1_1" faction="Faction.clan_saxon_1" text="{=be_hero_title_Ket}"/>
+  <Hero id="saxon_lord_1_4" father="Hero.saxon_lord_1_1" mother="Hero.saxon_lady_1_1" faction="Faction.clan_saxon_1" text="{=be_hero_title_Wig}"/>
+  <Hero id="saxon_lord_2_1" faction="Faction.clan_saxon_2" text="{=be_hero_title_Guicta}"/>
+  <Hero id="saxon_lord_2_2" father="Hero.saxon_lord_2_1" mother="Hero.saxon_lady_2_1" faction="Faction.clan_saxon_2" text="{=be_hero_title_Guictglis}"/>
+  <Hero id="saxon_lord_3_1" faction="Faction.clan_saxon_3" text="{=be_hero_title_Gelder}"/>
+  <Hero id="scirian_lady_1_1" faction="Faction.clan_scirian_1" text="{=be_hero_title_Cenusenda}"/>
+  <Hero id="scirian_lady_1_2" father="Hero.scirian_lord_1_2" mother="Hero.scirian_lady_1_1" faction="Faction.clan_scirian_1" text="{=be_hero_title_Ragesenda}"/>
+  <Hero id="scirian_lady_2_1" spouse="Hero.scirian_lord_2_1" faction="Faction.clan_scirian_2" text="{=be_hero_title_Rescuturme}"/>
+  <Hero id="scirian_lady_2_2" father="Hero.scirian_lord_2_1" mother="Hero.scirian_lady_2_1" faction="Faction.clan_scirian_2" text="{=be_hero_title_Zia}"/>
+  <Hero id="scirian_lord_1_1" faction="Faction.clan_scirian_1" text="{=be_hero_title_Roderic}King of the Scirians"/>
+  <Hero id="scirian_lord_1_2" spouse="Hero.scirian_lady_1_1" faction="Faction.clan_scirian_1" text="{=be_hero_title_Beremud}"/>
+  <Hero id="scirian_lord_1_3" father="Hero.scirian_lord_1_2" mother="Hero.scirian_lady_1_1" faction="Faction.clan_scirian_1" text="{=be_hero_title_Gundemar}"/>
+  <Hero id="scirian_lord_1_4" faction="Faction.clan_scirian_1" text="{=be_hero_title_Eboric}"/>
+  <Hero id="scirian_lord_2_1" faction="Faction.clan_scirian_2" text="{=be_hero_title_Scorilo}"/>
+  <Hero id="scirian_lord_2_2" father="Hero.scirian_lord_2_1" mother="Hero.scirian_lady_2_1" faction="Faction.clan_scirian_2" text="{=be_hero_title_Cotiso}"/>
+  <Hero id="scirian_lord_2_3" faction="Faction.clan_scirian_2" text="{=be_hero_title_Brasus}"/>
+  <Hero id="scirian_lord_2_4" father="Hero.scirian_lord_2_3" faction="Faction.clan_scirian_2" text="{=be_hero_title_Duras}"/>
+  <Hero id="sclavenian_lady_1_1" spouse="Hero.sclavenian_lord_1_1" faction="Faction.clan_sclavenian_1" text="{=be_hero_title_Zoria}"/>
+  <Hero id="sclavenian_lady_1_2" father="Hero.sclavenian_lord_1_1" mother="Hero.sclavenian_lady_1_1" faction="Faction.clan_sclavenian_1" text="{=be_hero_title_Iskra}"/>
+  <Hero id="sclavenian_lady_1_3" father="Hero.sclavenian_lord_1_1" mother="Hero.sclavenian_lady_1_1" faction="Faction.clan_sclavenian_1" text="{=be_hero_title_Bogumila}"/>
+  <Hero id="sclavenian_lady_2_1" father="Hero.sclavenian_lord_2_1" faction="Faction.clan_sclavenian_2" text="{=be_hero_title_Mila}"/>
+  <Hero id="sclavenian_lady_2_2" father="Hero.sclavenian_lord_2_1" faction="Faction.clan_sclavenian_2" text="{=be_hero_title_Morana}"/>
+  <Hero id="sclavenian_lady_2_3" father="Hero.sclavenian_lord_2_3" faction="Faction.clan_sclavenian_2" text="{=be_hero_title_Danica}"/>
+  <Hero id="sclavenian_lord_1_1" faction="Faction.clan_sclavenian_1" text="{=be_hero_title_Perbund}King of the Sclavenians"/>
+  <Hero id="sclavenian_lord_1_2" father="Hero.sclavenian_lord_1_1" mother="Hero.sclavenian_lady_1_1" faction="Faction.clan_sclavenian_1" text="{=be_hero_title_Daurit}"/>
+  <Hero id="sclavenian_lord_1_3" faction="Faction.clan_sclavenian_1" text="{=be_hero_title_Idariz}"/>
+  <Hero id="sclavenian_lord_2_1" faction="Faction.clan_sclavenian_2" text="{=be_hero_title_Nebul}"/>
+  <Hero id="sclavenian_lord_2_2" father="Hero.sclavenian_lord_2_1" faction="Faction.clan_sclavenian_2" text="{=be_hero_title_Kelagast}"/>
+  <Hero id="sclavenian_lord_2_3" faction="Faction.clan_sclavenian_2" text="{=be_hero_title_Lobel}"/>
+  <Hero id="scottish_lady_1_1" father="Hero.scottish_lord_1_3" spouse="Hero.scottish_lord_1_1" faction="Faction.clan_hibernian_1" text="{=be_hero_title_Inne}"/>
+  <Hero id="scottish_lady_1_2" father="Hero.scottish_lord_1_1" faction="Faction.clan_hibernian_1" text="{=be_hero_title_Taillte}"/>
+  <Hero id="scottish_lady_2_1" faction="Faction.clan_hibernian_2" text="{=be_hero_title_Mongfind}"/>
+  <Hero id="scottish_lady_2_2" father="Hero.scottish_lord_2_1" faction="Faction.clan_hibernian_2" text="{=be_hero_title_Dairine}"/>
+  <Hero id="scottish_lady_2_3" father="Hero.scottish_lord_2_2" faction="Faction.clan_hibernian_2" text="{=be_hero_title_Temair}"/>
+  <Hero id="scottish_lord_1_1" faction="Faction.clan_hibernian_1" text="{=be_hero_title_Niall}High king of the Scottish tribes"/>
+  <Hero id="scottish_lord_1_2" father="Hero.scottish_lord_1_1" mother="Hero.scottish_lady_1_1" faction="Faction.clan_hibernian_1" text="{=be_hero_title_Fiachu}"/>
+  <Hero id="scottish_lord_1_3" faction="Faction.clan_hibernian_1" text="{=be_hero_title_Lugaid}"/>
+  <Hero id="scottish_lord_2_1" mother="Hero.scottish_lady_2_1" faction="Faction.clan_hibernian_2" text="{=be_hero_title_Brion}"/>
+  <Hero id="scottish_lord_2_2" mother="Hero.scottish_lady_2_1" faction="Faction.clan_hibernian_2" text="{=be_hero_title_Ailill}"/>
+  <Hero id="scottish_lord_2_3" mother="Hero.scottish_lady_2_1" faction="Faction.clan_hibernian_2" text="{=be_hero_title_Fiachrae}"/>
+  <Hero id="scottish_lord_2_4" mother="Hero.scottish_lady_2_1" faction="Faction.clan_hibernian_2" text="{=be_hero_title_Fergus}"/>
+  <Hero id="scottish_lord_2_5" father="Hero.scottish_lord_2_3" faction="Faction.clan_hibernian_2" text="{=be_hero_title_Nath}"/>
+  <Hero id="scottish_lord_3_1" faction="Faction.clan_hibernian_3" text="{=be_hero_title_Crimthann}"/>
+  <Hero id="scottish_lord_4_1" faction="Faction.clan_hibernian_4" text="{=be_hero_title_Conall}"/>
+  <Hero id="tanukhid_lady_1_1" spouse="Hero.tanukhid_lord_1_1" faction="Faction.clan_tanukhid_1" text="{=be_hero_title_Mavia}Queen of the Tanukhids"/>
+  <Hero id="tanukhid_lady_2_1" father="Hero.tanukhid_lord_2_1" faction="Faction.clan_tanukhid_2" text="{=be_hero_title_Rawiyah}"/>
+  <Hero id="tanukhid_lady_3_1" faction="Faction.clan_tanukhid_3" text="{=be_hero_title_Nuha}"/>
+  <Hero id="tanukhid_lady_4_1" faction="Faction.clan_tanukhid_4" text="{=be_hero_title_Wisal}"/>
+  <Hero id="tanukhid_lady_4_2" mother="Hero.tanukhid_lady_4_1" faction="Faction.clan_tanukhid_4" text="{=be_hero_title_Saidah}"/>
+  <Hero id="tanukhid_lady_5_1" father="Hero.tanukhid_lord_1_1" mother="Hero.tanukhid_lady_1_1" faction="Faction.clan_tanukhid_5" text="{=KHASIDAT}Princess of the Tanukhids"/>
+  <Hero id="tanukhid_lord_1_1" faction="Faction.clan_tanukhid_1" text="{=be_hero_title_Al-Hawari}King of the Tanukhids"/>
+  <Hero id="tanukhid_lord_2_1" faction="Faction.clan_tanukhid_2" text="{=be_hero_title_Amir}"/>
+  <Hero id="tanukhid_lord_2_2" father="Hero.tanukhid_lord_2_1" faction="Faction.clan_tanukhid_2" text="{=be_hero_title_Tha'laba}"/>
+  <Hero id="tanukhid_lord_3_1" faction="Faction.clan_tanukhid_3" text="{=be_hero_title_Hujayr}"/>
+  <Hero id="tanukhid_lord_4_1" mother="Hero.tanukhid_lady_4_1" faction="Faction.clan_tanukhid_4" text="{=be_hero_title_Aspebetos}"/>
+  <Hero id="tanukhid_lord_5_1" faction="Faction.clan_tanukhid_5" text="{=be_hero_title_Moses the Saracen}Pious Monk and trusted advisor of Mavia"/>
+  <Hero id="thervingian_lady_1_1" faction="Faction.clan_thervingian_1" text="{=be_hero_title_Gaatha}"/>
+  <Hero id="thervingian_lady_2_1" father="Hero.thervingian_lord_2_1" faction="Faction.clan_thervingian_2" text="{=be_hero_title_Dulcilla}"/>
+  <Hero id="thervingian_lady_2_2" father="Hero.thervingian_lord_2_4" faction="Faction.clan_thervingian_2" text="{=be_hero_title_Amelina}"/>
+  <Hero id="thervingian_lord_1_1" faction="Faction.clan_thervingian_1" text="{=be_hero_title_Athanaric}King of the Thervingians"/>
+  <Hero id="thervingian_lord_1_2" spouse="Hero.thervingian_lady_1_1" faction="Faction.clan_thervingian_1" text="{=be_hero_title_Rothesteus}"/>
+  <Hero id="thervingian_lord_1_3" father="Hero.thervingian_lord_1_2" mother="Hero.thervingian_lady_1_1" faction="Faction.clan_thervingian_1" text="{=be_hero_title_Atharid}"/>
+  <Hero id="thervingian_lord_2_1" faction="Faction.clan_thervingian_2" text="{=be_hero_title_Wingurich}"/>
+  <Hero id="thervingian_lord_2_2" father="Hero.thervingian_lord_2_1" faction="Faction.clan_thervingian_2" text="{=be_hero_title_Munderich}"/>
+  <Hero id="thervingian_lord_2_3" father="Hero.thervingian_lord_2_1" faction="Faction.clan_thervingian_2" text="{=be_hero_title_Heva}"/>
+  <Hero id="thervingian_lord_2_4" faction="Faction.clan_thervingian_2" text="{=be_hero_title_Lagarimanus}"/>
+  <Hero id="thervingian_lord_3_1" father="Hero.thervingian_lord_1_2" mother="Hero.thervingian_lady_1_1" faction="Faction.clan_thervingian_3" text="{=be_hero_title_Alaric}"/>
+  <Hero id="thervingian_lord_3_2" faction="Faction.clan_thervingian_3" text="{=be_hero_title_Athaulf}Brother-in-law of Alaric"/>
+  <Hero id="thervingian_lord_3_3" faction="Faction.clan_thervingian_3" text="{=be_hero_title_Wallia}Relative of Alaric"/>
+  <Hero id="vandal_lady_1_1" spouse="Hero.vandal_lord_1_1" faction="Faction.clan_vandal_1" text="{=be_hero_title_Leutgard}"/>
+  <Hero id="vandal_lady_1_2" father="Hero.vandal_lord_1_1" mother="Hero.vandal_lady_1_1" faction="Faction.clan_vandal_1" text="{=be_hero_title_Brunihild}"/>
+  <Hero id="vandal_lady_2_1" spouse="Hero.vandal_lord_2_1" faction="Faction.clan_vandal_2" text="{=be_hero_title_Swanahilda}"/>
+  <Hero id="vandal_lady_2_2" father="Hero.vandal_lord_2_1" mother="Hero.vandal_lady_2_1" faction="Faction.clan_vandal_2" text="{=be_hero_title_Avila}"/>
+  <Hero id="vandal_lady_2_3" father="Hero.vandal_lord_2_1" mother="Hero.vandal_lady_2_1" faction="Faction.clan_vandal_2" text="{=be_hero_title_Alia}"/>
+  <Hero id="vandal_lord_1_1" spouse="Hero.vandal_lady_1_1" faction="Faction.clan_vandal_1" text="{=be_hero_title_Godigisel}King of the Vandals"/>
+  <Hero id="vandal_lord_1_2" father="Hero.vandal_lord_1_1" mother="Hero.vandal_lady_1_1" faction="Faction.clan_vandal_1" text="{=be_hero_title_Gunderic}"/>
+  <Hero id="vandal_lord_1_3" faction="Faction.clan_vandal_1" text="{=be_hero_title_Andevotus}"/>
+  <Hero id="vandal_lord_2_1" spouse="Hero.vandal_lady_2_1" faction="Faction.clan_vandal_2" text="{=be_hero_title_Fredbal}"/>
+  <Hero id="vandal_lord_2_2" faction="Faction.clan_vandal_2" text="{=be_hero_title_Ambri}"/>
+  <Hero id="vandal_lord_2_3" faction="Faction.clan_vandal_2" text="{=be_hero_title_Assi}"/>
+  <Hero id="vandal_lord_3_1" faction="Faction.clan_vandal_3" text="{=be_hero_title_Crocus}"/>
+  <Hero id="venedian_lady_1_1" faction="Faction.clan_slavic_1" text="{=be_hero_title_Mokosh}"/>
+  <Hero id="venedian_lady_1_2" mother="Hero.venedian_lady_1_1" faction="Faction.clan_slavic_1" text="{=be_hero_title_Bogna}"/>
+  <Hero id="venedian_lady_1_3" spouse="Hero.lord_4_1" faction="Faction.clan_slavic_1" text="{=be_hero_title_Vesna}"/>
+  <Hero id="venedian_lady_1_4" father="Hero.lord_4_1" mother="Hero.venedian_lady_1_3" faction="Faction.clan_slavic_1" text="{=be_hero_title_Mira}"/>
+  <Hero id="venedian_lady_2_1" father="Hero.venedian_lord_2_1" faction="Faction.clan_slavic_2" text="{=be_hero_title_Draga}"/>
+  <Hero id="venedian_lady_2_2" spouse="Hero.venedian_lord_2_2" faction="Faction.clan_slavic_2" text="{=be_hero_title_Kresimira}"/>
+  <Hero id="venedian_lady_2_3" father="Hero.venedian_lord_2_2" faction="Faction.clan_slavic_2" text="{=be_hero_title_Jasna}"/>
+  <Hero id="venedian_lord_1_2" mother="Hero.venedian_lady_1_1" faction="Faction.clan_slavic_1" text="{=be_hero_title_Rus}"/>
+  <Hero id="venedian_lord_1_3" mother="Hero.venedian_lady_1_1" faction="Faction.clan_slavic_1" text="{=be_hero_title_Chekh}"/>
+  <Hero id="venedian_lord_2_1" faction="Faction.clan_slavic_2" text="{=be_hero_title_Dragovit}"/>
+  <Hero id="venedian_lord_2_2" father="Hero.venedian_lord_2_1" faction="Faction.clan_slavic_2" text="{=be_hero_title_Viscimir}"/>
+  <Hero id="venedian_lord_3_1" faction="Faction.clan_slavic_3" text="{=be_hero_title_Grakch}"/>
+  <Hero id="vesian_lady_1_1" faction="Faction.clan_vesian_1" text="{=be_hero_title_Amalasontha}"/>
+  <Hero id="vesian_lady_1_2" father="Hero.vesian_lord_1_2" mother="Hero.vesian_lady_1_1" faction="Faction.clan_vesian_1" text="{=be_hero_title_Amalwara}"/>
+  <Hero id="vesian_lady_2_1" spouse="Hero.vesian_lord_2_1" faction="Faction.clan_vesian_2" text="{=be_hero_title_Brenhilda}"/>
+  <Hero id="vesian_lady_2_2" father="Hero.vesian_lord_2_1" mother="Hero.vesian_lady_2_1" faction="Faction.clan_vesian_2" text="{=be_hero_title_Hilduara}"/>
+  <Hero id="vesian_lady_2_3" father="Hero.vesian_lord_2_3" faction="Faction.clan_vesian_2" text="{=be_hero_title_Eurica}"/>
+  <Hero id="vesian_lord_1_1" faction="Faction.clan_vesian_1" text="{=be_hero_title_Fritigern}King of the Vesi Goths"/>
+  <Hero id="vesian_lord_1_2" spouse="Hero.vesian_lady_1_1" faction="Faction.clan_vesian_1" text="{=be_hero_title_Alavivus}"/>
+  <Hero id="vesian_lord_1_3" father="Hero.vesian_lord_1_2" mother="Hero.vesian_lady_1_1" faction="Faction.clan_vesian_1" text="{=be_hero_title_Colias}"/>
+  <Hero id="vesian_lord_1_4" faction="Faction.clan_vesian_1" text="{=be_hero_title_Sansalas}"/>
+  <Hero id="vesian_lord_2_1" faction="Faction.clan_vesian_2" text="{=be_hero_title_Sueridas}"/>
+  <Hero id="vesian_lord_2_2" father="Hero.vesian_lord_2_1" mother="Hero.vesian_lady_2_1" faction="Faction.clan_vesian_2" text="{=be_hero_title_Fravitta}"/>
+  <Hero id="vesian_lord_2_3" faction="Faction.clan_vesian_2" text="{=be_hero_title_Eriulf}"/>
+  <Hero id="votadinian_lady_1_1" spouse="Hero.votadinian_lord_1_2" faction="Faction.clan_votadinian_1" text="{=be_hero_title_Sithmaith}"/>
+  <Hero id="votadinian_lady_1_2" father="Hero.votadinian_lord_1_2" mother="Hero.votadinian_lady_1_1" faction="Faction.clan_votadinian_1" text="{=be_hero_title_Cori}"/>
+  <Hero id="votadinian_lady_2_1" spouse="Hero.votadinian_lord_2_1" faction="Faction.clan_votadinian_2" text="{=be_hero_title_Troya}"/>
+  <Hero id="votadinian_lady_2_2" father="Hero.votadinian_lord_2_1" mother="Hero.votadinian_lady_2_1" faction="Faction.clan_votadinian_2" text="{=be_hero_title_Adelaide}"/>
+  <Hero id="votadinian_lady_2_3" father="Hero.votadinian_lord_2_3" faction="Faction.clan_votadinian_2" text="{=be_hero_title_Etain}"/>
+  <Hero id="votadinian_lord_1_1" faction="Faction.clan_votadinian_1" text="{=be_hero_title_Padern}High king of the Votadinian tribes"/>
+  <Hero id="votadinian_lord_1_2" father="Hero.votadinian_lord_1_1" faction="Faction.clan_votadinian_1" text="{=be_hero_title_Edern}"/>
+  <Hero id="votadinian_lord_1_3" father="Hero.votadinian_lord_1_2" mother="Hero.votadinian_lady_1_1" faction="Faction.clan_votadinian_1" text="{=be_hero_title_Cunedda}"/>
+  <Hero id="votadinian_lord_2_1" faction="Faction.clan_votadinian_2" text="{=be_hero_title_Coel}"/>
+  <Hero id="votadinian_lord_2_2" father="Hero.votadinian_lord_2_1" mother="Hero.votadinian_lady_2_1" faction="Faction.clan_votadinian_2" text="{=be_hero_title_Garbanion}"/>
+  <Hero id="votadinian_lord_2_3" faction="Faction.clan_votadinian_2" text="{=be_hero_title_Donarmal}"/>
+  <Hero id="wre_lady_10_1" father="Hero.wre_lord_10_1" faction="Faction.clan_wre_10" text="{=be_hero_title_Lutatia}"/>
+  <Hero id="wre_lady_11_1" father="Hero.wre_lord_11_1" faction="Faction.clan_wre_11" text="{=be_hero_title_Faenia}"/>
+  <Hero id="wre_lady_12_1" faction="Faction.clan_wre_12" text="{=be_hero_title_Ovinia}"/>
+  <Hero id="wre_lady_1_1" spouse="Hero.wre_lord_1_1" faction="Faction.clan_wre_1" text="{=Justina}"/>
+  <Hero id="wre_lady_1_2" father="Hero.wre_lord_1_1" mother="Hero.wre_lady_1_1" faction="Faction.clan_wre_1" text="{=Galla}"/>
+  <Hero id="wre_lady_1_3" father="Hero.wre_lord_1_1" mother="Hero.wre_lady_1_1" faction="Faction.clan_wre_1" text="{=Grata}"/>
+  <Hero id="wre_lady_1_4" father="Hero.wre_lord_1_1" mother="Hero.wre_lady_1_1" faction="Faction.clan_wre_1" text="{=Justa}"/>
+  <Hero id="wre_lady_1_5" spouse="Hero.wre_lord_1_2" faction="Faction.clan_wre_1" text="{=be_hero_title_Constantia}"/>
+  <Hero id="wre_lady_3_1" father="Hero.wre_lord_3_1" faction="Faction.clan_wre_3" text="{=be_hero_title_aelia_eudoxia}"/>
+  <Hero id="wre_lady_3_2" spouse="Hero.wre_lord_3_3" faction="Faction.clan_wre_3" text="{=be_hero_title_ascyla}"/>
+  <Hero id="wre_lady_4_1" father="Hero.wre_lord_4_1" faction="Faction.clan_wre_4" text="{=be_hero_title_Gabinia}"/>
+  <Hero id="wre_lady_5_1" father="Hero.wre_lord_5_1" faction="Faction.clan_wre_5" text="{=be_hero_title_Beata}"/>
+  <Hero id="wre_lady_7_1" father="Hero.wre_lord_7_1" faction="Faction.clan_wre_7" text="{=be_hero_title_Terentia}"/>
+  <Hero id="wre_lady_9_1" faction="Faction.clan_wre_9" text="{=be_hero_title_Vetilia}"/>
+  <Hero id="wre_lord_10_1" faction="Faction.clan_wre_10" text="{= Nannienus}"/>
+  <Hero id="wre_lord_11_1" faction="Faction.clan_wre_11" text="{= Frigeridus}Comes Utriusque "/>
+  <Hero id="wre_lord_12_1" faction="Faction.clan_wre_12" text="{= Ovinius}Dux"/>
+  <Hero id="wre_lord_13_1" faction="Faction.clan_wre_13" text="{= Stilicho}"/>
+  <Hero id="wre_lord_13_2" faction="Faction.clan_wre_13" text="{= Bathanarius}Brother-in-law of Stilicho"/>
+  <Hero id="wre_lord_1_1" father="Hero.wre_lord_dead" faction="Faction.clan_wre_1" text="{=Valentinianus}Emperor of the Western Roman Empire"/>
+  <Hero id="wre_lord_1_2" father="Hero.wre_lord_1_1" faction="Faction.clan_wre_1" text="{=Gratianus}"/>
+  <Hero id="wre_lord_1_3" faction="Faction.clan_wre_1" text="{=Magnus Maximus}Comes Britanniarum"/>
+  <Hero id="wre_lord_1_4" father="Hero.wre_lord_1_3" faction="Faction.clan_wre_1" text="{= flavius_victor}"/>
+  <Hero id="wre_lord_1_5" father="Hero.wre_lord_1_1" mother="Hero.wre_lady_1_1" faction="Faction.clan_wre_1" text="{=Valentinianus II}"/>
+  <Hero id="wre_lord_1_6" faction="Faction.clan_wre_1" text="{= theodosius_the_elder}Magister Militum"/>
+  <Hero id="wre_lord_1_7" faction="Faction.clan_wre_1" text="{= claudius_antonius}Quaestor sacri Palatii"/>
+  <Hero id="wre_lord_2_1" faction="Faction.clan_wre_2" text="{= mallobaudes}Comes Domesticorum"/>
+  <Hero id="wre_lord_2_2" faction="Faction.clan_wre_2" text="{= merobaudes}Magister Peditum"/>
+  <Hero id="wre_lord_3_1" faction="Faction.clan_wre_3" text="{= bauto}"/>
+  <Hero id="wre_lord_3_2" father="Hero.wre_lord_3_1" faction="Faction.clan_wre_3" text="{= arbogastes}"/>
+  <Hero id="wre_lord_3_3" faction="Faction.clan_wre_3" text="{= richomeres}Comes Domesticorum"/>
+  <Hero id="wre_lord_4_1" faction="Faction.clan_wre_4" text="{= promotus}Comes Africae"/>
+  <Hero id="wre_lord_5_1" faction="Faction.clan_wre_5" text="{= victorianus}Primi Ordinis Comes"/>
+  <Hero id="wre_lord_6_1" faction="Faction.clan_wre_6" text="{= vitalinus}Comes rei Militaris"/>
+  <Hero id="wre_lord_7_1" faction="Faction.clan_wre_7" text="{= equitius}Tribunus"/>
+  <Hero id="wre_lord_8_1" faction="Faction.clan_wre_8" text="{= Silvanus}Dux et Corrector Limitis Tripolitaniae"/>
+  <Hero id="wre_lord_9_1" faction="Faction.clan_wre_9" text="{= Macedonius}Comes et dux Tripolitaniae"/>
+  <Hero id="wre_lord_dead" alive="false" faction="Faction.clan_wre_1"/>
+  <Hero id="xionite_lady_1_1" spouse="Hero.xionite_lord_1_1" faction="Faction.clan_xionite_1" text="{=be_hero_title_Gizem}"/>
+  <Hero id="xionite_lady_1_2" father="Hero.xionite_lord_1_1" mother="Hero.xionite_lady_1_1" faction="Faction.clan_xionite_1" text="{=be_hero_title_Xarmen}"/>
+  <Hero id="xionite_lady_1_3" father="Hero.xionite_lord_1_4" faction="Faction.clan_xionite_1" text="{=be_hero_title_Shirin}"/>
+  <Hero id="xionite_lady_2_1" spouse="Hero.xionite_lord_2_2" faction="Faction.clan_xionite_2" text="{=be_hero_title_Ovog}"/>
+  <Hero id="xionite_lady_2_2" father="Hero.xionite_lord_2_2" mother="Hero.xionite_lady_2_1" faction="Faction.clan_xionite_2" text="{=be_hero_title_Emel}"/>
+  <Hero id="xionite_lady_3_1" spouse="Hero.xionite_lord_3_2" faction="Faction.clan_xionite_3" text="{=be_hero_title_Homayun}"/>
+  <Hero id="xionite_lady_3_2" father="Hero.xionite_lord_3_2" mother="Hero.xionite_lady_3_1" faction="Faction.clan_xionite_3" text="{=be_hero_title_Manija}"/>
+  <Hero id="xionite_lady_3_3" spouse="Hero.xionite_lord_3_4" faction="Faction.clan_xionite_3" text="{=be_hero_title_Nabot}"/>
+  <Hero id="xionite_lady_3_4" father="Hero.xionite_lord_3_4" mother="Hero.xionite_lady_3_3" faction="Faction.clan_xionite_3" text="{=be_hero_title_Doxmal}"/>
+  <Hero id="xionite_lady_4_1" father="Hero.xionite_lord_4_2" faction="Faction.clan_xionite_4" text="{=be_hero_title_Droxshanda}"/>
+  <Hero id="xionite_lady_5_1" father="Hero.xionite_lord_5_2" faction="Faction.clan_xionite_5" text="{=be_hero_title_Kahin}"/>
+  <Hero id="xionite_lord_1_1" faction="Faction.clan_xionite_1" text="{=be_hero_title_Kidara}King of the Xionites"/>
+  <Hero id="xionite_lord_1_2" father="Hero.xionite_lord_1_1" mother="Hero.xionite_lady_1_1" faction="Faction.clan_xionite_1" text="{=be_hero_title_Brahmi}"/>
+  <Hero id="xionite_lord_1_3" faction="Faction.clan_xionite_1" text="{=be_hero_title_Pira}"/>
+  <Hero id="xionite_lord_1_4" father="Hero.xionite_lord_1_3" faction="Faction.clan_xionite_1" text="{=be_hero_title_Varhran}"/>
+  <Hero id="xionite_lord_2_1" faction="Faction.clan_xionite_2" text="{=be_hero_title_Grumbat}"/>
+  <Hero id="xionite_lord_2_2" faction="Faction.clan_xionite_2" text="{=be_hero_title_Manas}"/>
+  <Hero id="xionite_lord_2_3" father="Hero.xionite_lord_2_2" mother="Hero.xionite_lady_2_1" faction="Faction.clan_xionite_2" text="{=be_hero_title_Akshuwar}"/>
+  <Hero id="xionite_lord_3_1" faction="Faction.clan_xionite_3" text="{=be_hero_title_Biwasar}"/>
+  <Hero id="xionite_lord_3_2" father="Hero.xionite_lord_3_1" faction="Faction.clan_xionite_3" text="{=be_hero_title_Kawi}"/>
+  <Hero id="xionite_lord_3_3" father="Hero.xionite_lord_3_2" mother="Hero.xionite_lady_3_1" faction="Faction.clan_xionite_3" text="{=be_hero_title_Biwasar II}"/>
+  <Hero id="xionite_lord_3_4" faction="Faction.clan_xionite_3" text="{=be_hero_title_Sahassak}"/>
+  <Hero id="xionite_lord_3_5" father="Hero.xionite_lord_3_4" mother="Hero.xionite_lady_3_3" faction="Faction.clan_xionite_3" text="{=be_hero_title_Askajamuk}"/>
+  <Hero id="xionite_lord_4_1" faction="Faction.clan_xionite_4" text="{=be_hero_title_Kungas}"/>
+  <Hero id="xionite_lord_4_2" father="Hero.xionite_lord_4_1" faction="Faction.clan_xionite_4" text="{=be_hero_title_Varo}"/>
+  <Hero id="xionite_lord_5_1" faction="Faction.clan_xionite_5" text="{=be_hero_title_Chanubek}"/>
+  <Hero id="xionite_lord_5_2" faction="Faction.clan_xionite_5" text="{=be_hero_title_Nart}"/>
+</Heroes>
