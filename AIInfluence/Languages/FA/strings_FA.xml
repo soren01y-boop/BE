@@ -560,5 +560,69 @@
     <string id="AIInfluence_AdditionalForcesArrive" text="نیروهای کمکی بیشتری به {settlementName} می‌رسند!"/>
     <string id="AIInfluence_PlayerArmyArrives" text="ارتش شما به {settlementName} می‌رسد!"/>
     <string id="AIInfluence_CompanionsJoinBattle" text="همراهان شما به نبرد می‌پیوندند!"/>
+      <string id="AIInfluence_LocationTavern" text="در میخانه، میان میزهای واژگون و لیوان‌های شکسته"/>
+    <string id="AIInfluence_LocationVillage" text="در میدان روستا، زیر نگاه اهالی وحشت‌زده"/>
+    <string id="AIInfluence_LocationCastle" text="در حیاط قلعه، پای دیوارهای دژ"/>
+    <string id="AIInfluence_LocationTown" text="در خیابان‌های شهر، میان دکان‌های بازار"/>
+    <string id="AIInfluence_LocationArena" text="در میدان مسابقه، پیش چشم جمعیتی که فریاد می‌کشند"/>
+    <string id="AIInfluence_LocationUnknown" text="در مکانی نامعلوم"/>
+    <string id="AIInfluence_Group_Diplomacy" text="دیپلماسی"/>
+    <string id="AIInfluence_EnableDiplomacy" text="فعال‌کردن سیستم دیپلماسی"/>
+    <string id="AIInfluence_EnableDiplomacy_Hint" text="سیستم دیپلماسیِ تحت کنترل هوش مصنوعی را فعال می‌کند. اگر روشن باشد، دیپلماسی پیش‌فرض بازی، از جمله اعلان جنگ و پیمان صلح، غیرفعال می‌شود و موقعیت‌های دیپلماتیک را هوش مصنوعی مدیریت می‌کند. برای استفاده از این قابلیت باید رویدادهای پویا فعال باشند و حالت «فقط گفت‌وگوها» خاموش باشد."/>
+    <string id="AIInfluence_DiplomacyAIBackend" text="موتور هوش مصنوعی دیپلماسی"/>
+    <string id="AIInfluence_DiplomacyAIBackend_Hint" text="موتور هوش مصنوعی مورد استفاده برای ساخت اعلامیه‌های دیپلماتیک را انتخاب کنید. این موتور می‌تواند با هوش مصنوعی گفت‌وگوها متفاوت باشد. در Player2، مدل را از مسیر «اتصال به هوش مصنوعی ← Player2 ← مدل‌ها بر اساس وظیفه» انتخاب کنید."/>
+    <string id="AIInfluence_DiplomacyInternalThoughts" text="فعال‌کردن افکار درونی هوش مصنوعی (آزمایشی)"/>
+    <string id="AIInfluence_DiplomacyInternalThoughts_Hint" text="قابلیتی آزمایشی: اگر فعال باشد، هوش مصنوعی پیش از ساخت اعلامیه‌های دیپلماتیک، روند پنهان فکرکردن خود را تولید می‌کند. این کار نقش‌آفرینی و منطق راهبردی را بهتر می‌کند، اما توکن بیشتری مصرف می‌کند."/>
+    <string id="AIInfluence_StartInPeace" text="شروع کارزار در صلح"/>
+    <string id="AIInfluence_StartInPeace_Hint" text="اگر روشن باشد، همهٔ پادشاهی‌ها کارزار را در صلح با یکدیگر آغاز می‌کنند. جنگ‌ها فقط از طریق سیستم دیپلماسی هوش مصنوعی اعلام خواهند شد."/>
+    <string id="AIInfluence_PeaceEstablished" text="در آغاز این کارزار، میان همهٔ پادشاهی‌ها صلح برقرار شد."/>
+    <string id="AIInfluence_MaxParticipatingKingdoms" text="حداکثر تعداد پادشاهی‌های شرکت‌کننده"/>
+    <string id="AIInfluence_MaxParticipatingKingdoms_Hint" text="بیشترین تعداد پادشاهی‌هایی که می‌توانند در یک رویداد دیپلماتیک شرکت کنند؛ پادشاهی بازیکن در این شمارش حساب نمی‌شود. مقدار پیش‌فرض: ۴."/>
+    <string id="AIInfluence_DiplomacyAiCallSpacingGameHours" text="فاصلهٔ زمانی میان اعلامیه‌های پادشاهی (ساعت بازی)"/>
+    <string id="AIInfluence_DiplomacyAiCallSpacingGameHours_Hint" text="تعداد ساعت‌های داخل بازی که باید میان اعلامیه‌های خودکار فرمانروایان دربارهٔ رویدادهای جهان فاصله باشد؛ یعنی وقتی چند پادشاهی پشت سر هم پاسخ می‌دهند، بین پاسخ هر پادشاهی و بعدی این مدت می‌گذرد. علاوه بر آن، ۱ تا ۱۲ ساعت به‌صورت تصادفی اضافه می‌شود. بازه: ۱۲ تا ۶۴ ساعت. مقدار پیش‌فرض: ۲۴."/>
+    <string id="AIInfluence_DiplomacyMinLength" text="حداقل طول اعلامیه"/>
+    <string id="AIInfluence_DiplomacyMinLength_Hint" text="حداقل تعداد نویسه برای اعلامیه‌های دیپلماتیک. مقدار پیش‌فرض: ۱۰۰."/>
+    <string id="AIInfluence_DiplomacyMaxLength" text="حداکثر طول اعلامیه"/>
+    <string id="AIInfluence_DiplomacyMaxLength_Hint" text="حداکثر تعداد نویسه برای اعلامیه‌های دیپلماتیک. مقدار پیش‌فرض: ۴۰۰."/>
+    <string id="AIInfluence_FatiguePerTroop" text="فرسودگی به‌ازای هر سرباز ازدست‌رفته"/>
+    <string id="AIInfluence_FatiguePerTroop_Hint" text="امتیاز فرسودگی‌ای که به‌ازای کشته‌شدن هر سرباز اضافه می‌شود. برای نمونه، با ۱۰۰۰ کشته و مقدار ۰٫۰۰۵، پنج امتیاز اضافه می‌شود. مقدار پیش‌فرض: ۰٫۰۰۵."/>
+    <string id="AIInfluence_FatiguePerLordKilled" text="فرسودگی به‌ازای کشته‌شدن لرد"/>
+    <string id="AIInfluence_FatiguePerLordKilled_Hint" text="امتیاز فرسودگی‌ای که هنگام کشته‌شدن یک لرد در جنگ اضافه می‌شود. مقدار پیش‌فرض: ۵٫۰."/>
+    <string id="AIInfluence_FatiguePerLordCaptured" text="فرسودگی به‌ازای اسیرشدن لرد"/>
+    <string id="AIInfluence_FatiguePerLordCaptured_Hint" text="امتیاز فرسودگی‌ای که وقتی دشمن یک لرد را اسیر می‌کند اضافه می‌شود. مقدار پیش‌فرض: ۳٫۰."/>
+    <string id="AIInfluence_FatiguePerSettlement" text="فرسودگی به‌ازای ازدست‌دادن سکونتگاه"/>
+    <string id="AIInfluence_FatiguePerSettlement_Hint" text="امتیاز فرسودگی‌ای که وقتی دشمن یک سکونتگاه را تصرف می‌کند اضافه می‌شود. مقدار پیش‌فرض: ۱۰٫۰."/>
+    <string id="AIInfluence_FatiguePerCaravan" text="فرسودگی به‌ازای نابودی کاروان"/>
+    <string id="AIInfluence_FatiguePerCaravan_Hint" text="امتیاز فرسودگی‌ای که وقتی دشمن یک کاروان را نابود می‌کند اضافه می‌شود. مقدار پیش‌فرض: ۲٫۰."/>
+    <string id="AIInfluence_FatigueRecoveryPerDay" text="بازیابی روزانهٔ فرسودگی (در زمان صلح)"/>
+    <string id="AIInfluence_FatigueRecoveryPerDay_Hint" text="امتیاز فرسودگی‌ای که هر روز، وقتی پادشاهی با همهٔ جناح‌ها در صلح است، بازیابی می‌شود. مقدار پیش‌فرض: ۵٫۰."/>
+    <string id="AIInfluence_DiplomacyBlocked" text="دیپلماسی مسدود شده است: {REASON}"/>
+    <string id="AIInfluence_DiplomacyRequiresDynamicEvents" text="برای استفاده از دیپلماسی باید رویدادهای پویا فعال باشند."/>
+    <string id="AIInfluence_DiplomacyNotWorkingDialogueOnly" text="دیپلماسی در حالت «فقط گفت‌وگوها» کار نمی‌کند. این گزینه را از تنظیمات رویدادهای پویا خاموش کنید."/>
+    <string id="AIInfluence_DiplomacyAutoDisabled" text="دیپلماسی به‌طور خودکار غیرفعال شد؛ فعال‌بودن رویدادهای پویا الزامی است."/>
+    <string id="AIInfluence_DiplomacyAutoDisabledDialogue" text="دیپلماسی به‌طور خودکار غیرفعال شد؛ در حالت «فقط گفت‌وگوها» کار نمی‌کند."/>
+    <string id="AIInfluence_MinRelationChange" text="حداقل تغییر رابطه میان پادشاهی‌ها"/>
+    <string id="AIInfluence_MinRelationChange_Hint" text="حداقل میزان تغییر رابطه میان فرمانروایان پادشاهی‌ها در رویدادهای دیپلماتیک. مقدار منفی رابطه را کاهش می‌دهد. مقدار پیش‌فرض: ۱۰-."/>
+    <string id="AIInfluence_MaxRelationChange" text="حداکثر تغییر رابطه میان پادشاهی‌ها"/>
+    <string id="AIInfluence_MaxRelationChange_Hint" text="حداکثر میزان تغییر رابطه میان فرمانروایان پادشاهی‌ها در رویدادهای دیپلماتیک. مقدار مثبت رابطه را افزایش می‌دهد. مقدار پیش‌فرض: ۱۰."/>
+    <string id="AIInfluence_DynamicEventsDialogueOnly" text="فقط تحلیل گفت‌وگوها (بدون رویدادهای جهانی)"/>
+    <string id="AIInfluence_DynamicEventsDialogueOnly_Hint" text="اگر روشن باشد، رویدادهای پویا فقط گفت‌وگوهای بازیکن و شخصیت‌های غیرقابل‌بازی را تحلیل می‌کنند و دانش شخصیت‌ها را به‌روزرسانی می‌کنند. هیچ رویداد جهانی‌ای ساخته نمی‌شود و اعلانی هم روی نقشه نمایش داده نخواهد شد. وقتی فقط تحلیل گفت‌وگوها را می‌خواهید و به سیستم دیپلماسی نیازی ندارید، این گزینه مفید است."/>
+    <string id="AIInfluence_DiplomaticStart" text="صدور اعلامیهٔ دیپلماتیک [AI Influence]"/>
+    <string id="AIInfluence_DiplomaticPrompt" text="می‌خواهید از طرف پادشاهی‌مان چه اعلامیه‌ای صادر کنید؟"/>
+    <string id="AIInfluence_DiplomaticSpeak" text="صحبت‌کردن"/>
+    <string id="AIInfluence_DiplomaticExit" text="بازگشت"/>
+    <string id="AIInfluence_DiplomaticProcessed" text="اعلامیهٔ شما را در اسرع وقت منتشر می‌کنیم."/>
+    <string id="AIInfluence_DiplomaticMustLeadKingdom" text="برای صدور اعلامیهٔ دیپلماتیک باید فرمانروای یک پادشاهی باشید."/>
+    <string id="AIInfluence_DiplomaticCancelled" text="اعلامیهٔ دیپلماتیک لغو شد."/>
+    <string id="AIInfluence_DiplomaticAnalyzing" text="در حال تحلیل اعلامیهٔ دیپلماتیک شما..."/>
+    <string id="AIInfluence_DiplomaticProcessFailed" text="پردازش اعلامیهٔ دیپلماتیک انجام نشد. دوباره تلاش کنید."/>
+    <string id="AIInfluence_DiplomaticAnalyzeFailed" text="تحلیل اعلامیه انجام نشد. دوباره تلاش کنید."/>
+    <string id="AIInfluence_DiplomaticNoValidKingdoms" text="برای این اقدام دیپلماتیک، هیچ پادشاهیِ مناسبی پیدا نشد."/>
+    <string id="AIInfluence_KingdomAction_DeclareWar" text="{KINGDOM} به {PLAYER_KINGDOM} اعلان جنگ کرد! دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_ProposePeace" text="{KINGDOM} پیشنهاد صلح داد! دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_AcceptPeace" text="{KINGDOM} با {PLAYER_KINGDOM} صلح کرد!"/>
+    <string id="AIInfluence_KingdomAction_RejectPeace" text="{KINGDOM} پیشنهاد صلح را رد کرد! دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_ProposeAlliance" text="{KINGDOM} پیشنهاد اتحاد داد! دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_AcceptAlliance" text="{KINGDOM} پیشنهاد اتحاد با {PLAYER_KINGDOM} را پذیرفت!"/>
   </strings>
 </base>
