@@ -947,5 +947,55 @@
     <string id="AIInfluence_KingdomAction_ReceiveFief_FromGrant" text="{RECIPIENT}، {SETTLEMENT} را از {GRANTER} دریافت کرد. {REASON}"/>
     <string id="AIInfluence_ReceiveFief_Failed_GranterNotRuler" text="واگذاری تیول انجام نشد: {GRANTER} فرمانروای پادشاهی یا سرکردهٔ خاندان نیست."/>
     <string id="AIInfluence_ReceiveFief_Failed_NoSettlementId" text="واگذاری تیول انجام نشد: در پاسخ هوش مصنوعی، settlement_id مشخص نشده است."/>
+      <string id="AIInfluence_ReceiveFief_Failed_SettlementNotFound_Generic" text="واگذاری تیول انجام نشد: سکونتگاه پیدا نشد."/>
+    <string id="AIInfluence_ReceiveFief_Failed_RecipientNoClan" text="واگذاری تیول انجام نشد: {NPC_NAME} خاندانی ندارد."/>
+    <string id="AIInfluence_ReceiveFief_GranterOnlyOwnClanFiefs" text="{GRANTER} نمی‌تواند {SETTLEMENT} را واگذار کند: سرکردهٔ خاندان فقط می‌تواند املاک خاندان خودش را واگذار کند."/>
+    <string id="AIInfluence_ReceiveFief_GranterSettlementNotInKingdom" text="{GRANTER} نمی‌تواند {SETTLEMENT} را واگذار کند: این سکونتگاه به پادشاهی او تعلق ندارد."/>
+    <string id="AIInfluence_Recruit_Failed_MissingTargetHeroId" text="استخدام انجام نشد: در پاسخ هوش مصنوعی، kingdom_action_target_hero_id مشخص نشده است."/>
+    <string id="AIInfluence_JoinClan_Failed_MissingDestinationId" text="پیوستن به خاندان انجام نشد: شناسهٔ kingdom_action_destination_clan_id مشخص نشده است."/>
+    <string id="AIInfluence_JoinClan_Failed_DestinationNotFound" text="پیوستن به خاندان انجام نشد: خاندان مقصد پیدا نشد."/>
+    <string id="AIInfluence_Recruit_Failed_OnlyPlayerToPlayerClan" text="استخدام انجام نشد: فقط بازیکن می‌تواند به این روش قهرمانان را به خاندان خودش اضافه کند."/>
+    <string id="AIInfluence_Recruit_Failed_PlayerSpouseBlocked" text="استخدام انجام نشد: همسر بازیکن را نمی‌توان به این روش به خاندان دیگری منتقل کرد."/>
+    <string id="AIInfluence_Recruit_Failed_OnlyPlayerRecruitsPlayerClan" text="استخدام انجام نشد: فقط بازیکن می‌تواند قهرمانان را به خاندان بازیکن اضافه کند."/>
+    <string id="AIInfluence_Recruit_Failed_OnlyClanLeader" text="استخدام انجام نشد: فقط سرکردهٔ خاندان می‌تواند در این خاندان کسی را استخدام کند."/>
+    <string id="AIInfluence_Recruit_Failed_TargetNotEligible" text="{TARGET} نمی‌تواند به این روش به این خاندان بپیوندد (ممکن است مزدور، فرمانروای پادشاهی یا مشمول محدودیت دیگری باشد)."/>
+    <string id="AIInfluence_Recruit_Failed_CannotTargetPlayer" text="یک شخصیت غیرقابل‌بازی نمی‌تواند شما را به این روش به خاندان دیگری ببرد؛ از گزینه‌های استخدام و اقدام‌های پادشاهی که در اختیار خودتان است استفاده کنید."/>
+    <string id="AIInfluence_Recruit_Failed_AlreadyInDestinationClan" text="{TARGET} از قبل عضو این خاندان است."/>
+    <string id="AIInfluence_Recruit_Failed_TargetIsClanLeader" text="{TARGET} نمی‌تواند به این روش به خاندان دیگری برود؛ او سرکردهٔ خاندان خودش است."/>
+    <string id="AIInfluence_Recruit_JoinedSimple" text="{TARGET} به خاندان {CLAN} پیوست!"/>
+    <string id="AIInfluence_Recruit_Failed_Technical" text="استخدام به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_Recruit_JoinedAsCompanion" text="{TARGET} به خاندان {CLAN} پیوست!"/>
+    <string id="AIInfluence_JoinForeignClan_Failed_NotEligible" text="{SPEAKER} نمی‌تواند به این خاندان بپیوندد (از قبل عضو خاندان دیگری است، شرایط جایگاه را ندارد یا با محدودیت دیگری روبه‌روست)."/>
+    <string id="AIInfluence_JoinForeignClan_Failed_SpeakerIsClanLeader" text="{SPEAKER} نمی‌تواند به این روش به خاندان دیگری برود؛ او سرکردهٔ خاندان خودش است."/>
+    <string id="AIInfluence_JoinForeignClan_Failed_Technical" text="پیوستن به خاندان به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_JoinForeignClan_Success" text="{SPEAKER} به خاندان {CLAN} پیوست! دلیل: {REASON}"/>
+    <string id="AIInfluence_JoinForeignClan_DefaultReason" text="با توافق در گفت‌وگو"/>
+    <string id="AIInfluence_VillageLootOnly" text="غارت روستا"/>
+    <string id="AIInfluence_VillageLootOnlyDesc" text="برداشتن آذوقه و اشیای ارزشمند، بدون آتش‌زدن روستا."/>
+    <string id="AIInfluence_VillageBurnOnly" text="آتش‌زدن روستا"/>
+    <string id="AIInfluence_VillageBurnOnlyDesc" text="غارتی برندارید، اما روستا را به‌طور کامل به آتش بکشید."/>
+    <string id="AIInfluence_VillageLootAndBurn" text="غارت و آتش‌زدن روستا"/>
+    <string id="AIInfluence_VillageLootAndBurnDesc" text="ابتدا همهٔ چیزهای ارزشمند را بردارید و سپس روستا را به آتش بکشید."/>
+    <string id="AIInfluence_VillageDoNothing" text="هیچ کاری نکنید"/>
+    <string id="AIInfluence_VillageDoNothingDesc" text="روستا را به حال خودش رها کنید."/>
+    <string id="AIInfluence_VillageAfterCombatTitle" text="پس از نبرد در روستا"/>
+    <string id="AIInfluence_VillageAfterCombatDesc" text="مدافعان روستا را شکست داده‌اید. می‌خواهید چه کار کنید؟"/>
+    <string id="AIInfluence_CannotCaptureSettlementTitle" text="پس از نبرد در سکونتگاه"/>
+    <string id="AIInfluence_CannotCaptureSettlementAfterCombat" text="همهٔ مدافعان این سکونتگاه را کشته‌اید و دیگر کاری در اینجا از دستتان برنمی‌آید. خسارت سنگینی وارد کرده‌اید، اما نمی‌توانید سکونتگاه را تصرف و تحت کنترل خود درآورید."/>
+    <string id="AIInfluence_Welcome_Brand" text="AI Influence"/>
+    <string id="AIInfluence_Welcome_Title" text="به AI Influence خوش آمدید"/>
+    <string id="AIInfluence_Welcome_Description" text="شما کارزار تازه‌ای را با مود AI Influence آغاز می‌کنید؛ مودی که رفتار لردها و جناح‌ها را زنده‌تر و هدفمندتر می‌کند. جهان واکنش فعال‌تری به کارهای شما نشان می‌دهد و کارزار پویاتر و پیش‌بینی‌ناپذیرتر می‌شود.&amp;#xA;&amp;#xA;این مود را یک نفر در وقت آزادش توسعه می‌دهد؛ بنابراین هرگونه حمایت و بازخورد برایش ارزشمند است. اگر از مود خوشتان آمد، می‌توانید به انجمن ما در دیسکورد بپیوندید یا از توسعهٔ آن در بوستی حمایت کنید. این کار مستقیماً به پیشرفت پروژه و انتشار به‌روزرسانی‌های تازه کمک می‌کند. ممنون که با AI Influence بازی می‌کنید!"/>
+    <string id="AIInfluence_Welcome_Discord_Button" text="رفتن به دیسکورد"/>
+    <string id="AIInfluence_Welcome_Discord_Hint" text="بازکردن سرور دیسکورد AI Influence"/>
+    <string id="AIInfluence_Welcome_Boosty_Button" text="رفتن به بوستی"/>
+    <string id="AIInfluence_Welcome_Boosty_Hint" text="بازکردن صفحهٔ حمایت مالی مود در بوستی"/>
+    <string id="AIInfluence_Welcome_Continue_Button" text="ادامهٔ بازی"/>
+    <string id="AIInfluence_Welcome_Continue_Hint" text="بستن این پنجره و شروع کارزار تازه"/>
+    <string id="AIInfluence_Welcome_Boosty_Error" text="مرورگر باز نشد. نشانی بوستی: https://boosty.to/aiinfluence"/>
+    <string id="AIInfluence_SetupCE_Title" text="پیش از بازی، AI Influence را تنظیم کنید"/>
+    <string id="AIInfluence_SetupCE_Description" text="پیشنهاد می‌کنیم پیش از شروع بازی، مود را از مسیر «تنظیمات AI Influence» پیکربندی کنید (کلید ESC روی نقشهٔ کارزار ← «تنظیمات AI Influence»).&amp;#xA;&amp;#xA;• جهان — توضیح جهان را بررسی یا تکمیل کنید. این توضیح بر درک هوش مصنوعی از کالرادیا اثر می‌گذارد.&amp;#xA;• شخصیت فرمانروایان — برای فرمانروای پادشاهی‌ها شخصیت‌های هوش مصنوعی بسازید. بدون آن‌ها، اعلامیه‌های دیپلماتیک ممکن است تا زمانی که شخصاً با فرمانرواها صحبت کنید، کلیشه‌ای باشند.&amp;#xA;• شخصیت خودتان — قهرمانتان را توصیف کنید تا شخصیت‌های غیرقابل‌بازی از پیشینه و افسانهٔ شما باخبر شوند.&amp;#xA;• اطلاعات عمومی (اختیاری) — برای گسترش جهان خود، واقعیت‌ها، رازها یا سنت‌های فرهنگی اضافه کنید.&amp;#xA;• MCM — مطمئن شوید کلید API هوش مصنوعی در تنظیمات مود وارد شده باشد.&amp;#xA;&amp;#xA;می‌توانید ویرایشگر را همین حالا یا بعداً از منوی ESC باز کنید."/>
+    <string id="AIInfluence_SetupCE_Open_Button" text="بازکردن"/>
+    <string id="AIInfluence_SetupCE_Skip_Button" text="بازنکردن"/>
+    <string id="AIInfluence_SaveSnapshot_Title" text="اطلاعات AI Influence بارگذاری شد"/>
   </strings>
 </base>
