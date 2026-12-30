@@ -2247,5 +2247,54 @@
     <string id="AIInfluence_Item_BlueIrisBouquet_Wilted" text="دسته‌گل زنبق آبی خشک‌شده{@Plural}دسته‌گل‌های زنبق آبی خشک‌شده{\@}"/>
     <string id="AIInfluence_Item_WhiteLily" text="سوسن سفید{@Plural}سوسن‌های سفید{\@}"/>
     <string id="AIInfluence_Item_WhiteLily_Wilting" text="سوسن سفید پژمرده{@Plural}سوسن‌های سفید پژمرده{\@}"/>
+      <string id="AIInfluence_Item_WhiteLily_Wilted" text="سوسن سفید خشک‌شده{@Plural}سوسن‌های سفید خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_WhiteLilyBouquet" text="دسته‌گل سوسن سفید{@Plural}دسته‌گل‌های سوسن سفید{\@}"/>
+    <string id="AIInfluence_Item_WhiteLilyBouquet_Wilting" text="دسته‌گل سوسن سفید پژمرده{@Plural}دسته‌گل‌های سوسن سفید پژمرده{\@}"/>
+    <string id="AIInfluence_Item_WhiteLilyBouquet_Wilted" text="دسته‌گل سوسن سفید خشک‌شده{@Plural}دسته‌گل‌های سوسن سفید خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_BlueRose" text="گل سرخ آبی{@Plural}گل‌های سرخ آبی{\@}"/>
+    <string id="AIInfluence_Item_BlueRose_Wilting" text="گل سرخ آبی پژمرده{@Plural}گل‌های سرخ آبی پژمرده{\@}"/>
+    <string id="AIInfluence_Item_BlueRose_Wilted" text="گل سرخ آبی خشک‌شده{@Plural}گل‌های سرخ آبی خشک‌شده{\@}"/>
+    <string id="AIInfluence_Item_BlueRoseBouquet" text="دسته‌گل گل سرخ آبی{@Plural}دسته‌گل‌های گل سرخ آبی{\@}"/>
+    <string id="AIInfluence_Item_BlueRoseBouquet_Wilting" text="دسته‌گل گل سرخ آبی پژمرده{@Plural}دسته‌گل‌های گل سرخ آبی پژمرده{\@}"/>
+    <string id="AIInfluence_Item_BlueRoseBouquet_Wilted" text="دسته‌گل گل سرخ آبی خشک‌شده{@Plural}دسته‌گل‌های گل سرخ آبی خشک‌شده{\@}"/>
+    <string id="AIInfluence_Category_Flowers" text="گل‌ها{@Plural}گل‌ها{\@}"/>
+    <string id="AIInfluence_Pickup_Poppy" text="شقایق سرخ"/>
+    <string id="AIInfluence_Pickup_Poppy_Desc" text="شقایق سرخی که از میان علف‌ها چیده شده است. گلبرگ‌هایش به نازکی ابریشم‌اند و خیلی زود می‌ریزند."/>
+    <string id="AIInfluence_Pickup_Daisy" text="گل مینای دشتی"/>
+    <string id="AIInfluence_Pickup_Daisy_Desc" text="گل مینای سفید دشتی با مرکز زرد که از میان علف‌ها چیده شده است."/>
+    <string id="AIInfluence_Pickup_Buttercup" text="آلاله‌ها"/>
+    <string id="AIInfluence_Pickup_Buttercup_Desc" text="چند آلالهٔ زرد کوچک با ساقه‌های باریک که از میان علف‌ها چیده شده‌اند."/>
+    <string id="AIInfluence_Pickup_Meadow" text="گل‌های وحشی"/>
+    <string id="AIInfluence_Pickup_Meadow_Desc" text="دسته‌ای کوچک از گل‌های گوناگون چمنزار، با گل‌هایی به رنگ آبی، سفید و زرد."/>
+    <string id="AIInfluence_Pickup_Clover" text="شبدر سرخ"/>
+    <string id="AIInfluence_Pickup_Clover_Desc" text="سرگل گرد و صورتی‌ـ‌سرخ شبدر که بوی عسل می‌دهد."/>
+    <string id="AIInfluence_Pickup_Lavender" text="شاخهٔ اسطوخودوس"/>
+    <string id="AIInfluence_Pickup_Lavender_Desc" text="شاخه‌ای از اسطوخودوس بنفش‌رنگ؛ عطرش مدت زیادی روی انگشتان می‌ماند."/>
+    <string id="AIInfluence_Pickup_Garden" text="گل باغچه"/>
+    <string id="AIInfluence_Pickup_Garden_Desc" text="گلی که از گلدان کسی در شهر چیده شده است. با مراقبت پرورش یافته، اما نه به دست شما."/>
+    <string id="AIInfluence_Pickup_Pick" text="چیدن"/>
+    <string id="AIInfluence_Pickup_Gather" text="جمع‌کردن"/>
+    <string id="AIInfluence_Pickup_Key" text="{KEY} {ACTION}"/>
+    <string id="AIInfluence_Pickup_NpcTook" text="{NPC_NAME} برمی‌دارد: {ITEM}"/>
+    <string id="AIInfluence_NPCAction_PickUp" text="{NPC_NAME} می‌رود چیزی را بردارد... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_Hosp_HoldOnlyHerb" text="درمان اینجا فقط بیماری را مهار می‌کند؛ {HERB} یا گیاه دارویی قوی‌تری آن را درمان می‌کند."/>
+    <string id="AIInfluence_Hosp_CareCommonNote" text="×{BONUS} به سرعت بهبود · گیاه دارویی معمولی: {COUNT}"/>
+    <string id="AIInfluence_Hosp_HospitalValue" text="سطح {LEVEL} · پزشک {SKILL}"/>
+    <string id="AIInfluence_Hosp_FactHospital" text="بیمارستان"/>
+    <string id="AIInfluence_Hosp_HealerSubDoctor" text="درمانگر با جوشاندهٔ گیاهان معمولی درمان می‌کند · مهارت پزشکی {SKILL}"/>
+    <string id="AIInfluence_HospitalTreatmentCommon" text="درمان بیمارستان با گیاهان معمولی — {COST} {GOLD} (×{BONUS})"/>
+    <string id="AIInfluence_HospitalMenuLevel" text="بیمارستان: سطح {LEVEL}، پزشک با مهارت پزشکی {SKILL}"/>
+    <string id="AIInfluence_PerkBonus_GoodLodgingDoctor" text="پزشک سکونتگاهی که شما را درمان می‌کند یک درجه بهتر است (مهارت پزشکی ۳۰/۸۰/۱۴۰/۲۰۰)."/>
+    <string id="AIInfluence_PerkBonus_CleanInfrastructureDoctor" text="پزشک سکونتگاه تحت فرمان شما یک درجه بهتر است؛ پادگان و شبه‌نظامیان نیز محافظت بهتری دارند."/>
+    <string id="AIInfluence_Bld_HospitalDescHerbs" text="پزشکان، تخت‌های بستری و باغ گیاهان دارویی. سطح بیمارستان تعیین می‌کند شهر چه پزشکی داشته باشد و هر روز چه مقدار و چه نوع گیاه دارویی آماده کند؛ درمان قوی‌تر فقط با گیاهان دارویی قوی‌تر ممکن است."/>
+    <string id="AIInfluence_Bld_InfirmaryDescHerbs" text="درمانگرِ سلمانی و چند تخت بستری. سطح درمانگاه تعیین می‌کند قلعه چه درمانگری داشته باشد و هر روز چه مقدار گیاه دارویی آماده کند."/>
+    <string id="AIInfluence_Bld_HospitalLevelDoctor" text="پزشک با مهارت پزشکی {DOCTOR}.{newline}گیاهان دارویی در روز: {HERBS}.{newline}در پایتخت پادشاهی، گیاهان دارویی {CAPITAL}٪ بیشترند."/>
+    <string id="AIInfluence_NoCommonHerbsCare" text="اینجا گیاه دارویی معمولی وجود ندارد؛ تا رسیدن محمولهٔ تازه، درمان بیمارستانی ممکن نیست."/>
+    <string id="AIInfluence_TreatmentFailedGoldHerbs" text="درمان آغاز نشد: پول یا گیاه دارویی کافی وجود ندارد."/>
+    <string id="AIInfluence_SelectTreatmentDoctor" text="پزشک با مهارت پزشکی {SKILL}. روش درمان را انتخاب کنید:"/>
+    <string id="AIInfluence_Bld_InfirmaryLevelDoctor" text="درمانگر با مهارت پزشکی {DOCTOR}.{newline}گیاهان دارویی در روز: {HERBS}."/>
+    <string id="AIInfluence_Hosp_PartCourse" text="گیاهان دارویی برای همه کافی نبودند؛ {COUNT} نفر منتظر رسیدن گیاهان تازه‌اند."/>
+    <string id="AIInfluence_EnableWorldActions" text="اقدام‌های هوش مصنوعی در جهان"/>
+    <string id="AIInfluence_EnableWorldActions_Hint" text="چیزهایی که در رویدادهای جهان و اعلامیه‌های فرمانروایان، از جمله اعلامیه‌های خودتان، گفته می‌شود واقعاً در بازی رخ می‌دهد: لردها برای گشت‌زنی حرکت می‌کنند و ارتش تشکیل می‌دهند، کاروان‌ها محموله جابه‌جا می‌کنند و گروه‌ها در مکان‌های تعیین‌شده مستقر می‌شوند. این قابلیت هم برای رویدادهای پویا و هم برای دیپلماسی کار می‌کند. اگر خاموش باشد، حرف‌ها فقط در حد حرف باقی می‌مانند و اقدام‌های آغازشده لغو می‌شوند: لردها به کارهای قبلی خود برمی‌گردند و گروه‌های ساخته‌شده به پادگان‌ها منتقل می‌شوند."/>
   </strings>
 </base>
