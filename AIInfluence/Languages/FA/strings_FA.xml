@@ -897,5 +897,55 @@
     <string id="AIInfluence_TransferKingdom_NoClan" text="{NPC_NAME} می‌خواست پادشاهی را به شما واگذار کند، اما شما خاندانی ندارید."/>
     <string id="AIInfluence_TransferKingdom_NotInKingdom" text="{NPC_NAME} می‌خواست پادشاهی را به شما واگذار کند، اما عضو {KINGDOM} نیستید."/>
     <string id="AIInfluence_TransferKingdom_LowTier" text="{NPC_NAME} می‌خواست پادشاهی را به شما واگذار کند، اما خاندان شما اعتبار کافی برای فرمانروایی ندارد. خاندان شما باید در میان اشراف به احترام و جایگاه بالاتری برسد."/>
+      <string id="AIInfluence_TransferKingdom_NPCNotInKingdom" text="می‌خواستید فرمانروایی پادشاهی را به {NPC_NAME} واگذار کنید، اما او عضو {KINGDOM} نیست."/>
+    <string id="AIInfluence_TransferKingdom_NPCNoClan" text="می‌خواستید فرمانروایی پادشاهی را به {NPC_NAME} واگذار کنید، اما او خاندانی ندارد."/>
+    <string id="AIInfluence_TransferKingdom_NoLeader" text="واگذاری پادشاهی انجام نشد: نه شما و نه {NPC_NAME} فرمانروای یک پادشاهی نیستید."/>
+    <string id="AIInfluence_TransferKingdomFailed" text="واگذاری پادشاهی به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_GrantFief_NoClan" text="{NPC_NAME} می‌خواست تیولی به شما واگذار کند، اما شما خاندانی ندارید."/>
+    <string id="AIInfluence_GrantFief_NoSettlement" text="{NPC_NAME} می‌خواست تیولی به شما واگذار کند، اما سکونتگاه مشخص نشده است."/>
+    <string id="AIInfluence_GrantFief_SettlementNotFound" text="{NPC_NAME} می‌خواست تیولی به شما واگذار کند، اما سکونتگاه پیدا نشد."/>
+    <string id="AIInfluence_GrantFief_NoPermission" text="{NPC_NAME} می‌خواست {SETTLEMENT} را به شما واگذار کند، اما اختیار این کار را ندارد. {REASON}"/>
+    <string id="AIInfluence_GrantFief_Reason_NotLeader" text="این شخصیت فرمانروای پادشاهی یا سرکردهٔ خاندان نیست."/>
+    <string id="AIInfluence_GrantFief_Reason_ClanLeaderOnlyOwn" text="سرکردهٔ خاندان فقط می‌تواند دارایی‌های خاندان خودش را واگذار کند."/>
+    <string id="AIInfluence_GrantFief_Reason_SettlementNotInKingdom" text="این سکونتگاه به پادشاهی او تعلق ندارد."/>
+    <string id="AIInfluence_GrantFief_Reason_Unknown" text="واگذاری این ملک ممکن نیست."/>
+    <string id="AIInfluence_GrantFief_DefaultReason" text="این ملک به خواست فرمانروای بالادست واگذار شد."/>
+    <string id="AIInfluence_GrantFief_OtherKingdom" text="{NPC_NAME} می‌خواست تیولی به شما واگذار کند، اما شما به پادشاهی دیگری تعلق دارید ({PLAYER_KINGDOM}). ابتدا باید از پادشاهی فعلی خود خارج شوید."/>
+    <string id="AIInfluence_KingdomAction_GrantFief_Generic" text="{NPC_NAME}، {SETTLEMENT} را به شما واگذار کرد! دلیل: {REASON}"/>
+    <string id="AIInfluence_GrantFiefFailed" text="واگذاری تیول به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_GrantFief_AlreadyOwnedByRecipientClan" text="{SETTLEMENT} از قبل متعلق به خاندان {CLAN} است. واگذاری آن به لردی از همان خاندان مالکیت سکونتگاه را تغییر نمی‌دهد؛ از رابط بازی برای تعیین حاکم محلی استفاده کنید."/>
+    <string id="AIInfluence_GrantFief_TransferFailed" text="واگذاری {SETTLEMENT} به خاندان {CLAN} انجام نشد: یا ملک از قبل در اختیار آن‌هاست یا انتقال آن مسدود شده است."/>
+    <string id="AIInfluence_GrantFief_OneSettlementManyHeroes" text="یک ملک را نمی‌توان هم‌زمان به چند خاندان واگذار کرد؛ برای هر قهرمان، یک settlement_id جداگانه وارد کنید."/>
+    <string id="AIInfluence_GrantFief_PairMismatch" text="تعداد سکونتگاه‌ها باید با تعداد شناسهٔ قهرمانان دریافت‌کننده برابر باشد؛ یا برای همهٔ املاک فقط یک قهرمان مشخص کنید."/>
+    <string id="AIInfluence_ReceiveFief_NoClan" text="می‌خواستید به {NPC_NAME} تیولی بدهید، اما شما خاندانی ندارید."/>
+    <string id="AIInfluence_ReceiveFief_NoPermission" text="می‌خواستید به {NPC_NAME} تیولی بدهید، اما فرمانروای پادشاهی یا سرکردهٔ خاندان نیستید."/>
+    <string id="AIInfluence_ReceiveFief_NoSettlement" text="می‌خواستید به {NPC_NAME} تیولی بدهید، اما سکونتگاه مشخص نشده است."/>
+    <string id="AIInfluence_ReceiveFief_SettlementNotFound" text="می‌خواستید به {NPC_NAME} تیولی بدهید، اما سکونتگاه پیدا نشد."/>
+    <string id="AIInfluence_ReceiveFief_NoPermission2" text="می‌خواستید {SETTLEMENT} را به {NPC_NAME} واگذار کنید، اما اختیار این کار را ندارید. {REASON}"/>
+    <string id="AIInfluence_ReceiveFief_Reason_ClanLeaderOnlyOwn" text="به‌عنوان سرکردهٔ خاندان، فقط می‌توانید دارایی‌های خاندان خودتان را واگذار کنید."/>
+    <string id="AIInfluence_ReceiveFief_Reason_SettlementNotInKingdom" text="این سکونتگاه به پادشاهی شما تعلق ندارد."/>
+    <string id="AIInfluence_ReceiveFief_Reason_Unknown" text="واگذاری این ملک ممکن نیست."/>
+    <string id="AIInfluence_ReceiveFief_DefaultReason" text="این ملک از سوی فرمانروای بالادست به شما واگذار شد."/>
+    <string id="AIInfluence_ReceiveFief_NoNPCClan" text="می‌خواستید {SETTLEMENT} را به {NPC_NAME} بدهید، اما او خاندانی ندارد."/>
+    <string id="AIInfluence_KingdomAction_ReceiveFief" text="{NPC_NAME}، {SETTLEMENT} را از شما پذیرفت! دلیل: {REASON}"/>
+    <string id="AIInfluence_ReceiveFiefFailed" text="واگذاری تیول به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_KingdomAction_HireMercenary_NpcToNpc" text="{KINGDOM_LEADER} خاندان {TARGET_CLAN} را به‌عنوان مزدور برای {KINGDOM} استخدام کرد. (روزانه {GOLD} طلا). {REASON}"/>
+    <string id="AIInfluence_KingdomAction_OfferVassalage_NpcToNpc" text="{KINGDOM_LEADER} خاندان {TARGET_CLAN} را به‌عنوان دست‌نشاندهٔ {KINGDOM} پذیرفت. {REASON}"/>
+    <string id="AIInfluence_KingdomAction_DismissMercenary_NpcToNpc" text="{KINGDOM_LEADER} خدمت مزدوری خاندان {TARGET_CLAN} در {KINGDOM} را پایان داد. {REASON}"/>
+    <string id="AIInfluence_KingdomAction_DismissVassal_NpcToNpc" text="{KINGDOM_LEADER} خاندان {TARGET_CLAN} را از سوگند دست‌نشاندگی به {KINGDOM} آزاد کرد. {REASON}"/>
+    <string id="AIInfluence_KingdomAction_JoinKingdomMerc_Observer" text="خاندان {NPC_NAME} به‌عنوان مزدور به {KINGDOM} پیوست. {REASON}"/>
+    <string id="AIInfluence_KingdomAction_JoinKingdomVassal_Observer" text="خاندان {NPC_NAME} به {KINGDOM} سوگند دست‌نشاندگی یاد کرد. {REASON}"/>
+    <string id="AIInfluence_KingdomAction_HireMercenaryClan_Observer" text="خاندان {NPC_NAME} به خدمت مزدوری {KINGDOM} درآمد. {REASON}"/>
+    <string id="AIInfluence_KingdomAction_DismissNPCMercenary_Observer" text="خاندان {NPC_NAME} خدمت مزدوری در {KINGDOM} را ترک کرد. {REASON}"/>
+    <string id="AIInfluence_KingdomAction_ReleaseNPCVassal_Observer" text="خاندان {NPC_NAME} از وابستگی دست‌نشاندگی به {KINGDOM} خارج شد. {REASON}"/>
+    <string id="AIInfluence_KingdomAction_TransferKingdom_NpcToNpc" text="{OLD_RULER} فرمانروایی {KINGDOM} را به {NEW_RULER} واگذار کرد. دلیل: {REASON}"/>
+    <string id="AIInfluence_TransferKingdom_RecipientNotInKingdom" text="واگذاری پادشاهی انجام نشد: دریافت‌کننده عضو این پادشاهی نیست."/>
+    <string id="AIInfluence_TransferKingdom_RecipientRulesOtherRealm" text="واگذاری ممکن نیست: خاندان دریافت‌کننده از قبل فرمانروای پادشاهی دیگری است."/>
+    <string id="AIInfluence_TransferKingdom_VassalIntegrationFailed" text="ادغام خاندان دریافت‌کننده به‌عنوان دست‌نشانده در این پادشاهی انجام نشد (جنگ، محدودیت موتور بازی یا تعارض دیگری وجود دارد)."/>
+    <string id="AIInfluence_TransferKingdom_RecipientTierTooLow" text="واگذاری پادشاهی انجام نشد: ردهٔ خاندان {CLAN} باید دست‌کم ۴ باشد."/>
+    <string id="AIInfluence_KingdomAction_GrantFief_ToOtherClan" text="{NPC_NAME}، {SETTLEMENT} را به خاندان {CLAN} واگذار کرد. {REASON}"/>
+    <string id="AIInfluence_KingdomAction_ReceiveFief_FromGrant" text="{RECIPIENT}، {SETTLEMENT} را از {GRANTER} دریافت کرد. {REASON}"/>
+    <string id="AIInfluence_ReceiveFief_Failed_GranterNotRuler" text="واگذاری تیول انجام نشد: {GRANTER} فرمانروای پادشاهی یا سرکردهٔ خاندان نیست."/>
+    <string id="AIInfluence_ReceiveFief_Failed_NoSettlementId" text="واگذاری تیول انجام نشد: در پاسخ هوش مصنوعی، settlement_id مشخص نشده است."/>
   </strings>
 </base>
