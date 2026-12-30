@@ -1953,5 +1953,48 @@
     <string id="AIInfluence_FamilyNiece" text="برادرزاده / خواهرزادهٔ دختر"/>
     <string id="AIInfluence_FamilyBrotherInLaw" text="باجناق / شوهرخواهر"/>
     <string id="AIInfluence_FamilySisterInLaw" text="زن‌برادر / خواهرزن"/>
+      <string id="AIInfluence_ArmyActionFailed" text="شرایط تغییر کرد و {HERO} نتوانست توافق مربوط به ارتش را اجرا کند."/>
+    <string id="AIInfluence_ArmyJoined" text="گروه {HERO} به ارتش پیوست و به‌سوی فرمانده حرکت می‌کند."/>
+    <string id="AIInfluence_ArmyGathering" text="{HERO} گردآوری ارتش را آغاز می‌کند."/>
+    <string id="AIInfluence_ArmyGathered" text="گردآوری ارتش {HERO} به پایان رسید."/>
+    <string id="AIInfluence_ArmyLeft" text="{HERO} همراه گروه خود ارتش را ترک می‌کند."/>
+    <string id="AIInfluence_ArmyDisbanded" text="{HERO} ارتش خود را منحل می‌کند."/>
+    <string id="AIInfluence_MessageSecret" text="محرمانه"/>
+    <string id="AIInfluence_MessagePrivate" text="شخصی"/>
+    <string id="AIInfluence_MessagePublic" text="پیام عمومی"/>
+    <string id="AIInfluence_MessageReceived" text="دریافت شد"/>
+    <string id="AIInfluence_EnableNPCInformationExchange" text="تبادل اطلاعات میان شخصیت‌ها"/>
+    <string id="AIInfluence_EnableNPCInformationExchange_Hint" text="تبادل اطلاعات میان شخصیت‌های غیرقابل‌بازی، گفت‌وگوهای خودجوش، دیدار آن‌ها با بازیکن و نامه‌هایی را که پس از چنین دیدارهایی برای بازیکن می‌فرستند فعال می‌کند؛ این نامه‌ها به گزینهٔ «ابتکار عمل شخصیت‌ها» وابسته نیستند. اگر خاموش باشد، دستورالعمل‌های تبادل پیام از ورودی شخصیت‌ها حذف می‌شود و ارسال پیام، گفت‌وگوهای خودجوش، دیدارها و این نامه‌ها متوقف می‌شوند. پیام‌ها و تاریخچه حفظ می‌شوند و زمان تحویل نامه‌ها همچنان می‌گذرد. اقدام‌های دیگری که از قبل آغاز شده‌اند طبق روال عادی انجام می‌شوند. نیازی به اجرای دوبارهٔ بازی نیست."/>
+    <string id="AIInfluence_MaxSimultaneousNpcMeetings" text="تعداد دیدارهای هم‌زمان شخصیت‌ها"/>
+    <string id="AIInfluence_MaxSimultaneousNpcMeetings_Hint" text="تعداد زوج‌های شخصیت‌های غیرقابل‌بازی که می‌توانند هم‌زمان به‌سوی یکدیگر حرکت کنند یا کنار هم بایستند و صحبت کنند. هر دیدار درخواست‌هایی به هوش مصنوعی می‌فرستد و بقیه باید منتظر نوبت بمانند. مقدار پیش‌فرض: ۱."/>
+    <string id="AIInfluence_MeetingTalking" text="در حال صحبت با {NAME}."/>
+    <string id="AIInfluence_MeetingRiding" text="برای صحبت با {NAME} در راه است."/>
+    <string id="AIInfluence_MeetingBusy" text="{NAME} اکنون با {OTHER} صحبت می‌کند."/>
+    <string id="AIInfluence_MeetingSkirmish" text="{ATTACKER} به {DEFENDER} حمله کرد؛ گفت‌وگوی آن‌ها به درگیری کشیده شد."/>
+    <string id="AIInfluence_Duel_FriendlyProposal" text="{NPC} به شما پیشنهاد یک دوئل دوستانه می‌دهد. برای پذیرفتن یا رد پیشنهاد، در چت پاسخ دهید."/>
+    <string id="AIInfluence_Duel_HostileProposal" text="{NPC} به شما پیشنهاد یک دوئل خصمانه می‌دهد. برای پذیرفتن یا رد پیشنهاد، در چت پاسخ دهید."/>
+    <string id="AIInfluence_Duel_Prepare" text="دوئل سه ثانیهٔ دیگر آغاز می‌شود. سلاح‌هایتان را آماده کنید."/>
+    <string id="AIInfluence_Duel_Begin" text="دوئل آغاز شد!"/>
+    <string id="AIInfluence_Duel_FriendlyOffer" text="{NPC} پیشنهاد یک دوئل دوستانه می‌دهد. مرگ و دخالت جنگجویان در این دوئل ممکن نیست."/>
+    <string id="AIInfluence_Duel_HostileOffer" text="{NPC} پیشنهاد یک دوئل خصمانه می‌دهد. هر یک از شرکت‌کنندگان ممکن است کشته شوند. هر طرف می‌تواند توافق را زیر پا بگذارد و جنگجویان منتظر خود را به میدان فرا بخواند."/>
+    <string id="AIInfluence_Duel_HostileArenaOffer" text="{NPC} پیشنهاد یک دوئل خصمانه در میدان مسابقه می‌دهد. هر یک از شرکت‌کنندگان ممکن است کشته شوند. دخالت نیروها ممکن نیست."/>
+    <string id="AIInfluence_Duel_Unavailable" text="شروع دوئل ممکن نشد. می‌توانید برای دیداری دیگر توافق کنید."/>
+    <string id="AIInfluence_Duel_VenueTitle" text="محل نبرد کجا باشد؟"/>
+    <string id="AIInfluence_Duel_CountdownFriendly" text="دوئل دوستانه با {NPC} تا {SECONDS} ثانیهٔ دیگر آغاز می‌شود. آماده باشید!"/>
+    <string id="AIInfluence_Duel_CountdownHostile" text="دوئل مرگبار با {NPC} تا {SECONDS} ثانیهٔ دیگر آغاز می‌شود. آماده باشید!"/>
+    <string id="AIInfluence_Duel_VenueFriendly" text="شما و {NPC} برای یک دوئل دوستانه توافق کرده‌اید. همین‌جا بجنگید یا به میدان مسابقهٔ شهر بروید؟ اگر به میدان بروید، این مکان و افراد حاضر در اطراف را ترک خواهید کرد."/>
+    <string id="AIInfluence_Duel_VenueHostile" text="شما و {NPC} برای یک دوئل مرگبار توافق کرده‌اید. همین‌جا بجنگید یا به میدان مسابقهٔ شهر بروید؟ اگر به میدان بروید، این مکان و افراد حاضر در اطراف را ترک خواهید کرد."/>
+    <string id="AIInfluence_Duel_VenueArena" text="در میدان مسابقه"/>
+    <string id="AIInfluence_Duel_VenueHere" text="همین‌جا"/>
+    <string id="AIInfluence_Duel_ChatHint" text="دوئل: ALT + T — حریفتان را خطاب کنید. برای ورود صوتی از کلید معمول گفتار استفاده کنید."/>
+    <string id="AIInfluence_Duel_ChatDescription" text="حریفتان را خطاب کنید. تا وقتی متن وارد می‌کنید، سرعت دوئل کاهش می‌یابد."/>
+    <string id="AIInfluence_Duel_Winner" text="{WINNER} در دوئل پیروز شد."/>
+    <string id="AIInfluence_Duel_NoLeave" text="نمی‌توانید در میانهٔ دوئل محل را ترک کنید."/>
+    <string id="AIInfluence_Duel_Ended" text="دوئل به پایان رسید."/>
+    <string id="AIInfluence_Duel_InputUnavailable" text="بازکردن پنجرهٔ گفت‌وگو ممکن نشد. ورود صوتی همچنان در دسترس است."/>
+    <string id="AIInfluence_NPCAction_Duel" text="{NPC_NAME} برای دوئلی که بر سر آن توافق کرده‌اید آماده است... (جمله را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_InformationVisit_Title" text="{HERO_NAME} نزد شما آمد"/>
+    <string id="AIInfluence_InformationVisit_Message" text="{HERO_NAME} جلوی شما را گرفت تا چیزی به شما بگوید."/>
+    <string id="AIInfluence_InformationVisit_OK" text="باشه"/>
   </strings>
 </base>
