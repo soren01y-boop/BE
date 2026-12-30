@@ -1496,5 +1496,55 @@
     <string id="AIInfluence_Herb_ImmunityBonus" text="افزایش ایمنی بدن"/>
     <string id="AIInfluence_Herb_Duration" text="مدت"/>
     <string id="AIInfluence_Herb_DurationDays" text="{DAYS} روز"/>
+      <string id="AIInfluence_Herb_Cost" text="هزینه"/>
+    <string id="AIInfluence_Herb_CostGold" text="{COST} طلا"/>
+    <string id="AIInfluence_TreatmentMessage" text="{HERO_NAME} در {SETTLEMENT_NAME} برای درمان {DISEASE_NAME} بستری است."/>
+    <string id="AIInfluence_DiseaseGeneric" text="بیماری‌ها"/>
+    <string id="AIInfluence_Disease_PostTreatment" text="دوران نقاهت پس از درمان"/>
+    <string id="AIInfluence_Disease_DaysLeft" text="روز باقی‌مانده"/>
+    <string id="AIInfluence_Disease_PerDay" text="روز"/>
+    <string id="AIInfluence_PostTreatmentStatus" text="(دوران نقاهت؛ {DAYS} روز باقی مانده)"/>
+    <string id="AIInfluence_NeedsTreatment" text="(نیازمند درمان)"/>
+    <string id="AIInfluence_MedTier1" text="ضعیف"/>
+    <string id="AIInfluence_MedTier2" text="معمولی"/>
+    <string id="AIInfluence_MedTier3" text="پیشرفته"/>
+    <string id="AIInfluence_MedTier4" text="عالی"/>
+    <string id="AIInfluence_MedicalLevel" text="سطح پزشکی"/>
+    <string id="AIInfluence_Disease_ActualPartyPenalties" text="جریمه‌های فعلی گروه ({PERCENT}٪ مبتلا هستند)"/>
+    <string id="AIInfluence_Disease_ActualNow" text="مقدار واقعی"/>
+    <string id="AIInfluence_SelectTreatmentMethod" text="سطح پزشکی: {TIER_NAME} ({TIER} از ۴). روش درمان را انتخاب کنید:"/>
+    <string id="AIInfluence_SelectCompanionTreatmentDesc" text="روش درمان {NAME} را انتخاب کنید:"/>
+    <string id="AIInfluence_TroopTreatmentMethodDesc" text="در حال درمان {COUNT} سرباز. روش درمان را انتخاب کنید:"/>
+    <string id="AIInfluence_TreatAllTroops" text="همهٔ بیماری‌ها ({COUNT} سرباز)"/>
+    <string id="AIInfluence_DiseaseTreatmentExpense" text="هزینهٔ درمان بیماری‌ها"/>
+    <string id="AIInfluence_HospitalTreatment" text="درمان در بیمارستان (سطح {TIER} از ۴) — {COST} {GOLD} (×{BONUS})"/>
+    <string id="AIInfluence_ChangeTroopTreatment" text="تغییر روش درمان نیروها ({COUNT})"/>
+    <string id="AIInfluence_Disease_Soldiers" text="سرباز"/>
+    <string id="AIInfluence_SelectCompanionTreatmentDesc" text="روش درمان {NAME} را انتخاب کنید:"/>
+    <string id="AIInfluence_TroopTreatmentStartedMethod" text="درمان نیروها آغاز شد ({METHOD})."/>
+    <string id="AIInfluence_NoTreatableDiseases" text="هیچ بیماریِ نیازمند درمانی وجود ندارد."/>
+    <string id="AIInfluence_TreatAllTroops" text="همهٔ بیماری‌ها ({COUNT} سرباز)"/>
+    <string id="AIInfluence_SelectDiseaseGroup" text="انتخاب کنید چه کسانی درمان شوند:"/>
+    <string id="AIInfluence_Next" text="بعدی"/>
+    <string id="AIInfluence_TroopTreatmentMethodDesc" text="درمان {COUNT} سرباز. روش درمان را انتخاب کنید:"/>
+    <string id="AIInfluence_PerkBonus_SelfMedication" text="+۱۵٪ به سرعت بهبود از بیماری (شخصی)"/>
+    <string id="AIInfluence_PerkBonus_PreventiveMedicine" text="+۱۰٪ به ایمنی بدن در برابر بیماری (شخصی)"/>
+    <string id="AIInfluence_PerkBonus_TriageTent" text="+۲۰٪ به کارایی درمان بیماری‌ها وقتی گروه در حالت توقف است"/>
+    <string id="AIInfluence_PerkBonus_WalkItOff" text="آستانهٔ بهبود باقی‌مانده تا ۱۰٪ افزایش می‌یابد"/>
+    <string id="AIInfluence_PerkBonus_Sledges" text="۳۰٪ کاهش جریمهٔ سرعت حرکت روی نقشه بر اثر بیماری"/>
+    <string id="AIInfluence_PerkBonus_DoctorsOath" text="اسیران گروه‌های بیمار ممکن است درمان شوند"/>
+    <string id="AIInfluence_PerkBonus_BestMedicine" text="+۱۵٪ به سرعت درمان بیماری‌ها وقتی روحیه بالاتر از ۷۰ باشد"/>
+    <string id="AIInfluence_PerkBonus_GoodLodging" text="+۱ سطح به سطح بیمارستان هنگام درمان در سکونتگاه"/>
+    <string id="AIInfluence_PerkBonus_SiegeMedic" text="+۳۰٪ کندترشدن پیشرفت بیماری‌ها هنگام محاصره"/>
+    <string id="AIInfluence_PerkBonus_Veterinarian" text="۲۵٪ کاهش سرعت گسترش بیماری در گروه"/>
+    <string id="AIInfluence_PerkBonus_PristineStreets" text="۲۰٪ کاهش گسترش بیماری در سکونتگاه تحت فرمان شما"/>
+    <string id="AIInfluence_PerkBonus_BushDoctor" text="۲۵٪ کاهش هزینهٔ گیاهان دارویی در نزدیکی سکونتگاه تحت فرمان شما"/>
+    <string id="AIInfluence_PerkBonus_PerfectHealth" text="+۳٪ به ایمنی گروه به‌ازای هر نوع غذا"/>
+    <string id="AIInfluence_PerkBonus_HealthAdvise" text="سربازان ردهٔ ۱ و ۲ بر اثر بیماری نمی‌میرند (به‌جز بیماری‌های سطح ۵)"/>
+    <string id="AIInfluence_PerkBonus_PhysicianOfPeople" text="۳۰٪ احتمال روزانه برای بهبود خودبه‌خودی سربازان ردهٔ ۱ و ۲ از بیماری‌های شدید (سطح ۳ تا ۴)"/>
+    <string id="AIInfluence_PerkBonus_CleanInfrastructure" text="+۱ سطح به بیمارستان در سکونتگاه‌های تحت فرمان شما"/>
+    <string id="AIInfluence_PerkBonus_CheatDeath" text="قهرمان یک‌بار با وجود رسیدن پیشرفت بیماری به ۱۰۰٪ زنده می‌ماند (پیشرفت به ۵۰٪ برمی‌گردد)"/>
+    <string id="AIInfluence_PerkBonus_FortitudeTonic" text="+۱۰٪ به ایمنی بدن همهٔ همراهان در برابر بیماری"/>
+    <string id="AIInfluence_PerkBonus_HelpingHands" text="+۱٪ به سرعت درمان بیماری‌ها به‌ازای هر ۱۰ جنگجو"/>
   </strings>
 </base>
