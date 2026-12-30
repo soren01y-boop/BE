@@ -1796,5 +1796,58 @@
     <string id="AIInfluence_KingdomTaxPressureLoyalty" text="مالیات"/>
     <string id="AIInfluence_KingdomTaxPressureHearth" text="مالیات"/>
     <string id="AIInfluence_KingdomTaxGoldTooltip" text="سیاست مالیات پادشاهی"/>
+      <string id="AIInfluence_Action_SetKingdomTax" text="{SOURCE}: مالیات پادشاهی {PERCENT}٪ — {SCOPE}"/>
+    <string id="AIInfluence_Action_SetKingdomTaxSingle" text="{SOURCE}: مالیات پادشاهی {PERCENT}٪ — {SETTLEMENT}"/>
+    <string id="AIInfluence_KingdomBaseTaxPercent" text="نرخ پایهٔ مالیات پادشاهی (%)"/>
+    <string id="AIInfluence_KingdomBaseTaxPercent_Hint" text="مالیات پادشاهی سهمی از درآمد تیول است، از جمله مالیات شهر یا قلعه، عوارض تجاری و درآمد روستاها، که خاندان مالک هر روز به خاندان فرمانروای پادشاهی می‌پردازد. این نرخ، مالیاتی است که هر پادشاهی با آن آغاز می‌کند و تا زمانی برقرار می‌ماند که فرمانروا فرمانی برای تغییر مالیات صادر کند. فرمانروا می‌تواند مالیات را برای تمام پادشاهی، همهٔ شهرها، قلعه‌ها یا روستاها، یا فقط یک سکونتگاه (از ۰ تا ۱۰۰٪) افزایش یا کاهش دهد. با نرخ پایه، مردم هیچ فشاری احساس نمی‌کنند؛ نرخ بالاتر رونق، وفاداری و جمعیت روستاها را کاهش می‌دهد و نرخ پایین‌تر باعث رشد آن‌ها می‌شود. تیول‌های خاندان فرمانروا از پرداخت مالیات معاف‌اند. مقدار پیش‌فرض: ۱۰."/>
+    <string id="AIInfluence_KingdomTaxPaid" text="مالیات پرداخت‌شده به پادشاهی"/>
+    <string id="AIInfluence_KingdomTaxReceived" text="مالیات دریافتی از دست‌نشاندگان"/>
+    <string id="AIInfluence_Group_Laws" text="قوانین"/>
+    <string id="AIInfluence_EnableKingdomLaws" text="فرمانروایان می‌توانند قانون وضع کنند"/>
+    <string id="AIInfluence_EnableKingdomLaws_Hint" text="فرمانروا می‌تواند در یک اعلامیهٔ دیپلماتیک قانون وضع کند: یکی از قوانین پیش‌فرض بازی را بپذیرد، قانون تازه‌ای با پاداش‌ها و جریمه‌های مخصوص بسازد یا قانون فعلی را لغو کند. برای ساخت قانون، درخواست جداگانه‌ای به هوش مصنوعی ارسال می‌شود. اگر خاموش باشد، اشاره به قوانین از دستورالعمل‌ها حذف می‌شود، هیچ قانونی اعمال نمی‌شود و قوانین ساخته‌شدهٔ قبلی نیز بی‌اثر خواهند بود."/>
+    <string id="AIInfluence_LawLoyaltyMin" text="حداقل تغییر روزانهٔ وفاداری"/>
+    <string id="AIInfluence_LawLoyaltyMin_Hint" text="کمترین تغییری که یک قانون تازه می‌تواند هر روز در وفاداری شهرها و قلعه‌ها ایجاد کند. در قوانین پیش‌فرض بازی: از ۱- تا ۲+. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawLoyaltyMax" text="حداکثر تغییر روزانهٔ وفاداری"/>
+    <string id="AIInfluence_LawLoyaltyMax_Hint" text="بیشترین تغییر روزانهٔ وفاداری. در قوانین پیش‌فرض بازی: از ۱- تا ۲+. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawProsperityMin" text="حداقل تغییر روزانهٔ رونق"/>
+    <string id="AIInfluence_LawProsperityMin_Hint" text="کمترین تغییر روزانهٔ رونق شهرها و قلعه‌ها. در قوانین پیش‌فرض بازی: از ۱- تا ۱+. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawProsperityMax" text="حداکثر تغییر روزانهٔ رونق"/>
+    <string id="AIInfluence_LawProsperityMax_Hint" text="بیشترین تغییر روزانهٔ رونق. در قوانین پیش‌فرض بازی: از ۱- تا ۱+. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawSecurityMin" text="حداقل تغییر روزانهٔ امنیت"/>
+    <string id="AIInfluence_LawSecurityMin_Hint" text="کمترین تغییر روزانهٔ امنیت شهرها و قلعه‌ها. در قوانین پیش‌فرض بازی: از ۰٫۲- تا ۱+. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawSecurityMax" text="حداکثر تغییر روزانهٔ امنیت"/>
+    <string id="AIInfluence_LawSecurityMax_Hint" text="بیشترین تغییر روزانهٔ امنیت. در قوانین پیش‌فرض بازی: از ۰٫۲- تا ۱+. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawMilitiaMin" text="حداقل تغییر روزانهٔ شبه‌نظامیان"/>
+    <string id="AIInfluence_LawMilitiaMin_Hint" text="کمترین تغییر روزانهٔ تعداد شبه‌نظامیان در شهرها، قلعه‌ها و روستاها. در قوانین پیش‌فرض بازی: از ۱- تا ۱+. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawMilitiaMax" text="حداکثر تغییر روزانهٔ شبه‌نظامیان"/>
+    <string id="AIInfluence_LawMilitiaMax_Hint" text="بیشترین تغییر روزانهٔ تعداد شبه‌نظامیان. در قوانین پیش‌فرض بازی: از ۱- تا ۱+. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawFoodMin" text="حداقل تغییر روزانهٔ آذوقه"/>
+    <string id="AIInfluence_LawFoodMin_Hint" text="کمترین تغییر روزانهٔ ذخیرهٔ آذوقه در شهرها و قلعه‌ها. قانون پیش‌فرض «حق شکار» روزانه ۲ واحد آذوقه اضافه می‌کند. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawFoodMax" text="حداکثر تغییر روزانهٔ آذوقه"/>
+    <string id="AIInfluence_LawFoodMax_Hint" text="بیشترین تغییر روزانهٔ ذخیرهٔ آذوقه. قانون پیش‌فرض «حق شکار» روزانه ۲ واحد آذوقه اضافه می‌کند. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawHearthMin" text="حداقل تغییر روزانهٔ جمعیت روستا"/>
+    <string id="AIInfluence_LawHearthMin_Hint" text="کمترین تغییر روزانهٔ جمعیت روستاها. قانون پیش‌فرض «حق چرا» مقدار را ۰٫۲۵- تغییر می‌دهد. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawHearthMax" text="حداکثر تغییر روزانهٔ جمعیت روستا"/>
+    <string id="AIInfluence_LawHearthMax_Hint" text="بیشترین تغییر روزانهٔ جمعیت روستاها. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawWorkshopMin" text="حداقل تغییر تولید کارگاه‌ها (%)"/>
+    <string id="AIInfluence_LawWorkshopMin_Hint" text="کمترین تغییر سرعت تولید کارگاه‌های شهرها. در قوانین پیش‌فرض بازی: از ۱۰٪- تا ۵٪-. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawWorkshopMax" text="حداکثر تغییر تولید کارگاه‌ها (%)"/>
+    <string id="AIInfluence_LawWorkshopMax_Hint" text="بیشترین تغییر سرعت تولید کارگاه‌ها. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawVeterancyMin" text="حداقل تغییر احتمال سربازان کارکشته (%)"/>
+    <string id="AIInfluence_LawVeterancyMin_Hint" text="کمترین تغییر احتمال اینکه شبه‌نظامیان به‌صورت سربازان کارکشته ظاهر شوند. قانون پیش‌فرض «زمین برای کهنه‌سربازان» ۱۰٪ اضافه می‌کند. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawVeterancyMax" text="حداکثر تغییر احتمال سربازان کارکشته (%)"/>
+    <string id="AIInfluence_LawVeterancyMax_Hint" text="بیشترین تغییر احتمال ظاهرشدن شبه‌نظامیان کارکشته. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawConstructionMin" text="حداقل تغییر سرعت ساخت‌وساز (%)"/>
+    <string id="AIInfluence_LawConstructionMin_Hint" text="کمترین تغییر سرعت ساخت‌وساز در شهرها و قلعه‌ها. قانون پیش‌فرض «منشورهای قلعه» هزینهٔ ساخت‌وساز قلعه‌ها را ۲۰٪ کاهش می‌دهد (تقریباً ۲۵٪ افزایش سرعت). این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawConstructionMax" text="حداکثر تغییر سرعت ساخت‌وساز (%)"/>
+    <string id="AIInfluence_LawConstructionMax_Hint" text="بیشترین تغییر سرعت ساخت‌وساز. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawInfluenceMin" text="حداقل تغییر نفوذ خاندان در روز"/>
+    <string id="AIInfluence_LawInfluenceMin_Hint" text="کمترین تغییر روزانهٔ نفوذ خاندان. در قوانین پیش‌فرض بازی: از ۱- تا ۳+ (مقدار ۳+ فقط برای خاندان فرمانروا). این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawInfluenceMax" text="حداکثر تغییر نفوذ خاندان در روز"/>
+    <string id="AIInfluence_LawInfluenceMax_Hint" text="بیشترین تغییر روزانهٔ نفوذ خاندان. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawPartySizeMin" text="حداقل اندازهٔ گروه"/>
+    <string id="AIInfluence_LawPartySizeMin_Hint" text="کمترین افزایش یا کاهش در سقف تعداد افراد گروه لردها. قوانین پیش‌فرض بازی ۴۰ نفر برای خاندان‌های بزرگ و ۶۰ نفر برای فرمانروا اضافه می‌کنند. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawPartySizeMax" text="حداکثر اندازهٔ گروه"/>
+    <string id="AIInfluence_LawPartySizeMax_Hint" text="بیشترین افزایش یا کاهش در سقف تعداد افراد گروه لردها. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
   </strings>
 </base>
