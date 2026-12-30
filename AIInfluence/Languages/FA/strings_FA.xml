@@ -54,5 +54,55 @@
     <string id="AIInfluence_WebUi_FallbackToBrowser" text="نمایش این پنجره روی بازی به‌دلیل خطای Microsoft Edge WebView2 ممکن نشد. از این پس پنجره‌های مود در مرورگر باز می‌شوند؛ با Alt+Tab به مرورگر بروید. برای بازگرداندن نمایش داخل بازی، فایل {FILE} را حذف کنید."/>
     <string id="AIInfluence_WebUi_BrowserOpenFailed" text="بازکردن مرورگر ممکن نشد. این نشانی را خودتان در مرورگر باز کنید: {URL}"/>
     <string id="AIInfluence_CampaignOverlay_NavigationBlocked" text="این صفحه در حال حاضر در دسترس نیست."/>
+      <string id="AIInfluence_Group_GroupAmbientConversations" text="گفت‌وگوهای گروهی و خودجوش"/>
+    <string id="AIInfluence_EnableGroupConversations" text="فعال‌کردن گفت‌وگوهای گروهی"/>
+    <string id="AIInfluence_EnableGroupConversations_Hint" text="با فشردن ALT+T در مأموریت‌ها و نزدیک شخصیت‌های غیرقابل‌بازی، امکان گفت‌وگوی گروهی را فراهم می‌کند."/>
+    <string id="AIInfluence_GroupConversationSearchRadius" text="شعاع پیدا کردن اعضای گروه"/>
+    <string id="AIInfluence_GroupConversationSearchRadius_Hint" text="فاصله‌ای که افراد می‌توانند از شما داشته باشند تا بتوانید با آن‌ها حرف بزنید؛ یعنی کسانی که با نگاه یا نام خطاب می‌کنید و در پنجرهٔ انتخاب نمایش داده می‌شوند. فاصله بر اساس مسیر قابل‌پیمودن سنجیده می‌شود، پس کسی که یک طبقه بالاتر است لزوماً نزدیک به حساب نمی‌آید. مقدار پیش‌فرض: ۵."/>
+    <string id="AIInfluence_GroupConversationGraceRadius" text="شعاع حفظ گروه"/>
+    <string id="AIInfluence_GroupConversationGraceRadius_Hint" text="حداکثر فاصله از مرکز گفت‌وگو که می‌توانید دور شوید و همچنان عضو آن بمانید. در گفت‌وگویی که خودتان شروع کرده‌اید، بقیه همراهتان حرکت می‌کنند و هرکس بیش از این فاصله عقب بماند، از گروه خارج می‌شود. در گفت‌وگویی که به آن ملحق شده‌اید، با دورشدن به همین فاصله از گروه جدا می‌شوید. این مقدار باید از شعاع جست‌وجو بیشتر باشد. مقدار پیش‌فرض: ۱۰."/>
+    <string id="AIInfluence_GroupConversationMaxParticipants" text="حداکثر تعداد اعضای گروه"/>
+    <string id="AIInfluence_GroupConversationMaxParticipants_Hint" text="تعداد شخصیت‌هایی که می‌توانید به گفت‌وگو دعوت کنید؛ همین تعداد را می‌توان در پنجرهٔ انتخاب علامت زد و در صورت فعال‌بودن پنجره، صدا نزدیک‌ترین افراد را خطاب می‌کند. یک جای دیگر هم برای کسی خالی می‌ماند که خودش نزدیک شود یا وارد گفت‌وگو شود. مقدار پیش‌فرض: ۶."/>
+    <string id="AIInfluence_GroupConversationSelectionWindow" text="انتخاب هم‌صحبت‌ها در پنجره"/>
+    <string id="AIInfluence_GroupConversationSelectionWindow_Hint" text="خاموش: با ALT+T یا فرمان صوتی، شخصیتی را خطاب می‌کنید که به او نگاه می‌کنید، هم‌اکنون با او حرف می‌زنید یا نامش را می‌گویید؛ فقط همان شخص پاسخ می‌دهد. روشن: ابتدا پنجرهٔ انتخاب اعضا باز می‌شود و با فرمان صوتی، همهٔ افراد نزدیک را خطاب می‌کنید. مقدار پیش‌فرض: خاموش."/>
+    <string id="AIInfluence_EnableConversationIntervention" text="مداخلهٔ دیگران در گفت‌وگو"/>
+    <string id="AIInfluence_EnableConversationIntervention_Hint" text="پس از هر جمله، هوش مصنوعی تصمیم می‌گیرد نفر بعدی چه کسی باشد. اگر این گزینه روشن باشد، ممکن است شخصی را که نزدیک ایستاده، حرف را شنیده و دلیلی برای دخالت دارد نیز انتخاب کند؛ او نزدیک می‌شود و وارد گفت‌وگو می‌شود. اگر خاموش باشد، فقط کسانی پاسخ می‌دهند که از قبل در گفت‌وگو هستند. این گزینه درخواست اضافه‌ای برای هوش مصنوعی ایجاد نمی‌کند. مقدار پیش‌فرض: روشن."/>
+    <string id="AIInfluence_MaxConversationsAtOnce" text="تعداد گفت‌وگوهای هم‌زمان"/>
+    <string id="AIInfluence_MaxConversationsAtOnce_Hint" text="تعداد گروه‌های گفت‌وگویی که می‌توانند هم‌زمان در یک صحنه فعال باشند؛ گروهی که خودتان در آن هستید هم حساب می‌شود. وقتی سقف پر شود، شخصیت‌ها گفت‌وگوهای خودجوش تازه‌ای شروع نمی‌کنند تا یکی از گروه‌ها تمام شود؛ اما شما همیشه می‌توانید گفت‌وگوی خودتان را آغاز کنید یا به گفت‌وگوی در حال انجام نزدیک شوید. هر گروه درخواست‌های جداگانه‌ای به هوش مصنوعی می‌فرستد، پس تعداد بیشتر، فشار پردازشی بیشتری دارد. مقدار پیش‌فرض: ۲."/>
+    <string id="AIInfluence_SilentLinePause" text="مکث میان جمله‌های بدون صدا"/>
+    <string id="AIInfluence_SilentLinePause_Hint" text="فقط وقتی جمله با صدا پخش نمی‌شود (TTS خاموش است): گفت‌وگو پس از نمایش هر جمله چند ثانیه مکث می‌کند تا فرصت خواندن و پاسخ‌دادن داشته باشید. اگر شروع به تایپ کنید، گفت‌وگو مثل قبل بلافاصله متوقف می‌شود. از ۳ تا ۲۵ ثانیه. مقدار پیش‌فرض: ۷."/>
+    <string id="AIInfluence_Group_SettlementBattles" text="نبرد در سکونتگاه‌ها"/>
+    <string id="AIInfluence_SettlementBattleMaxFighters" text="حداکثر تعداد جنگجویان حاضر در صحنه"/>
+    <string id="AIInfluence_SettlementBattleMaxFighters_Hint" text="تعداد افرادی که می‌توانند هم‌زمان در یک صحنهٔ سکونتگاه بجنگند؛ مجموع همهٔ طرف‌ها، از جمله شهروندان، نگهبانان، افراد خاندان لردها و سربازان شما. وقتی این سقف پر شود، نیروی کمکی دیگری وارد نمی‌شود. مقدارهای بالاتر صحنه را شلوغ‌تر می‌کنند، اما نرخ فریم را پایین می‌آورند. مقدار پیش‌فرض: ۱۵۰."/>
+    <string id="AIInfluence_SettlementBattleMaxGuards" text="حداکثر تعداد نگهبانان خیابان"/>
+    <string id="AIInfluence_SettlementBattleMaxGuards_Hint" text="تعداد نگهبانان (در روستاها، شبه‌نظامیان) که می‌توانند هم‌زمان در خیابان بجنگند. آن‌ها در موج‌هایی از پادگان واقعی می‌رسند و نگهبانی که کشته شود از پادگان کم می‌شود. مقدار ۰ یعنی هیچ نگهبانی وارد نبرد نمی‌شود. مقدار پیش‌فرض: ۴۰."/>
+    <string id="AIInfluence_SettlementBattleIndoorPerSide" text="نیروی کمکی هر طرف در فضای بسته"/>
+    <string id="AIInfluence_SettlementBattleIndoorPerSide_Hint" text="در مکان‌هایی مثل میخانه، تالار لرد یا سیاه‌چال فضای کمی برای افراد وجود دارد؛ این مقدار تعیین می‌کند از هر طرف چند نگهبان یا جنگجوی خاندان می‌توانند از در وارد شوند. مقدار پیش‌فرض: ۵."/>
+    <string id="AIInfluence_SettlementBattleGuardDelayScale" text="ضریب تأخیر رسیدن نگهبانان"/>
+    <string id="AIInfluence_SettlementBattleGuardDelayScale_Hint" text="ضریبی برای مدت‌زمانی که نگهبانان پس از شنیدن سروصدا به محل می‌رسند. تأخیر پایه به مکان بستگی دارد (خیابان ۲۰ ثانیه، میخانه ۳۰ ثانیه، تالار لرد ۵ ثانیه، حیاط قلعه ۱۰ ثانیه و روستا ۱۵ ثانیه) و در مکان‌های امن‌تر کمتر است. هنگام اعلام خطر، نگهبانان تقریباً بلافاصله می‌رسند. مقدار پیش‌فرض: ۱٫۰."/>
+    <string id="AIInfluence_SettlementBattleLordsFromMap" text="آمدن لردها از روی نقشه"/>
+    <string id="AIInfluence_SettlementBattleLordsFromMap_Hint" text="در نبردهای مسلحانه، لردهایی که گروهشان نزدیک سکونتگاه است ممکن است از ماجرا باخبر شوند و طبق تصمیم هوش مصنوعی خود، همراه افرادشان به کمک بیایند. پس از ۶۰ ثانیه، به‌ازای هر واحد فاصله ۲۰ ثانیهٔ دیگر طول می‌کشد تا گروهشان کنار دروازه مستقر شود و سربازان وارد نبرد شوند. مقدار پیش‌فرض: روشن."/>
+    <string id="AIInfluence_VerdictAllowExecution" text="دادگاه می‌تواند شما را اعدام کند"/>
+    <string id="AIInfluence_VerdictAllowExecution_Hint" text="پس از دستگیری یا نبرد در یک سکونتگاه، صاحب آنجا دربارهٔ سرنوشت شما حکم می‌دهد. اگر در سیاه‌چال او باشید، می‌تواند آزادتان کند، برای چند روز زندانی نگهتان دارد یا ــ اگر این گزینه فعال باشد ــ اعدامتان کند؛ در این صورت بازی مانند زمانی ادامه پیدا می‌کند که در نبرد کشته شده باشید. اگر خاموش باشد، شدیدترین مجازات زندان است. مقدار پیش‌فرض: روشن."/>
+    <string id="AIInfluence_VerdictPrisonMinDays" text="حداقل مدت زندان"/>
+    <string id="AIInfluence_VerdictPrisonMinDays_Hint" text="کمترین تعداد روزهایی که دادگاه صاحب سکونتگاه می‌تواند شما را در زندان نگه دارد. مقدار پیش‌فرض: ۱."/>
+    <string id="AIInfluence_VerdictPrisonMaxDays" text="حداکثر مدت زندان"/>
+    <string id="AIInfluence_VerdictPrisonMaxDays_Hint" text="بیشترین تعداد روزهایی که دادگاه صاحب سکونتگاه می‌تواند شما را زندانی نگه دارد. اگر اعدام غیرفعال باشد، به‌جای مرگ همین مدت زندان اعمال می‌شود. مقدار پیش‌فرض: ۲۰."/>
+    <string id="AIInfluence_VerdictEscapeChance" text="احتمال روزانهٔ فرصت فرار از زندان (%)"/>
+    <string id="AIInfluence_VerdictEscapeChance_Hint" text="تا وقتی دوران زندان را می‌گذرانید، هر روز با این احتمال فرصتی برای فرار پیش می‌آید. تصمیم با شماست که خطر کنید یا نه؛ موفقیت به مهارت «فریبکاری» بستگی دارد. چه فرار کنید و چه دستگیر شوید، صاحب سکونتگاه دوباره دربارهٔ سرنوشتتان حکم می‌دهد. مقدار ۰ یعنی هیچ فرصتی پیش نمی‌آید. مقدار پیش‌فرض: ۵."/>
+    <string id="AIInfluence_VerdictEscapeAttempts" text="تعداد تلاش برای فرار در هر دورهٔ حبس"/>
+    <string id="AIInfluence_VerdictEscapeAttempts_Hint" text="تعداد دفعاتی که در طول یک دورهٔ زندان می‌توانید برای فرار تلاش کنید. اگر تلاش ناموفق باشد و دوباره محاکمه شوید، حکم تازه تعداد تلاش‌های مجاز را افزایش نمی‌دهد. مقدار پیش‌فرض: ۲."/>
+    <string id="AIInfluence_SettlementBattleMapLordRadius" text="محدودهٔ دسترسی لردهای روی نقشه"/>
+    <string id="AIInfluence_SettlementBattleMapLordRadius_Hint" text="حداکثر فاصلهٔ گروه یک لرد از دروازهٔ سکونتگاه (بر اساس واحدهای نقشه) که در آن می‌تواند از نبرد باخبر شود و به کمک بیاید. حداکثر چهار لردِ نزدیک‌تر بررسی می‌شوند. مقدار پیش‌فرض: ۱۲."/>
+    <string id="AIInfluence_Group_MapTalk" text="صحنه‌های گفت‌وگو روی نقشه"/>
+    <string id="AIInfluence_EnableMapTalk" text="فعال‌کردن صحنه‌های گفت‌وگو روی نقشه"/>
+    <string id="AIInfluence_EnableMapTalk_Hint" text="گفت‌وگوهای روی نقشهٔ جهان می‌توانند در یک صحنهٔ سه‌بعدی واقعی از محیط انجام شوند؛ در این صحنه، هر دو گروه روبه‌روی هم قرار می‌گیرند. اگر خاموش باشد، صحنه‌ای اجرا نمی‌شود و گزینهٔ «گفت‌وگو در صحنه» هم نمایش داده نخواهد شد. مقدار پیش‌فرض: روشن."/>
+    <string id="AIInfluence_MapTalkAutoScene" text="بازکردن خودکار صحنه"/>
+    <string id="AIInfluence_MapTalkAutoScene_Hint" text="روشن: برخورد با یک لرد روی نقشه، چه شما به سراغ او بروید و چه دشمن به شما حمله کند، بلافاصله صحنه را باز می‌کند. خاموش: گفت‌وگو به شکل معمول انجام می‌شود و می‌توانید با انتخاب گزینهٔ «گفت‌وگو در صحنه» وارد صحنه شوید. اگر دشمن در صحنه حاضر باشد، همان‌جا تکلیف نبرد، تسلیم‌شدن یا رهاکردن شما مشخص می‌شود؛ اگر بدون تعیین تکلیف خارج شوید، برخورد معمول روی نقشه ادامه پیدا می‌کند. مقدار پیش‌فرض: روشن."/>
+    <string id="AIInfluence_MapTalk_ExternalMod" text="مود جداگانهٔ MapTalk نصب است. این صحنه‌ها اکنون در AI Influence ادغام شده‌اند؛ MapTalk را حذف کنید، وگرنه صحنه‌های AI Influence غیرفعال می‌مانند."/>
+    <string id="AIInfluence_MapTalk_TalkInScene" text="گفت‌وگو در صحنه [AI Influence]"/>
+    <string id="AIInfluence_MapTalk_Unavailable" text="بازکردن صحنه در این مکان ممکن نشد."/>
+    <string id="AIInfluence_MapTalk_OrdersOn" text="فرمان‌ها: روشن (F1 تا F7). برای آزادکردن نیروها F12 را بزنید."/>
+    <string id="AIInfluence_MapTalk_OrdersOff" text="آزاد. برای صدور فرمان‌ها F12 را بزنید."/>
   </strings>
 </base>
