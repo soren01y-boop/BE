@@ -997,5 +997,57 @@
     <string id="AIInfluence_SetupCE_Open_Button" text="بازکردن"/>
     <string id="AIInfluence_SetupCE_Skip_Button" text="بازنکردن"/>
     <string id="AIInfluence_SaveSnapshot_Title" text="اطلاعات AI Influence بارگذاری شد"/>
+      <string id="AIInfluence_SaveSnapshot_Description" text="داده‌های مود AI Influence برای این فایل ذخیره بارگذاری شد."/>
+    <string id="AIInfluence_SaveSnapshot_Failed_Title" text="بارگذاری داده‌های AI Influence ناموفق بود"/>
+    <string id="AIInfluence_SaveSnapshot_Restore_Failed" text="بازیابی داده‌های AI Influence انجام نشد."/>
+    <string id="AIInfluence_TributePaidTooltip" text="پرداخت خراج: {KINGDOM}"/>
+    <string id="AIInfluence_TributeReceivedTooltip" text="دریافت خراج از: {KINGDOM}"/>
+    <string id="AIAction_Disembarking" text="{HERO_NAME} کشتی شما را ترک می‌کند."/>
+    <string id="AIAction_Boarding" text="{HERO_NAME} سوار کشتی شما می‌شود."/>
+    <string id="AIAction_NoShips" text="{HERO_NAME} کشتی‌ای ندارد و نمی‌تواند در دریا شما را دنبال کند."/>
+    <string id="AIInfluence_ReturnToPlayer_Title" text="{HERO_NAME} بازگشت"/>
+    <string id="AIInfluence_ReturnToPlayer_Message" text="{HERO_NAME} مأموریت شما را انجام داده و می‌خواهد با شما صحبت کند."/>
+    <string id="AIInfluence_NPCInitiativeMapBaseChance" text="احتمال پایهٔ نزدیک‌شدن لرد روی نقشه (%)"/>
+    <string id="AIInfluence_NPCInitiativeMapBaseChance_Hint" text="احتمال پایه‌ای که یک لردِ قابل‌مشاهده روی نقشهٔ جهان تصمیم بگیرد به بازیکن نزدیک شود (هر ۵ ساعت بررسی می‌شود). مقدار پیش‌فرض: ۲٪."/>
+    <string id="AIInfluence_EnableNPCMapInitiative" text="فعال‌کردن ابتکار عمل شخصیت‌ها روی نقشه"/>
+    <string id="AIInfluence_EnableNPCMapInitiative_Hint" text="به لردها اجازه می‌دهد روی نقشهٔ جهان به بازیکن نزدیک شوند؛ چه دوستانه و چه خصمانه."/>
+    <string id="AIInfluence_EnableHostileInitiative" text="فعال‌کردن ابتکار عمل خصمانه"/>
+    <string id="AIInfluence_EnableHostileInitiative_Hint" text="به لردهای دشمن اجازه می‌دهد وقتی روی نقشه به بازیکن می‌رسند، خودشان گفت‌وگو را آغاز کنند."/>
+    <string id="AIInfluence_HostileInitiativeCooldown" text="وقفهٔ میان برخوردهای خصمانه (روز)"/>
+    <string id="AIInfluence_HostileInitiativeCooldown_Hint" text="این وقفه برای لردهای دشمن و گروه‌های بدون لرد مشترک است. تا وقتی وقفه فعال باشد، به‌جای جملهٔ خودکار هوش مصنوعی، منوی معمول برخورد نمایش داده می‌شود."/>
+    <string id="AIInfluence_HostileInitiativeHeroless" text="گروه‌های بدون لرد هم آغازگر گفت‌وگو شوند"/>
+    <string id="AIInfluence_HostileInitiativeHeroless_Hint" text="اگر خاموش باشد، گروه‌های دشمن بدون لرد، مثل راهزنان، گشت‌ها، کاروان‌ها و روستاییان، وقتی به بازیکن می‌رسند دیگر گفت‌وگوی هوش مصنوعی را آغاز نمی‌کنند و منوی معمول برخورد بازی باز می‌شود. این گزینه بر لردهای دشمن تأثیری ندارد."/>
+    <string id="AIInfluence_NPCApproachingHostile" text="{NPC_NAME} با نگاهی خصمانه به شما خیره شده است..."/>
+    <string id="AIInfluence_HostileApproach" text="*طرف مقابل با حالتی خصمانه به شما نزدیک می‌شود... منتظر بمانید تا صحبت کند.* (پس از نمایش اعلان، گزینهٔ «دیدن پاسخ شخصیت» را بزنید)"/>
+    <string id="AIInfluence_NPCApproachingNeutral" text="{NPC_NAME} به شما نزدیک می‌شود..."/>
+    <string id="AIInfluence_NeutralApproach" text="*لرد به شما نزدیک می‌شود... منتظر بمانید تا صحبت کند.* (پس از نمایش اعلان، گزینهٔ «دیدن پاسخ» را بزنید)"/>
+    <string id="AIInfluence_NPCAction_SettlementCombat" text="شخصیت غیرقابل‌بازی پیش از حمله در سکونتگاه، وضعیت را بررسی می‌کند... (گفت‌وگو خودکار بسته می‌شود)"/>
+    <string id="AIInfluence_EnableResponseReadySound" text="صدای اعلان آماده‌شدن پاسخ هوش مصنوعی"/>
+    <string id="AIInfluence_EnableResponseReadySound_Hint" text="وقتی پاسخ هوش مصنوعی آماده شد و پیام آماده‌بودن شخصیت برای پاسخ نمایش داده شد، صدای اعلان پخش می‌شود."/>
+    <string id="AIInfluence_NPCAction_Attack" text="شخصیت برای حمله آماده می‌شود... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_NPCAction_FistFight" text="{NPC_NAME} آستین‌هایش را برای درگیری تن‌به‌تن بالا می‌زند... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_NPCAction_CallHelp" text="{NPC_NAME} کمک می‌خواهد... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_NPCAction_Leave" text="{NPC_NAME} می‌رود... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_NPCAction_Navigate" text="{NPC_NAME} شما را نزد کسی می‌برد... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_NPCAction_TalkToNpc" text="{NPC_NAME} برای صحبت با شخصی می‌رود... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_NPCAction_Stay" text="{NPC_NAME} همین‌جا منتظر می‌ماند... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_NPCAction_Surrender" text="شخصیت تصمیم می‌گیرد تسلیم شود... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_NPCAction_Marriage" text="مراسم ازدواج پس از پایان گفت‌وگو انجام می‌شود... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_NPCAction_Death" text="شخصیت آخرین لحظات زندگی‌اش را می‌گذراند... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_PlayerSurrender" text="شما به {npcName} تسلیم شدید... (پاسخ را بخوانید یا گوش کنید و برای ادامه دکمه را بزنید)"/>
+    <string id="AIInfluence_GroupConversation_Hint" text="گفت‌وگوی گروهی: ALT + T — صحبت با شخصیت‌های نزدیک، ALT + G — پایان‌دادن"/>
+    <string id="AIInfluence_GroupConversation_STT_Hint" text="گفت‌وگوی گروهی: کلید {KEY} را نگه دارید و نزدیک شخصیت‌ها صحبت کنید."/>
+    <string id="AIInfluence_GroupConversation_GazeHint" text="گفت‌وگوی گروهی: به یک شخصیت نگاه کنید و ALT + T را بزنید تا خطابش کنید؛ ALT + G — پایان‌دادن"/>
+    <string id="AIInfluence_GroupConversation_STT_GazeHint" text="گفت‌وگوی گروهی: به یک شخصیت نگاه کنید، کلید {KEY} را نگه دارید و صحبت کنید."/>
+    <string id="AIInfluence_GroupConversation_SpeakingTo" text="هم‌صحبت: {NPC_NAME}."/>
+    <string id="AIInfluence_GroupConversation_TitleTo" text="خطاب به: {NPC_NAME}"/>
+    <string id="AIInfluence_GroupConversation_DescriptionTo" text="برای خطاب‌کردن شخصی دیگر، جمله‌تان را با نام او شروع کنید."/>
+    <string id="AIGroup_NPC_Joined" text="{NPC_NAME} به گفت‌وگو پیوست."/>
+    <string id="AIGroup_No_One_Nearby" text="هیچ‌کس در نزدیکی نیست."/>
+    <string id="AIGroup_NPC_Left" text="{NPC_NAME} گفت‌وگو را ترک کرد."/>
+    <string id="AIGroup_NPC_Leaves" text="{NPC_NAME} می‌رود."/>
+    <string id="AIGroup_NPC_Attacks" text="{NPC_NAME} به شما حمله می‌کند!"/>
+    <string id="AIGroup_NPC_Attacks_NPC" text="{ATTACKER_NAME} به {TARGET_NAME} حمله می‌کند!"/>
+    <string id="AIGroup_Fight_Brawl" text="{ATTACKER_NAME} و {TARGET_NAME} با مشت به جان هم افتادند!"/>
   </strings>
 </base>
