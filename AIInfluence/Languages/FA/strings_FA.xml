@@ -104,5 +104,71 @@
     <string id="AIInfluence_MapTalk_Unavailable" text="بازکردن صحنه در این مکان ممکن نشد."/>
     <string id="AIInfluence_MapTalk_OrdersOn" text="فرمان‌ها: روشن (F1 تا F7). برای آزادکردن نیروها F12 را بزنید."/>
     <string id="AIInfluence_MapTalk_OrdersOff" text="آزاد. برای صدور فرمان‌ها F12 را بزنید."/>
+      <string id="AIInfluence_EnableAmbientNpcConversations" text="فعال‌کردن گفت‌وگوهای خودجوش شخصیت‌ها"/>
+    <string id="AIInfluence_EnableAmbientNpcConversations_Hint" text="به شخصیت‌های غیرقابل‌بازیِ نزدیک اجازه می‌دهد گاهی خودشان گفت‌وگوهای کوتاهی با یکدیگر شروع کنند."/>
+    <string id="AIInfluence_AmbientNpcConversationCheckInterval" text="فاصلهٔ بررسی گفت‌وگوهای خودجوش"/>
+    <string id="AIInfluence_AmbientNpcConversationCheckInterval_Hint" text="فاصلهٔ زمانی بین تلاش‌ها برای شروع یک گفت‌وگوی خودجوش میان شخصیت‌ها، بر حسب ثانیه. مقدار پیش‌فرض: ۴۵."/>
+    <string id="AIInfluence_AmbientNpcConversationPlayerRadius" text="شعاع گفت‌وگوهای خودجوش نسبت به بازیکن"/>
+    <string id="AIInfluence_AmbientNpcConversationPlayerRadius_Hint" text="گفت‌وگوهای خودجوش فقط در این فاصله از بازیکن شروع می‌شوند و نزدیک‌شدن افراد به گفت‌وگو هم فقط در همین محدوده انجام می‌شود؛ هر دو هم‌صحبت، فردی که نزدیک می‌شود و خود گفت‌وگو باید در این محدوده باشند. مقدار پیش‌فرض: ۳۰."/>
+    <string id="AIInfluence_AmbientNpcConversationMaxExchanges" text="حداکثر تعداد جمله‌های گفت‌وگوی خودجوش"/>
+    <string id="AIInfluence_AmbientNpcConversationMaxExchanges_Hint" text="بیشترین تعداد جمله در یک گفت‌وگوی خودجوش میان شخصیت‌ها؛ البته گفت‌وگو ممکن است زودتر هم تمام شود، اگر حرف دیگری برای گفتن نمانده باشد. مقدار پیش‌فرض: ۱۰."/>
+    <string id="AIInfluence_AmbientNpcConversationApproachDistance" text="فاصلهٔ نزدیک‌شدن برای گفت‌وگوی خودجوش"/>
+    <string id="AIInfluence_AmbientNpcConversationApproachDistance_Hint" text="دو شخصیت در چه فاصله‌ای از هم به‌اندازهٔ کافی نزدیک محسوب می‌شوند تا گفت‌وگوی خودجوش را شروع کنند. مقدار پیش‌فرض: ۲٫۵."/>
+    <string id="AIInfluence_AmbientNpcConversationPairCooldown" text="وقفهٔ تکرار گفت‌وگوی خودجوش"/>
+    <string id="AIInfluence_AmbientNpcConversationPairCooldown_Hint" text="پس از پایان یک گفت‌وگوی خودجوش، چند ثانیه باید بگذرد تا گفت‌وگوی تازه‌ای شروع شود. دو شخصیتی که با هم حرف زده‌اند، تا مدتی تمایل کمتری به شروع دوبارهٔ گفت‌وگو با یکدیگر دارند. مقدار پیش‌فرض: ۱۸۰."/>
+    <string id="AIInfluence_AmbientNpcConversationMaxMembers" text="حداکثر اعضای گفت‌وگوی خودجوش"/>
+    <string id="AIInfluence_AmbientNpcConversationMaxMembers_Hint" text="تعداد افرادی که می‌توانند در یک گفت‌وگوی خودجوش حضور داشته باشند؛ دو نفری که گفت‌وگو را شروع کرده‌اند به‌علاوهٔ کسانی که خودشان نزدیک می‌شوند، دعوت می‌شوند یا میان حرف می‌پرند. فردی که در راه پیوستن به گروه است هم یک جایگاه را اشغال می‌کند. اگر شما به چنین گفت‌وگویی نزدیک شوید، سقف تعداد اعضای گفت‌وگوی خودتان اعمال می‌شود. مقدار پیش‌فرض: ۴."/>
+    <string id="AIInfluence_Group_AIConfiguration" text="تنظیمات هوش مصنوعی"/>
+    <string id="AIInfluence_AIModel" text="مدل هوش مصنوعی"/>
+    <string id="AIInfluence_AIModel_Hint" text="مدل هوش مصنوعی مورد استفاده برای گفت‌وگوها را مشخص کنید؛ برای نمونه gpt-3.5-turbo یا gpt-4."/>
+    <string id="AIInfluence_ApiKey" text="کلید API اوپن‌روتر"/>
+    <string id="AIInfluence_ApiKey_Hint" text="کلید API اوپن‌روتر خود را وارد کنید."/>
+    <string id="AIInfluence_Group_Prompt" text="تنظیمات دستورالعمل"/>
+    <string id="AIInfluence_PromptMaxHistory" text="حداکثر طول تاریخچهٔ گفت‌وگو"/>
+    <string id="AIInfluence_PromptMaxHistory_Hint" text="تعداد پیام‌های پایانی که همیشه در دستورالعمل هوش مصنوعی قرار می‌گیرند (۱ تا ۳۰۰). اگر تاریخچه طولانی‌تر باشد، قابلیت RAG بخش‌های مرتبط از پیام‌های قدیمی‌تر را اضافه می‌کند؛ برای این کار به بک‌اند Player2 نیاز است."/>
+    <string id="AIInfluence_PromptIncludeEvents" text="گنجاندن رویدادهای اخیر"/>
+    <string id="AIInfluence_PromptIncludeEvents_Hint" text="رویدادهایی مانند جنگ‌ها و مسابقات را مطابق تنظیم «مدت نگهداری رویدادهای اخیر» به دستورالعمل اضافه می‌کند. خاموش‌کردن این گزینه حجم دستورالعمل را کاهش می‌دهد."/>
+    <string id="AIInfluence_PromptSensitiveTrust" text="حداقل اعتماد برای اطلاعات محرمانه"/>
+    <string id="AIInfluence_PromptSensitiveTrust_Hint" text="حداقل میزان اعتماد (۰ تا ۱) لازم برای صحبت دربارهٔ موضوعات محرمانه، مثل نیروها و نقشه‌ها. هرچه این مقدار بالاتر باشد، شخصیت‌ها محتاط‌تر می‌شوند."/>
+    <string id="AIInfluence_PromptSecretTrust" text="حداقل اعتماد برای اطلاعات سری"/>
+    <string id="AIInfluence_PromptSecretTrust_Hint" text="حداقل میزان اعتماد (۰ تا ۱) لازم برای فاش‌کردن رازها، مثل نقاط ضعف و اتحادها. هرچه این مقدار بالاتر باشد، شخصیت‌ها رازدارتر می‌شوند."/>
+    <string id="AIInfluence_PromptEnableQuests" text="هوش مصنوعی مأموریت بسازد"/>
+    <string id="AIInfluence_PromptEnableQuests_Hint" text="اگر روشن باشد، هوش مصنوعی می‌تواند برای بازیکن مأموریت بسازد و دستورالعمل‌های ساخت، تکمیل و شکست مأموریت‌ها را دریافت می‌کند. خاموش‌کردن این گزینه حجم دستورالعمل را کاهش می‌دهد."/>
+    <string id="AIInfluence_PromptUseAsterisks" text="استفاده از ستاره برای توصیف کنش‌ها"/>
+    <string id="AIInfluence_PromptUseAsterisks_Hint" text="به شخصیت‌ها اجازه می‌دهد برای توصیف کارهایی که انجام می‌دهند یا وضعیت اطرافشان از *ستاره* استفاده کنند؛ مثلاً *درحالی‌که سوار اسبم، به مردی که نزدیک می‌شود نگاه می‌کنم*. اگر خاموش باشد، پاسخ‌ها فقط شامل دیالوگ خواهند بود و توصیف صحنه‌ای ندارند."/>
+    <string id="AIInfluence_EnableConversationGestures" text="ژست و حالت چهره"/>
+    <string id="AIInfluence_EnableConversationGestures_Hint" text="شخصیت‌ها برای هر جمله، حالت چهره و حرکت مناسبی انتخاب می‌کنند؛ مثل سر تکان‌دادن، شانه بالا انداختن، توضیح‌دادن، اشاره‌کردن، تهدیدکردن یا سلام‌دادن. بازی این حرکات را در گفت‌وگوهای روی نقشه، پنجرهٔ مکالمه و گفت‌وگوهای شهر و میخانه اجرا می‌کند. حتی بدون صدا هم کار می‌کند. اگر خاموش باشد، این اطلاعات درخواست نمی‌شوند و شخصیت‌ها در حالت عادی می‌ایستند. مقدار پیش‌فرض: روشن."/>
+    <string id="AIInfluence_PromptLieStrictness" text="سخت‌گیری در تشخیص دروغ"/>
+    <string id="AIInfluence_PromptLieStrictness_Hint" text="میزان سخت‌گیری شخصیت‌ها در تشخیص دروغ (۰ تا ۱)؛ مقدار بالاتر یعنی بدگمانی بیشتر. هر شخصیت ساده‌لوحیِ مخصوص خودش را دارد که هوش مصنوعی هنگام ساخت شخصیت تعیین می‌کند؛ این مقدار فقط تا زمانی اعمال می‌شود که برای آن شخصیت، مقدار جداگانه‌ای ثبت نشده باشد."/>
+    <string id="AIInfluence_PromptMinResponseLength" text="حداقل طول پاسخ (پنجرهٔ گفت‌وگو)"/>
+    <string id="AIInfluence_PromptMinResponseLength_Hint" text="کوتاه‌ترین پاسخی که از هوش مصنوعی برای شخصیت‌ها در پنجرهٔ گفت‌وگو و هنگام شروع خودجوش مکالمه درخواست می‌شود (۰ تا ۱۰۰۰ نویسه). طول نامه‌ها تنظیم جداگانه‌ای دارد: «ابتکار عمل شخصیت‌ها ← نامه‌های شخصیت‌ها و درخواست گفت‌وگو»."/>
+    <string id="AIInfluence_PromptMaxResponseLength" text="حداکثر طول پاسخ (پنجرهٔ گفت‌وگو)"/>
+    <string id="AIInfluence_PromptMaxResponseLength_Hint" text="بلندترین پاسخی که از هوش مصنوعی برای شخصیت‌ها در پنجرهٔ گفت‌وگو و هنگام شروع خودجوش مکالمه درخواست می‌شود (۰ تا ۱۰۰۰ نویسه). طول نامه‌ها تنظیم جداگانه‌ای دارد: «ابتکار عمل شخصیت‌ها ← نامه‌های شخصیت‌ها و درخواست گفت‌وگو». اگر حداقل از حداکثر بیشتر باشد، مقدار حداکثر ملاک قرار می‌گیرد."/>
+    <string id="AIInfluence_PromptGroupMinResponseLength" text="حداقل طول جمله (گفت‌وگوی گروهی)"/>
+    <string id="AIInfluence_PromptGroupMinResponseLength_Hint" text="کوتاه‌ترین جمله‌ای که از هوش مصنوعی در گفت‌وگوهای گروهی درخواست می‌شود؛ چه گفتار صوتی یا تبدیل گفتار به متن در گروه باشد و چه پاسخ شخصیت‌ها به یکدیگر (۰ تا ۳۰۰ نویسه)."/>
+    <string id="AIInfluence_PromptGroupMaxResponseLength" text="حداکثر طول جمله (گفت‌وگوی گروهی)"/>
+    <string id="AIInfluence_PromptGroupMaxResponseLength_Hint" text="بلندترین جمله‌ای که از هوش مصنوعی در گفت‌وگوهای گروهی درخواست می‌شود؛ چه گفتار صوتی یا تبدیل گفتار به متن در گروه باشد و چه پاسخ شخصیت‌ها به یکدیگر (۰ تا ۳۰۰ نویسه). اگر حداقل از حداکثر بیشتر باشد، مقدار حداکثر ملاک قرار می‌گیرد."/>
+    <string id="AIInfluence_PromptIncludeFriends" text="گنجاندن دوستان شخصیت‌ها"/>
+    <string id="AIInfluence_PromptIncludeFriends_Hint" text="فهرست دوستان شخصیت را به دستورالعمل هوش مصنوعی اضافه می‌کند. خاموش‌کردن این گزینه حجم دستورالعمل را کاهش می‌دهد."/>
+    <string id="AIInfluence_PromptMaxFriends" text="حداکثر تعداد دوستان"/>
+    <string id="AIInfluence_PromptMaxFriends_Hint" text="بیشترین تعداد دوستان هر شخصیت که در دستورالعمل گنجانده می‌شوند (۱ تا ۵۰). این مقدار اندازهٔ فهرست دوستان را محدود می‌کند."/>
+    <string id="AIInfluence_PromptMaxEnemies" text="حداکثر تعداد دشمنان"/>
+    <string id="AIInfluence_PromptMaxEnemies_Hint" text="بیشترین تعداد دشمنان هر شخصیت که در دستورالعمل گنجانده می‌شوند (۱ تا ۵۰). این مقدار اندازهٔ فهرست دشمنان را محدود می‌کند."/>
+    <string id="AIInfluence_PromptInternalThoughts" text="فعال‌کردن افکار درونی هوش مصنوعی (آزمایشی)"/>
+    <string id="AIInfluence_PromptInternalThoughts_Hint" text="قابلیتی آزمایشی: هوش مصنوعی پیش از پاسخ‌دادن، انگیزه‌ها، احساسات و کشمکش‌های درونی شخصیت را بررسی می‌کند. این کار نقش‌آفرینی را عمیق‌تر و ظریف‌تر می‌کند، اما ممکن است زمان پاسخ را ۱۰ تا ۳۰ درصد افزایش دهد. افکار درونی هوش مصنوعی برای خطایابی در گزارش ثبت می‌شوند، ولی به بازیکن نمایش داده نخواهند شد."/>
+    <string id="AIInfluence_UseAdvancedTrust" text="استفاده از سیستم پیشرفتهٔ اعتماد"/>
+    <string id="AIInfluence_UseAdvancedTrust_Hint" text="محاسبهٔ پیشرفتهٔ اعتماد را فعال می‌کند؛ این محاسبه بر اساس رابطه‌ها، تعامل‌ها، آشنایی و دروغ‌گویی انجام می‌شود. اگر خاموش باشد، میزان اعتماد همان مقدار رابطه خواهد بود."/>
+    <string id="AIInfluence_InteractionTrustBonus" text="افزایش اعتماد به‌ازای تعامل"/>
+    <string id="AIInfluence_InteractionTrustBonus_Hint" text="میزان اعتمادی که در حالت پیشرفته، به‌ازای هر تعامل با یک شخصیت غیرقابل‌بازی به دست می‌آید (۰٫۰۱ تا ۰٫۰۳)."/>
+    <string id="AIInfluence_FamiliarityTrustBonus" text="افزایش اعتماد به‌خاطر آشنایی"/>
+    <string id="AIInfluence_FamiliarityTrustBonus_Hint" text="در حالت پیشرفته، اگر شخصیت هویت بازیکن را بشناسد، این مقدار به اعتماد او اضافه می‌شود (۰٫۰ تا ۰٫۲)."/>
+    <string id="AIInfluence_MinLieTrustPenalty" text="حداقل جریمهٔ اعتماد برای دروغ"/>
+    <string id="AIInfluence_MinLieTrustPenalty_Hint" text="حداقل میزان کاهش اعتماد هنگام تشخیص دروغ در حالت پیشرفته (۰٫۰۵ تا ۰٫۱)."/>
+    <string id="AIInfluence_MaxLieTrustPenalty" text="حداکثر جریمهٔ اعتماد برای دروغ"/>
+    <string id="AIInfluence_MaxLieTrustPenalty_Hint" text="حداکثر میزان کاهش اعتماد هنگام تشخیص دروغ در حالت پیشرفته (۰٫۱ تا ۰٫۲)."/>
+    <string id="AIInfluence_MinLieRelationPenalty" text="حداقل جریمهٔ رابطه برای دروغ"/>
+    <string id="AIInfluence_MinLieRelationPenalty_Hint" text="حداقل میزان کاهش رابطه هنگام تشخیص دروغ (۱ تا ۵)."/>
+    <string id="AIInfluence_MaxLieRelationPenalty" text="حداکثر جریمهٔ رابطه برای دروغ"/>
+    <string id="AIInfluence_MaxLieRelationPenalty_Hint" text="حداکثر میزان کاهش رابطه هنگام تشخیص دروغ (۵ تا ۱۰)."/>
   </strings>
 </base>
