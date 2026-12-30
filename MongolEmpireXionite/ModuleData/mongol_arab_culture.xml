@@ -1,0 +1,427 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SPCultures><Culture id="arab" name="{=be_arab}Arab" is_main_culture="true" color="0xff1f6f3f" color2="0xfff5e6c8" elite_basic_troop="NPCCharacter.arab_ashab_cataphract" basic_troop="NPCCharacter.arab_tribesman" melee_militia_troop="NPCCharacter.arab_militia_spearman" ranged_militia_troop="NPCCharacter.arab_militia_archer" melee_elite_militia_troop="NPCCharacter.arab_militia_veteran_spearman" ranged_elite_militia_troop="NPCCharacter.arab_militia_veteran_archer" can_have_settlement="true" start_point_position_x="1086.73" start_point_position_y="640.0" villager_party_template="PartyTemplate.villager_arab_template" default_party_template="PartyTemplate.kingdom_hero_party_arab_template" encounter_background_mesh="encounter_aserai" faction_banner_key="11.10.10.1536.1536.764.764.1.0.0.461.11.11.497.497.764.764.1.0.0" militia_party_template="PartyTemplate.militia_arab_template" rebels_party_template="PartyTemplate.rebels_arab_template" vassal_reward_party_template="PartyTemplate.vassal_reward_troops_arab_template" text="{=be_arab_desc}The Arabs of the Rāshidūn age — the tribes of the Ḥijāz and Najd who, having followed the Prophet, rode out of Medina in the year 12 to carry the new faith beyond the peninsula. Within a generation their armies had broken the Sassanid and the Roman East at Yarmouk and al-Qādisiyya, and their horsemen watered at the Nile, the Tigris and the Oxus. The clan reckons its honour in blood and lineage, the desert is its teacher, and the sword, the camel and the word are its wealth." tournament_master="NPCCharacter.tournament_master_salihid" villager="NPCCharacter.villager_salihid" caravan_master="NPCCharacter.caravan_master_salihid" armed_trader="NPCCharacter.armed_trader_salihid" caravan_guard="NPCCharacter.caravan_guard_salihid" veteran_caravan_guard="NPCCharacter.veteran_caravan_guard_salihid" prison_guard="NPCCharacter.prison_guard_salihid" guard="NPCCharacter.guard_salihid" blacksmith="NPCCharacter.blacksmith_salihid" weaponsmith="NPCCharacter.weaponsmith_salihid" townswoman="NPCCharacter.townswoman_salihid" townswoman_infant="NPCCharacter.townswoman_infant_salihid" townswoman_child="NPCCharacter.townswoman_child_salihid" townswoman_teenager="NPCCharacter.townswoman_teenager_salihid" townsman="NPCCharacter.townsman_salihid" townsman_infant="NPCCharacter.townsman_infant_salihid" townsman_child="NPCCharacter.townsman_child_salihid" townsman_teenager="NPCCharacter.townsman_teenager_salihid" village_woman="NPCCharacter.village_woman_salihid" villager_male_child="NPCCharacter.villager_child_salihid" villager_male_teenager="NPCCharacter.villager_teenager_salihid" villager_female_child="NPCCharacter.village_woman_child_salihid" villager_female_teenager="NPCCharacter.village_woman_teenager_salihid" ransom_broker="NPCCharacter.ransom_broker_salihid" gangleader_bodyguard="NPCCharacter.gangleader_bodyguard_salihid" merchant_notary="NPCCharacter.merchant_notary_salihid" artisan_notary="NPCCharacter.artisan_notary_salihid" preacher_notary="NPCCharacter.preacher_notary_salihid" rural_notable_notary="NPCCharacter.rural_notable_notary_salihid" shop_worker="NPCCharacter.shop_worker_salihid" tavernkeeper="NPCCharacter.tavernkeeper_salihid" taverngamehost="NPCCharacter.taverngamehost_salihid" musician="NPCCharacter.musician_salihid" tavern_wench="NPCCharacter.tavern_wench_salihid" armorer="NPCCharacter.armorer_salihid" horseMerchant="NPCCharacter.horseMerchant_salihid" barber="NPCCharacter.barber_salihid" merchant="NPCCharacter.merchant_salihid" beggar="NPCCharacter.beggar_salihid" female_beggar="NPCCharacter.female_beggar_salihid" female_dancer="NPCCharacter.female_dancer_salihid" gear_practice_dummy="NPCCharacter.gear_practice_dummy_salihid" weapon_practice_stage_1="NPCCharacter.weapon_practice_stage_1_salihid" weapon_practice_stage_2="NPCCharacter.weapon_practice_stage_2_salihid" weapon_practice_stage_3="NPCCharacter.weapon_practice_stage_3_salihid" gear_dummy="NPCCharacter.gear_dummy_salihid" board_game_type="Seega" settlement_patrol_template_level_1="PartyTemplate.patrol_party_arab_template_level_1" settlement_patrol_template_level_2="PartyTemplate.patrol_party_arab_template_level_2" settlement_patrol_template_level_3="PartyTemplate.patrol_party_arab_template_level_3" default_battle_equipment_roster="EquipmentRoster.civ_template_default_arab" default_civilian_equipment_roster="EquipmentRoster.civ_template_default_arab" default_stealth_equipment_roster="EquipmentRoster.civ_template_default_arab" duel_preset_equipment_roster="EquipmentRoster.duel_preset_template_arab" marriage_bride_equipment_roster="EquipmentRoster.marriage_female_cutscene_template_arab" default_character_creation_body_property="BodyProperty.default_character_creation_body_property_salihid">
+	<caravan_party_templates>
+		<caravan_party_template id="PartyTemplate.caravan_arab_template"/>
+	</caravan_party_templates>
+	<elite_caravan_party_templates>
+		<caravan_party_template id="PartyTemplate.elite_caravan_arab_template"/>
+	</elite_caravan_party_templates>
+	<available_ship_hulls/>
+	<vassal_reward_items>
+		<item id="Item.steppe_war_bow"/>
+	</vassal_reward_items>
+	<banner_bearer_replacement_weapons>
+		<item id="Item.be_sarmatian_spatha_1"/>
+		<item id="Item.be_sarmatian_spatha_2"/>
+		<item id="Item.be_sarmatian_spatha_3"/>
+		<item id="Item.be_sarmatian_axe_3"/>
+	</banner_bearer_replacement_weapons>
+	<default_policies>
+		<policy id="policy_royal_guard"/>
+		<policy id="policy_noble_retinues"/>
+		<policy id="policy_cantons"/>
+		<policy id="policy_lords_privy_council"/>
+		<policy id="policy_lawspeakers"/>
+	</default_policies>
+	<male_names>
+		<name name="{=Aban}Aban"/>
+		<name name="{=Abbad}Abbad"/>
+		<name name="{=Abdus}Abdus"/>
+		<name name="{=Ahmad}Ahmad"/>
+		<name name="{=Ali}Ali"/>
+		<name name="{=Allan}Allan"/>
+		<name name="{=Alqamah}Alqamah"/>
+		<name name="{=Ammar}Ammar"/>
+		<name name="{=Amr}Amr"/>
+		<name name="{=Anas}Anas"/>
+		<name name="{=Aqil}Aqil"/>
+		<name name="{=Arubah}Arubah"/>
+		<name name="{=Asim}Asim"/>
+		<name name="{=Ata}Ata"/>
+		<name name="{=Aws}Aws"/>
+		<name name="{=Ayyub}Ayyub"/>
+		<name name="{=Babak}Babak"/>
+		<name name="{=Bakkar}Bakkar"/>
+		<name name="{=Bakr}Bakr"/>
+		<name name="{=Bashshar}Bashshar"/>
+		<name name="{=Baybars}Baybars"/>
+		<name name="{=Bilal}Bilal"/>
+		<name name="{=Bishr}Bishr"/>
+		<name name="{=Bundar}Bundar"/>
+		<name name="{=Dabbah}Dabbah"/>
+		<name name="{=Daffafah}Daffafah"/>
+		<name name="{=Dahhak}Dahhak"/>
+		<name name="{=Damdam}Damdam"/>
+		<name name="{=Dawud}Dawud"/>
+		<name name="{=Dhamar}Dhamar"/>
+		<name name="{=Dirar}Dirar"/>
+		<name name="{=Durayd}Durayd"/>
+		<name name="{=Fadl}Fadl"/>
+		<name name="{=Farras}Farras"/>
+		<name name="{=Fudayl}Fudayl"/>
+		<name name="{=Geshem}Geshem"/>
+		<name name="{=Ghalib}Ghalib"/>
+		<name name="{=Ghassan}Ghassan"/>
+		<name name="{=Habib}Habib"/>
+		<name name="{=Hakam}Hakam"/>
+		<name name="{=Hakim}Hakim"/>
+		<name name="{=Hamdan}Hamdan"/>
+		<name name="{=Hamdun}Hamdun"/>
+		<name name="{=Hamid}Hamid"/>
+		<name name="{=Hammad}Hammad"/>
+		<name name="{=Hamzah}Hamzah"/>
+		<name name="{=Harb}Harb"/>
+		<name name="{=Harthamah}Harthamah"/>
+		<name name="{=Harun}Harun"/>
+		<name name="{=Hasan}Hasan"/>
+		<name name="{=Hashim}Hashim"/>
+		<name name="{=Hassan}Hassan"/>
+		<name name="{=Hatem}Hatem"/>
+		<name name="{=Hayu}Hayu"/>
+		<name name="{=Herjes}Herjes"/>
+		<name name="{=Hilal}Hilal"/>
+		<name name="{=Hisham}Hisham"/>
+		<name name="{=Hujr}Hujr"/>
+		<name name="{=Humayd}Humayd"/>
+		<name name="{=Hunayn}Hunayn"/>
+		<name name="{=Husayn}Husayn"/>
+		<name name="{=Idris}Idris"/>
+		<name name="{=Ilyafa}Ilyafa"/>
+		<name name="{=Imran}Imran"/>
+		<name name="{=Isa}Isa"/>
+		<name name="{=Ishaq}Ishaq"/>
+		<name name="{=Isma’il}Isma’il"/>
+		<name name="{=Iyas}Iyas"/>
+		<name name="{=Jabir}Jabir"/>
+		<name name="{=Jahm}Jahm"/>
+		<name name="{=Jarwal}Jarwal"/>
+		<name name="{=Ja’far}Ja’far"/>
+		<name name="{=Jibril}Jibril"/>
+		<name name="{=Kamil}Kamil"/>
+		<name name="{=Khalaf}Khalaf"/>
+		<name name="{=Khalid}Khalid"/>
+		<name name="{=Khalil}Khalil"/>
+		<name name="{=Khattab}Khattab"/>
+		<name name="{=Khuzaymah}Khuzaymah"/>
+		<name name="{=Labed}Labed"/>
+		<name name="{=Labid}Labid"/>
+		<name name="{=Mahmud}Mahmud"/>
+		<name name="{=Malik}Malik"/>
+		<name name="{=Mansur}Mansur"/>
+		<name name="{=Marwan}Marwan"/>
+		<name name="{=Maslamah}Maslamah"/>
+		<name name="{=Maymun}Maymun"/>
+		<name name="{=Ma’bad}Ma’bad"/>
+		<name name="{=Ma’n}Ma’n"/>
+		<name name="{=Ma’qil}Ma’qil"/>
+		<name name="{=Mikha’il}Mikha’il"/>
+		<name name="{=Mishal}Mishal"/>
+		<name name="{=Mughirah}Mughirah"/>
+		<name name="{=Mujahid}Mujahid"/>
+		<name name="{=Munqidh}Munqidh"/>
+		<name name="{=Muqatil}Muqatil"/>
+		<name name="{=Musa}Musa"/>
+		<name name="{=Muslim}Muslim"/>
+		<name name="{=Muzahim}Muzahim"/>
+		<name name="{=Mu’adh}Mu’adh"/>
+		<name name="{=Mu’ammar"/>
+		<name name="{=Mu’awiyah"/>
+		<name name="{=Nafi}Nafi"/>
+		<name name="{=Najdah}Najdah"/>
+		<name name="{=Nasr}Nasr"/>
+		<name name="{=Nuh}Nuh"/>
+		<name name="{=Nusayr}Nusayr"/>
+		<name name="{=Qatadah}Qatadah"/>
+		<name name="{=Qays}Qays"/>
+		<name name="{=Qudamah}Qudamah"/>
+		<name name="{=Qurrah}Qurrah"/>
+		<name name="{=Qutaybah}Qutaybah"/>
+		<name name="{=Rabi’a}Rabi’a"/>
+		<name name="{=Rafi}Rafi"/>
+		<name name="{=Ramadan}Ramadan"/>
+		<name name="{=Rashid}Rashid"/>
+		<name name="{=Rawh}Rawh"/>
+		<name name="{=Razin}Razin"/>
+		<name name="{=Ru’bah}Ru’bah"/>
+		<name name="{=Sabur}Sabur"/>
+		<name name="{=Sadaqah}Sadaqah"/>
+		<name name="{=Safwan}Safwan"/>
+		<name name="{=Sahl}Sahl"/>
+		<name name="{=Salamah}Salamah"/>
+		<name name="{=Salih}Salih"/>
+		<name name="{=Salim}Salim"/>
+		<name name="{=Salm}Salm"/>
+		<name name="{=Sandi}Sandi"/>
+		<name name="{=Sawwar}Sawwar"/>
+		<name name="{=Sayf}Sayf"/>
+		<name name="{=Sa’d}Sa’d"/>
+		<name name="{=Sa’id}Sa’id"/>
+		<name name="{=Shabib}Shabib"/>
+		<name name="{=Shaheer}Shaheer"/>
+		<name name="{=Shahib}Shahib"/>
+		<name name="{=Shahid}Shahid"/>
+		<name name="{=Shahin}Shahin"/>
+		<name name="{=Shaybah}Shaybah"/>
+		<name name="{=Shihab}Shihab"/>
+		<name name="{=Shuqayr}Shuqayr"/>
+		<name name="{=Shu’ayb}Shu’ayb"/>
+		<name name="{=Sinan}Sinan"/>
+		<name name="{=Sufyan}Sufyan"/>
+		<name name="{=Sulaym}Sulaym"/>
+		<name name="{=Surayj}Surayj"/>
+		<name name="{=Tahir}Tahir"/>
+		<name name="{=Talhah}Talhah"/>
+		<name name="{=Talib}Talib"/>
+		<name name="{=Tamman}Tamman"/>
+		<name name="{=Tawbah}Tawbah"/>
+		<name name="{=Thabet}Thabet"/>
+		<name name="{=Thabit}Thabit"/>
+		<name name="{=Thawabah}Thawabah"/>
+		<name name="{=Thawr}Thawr"/>
+		<name name="{=Tha’lab}Tha’lab"/>
+		<name name="{=Tumadr}Tumadr"/>
+		<name name="{=Turfa}Turfa"/>
+		<name name="{=Ubayd}Ubayd"/>
+		<name name="{=Uday}Uday"/>
+		<name name="{=Umar}Umar"/>
+		<name name="{=Umarah}Umarah"/>
+		<name name="{=Umayyah}Umayyah"/>
+		<name name="{=Unaynah}Unaynah"/>
+		<name name="{=Uqbah}Uqbah"/>
+		<name name="{=Urwah}Urwah"/>
+		<name name="{=Usamah}Usamah"/>
+		<name name="{=Utbah}Utbah"/>
+		<name name="{=Uthman}Uthman"/>
+		<name name="{=Wada}Wada"/>
+		<name name="{=Wahb}Wahb"/>
+		<name name="{=Waqah}Waqah"/>
+		<name name="{=Wasil}Wasil"/>
+		<name name="{=Yahya}Yahya"/>
+		<name name="{=Yakub}Yakub"/>
+		<name name="{=Yamin}Yamin"/>
+		<name name="{=Yazid}Yazid"/>
+		<name name="{=Yuhanna}Yuhanna"/>
+		<name name="{=Yunus}Yunus"/>
+		<name name="{=Yusuf}Yusuf"/>
+		<name name="{=Zakariya}Zakariya"/>
+		<name name="{=Zayd}Zayd"/>
+		<name name="{=Zeyaad}Zeyaad"/>
+		<name name="{=Ziyad}Ziyad"/>
+		<name name="{=Zubayr}Zubayr"/>
+		<name name="{=Zuhayr}Zuhayr"/>
+	<name name="Harith"/><name name="Hajjaj"/><name name="Tufayl"/><name name="Abbas"/><name name="Irbad"/><name name="Nu'man"/><name name="Ward"/><name name="Burayda"/><name name="Bashir"/><name name="Jahima"/><name name="Ju'al"/><name name="Khufaf"/><name name="Khallad"/><name name="Dihya"/><name name="Subay'"/><name name="Abd al-Rahman"/><name name="Abd Allah"/><name name="Abd al-Muttalib"/><name name="Ma'iz"/><name name="Mu'attab"/><name name="Mu'ayqib"/><name name="Nawfal"/></male_names>
+	<female_names>
+		<name name="{=Abbasah}Abbasah"/>
+		<name name="{=Abdah}Abdah"/>
+		<name name="{=Ablah}Ablah"/>
+		<name name="{=Afra}Afra"/>
+		<name name="{=Ayesha}Ayesha"/>
+		<name name="{=Amimah}Amimah"/>
+		<name name="{=Aminah}Aminah"/>
+		<name name="{=Amra}Amra"/>
+		<name name="{=Arwa}Arwa"/>
+		<name name="{=Asiya}Asiya"/>
+		<name name="{=Asma}Asma"/>
+		<name name="{=Atikah}Atikah"/>
+		<name name="{=Azizah}Azizah"/>
+		<name name="{=Azzah}Azzah"/>
+		<name name="{=Banah}Banah"/>
+		<name name="{=Banuqah}Banuqah"/>
+		<name name="{=Baraka}Baraka"/>
+		<name name="{=Bilqis}Bilqis"/>
+		<name name="{=Buran}Buran"/>
+		<name name="{=Bushra}Bushra"/>
+		<name name="{=Buthaynah}Buthaynah"/>
+		<name name="{=Chiklah}Chiklah"/>
+		<name name="{=Dahah}Dahah"/>
+		<name name="{=Dananir}Dananir"/>
+		<name name="{=Duqaq}Duqaq"/>
+		<name name="{=Durra}Durra"/>
+		<name name="{=Fadl}Fadl"/>
+		<name name="{=Fatimah}Fatimah"/>
+		<name name="{=Fawz}Fawz"/>
+		<name name="{=Fazila}Fazila"/>
+		<name name="{=Ghadir}Ghadir"/>
+		<name name="{=Ghaniyah}Ghaniyah"/>
+		<name name="{=Ghaythah}Ghaythah"/>
+		<name name="{=Hababah}Hababah"/>
+		<name name="{=Hafsah}Hafsah"/>
+		<name name="{=Hakeema}Hakeema"/>
+		<name name="{=Hala}Hala"/>
+		<name name="{=Halima}Halima"/>
+		<name name="{=Hamama}Hamama"/>
+		<name name="{=Hasanah}Hasanah"/>
+		<name name="{=Hawwa}Hawwa"/>
+		<name name="{=Hind}Hind"/>
+		<name name="{=Hullah}Hullah"/>
+		<name name="{=Husn}Husn"/>
+		<name name="{=Ijliyah}Ijliyah"/>
+		<name name="{=Ilm}Ilm"/>
+		<name name="{=Inan}Inan"/>
+		<name name="{=Itimad}Itimad"/>
+		<name name="{=Izza}Izza"/>
+		<name name="{=Jaida}Jaida"/>
+		<name name="{=Jamila}Jamila"/>
+		<name name="{=Jumana}Jumana"/>
+		<name name="{=Juml}Juml"/>
+		<name name="{=Juwayriyyah}Juwayriyyah"/>
+		<name name="{=Kasif}Kasif"/>
+		<name name="{=Khadijah}Khadijah"/>
+		<name name="{=Khaizuran}Khaizuran"/>
+		<name name="{=Khalida}Khalida"/>
+		<name name="{=Khayra}Khayra"/>
+		<name name="{=Layla}Layla"/>
+		<name name="{=Lubaba}Lubaba"/>
+		<name name="{=Labna}Labna"/>
+		<name name="{=Mahabba}Mahabba"/>
+		<name name="{=Malak}Malak"/>
+		<name name="{=Manhalah}Manhalah"/>
+		<name name="{=Marajil}Marajil"/>
+		<name name="{=Maridah}Maridah"/>
+		<name name="{=Mariyah}Mariyah"/>
+		<name name="{=Maryam}Maryam"/>
+		<name name="{=Maymuna}Maymuna"/>
+		<name name="{=Maysun}Maysun"/>
+		<name name="{=Mayy}Mayy"/>
+		<name name="{=Muhayya}Muhayya"/>
+		<name name="{=Munisa}Munisa"/>
+		<name name="{=Munya}Munya"/>
+		<name name="{=Muti’a}Muti’a"/>
+		<name name="{=Nafisa}Nafisa"/>
+		<name name="{=Naila}Naila"/>
+		<name name="{=Nalkah}Nalkah"/>
+		<name name="{=Nu'm}Nu'm"/>
+		<name name="{=Nusayba}Nusayba"/>
+		<name name="{=Nuwwar}Nuwwar"/>
+		<name name="{=Qabul}Qabul"/>
+		<name name="{=Qaribah}Qaribah"/>
+		<name name="{=Rabab}Rabab"/>
+		<name name="{=Rabia}Rabia"/>
+		<name name="{=Rahmat}Rahmat"/>
+		<name name="{=Ramlah}Ramlah"/>
+		<name name="{=Rayhana}Rayhana"/>
+		<name name="{=Raym}Raym"/>
+		<name name="{=Rayya}Rayya"/>
+		<name name="{=Rudaba}Rudaba"/>
+		<name name="{=Raziya}Raziya"/>
+		<name name="{=Ruqayyah}Ruqayyah"/>
+		<name name="{=Rusa}Rusa"/>
+		<name name="{=Sabiha}Sabiha"/>
+		<name name="{=Saduf}Saduf"/>
+		<name name="{=Safiya}Safiya"/>
+		<name name="{=Safwah}Safwah"/>
+		<name name="{=Saham}Saham"/>
+		<name name="{=Sahla}Sahla"/>
+		<name name="{=Sajah}Sajah"/>
+		<name name="{=Sakan}Sakan"/>
+		<name name="{=Salamah}Salamah"/>
+		<name name="{=Salma}Salma"/>
+		<name name="{=Salsal}Salsal"/>
+		<name name="{=Sanaa}Sanaa"/>
+		<name name="{=Sara}Sara"/>
+		<name name="{=Sawda}Sawda"/>
+		<name name="{=Shaima}Shaima"/>
+		<name name="{=Shifa}Shifa"/>
+		<name name="{=Shiklah}Shiklah"/>
+		<name name="{=Suad}Suad"/>
+		<name name="{=Subh}Subh"/>
+		<name name="{=Sumayya}Sumayya"/>
+		<name name="{=Sumnah}Sumnah"/>
+		<name name="{=Thana}Thana"/>
+		<name name="{=Ulayyah}Ulayyah"/>
+		<name name="{=Umamah}Umamah"/>
+		<name name="{=Umayma}Umayma"/>
+		<name name="{=Utbah}Utbah"/>
+		<name name="{=Wahshiyah}Wahshiyah"/>
+		<name name="{=Wallada}Wallada"/>
+		<name name="{=Warwar}Warwar"/>
+		<name name="{=Zaynab}Zaynab"/>
+		<name name="{=Zebeebah}Zebeebah"/>
+		<name name="{=Zubaydah}Zubaydah"/>
+		<name name="{=Zulaikha}Zulaikha"/>
+	<name name="Kabsha"/><name name="Thubayta"/><name name="Qutayla"/><name name="Suhayma"/><name name="Muadha"/><name name="Khawla"/><name name="Umayra"/><name name="Anisa"/><name name="Saida"/><name name="Tamima"/><name name="Aqrab"/><name name="Mulayka"/><name name="Sa'ba"/><name name="Furaya"/><name name="Fakhita"/><name name="Mawiyya"/><name name="Barra"/><name name="Duba'a"/><name name="Ruqayqa"/><name name="Sakhra"/><name name="Hamna"/><name name="Judhama"/><name name="Rayta"/><name name="Huzayla"/><name name="Subay'a"/><name name="Barza"/><name name="Tumadir"/><name name="Qayla"/><name name="Khulayda"/><name name="Habibah"/><name name="Bashira"/><name name="Shumayla"/><name name="Fukayha"/><name name="Ghaziyya"/><name name="Sunbula"/><name name="Lamis"/><name name="Qubaysa"/><name name="Sulafa"/><name name="Sumayka"/><name name="Shaqiqa"/><name name="Usayma"/><name name="Athila"/><name name="Burayda"/><name name="Busra"/><name name="Buhaysa"/><name name="Jasra"/><name name="Ja'da"/><name name="Habta"/><name name="Hujja"/><name name="Khirniq"/><name name="Rughayba"/><name name="Zughayba"/><name name="Sa'da"/><name name="Suhayya"/><name name="Sharaf"/><name name="Sukhayra"/><name name="Zabya"/><name name="Umara"/><name name="Ku'ayba"/><name name="Kulthum"/><name name="Humayna"/></female_names>
+	<clan_names>
+		<name name="{=Banu Rassaan}Banu Rassaan"/>
+		<name name="{=Banu Udhrah}Banu Udhrah"/>
+		<name name="{=Banu Wahab}Banu Wahab"/>
+		<name name="{=Banu Mawahib}Banu Mawahib"/>
+		<name name="{=Banu Ghatafan}Banu Ghatafan"/>
+		<name name="{=Banu Abda}Banu Abda"/>
+	</clan_names>
+	<cultural_feats>
+		<feat id="aserai_desert_speed"/>
+		<feat id="aserai_cheaper_caravans"/>
+		<feat id="battanian_slower_construction"/>
+	</cultural_feats>
+	<possible_clan_banner_icon_ids>
+		<icon id="9071"/>
+		<icon id="9072"/>
+		<icon id="9073"/>
+		<icon id="9074"/>
+		<icon id="9075"/>
+		<icon id="9076"/>
+		<icon id="131"/>
+		<icon id="132"/>
+		<icon id="134"/>
+	</possible_clan_banner_icon_ids>
+	<notable_templates>
+		<template name="NPCCharacter.spc_wanderer_salihid_0"/>
+		<template name="NPCCharacter.spc_wanderer_salihid_1"/>
+		<template name="NPCCharacter.spc_wanderer_salihid_2"/>
+		<template name="NPCCharacter.spc_wanderer_salihid_3"/>
+		<template name="NPCCharacter.spc_wanderer_salihid_4"/>
+		<template name="NPCCharacter.spc_wanderer_salihid_5"/>
+		<template name="NPCCharacter.spc_wanderer_salihid_6"/>
+		<template name="NPCCharacter.spc_wanderer_salihid_7"/>
+		<template name="NPCCharacter.spc_wanderer_salihid_8"/>
+		<template name="NPCCharacter.spc_wanderer_salihid_9"/>
+		<template name="NPCCharacter.spc_wanderer_salihid_10"/>
+		<template name="NPCCharacter.spc_notable_salihid_merchant_1"/>
+		<template name="NPCCharacter.spc_notable_salihid_0b"/>
+		<template name="NPCCharacter.spc_notable_salihid_1"/>
+		<template name="NPCCharacter.spc_notable_salihid_1b"/>
+		<template name="NPCCharacter.spc_notable_salihid_1c"/>
+		<template name="NPCCharacter.spc_notable_salihid_2"/>
+		<template name="NPCCharacter.spc_notable_salihid_2b"/>
+		<template name="NPCCharacter.spc_notable_salihid_3"/>
+		<template name="NPCCharacter.spc_notable_salihid_4"/>
+		<template name="NPCCharacter.spc_salihid_gangleader_1"/>
+		<template name="NPCCharacter.spc_salihid_gangleader_2"/>
+		<template name="NPCCharacter.spc_salihid_gangleader_3"/>
+		<template name="NPCCharacter.spc_salihid_artisan_1"/>
+		<template name="NPCCharacter.spc_salihid_artisan_2"/>
+		<template name="NPCCharacter.spc_salihid_artisan_3"/>
+		<template name="NPCCharacter.spc_salihid_rural_notable_1"/>
+		<template name="NPCCharacter.spc_salihid_rural_notable_2"/>
+		<template name="NPCCharacter.spc_salihid_headman_1"/>
+		<template name="NPCCharacter.spc_salihid_headman_2"/>
+		<template name="NPCCharacter.spc_salihid_headman_3"/>
+	</notable_templates>
+	<lord_templates>
+		<template name="NPCCharacter.spc_salihid_leader_0"/>
+		<template name="NPCCharacter.spc_salihid_leader_1"/>
+	</lord_templates>
+	<rebellion_hero_templates>
+		<template name="NPCCharacter.spc_salihid_leader_0"/>
+		<template name="NPCCharacter.spc_salihid_leader_1"/>
+	</rebellion_hero_templates>
+	<tournament_team_templates_one_participant>
+		<template name="NPCCharacter.be_tournament_template_arab_one_participant_set_v1"/>
+		<template name="NPCCharacter.be_tournament_template_arab_one_participant_set_v2"/>
+	</tournament_team_templates_one_participant>
+	<tournament_team_templates_two_participant>
+		<template name="NPCCharacter.be_tournament_template_arab_two_participant_set_v1"/>
+		<template name="NPCCharacter.be_tournament_template_arab_two_participant_set_v2"/>
+		<template name="NPCCharacter.be_tournament_template_arab_two_participant_set_v3"/>
+	</tournament_team_templates_two_participant>
+	<tournament_team_templates_four_participant>
+		<template name="NPCCharacter.be_tournament_template_arab_four_participant_set_v1"/>
+		<template name="NPCCharacter.be_tournament_template_arab_four_participant_set_v2"/>
+		<template name="NPCCharacter.be_tournament_template_arab_four_participant_set_v3"/>
+	</tournament_team_templates_four_participant>
+	<basic_mercenary_troops>
+		<template name="NPCCharacter.arab_ashab_cataphract"/>
+		<template name="NPCCharacter.be_mercenary_kurdish_archer"/>
+	</basic_mercenary_troops>
+</Culture>
+</SPCultures>

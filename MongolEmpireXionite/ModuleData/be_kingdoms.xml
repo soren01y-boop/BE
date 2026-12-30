@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Rashidun Caliphate. Only salihid_kingdom is re-declared here, so the other 41
+     kingdoms of Burning Empires keep their own definitions. All player-facing text is
+     English and the kingdom culture is "arab".
+
+     v0.35.0: lakhmid_kingdom is deliberately NOT re-declared here, which is exactly what
+     makes its clan leader (Hero.lakhmid_lord_1_1 of clan_lakhmid_1) its only leader. Its
+     war with the Caliphate is dropped: the Lakhmid clans and lands are now part of the
+     Caliphate. -->
+<Kingdoms>
+<Kingdom id="salihid_kingdom" owner="Hero.rashidun_umar" banner_key="11.5.5.4345.4345.764.764.1.0.0" primary_banner_color="0xff1f6f3f" secondary_banner_color="0xfff5e6c8" color="FF1f6f3f" color2="FFf5e6c8" culture="Culture.arab" settlement_banner_mesh="encounter_flag_a" flag_mesh="info_screen_flags_b" name="{=*}Rashidun Caliphate" short_name="{=*}Rashidun Caliphate" title="{=*}Rashidun Caliphate" ruler_title="{=*}Amir al-Mu'minin" text="{=*}The Rashidun Caliphate — the community of the believers that rose out of the Hijaz after the death of the Prophet. In the space of a single generation the Arab tribes carried their faith beyond Arabia, and at Yarmouk and al-Qadisiyya they broke the two great empires of their age, Rome and Persia. Medina is its seat, and the Caliph is chosen by the council of the Companions." initial_home_settlement="Settlement.town_arab_medina">
+	<relationships>
+		<relationship kingdom="Kingdom.ere_kingdom" value="0" isAtWar="false"/>
+		<!-- v0.38.2: state the peace with the Lakhmid kingdom OUT LOUD.
+		     Burning Empires declares, in its own be_kingdoms.xml, that lakhmid_kingdom is at war with
+		     salihid_kingdom (value="-1" isAtWar="true"). A relationship is bilateral, and this module
+		     re-declares salihid_kingdom as the Rashidun Caliphate, so the Caliphate inherited that war
+		     against a kingdom the setup log measures as "clans=0 lords=0 settlements=0 | EMPTY-KINGDOM".
+		     Redeclaring the Caliphate does not cancel the pair, because the other half of it lives in a
+		     file this module cannot edit. Declaring the same pair here with isAtWar="false" does cancel
+		     it: this file is read after Burning Empires, and the later row for the same pair wins.
+		     EnsureNoWarWithEmptyKingdoms() in the setup code is the second net, for a save or load order
+		     where the XML row is ignored. -->
+		<relationship kingdom="Kingdom.lakhmid_kingdom" value="0" isAtWar="false"/>
+	</relationships>
+	<policies>
+		<policy id="policy_noble_retinues"/>
+		<policy id="policy_castle_charters"/>
+		<policy id="policy_kings_mercenaries"/>
+		<policy id="policy_royal_guard"/>
+	</policies>
+</Kingdom>
+</Kingdoms>

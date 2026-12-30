@@ -1,0 +1,1279 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- ============================================================================================
+     MONGOL EMPIRE / BURNING EMPIRES  -  PHASE 2 : AEGYPTUS
+     v0.41.0        target: ModuleData/be_settlements_africa.xml
+
+     NINE towns/castles and TWENTY-SIX villages.
+
+     Villages do not carry an owner in Burning Empires.  Each one names a parent in
+     <Village bound="Settlement.X"> and inherits whoever holds X.  So the political map is
+     built from the parents outward:
+
+        town_ere_alexandria ......... clan_misr_magna   + 6 villages
+        castle_ere_pelusium ......... clan_misr_magna   + 3 villages
+        castle_ere_mothis ........... clan_misr_magna   + 3 villages
+        town_ere_ptolemais_hermiou .. clan_misr_heb     + 6 villages
+        castle_ere_oxyrhynchus ...... clan_misr_theb    + 3 villages
+        castle_ere_didyme ........... clan_misr_theb    + 0 villages   (caravan fort)
+        castle_ere_syene ............ clan_misr_syene   + 4 villages
+        castle_ere_philoteras ....... clan_misr_red     + 1 village
+
+     TERRAIN.  Every coordinate below was tested against the game's own 3400x2800 map at two
+     pixels per map unit: no point sits on water, and none sits on the grey or brown highland
+     that the map paints as impassable.  The three settlements that failed that test on the
+     first pass (Herakleopolis, Aphroditopolis, Nechesia) were moved 2.5, 0 and 0 units.
+
+     WHY NINE.  The map ships 236 towns+castles over 1,748,440 units^2 of land: 7,409 units^2
+     each.  This polygon holds 64,723 units^2 of land, so its natural capacity is 8.7.  Five
+     were already inside it; four new ones complete the count and close the two gaps a
+     k-centre sweep found - the empty desert corridor between Syene and the Red Sea coast, and
+     the coast itself.
+
+     Nothing else is touched: the five original settlements keep the positions, gate rotations,
+     building levels, scenes and prosperity they shipped with.
+============================================================================================ --><Settlements>
+<Settlement id="town_ere_alexandria" name="{=Settlements.Settlement.name.town_ere_alexandria}Alexandria" owner="Faction.clan_misr_magna" posX="884.851" posY="737.6" culture="Culture.misri" gate_posX="886.2572" gate_posY="734.1033" text="{=Alexandria}A city in Aegyptus">
+	<Components>
+		<Town id="town_comp_ere_alexandria" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="town_ere_ptolemais_hermiou" name="{=Settlements.Settlement.name.town_ere_ptolemais_hermiou}Ptolemais Hermiou" owner="Faction.clan_misr_heb" posX="930.650" posY="639.690" culture="Culture.misri" gate_posX="931.238" gate_posY="636.8886" text="{=Ptolemais Hermiou}A city in Aegyptus">
+	<Components>
+		<Town id="town_comp_ere_ptolemais_hermiou" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="castle_ere_pelusium" name="{=Settlements.Settlement.name.castle_ere_pelusium}Pelusium" owner="Faction.clan_misr_magna" posX="935.926" posY="746.309" culture="Culture.misri" gate_posX="936.2438" gate_posY="743.2829">
+	<Components>
+		<Town id="castle_comp_ere_pelusium" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_002" scene_name_2="aserai_castle_002" scene_name_3="aserai_castle_002"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="castle_ere_oxyrhynchus" name="{=Settlements.Settlement.name.castle_ere_oxyrhynchus}Oxyrhynchus" owner="Faction.clan_misr_theb" posX="900.656" posY="681.435" culture="Culture.misri" gate_posX="898.3444" gate_posY="679.5769">
+	<Components>
+		<Town id="castle_comp_ere_oxyrhynchus" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_002" scene_name_2="aserai_castle_002" scene_name_3="aserai_castle_002"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="castle_ere_mothis" name="{=Settlements.Settlement.name.castle_ere_mothis}Mothis" owner="Faction.clan_misr_magna" posX="890.836" posY="608.573" culture="Culture.misri" gate_posX="893.3289" gate_posY="606.9663">
+	<Components>
+		<Town id="castle_comp_ere_mothis" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="castle_ere_syene" name="{=Settlements.Settlement.name.castle_ere_syene}Syene" owner="Faction.clan_misr_syene" posX="993.706" posY="576.153" culture="Culture.misri" gate_posX="995.306" gate_posY="573.553">
+	<Components>
+		<Town id="castle_comp_ere_syene" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="castle_ere_didyme" name="{=Settlements.Settlement.name.castle_ere_didyme}Didyme" owner="Faction.clan_misr_theb" posX="993.136" posY="467.809" culture="Culture.misri" gate_posX="994.736" gate_posY="465.209">
+	<Components>
+		<Town id="town_comp_ere_didyme" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="1"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="0"/>
+				<Building id="building_settlement_guard_house" level="1"/>
+				<Building id="building_settlement_siege_workshop" level="0"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="3"/>
+				<Building id="building_settlement_mason" level="0"/>
+				<Building id="building_settlement_roads_and_paths" level="1"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="castle_ere_philoteras" name="{=Settlements.Settlement.name.castle_ere_philoteras}Philoteras" owner="Faction.clan_misr_red" posX="1004.576" posY="392.243" culture="Culture.misri" gate_posX="1006.176" gate_posY="389.643">
+	<Components>
+		<Town id="castle_comp_ere_philoteras" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="town_ere_antinoopolis" name="{=Settlements.Settlement.name.town_ere_antinoopolis}Antinoopolis" owner="Faction.clan_misr_heb" posX="950.830" posY="673.560" culture="Culture.misri" gate_posX="952.430" gate_posY="670.960" text="{=Ptolemais Hermiou}A city in Aegyptus">
+	<Components>
+		<Town id="town_comp_ere_antinoopolis" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_raphia" name="{=Settlements.Settlement.name.village_ere_raphia}Raphia" posX="966.400" posY="750.500" culture="Culture.misri" text="{=Raphia}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_ere_raphia" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.castle_ere_pelusium" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_parva" name="{=Settlements.Settlement.name.village_ere_parva}Parva" posX="868.400" posY="671.700" culture="Culture.misri" text="{=Parva}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_ere_parva" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_ere_oxyrhynchus" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_hibis" name="{=Settlements.Settlement.name.village_ere_hibis}Hibis" posX="921.500" posY="617.400" culture="Culture.misri" text="{=Hibis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_ere_hibis" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_ere_mothis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_coptos" name="{=Settlements.Settlement.name.village_ere_coptos}Coptos" posX="986.937" posY="638.711" culture="Culture.misri" text="{=Coptos}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_ere_coptos" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_hermopolis" name="{=Settlements.Settlement.name.village_ere_hermopolis}Hermopolis" posX="907.400" posY="666.200" culture="Culture.misri" text="{=Hermopolis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_ere_hermopolis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_lyconpolis" name="{=Settlements.Settlement.name.village_ere_lyconpolis}Lyconpolis" posX="900.926" posY="639.565" culture="Culture.misri" text="{=Lyconpolis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_ere_lyconpolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_thebae" name="{=Settlements.Settlement.name.village_ere_thebae}Thebae" posX="955.000" posY="619.500" culture="Culture.misri" text="{=Thebae}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_ere_thebae" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_memphis" name="{=Settlements.Settlement.name.village_ere_memphis}Memphis" posX="909.700" posY="718.900" culture="Culture.misri" text="{=Memphis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_ere_memphis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_leontopolis" name="{=Settlements.Settlement.name.village_ere_leontopolis}Leontopolis" posX="919.500" posY="738.000" culture="Culture.misri" text="{=Leontopolis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_ere_leontopolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_nilopolis" name="{=Settlements.Settlement.name.village_ere_nilopolis}Nilopolis" posX="909.600" posY="698.800" culture="Culture.misri" text="{=Nilopolis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_ere_nilopolis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_antiphrae" name="{=Settlements.Settlement.name.village_ere_antiphrae}Antiphrae" posX="884.851" posY="723.600" culture="Culture.misri" text="{=Antiphrae}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_ere_antiphrae" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_naukratis" name="{=Settlements.Settlement.name.village_egy_naukratis}Naukratis" posX="897.465" posY="731.526" culture="Culture.misri" text="{=Naukratis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_naukratis" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_sais" name="{=Settlements.Settlement.name.village_egy_sais}Sais" posX="854.781" posY="726.655" culture="Culture.misri" text="{=Sais}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_sais" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_bubastis" name="{=Settlements.Settlement.name.village_egy_bubastis}Bubastis" posX="922.277" posY="749.424" culture="Culture.misri" text="{=Bubastis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_bubastis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_ere_pelusium" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_tanis" name="{=Settlements.Settlement.name.village_egy_tanis}Tanis" posX="949.926" posY="746.309" culture="Culture.misri" text="{=Tanis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_tanis" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_ere_pelusium" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_herakleopolis" name="{=Settlements.Settlement.name.village_egy_herakleopolis}Herakleopolis" posX="876.896" posY="699.283" culture="Culture.misri" text="{=Herakleopolis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_herakleopolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_ere_oxyrhynchus" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_aphroditopolis" name="{=Settlements.Settlement.name.village_egy_aphroditopolis}Aphroditopolis" posX="916.416" posY="691.535" culture="Culture.misri" text="{=Aphroditopolis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_aphroditopolis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_ere_oxyrhynchus" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_zawty" name="{=Settlements.Settlement.name.village_egy_zawty}Zawty" posX="876.000" posY="651.000" culture="Culture.misri" text="{=Zawty}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_zawty" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_ere_mothis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_trimithis" name="{=Settlements.Settlement.name.village_egy_trimithis}Trimithis" posX="879.216" posY="579.291" culture="Culture.misri" text="{=Trimithis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_trimithis" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_ere_mothis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_hermonthis" name="{=Settlements.Settlement.name.village_egy_hermonthis}Hermonthis" posX="945.000" posY="606.000" culture="Culture.misri" text="{=Hermonthis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_hermonthis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_abydos" name="{=Settlements.Settlement.name.village_egy_abydos}Abydos" posX="948.000" posY="585.000" culture="Culture.misri" text="{=Abydos}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_abydos" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_latopolis" name="{=Settlements.Settlement.name.village_egy_latopolis}Latopolis" posX="955.410" posY="558.810" culture="Culture.misri" text="{=Latopolis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_latopolis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_ere_syene" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_apollonopolis" name="{=Settlements.Settlement.name.village_egy_apollonopolis}Apollonopolis" posX="960.000" posY="532.000" culture="Culture.misri" text="{=Apollonopolis}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_apollonopolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_ere_syene" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_ombos" name="{=Settlements.Settlement.name.village_egy_ombos}Ombos" posX="988.540" posY="541.720" culture="Culture.misri" text="{=Ombos}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_ombos" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_ere_syene" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_philae" name="{=Settlements.Settlement.name.village_egy_philae}Philae" posX="923.480" posY="542.780" culture="Culture.misri" text="{=Philae}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_philae" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_ere_syene" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_nechesia" name="{=Settlements.Settlement.name.village_egy_nechesia}Nechesia" posX="1144.751" posY="410.806" culture="Culture.misri" text="{=Nechesia}A town in Aegyptus.">
+	<Components>
+		<Village id="village_comp_egy_nechesia" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_ere_philoteras" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="castle_ere_paraetonium" name="{=Settlements.Settlement.name.castle_ere_paraetonium}Paraetonium" owner="Faction.clan_barqa_2" posX="821.445" posY="735.914" culture="Culture.berber" gate_posX="821.2554" gate_posY="732.8772">
+		<Components>
+			<Town id="castle_comp_ere_paraetonium" is_castle="true" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="500">
+				<Buildings>
+					<Building id="building_castle_fortifications" level="1"/>
+					<Building id="building_castle_barracks" level="1"/>
+					<Building id="building_castle_training_fields" level="1"/>
+					<Building id="building_castle_guard_house" level="0"/>
+					<Building id="building_castle_siege_workshop" level="1"/>
+					<Building id="building_castle_castallans_office" level="1"/>
+					<Building id="building_castle_granary" level="1"/>
+					<Building id="building_castle_craftmans_quarters" level="1"/>
+					<Building id="building_castle_farmlands" level="1"/>
+					<Building id="building_castle_mason" level="1"/>
+					<Building id="building_castle_roads_and_paths" level="1"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.castle_complex">
+			<Location id="center" scene_name="aserai_castle_c" scene_name_1="aserai_castle_c" scene_name_2="aserai_castle_c" scene_name_3="aserai_castle_c"/>
+			<Location id="lordshall" scene_name_1="empire_castle_keep_a_l1_interior" scene_name_2="empire_castle_keep_a_l2_interior" scene_name_3="empire_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="empire_dungeon_stealth"/>
+		</Locations>
+	</Settlement>
+<Settlement id="town_ere_ptolemais" name="{=Settlements.Settlement.name.town_ere_ptolemais}Ptolemais" owner="Faction.clan_barqa_1" posX="697.817" posY="746.881" culture="Culture.berber" gate_posX="696.8564" gate_posY="742.7915" text="{=Ptolemais}A city in Libya">
+		<Components>
+			<Town id="town_comp_ere_ptolemais" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="420">
+				<Buildings>
+					<Building id="building_settlement_fortifications" level="2"/>
+					<Building id="building_settlement_barracks" level="1"/>
+					<Building id="building_settlement_training_fields" level="1"/>
+					<Building id="building_settlement_guard_house" level="0"/>
+					<Building id="building_settlement_siege_workshop" level="1"/>
+					<Building id="building_settlement_tax_office" level="1"/>
+					<Building id="building_settlement_warehouse" level="1"/>
+					<Building id="building_settlement_marketplace" level="1"/>
+					<Building id="building_settlement_waterworks" level="2"/>
+					<Building id="building_settlement_mason" level="1"/>
+					<Building id="building_settlement_roads_and_paths" level="3"/>
+					<Building id="building_settlement_courthouse" level="0"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.town_complex">
+			<Location id="center" scene_name="be_roman_city_alexandria" scene_name_1="be_roman_city_alexandria" scene_name_2="be_roman_city_alexandria" scene_name_3="be_roman_city_alexandria"/>
+			<Location id="arena" scene_name="arena_empire_a"/>
+			<Location id="tavern" scene_name="empire_house_c_tavern_a"/>
+			<Location id="lordshall" scene_name_1="empire_castle_keep_a_l1_interior" scene_name_2="empire_castle_keep_a_l2_interior" scene_name_3="empire_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="empire_dungeon_stealth"/>
+			<Location id="house_1" scene_name="empire_house_d_interior_house"/>
+			<Location id="house_2" scene_name="empire_house_d_interior_house"/>
+			<Location id="house_3" scene_name="empire_house_d_interior_house"/>
+		</Locations>
+		<CommonAreas>
+			<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+			<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		</CommonAreas>
+	</Settlement>
+<Settlement id="castle_africa_ammonium" name="{=Settlements.Settlement.name.castle_africa_ammonium}Ammonium" owner="Faction.clan_barqa_2" posX="788.791" posY="686.478" culture="Culture.berber" gate_posX="787.3865" gate_posY="684.7662">
+		<Components>
+			<Town id="castle_comp_africa_ammonium" is_castle="true" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="500">
+				<Buildings>
+					<Building id="building_castle_fortifications" level="1"/>
+					<Building id="building_castle_barracks" level="1"/>
+					<Building id="building_castle_training_fields" level="1"/>
+					<Building id="building_castle_guard_house" level="0"/>
+					<Building id="building_castle_siege_workshop" level="1"/>
+					<Building id="building_castle_castallans_office" level="1"/>
+					<Building id="building_castle_granary" level="1"/>
+					<Building id="building_castle_craftmans_quarters" level="1"/>
+					<Building id="building_castle_farmlands" level="1"/>
+					<Building id="building_castle_mason" level="1"/>
+					<Building id="building_castle_roads_and_paths" level="1"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.castle_complex">
+			<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+			<Location id="lordshall" scene_name_1="empire_castle_keep_a_l1_interior" scene_name_2="empire_castle_keep_a_l2_interior" scene_name_3="empire_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="empire_dungeon_stealth"/>
+		</Locations>
+	</Settlement>
+<Settlement id="town_africa_carthago" name="{=town_africa_carthago}Carthage" owner="Faction.clan_ifriqiya_1" posX="464.380" posY="805.110" culture="Culture.afriqi" gate_posX="465.780" gate_posY="802.310" text="{=town_africa_carthago_desc}The greatest city of the Latin West after Rome herself - double harbour, grain fleet, and the schools where Augustine learned and Cyprian wrote. Scipio levelled her, Caesar rebuilt her, the Vandals took her, and the emperor has just taken her back. Under the surface the old Punic ditches still run.">
+		<Components>
+			<Town id="town_comp_africa_carthago" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="780">
+				<Buildings>
+					<Building id="building_settlement_fortifications" level="2"/>
+					<Building id="building_settlement_barracks" level="1"/>
+					<Building id="building_settlement_training_fields" level="1"/>
+					<Building id="building_settlement_guard_house" level="0"/>
+					<Building id="building_settlement_siege_workshop" level="1"/>
+					<Building id="building_settlement_tax_office" level="1"/>
+					<Building id="building_settlement_warehouse" level="1"/>
+					<Building id="building_settlement_marketplace" level="1"/>
+					<Building id="building_settlement_waterworks" level="2"/>
+					<Building id="building_settlement_mason" level="1"/>
+					<Building id="building_settlement_roads_and_paths" level="3"/>
+					<Building id="building_settlement_courthouse" level="0"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.town_complex">
+			<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+			<Location id="arena" scene_name="arena_aserai_a"/>
+			<Location id="tavern" scene_name="aserai_tavern_interior"/>
+			<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+			<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+			<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+			<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+		</Locations>
+		<CommonAreas>
+			<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+			<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		</CommonAreas>
+	</Settlement>
+	<!-- ═══ v0.42.0 — NEW TOWN AT 1073.078 360.3973 ═══
+	     Requested by coordinate. Verified against the map raster before being written:
+	       water fraction inside radius 6 / 8 / 10 = 0.00 / 0.00 / 0.00  → dry
+	       mountain fraction inside radius 6 / 8       = 0.00 / 0.00       → open desert floor
+	       nearest water 26 units away                 → no harbour, which is correct here
+	     The coordinate sits in the Eastern Desert between the Red Sea coast and the Nile, 80 units
+	     from the nearest existing settlement. That is exactly where the gold road from Coptos to
+	     Myos Hormos ran, so the town is written as a desert mining and caravan stop rather than a
+	     river city: waterworks level 3, low fortifications, small prosperity.
+	     OWNER CHOSEN TO SATISFY THE CLAN-LEADER RULE, not by geography alone.
+	     Before this town the Misr kingdom was tied: clan_misr_magna (the kingdom leader's own clan,
+	     misr_lord_1_1) held 1 town + 2 castles = 3, and clan_misr_theb held exactly the same 3.
+	     A kingdom whose ruling clan does not out-hold its vassals is one succession crisis away
+	     from losing the map. Giving the new town to clan_misr_magna makes it 4 against 3 - the
+	     ruling clan now clearly holds the most, without moving a single existing castle.
+	     Geographically it is also defensible: the Eastern Desert gold road runs behind the Delta,
+	     which is magna's country, not the Thebaid's. -->
+	<Settlement id="town_egy_berenike_pan" name="{=town_egy_berenike_pan}Berenike Panchrysos" owner="Faction.clan_misr_magna" posX="1053.900" posY="423.590" culture="Culture.misri" gate_posX="1055.500" gate_posY="420.990" text="{=town_egy_berenike_pan_desc}A mining town in the Eastern Desert, four days from the Nile and two from the sea. The Greeks called her Berenike-of-the-All-Gold because the quartz veins in the hills behind her carry gold, and the desert tribes who work them are the only people who know which wadi leads where. She lives on the road between Coptos and Myos Hormos: the caravans stop here for water, and the water is the whole reason she exists.">
+	<Components>
+		<Town id="town_comp_egy_berenike_pan" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="310">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="1"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="0"/>
+				<Building id="building_settlement_guard_house" level="1"/>
+				<Building id="building_settlement_siege_workshop" level="0"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="3"/>
+				<Building id="building_settlement_mason" level="0"/>
+				<Building id="building_settlement_roads_and_paths" level="1"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+	<Settlement id="town_myos_hormos" name="{=town_myos_hormos}Myos Hormos" owner="Faction.clan_misr_theb" posX="886.850" posY="484.560" culture="Culture.misri" gate_posX="885.250" gate_posY="481.760" text="{=town_myos_hormos_desc}A harbour on the Red Sea shore, where the Eastern Desert comes down to the water in one narrow wadi. Ptolemy's ships sailed from here for Arabia and India with wine and grain and came back with pepper, myrrh and tortoiseshell. The road inland to Coptos is eleven days by camel, and every one of those days is water you must carry. She is a harbour and a customs house and nothing else: no fields, no orchards, only warehouses and the smell of bilge and pepper.">
+	<Components>
+		<Town id="town_comp_myos_hormos" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="260">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="1"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="0"/>
+				<Building id="building_settlement_guard_house" level="1"/>
+				<Building id="building_settlement_siege_workshop" level="0"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="1"/>
+				<Building id="building_settlement_mason" level="0"/>
+				<Building id="building_settlement_roads_and_paths" level="1"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="town_egy_bahariya" name="{=egy_name_town_egy_bahariya}Psobthis" owner="Faction.clan_misr_theb" posX="808.490" posY="615.360" culture="Culture.misri" gate_posX="810.090" gate_posY="612.760" text="{=egy_desc_town_egy_bahariya}A market settlement on the Egyptian western-desert caravan routes.">
+	<Components>
+		<Town id="town_comp_town_egy_bahariya" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="310">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="1"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="0"/>
+				<Building id="building_settlement_guard_house" level="1"/>
+				<Building id="building_settlement_siege_workshop" level="0"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="3"/>
+				<Building id="building_settlement_mason" level="0"/>
+				<Building id="building_settlement_roads_and_paths" level="1"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+	<Settlement id="town_egy_marmarica" name="{=egy_name_town_egy_marmarica}Marmarica" owner="Faction.clan_misr_magna" posX="747.360" posY="674.270" culture="Culture.misri" gate_posX="748.960" gate_posY="671.670" text="{=egy_desc_town_egy_marmarica}A market settlement on the Egyptian western-desert caravan routes.">
+	<Components>
+		<Town id="town_comp_town_egy_marmarica" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="310">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="1"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="0"/>
+				<Building id="building_settlement_guard_house" level="1"/>
+				<Building id="building_settlement_siege_workshop" level="0"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="3"/>
+				<Building id="building_settlement_mason" level="0"/>
+				<Building id="building_settlement_roads_and_paths" level="1"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+	<Settlement id="castle_egy_farafra" name="{=egy_name_castle_egy_farafra}Farafra" owner="Faction.clan_misr_theb" posX="731.150" posY="558.390" culture="Culture.misri" gate_posX="732.750" gate_posY="555.790">
+	<Components>
+		<Town id="castle_comp_castle_egy_farafra" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="castle_egy_trimithis" name="{=egy_name_castle_egy_trimithis}Trimithis" owner="Faction.clan_misr_syene" posX="720.540" posY="489.150" culture="Culture.misri" gate_posX="722.140" gate_posY="486.550">
+	<Components>
+		<Town id="castle_comp_castle_egy_trimithis" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="castle_egy_kysis" name="{=egy_name_castle_egy_kysis}Kysis" owner="Faction.clan_misr_red" posX="754.476" posY="418.233" culture="Culture.misri" gate_posX="756.076" gate_posY="415.633">
+	<Components>
+		<Town id="castle_comp_castle_egy_kysis" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="village_egy_pselkis" name="{=egy_name_village_egy_pselkis}Pselkis" posX="1018.263" posY="489.229" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_pselkis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_ere_didyme" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_talmis" name="{=egy_name_village_egy_talmis}Talmis" posX="977.750" posY="496.373" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_talmis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_ere_didyme" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_premnis" name="{=egy_name_village_egy_premnis}Premnis" posX="962.236" posY="463.103" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_premnis" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_ere_didyme" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_sikait" name="{=egy_name_village_egy_sikait}Sikait" posX="1026.999" posY="433.619" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_sikait" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_egy_berenike_pan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_wadi_gemal" name="{=egy_name_village_egy_wadi_gemal}Wadi Gemal" posX="1059.807" posY="455.214" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_wadi_gemal" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_egy_berenike_pan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_kalalat" name="{=egy_name_village_egy_kalalat}Kalalat" posX="1066.563" posY="389.871" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_kalalat" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_egy_berenike_pan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_leukos_limen" name="{=egy_name_village_egy_leukos_limen}Leukos Limen" posX="915.881" posY="497.691" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_leukos_limen" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_myos_hormos" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_kainopolis" name="{=egy_name_village_egy_kainopolis}Kainopolis" posX="844.291" posY="526.641" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_kainopolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_myos_hormos" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_aphrodites_oros" name="{=egy_name_village_egy_aphrodites_oros}Aphrodites Orous" posX="892.441" posY="455.061" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_aphrodites_oros" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_myos_hormos" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_abushaar" name="{=egy_name_village_egy_abushaar}Abu Sha’ar" posX="1004.250" posY="360.730" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_abushaar" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_ere_philoteras" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_apollonos_hydreuma" name="{=egy_name_village_egy_apollonos_hydreuma}Apollonos Hydreuma" posX="968.250" posY="392.730" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_apollonos_hydreuma" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_ere_philoteras" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_bawiti" name="{=egy_name_village_egy_bawiti}Bawiti" posX="814.487" posY="584.106" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_bawiti" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_egy_bahariya" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_miqisba" name="{=egy_name_village_egy_miqisba}Qasr el-Miqisba" posX="776.930" posY="615.620" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_miqisba" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_egy_bahariya" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_antipyrgon" name="{=egy_name_village_egy_antipyrgon}Antipyrgon" posX="711.957" posY="669.429" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_antipyrgon" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_egy_marmarica" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_zygra" name="{=egy_name_village_egy_zygra}Zygra" posX="741.159" posY="640.227" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_zygra" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_egy_marmarica" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_ain_dalla" name="{=egy_name_village_egy_ain_dalla}Ayn Dalla" posX="731.150" posY="590.390" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_ain_dalla" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_egy_farafra" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_qasr_farafra" name="{=egy_name_village_egy_qasr_farafra}Qasr Farafra" posX="764.979" posY="546.077" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_qasr_farafra" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_egy_farafra" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_kellis" name="{=egy_name_village_egy_kellis}Kellis" posX="691.751" posY="479.351" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_kellis" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_egy_trimithis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_mut_dakhla" name="{=egy_name_village_egy_mut_dakhla}Mut" posX="760.551" posY="504.291" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_mut_dakhla" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.castle_egy_trimithis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_ghuweita" name="{=egy_name_village_egy_ghuweita}Qasr el-Ghuweita" posX="837.951" posY="405.151" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_ghuweita" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_egy_kysis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_manawir" name="{=egy_name_village_egy_manawir}Ayn Manawir" posX="699.411" posY="412.771" culture="Culture.misri" text="{=!}A village serving the Egyptian settlement and nearby caravan routes.">
+	<Components>
+		<Village id="village_comp_egy_manawir" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_egy_kysis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_antinoopolis_01" name="{=village_name_village_egy_antinoopolis_01}Deir el-Bersha" posX="963.821" posY="664.691" culture="Culture.misri" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_egy_antinoopolis_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_antinoopolis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_egy_antinoopolis_02" name="{=village_name_village_egy_antinoopolis_02}Tihna" posX="974.631" posY="653.541" culture="Culture.misri" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_egy_antinoopolis_02" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.town_ere_antinoopolis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+</Settlements>

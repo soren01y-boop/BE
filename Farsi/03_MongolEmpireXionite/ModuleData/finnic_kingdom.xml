@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Kingdoms><Kingdom id="finnic_kingdom" owner="Hero.finnic_lord_1" banner_key="11.25.25.2000.2000.764.764.1.0.0" primary_banner_color="0xff274a35" secondary_banner_color="0xffe3e7d1" color="FF274A35" color2="FFE3E7D1" culture="Culture.finnic" settlement_banner_mesh="encounter_flag_a" flag_mesh="info_screen_flags_b" name="{=fa_mx_more_21d816444cea493cfe50}Finnic Tribes" short_name="{=fa_mx_more_4946ab4c937b02cfceaa}Finnic Tribes" title="{=fa_mx_more_6d148681a3860872a055}Finnic Confederation" ruler_title="{=fa_mx_more_6593ac47ddf1556cad68}High Chief" text="{=fa_mx_more_b8207afa6c936c0fd59d}An imagined confederation of Finnic-speaking forest tribes." initial_home_settlement="Settlement.town_finnic_narvala">
+	<relationships/><policies>
+		<policy id="policy_noble_retinues"/>
+		<policy id="policy_castle_charters"/>
+		<policy id="policy_kings_mercenaries"/>
+		<policy id="policy_royal_guard"/>
+	</policies>
+</Kingdom>
+  </Kingdoms>

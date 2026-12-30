@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="string">
+  <tags>
+    <tag language="Farsi"/>
+  </tags>
+  <strings>
+    <string id="CEEVENTS0999" text="خطا: راه‌اندازی صحنه‌ها ناموفق بود."/>
+    <string id="CEEVENTS1000" text="مود کپتیویتی ایونتس با {EVENT_COUNT} رویداد بارگذاری شد ({RANDOM_EVENT_COUNT} رویداد تصادفی، {CAPTOR_EVENT_COUNT} رویداد اسیرکننده و {CAPTIVE_EVENT_COUNT} رویداد اسیر)، شامل {EVENT_CALLABLE_COUNT} رویداد قابل فراخوانی، {ALTERNATIVE_EVENT_COUNT} رویداد جایگزین و {IMAGE_COUNT} تصویر. {newline}^o^ از رویدادها لذت ببر. یادت نره از مود حمایت کنی!"/>
+    <string id="CEEVENTS1001" text="بارگذاری {FILE} ناموفق بود. برای جزئیات بیشتر به Modules\\zCaptivityEvents\\ModuleLogs\\LoadingFailedXML.txt مراجعه کن."/>
+    <string id="CEEVENTS1002" text="بارگذاری {FILE} ناموفق بود. برای جزئیات بیشتر به Modules\\zCaptivityEvents\\ModuleLogs\\LoadingFailedXML.txt مراجعه کن."/>
+    <string id="CEEVENTS1003" text="بارگذاری رویدادهای اسارت ناموفق بود. برای جزئیات بیشتر به Modules\\zCaptivityEvents\\ModuleLogs\\LoadingFailedXML.txt مراجعه کن."/>
+    <string id="CEEVENTS1004" text="بارگذاری رویداد {NAME} ناموفق بود: {ERROR}. برای جزئیات بیشتر به گزارش‌های Modules\\zCaptivityEvents\\ModuleLogs مراجعه کن."/>
+    <string id="CEEVENTS1005" text="خطا: مود کپتیویتی ایونتس نتونست رویدادها رو بارگذاری کنه و غیرفعال شد. گزارش‌های Modules\\zCaptivityEvents\\ModuleLogs رو ببین."/>
+    <string id="CEEVENTS1006" text="خطا در بازنشانی فهرست تجهیزات قابل بازگرداندن."/>
+    <string id="CEEVENTS1007" text="خطا در بازنشانی فهرست بارداری مود اسارت."/>
+    <string id="CEEVENTS1008" text="خطا: مورد بارداری نامعتبر در فهرست بارداری مود اسارت."/>
+    <string id="CEEVENTS1009" text="خطا: تجهیزات نامعتبر در فهرست تجهیزات قابل بازگرداندن."/>
+    <string id="CEEVENTS1050" text="دستیار فاحشه‌خانه"/>
+    <string id="CEEVENTS1051" text="بی‌خیال."/>
+    <string id="CEEVENTS1052" text="تو با من میای."/>
+    <string id="CEEVENTS1053" text="بله، اومدین {?PLAYER.GENDER}بانوی من{?}ارباب من{\?}! [ib:confident][rb:very_positive]"/>
+    <string id="CEEVENTS1054" text="بله، {?PLAYER.GENDER}بانوی من{?}ارباب من{\?}؟ [ib:confident2][rb:positive]"/>
+    <string id="CEEVENTS1055" text="بله؟ [ib:weary][rb:unsure]"/>
+    <string id="CEEVENTS1056" text="من بردهٔ تو نیستم! [ib:aggressive][rb:very_negative]"/>
+    <string id="CEEVENTS1057" text="چی می‌خوای؟ [ib:nervous][rb:very_negative]"/>
+    <string id="CEEVENTS1058" text="شرایط رویداد دیگه برقرار نیست."/>
+    <string id="CEEVENTS1059" text="رویداد تصادفی آماده‌ست"/>
+    <string id="CEEVENTS1060" text="رویداد تصادفی"/>
+    <string id="CEEVENTS1061" text="وقت زایمانت رسیده..."/>
+    <string id="CEEVENTS1062" text="بچه‌ت شروع به لگدزدن کرده؛ {DAYS_REMAINING} روز دیگه مونده."/>
+    <string id="CEEVENTS1063" text="شکمت همچنان بزرگ‌تر می‌شه؛ {DAYS_REMAINING} روز دیگه مونده."/>
+    <string id="CEEVENTS1064" text="بارداری؛ {DAYS_REMAINING} روز دیگه مونده."/>
+    <string id="CEEVENTS1065" text="برده‌فروش"/>
+    <string id="CEEVENTS1066" text="صاحب فاحشه‌خانه"/>
+    <string id="CEEVENTS1067" text="وقتشه وسایلت رو ازت بگیرم."/>
+    <string id="CEEVENTS1068" text="دنبالشون کنین!"/>
+    <string id="CEEVENTS1069" text="بذارین قبل از شروع تعقیب، کمی جلو بیفتن."/>
+    <string id="CEEVENTS1070" text="باشه. [ib:weary][rb:unsure]"/>
+    <string id="CEEVENTS1071" text="بله، {?PLAYER.GENDER}بانوی من{?}ارباب من{\?}. [ib:confident2][rb:positive]"/>
+    <string id="CEEVENTS1072" text="چی؟! [ib:aggressive][rb:very_negative]"/>
+    <string id="CEEVENTS1073" text="بالاخره! [ib:confident][rb:very_positive]"/>
+    <string id="CEEVENTS1074" text="نتونستی تجهیزاتت رو به‌موقع پس بگیری."/>
+    <string id="CEEVENTS1075" text="نتونستی تجهیزاتت رو پس بگیری."/>
+    <string id="CEEVENTS1076" text="تجهیزاتت رو از {QUEST_GIVER.LINK} پس گرفتی."/>
+    <string id="CEEVENTS1077" text="{QUEST_GIVER.LINK} از {QUEST_SETTLEMENT.LINK} تجهیزاتت رو پیدا کرده. باید {?QUEST_GIVER.GENDER}پیداش کنی{?}پیداش کنی{\?}، وگرنه تجهیزاتت رو می‌فروشه."/>
+    <string id="CEEVENTS1078" text="بفرمایین، {?PLAYER.GENDER}لیدی من{?}سِر{\?}."/>
+    <string id="CEEVENTS1079" text="اومدی تجهیزاتت رو پس بگیری؟"/>
+    <string id="CEEVENTS1080" text="جدی می‌گم."/>
+    <string id="CEEVENTS1081" text="تجهیزات گمشده در روستای {ISSUE_SETTLEMENT} پیدا شد"/>
+    <string id="CEEVENTS1082" text="تجهیزات گمشده در شهر {ISSUE_SETTLEMENT} پیدا شد"/>
+    <string id="CEEVENTS1083" text="تجهیزات گمشده در {ISSUE_SETTLEMENT} پیدا شد"/>
+    <string id="CEEVENTS1084" text="جدی می‌گی؟"/>
+    <string id="CEEVENTS1085" text="خب، می‌تونی پولش رو بدی."/>
+    <string id="CEEVENTS1086" text="هی، اونا که شبیه تجهیزات منن!"/>
+    <string id="CEEVENTS1087" text="داشتم این تجهیزاتی رو نگاه می‌کردم که یکی اینجا جا گذاشته."/>
+    <string id="CEEVENTS1088" text="یکی تجهیزاتی پیدا کرده که شبیه مال توئه."/>
+    <string id="CEEVENTS1089" text="تجهیزات گمشده"/>
+    <string id="CEEVENTS1090" text="رویداد اسیرکننده آماده‌ست"/>
+    <string id="CEEVENTS1091" text="رویداد اسیرکننده"/>
+    <string id="CEEVENTS1092" text="اسیرت {MOTHER.NAME}، {DELIVERED_CHILDREN} به دنیا آورده."/>
+    <string id="CEEVENTS1093" text="خدمتکار"/>
+    <string id="CEEVENTS1094" text="برده"/>
+    <string id="CEEVENTS1095" text="تن‌فروش"/>
+    <string id="CEEVENTS1096" text="فروش همهٔ اسیرها به برده‌فروش ({RANSOM_AMOUNT}{GOLD_ICON})"/>
+    <string id="CEEVENTS1097" text="فروش تعدادی از اسیرها به برده‌فروش"/>
+    <string id="CEEVENTS1098" text="در محلهٔ فاحشه‌خانه هستی"/>
+    <string id="CEEVENTS1099" text="فاحشه‌خانه"/>
+    <string id="CEEVENTS1100" text="رفتن به محلهٔ فاحشه‌خانه"/>
+    <string id="CEEVENTS1101" text="رفتن به فاحشه‌خانه"/>
+    <string id="CEEVENTS1102" text="کار به‌عنوان تن‌فروش در فاحشه‌خانه"/>
+    <string id="CEEVENTS1103" text="برده"/>
+    <string id="CEEVENTS1104" text="تن‌فروش"/>
+    <string id="CEEVENTS1105" text="بردگی"/>
+    <string id="CEEVENTS1106" text="تن‌فروشی"/>
+    <string id="CEEVENTS1107" text="اسیرهایی که به‌تازگی فرار کرده‌ان"/>
+    <string id="CEEVENTS1108" text="وقت خوش‌گذرونیه."/>
+    <string id="CEEVENTS1109" text="صبر کن، چی؟[ib:nervous][rb:very_negative]"/>
+    <string id="CEEVENTS1114" text="{PLAYER_HERO} در فاحشه‌خانه مشغول تن‌فروشی شد"/>
+    <string id="CEEVENTS1116" text="{PLAYER_HERO} تونست از اسارت فرار کنه"/>
+    <string id="CEEVENTS1117" text="{PLAYER_HERO} تونست از {SETTLEMENT} فرار کنه"/>
+    <string id="CEEVENTS1118" text="الان خیلی سرت شلوغه"/>
+    <string id="CEEVENTS1119" text="سطح تن‌فروشیت خیلی بالاست"/>
+    <string id="CEEVENTS1120" text="سطح تن‌فروشیت خیلی پایینه"/>
+    <string id="CEEVENTS1121" text="سطح بردگیت خیلی بالاست"/>
+    <string id="CEEVENTS1122" text="سطح بردگیت خیلی پایینه"/>
+    <string id="CEEVENTS1123" text="سلامتی‌ات بیشتر از حد لازمه"/>
+    <string id="CEEVENTS1124" text="هنوز خیلی ضعیفی"/>
+    <string id="CEEVENTS1125" text="{HERO} اون‌قدرها ازت متنفر نیست."/>
+    <string id="CEEVENTS1126" text="{HERO} اون‌قدرها دوستت نداره."/>
+    <string id="CEEVENTS1127" text="{HERO} تعداد {AMOUNT} زندانی رو کشته."/>
+    <string id="CEEVENTS1128" text="{HERO} تعداد {SKILL_AMOUNT} {?PLURAL}سطح{?}سطح{\?} در مهارت {SKILL} {?NEGATIVE}از دست داده{?}به دست آورده{\?} و حالا سطحش {TOTAL_AMOUNT} است."/>
+    <string id="CEEVENTS1129" text="{HERO} مهارت {SKILL} رو به سطح اولیه برگردونده."/>
+    <string id="CEEVENTS1130" text="{HERO} دیگه {OCCUPATION} نیست."/>
+    <string id="CEEVENTS1131" text="{HERO} حالا {OCCUPATION} شده."/>
+    <string id="CEEVENTS1132" text="{HERO} در فاحشه‌خانهٔ محل مشغول تن‌فروشی شده."/>
+    <string id="CEEVENTS1133" text="علاقهٔ {HERO} به ویژگی {TRAIT} {?POSITIVE}بیشتر{?}کمتر{\?} شده."/>
+    <string id="CEEVENTS1134" text="{HERO} مقدار {AMOUNT} شهرت {?POSITIVE}به دست آورده{?}از دست داده{\?}."/>
+    <string id="CEEVENTS1135" text="رابطهٔ {PLAYER_HERO} با {HERO} به‌اندازهٔ {AMOUNT} {?POSITIVE}بهبود پیدا کرده{?}کاهش پیدا کرده{\?} و حالا به {TOTAL} رسیده."/>
+    <string id="CEEVENTS1136" text="{HERO} از {SPOUSE} جدا شده."/>
+    <string id="CEEVENTS1137" text="پول زیادی داری"/>
+    <string id="CEEVENTS1138" text="پول کافی نداری"/>
+    <string id="CEEVENTS1139" text="تعداد اعضای گروه بیش از حده"/>
+    <string id="CEEVENTS1140" text="تعداد اعضای گروه کافی نیست"/>
+    <string id="CEEVENTS1141" text="تعداد زندانی‌ها بیش از حده"/>
+    <string id="CEEVENTS1142" text="تعداد زندانی‌ها کافی نیست"/>
+    <string id="CEEVENTS1143" text="تو {TRAIT} هستی"/>
+    <string id="CEEVENTS1144" text="تو {TRAIT} نیستی"/>
+    <string id="CEEVENTS1145" text="اسیرکننده‌ات {HERO}، {TRAIT} است"/>
+    <string id="CEEVENTS1146" text="اسیرکننده‌ات {HERO}، {TRAIT} نیست"/>
+    <string id="CEEVENTS1147" text="اسیرت {HERO}، {TRAIT} است"/>
+    <string id="CEEVENTS1148" text="اسیرت {HERO}، {TRAIT} نیست"/>
+    <string id="CEEVENTS1149" text="روحیهٔ گروه خیلی بالاست."/>
+    <string id="CEEVENTS1150" text="روحیهٔ گروه خیلی پایینه."/>
+    <string id="CEEVENTS1151" text="{HERO} از {SPOUSE} باردار شده."/>
+    <string id="CEEVENTS1152" text="روحیهٔ گروه {PARTY} {?POSITIVE}بالا رفته{?}پایین اومده{\?}."/>
+    <string id="CEEVENTS1153" text="مهارت {SKILL} تو خیلی بالاست"/>
+    <string id="CEEVENTS1154" text="مهارت {SKILL} تو خیلی پایینه"/>
+    <string id="CEEVENTS1155" text="مهارت {SKILL} اسیرکننده‌ات {HERO} خیلی بالاست"/>
+    <string id="CEEVENTS1156" text="مهارت {SKILL} اسیرکننده‌ات {HERO} خیلی پایینه"/>
+    <string id="CEEVENTS1157" text="مهارت {SKILL} اسیرت {HERO} خیلی بالاست"/>
+    <string id="CEEVENTS1158" text="مهارت {SKILL} اسیرت {HERO} خیلی پایینه"/>
+    <string id="CEEVENTS1159" text="شریف"/>
+    <string id="CEEVENTS1160" text="مهربان"/>
+    <string id="CEEVENTS1161" text="زیرک"/>
+    <string id="CEEVENTS1162" text="دلاور"/>
+    <string id="CEEVENTS1163" text="بخشنده"/>
+    <string id="CEEVENTS1164" text="فرمانده"/>
+    <string id="CEEVENTS1165" text="جنگجو"/>
+    <string id="CEEVENTS1166" text="سیاستمدار"/>
+    <string id="CEEVENTS1167" text="مدیر"/>
+    <string id="CEEVENTS1168" text="یک نوزاد سالم و یک نوزاد مرده‌به‌دنیا‌آمده"/>
+    <string id="CEEVENTS1169" text="یک نوزاد سالم"/>
+    <string id="CEEVENTS1170" text="دو نوزاد سالم"/>
+    <string id="CEEVENTS1171" text="اوباش"/>
+    <string id="CEEVENTS1172" text="دزد"/>
+    <string id="CEEVENTS1173" text="قمارباز"/>
+    <string id="CEEVENTS1174" text="قاچاقچی"/>
+    <string id="CEEVENTS1175" text="مدیریت اسیرهای فاحشه‌خانه"/>
+    <string id="CEEVENTS1176" text="همراهانت بیش از حد مجازن."/>
+    <string id="CEEVENTS1177" text="می‌تونی بری."/>
+    <string id="CEEVENTS1178" text="بیا کمی خوش بگذرونیم، عزیزم."/>
+    <string id="CEEVENTS1179" text="{HERO} تعداد {AMOUNT} زندانی رو زخمی کرده."/>
+    <string id="CEEVENTS1180" text="{HERO} تعداد {AMOUNT} زندانی رو آزاد کرده."/>
+    <string id="CEEVENTS1181" text="{HERO} به‌عنوان رهبر به خاندان {CLAN} پیوسته."/>
+    <string id="CEEVENTS1182" text="{HERO} به خاندان {CLAN} پیوسته."/>
+    <string id="CEEVENTS1183" text="خاندان {CLAN}، {HERO} رو به فرزندی پذیرفته و به رهبری انتخاب کرده."/>
+    <string id="CEEVENTS1184" text="خاندان {CLAN}، {HERO} رو به فرزندی پذیرفته."/>
+    <string id="CEEVENTS1185" text="گروه {HERO} تعداد {AMOUNT} نیرو از دست داده."/>
+    <string id="CEEVENTS1186" text="تعداد {AMOUNT} نفر از نیروهای گروه {HERO} زخمی شدن."/>
+    <string id="CEEVENTS1187" text="یک {ITEM} دریافت کردی."/>
+    <string id="CEEVENTS1188" text="شرایط گزینه برقرار نیست."/>
+  </strings>
+</base>

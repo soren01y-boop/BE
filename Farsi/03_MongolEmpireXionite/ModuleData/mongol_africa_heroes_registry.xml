@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Heroes>
+	<!-- v0.42.0 - FIVE HEROES WERE THEIR OWN RELATIVE.
+
+	     afr_lord_1_2.father=afr_lord_1_2 · afr_lady_1_1.spouse=afr_lady_1_1 ·
+	     afr_lady_1_2.mother=afr_lady_1_2 · afr_lord_2_2.father=afr_lord_2_2 ·
+	     afr_lady_2_1.spouse=afr_lady_2_1
+
+	     A hero cannot be his own father, her own mother, or her own husband. The engine builds a
+	     family tree at load time and a cycle in it is at best a silent no-op and at worst a null
+	     parent that takes the clan's succession with it. Barqa and Misr in this same file already
+	     had the right shape (barqa_lord_1_2.father=barqa_lord_1_1); the Afriqi block was written
+	     later and the pattern was not carried across. Fixed to match. -->
+
+	<!-- ============ MISR (EGYPT) - Banu al-Qibt ============ -->
+
+	
+	
+	
+	
+	
+	<!-- ============ MISR (EGYPT) - Banu al-Sa'id ============ -->
+
+	
+	
+	
+
+	<!-- ============ BARQA (CYRENE) - Banu Lawata ============ -->
+
+	<Hero id="barqa_lord_1_1" faction="Faction.clan_barqa_1" text="{=fa_mx_afbio_5de102d011d7bf564308}the tale of Iaudas of the Lawata. Iaudas of the Lawata leads Banu Lawata. Parents: Ferkal and Hadda. Spouse: Tala. Children include Tiziri, Antalas. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." father="Hero.xionite_genealogy_0485_barqa_lord_1_1_father" mother="Hero.xionite_genealogy_0485_barqa_lord_1_1_mother"/>
+	<Hero id="barqa_lady_1_1" faction="Faction.clan_barqa_1" text="{=fa_mx_afbio_2cb7804611c627ca2727}the tale of Tala. Tala belongs to Banu Lawata. Spouse: Iaudas of the Lawata. Children include Tiziri. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." spouse="Hero.barqa_lord_1_1"/>
+	<Hero id="barqa_lord_1_2" faction="Faction.clan_barqa_1" text="{=fa_mx_afbio_e93a4659e5a735d13b24}the tale of Antalas. Antalas belongs to Banu Lawata. Father: Iaudas of the Lawata. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." father="Hero.barqa_lord_1_1"/>
+	<Hero id="barqa_lord_1_3" faction="Faction.clan_barqa_1" text="{=fa_mx_afbio_5e2060b647fc8bfc4aca}the tale of Carcasan. Carcasan belongs to Banu Lawata. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier."/>
+	<Hero id="barqa_lady_1_2" faction="Faction.clan_barqa_1" text="{=fa_mx_afbio_7cd2a33f7a2a70dba697}the tale of Tiziri. Tiziri belongs to Banu Lawata. Parents: Iaudas of the Lawata and Tala. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." father="Hero.barqa_lord_1_1" mother="Hero.barqa_lady_1_1"/>
+	<!-- ============ BARQA (CYRENE) - Banu Hawwara ============ -->
+
+	<Hero id="barqa_lord_2_1" faction="Faction.clan_barqa_2" text="{=fa_mx_afbio_b08a2d5c30187b6796e0}the tale of Masties of the Hawwara. Masties of the Hawwara leads Banu Hawwara. Parents: Ziri and Lunja. Spouse: Dihya. Children include Ierna. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." father="Hero.xionite_genealogy_0485_barqa_lord_2_1_father" mother="Hero.xionite_genealogy_0485_barqa_lord_2_1_mother"/>
+	<Hero id="barqa_lady_2_1" faction="Faction.clan_barqa_2" text="{=fa_mx_afbio_ffe8851c8ee0d3f89247}the tale of Dihya. Dihya belongs to Banu Hawwara. Spouse: Masties of the Hawwara. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." spouse="Hero.barqa_lord_2_1"/>
+	<Hero id="barqa_lord_2_2" faction="Faction.clan_barqa_2" text="{=fa_mx_afbio_8dfd7a57f006540f9ac7}the tale of Ierna. Ierna belongs to Banu Hawwara. Father: Masties of the Hawwara. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." father="Hero.barqa_lord_2_1"/>
+
+	<Hero id="afr_lord_1_1" faction="Faction.clan_ifriqiya_1" text="{=fa_mx_afbio_44fd92dc499e988c258f}the tale of Lucius Aurelius Fortunatus. Tacfarinas leads Aurelii. Parents: Bocchus and Tamazight. Spouse: Fortunata. Children include Cresconius. In Roman Africa, city life, farming estates and Mediterranean trade shaped noble households." father="Hero.xionite_genealogy_0485_afr_lord_1_1_father" mother="Hero.xionite_genealogy_0485_afr_lord_1_1_mother"/>
+	<Hero id="afr_lord_1_2" faction="Faction.clan_ifriqiya_1" text="{=fa_mx_afbio_736ef7f9c98c9be30f8f}the tale of Cresconius. Cresconius belongs to Aurelii. Father: Tacfarinas. In Roman Africa, city life, farming estates and Mediterranean trade shaped noble households." father="Hero.afr_lord_1_1"/>
+	<Hero id="afr_lord_1_3" faction="Faction.clan_ifriqiya_1" text="{=fa_mx_afbio_a9952d221162a1b39e67}the tale of Saturninus Felix. Firmus belongs to Aurelii. In Roman Africa, city life, farming estates and Mediterranean trade shaped noble households."/>
+	<Hero id="afr_lady_1_1" faction="Faction.clan_ifriqiya_1" text="{=fa_mx_afbio_ae5f2ca848eab37d7b44}the tale of Fortunata. Fortunata belongs to Aurelii. Spouse: Tacfarinas. Children include Cypriana. In Roman Africa, city life, farming estates and Mediterranean trade shaped noble households." spouse="Hero.afr_lord_1_1"/>
+	<Hero id="afr_lady_1_2" faction="Faction.clan_ifriqiya_1" text="{=fa_mx_afbio_13364dcfb3ce64b81db6}the tale of Cypriana. Cypriana belongs to Aurelii. Mother: Fortunata. In Roman Africa, city life, farming estates and Mediterranean trade shaped noble households." mother="Hero.afr_lady_1_1"/>
+	<Hero id="afr_lord_2_1" faction="Faction.clan_ifriqiya_1" text="{=fa_mx_afbio_925adf0de150b32e8667}the tale of Quodvultdeus Cresconius. Gildo belongs to Aurelii. Spouse: Adeodata. Children include Donatus. In Roman Africa, city life, farming estates and Mediterranean trade shaped noble households."/>
+	<Hero id="afr_lord_2_2" faction="Faction.clan_ifriqiya_1" text="{=fa_mx_afbio_2571d0e736731e981abf}the tale of Donatus. Donatus belongs to Aurelii. Father: Gildo. In Roman Africa, city life, farming estates and Mediterranean trade shaped noble households." father="Hero.afr_lord_2_1"/>
+	<Hero id="afr_lady_2_1" faction="Faction.clan_ifriqiya_1" text="{=fa_mx_afbio_2f8659ecbe2ceebbc875}the tale of Adeodata. Adeodata belongs to Aurelii. Spouse: Gildo. In Roman Africa, city life, farming estates and Mediterranean trade shaped noble households." spouse="Hero.afr_lord_2_1"/>
+	
+	
+	
+	
+	
+
+	<!-- ============ Banu al-Sa'id ============ -->
+	
+	
+	
+	
+	
+
+	<!-- ============ Banu al-Nuba ============ -->
+	
+	
+	
+	
+
+	<!-- ============ Banu al-Bahr al-Ahmar ============ -->
+	
+	
+	
+	
+
+	<!-- ============ Banu al-Uqsur ============ -->
+	
+	
+	
+	
+
+
+	<Hero id="misr_lord_1_1" faction="Faction.clan_misr_magna" text="{=fa_mx_afbio_0e13acb9b93dcfa4df1b}Augustal Prefect of Aegyptus. He has held the Delta against three imperial envoys and one rival magnate, and he keeps the grain fleet in harbour until the price is right. Pahor leads House of Mareotis. Parents: Pijimi and Diotima. Spouse: Tsenpetnefer. Children include Patermoute, Paphnouti, Pishoy. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." father="Hero.xionite_genealogy_0485_misr_lord_1_1_father" mother="Hero.xionite_genealogy_0485_misr_lord_1_1_mother"/>
+	<Hero id="misr_lady_1_1" faction="Faction.clan_misr_magna" text="{=fa_mx_afbio_0913ea2003ff67e63a00}Mistress of the Alexandrian household. She owns half the warehouses on the Great Harbour and knows the weight of every ship that leaves it. Tsenpetnefer belongs to House of Mareotis. Spouse: Pahor. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." spouse="Hero.misr_lord_1_1"/>
+	<Hero id="misr_lord_1_2" faction="Faction.clan_misr_magna" text="{=fa_mx_afbio_d3e7d435cd068d950fee}Commander of the Delta garrisons. He learned war on the Thebaid frontier and has never trusted a man who fights from a horse. Patermoute belongs to House of Mareotis. Father: Pahor. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." father="Hero.misr_lord_1_1"/>
+	<Hero id="misr_lord_1_3" faction="Faction.clan_misr_magna" text="{=fa_mx_afbio_a54c94a258f9f1a058de}The prefect’s youngest son, trained for administration but drawn to the docks, where he is more at home among sailors and merchants. Paphnouti belongs to House of Mareotis. Father: Pahor. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." father="Hero.misr_lord_1_1"/>
+	<Hero id="misr_lord_1_4" faction="Faction.clan_misr_magna" text="{=fa_mx_afbio_318f4dd4db5095bcb7ba}A nephew of the great house and a competent sailor. Pishoy belongs to House of Mareotis. Father: Pahor. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." father="Hero.misr_lord_1_1"/>
+
+	<!-- ============ Banu al-Sa'id ============ -->
+	<Hero id="misr_lord_2_1" faction="Faction.clan_misr_heb" text="{=fa_mx_afbio_180700de7137c21e8208}Lord of the Thebaid. He holds estates from the Fayyum to the cataract and knows every river crossing, village and storehouse along the route. Pachomios leads House of the Thebaid. Parents: Psenobastis and Tanoub. Spouse: Tamouthe. Children include Horos. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." father="Hero.xionite_genealogy_0485_misr_lord_2_1_father" mother="Hero.xionite_genealogy_0485_misr_lord_2_1_mother"/>
+	<Hero id="misr_lady_2_1" faction="Faction.clan_misr_heb" text="{=fa_mx_afbio_1f5b43d5eace8711ddc1}Mistress of Ptolemais Hermiou. Her flax contracts clothe half of Constantinople and she has never once lowered a price. Tamouthe belongs to House of the Thebaid. Spouse: Pachomios. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." spouse="Hero.misr_lord_2_1"/>
+	<Hero id="misr_lord_2_2" faction="Faction.clan_misr_heb" text="{=fa_mx_afbio_44269a7c5c38f27894f4}The Thebaid's envoy and tax-farmer. He knows which villages can pay, which can only promise, and which must be shown a soldier. Shenoute belongs to House of the Thebaid. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade."/>
+	<Hero id="misr_lord_2_3" faction="Faction.clan_misr_heb" text="{=fa_mx_afbio_415ae7fb055bf57a11e8}A senior official of the Upper Nile. He helped install the prefect and has reminded him of the debt at every feast since. Pakhom belongs to House of the Thebaid. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade."/>
+	<Hero id="misr_lord_2_4" faction="Faction.clan_misr_heb" text="{=fa_mx_afbio_0dbe510674a57d38f879}A young Egyptian notable with a taste for desert horses and caravan debts. Horos belongs to House of the Thebaid. Father: Pachomios. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." father="Hero.misr_lord_2_1"/>
+
+	<!-- ============ Banu al-Nuba ============ -->
+	<Hero id="misr_lord_3_1" faction="Faction.clan_misr_syene" text="{=fa_mx_afbio_6881d40d8d22de7b3a4b}Lord of Syene. He bargains with tax collectors, river captains and southern traders, and keeps his plans from every rival. Silko leads House of Syene. Parents: Harminē and Tamenrit. Spouse: Taisi. Children include Charamobis. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." father="Hero.xionite_genealogy_0485_misr_lord_3_1_father" mother="Hero.xionite_genealogy_0485_misr_lord_3_1_mother"/>
+	<Hero id="misr_lady_3_1" faction="Faction.clan_misr_syene" text="{=fa_mx_afbio_9f61eb87b3257c43708b}Mistress of the cataract. Her marriage ties run upriver past Aswan, into a kingdom no emperor has ever held. Taisi belongs to House of Syene. Spouse: Silko. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." spouse="Hero.misr_lord_3_1"/>
+	<Hero id="misr_lord_3_2" faction="Faction.clan_misr_syene" text="{=fa_mx_afbio_db73aeea44537c7cd8f3}Commander of the granite road. He takes a toll on every boat and every oxcart and can name the weight of a granite block by the sound it makes. Pakhom belongs to House of Syene. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade."/>
+	<Hero id="misr_lord_3_3" faction="Faction.clan_misr_syene" text="{=fa_mx_afbio_02992beb5b7ac4bcb02e}A kinsman of the cataract lords, posted to the southern watch. Charamobis belongs to House of Syene. Father: Silko. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." father="Hero.misr_lord_3_1"/>
+
+	<!-- ============ Banu al-Bahr al-Ahmar ============ -->
+	<Hero id="misr_lord_4_1" faction="Faction.clan_misr_red" text="{=fa_mx_afbio_3ff3eef7143683e439c6}Lord of Philoteras. He has crossed the Eastern Desert eleven times and lost two brothers to it; he knows every well from the Nile to the sea by the taste of its water. Sarabammon leads House of Myos Hormos. Parents: Petephrē and Georgina. Spouse: Taloušēm. Children include Pambō. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." father="Hero.xionite_genealogy_0485_misr_lord_4_1_father" mother="Hero.xionite_genealogy_0485_misr_lord_4_1_mother"/>
+	<Hero id="misr_lady_4_1" faction="Faction.clan_misr_red" text="{=fa_mx_afbio_9bbb9dd67645172741fd}Mistress of the Red Sea shore. She keeps the caravan ledgers and has buried three guides who tried to cheat her. Taloušēm belongs to House of Myos Hormos. Spouse: Sarabammon. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." spouse="Hero.misr_lord_4_1"/>
+	<Hero id="misr_lord_4_2" faction="Faction.clan_misr_red" text="{=fa_mx_afbio_6b8fe0f255c40f04671a}Master of the desert tracks. He owns the wells at Didyme and sells water at four times the price of wheat. Pamin belongs to House of Myos Hormos. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade."/>
+	<Hero id="misr_lord_4_3" faction="Faction.clan_misr_red" text="{=fa_mx_afbio_cf5b32a5f5fcd4e99f1c}A caravan captain of the Red Sea road, half merchant and half raider. Pambō belongs to House of Myos Hormos. Father: Sarabammon. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." father="Hero.misr_lord_4_1"/>
+
+	<!-- ============ Banu al-Uqsur ============ -->
+	<Hero id="misr_lord_5_1" faction="Faction.clan_misr_theb" text="{=fa_mx_afbio_c3977da82c32678ee918}Lord of Oxyrhynchus. He holds the Fayyum approach and the desert roads beyond it, and his loyalty has been for sale exactly once - to the highest bidder. Pana leads House of Hermonthis. Parents: Evōnh and Tanobero. Spouse: Tasōni. Children include Zoe. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." father="Hero.xionite_genealogy_0485_misr_lord_5_1_father" mother="Hero.xionite_genealogy_0485_misr_lord_5_1_mother"/>
+	<Hero id="misr_lady_5_1" faction="Faction.clan_misr_theb" text="{=fa_mx_afbio_bcd6be36bbfcc7d7f5d4}Mistress of the middle Nile. She manages the family's papyrus works and the quiet business of buying desert silence. Tasōni belongs to House of Hermonthis. Spouse: Pana. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade." spouse="Hero.misr_lord_5_1"/>
+	<Hero id="misr_lord_5_2" faction="Faction.clan_misr_theb" text="{=fa_mx_afbio_9f4fa499b759eeb2e437}A desert scout who rose to lordship by knowing where the wells are. Panau belongs to House of Hermonthis. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade."/>
+	<Hero id="misr_lord_5_3" faction="Faction.clan_misr_theb" text="{=fa_mx_afbio_b208a49a34615b48adbe}A younger son given the thankless watch over the caravan track. Panine belongs to House of Hermonthis. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade."/>
+
+
+	<Hero id="misr_lord_6_1" faction="Faction.clan_misr_magna" text="{=fa_mx_afbio_c6f8bc8f5d510d58bae2}They gave him the gold road because no one else would take it. Four days of quartz and wadis between the Nile and the sea, and the Blemmyes coming down out of the hills whenever the wells ran low. He has held it eleven years, which is longer than the last three men who tried. Pahor belongs to House of Mareotis. Egyptian noble households stood within a world of Nile agriculture, towns and long-distance trade."/><!-- v0.42.0: کلن هیرو = کلن مالک شهرش (town_egy_berenike_pan owner=clan_misr_magna).
+	     قبلاً theb بود ⇒ هیرو بیرون از قلمرو شهرش. -->
+
+<Hero id="afriqiya_leader_cinithi" faction="Faction.clan_cinithi" text="{=fa_mx_afbio_bf3e17af85ece0dca44b}A campaign character created for the Cinithi clan. This is not a claim that the person is historically documented. Iulius Chinitius leads Cinithi. Parents: Baniura and Ruqayya. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." father="Hero.xionite_genealogy_0485_afriqiya_leader_cinithi_father" mother="Hero.xionite_genealogy_0485_afriqiya_leader_cinithi_mother"/>
+<Hero id="afriqiya_leader_numidae" faction="Faction.clan_numidae" text="{=fa_mx_afbio_e8796a3e9652bbe4f339}A campaign character created for the Numidae clan. This is not a claim that the person is historically documented. Iader Mastanes leads Numidae. Parents: Vandalarius and Tryphaina. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." father="Hero.xionite_genealogy_0485_afriqiya_leader_numidae_father" mother="Hero.xionite_genealogy_0485_afriqiya_leader_numidae_mother"/>
+<Hero id="afriqiya_leader_mauri" faction="Faction.clan_mauri" text="{=fa_mx_afbio_28cabfad6687aa08ce0d}A campaign character created for the Mauri clan. This is not a claim that the person is historically documented. Masties Nubel leads Mauri. Parents: Azulay and Glykera. Spouse: Maryam. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." father="Hero.xionite_genealogy_0485_afriqiya_leader_mauri_father" mother="Hero.xionite_genealogy_0485_afriqiya_leader_mauri_mother"/>
+<Hero id="afriqiya_leader_gaetuli" faction="Faction.clan_gaetuli" text="{=fa_mx_afbio_72117c1c7a3a9baf8db6}A campaign character created for the Gaetuli clan. This is not a claim that the person is historically documented. Afer Iugur leads Gaetuli. Parents: Amayas and Yamna. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." father="Hero.xionite_genealogy_0485_afriqiya_leader_gaetuli_father" mother="Hero.xionite_genealogy_0485_afriqiya_leader_gaetuli_mother"/>
+<Hero id="afriqiya_leader_austuriani" faction="Faction.clan_austuriani" text="{=fa_mx_afbio_771c8a933b21cdcaed02}A campaign character created for the Austuriani Coalition clan. This is not a claim that the person is historically documented. Cabaon leads Austuriani Coalition. Parents: Azulay and Theophila. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." father="Hero.xionite_genealogy_0485_afriqiya_leader_austuriani_father" mother="Hero.xionite_genealogy_0485_afriqiya_leader_austuriani_mother"/>
+<Hero id="afriqiya_leader_macae" faction="Faction.clan_macae" text="{=fa_mx_afbio_a7a7cea4d24a8db10046}A campaign character created for the Macae of the Cinyps clan. This is not a claim that the person is historically documented. Hanno Macae leads Macae of the Cinyps. Parents: Ayyub and Kenza. Amazigh communities of North Africa maintained ties across the mountains, plains and Roman frontier." father="Hero.xionite_genealogy_0485_afriqiya_leader_macae_father" mother="Hero.xionite_genealogy_0485_afriqiya_leader_macae_mother"/>
+</Heroes>

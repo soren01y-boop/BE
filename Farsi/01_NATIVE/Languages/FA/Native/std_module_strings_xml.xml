@@ -1,0 +1,1844 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<base type="string">
+    <tags>
+        <tag language="Farsi"/>
+    </tags>
+    <strings>
+        <string id="02E0oSJm" text="خطا! حریف شما خارج از مسابقه نیزه بازی جنگید. {?OPPONENT_GENDER}{?}{\?} رد صلاحیت شد!"/>
+        <string id="04GuLxE1" text="نمی‌توانید رهبر گروه خود را تغییر دهید یا آن را منحل کنید"/>
+        <string id="07b4Wy0h" text="انتخاب سواره نظام"/>
+        <string id="082FNWAD" text="ویژگی‌های شخصیتی"/>
+        <string id="09ooh9I3" text="مهره‌های پیاده به سمت خانه حریف حرکت می‌کنند. وقتی به آخرین خانه رسیدند، به سمت خانه خودی بازمی گردند. مهره‌های پیاده دشمن در طول مسیر قابل گرفتن هستند."/>
+        <string id="0amC7X1h" text="اعلان جنگ"/>
+        <string id="0DiBS84d" text="مهربان"/>
+        <string id="0g7MZCAK" text="درآمد کارگاه"/>
+        <string id="0gbaYbbE" text="زندانیان"/>
+        <string id="0GZ19XHb" text="افسار"/>
+        <string id="0hCHIcVk" text="درگیری روی مرکب"/>
+        <string id="0IjUokET" text="چقدر؟ چقدر پول؟ زود باش.[ib:hip][rf:convo_angry]"/>
+        <string id="0j9JnMNB" text="{ITEM_NAME} برداشته شد."/>
+        <string id="0JyRvjSF" text="برنامه ی ما تشکیل خط دفاعی است."/>
+        <string id="0LgxcCbL" text="دسته {NUMBER}"/>
+        <string id="0mDkVTWn" text="قهرمانان"/>
+        <string id="0qCbsOif" text="تپانچه"/>
+        <string id="0RkO7oHP" text="سروان"/>
+        <string id="0rsySqR6" text="در {DAY_OF_YEAR} سال {YEAR}، از توطئه‌ای شنیدید که در سایه‌ها برای متحد کردن دشمنان امپراتوری کار می‌کند."/>
+        <string id="0T3bP5r6" text="{DAY} {?PLURAL_DAYS}{?}{\?}"/>
+        <string id="0V4jIIju" text="در حال حرکت به سمت {SETTLEMENT_NAME} برای محاصره."/>
+        <string id="0zNzaDGq" text="تیغه"/>
+        <string id="0zz1iDMY" text="یک رئیس قبیله"/>
+        <string id="11aiaODt" text="زره پا"/>
+        <string id="13q8IRfZ" text="خواهرم {REFERING_HERO.LINK}"/>
+        <string id="1AcoIQVl" text="شما به {SETTLEMENT} رسیده‌اید تا آن را غارت کنید. تعدادی از اهالی برای مقابله جمع شده‌اند. غارت این روستا باعث جنگ با {KINGDOM} می‌شود."/>
+        <string id="1asbVsat" text="گرفتن مهره با محاصره کردن مهره حریف از دو طرف با مهره‌های خودی انجام می‌شود.{newline}مهره‌ها را می‌توان با گیر انداختن آن‌ها در خانه مرکزی نیز گرفت. این قانون برای هر دو بازیکن کاربرد دارد."/>
+        <string id="1BSSOa8a" text="زره فوق سنگین"/>
+        <string id="1cd6u0qn" text="دروازه‌ها را باز کنید و یورش ببرید!"/>
+        <string id="1dLZLQsY" text="اهداء به نیرو‌ها{newline}نمی‌توانید این{newline}عمل را لغو کنید."/>
+        <string id="1E6hFc0r" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال مهار دشمنی هستند که پشت سر ما حرکت می‌کند."/>
+        <string id="1HPITLca" text="حداکثر تعداد زندانیان رد شده"/>
+        <string id="1ICTi9xQ" text="مدافعان برای حمله به اردوگاه محاصره {BESIEGER_LEADER.NAME} یورش می‌برند"/>
+        <string id="1JOeifrz" text="مخفی کاری"/>
+        <string id="1KcIeYe2" text="برای صحبت با یک شخصیت باید در همان مکان او باشید"/>
+        <string id="1klXxZFS" text="من لیدیِ {TOWNS} هستم."/>
+        <string id="1Llb4gGw" text="تکمیل"/>
+        <string id="1m8zRjs8" text="در {DAY_OF_YEAR} سال {YEAR}، {CLAN_NAME} به {KINGDOM_FORMALNAME} پیوست."/>
+        <string id="1MStGeRa" text="حریفان شکست خورده: {BEATEN_OPPONENT_COUNT}"/>
+        <string id="1o1TyPib" text="حداکثر همراهان اضافی"/>
+        <string id="1PwQxaOu" text="به نظر می‌رسد مقدمات یک مسابقه تورنمنت در جریان است"/>
+        <string id="1pxLpZ4r" text=":در حال محاسبه"/>
+        <string id="1wkANMRC" text="برنامه ی ما این است که این گذرگاه باریک را حفظ کنیم."/>
+        <string id="1XE7yeaP" text="پس از اینکه این زندانی به {CONFORMITY_AMOUNT} انطباق برسد، یک زندانی دیگر برای جذب در دسترس خواهد بود."/>
+        <string id="1XVvU23F" text="امکان استفاده از متن کلیپ بورد به عنوان کلید ویژگی‌های بدن وجود ندارد!"/>
+        <string id="1z0rLrhs" text="پدر"/>
+        <string id="1Zq8mzzJ" text="خب حالا. بگذار ببینیم چه نوع مگسی در تار ما افتاده است.[rf:convo_mocking_revenge]"/>
+        <string id="21t7Ev03" text="در حالی که زندانی هستید نمی‌توانید این کار را انجام دهید."/>
+        <string id="22FUKSQb" text="با استفاده از این مهارت {REQUIRED_XP_FOR_NEXT_LEVEL} تجربه به دست آورید تا سطح آن بالا برود"/>
+        <string id="22tbyEYI" text="شما {COUNT} عدد {ITEM} از {PARTY_NAME} دریافت کردید."/>
+        <string id="24L5DoQt" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال دفاع از مواضع کلیدی هستند."/>
+        <string id="25MeMNbP" text="راست"/>
+        <string id="29bsCzkn" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} به سمت امنیت عقب نشینی می‌کنند."/>
+        <string id="2a33tk2f" text="پروژه روزانه"/>
+        <string id="2Af5HRJU" text="معاریف روستا"/>
+        <string id="2AhTA1ba" text="نیرو‌های ما به سمت قلعه عقب نشینی می‌کنند."/>
+        <string id="2aXJEgag" text="قدرت: {ARMY_STRENGTH}"/>
+        <string id="2CfPklXG" text="نام ارتش"/>
+        <string id="2CgZVkDj" text="یک آرخون"/>
+        <string id="2ER5aj0R" text="سنگ‌های فلاخن"/>
+        <string id="2EzfAklA" text="شما {COUNT} عدد {ITEM} را به {HERO.NAME} دادید."/>
+        <string id="2gpFPuZZ" text="ظالم"/>
+        <string id="2Ja8KYVg" text="تهاجمی"/>
+        <string id="2JnLh6F0" text="فریبکار"/>
+        <string id="2Jr3zWQz" text="اسب‌ها و افسار‌های اسب"/>
+        <string id="2Mic7nhz" text="هیچ کس در گروه شما به اندازه کافی مهارت {SKILL} برای تکمیل یک سفارش ندارد."/>
+        <string id="2noOKM5N" text="سکونت گاه وابسته تجاری"/>
+        <string id="2qjkY4yu" text="توافق تجاری"/>
+        <string id="2RFda5ph" text="{GOLD_AMOUNT}{GOLD_ICON} به عنوان پاداش دریافت شد."/>
+        <string id="2RIyK1bp" text="سلاح‌ها"/>
+        <string id="2Sal30D2" text="+{BONUS_AMOUNT} پاداش نفوذ برای مالک"/>
+        <string id="2u3dRUlE" text="{SETTLEMENT_NAME} (مالیات)"/>
+        <string id="2UCptBFi" text="استورگی‌ها"/>
+        <string id="2W2l9Kym" text="پاداش مهارت رهبری نهای"/>
+        <string id="2WpbTaVJ" text="+{BONUS_AMOUNT}% پاداش به مالیات‌ها"/>
+        <string id="2X1rBrdC" text="{DAY_VALUE}روز {HOUR_VALUE}ساعت"/>
+        <string id="300TAI7u" text="فروش همه"/>
+        <string id="32v8ryKV" text="+{BONUS_AMOUNT} بالیستا در شروع محاصره"/>
+        <string id="33ghdWWi" text="سایر سیاست‌ها"/>
+        <string id="33hHRM8r" text="نوبت حریف"/>
+        <string id="36hbMBhb" text="در {DAY_OF_YEAR} سال {YEAR}، {FORMAL_NAME} نابود شد. این سرنوشت خود را برای {?PLAYER_WANTS_RESTORE}بازگرداندن{?}نابود کردن{\?} امپراتوری آن گونه که شما امید داشتید، محقق نخواهد کرد."/>
+        <string id="3cTKRX1M" text="هرگز دیده نشده"/>
+        <string id="3Ds5ARHL" text="بازرگان"/>
+        <string id="3E0ZXV7j" text="نتیجه تصمیم"/>
+        <string id="3EGllWkd" text="شمالی-امپراتوری"/>
+        <string id="3fAm8FaM" text="باشد... همانطور که پدرم می‌گوید، سفری که در آن کسی را نکشی، ارزش نام سفر را ندارد."/>
+        <string id="3FUaZk5A" text="لیدی من"/>
+        <string id="3gkb0YCn" text="همین حالا عقب نشینی کنید یا فرماندهی نیروهایتان را بر عهده بگیرید!"/>
+        <string id="3IGjY8RG" text="درگیری آزاد"/>
+        <string id="3IpiWM7H" text="راهزن"/>
+        <string id="3JE8EGH1" text="در حال حاضر نمی‌توان قهرمان را اعدام کرد"/>
+        <string id="3jSl2v41" text="+{BONUS_AMOUNT} پاداش تجربه روزانه برای نیرو‌های پادگان"/>
+        <string id="3KD1KqHp" text="برج محاصره (سطح ۲)"/>
+        <string id="3l8HsbHK" text="هه. انتخاب عاقلانه‌ای کردی. این راه برگرد تا باز هم با هم‌معامله کنیم.[ib:closed][rf:convo_bemused]"/>
+        <string id="3lZchBXQ" text="{ISSUE_NAME}: نیرو‌های شما در حل این موضوع ناموفق بودند."/>
+        <string id="3o6FDRsq" text="شهر‌های تصرف شده"/>
+        <string id="3Oit0vGb" text="اگر ادامه دهید، گروه به مدت {TRAVEL_DURATION} بدون رهبر خواهد ماند در حالی که اعضای قبیله شما در سفر هستند. تا زمانی که رهبر جدید نرسد، نمی‌تواند به هیچ ارتشی بپیوندد.{?DOES_LEADER_NEED_GOLD}{newline}همچنین {PARTY_COST}{GOLD_ICON} برای شما هزینه دارد. {?} {\?}مطمئن هستید؟"/>
+        <string id="3p7zHOgX" text="وسایل"/>
+        <string id="3qFPyJtB" text="در انتظار در {SETTLEMENT_NAME}."/>
+        <string id="3sWa2Hmt" text="پسرم {REFERING_HERO.LINK}"/>
+        <string id="3tJq5QyQ" text="{HEALTHY_NUM}+{WOUNDED_NUM}ز"/>
+        <string id="3TXGG01D" text="خوب انتخاب کردید، {?PLAYER.GENDER}خانم{?}آقا{\?}. بچه‌های من می‌دانند چگونه به قول خود وفا کنند و پولشان را بگیرند.[ib:convo_approving]"/>
+        <string id="3uR8wLko" text="ارباب ما {REFERING_HERO.LINK}"/>
+        <string id="3vT6TQmF" text="{PLAYER.LINK}، شما در {SIDE_STRING} {CLASS_NAME} هستید."/>
+        <string id="3W3b0IBR" text="نیرو‌ها"/>
+        <string id="3wS4uOvU" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} از پشت سر درگیر می‌شوند."/>
+        <string id="3xeuA9VP" text="+{TROOP_AMOUNT} نیرو{?ISPLURAL}‌ها{?} {\?} به سکونت گاه"/>
+        <string id="3xIv2cP9" text="تصرف زمین مرتفع"/>
+        <string id="3XsOeE2v" text="شما {?PAY_OR_GET}دریافت{?}پرداخت{\?} خواهید کرد {TRADE_AMOUNT}{GOLD_ICON}"/>
+        <string id="3ZRTekjS" text="دستکش"/>
+        <string id="4AQmS4iA" text="+{BONUS_AMOUNT} پاداش به ظرفیت پادگان"/>
+        <string id="4bq2mUf1" text="واجد شرایط ایجاد پادشاهی"/>
+        <string id="4BQaqqzg" text=":امنیت"/>
+        <string id="4H1nDlBO" text="حقوق هفتگی"/>
+        <string id="4Hdcxk0a" text="پرخاشگر"/>
+        <string id="4jLW7hag" text="اخراج از ارتش"/>
+        <string id="4jqjk2BM" text="حقوق روزانه"/>
+        <string id="4kKxsVzZ" text="کوچه شما {.%}{ALLEY_NAME}{.%} در {TOWN} تصرف شد."/>
+        <string id="4KXvyxrK" text="سکونت گاه وابسته"/>
+        <string id="4l3BLxBC" text="تیراندازی از برج محاصره"/>
+        <string id="4M8h8ufy" text="با دو دست قابل استفاده نیست"/>
+        <string id="4ml9Bx6i" text="مهارت چندنفره"/>
+        <string id="4mMXsVGb" text="میزبان بازی میخانه"/>
+        <string id="4nv6LzDp" text="تفنگ فتیله‌ای"/>
+        <string id="4okzoXIw" text="همراه"/>
+        <string id="4ol7MhA5" text="شما توسط دشمنان محاصره شده‌اید، اما نیروهایتان در وضعیت جنگیدن نیستند."/>
+        <string id="4qaunexe" text="افزایش دفعات بازدید کاروان‌ها."/>
+        <string id="4QAwbFcQ" text="مخفیگاه نزدیک"/>
+        <string id="4RIMHAHW" text="نیروهایتان چند جوان محلی را به عنوان سرباز اجباری می‌گیرند، اما برخی دیگر اسلحه به دست می‌گیرند. اگر اصرار کنید، جنگ در می‌گیرد."/>
+        <string id="4rRsmX8i" text="خوب. گاهی بهتر است گوسفند را پشم چینی کرد تا خورد."/>
+        <string id="4tdVrFtU" text="سی و یکم"/>
+        <string id="4U6x48yQ" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} نبرد را رهبری می‌کنند."/>
+        <string id="4WD0kJSR" text="آرر... بهتر است با ما شوخی نکنی."/>
+        <string id="4wYguFLZ" text="در حال حل مسئله"/>
+        <string id="4Y5T7wp1" text="نمی‌توان اعضای خانواده را از قبیله اخراج کرد."/>
+        <string id="4ytmLxOy" text="باردار"/>
+        <string id="59hbrhfY" text="تجربه فعلی نیرو"/>
+        <string id="59PSpyu8" text="سکونت گاه وابسته: {SETTLEMENT_LINK}"/>
+        <string id="5a4cY5az" text="در حالی که در محاصره هستید نمی‌توانید این کار را انجام دهید."/>
+        <string id="5aElrlUt" text="پرداخت به مزدوران"/>
+        <string id="5bqmaciE" text="{ARMY_MEMBER} به ارتش ملحق شود"/>
+        <string id="5cGXHF1a" text="امروز"/>
+        <string id="5CYdyMzj" text="باقیمانده"/>
+        <string id="5DBDy2si" text="شما دشمنان را به دام انداختید."/>
+        <string id="5eH0lCEO" text="غیرفعال کردن مرحله فعلی آموزش"/>
+        <string id="5H0cDmm1" text="برای ارتقای این شخصیت، مجموعا {SKILL_LEVEL_FOR_LEVEL_UP} امتیاز مهارت به دست آورید."/>
+        <string id="5IOct2ob" text="الزامات سفارش"/>
+        <string id="5jVYwNCQ" text="دستمزد پرداخت نشده"/>
+        <string id="5k4dxUEJ" text="نیرو‌ها"/>
+        <string id="5kS1qjZL" text="در حال حاضر یک تصمیم حل نشده برای این سکونت گاه وجود دارد."/>
+        <string id="5lDYh7wJ" text="شما یک مانع در برابر حریف خود ساختید، اما مهره‌های کمتری دارید. بازی را باختید!"/>
+        <string id="5lT70YJY" text="در {DAY_OF_YEAR} سال {YEAR}، شایعاتی درباره پیمان مخفیانه میان جناح‌های رقیب امپراتوری شنیدید تا بتوانند نیرو‌های خود را علیه دشمنان امپراتوری متحد کنند."/>
+        <string id="5pGjYBFn" text="خراج دریافتی"/>
+        <string id="5QN7SFNW" text="III"/>
+        <string id="5S1zPgTm" text="امپراتوری"/>
+        <string id="5SQaiYXi" text="خطا! به اسب حریف نزنید. شما رد صلاحیت شدید!"/>
+        <string id="5T7nyzda" text="خوشحالم که این را می‌شنوم. کشتن برای ما هم‌کار تشنه کننده‌ای است."/>
+        <string id="5U70lB7k" text="برای پاینها شدن {KEY} را فشار دهید"/>
+        <string id="5UpDD9eS" text="دهم"/>
+        <string id="5WJbtDqp" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} پشت سر متحدان درگیر می‌شوند."/>
+        <string id="5WWbQRQ5" text="بازیکنی برنده می‌شود که حریف نتواند حرکت (گرفتن) دیگری انجام دهد."/>
+        <string id="5X9Sq4T4" text="{NUM} لرد"/>
+        <string id="5XFDdsHf" text="کناره گیری از رهبری"/>
+        <string id="5ZPp8btH" text="پیشنهاد معاوضه پذیرفته شد!"/>
+        <string id="640qFpJ8" text="{DAY} {?PLURAL_DAYS}{?}{\?} و {HOUR} {?PLURAL_HOURS}{?}{\?}"/>
+        <string id="65QqsaKe" text="شما در طرف اشتباه هستید!"/>
+        <string id="6b1RXicd" text="قوچ کوبنده بهبودیافته"/>
+        <string id="6bex2HUl" text="اگرچه به نظر می‌رسد بیشتر مردم به نوعی روزگار می‌گذرانند، بسیاری عصبانی به نظر می‌رسند و می‌شنوید که عده‌ای از رهگذران زیرلب می‌گویند که صبرشان دارد تمام می‌شود. حس می‌کنید اتفاقی در شرف وقوع است."/>
+        <string id="6Bk1YjS4" text="هنگامی که سعی می‌کنید روستاییان را مجبور به دادن کالا کنید، برخی از ساکنان برای مقاومت در برابر شما جمع می‌شوند."/>
+        <string id="6dNTZdPf" text="به نام مردان آزاد کوهستان، همین جا بایست! حالا، چه چیزی برای ما داری؟"/>
+        <string id="6DZx6jTA" text="زندانیان قابل جذب"/>
+        <string id="6e82kCVB" text="نیزه دستگیره‌پایین"/>
+        <string id="6G5RFyr1" text="حمایت از پادشاه"/>
+        <string id="6GmsZ7AG" text="شما {COUNT} عدد {ITEM} را به {PARTY_NAME} دادید."/>
+        <string id="6GSXsdeX" text="سرعت"/>
+        <string id="6gvDrbe7" text="هزینه جذب"/>
+        <string id="6jp724SU" text="دشمنان"/>
+        <string id="6Jx6qbZn" text="دفاع از{?IS_GENERAL_SIDE}{?} دیوار‌های {SIDE_STRING}{\?}"/>
+        <string id="6kqK0kUn" text="نیازی به ماندن در حالت دفاعی نیست. منطقه را گشت بزنید."/>
+        <string id="6OZycZbc" text="قبیله هیچ قهرمان در دسترسی برای رهبری گروه جدید ندارد."/>
+        <string id="6PLqUB34" text="نجیب زاده"/>
+        <string id="6pNrNj93" text="دیوار"/>
+        <string id="6RDRxvaC" text="حملات نیزه می‌توانند سواران را پیاده کنند"/>
+        <string id="6S5JjlP2" text="پوشش"/>
+        <string id="6SFktFH3" text="زره متوسط"/>
+        <string id="6UUymZhL" text="امپراتوری"/>
+        <string id="6UVm8RYL" text="{PRISONER_LORD.LINK} از {PRISONER_FACTION_LINK} اکنون آزاد است."/>
+        <string id="6Xl9F8Oa" text="فروشگاه‌های شهر"/>
+        <string id="6XYG7bux" text="شما {AMOUNT}{INFLUENCE_ICON} هزینه می‌کنید"/>
+        <string id="6zOIgE8t" text="مزدوران نمی‌توانند توافق تجاری پیشنهاد دهند."/>
+        <string id="72Rasm5f" text="ما هیچی نداریم - نه نقره، نه کالا."/>
+        <string id="7663BDwd" text="پادگان‌ها ({CURRENT})"/>
+        <string id="77aNVVE0" text="پاداش شهرت"/>
+        <string id="77SdNt8C" text="حریف شما یک مانع در برابر شما ساخت، و شما مهره‌های کمتری دارید. بازی را باختید!"/>
+        <string id="78tadO8u" text="قفل کردن باعث می‌شود {TRANSFERABLE} شما هنگام استفاده از انتقال همه وسایل در موجودی باقی بماند"/>
+        <string id="79cOhac4" text="همین کافی است. فعلا. به سلامت سفر کنید - و امیدوارم دوباره ببینمتان.[ib:closed][rf:convo_bemused]"/>
+        <string id="7a3aryUB" text="حیوان"/>
+        <string id="7acrOvmJ" text="سلاح‌های دوربرد I"/>
+        <string id="7AOOQ5iB" text="با وجود سختی‌ها، به ندرت صدای شکایتی می‌شنوید و مردم به حاکمان خود برای عبور از مشکلات اعتماد دارند."/>
+        <string id="7aYV4L9z" text="+{NUMBER}"/>
+        <string id="7b60SOvI" text="در {DAY_OF_YEAR} سال {YEAR}، {KING_NAME} به عنوان {TITLE_NAME} تاج گذاری کرد."/>
+        <string id="7chepLLh" text="نابودی سلاح‌های محاصره{?IS_GENERAL_SIDE}{?} در سمت {SIDE_STRING}{\?}"/>
+        <string id="7cMUohRm" text="فرماندهی نبرد‌های شبیه سازی شده. نبرد‌ها را در شرایط دشوار ببرید. در صورت لزوم با فدا کردن نیرو‌ها از برخورد‌ها فرار کنید."/>
+        <string id="7cnb2iEb" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} درگیر می‌شوند."/>
+        <string id="7EnFh9e5" text="مکان: {LOCATION}"/>
+        <string id="7EVjgrFW" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} به طور پراکنده درگیر می‌شوند."/>
+        <string id="7fjOwwVH" text="حتما، یک نکته به شما می‌گویم. با برخی بازرگانان صحبت کردم که گفتند تازه {.%}{ITEM_NAME}{.%} را از {SETTLEMENT} به قیمت {BUY_COST}{GOLD_ICON} خریده و در {DESTINATION} به قیمت {SELL_COST}{GOLD_ICON} فروخته‌اند."/>
+        <string id="7h6cXdW7" text="مهندس"/>
+        <string id="7hj7Kaoz" text="کل درآمد"/>
+        <string id="7IqpjCDY" text="اعدام یک زندانی بر شهرت شما{newline}تأثیر منفی می‌گذارد و رابطه{newline}شما با قبیله/جناح زندانی را{newline}کاهش می‌دهد. نمی‌توانید این{newline}عمل را لغو کنید. آیا مطمئن{newline}هستید که می‌خواهید این{newline}شخصیت را اعدام کنید؟"/>
+        <string id="7j4fQHg7" text="نبرد جنگلی{newline}{newline}• پیاده نظام پاداش جزئی می‌گیرد.{newline}• کمانداران جریمه متوسط می‌گیرند.{newline}• سواره نظام جریمه بزرگ می‌گیرند.{newline}• کمانداران سواره جریمه شدید می‌گیرند."/>
+        <string id="7JpAR59k" text="برای حمل کالا استفاده می‌شود"/>
+        <string id="7llkDelg" text="تصمیمات پادشاهی"/>
+        <string id="7mRN2br0" text="رهبری آرایش به {HERO_NAME} داده شد."/>
+        <string id="7MSuWxaY" text="{CHILD.NAME} به سن {CHILD.AGE} رسیده است و {?CHILD.GENDER}{?}{\?} به راهنمایی شما نیاز دارد."/>
+        <string id="7MWaMaez" text="این چیزی است که داریم: {ITEM_LIST}. این‌ها را بردارید، اما ما را زنده بگذارید."/>
+        <string id="7oJ9gIeT" text="بازرگان پول کافی ندارد."/>
+        <string id="7pAZatbz" text="{?RULER.GENDER}ملکه{?}امپراتور{\?} {RULER.NAME}"/>
+        <string id="7sUhWG0E" text=":آسیب نیزه"/>
+        <string id="7sZMMYbe" text="جناح کوچک"/>
+        <string id="7t1daAel" text="تصمیم بدی بود، رفیق.[ib:aggressive][if:convo_very_stern]"/>
+        <string id="7UNcl2xi" text="نمی‌توان زندانی را جذب کرد"/>
+        <string id="7uzvI8e8" text="هزینه بودجه پادشاهی"/>
+        <string id="7vdgxtwo" text="IV"/>
+        <string id="7vrdpDFK" text="&lt;b&gt;منجنیق&lt;/b&gt;{NEWLINE}سنگ را با استفاده از طناب‌های پیچشی به دور پرتاب می‌کند.{NEWLINE}به یک اندازه در برابر دیوار‌ها، سلاح‌های محاصره دشمن و اپراتور‌های آن‌ها مؤثر است."/>
+        <string id="7W79uw0y" text="بازگشت به پیش فرض"/>
+        <string id="7Wcnipag" text="چهاردهم"/>
+        <string id="7WFFCVMa" text="ویژه"/>
+        <string id="7xFRFV0P" text="تشکیل حلقه دفاعی."/>
+        <string id="7Ywub9bC" text="مدافعان هنوز قلعه را در دست دارند."/>
+        <string id="7zaMwF08" text="در حالی که {SETTLEMENT} را غارت می‌کردید، {PARTY} به کمک روستا آمد. شما تصمیم گرفتید..."/>
+        <string id="7zUWqY3O" text="چپ"/>
+        <string id="80hwCw7B" text="-{BONUS_AMOUNT_PERCENT}٪ کاهش شبه نظامیان در{newline}هنگام شورش"/>
+        <string id="83Yt9rbK" text="نفوذ کرده"/>
+        <string id="87qtKk4K" text="تماشا دوره"/>
+        <string id="87vr9BHq" text="رهبری یک کوچه در {SETTLEMENT_NAME}"/>
+        <string id="88kOYf0b" text="مردان"/>
+        <string id="893hzVCQ" text="&lt;b&gt;منجنیق آتشین&lt;/b&gt;{NEWLINE}کوزه‌های آتش یونانی پرتاب می‌کند و قدرت مرگبار منجنیق را با آتش ترکیب می‌کند."/>
+        <string id="8apwrVjc" text="گروه قبیله‌ای اضافی"/>
+        <string id="8B7V0qdT" text="نبرد را باختید!"/>
+        <string id="8bSHlWBL" text="در حال حاضر هیچ مسابقه‌ای در این شهر برگزار نمی‌شود."/>
+        <string id="8c8NDpAd" text="{HERO.NAME} ویژگی شخصیتی {TRAIT_NAME} را به دست آورد."/>
+        <string id="8cY08v3s" text="روستا از ثروت متوسطی برخوردار است. انسان‌ها و حیوانات به یک اندازه خوش تغذیه به نظر می‌رسند. روستاییان به کار‌های فصلی مشغول هستند."/>
+        <string id="8fLMcFFG" text="در {DAY_OF_YEAR} سال {YEAR}، شما پرچم اژد‌ها را گشودید و مأموریت خود را برای {?PLAYER_WANTS_RESTORE}بازگرداندن{?}شکست{\?} امپراتوری اعلام کردید."/>
+        <string id="8geYNpC9" text=":آسیب پرتابی {THRUST_DAMAGE_TYPE}"/>
+        <string id="8Gh3Waa3" text="همسر"/>
+        <string id="8iLzK3Y4" text="درآمد کاروان و گروه"/>
+        <string id="8iONwXCz" text="بیست و دوم"/>
+        <string id="8J7ABQhb" text="مرکب نجیب زادگان"/>
+        <string id="8Jb61k7G" text="(+{GAIN_AMOUNT} همبستگی)"/>
+        <string id="8kVhiTmu" text="سطح بعدی"/>
+        <string id="8l8xEu64" text="خرید و تجهیز"/>
+        <string id="8LhfzIQE" text="w"/>
+        <string id="8mBT44QK" text="نجیب زاده {FACTION_INFORMAL_NAME}"/>
+        <string id="8oaVYIlk" text="شما خارج از {SETTLEMENT_NAME} هستید. نمی‌توانید وارد شوید زیرا قلعه متعلق به دشمن است."/>
+        <string id="8Rkxc5jE" text="بدون آذوقه"/>
+        <string id="8rzcgCO5" text="مرتب سازی بر اساس"/>
+        <string id="8ucLajpU" text="تبر یک دست"/>
+        <string id="8UFjXbbW" text="جناح{?IS_GENERAL_SIDE}{?} از سمت {SIDE_STRING}{\?}"/>
+        <string id="8ZZgNNaY" text="{USE_KEY}"/>
+        <string id="923438xA" text="عالی، {PLAYER.LINK}. شما موفق شدید حداقل {OPPONENT_COUNT} حریف را از پا درآورید. با شجاعتتان مورد علاقه تماشاگران بودید. و البته، جایزه‌ای به مبلغ {PRIZE}{GOLD_ICON} به دست آوردید."/>
+        <string id="929Lxhde" text="اگر ارتش را ترک کنید، {INFLUENCE_COST} نفوذ از دست می‌دهید."/>
+        <string id="92M0Pb5T" text="پیشاهنگ"/>
+        <string id="984Ink0j" text="تیر"/>
+        <string id="9B5kxWb8" text="گروه دیگر از حد مجاز نیرو‌های خود عبور کرده است. آن‌ها به طور موقت نیرو‌های خود را نگه می‌دارند اما پس از مدتی به سرعت گروه خود را رها می‌کنند. مطمئن هستید؟"/>
+        <string id="9Bm06EEJ" text="ستایش زیادی از خرد حاکمانی که به این رفاه دست یافته‌اند می‌شنوید."/>
+        <string id="9C0J0ZkT" text="تیراندازی از پوشش پیاده نظام."/>
+        <string id="9dcQ2VZv" text="برنامه ی ما تشکیل حلقه دفاعی در اطراف نیرو‌های دوربرد است."/>
+        <string id="9ECleB7I" text="برای پیروزی با حریف خود روی پا دوئل کنید!"/>
+        <string id="9EgIraI1" text="سیاست‌های فعال"/>
+        <string id="9esIWdDC" text="متأسفانه باید از شما عبرت بسازیم. التماس برای رحمت را فراموش کن.[ib:aggressive][if:convo_bared_teeth]"/>
+        <string id="9FhdRKWu" text="چاقوی پرتابی"/>
+        <string id="9gNjg4P0" text="این کار بازی شما را ذخیره نمی‌کند و شما را به منوی اصلی بازمی گرداند. آیا مطمئن هستید که می‌خواهید خارج شوید؟"/>
+        <string id="9HoyvtfR" text="برای انتقال x5 [{KEY_NAME}] را نگه دارید"/>
+        <string id="9iycVtyV" text="نرخ یادگیری: x {COUNT}"/>
+        <string id="9Lhd2zVW" text="در {DAY_OF_YEAR} سال {YEAR}، شما قطعه سوم پرچم اژد‌ها را یافتید. آماده‌اید تا دوباره آن را به اهتزاز درآورید."/>
+        <string id="9NjDfz5Z" text="({LEFT} / {RIGHT})"/>
+        <string id="9PLNQrWw" text="شکایت کمی می‌شنوید و مردم به مقامات اعتماد دارند."/>
+        <string id="9pwIt4aa" text="موم{@Plural}بار‌های موم{\@}"/>
+        <string id="9raxrECY" text="اگر ادامه دهید، {LEADER.NAME} رهبر جدید این گروه خواهد شد. آیا مطمئن هستید؟"/>
+        <string id="9yffPYUl" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال یورش هستند."/>
+        <string id="9zpZRkYz" text="تقویت یک پروژه +{BOOST} ساخت و ساز{newline}اضافه می‌کند و روزانه {COST}{newline}دینار هزینه دارد."/>
+        <string id="a0mJ0cVV" text="مصرف‌ها"/>
+        <string id="A0sT86A3" text="هیچ جنگی انتخاب نشده"/>
+        <string id="a0TiMLJ4" text="منوی اصلی"/>
+        <string id="a0YMy8E5" text="{REQUIRED_ITEM} برای ارتقا مورد نیاز است."/>
+        <string id="a10WGnBr" text="خطا! خارج از مسابقه نیزه بازی نجنگید. شما رد صلاحیت شدید!"/>
+        <string id="a15eUf3B" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال جنگیدن با دشمن درون دیوار‌ها هستند."/>
+        <string id="A2OUHE2S" text="+{BONUS_AMOUNT} منجنیق در شروع محاصره"/>
+        <string id="a3hmB91k" text="ساخت و بهره برداری از سلاح‌های محاصره. استفاده موفقیت آمیز از سلاح‌ها در محاصره‌های تهاجمی یا تدافعی."/>
+        <string id="A3T5z4Mv" text="تدافعی"/>
+        <string id="a3uKkLez" text="{LORD.LINK} در نزدیکی {SETTLEMENT_NAME} در میدان است"/>
+        <string id="a47CpGXN" text="سطوح قدرت"/>
+        <string id="a5j1v7tM" text="شنیده‌ایم که برای کسانی که از پیوستن به شما سرباز زدند چه اتفاقی افتاد. ما تمایلی به سرنوشت آن‌ها نداریم و توانایی جنگیدن با شما را هم‌نداریم. از این پس رنگ شما را می‌پوشیم تا زمانی که شما راضی باشید."/>
+        <string id="a6D6Ga2F" text=":برد سلاح"/>
+        <string id="a6FfHHVg" text="اثرات ساختمان"/>
+        <string id="A6rK2YLJ" text="{?BONUS_AMOUNT == 1}گشت سبک{?}{?BONUS_AMOUNT == 2}گشت متوسط{?}گشت قوی{\?}{\?}"/>
+        <string id="a6zaA9Um" text="+{BONUS_AMOUNT} افزایش شبه نظامیان آبادی."/>
+        <string id="A7dcz7Yr" text="سلاح‌های نزدیک برد II"/>
+        <string id="a8zwLVKj" text="قدرت"/>
+        <string id="aa5tNRb9" text="شانس موفقیت حیاتی"/>
+        <string id="AagJ9cSL" text="نمی‌دانم {?ASKED_LORD.GENDER}{?}{\?} کجاست."/>
+        <string id="aaQtzfjL" text="آفرین، {?PLAYER.GENDER}خانم{?}آقا{\?}. پول و شراب را به راه ما بیاورید، و هیچ دشمنی در کالرادیا نیست که از آن بترسید.[ib:convo_approving]"/>
+        <string id="aayrvLOX" text="برو به راهت. سفر به سلامت."/>
+        <string id="aBgnQ1MO" text="انتصاب فرماندار"/>
+        <string id="aBssWwIu" text="اگر ادامه دهید، {GOVERNOR.NAME} به عنوان فرماندار جدید {SETTLEMENT_NAME} منصوب می‌شود. مطمئن هستید؟"/>
+        <string id="abV5bff6" text="شما یک مهره را می‌گیرید."/>
+        <string id="acbkKbT0" text="ما باید کار دیگری کنیم."/>
+        <string id="aCkzVUCR" text=":نقاط جان"/>
+        <string id="aCP5ZBbp" text=":رابطه"/>
+        <string id="ADJQa8am" text="مزدوران نمی‌توانند از سایر قبایل حمایت کنند."/>
+        <string id="adtqbbGU" text="فاصله تا رهبر ارتش"/>
+        <string id="aebVkHyA" text="از جنگ دست بکشی؟"/>
+        <string id="aECQrlkM" text="سلاح‌های محاصره دشمن را نابود کنید!"/>
+        <string id="aepux62p" text="تا زمانی که تصمیم مالکیت کامل نشود، نمی‌توانید یک سکونت گاه را ضمیمه کنید."/>
+        <string id="AewK9qME" text="درآمد سکونت گاه"/>
+        <string id="af4G3RYV" text="(نبرد)"/>
+        <string id="agIbuP9a" text="هه! کبودی خوبی داری. اما نگران نباش؛ همه گاهی کتک می‌خورند. مهم این است که بلند شوی، خودت را بتکانی و به جنگ ادامه دهی. قهرمانان این کار را می‌کنند."/>
+        <string id="agkgu85j" text="شما به {SETTLEMENT} رسیده‌اید تا آن را محاصره کنید."/>
+        <string id="aGNfjmsz" text="&lt;b&gt;نردبان&lt;/b&gt;"/>
+        <string id="aGSMGMfn" text=":رحم"/>
+        <string id="agYpWI9u" text="شانس موفقیت"/>
+        <string id="aH4KnzBu" text="محتاط"/>
+        <string id="AhcKMabs" text="روستا‌های غارت شده"/>
+        <string id="aHKwty74" text="لغو اقدام"/>
+        <string id="aHu7bgbx" text="در {DAY_OF_YEAR} سال {YEAR}، {HERO_NAME} به سن بلوغ رسید."/>
+        <string id="AI2Spvw0" text="انتخاب"/>
+        <string id="AIh1Ik4A" text="امپراتوری کالرادیک"/>
+        <string id="aiX4b5kS" text="ماموریت‌های تکمیل شده"/>
+        <string id="AIYWSAyK" text="از تجارت سود ببرید. کاروان‌ها را اداره کنید."/>
+        <string id="aJAMnniz" text="{LEFT} و {RIGHT}"/>
+        <string id="aJoNj6JX" text="با یک سلاح کوتاه دو دست بجنگید."/>
+        <string id="aJXhsjmT" text="سلام، مسافر. مگر اینکه بخواهی استخوان هایت در شن‌ها رها شود تا شغال‌ها بجوند، آنچه می‌خواهیم به ما بده."/>
+        <string id="ajZTZoXQ" text="گرز دو دست"/>
+        <string id="AkgIYqHT" text="سلطان"/>
+        <string id="AkUpgiBl" text="سطح {TIER_LEVEL}"/>
+        <string id="alEG3BOa" text="رابطه شما با {CLAN_LEADER} به مقدار {MAGNITUDE} افزایش یافت و به {VALUE} رسید."/>
+        <string id="AMhvD9om" text="فرمانده ارتش"/>
+        <string id="anrHk7ea" text="{PARTY} حمله به دشمن را رهبری می‌کند. شما با نیروهایتان به {?ARMY_COMMANDER_GENDER}{?}{\?} ملحق خواهید شد."/>
+        <string id="aNSAaHk9" text="باغ چال یک بازی گوسفند (سفید) در برابر گرگ‌ها (سیاه) است.{newline}گرگ‌ها چهار مهره دارند که در چهار گوشه صفحه شروع می‌کنند. در هر نوبت، یک گوسفند روی صفحه قرار می‌گیرد و یک گرگ حرکت یا گرفتن انجام می‌دهد تا زمانی که همه گوسفند‌ها روی صفحه قرار گیرند.{newline}پس از قرار گرفتن همه گوسفند‌ها، گوسفند‌ها نیز می‌توانند روی صفحه حرکت کنند."/>
+        <string id="anSH3M5W" text="{NUM1} × {NUM2}"/>
+        <string id="aOvxxLZ8" text="تنوع غذایی"/>
+        <string id="Aph8CcKO" text="نقاط صفت آزاد: می‌توانید از این نقاط برای افزایش صفات استفاده کنید. به ازای هر {ATTRIBUTE_EVERY_LEVEL} سطحی که کسب می‌کنید، یک صفت رایگان به دست می آورید."/>
+        <string id="aqCj9dhC" text="نیازی به ماندن در حالت دفاعی نیست. به سکونت گاه‌های آن‌ها یورش ببرید!"/>
+        <string id="AqHr4nRR" text="چهارم"/>
+        <string id="aR4e8B2A" text="II"/>
+        <string id="archers" text="کمانداران"/>
+        <string id="arfabNbu" text="در {DAY_OF_YEAR} سال {YEAR}، {NAME} در نبرد کشته شد."/>
+        <string id="arHXmqqc" text="یک بگ"/>
+        <string id="ARQY0vAz" text="در حین برخورد نمی‌توان ارتش را مدیریت کرد"/>
+        <string id="arWaVMpe" text="ما باید محکم بزنیم و ماشین‌های محاصره آن‌ها را نابود کنیم."/>
+        <string id="aS3xHcD4" text="پسر"/>
+        <string id="asHzEWnG" text="پس شن‌ها را به خون تو رنگین می‌کنیم."/>
+        <string id="AT5aTROe" text="هفتم"/>
+        <string id="AtFv5RMW" text="پرداخت خراج"/>
+        <string id="ATsEQh7m" text="{SEASON} {?SEASON_IS_PLURAL}فصل‌ها{?}فصل{\?}"/>
+        <string id="AtulqwTG" text="تغییر رهبر گروه"/>
+        <string id="AUDv8sEt" text="مسئله فعال"/>
+        <string id="aUNYlvbN" text="شما به {SETTLEMENT} رسیده‌اید تا آن را غارت کنید. تعدادی از اهالی برای مقابله جمع شده‌اند."/>
+        <string id="AUOio5Tu" text="پیش فرض‌های روزانه"/>
+        <string id="AVQUGwTg" text="شهر از ثروت متوسطی برخوردار است."/>
+        <string id="aVxmM2h1" text="قلعه‌های تصرف شده"/>
+        <string id="AWW0T6xR" text="یک مهره می‌تواند به صورت عمودی یا افقی، هر بار یک خانه حرکت کند.{newline}یک مهره نمی‌تواند به خانه‌ای که در نوبت قبلی از آن آمده بازگردد.{newline}اگر بازیکنی نتواند حرکت کند، می‌تواند یکی از مهره‌های حریف را بردارد و همچنان یک حرکت انجام دهد."/>
+        <string id="AxRxT2Xj" text="پس از انحلال یک گروه، به یک گروه نزدیک به قبیله ادغام می‌شود یا به نزدیک‌ترین آبادی جناح در نقشه می‌رود و به پادگان آن می‌پیوندد. نمی‌توانید این اقدام را لغو یا خنثی کنید. آیا مطمئن هستید؟"/>
+        <string id="aY2SKxqG" text="به روستا‌های آن‌ها یورش ببرید!"/>
+        <string id="b0Mv6mZy" text="موقعیت قلعه را پس بگیرید!"/>
+        <string id="b0yJ9JsW" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} به دیوار‌ها یورش می‌برند."/>
+        <string id="b1c0Sh4A" text="بیست و یکم"/>
+        <string id="B1j4F6i7" text="{?DAY_IS_PLURAL}روز‌ها{?}روز{\?}"/>
+        <string id="b1Ra7gHa" text="سلاح‌های دوربرد II"/>
+        <string id="b1vtY2yU" text="پیش بینی شده"/>
+        <string id="b5DWVsOZ" text="{HERO.NAME} در نبرد کشته شد."/>
+        <string id="B5J6DbpG" text="روز‌های باقیمانده با آذوقه: {REMAINING_DAYS}{newline}{newline}کل آذوقه: {TOTAL_FOOD_AMOUNT}{newline}مصرف روزانه: {DAILY_FOOD_CONSUMPTION}"/>
+        <string id="b5t34yLX" text="افسار اسب"/>
+        <string id="b6biU4f1" text="ایجاد گروه جدید"/>
+        <string id="b778BvfW" text="این کالا {PERCENTAGE}٪ گران‌تر از میانگین است"/>
+        <string id="b7aDfCR9" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال دفاع هستند."/>
+        <string id="b7bWCXbk" text="برو به راهت، گوسفند کوچک. و از دسته‌های دیگر گرگ‌ها بر حذر باش."/>
+        <string id="b7U3Gvuu" text="برخی از روستاییان عصبانی می‌گویند که به تازگی خواسته‌های شما را برآورده کرده‌اند. به نظر می‌رسد اگر ادامه دهید، جنگ در پیش است."/>
+        <string id="baFazbmR" text="آهن{@Plural}بار‌های سنگ آهن{\@}"/>
+        <string id="baHmYsx3" text="سلاح دو دست"/>
+        <string id="bAHNQGAw" text="متحدان ما به کمک نیاز دارند. محاصره را بشکنید!"/>
+        <string id="baIUUw1c" text="از نفوذ خود برای{newline}افزایش نفوذ{newline}قبیله انتخاب شده{newline}استفاده کنید"/>
+        <string id="bARwyXXZ" text="نیرو‌های قابل ارتقا"/>
+        <string id="Basxo8Hv" text="+{BONUS_AMOUNT_PERCENT}٪ کاهش حقوق پادگان"/>
+        <string id="bB4602W2" text=":آسیب نیزه {THRUST_DAMAGE_TYPE}"/>
+        <string id="bbmrHzRF" text="فرستادن اعضای قبیله به {SETTLEMENT_NAME}"/>
+        <string id="bBXGPgwe" text="دخترم {REFERING_HERO.LINK}"/>
+        <string id="BbYFboh2" text="{RULER.NAME} {?RULER.GENDER}بیگم{?}بیگ{\?}"/>
+        <string id="bcmlu1ml" text="{?ASKED_LORD.GENDER}{?}{\?} زندانی {PRISON_PARTY_LEADER.LINK} است."/>
+        <string id="bcR8D3x2" text="هزینه‌های {A0}"/>
+        <string id="BD8Mi02a" text="{ASKED_LORD.LINK} در حال حاضر فراری است."/>
+        <string id="BdFaNDom" text="این قهرمان در حال حاضر رهبر یک کوچه است."/>
+        <string id="bdFJgWp3" text="پرچم مدافع"/>
+        <string id="Bdg4kSqC" text="({NUMBER_OF_MEN})"/>
+        <string id="bdJtVxQp" text="شما {?PAY_OR_GET}به دست خواهید آورد{?}از دست خواهید داد{\?} {TRADE_AMOUNT}{INFLUENCE_ICON}"/>
+        <string id="bdQBpUba" text="چقدر مهربان هستید که ما را دست خالی نمی‌فرستید."/>
+        <string id="bdvTPbLB" text="قابل کوبیدن"/>
+        <string id="BE1scex6" text="سود روزانه کارگاه"/>
+        <string id="bF38BIoe" text=":تعداد در انبار"/>
+        <string id="bFpLKvcS" text="خان"/>
+        <string id="BFSWJKHI" text="پیشنهاد اخراج این قبیله{newline}از پادشاهی ({SUPPORT})"/>
+        <string id="BftxIurV" text="شما باید تصمیم {DECISION_NAME} را حل کنید."/>
+        <string id="bg6x6Hbv" text="کلاهخود"/>
+        <string id="Bg83jhCR" text="شهر به وضوح دوران سختی را می‌گذراند. مردم سوءتغذیه دارند و ساختمان‌ها به خوبی نگهداری نشده‌اند."/>
+        <string id="bg8co4he" text="کشتار{newline}نمی‌توانید این عمل را لغو کنید."/>
+        <string id="bh2v8n4K" text="پوشاک{@Plural}بار‌های پوشاک{\@}"/>
+        <string id="bh9U2fsZ" text="داماد"/>
+        <string id="BhGlPxqx" text="شما فقط می‌توانید گروه‌های متحرک را منحل کنید"/>
+        <string id="BhiOmgst" text="تحت محاصره"/>
+        <string id="bigbrother" text="برادر"/>
+        <string id="bigsister" text="خواهر"/>
+        <string id="BixmxJPX" text="واسال‌های شما بیشتر به اقدامات تهاجمی علیه این دشمن مانند غارت و محاصره تمایل خواهند داشت."/>
+        <string id="bJ5SzaXp" text="مجروح"/>
+        <string id="bjxBjKH2" text="لیدی من"/>
+        <string id="BkB9aOhw" text="در حال حاضر نمی‌توان به پنجره بنر دسترسی داشت!"/>
+        <string id="BKFcRo7f" text="نوه پسر"/>
+        <string id="Bl7UdJup" text="برادرزاده"/>
+        <string id="bLWyjOdS" text=":زره بدن"/>
+        <string id="Bm4yZBWb" text="شما در زندان {SETTLEMENT_NAME} هستید."/>
+        <string id="bMjtFIba" text="درست به موقع رسیدی! {PLAYER.LINK}. عمیقا سپاسگزارم!"/>
+        <string id="BMQ5SHOH" text="تجهیزات اسب I"/>
+        <string id="bmzBTQO5" text="نبرد ساحلی روستا{newline}{newline}• کمانداران در حالت دفاعی پاداش جزئی می‌گیرند."/>
+        <string id="bN8gqxtB" text="پایان نبرد"/>
+        <string id="BNAHlS9P" text="مطمئن هستید؟ نمی‌توانید این عمل را لغو کنید."/>
+        <string id="bNoCJyi9" text="شریف"/>
+        <string id="bnzfTYbM" text="برای دور انداختن x5 [{KEY_NAME}] را نگه دارید"/>
+        <string id="bO5kjF3G" text=":شرافت"/>
+        <string id="BObPGFCw" text="برداشتن و تجهیز"/>
+        <string id="bPCAdgLs" text="آرایشی را برای رهبری انتخاب کنید"/>
+        <string id="BpQDdm8P" text="تجربه {CURRENTAMOUNT}/{TARGETAMOUNT}"/>
+        <string id="BPVFAl7J" text="برنامه ی ما حمله با تمام قوا در اطراف پیاده نظام است."/>
+        <string id="BPVmRxrA" text="تشکیل اتحاد با {FACTION}"/>
+        <string id="bPXvukDs" text="حرکت و گرفتن"/>
+        <string id="bPzyoTEF" text="از این پاسخ پشیمان خواهید شد.[ib:aggressive][if:convo_insulted]"/>
+        <string id="BQDrheU6" text="پارچه{@Plural}بار‌های پارچه{\@}"/>
+        <string id="bricqeqC" text="برای انتقال همه [{KEY_NAME}] را نگه دارید"/>
+        <string id="brQ42NE5" text="نحوه یادگیری"/>
+        <string id="BsdOl4He" text="خطا! حریف شما به اسب شما ضربه زد. {?OPPONENT_GENDER}{?}{\?} رد صلاحیت شد!"/>
+        <string id="BSmAtdWF" text="محاصره را بشکنید!"/>
+        <string id="bTAkmho7" text="تجربه مورد نیاز برای ارتقا: {XP_AMOUNT}"/>
+        <string id="Btglp7Ij" text="نمی‌توانید قبیله خود را اخراج کنید."/>
+        <string id="btil6Rdb" text="این چیست؟ به نظر می‌رسد ارواح کوهستان دعای ما را اجابت کرده و در شکار به ما موفقیت عطا کرده‌اند."/>
+        <string id="BtnJh0j4" text="در حال جنگ"/>
+        <string id="buQvCDbP" text="در حال حرکت به سمت {SETTLEMENT_NAME} برای دفاع."/>
+        <string id="BVaXBAr9" text="تاس بیندازید"/>
+        <string id="bWcpv1ou" text="هیچ سکونت گاهی انتخاب نشده"/>
+        <string id="bWVG2s2h" text="شما فقط می‌توانید مهره‌ای را که در کنار آن یک مهره حریف قرار دارد، به خانه مرکزی حرکت دهید.{newline}هر مهره می‌تواند یک خانه در امتداد لبه خارجی حرکت کند.{newline}یک مهره در خانه مرکزی می‌تواند به هر خانه موجود حرکت کند."/>
+        <string id="bWz3rWWq" text="مگس عاقل. چقدر؟"/>
+        <string id="bWzRXUbp" text="فراخوانی عضو قبیله"/>
+        <string id="BX8RG4Dj" text="پاسخ"/>
+        <string id="BxeU4zMb" text="در حال حاضر قبیله دیگری با این نام وجود دارد."/>
+        <string id="bXS5KHk8" text="شما دوئل را برده‌اید. ارتش شما از این نمایش قدرت شما دلگرم شده است. روحیه گروه شما افزایش می‌یابد."/>
+        <string id="BY5RMAoj" text="شما {AMOUNT} آسیب {DAMAGE_TYPE} از {ATTACKER_NAME} دریافت کردید ({LOST_HP_PERCENTAGE}٪ جان)."/>
+        <string id="bYW2y7C8" text="شما {AMOUNT}{INFLUENCE_ICON} برای لغو تصمیم هزینه می‌کنید"/>
+        <string id="bZJs2AQX" text="این پول ماست: {MONEY}{GOLD_ICON}. و این کالا‌های ماست: {ITEM_LIST}. فقط آن را بردارید و ما را زنده بگذارید، {?PLAYER.GENDER}خانم{?}آقا{\?}."/>
+        <string id="bzrOHiS8" text="مردم آشکارا به مقامات نفرین می‌فرستند، انگار که احساس می‌کنند چیزی برای از دست دادن ندارند."/>
+        <string id="C0llOApK" text="ارتش {HERO}{.o}"/>
+        <string id="c1Ag8YJS" text="باتانی‌ها هنوز روزگار قدیم را به یاد دارند که جنگل‌ها در سراسر شمال{newline}کالرادیا امتداد داشتند و امپراتوری و شهرهایش هنوز حرمت آن‌ها را نقض{newline}نکرده بودند. جنگجویان دلیر به سنت‌های دیرینه خود وفادار مانده‌اند. پیش{newline}از نبرد صورت‌های خود را رنگ می‌زنند و حتی نجیب زادگانشان ترجیح می‌دهند{newline}با تبر‌های بزرگ و شمشیر‌های دو دست با کارایی مرگبار پیاده بجنگند.{newline}"/>
+        <string id="c1g7MC9D" text="پاداش سطح قبیله"/>
+        <string id="c3cdHImi" text="مهره‌های حریف را با محاصره کردن آن‌ها از دو طرف بگیرید. اگر یک مهره بین دو مهره حریف حرکت کند، گرفته نمی‌شود.{newline}در دو تصویر اول، مهره‌های سفید توسط مهره‌های سیاه گرفته می‌شوند. در دو تصویر آخر، هیچ گرفتن‌هایی وجود ندارد."/>
+        <string id="c4Pmtkle" text="اسب‌ها و زین‌ها"/>
+        <string id="c6Ei8Fqh" text="واسال {FACTION_INFORMAL_NAME}"/>
+        <string id="C6n2tZlQ" text="متحد من {REFERING_HERO.LINK}"/>
+        <string id="c7bVbjD7" text="هرطور شما بخواهید. از این پس برای شما می‌جنگیم."/>
+        <string id="C9EDof32" text="هیچ ارتشی انتخاب نشده"/>
+        <string id="caadBNhn" text="برج محاصره (سطح ۳)"/>
+        <string id="caaxvMcY" text="خویشاوند"/>
+        <string id="CaeFx54J" text="نفوذ به دست آمده: + {INFLUENCE} {INFLUENCE_ICON}"/>
+        <string id="caFEBWSY" text="حریف شما بر شما غلبه کرد. باختید."/>
+        <string id="cAgI2lPn" text="فرماندار {SETTLEMENT_NAME}"/>
+        <string id="calculatinglevel3trait" text="حسابگر"/>
+        <string id="caPP57v9" text="انتقال به ذخیره"/>
+        <string id="CaW72yB3" text="هزینه کل"/>
+        <string id="cBNSgpZN" text="شما &lt;a style=&quot;IncreaseStyle&quot; &gt;&lt;b&gt;{AMOUNT}&lt;/b&gt;&lt;/a&gt; رابطه با {CLAN_NAME} به دست خواهید آورد"/>
+        <string id="cBY2MxY0" text="شاهدخت"/>
+        <string id="CcAG3D8Q" text="اختصاص نیافته"/>
+        <string id="ccUEYdrU" text="پیوستن به ارتش"/>
+        <string id="cDjq52h2" text="گروهبان"/>
+        <string id="centerformation" text="مرکز"/>
+        <string id="CgAGsR1P" text="بیست و نهم"/>
+        <string id="chieftainfemale" text="یک رئیس قبیله"/>
+        <string id="ChmM5tjf" text="بازی مساوی شد!"/>
+        <string id="cJmI2poS" text="اطلاعات"/>
+        <string id="cjZqTaHm" text="نفوذ کافی ندارید."/>
+        <string id="CKGavOyA" text="با نیزه یا سلاح نیزه مشابه، چه یک دست و چه دو دست بجنگید."/>
+        <string id="cKKYSB0z" text="شما {AMOUNT}{GOLD_ICON} از دست دادید."/>
+        <string id="ckPhG1KV" text="روستا‌های وابسته"/>
+        <string id="CkwERBcS" text="درگیری پشت آرایش متحدان."/>
+        <string id="cmn6qNoX" text="چریک‌ها"/>
+        <string id="cMrROb6w" text="ماموریت در دسترس"/>
+        <string id="cNaiQyva" text="شانزدهم"/>
+        <string id="coastalPatrolPartyName" text="گشت ساحلی {SETTLEMENT}"/>
+        <string id="CObuCGjA" text="پیشنهاد ازدواج از {CLAN_NAME}"/>
+        <string id="CODsu5Ok" text="کمپین جدید"/>
+        <string id="COhJ2HsU" text="به طور خودکار در {HOUR} ساعت حل می‌شود."/>
+        <string id="CoHPb7DL" text="برنامه ی ما این است که با سواره نظام آن‌ها را در هم‌کوبیم و بقیه را با یک حمله بعدی پاک کنیم."/>
+        <string id="CP7ebY11" text="حملات چرخشی می‌توانند سواران را پیاده کنند"/>
+        <string id="cpaUPZ4c" text="برای عبور از این سرزمین باید عوارض پرداخت کنی، به ما بدهی، پس اگر ناراحت نمی‌شوی، حقمان را از کیفت برمی داریم..."/>
+        <string id="cqI6P8fr" text="تیراندازی از دیوار‌های قلعه"/>
+        <string id="cQWCp9F1" text="حقوق روزانه گروه"/>
+        <string id="cr9fxFyS" text="پاداش در برابر سپر"/>
+        <string id="cRMgjRMP" text="خوب، خوب. من معامله صریح را خیلی ترجیح می‌دهم تا اینکه بعدا شکمت را بگردم تا ببینم چه چیزی ممکن است آنجا پاینها کرده باشی.[ib:hip][rf:convo_bemused]"/>
+        <string id="CRR7cYhJ" text="در حال ساخت"/>
+        <string id="cRwZI5o2" text="رویداد‌های اخیر"/>
+        <string id="cSuNR48H" text="هزینه کارگاه"/>
+        <string id="CthDdsb6" text="برنده"/>
+        <string id="cThSwxbP" text="نمی‌توان زندانیان غیرقهرمان را اعدام کرد"/>
+        <string id="CVymZs3m" text="مرکب جنگی"/>
+        <string id="cXnQaNfe" text="هیچ تأثیری در تصمیم گیری ندارد."/>
+        <string id="CXUXk5ai" text="امپراتوری‌ها"/>
+        <string id="cyPGadJ6" text="قرارگیری خودکار"/>
+        <string id="CyTa1Z5d" text="{TEXT} [{HOTKEY}]"/>
+        <string id="CzIslwx5" text="لغو این سیاست را در نظر بگیرید"/>
+        <string id="CZqZGAVB" text="پیشنهاد معاوضه رد شد!"/>
+        <string id="D2KdSGGJ" text="شما خارج از {SETTLEMENT_NAME} هستید. اجازه ورود ندارید. معمولا وقتی به یک شهر دشمن نزدیک می‌شوید، جاده‌ها خالی است. اما این بار، رهگذرانی را می‌بینید و حتی گاهی هلهله می‌شنوید. گمان می‌کنید که تعداد کمی از مردم به {FACTION_INFORMAL_NAME} وفادار هستند و شبه نظامیان بعید است که برای دفاع از شهر اسلحه به دست بگیرند."/>
+        <string id="d4n8AuUh" text="نیرو‌های دوست در حال فرار هستند. نبرد را باختید."/>
+        <string id="d4OPyxom" text="ظرفیت انبار بیش از حد مجاز است."/>
+        <string id="D5QlXOV0" text="شانس شکست حیاتی و شکست کامل در ترغیب"/>
+        <string id="d68pZq4j" text="سطح مهارت مورد نیاز"/>
+        <string id="D7KllIPI" text="مسائل"/>
+        <string id="D7ooUTqV" text="شما بر زمین افتادید!"/>
+        <string id="D8Wjbw9K" text="من دستگیر شدم، اما بعدا موفق به فرار شدم"/>
+        <string id="D9WJXQ9Z" text="رد"/>
+        <string id="da5WMfiJ" text="پیشنهاد واگذاری این سکونت گاه به شخص دیگر را مطرح کنید ({SUPPORT})"/>
+        <string id="dAfjqYKa" text="طلا به دست آمده از تجارت"/>
+        <string id="DaMQ9c3T" text="نبرد روستا{newline}{newline}• پیاده نظام پاداش جزئی می‌گیرد.{newline}• کمانداران در حالت دفاعی پاداش جزئی می‌گیرند.{newline}• سواره نظام در حالت دفاعی جریمه متوسط می‌گیرند."/>
+        <string id="DaX6bsaD" text="{CLAN_PARTY_NAME} توسط {ENEMY_PARTY_NAME} در نزدیکی {SETTLEMENT_NAME} مورد حمله قرار گرفت"/>
+        <string id="dbdliaP3" text="همسرم {REFERING_HERO.LINK}"/>
+        <string id="dbRtrxYq" text="{PRISONER_LORD.LINK} از {PRISONER_FACTION_LINK} پس از نبرد آزاد شد."/>
+        <string id="DBU4VaIl" text="جناح راهزنان"/>
+        <string id="dc24lBcV" text="سلاح‌های نزدیک برد IV"/>
+        <string id="DCjEnXT8" text="برای جذب x5 [{KEY_NAME}] را نگه دارید"/>
+        <string id="dcV0iOYB" text="نیرو‌های خود را جمع کنید و برای نبرد آماده شوید!"/>
+        <string id="dd7Owiys" text="صلح با {FACTION}"/>
+        <string id="DdXZHifm" text="افزایش {ATTRIBUTE_NAME} یادگیری مهارت‌های مرتبط را آسان‌تر می‌کند و حد یادگیری آن‌ها را نیز افزایش می‌دهد."/>
+        <string id="debCJDAZ" text="در حالی که در یک برخورد هستید نمی‌توانید این کار را انجام دهید"/>
+        <string id="depxBZNO" text="پاداش سطح مهارت رهبری"/>
+        <string id="dfwCjiRx" text="مالیات تجارت از {A0}"/>
+        <string id="dgaf7Jpb" text="راه اندازی"/>
+        <string id="DGbSsANY" text="{HERO.NAME} بر اثر کهولت سن درگذشت."/>
+        <string id="dGDYBpzz" text="غربی-امپراتوری"/>
+        <string id="DGOgsMfx" text="{PRISONER.NAME} پس از پرداخت باج {?PRISONER.GENDER}{?}{\?} آزاد شد."/>
+        <string id="di4MlBRx" text="{NUMBER_OF} عدد {ITEM}"/>
+        <string id="DItheHi7" text="در ذخیره بمانید"/>
+        <string id="DIuI1moW" text="رئیس باند"/>
+        <string id="dJbaRaAD" text="روز‌های تا تمام شدن آذوقه"/>
+        <string id="DJgeYv9X" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال حرکت به عنوان ذخیره هستند."/>
+        <string id="DjoYTx2w" text="مزدوران نمی‌توانند ارتش جمع کنند"/>
+        <string id="DkaNhxpg" text="آیا مطمئن هستید که می‌خواهید از رهبری کناره گیری کنید؟{?WILL_DESTROY}{newline}هیچ قبیله دیگری برای رهبری وجود ندارد. پادشاهی شما نابود{newline}خواهد شد.{?}{\?}"/>
+        <string id="dKcvwi6V" text="خب خب، نگاه کنید! بهتر است نقره ات را بدهی، رفیق، یا من و پسرانم تو را می‌شکنیم."/>
+        <string id="dKXdN4BL" text="شما رهبری یک ارتش را بر عهده دارید"/>
+        <string id="dl6Dsu82" text="برای دور انداختن همه [{KEY_NAME}] را نگه دارید"/>
+        <string id="DM6luo3c" text="ادامه"/>
+        <string id="dMKyWmJ6" text="شما توسط دشمنان محاصره شده‌اید."/>
+        <string id="dO5tqXT8" text="همسر سابق"/>
+        <string id="DOaIBObZ" text="(پیش فرض‌های روزانه زمانی فعال می‌شوند که هیچ پروژه‌ای در دست ساخت نباشد)"/>
+        <string id="DOKG38dF" text="آموزش فعال است"/>
+        <string id="DPbv2cOo" text="در حال استقرار مجدد"/>
+        <string id="dpPMuLa4" text="نمی‌توان هیچ سفارشی را تکمیل کرد."/>
+        <string id="DqJG7bvh" text="ظرفیت بیش از حد"/>
+        <string id="dQRdP9eQ" text="برخورد"/>
+        <string id="DRaJ7hoz" text="برنده"/>
+        <string id="Dtcv8XNu" text="&lt;b&gt;برج محاصره&lt;/b&gt;{NEWLINE}برای رسیدن به بالای دیوار‌ها استفاده می‌شود. بهتر از نردبان‌های معمولی است"/>
+        <string id="DTRwTvT4" text="کماندار سواره، درگیر شوید!"/>
+        <string id="DTt1aeSj" text="{?IS_POSITIVE}+{?}-{\?}{ITEM_AMOUNT} {ITEM_TYPE}"/>
+        <string id="DTWem4V1" text="این موجودی"/>
+        <string id="DuFg1avZ" text="سطح بعدی در: {NEXT_SKILL_POINTS}"/>
+        <string id="Duoo5R2P" text="استاد میدان مبارزه"/>
+        <string id="dxtuFW8b" text="شما آنجا خیلی خوب جنگیدید. چند حرکت عالی. چند اشتباه، مسلما، اما قطعا استعداد نشان می‌دهید. و برای از پا درآوردن {OPPONENT_COUNT} حریف، جایزه‌ای به مبلغ {PRIZE}{GOLD_ICON} به دست آوردید."/>
+        <string id="DyarV8i7" text="در حال حاضر یک تصمیم پیشنهادی برای این سیاست وجود دارد."/>
+        <string id="dyLYsWPf" text="پاداش مهارت حضور مطمئن"/>
+        <string id="dyY3hkH1" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} به سمت {?IS_PLURAL}آرایش‌های مختلف دشمن{?}یک آرایش دشمن{\?} یورش می‌برند."/>
+        <string id="Dzntsudy" text="شما {AMOUNT} آسیب {DAMAGE_TYPE} به {VICTIM_NAME} وارد کردید ({LOST_HP_PERCENTAGE}٪ جان)."/>
+        <string id="E05lmb5n" text="رابطه شما با {HERO_NAME} &lt;a style=&quot;DecreaseStyle&quot; &gt;&lt;b&gt;کاهش&lt;/b&gt;&lt;/a&gt; خواهد یافت"/>
+        <string id="E0lb2Z2r" text="در {DAY_OF_YEAR} سال {YEAR}، توطئه علیه امپراتوری در متحد کردن دشمنانش موفق شد، و ارتش‌های {FACTION_NAMES} با هم‌وارد میدان شدند."/>
+        <string id="e1tZ4kEY" text="همه وسایل"/>
+        <string id="E3BsEDav" text="کمک مالی به گروه‌ها"/>
+        <string id="e4OPfBqt" text="ممتنع"/>
+        <string id="eAGeVRjI" text="شما {GOLD_AMOUNT}{GOLD_ICON} دریافت کردید."/>
+        <string id="EAicirVE" text="بی‌باک"/>
+        <string id="eaIQXj6O" text="نقاط صفت آزاد: {NUMBER}"/>
+        <string id="ealIwlQH" text="دفاع از {SETTLEMENT_NAME}"/>
+        <string id="eavr4x8n" text=":ساخت و ساز"/>
+        <string id="EbB9y2zZ" text="اعلان جنگ"/>
+        <string id="eDVvDS1i" text="روستاییان"/>
+        <string id="EegxpPka" text="+{BONUS_AMOUNT} پاداش به ساخت وساز"/>
+        <string id="eEmbb1MR" text="تولید(‌ها)"/>
+        <string id="eHBvuPk6" text="بیست و ششم"/>
+        <string id="EHkzaZBi" text="تورنمنت {SETTLEMENT_NAME}"/>
+        <string id="ehsuyvdT" text="اگر ادامه دهید، گروه به مدت {TRAVEL_DURATION} بدون رهبر خواهد ماند تا اعضای قبیله تان سفر کنند. تا زمانی که رهبر جدید نرسد، نمی‌تواند به هیچ ارتشی بپیوندد. آیا مطمئن هستید؟"/>
+        <string id="Ej0QNsY9" text="پانزدهم"/>
+        <string id="eJgaemO5" text="درآمد حاصل از شرط بندی: {BET} {GOLD_ICON}"/>
+        <string id="ejhFyhyx" text="&lt;b&gt;برج محاصره&lt;/b&gt;&lt;br&gt;{NEWLINE}مهاجمان را به ارتفاع دیوار می‌رساند و شانس را در برابر مدافعان برابر می‌کند."/>
+        <string id="ekQP9052" text="نبرد استپی{newline}{newline}• سواره نظام پاداش بزرگ می‌گیرد.{newline}• کمانداران سواره پاداش بزرگ می‌گیرند."/>
+        <string id="eKwhGmbI" text="پس از کسب {XP_AMOUNT} تجربه توسط این سرباز، یک سرباز دیگر برای ارتقا در دسترس خواهد بود."/>
+        <string id="EL7lZLXN" text="قابلیت نقش برزمین کردن"/>
+        <string id="elhSbQfW" text="خویشاوند من {REFERING_HERO.LINK}"/>
+        <string id="EMCISbYJ" text="لباس نبرد"/>
+        <string id="empiremembers" text="امپراتوری"/>
+        <string id="eMsA4Vk0" text="این گروه بزرگ‌تر خواهد شد. اندازه هدف فعلی آن {TARGET_SIZE} است"/>
+        <string id="EMVLtu5L" text="{HERO.LINK} {?PLURAL}{GAINED_POINTS} امتیاز مهارت{?}یک امتیاز مهارت{\?} در {SKILL_NAME} به دست آورد و اکنون در سطح {UPDATED_SKILL_LEVEL} است."/>
+        <string id="eMwbzp49" text="نبرد باخته..."/>
+        <string id="EMwe9lLZ" text="کل تجربه: {CURRENT_SKILL_POINTS}"/>
+        <string id="enhza8zr" text="جناح"/>
+        <string id="eNQgzubm" text="پیاده بجنگید. روی نقشه پیاده حرکت کنید."/>
+        <string id="entirestackdiscarditems" text="برای انجام همه، [{KEY_NAME}] را نگه دارید."/>
+        <string id="entirestackrecruitunits" text="برای انجام همه، [{KEY_NAME}] را نگه دارید."/>
+        <string id="entirestacktakeitems" text="برای انجام همه، [{KEY_NAME}] را نگه دارید."/>
+        <string id="entirestacktransfertroops" text="برای انجام همه، [{KEY_NAME}] را نگه دارید."/>
+        <string id="entirestackupgradeunits" text="برای انجام همه، [{KEY_NAME}] را نگه دارید."/>
+        <string id="ENzvOHsA" text="{ASKED_LORD.LINK} در میدان است و {?ASKED_LORD.GENDER}{?}{\?} در حال حاضر باید نزدیک {SETTLEMENT_NAME} باشد."/>
+        <string id="EOhmOITp" text="ردیابی اشیاء مرتبط با مأموریت"/>
+        <string id="EPGDe5fG" text="فقط گرگ‌ها می‌توانند با پریدن از روی یک گوسفند به خانه موجود پشت آن، آن را بگیرند. گرفتن نیز از خطوط روی صفحه پیروی می‌کند."/>
+        <string id="eqAc8AOs" text=":{LEFT}"/>
+        <string id="eRqURgZY" text="باتانی‌ها"/>
+        <string id="es0Y3Bxc" text="پیوستن"/>
+        <string id="esxNxipn" text="گروه‌های با روحیه پایین"/>
+        <string id="eTyaQ1sG" text="ادامه کمپین"/>
+        <string id="eu25AFfI" text="در حال حاضر نمی‌توان به موجودی دسترسی داشت!"/>
+        <string id="EuEJ08Dg" text="تعداد نیرو‌های مدافع سالم"/>
+        <string id="eufhFrnC" text="روستاییان {VILLAGE_NAME}"/>
+        <string id="EuGCNdHG" text="ترک پادشاهی"/>
+        <string id="EUmwEtap" text="جنگیدن خوبی بود، {PLAYER.LINK}. شما {OPPONENT_COUNT} حریف را از پا درآوردید. مسلما با این عملکرد شایسته جایزه هستید: {PRIZE}{GOLD_ICON}. خوبه، نه؟"/>
+        <string id="eURzhtb0" text="جمع شدن در اطراف {PARTY_NAME}."/>
+        <string id="EUzxzL9s" text=":زره سر"/>
+        <string id="EV0av1mc" text="پاداش سطح رهبر"/>
+        <string id="evuR5kwf" text="شایعه شده است که {ITEM_NAME} در اینجا ارزان‌تر از شهر‌های دیگر فروخته می‌شود. اگر تعدادی از اینجا بخرید و به {TOWN_NAME} ببرید، جایی که قیمت بالاتری دارد، احتمالا به ازای هر کالا حدود {PRICE_DIFF}{GOLD_ICON} سود خواهید کرد."/>
+        <string id="EvvMNX3A" text="بازیکن شروع کننده یکی از چهار مهره را برای حذف از صفحه انتخاب می‌کند.{newline}سپس بازیکن دیگر یکی از مهره‌های مجاور خود را برای حذف انتخاب می‌کند. اگر مهره بازیکن شروع کننده در مرکز بود، بازیکن دیگر باید یکی از دو مهره مرکزی را حذف کند.{newline}{newline}اکنون بازی شروع می‌شود."/>
+        <string id="EWa1R7bv" text="دشمنان"/>
+        <string id="EWq48MmD" text="{LEFT}: {RIGHT}"/>
+        <string id="EWRoIdbA" text="راهزنان"/>
+        <string id="exhusbandbrotherinlaw" text="برادرشوهر سابق"/>
+        <string id="exhusbandfatherinlaw" text="پدرشوهر سابق"/>
+        <string id="exhusbandmotherinlaw" text="مادرشوهر سابق"/>
+        <string id="exhusbandsisterinlaw" text="خواهرشوهر سابق"/>
+        <string id="exitGameOption" text="خروج"/>
+        <string id="exwifebrotherinlaw" text="برادرزن سابق"/>
+        <string id="exwifefatherinlaw" text="پدرزن سابق"/>
+        <string id="exwifemotherinlaw" text="مادرزن سابق"/>
+        <string id="exwifesisterinlaw" text="خواهرزن سابق"/>
+        <string id="ey5OcaGI" text="با سپر قابل استفاده نیست"/>
+        <string id="eyMU7X0e" text="تو یه لرد هستی و رأی می‌دی. حاکم در آخر رأی می‌ده و نتیجه رو مشخص می‌کنه."/>
+        <string id="EZLs7hLL" text="تو! بس کن! نقره ات را به ما بده. ما شوخی نداریم.[if:convo_angry]"/>
+        <string id="EzrK2tnA" text="در حین نبرد نمی‌توانید ارتش خود را مدیریت کنید"/>
+        <string id="F3U9AtmF" text="نهم"/>
+        <string id="F3UEOdTT" text="+{BONUS_AMOUNT_PERCENT}٪ افزایش تولید روستا‌های وابسته"/>
+        <string id="F4RMyaR5" text="شما با {PARTY} برخورد کردید."/>
+        <string id="F5UPr9jh" text="برداشتن همه"/>
+        <string id="F6GhrriD" text="ایجاد پادشاهی"/>
+        <string id="f6gSyvnC" text="دشمنان را با کمان و تیر بزنید. شلیک‌های دشوار از فاصله دور انجام دهید."/>
+        <string id="f6pjlKdz" text="دیروز"/>
+        <string id="f7t4saJu" text="ارزش"/>
+        <string id="f7vOVQb7" text="تابستان"/>
+        <string id="F8g1TzoX" text="شما خارج از {SETTLEMENT_NAME} هستید. پرچم {LORD.LINK} را بر فراز دروازه قلعه می‌بینید."/>
+        <string id="Fa16r8MN" text="اعدام زندانی"/>
+        <string id="Fa2nKXxI" text="فرماندار"/>
+        <string id="fAEvWw8z" text="مدافعان عقب نشینی کرده و آخرین ایستادگی را درون قلعه انجام می‌دهند."/>
+        <string id="fApjg2ae" text="اسرایی‌ها"/>
+        <string id="faYiCHXK" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال حرکت به محدوده تیررس هستند."/>
+        <string id="FbcC2loc" text="شما بیهوش شده‌اید و پیروزی به حریف شما تعلق می‌گیرد!"/>
+        <string id="FC64p6ED" text="تعداد نیرو‌های مهاجم سالم"/>
+        <string id="fd35ahzV" text="&lt;b&gt;بالیستای آتشین&lt;/b&gt;{NEWLINE}پرتابه‌هایی با نوک آغشته به قیر شلیک می‌کند.{NEWLINE}به سلاح‌های محاصره و سازه‌های چوبی دشمن آسیب آتشین وارد می‌کنند و برای سربازان نیز مرگبار هستند."/>
+        <string id="FD9abtTo" text="اگر ۱۰۰&lt;img src=&quot;General\Icons\Coin@2x&quot;&gt; شرط ببندید و برنده شوید، {NORMALIZED_EXPECTED_GOLD}&lt;img src=&quot;General\Icons\Coin@2x&quot;&gt;"/> دریافت خواهید کرد." /&gt;
+<string id="FdTd3yIx" text="تغییرات شما قابل اعمال نیست. آیا می‌خواهید بازنشانی کنید و صفحه را تغییر دهید؟"/>
+        <string id="FEFBObjR" text="{PRISONER_LORD.LINK} از {PRISONER_FACTION_LINK} توسط {CAPTURER_LORD.LINK} به اسارت گرفته شد."/>
+        <string id="fEJQcb4U" text="تغییر وفاداری"/>
+        <string id="fEqd7jXj" text="{EFFECT_NAME}: +{NUM}"/>
+        <string id="fEu5S6Bd" text="فاصله"/>
+        <string id="fEXuXAl1" text="روحیه ارتش: {ARMY_MORALE}{newline}{ARMY_MORALE_ITEMS}"/>
+        <string id="FfVdGZsj" text="+{BONUS_AMOUNT} پاداش به تولید آذوقه"/>
+        <string id="Fg9qCGUu" text="انگور{@Plural}کیسه‌های انگور{\@}"/>
+        <string id="fivestackdiscarditems" text="برای انجام ۵×، [{KEY_NAME}] را نگه دارید."/>
+        <string id="fivestackrecruitunits" text="برای انجام ۵×، [{KEY_NAME}] را نگه دارید."/>
+        <string id="fivestacktakeitems" text="برای انجام ۵×، [{KEY_NAME}] را نگه دارید."/>
+        <string id="fivestacktransfertroops" text="برای انجام ۵×، [{KEY_NAME}] را نگه دارید."/>
+        <string id="fivestackupgradeunits" text="برای انجام ۵×، [{KEY_NAME}] را نگه دارید."/>
+        <string id="FjRiPhEI" text="گروه فراری"/>
+        <string id="FK45N68f" text="درآمد تجارت {KINGDOM}"/>
+        <string id="FLa5OuyK" text="سرگردان"/>
+        <string id="FLrzc1uk" text="آه، متأسفم که باید گلویت را ببریم - از روی اصول، البته. به خاطر ورود غیرمجاز."/>
+        <string id="fMh5KZfk" text="نیازی به ماندن ما در اینجا نیست. برویم!"/>
+        <string id="FmIIQEQD" text="{HERO.NAME} درگذشت."/>
+        <string id="fMmlUHyz" text=":آسیب چرخشی"/>
+        <string id="forgeverb" text="آهنگری"/>
+        <string id="FpI5JMZq" text="تراکنش‌ها بازنشانی شدند"/>
+        <string id="fpP2s7hX" text="+{BONUS_AMOUNT} افزایش رشد روستا."/>
+        <string id="fQ2RLaOa" text="قبیله هیچ ملکی در اختیار ندارد"/>
+        <string id="fQAGU9GW" text=":بخشش"/>
+        <string id="FqwHAxuM" text="سلاح نیزه دو دست"/>
+        <string id="FRepQsmO" text="مسابقه به صورت نیزه بازی برگزار می‌شود."/>
+        <string id="frt7AmX0" text="پادگان {MAJOR_PARTY_LEADER}"/>
+        <string id="fRu5Y4OT" text="مجروح شدم و به حال خود رها شدم"/>
+        <string id="FRuzuVyO" text="هیچ قبیله‌ای انتخاب نشده"/>
+        <string id="FRZfpryn" text="طرح واگذاری این آبادی به شخص دیگری را مطرح کنید."/>
+        <string id="FS78CuPs" text=":مهارت‌هایی که به صفت ({ATTRIBUTE_NAME}) وابسته هستند"/>
+        <string id="FSl1LFP6" text="{CLAN} به مقدار {AMOUNT_TO_ADD} شهرت به دست آورد. شهرت جدید {NEW_RENOWN} است."/>
+        <string id="fTyJB9wd" text="بیست و چهارم"/>
+        <string id="fUNa6FAo" text="در طول نبرد‌ها، نگه داشتن {MISSION_INDICATORS_KEY} نشانگر‌هایی را روی آرایش‌های دشمن و متحد نمایش می‌دهد."/>
+        <string id="FuxkL78G" text="{YEAR} {?YEAR_IS_PLURAL}{?}{\?}"/>
+        <string id="FuYivUV1" text="در {DAY_OF_YEAR} سال {YEAR}، شما به {RULER.NAME} بیعت کردید، به این امید که {?RULER.GENDER}{?}{\?} نبرد را برای {?PLAYER_WANTS_RESTORE}بازگرداندن{?}شکست{\?} امپراتوری رهبری کند."/>
+        <string id="fV2FfLWq" text="+{BONUS_AMOUNT} پاداش به ساخت وساز در روز"/>
+        <string id="FVEvjlis" text="حداکثر اندازه گروه رد شده"/>
+        <string id="fveVnpbZ" text="خویشاوند مذکر"/>
+        <string id="FvO5B2bJ" text="{PRISONER_LORD.LINK} اکنون آزاد است."/>
+        <string id="FwlZRESM" text="+{BONUS_AMOUNT} پاداش به شبه نظامیان"/>
+        <string id="fWwYUOVs" text="پیشکش شما را می‌پذیریم."/>
+        <string id="FxoVjLvl" text="سپر‌ها و دوربرد"/>
+        <string id="FxPzcyLN" text="{SUPPORTERNAME} از {CANDIDATENAME} حمایت می‌کند"/>
+        <string id="FZBqNCvd" text="هیچ کس"/>
+        <string id="g0gDsalr" text="مشتاق"/>
+        <string id="g1KLcfxT" text="روستا مرفه است. کیسه‌های پر از غله، حیوانات سالم و گاری‌های بارکش، گواه بر فراوانی مزارع است."/>
+        <string id="G4XXubLg" text="یک امیرا"/>
+        <string id="G5yvspkZ" text="نمی‌توان عقب نشینی کرد، دوئل در جریان است!"/>
+        <string id="g6J4Oe6z" text="نام قبیله باید بین {MIN} تا {MAX} کاراکتر باشد."/>
+        <string id="g7zo28KR" text="شما با {PARTY} برخورد کردید. آن‌ها در برابر قدرت قاطع شما هیچ شانسی ندارند و تسلیم می‌شوند."/>
+        <string id="G81m8VRd" text="شما از حد ظرفیت حمل خود عبور کرده‌اید....به شدت کند خواهید شد... مطمئن هستید؟"/>
+        <string id="g8nrakuu" text="سلاح‌های نزدیک برد I"/>
+        <string id="G95mB3b3" text="در حال حاضر نمی‌توان به پنجره شخصیت دسترسی داشت!"/>
+        <string id="gA5fByM2" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال تلاش برای پس گرفتن {#IS_LEFT}{#}دیوار راست{#}دیوار‌های چندگانه{\#}{?IS_MIDDLE}دیوار میانی{?}{\?}{?IS_RIGHT}دیوار چپ{?}{\?} هستند."/>
+        <string id="gamefinance" text="مالیه"/>
+        <string id="gAX49b7b" text="شما یک مانع در برابر حریف خود ساختید، اما تعداد مهره‌های باقی مانده شما برابر است. بازی مساوی شد!"/>
+        <string id="GAzaM1RC" text="قابل کشتار برای گوشت و پوست"/>
+        <string id="GbbGlcMZ" text="مهره‌ها می‌توانند به صورت عمودی یا افقی به هر خانه‌ای حرکت کنند، اما هرگز نمی‌توانند از روی مهره‌های دیگر بپرند.{newline}مهره‌ها نمی‌توانند روی یا از روی خانه مرکزی حرکت کنند. وقتی شاه از این خانه خارج شد، دیگر نمی‌تواند از آن عبور کند."/>
+        <string id="gCaT2BTu" text="{PRISONER.NAME} پس از یک پیمان صلح از اسارت آزاد شد."/>
+        <string id="gdi8TAMM" text="نیرو‌های شما شروع به غارت می‌کنند، اما تعداد بیشتری از روستاییان اسلحه برمی دارند. به نظر می‌رسد در حال جسارت برای حمله هستند."/>
+        <string id="gdraqMso" text="شما خارج از {SETTLEMENT_NAME} هستید. اجازه ورود ندارید."/>
+        <string id="gdUE1h39" text="امضای توافق تجاری را در{newline}نظر بگیرید ({SUPPORT})"/>
+        <string id="GDugjWao" text="این {MONEY}{GOLD_ICON} را بگیرید و ما را رها کنید."/>
+        <string id="gE7QFy6y" text="{PRISONER.NAME} از محل اسارت {?PRISONER.GENDER}{?}{\?} فرار کرد."/>
+        <string id="geJQxzgB" text="مأموریت ناموفق: {QUEST_TITLE}"/>
+        <string id="genericcharacterfirstname" text="{CHARACTER_FIRSTNAME}"/>
+        <string id="genericcharactername" text="{CHARACTER_NAME}"/>
+        <string id="genericclanname" text="{CLAN_NAME}"/>
+        <string id="generickingdomname" text="{KINGDOM_NAME}"/>
+        <string id="generickingdomshortname" text="{KINGDOM_SHORT_NAME}"/>
+        <string id="gflnRhhe" text="({PRIMARY_ROLE}/{SECONDARY_ROLE})"/>
+        <string id="GfpRqcWN" text="انتخاب کمانداران"/>
+        <string id="gfQmYDRq" text="هنگامی که سعی می‌کنید معتمدین را مجبور به دادن سرباز کنید، برخی از ساکنان برای مقاومت در برابر شما جمع می‌شوند."/>
+        <string id="GfR7NY0n" text="نبرد محاصره{newline}{newline}• کمانداران در حالت دفاعی پاداش عمده می‌گیرند.{newline}• سواره نظام در حالت دفاعی جریمه متوسط می‌گیرند.{newline}• کمانداران سواره در حالت دفاعی پاداش عمده می‌گیرند."/>
+        <string id="ggMmjk31" text="نامعتبر"/>
+        <string id="ggpRTQQl" text="رهبر گروه"/>
+        <string id="ggrqoGnE" text="هزینه {AMOUNT}"/>
+        <string id="ggzCiYkk" text="{VALUE}{GOLD_ICON} برای ارتقا لازم است."/>
+        <string id="GHdrCWpF" text="برای بستن {CONSOLE_KEY_NAME} را فشار دهید"/>
+        <string id="giftverb" text="هدیه"/>
+        <string id="gj2HD7M3" text="هنوز شانس برنده شدن دارید. آیا می‌خواهید انصراف دهید؟"/>
+        <string id="Gj4R9uso" text="تعریف نشده"/>
+        <string id="gjwlxZpg" text="{PRISONER_LORD.LINK} از {PRISONER_FACTION_LINK} در حین اسارت توسط {CAPTURER_FACTION} درگذشت."/>
+        <string id="gKbGZObs" text="کل موجودی"/>
+        <string id="GKO2ogal" text="فساد"/>
+        <string id="GNGTllPc" text="در حین غارت روستا نمی‌توانید این کار را انجام دهید"/>
+        <string id="GNkrUdwb" text="کمک شما بسیار خوش آمد بود، غریبه. نام من {CONVERSATION_CHARACTER.LINK} است. آیا می‌توانم نام شما را بدانم؟"/>
+        <string id="GnWy8WAW" text=":وفاداری"/>
+        <string id="gNzXoCrq" text="برو به راهت، مگس کوچک."/>
+        <string id="goJ91547" text="نیرو‌های کمکی دشمن رسیدند!"/>
+        <string id="goodSupportDecision" text="حمایت خوب"/>
+        <string id="GopVkA1q" text="یاغی"/>
+        <string id="gOSpzTrt" text="همین جا بایست. این یک دزدی است.[if:convo_aggressive]"/>
+        <string id="gPAkLi7l" text="({STR})"/>
+        <string id="GPW3ku2Y" text="{?RULER.GENDER}شاهدخت{?}شاهزاده{\?} {RULER.NAME}"/>
+        <string id="gQCEJvmf" text="دختر"/>
+        <string id="GralaKWi" text="در {DAY_OF_YEAR} سال {YEAR}، فرزندی از {FATHER_NAME} و {MOTHER_NAME} به دنیا آمد."/>
+        <string id="Gre2v55i" text="قدرت: {POWER}"/>
+        <string id="GRX8NjWI" text="اندازه"/>
+        <string id="gSVaitFE" text="در حال غارت {SETTLEMENT_NAME}"/>
+        <string id="gT5zJaD7" text="توسط دشمن بیهوش شدم"/>
+        <string id="gTlW1qOB" text="این کالا {PERCENTAGE}٪ ارزان‌تر از میانگین است"/>
+        <string id="GtY5rdK9" text="پرداخت‌های فراخوان جنگ"/>
+        <string id="GUBcQZ3J" text="انطباق فعلی زندانی"/>
+        <string id="gwKPbSVE" text="{TRAIT}{newline}{newline}{TRAIT_DESCRIPTION}"/>
+        <string id="gXQ7WncX" text="هزینه‌های پادگان و گروه"/>
+        <string id="gxsoJMb8" text="صفرم"/>
+        <string id="gY8kkujq" text="نبرد به پایان رسید! برای خروج کلید Tab را فشار دهید..."/>
+        <string id="gYATKZJp" text="{NUMBER}٪"/>
+        <string id="GYhHacVk" text="برای این ضربه ۱ امتیاز کسب کردید!"/>
+        <string id="GZKY51fB" text="در طول مدت عبور امن نمی‌توانید به ارتش‌ها بپیوندید."/>
+        <string id="gZmQvtxm" text="سقف قوچ کوبنده"/>
+        <string id="h03DZtbc" text="اسب سنگین"/>
+        <string id="H0o13D7a" text="فروشگاه‌ها"/>
+        <string id="H4rAiNlf" text="شما {BET_AMOUNT} روی خود شرط بستید و نبرد را بردید. جایزه شما {REWARD_AMOUNT}{GOLD_ICON} است."/>
+        <string id="H5AJpaIi" text="گروه دیگر از حد ظرفیت حمل خود عبور کرده است....آن‌ها به شدت کند خواهند شد....مطمئن هستید؟"/>
+        <string id="h6AJXR2e" text="آیا مطمئن هستید که می‌خواهید گروه خود را عقب نشینی دهید؟"/>
+        <string id="h8Bcd7NE" text="انتخاب حاکم {FACTION}"/>
+        <string id="H9y9dLao" text="می‌توانید طلا شرط ببندید تا جایزه‌ای که می‌برید را افزایش دهید. در هر دور، شانس‌ها متفاوت خواهد بود و می‌توانید هر بار {MAX_AMOUNT}&lt;img src=&quot;General\Icons\Coin@2x&quot;&gt; شرط ببندید."/>
+        <string id="hAgZBZP8" text="انصراف"/>
+        <string id="haRRjDmy" text="شما از {TRADE_AMOUNT} {?IS_PLURAL}{?}{\?} برای ارتقا استفاده خواهید کرد."/>
+        <string id="hbeUbpEA" text="آیا مطمئن هستید که می‌خواهید لغو کنید؟"/>
+        <string id="hbwor8e8" text="پاسخ به فراخوان جنگ"/>
+        <string id="HcAV8x7p" text="عضو گروه"/>
+        <string id="HCZ5XSEL" text="{?IS_POSITIVE}+{?}-{\?} {NUMBER}"/>
+        <string id="HD2wzAxz" text="استورگی‌ها از نوادگان قبایل بیگانه شمال کالرادیا هستند. با گسترش{newline}امپراتوری به جنگل‌های سرد آن‌ها، بازاری آماده برای خز‌های مجلل{newline}حیوانات جنگلی یافتند که به طور سنتی شکار می‌کردند. رؤسای استورگی{newline}شاهزادگانی شدند که با کمک مزدوران نرد که به قلمروشان مهاجرت{newline}کردند، برای برتری رقابت می‌کردند. آن‌ها شکارچیان و سرگردانان{newline}خوبی هستند و برای یافتن فرصت‌های تجارت و غارت به دور دست‌ها سفر{newline}می‌کنند."/>
+        <string id="hDktLs4a" text="شما عاقلانه و با احترام رفتار کردید. می‌توانید بروید."/>
+        <string id="HdTVkcII" text="بهبود روابط با مردم. معاشرت با نجیب زادگان. معاوضه کنید."/>
+        <string id="hdyQFP2Z" text="توسط یک {MOUNT_NAME} سرگردان کشته شدید!"/>
+        <string id="hE4XvvXv" text=":مرتب سازی بر اساس"/>
+        <string id="HEQ2zEei" text="بازگرداندن"/>
+        <string id="HEUDyfbG" text="{HERO.NAME} به {CLAN_NAME} خواهد پیوست"/>
+        <string id="hEWuE0Ch" text="شما فرمانده هستید. می‌توانید در طول نبرد به همه آرایش‌ها دستور دهید."/>
+        <string id="hfSW9FTN" text="سلاح‌های دوربرد V"/>
+        <string id="hJypvWMR" text="آهنگری"/>
+        <string id="HKrCB1Pa" text="قابلیت شکستن مقاومت"/>
+        <string id="HkZ4E94O" text="کنفدراسیون قبایل استپی خوزایت روزگاری زندگی عشایری داشتند، اما اخیرا در{newline}مرز شرقی امپراتوری ساکن شده‌اند و به تدریج به جامعه‌ای کشاورزی با مراکز{newline}شهری دائمی تبدیل می‌شوند. با این حال، هنوز بسیاری از جنبه‌های زندگی{newline}عشایری خود را حفظ کرده‌اند، از جمله علاقه خود به اسب. آن‌ها استادان{newline}تیراندازی از اسب هستند که تیراندازی کرده و سپس از دسترس خارج می‌تازند."/>
+        <string id="hL3JIQbd" text="این آرایش را به نبرد هدایت کنید."/>
+        <string id="Hlusn1gG" text="نام قبیله دارای کاراکتر‌های نامعتبر است."/>
+        <string id="HmbvM9Na" text="آیا می‌خواهید مسابقه فعلی را رد کنید؟"/>
+        <string id="HMgrtLYa" text="قهرمان شما دوئل را باخت. ارتش شما از این شکست دلسرد می‌شود. روحیه گروه شما کاهش می‌یابد."/>
+        <string id="hMIjbLjt" text="خانم"/>
+        <string id="hmlUJaDa" text="به خوبی دیدار شدیم، {PLAYER.LINK}. نام من {CONVERSATION_CHARACTER.LINK} است و تا همیشه مدیون شما هستم. اگر روزی کاری از دستم بربیاید، مرا خبر کنید..."/>
+        <string id="HNBAw1uO" text="{PARTY} به مقدار {AMOUNT_TO_ADD} شهرت به دست آورد. شهرت جدید {CLAN}، {NEW_RENOWN} است."/>
+        <string id="HNqy4Ctc" text="نمی‌توان همراهی را که در حال حل یک مسئله است اخراج کرد."/>
+        <string id="hoebgN2u" text="اگر ادامه دهید، اعضای قبیله انتخاب شده سفر خود را آغاز می‌کنند و تا زمانی که به {SETTLEMENT_NAME} برسند در دسترس نخواهند بود. مطمئن هستید؟"/>
+        <string id="homesettlement" text="خانه"/>
+        <string id="hourabbr" text="س"/>
+        <string id="HP9wMk1T" text="در حال حاضر نمی‌توان به صفحه گروه دسترسی داشت!"/>
+        <string id="HQgSPtK6" text="آیا مطمئن هستید که می‌خواهید از چندنفره خارج شوید؟"/>
+        <string id="hqIIEur1" text="شما با {ARMY} برخورد کردید."/>
+        <string id="hroWCoqV" text="حمایت برای تصویب"/>
+        <string id="hSsS5xAa" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در انتظار رسیدن سایر ماشین‌های محاصره هستند."/>
+        <string id="HuCClZqT" text="حقوق"/>
+        <string id="husbandbrotherinlaw" text="برادرشوهر"/>
+        <string id="husbandfatherinlaw" text="پدرشوهر"/>
+        <string id="husbandmotherinlaw" text="مادرشوهر"/>
+        <string id="husbandsisterinlaw" text="خواهرشوهر"/>
+        <string id="hVmamTJX" text="از تنوع غذایی روحیه گروه کسب کنید (تدارکات). رفاه سکونت گاه را بهبود بخشید و پروژه‌ها را بسازید (فرماندار)."/>
+        <string id="Hvw3uSNN" text="{PRISONER.NAME} پس از شکست {?PRISONER.GENDER}{?}{\?} در نبرد آزاد شد."/>
+        <string id="Hx47TGrA" text="سخت"/>
+        <string id="HYVQKIhh" text="ارتش مدافع"/>
+        <string id="HZ8ws4qX" text="خدمت مزدوری"/>
+        <string id="hzflo2kJ" text="باز هم‌جان ما را نجات دادی، {PLAYER.LINK}! واقعا تو بهترین دوستی هستی."/>
+        <string id="i0H8WLRx" text="نمی‌توانید قبیله حاکم را اخراج کنید."/>
+        <string id="I2YhWaIt" text="کالا‌ها"/>
+        <string id="i30TCtj2" text="متوقف شده"/>
+        <string id="I3Vfk5mz" text="بیستم"/>
+        <string id="I42QtISB" text="نمی‌توان قهرمان اصلی را از قبیله اخراج کرد."/>
+        <string id="I4BbOX46" text="شما در ارتش {ARMY_LEADER}{.o} هستید."/>
+        <string id="i4g81l3E" text="رابطه: {NUM}"/>
+        <string id="i5ROjI8K" text="در {DAY_OF_YEAR} سال {YEAR}، شما اثر باستانی که تکتئوس به آن اشاره کرد را یافتید."/>
+        <string id="I8xMpWxO" text="جسور"/>
+        <string id="IbGNaL0H" text="{HERO.LINK} سطح: {LEVEL}"/>
+        <string id="IbkODMHV" text="تشخیص ردپا‌ها و مخفیگاه‌ها. سفر در زمین‌های دشوار. (پیشاهنگ)"/>
+        <string id="iBtZMoPG" text="{PRISONER_LORD.LINK} از {PRISONER_FACTION_LINK} توسط {CAPTOR_FACTION} به اسارت گرفته شد."/>
+        <string id="ibVjcb3a" text="{PRISONER_LORD.LINK} توسط {CAPTURER_LORD.LINK} به اسارت گرفته شد."/>
+        <string id="iBZc9RbE" text="بیایید منتظر همه باشیم."/>
+        <string id="IcgVKFxZ" text="حاکم"/>
+        <string id="iCirZbD8" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} از روی دیوار‌های قلعه تیراندازی می‌کنند."/>
+        <string id="icmyseoo" text="لرد من"/>
+        <string id="IcQ2doLo" text="x{QUANTITY}"/>
+        <string id="ID8wnSIi" text="این اقدام در مرحله فعلی داستان مجاز نیست."/>
+        <string id="IdYj8OJg" text="دسته ک"/>
+        <string id="If65Vm9h" text="آموزش کودک"/>
+        <string id="IF7zS5ia" text="شما از حد مجاز زندانیان عبور کرده‌اید. زندانیان را به طور موقت نگه می‌دارید اما پس از مدتی به سرعت از گروه شما فرار می‌کنند. همچنین کند خواهید شد. مطمئن هستید؟"/>
+        <string id="iffbWGBa" text="عمه"/>
+        <string id="iFg5N7r3" text="سلاح یک دست"/>
+        <string id="Igoid3sR" text="پیشنهاد اخراج این قبیله از پادشاهی ({SUPPORT}%)"/>
+        <string id="ihVHfUFT" text="آرایش"/>
+        <string id="iIBqTcKx" text="حملات می‌توانند حریفان را نقش برزمین کنند"/>
+        <string id="iisvVbDI" text="خرید همه"/>
+        <string id="IiyN5krb" text="{TRAIT_NAME} ({TRAIT} {TRAIT_VALUE}){newline}{newline}{TRAIT_DESCRIPTION}"/>
+        <string id="ikgIt1df" text="+{BONUS_AMOUNT_PERCENT}٪ درآمد مالیاتی از قلب روستا‌های وابسته در روز"/>
+        <string id="iKUXVaFf" text="هزینه نفوذ: {reg0}"/>
+        <string id="iKzyJHiD" text="متأسفم، در حال حاضر هیچ نکته تجاری خوبی نمی‌دانم."/>
+        <string id="iLEhyGI8" text="امپراتوری کالرادیک در حال افول است. حتی پیش از مرگ مشکوک امپراتور آرنیکوس،{newline}قلمروی زمانی متحد، توسط رقابت‌های سیاسی از هم‌گسیخته شده بود. امروز، آن{newline}جناح‌ها در جنگ آشکار هستند. با این حال، کالرادیک‌ها دوام می آورند. مطالعه{newline}روشمند آن‌ها در استراتژی دفاعی، که در آن شهر‌های پادگان نشین نیرو‌های{newline}مهاجم را کند می‌کنند تا ارتش‌های سیار میدانی به کمک آن‌ها بیایند، به مهار{newline}همسایگان کمک می‌کند."/>
+        <string id="ilhkpKfp" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} روی مرکب درگیر می‌شوند."/>
+        <string id="ImJ4hdke" text="پیشنهاد سیاست جدید"/>
+        <string id="iNDKwJYJ" text="هزینه تجربه ارتقای نیرو"/>
+        <string id="iNriAkLl" text="برای افزایش سرعت استفاده می‌شود"/>
+        <string id="ioKVFDcQ" text="{?AND} {?}و {\?}{SENTENCE_3}"/>
+        <string id="ioKwRFcj" text="صلح را در نظر بگیرید ({SUPPORT})"/>
+        <string id="IoLK7Lec" text="اندازه پایه"/>
+        <string id="iORENG5d" text="مزدوران نمی‌توانند سیاست پیشنهاد دهند."/>
+        <string id="IOtAJCVw" text="کل نفوذ: {TOTAL_INFLUENCE}"/>
+        <string id="IPjqLEdQ" text="{DAY} روز پیش"/>
+        <string id="IQ4bSdf5" text="خواهرشوهر"/>
+        <string id="iQao7Ct6" text="گروه‌های گرسنه"/>
+        <string id="iRo4meJR" text="در حال حاضر نمی‌توان به دانشنامه دسترسی داشت!"/>
+        <string id="Is3O8NXW" text="({NUMBER_OF_MEN}+{NUMBER_OF_WOUNDED_MEN}ز)"/>
+        <string id="ISJ8Tt8a" text="{COUNT} {.%}{?(COUNT &gt; 1)}{PLURAL(ITEM)}{?}{ITEM}{\?}{.%}"/>
+        <string id="ISz5bLEO" text="دوازدهم"/>
+        <string id="IT5vdmak" text="{PRISONER_LORD.LINK} از اسارت فرار کرد."/>
+        <string id="itLpRUtF" text="قبیله هیچ جای خالی برای گروه جدید ندارد."/>
+        <string id="ITTGMEUJ" text="خرما{@Plural}کیسه‌های خرما{\@}"/>
+        <string id="itvLr7dL" text="برداشتن"/>
+        <string id="iUTXqFmm" text="و {?VILLAGE_COUNT}روستا‌های{?}روستای{\?} مجاور {VILLAGE_NAMES}"/>
+        <string id="IUxlDj4s" text="تصادفی کردن همه"/>
+        <string id="iVEZrZzs" text="در پیش قراول سوار شوید"/>
+        <string id="IvrBQHRp" text="سلاح‌های نزدیک برد"/>
+        <string id="IwpFM2CJ" text="مسابقه به صورت مسابقه اسب دوانی برگزار می‌شود."/>
+        <string id="iyDOTnCS" text="آنچه می‌خواستند به آن‌ها بدهید!"/>
+        <string id="iyob7aH3" text="از موضع خود دفاع کنید"/>
+        <string id="IZ2dzrbS" text="پیاده نظام دریایی"/>
+        <string id="IzDYSckc" text="کاروان‌ها ({CURRENT})"/>
+        <string id="izKWEAbY" text="قبیله هیچ درآمد اضافی ندارد"/>
+        <string id="j160Sacs" text="پس از اینکه این نیرو‌ها {XP_AMOUNT} تجربه به دست آوردند، یک نیروی دیگر برای ارتقا در دسترس خواهد بود"/>
+        <string id="j2OaZPQz" text="نیرو‌های شما با اهدای سلاح و/یا زره بسته به مهارت‌های شما، {XP_AMOUNT} تجربه به دست می آورند. حداکثر می‌توانند {XP_DONATION_LIMIT} تجربه کسب کنند."/>
+        <string id="J3ACAwbt" text="حریف شما یک مانع در برابر شما ساخت، اما شما مهره‌های بیشتری دارید. شما بازی را برنده شدید!"/>
+        <string id="J3L0MuEU" text="نبرد باخته. برای مشاهده نتایج {leave_key} را فشار دهید."/>
+        <string id="j46AltVv" text="بیست و هشتم"/>
+        <string id="j4IdJPkE" text="قابلیت بارگذاری مجدد روی اسب نیست"/>
+        <string id="J4NmLqib" text="تمام شد"/>
+        <string id="J5961cx8" text="به شدت کند خواهید شد. مراقب باشید."/>
+        <string id="J7DnK8Kv" text="امروز روز خوش شانسی تو نیست، رفیق. چه می‌شود اگر نقره ات را به ما بدهی؟ حیف می‌شود که گلوی کسی را ببریم.[if:convo_mocking_revenge]"/>
+        <string id="JAFIo7cM" text=":"/>
+        <string id="jAISxqxR" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} از یک سلاح محاصره دفاع می‌کنند."/>
+        <string id="JbN0RwM2" text="شما برای رها کردن محاصره دفاعی پادشاهی خود، {INFLUENCE} نفوذ از دست دادید."/>
+        <string id="jbQ3LYBl" text="امپراتور"/>
+        <string id="jCbYaCcg" text="خوش دیدمت {PLAYER.LINK}. من {CONVERSATION_CHARACTER.LINK} هستم. از کمک شما متشکرم و امیدوارم دوباره همدیگر را ببینیم."/>
+        <string id="jd4ULLGr" text="ماموریت‌های فعال"/>
+        <string id="JdNTRtpJ" text="روحیه گروه خود را بالا نگه دارید. ارتش جمع کنید و رهبری کنید. نیرو‌های خود را ارتقا دهید."/>
+        <string id="Jelvod71" text="گرفتن"/>
+        <string id="jfbrvp9f" text="نبرد رودخانه‌ای{newline}{newline}• کشتی‌های سبک پاداش عمده می‌گیرند.{newline}• کشتی‌های سنگین جریمه عمده می‌گیرند.{newline}"/>
+        <string id="jfIbp2Hg" text=":ادامه"/>
+        <string id="jFL2rgkP" text="شما در حال ترک نیرو‌ها و/یا زندانیان هستید! مطمئن هستید؟"/>
+        <string id="JflqTj4T" text="متفرقه"/>
+        <string id="JG2bgZMM" text="درگیری جلوی متحد {AI_SIDE} {CLASS}"/>
+        <string id="jGFEbaex" text="تاس"/>
+        <string id="JGk5MJkN" text="نقاط آزاد"/>
+        <string id="Jh7sayJB" text="شانس شکست"/>
+        <string id="JHBEwYGT" text="خریداری شده توسط شهرنشین"/>
+        <string id="jhosdZaX" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} از مواضع کلیدی قلعه دفاع می‌کنند."/>
+        <string id="jiKRLWD4" text="نمایش در دانشنامه"/>
+        <string id="jIZcOvMT" text="در {DAY_OF_YEAR} سال {YEAR}، {NAME} اعدام شد."/>
+        <string id="JkpSoFQ8" text="تلفات واردشده"/>
+        <string id="JKQjXH9M" text="بیست و هفتم"/>
+        <string id="jL7XgaP3" text="حقوق گروه اصلی"/>
+        <string id="jM9KGCIa" text="{?RULER.GENDER}امیرا{?}امیر{\?} {RULER.NAME}"/>
+        <string id="JnoB0RZ4" text="اعدام {?DYING_HERO.GENDER}{?}{\?}"/>
+        <string id="jnTQbSsH" text="می‌بینید که مردم در روستا برای مقاومت در برابر شما جمع می‌شوند. چه می‌خواهید بکنید؟"/>
+        <string id="joICaqvo" text="اختصاص نیافته"/>
+        <string id="Jp6Wa29v" text="پاداش سطح بعدی"/>
+        <string id="JP7LTAsa" text="خوب! خوب! حالا برو! دور شو![ib:aggressive][if:convo_angry]"/>
+        <string id="jPwa1oOm" text="نقره{@Plural}بار‌های سنگ نقره{\@}"/>
+        <string id="JQarnWiz" text="مواد کافی برای این کار ندارید."/>
+        <string id="jQGcUobB" text="غیرنظامی"/>
+        <string id="JQOUUVct" text="مکث"/>
+        <string id="JSokBXER" text="پیاده نظام سنگین"/>
+        <string id="jSXE0Gbj" text="روستاییان اینجا اندک و ترسانند و به سرعت پراکنده می‌شوند و پیشاپیش شما فرار می‌کنند. روستا در اختیار شماست."/>
+        <string id="jtN3ayKE" text="تولید اولیه"/>
+        <string id="JTyC3Xra" text="ممسک"/>
+        <string id="Ju9ZiFT2" text="سلاح‌های نزدیک برد V"/>
+        <string id="jvexRWHX" text="{PRISONER_LORD.LINK} توسط {CAPTURER_LORD.LINK} از {CAPTURER_FACTION_LINK} به اسارت گرفته شد."/>
+        <string id="Jw4oiIM4" text="در {DAY_OF_YEAR} سال {YEAR}، {KING_NAME} به عنوان {?IS_KING_MALE}امپراتور{?}ملکه{\?} کالرادیا منصوب شد"/>
+        <string id="jxatfzXh" text="در {DAY_OF_YEAR} سال {YEAR}، {NAME} بر اثر علل طبیعی درگذشت."/>
+        <string id="K0mlQblA" text="مصرف روزانه آذوقه ارتش"/>
+        <string id="K0XVOalL" text="شرط فعلی"/>
+        <string id="k2AeDE6w" text="حمایت پادشاه"/>
+        <string id="K2G3XJwZ" text="تندخو"/>
+        <string id="k6tT1vIg" text="مسابقه نیزه بازی به پایان رسید و حریف شما امروز بر شما غلبه کرد..."/>
+        <string id="k7ig2JvK" text="یک بارون"/>
+        <string id="k8ocninL" text="همان جا بایست - آهسته. آسمان بزرگ ابدی این سرزمین‌ها را به ما داده است. هیچ کس بدون اجازه ما از اینجا عبور نمی‌کند."/>
+        <string id="k8PxNh7x" text="سپر V"/>
+        <string id="k8QpbFnj" text="شنل"/>
+        <string id="k9OYeP9y" text="برای بستن کلیک کنید"/>
+        <string id="ka7vAxgo" text="یورش به دشمن {AI_SIDE} {CLASS}"/>
+        <string id="KafFddmO" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} از فرمانده کل محافظت می‌کنند."/>
+        <string id="KawqKhwh" text="زره سنگین"/>
+        <string id="KC5AZohd" text="سلام، مسافر. به جنگل ما خوش آمدی. باید عوارض کوچکی از تو بگیریم.[rf:convo_mocking_revenge]"/>
+        <string id="KcQiDE6b" text="قابل فروش در {SETTLEMENT_NAME} به قیمت: {SELL_PRICE}"/>
+        <string id="kd5mMCJJ" text="+{BONUS_AMOUNT} پاداش به امنیت در روز"/>
+        <string id="kdV0tx9K" text="سلام، مسافر. امیدوارم کیفت را همراه داشته باشی. ببین، ما همانی هستیم که شاید راهزن بنامیش، و متأسفم که نمی‌توانیم بدون پرداخت چند سکه به ما، بگذاریم عبور کنی.[if:convo_mocking_revenge]"/>
+        <string id="kDV7wCtI" text="تکمیل در: {PREPARATION_TIME}"/>
+        <string id="KE9rdUhD" text="- {HERO_NAME}"/>
+        <string id="kftE5nvv" text="زره اسب"/>
+        <string id="KGH8rjOP" text="در حال حرکت به سمت {SETTLEMENT_NAME} برای غارت."/>
+        <string id="KGHlXL8H" text="بسیار خب - این سرزمین را با خون شما پاک خواهیم کرد."/>
+        <string id="KGjFnVsR" text="مفاهیم"/>
+        <string id="kgqCVvIb" text="برادرم {REFERING_HERO.LINK}"/>
+        <string id="kHC5EjDJ" text="پاداش شهری"/>
+        <string id="kHC5EjEJ" text="پاداش جناح کوچک"/>
+        <string id="Khr5yETv" text="اسرایی‌ها ساکنان صحرای نحاسا هستند، آمیزه‌ای از بدوی‌های کوچ رو و{newline}کشاورزان واحه نشین. آن‌ها به مهارت اسب سواری و دانش خود از{newline}سرزمین‌های بسیار، به ویژه پزشکی، که از قرار گرفتن در برخی از{newline}سودآورترین مسیر‌های تجاری قاره به دست آورده‌اند، شهرت دارند. هر{newline}قبیله به نسب خود بسیار افتخار می‌کند و اغلب به دیگران حسادت{newline}می‌ورزد، اما هنگامی که توسط رهبری کاریزماتیک متحد شوند، به نیرویی{newline}بزرگ در جنوب تبدیل می‌شوند."/>
+        <string id="ki2dWlxO" text="مزدوران نمی‌توانند اتحاد پیشنهاد دهند."/>
+        <string id="ki5DqTtC" text="+{BONUS_AMOUNT} افزایش آبادی آبادی."/>
+        <string id="KiVCv1Bx" text="در حال محاصره {SETTLEMENT_NAME}"/>
+        <string id="KJDqOGEU" text="برنامه ی ما این است که به صورت آرایشی عقب نشینی کنیم تا روز دیگری بجنگیم."/>
+        <string id="KkaVpLXd" text="تصویب این سیاست را در نظر بگیرید"/>
+        <string id="KkwLUO3o" text="ششم"/>
+        <string id="klZnvb15" text="شخصیت"/>
+        <string id="kM1Y8XT0" text="پشیمان نخواهید شد، {?PLAYER.GENDER}خانم{?}آقا{\?}. در تمام کالرادیا جنگجویانی بهتر از این پیدا نخواهید کرد.[ib:convo_approving]"/>
+        <string id="kMAD20Ny" text="شما خارج از {SETTLEMENT_NAME} هستید. نمی‌توانید وارد شوید زیرا قلعه متعلق به دشمن است. معمولا وقتی به یک شهر دشمن نزدیک می‌شوید، جاده‌ها خالی است. اما این بار، رهگذرانی را می‌بینید و حتی گاهی هلهله می‌شنوید. گمان می‌کنید که تعداد کمی از مردم به {FACTION_INFORMAL_NAME} وفادار هستند و شبه نظامیان بعید است که برای دفاع از قلعه اسلحه به دست بگیرند."/>
+        <string id="KOwCdwEU" text="مادر"/>
+        <string id="KQQaoouG" text="(تکمیل شده)"/>
+        <string id="kRKYHQ6V" text="وقتی یک دسته دقیقا روی خانه خودی فرود آید، تمام مهره‌های آن دسته به دست بازیکن صاحب آن بازمی گردند و می‌توانند دوباره استفاده شوند. مهره‌های متعلق به بازیکن دیگر از بازی حذف می‌شوند."/>
+        <string id="krmvzGaV" text="نحوه بازی"/>
+        <string id="kROTif9h" text="درآمد‌های فراخوان جنگ"/>
+        <string id="kRraos2Z" text="شما در قلمروی من مشکل ایجاد کردید... از این خوشم نیامد."/>
+        <string id="krtuDr9P" text="جعبه شن جدید"/>
+        <string id="KSaxvbs9" text="نمایش روی نقشه"/>
+        <string id="ksDGaGIi" text="نوزدهم"/>
+        <string id="ktFeXrXl" text="نمی‌توانید حرکتی انجام دهید. نوبت رد می‌شود."/>
+        <string id="KTGG9EgL" text="به سلامت سفر کنید! مگذارید غیر از ما کسی شما را بدزدد!"/>
+        <string id="KTUcgvMZ" text="شما از حد مجاز نیرو‌ها عبور خواهید کرد. این می‌تواند بر روحیه گروه شما تأثیر منفی بگذارد."/>
+        <string id="kUBvVY89" text="نبرد گذرگاه رودخانه{newline}{newline}• پیاده نظام پاداش جزئی می‌گیرد.{newline}• کمانداران در حالت دفاعی پاداش کوچک می‌گیرند.{newline}• سواره نظام در حالت دفاعی جریمه جزئی می‌گیرند."/>
+        <string id="kuKad3dj" text="{MISSION_MODE}"/>
+        <string id="kuLjsNgz" text="معروف روستایی"/>
+        <string id="KuParOzQ" text="برای جذب همه [{KEY_NAME}] را نگه دارید"/>
+        <string id="kVLfRWjE" text="+{BONUS_AMOUNT}% کاهش حقوق پادگان."/>
+        <string id="kVuucX4o" text="سیزدهم"/>
+        <string id="kvykuTJS" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} به سلاح‌های محاصره حمله می‌کنند."/>
+        <string id="Kw7awUCK" text="متوازن"/>
+        <string id="kwKT6zKq" text="واحد شما انتظار دارد: {BEHAVIOUR_NAME_BEGIN}{?IS_PLURAL} و {?}{\?}{BEHAVIOUR_NAME_END}"/>
+        <string id="KWXEMsHC" text="{LORD.LINK} در {SETTLEMENT_NAME} است"/>
+        <string id="kX8svveF" text="قیمت این کالا نزدیک به قیمت میانگین آن است"/>
+        <string id="kx8ZfaST" text="بسیار خب. پس جان خود را چقدر ارزش می‌گذاری؟[ib:hip][if:convo_bared_teeth]"/>
+        <string id="kXno6ZuU" text="نبرد به پایان رسید..."/>
+        <string id="kyiibFu2" text="نبرد را برنده شدید!"/>
+        <string id="kZ7gLqMz" text="اگر جذب خودکار فعال باشد، پادگان از معاریف مرکز شهر و روستا‌های نزدیک نیرو جذب می‌کند. هزینه‌ها توسط مالک سکونت گاه پرداخت می‌شود."/>
+        <string id="KZAQHSa2" text="با این حال، رفاه به وضوح به نفع همه نیست. مردم عصبانی به نظر می‌رسند و بی‌وقفه از مهاجران جدید روستایی، افزایش قیمت‌ها و کسانی که بیشتر از دیگران سود می‌برند شکایت می‌کنند."/>
+        <string id="L1Q4AysI" text="سود"/>
+        <string id="L3EE8bmx" text="هیچ کس در گروه شما مهارت {SKILL} کافی برای تکمیل این سفارش را ندارد. (به {AMOUNT} بیشتر نیاز است)"/>
+        <string id="l4pRw7pO" text="کاروان مسلح {OWNER.NAME}"/>
+        <string id="l4uTnJct" text="شما باید یک نتیجه و میزان حمایت خود از آن را انتخاب کنید."/>
+        <string id="l57Dk2DQ" text="حداکثر زندان رد شده ({TROOP_NUMBER} زندانی)"/>
+        <string id="l6a3grfK" text="گروه شما"/>
+        <string id="L7qKijnE" text="{ITEM_NAME}، که توسط {COMPANION.NAME} برنده شد، به موجودی شما اضافه شد."/>
+        <string id="L7teSXvq" text="برای مدیریت ارتش باید رهبر آن باشید"/>
+        <string id="l9Vve3bD" text="پاییز"/>
+        <string id="lAgfGeXJ" text="جناح پادشاهی"/>
+        <string id="LApMSsnb" text="نقاط تمرکز"/>
+        <string id="laV5aNhK" text="منحصربه فرد"/>
+        <string id="LAvXPBbs" text="از سلاح‌های محاصره خود دفاع کنید!"/>
+        <string id="lb13ceVM" text="{?RULER.GENDER}ملکه عالی{?}پادشاه عالی{\?} {RULER.NAME}"/>
+        <string id="Lb1te6Ov" text="+{BONUS_AMOUNT_PERCENT}٪ افزایش درآمد تعرفه"/>
+        <string id="lbdSaDpI" text="زمان باقیمانده"/>
+        <string id="LBy6YDMV" text="تجمع مجدد"/>
+        <string id="Lc1vIEnM" text="گرگ‌ها و گوسفند‌ها به یک شکل با حرکت در امتداد خطوط روی صفحه، هر نوبت یک خانه حرکت می‌کنند."/>
+        <string id="lcbzU94j" text="توافق تجاری با {FACTION}"/>
+        <string id="LdLYZX3R" text="+{BONUS_AMOUNT_PERCENT}٪ پاداش به مالیات در روز"/>
+        <string id="LEC8NhCV" text="سیاست‌ها"/>
+        <string id="lfMgaBiJ" text="کاری کنید که ارزشش را داشته باشد که شما را نکشیم."/>
+        <string id="Lg3zeoYi" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} از {#IS_LEFT}{#}جناح چپ{#}جناح‌های چندگانه{\#}{?IS_MIDDLE}میانی{?}{\?}{?IS_RIGHT}راست{?}{\?} محافظت می‌کنند{#IS_LEFT}{#}{#}‌ها{\#}."/>
+        <string id="lh1yhgXw" text="تجهیزات اسب V"/>
+        <string id="lihYjOSc" text="عدد"/>
+        <string id="littlebrother" text="برادر"/>
+        <string id="littlesister" text="خواهر"/>
+        <string id="lj8XH6O7" text="در حال حاضر نمی‌توان به پنجره پادشاهی دسترسی داشت!"/>
+        <string id="ljcHO6PW" text="تغییر امنیت"/>
+        <string id="LjUhEJxz" text="کاروان {OWNER.NAME}"/>
+        <string id="LJwKdMdw" text="منتظر بمانید تا حریف در موقعیت قرار گیرد"/>
+        <string id="lKIHqkAV" text="هفدهم"/>
+        <string id="LL6GkIfg" text="اگر قبل از زمین خوردن بتوانید {OPPONENT_COUNT_1} حریف را شکست دهید، {PRIZE_1}{GOLD_ICON} به دست می آورید. برای از پا درآوردن حداقل {OPPONENT_COUNT_2} حریف، {PRIZE_2}{GOLD_ICON}، اگر بتوانید {OPPONENT_COUNT_3} حریف را شکست دهید {PRIZE_3}{GOLD_ICON}، و اگر به اندازه کافی زنده بمانید تا {OPPONENT_COUNT_4} حریف را شکست دهید {PRIZE_4}{GOLD_ICON} به دست می آورید. اگر بتوانید آخرین مبارز باقی مانده باشید، جایزه بزرگ مسابقه یعنی {PRIZE_5}{GOLD_ICON} را می‌برید. خوب به نظر می‌رسد، نه؟[if:convo_nonchalant]"/>
+        <string id="Ll90uaxu" text="محاصره‌های موفق"/>
+        <string id="lNADu8JO" text="نقش‌ها"/>
+        <string id="lnKAqDVM" text="دفاع از موضع کلیدی"/>
+        <string id="lockverb" text="قفل"/>
+        <string id="lowSupportDecision" text="حمایت کم"/>
+        <string id="LpAiJGeV" text="{HERO_NAME} نمی‌تواند هیچ کدام از سفارشات موجود را تکمیل کند."/>
+        <string id="lpbDPuuW" text="{?RULER.GENDER}ملکه{?}امپراتور{\?} {RULER.NAME}"/>
+        <string id="LpVaZbRS" text="در حال حاضر پادشاهی دیگری با این نام وجود دارد."/>
+        <string id="lqm9PfF1" text="{?RULER.GENDER}کنیاگینیا{?}کنیاژ{\?} {RULER.NAME}"/>
+        <string id="lqMQ6GXj" text="آذوقه مازاد"/>
+        <string id="lQQPKo02" text="حرکت برای مهار دشمنانی که پشت سر ما حرکت می‌کنند"/>
+        <string id="lRAaUTjs" text="رها کردن"/>
+        <string id="lrAnY7Fb" text="ماموریت‌های قدیمی"/>
+        <string id="LSsFOEQy" text="کمتر از یک روز"/>
+        <string id="lTTWrL1Q" text="مهلت مأموریت به پایان رسید: {QUEST_TITLE}"/>
+        <string id="lvc1Xgf8" text="خدمتکار میخانه"/>
+        <string id="lxLTCX5j" text=":شغل"/>
+        <string id="LymKjMLk" text="نیرو‌های شما به تازگی به گروه شما پیوسته‌اند"/>
+        <string id="lZ1IDnpP" text="هدیه همه"/>
+        <string id="LZhRP3PM" text="منتظر سایر ماشین‌های محاصره بمانید"/>
+        <string id="Lzmtqif5" text="اندازه ارتش"/>
+        <string id="lznqF0oO" text="در حال انحلال"/>
+        <string id="M2b5mtAE" text="همراه"/>
+        <string id="m2YKBbdI" text="سلام، گوسفند کوچک گم شده. ما گرگ‌های کوهستان هستیم و می‌خواهیم لحظه‌ای وقت تو را بگیریم...[rf:convo_mocking_revenge]"/>
+        <string id="m6A7RLby" text="حیله گر"/>
+        <string id="M6cWtObI" text=":قهرمانان زیر می‌توانند این سلاح را بسازند"/>
+        <string id="M6tfHhq7" text="شما رأی داده‌اید و حاکم در مورد نتیجه تصمیم گرفته است."/>
+        <string id="M9p0vPad" text="من نام شما را می‌دانم... {COMMENT_STRING_MAIN}"/>
+        <string id="m9vD3VlN" text="این گروه نه بزرگ می‌شود و نه کوچک. سعی می‌کند اندازه فعلی خود را حفظ کند."/>
+        <string id="Ma0PyWAC" text="غارت، حمله به گروه‌ها و محاصره در تصمیم گیری وزن بیشتری دارند. گروه دشمنان را دورتر تعقیب می‌کند."/>
+        <string id="ma49Ya6b" text="سی‌ام"/>
+        <string id="MacceKIX" text="{RELATION_TEXT} از {BASE_HERO.NAME}"/>
+        <string id="mAEaO8jM" text="{PRISONER.NAME} آزاد شد."/>
+        <string id="MaExlLD7" text="این اقدام در حین قایق رانی مجاز نیست"/>
+        <string id="MaIgPHXK" text="{PRISONER_LORD.LINK} پس از نبرد آزاد شد."/>
+        <string id="MAkZQKp0" text="پاداش / جریمه مهارت"/>
+        <string id="maptimeplay" text="بازی"/>
+        <string id="mbS0DkUo" text="غارت"/>
+        <string id="Mc8ojOGn" text="خانوار‌ها"/>
+        <string id="mDbaNQay" text="پیش بروید و سعی کنید به حریف ضربه بزنید!"/>
+        <string id="mds0myr4" text="{HERO.NAME} ویژگی شخصیتی {TRAIT_NAME} را {?PLAYER.GENDER}{?}{\?} از دست داد."/>
+        <string id="MeQmoYb4" text="شما رابطه کافی برای جذب این نیرو ندارید.{newline}رابطه شما {REL1} است. به {REL2} نیاز دارید."/>
+        <string id="MFLAvq4Z" text="در این مکان راهزنان حضور دارند. آیا می‌خواهید به آن‌ها حمله کنید؟"/>
+        <string id="MfnYoLdc" text="هزینه‌ها"/>
+        <string id="mG4oq1vb" text="نبرد دریای آزاد{newline}{newline}• کشتی‌های سنگین پاداش عمده می‌گیرند.{newline}• کشتی‌های سبک جریمه عمده می‌گیرند.{newline}"/>
+        <string id="MGv4Uabd" text="شما {BET_AMOUNT} روی خود شرط بستید اما شکست خوردید."/>
+        <string id="MgwKd3jd" text="تعرفه {A0}"/>
+        <string id="mGWrSJLE" text="در حالی که ارتش در یک رویداد نقشه است، نمی‌توانید آن را منحل کنید."/>
+        <string id="mhAr3dfG" text="مأموریت فعال شد: {QUEST_TITLE}"/>
+        <string id="MHJCuM3N" text="ایست! قدم‌های خارجی شما در این سرزمین مقدس، نیاکان ما را آزرده می‌کند. با این موضوع چه می‌خواهیم بکنیم؟[rf:convo_mocking_revenge]"/>
+        <string id="mieKgbp8" text="نرخ روزانه آتش"/>
+        <string id="minuteabbr" text="د"/>
+        <string id="mJB7knQo" text="عقب نشینی"/>
+        <string id="mJE0o9Zi" text="پادگان‌ها"/>
+        <string id="mJkJWccN" text="اگر ادامه دهید، {GOVERNOR.NAME} را از فرمانداری {SETTLEMENT_NAME} برکنار خواهید کرد. مطمئن هستید؟"/>
+        <string id="Ml5PFDph" text="در {DAY_OF_YEAR} سال {YEAR}، {NAME} اعدام شد."/>
+        <string id="MLmHSSg0" text="سواره نظام سنگین"/>
+        <string id="MmNF7sW7" text="حرکت مهره‌ها فقط با گرفتن مهره‌های حریف امکان پذیر است.{newline}گرفتن با پریدن عمودی یا افقی از روی یک یا چند مهره حریف انجام می‌شود."/>
+        <string id="Mms9bbhY" text="{DAY_NUM} {?DAY_NUM==1}روز{?}روز{\?}"/>
+        <string id="mNr84Xm1" text="در حال حاضر نمی‌توان به پنجره قبیله دسترسی داشت!"/>
+        <string id="mPaQzgS0" text="خوشحالم که شما را اینجا می‌بینم، {PLAYER.LINK}."/>
+        <string id="MpDMaBE9" text="به ما نافرمانی می‌کنی؟ از جمجمه تو خواهیم نوشید!"/>
+        <string id="mPtUKcI3" text="دشمن در حال سازماندهی است. به زودی یک عقب نشینی تاکتیکی را در نظر بگیرید."/>
+        <string id="MPZ40lEk" text="نام گذاری نوزاد"/>
+        <string id="MqsWixDp" text="عقب نشینی!"/>
+        <string id="mSPDO0Fe" text="شما توسط دشمنان محاصره شده‌اید. در وضعیت جنگیدن نیستید. تنها گزینه شما تسلیم شدن است."/>
+        <string id="MT4b8H9h" text="ناشناس"/>
+        <string id="MTtrk28a" text="تشکیل اتحاد را در نظر بگیرید ({SUPPORT})"/>
+        <string id="mTTWkewD" text="دادن"/>
+        <string id="MUCmJaXQ" text="حاکم {FACTION_INFORMAL_NAME}"/>
+        <string id="MUStU7ab" text="برادر"/>
+        <string id="MWatMKoP" text="در {DAY_OF_YEAR} سال {YEAR}، پیمان مخفی میان جناح‌های امپراتوری فاش شد، زیرا ارتش‌های رقبای سابق با هم‌وارد میدان شدند."/>
+        <string id="MWByKPst" text="ژنرال‌ها"/>
+        <string id="mwegfVKr" text="خردمند"/>
+        <string id="MWGATOoz" text="مسابقه به صورت نبرد گروهی تن به تن برگزار می‌شود."/>
+        <string id="MwgcfGsr" text="مهره‌ای که روی خانه‌ای فرود آید که قبلا مهره حریف در آن قرار دارد، آن مهره حریف را می‌گیرد. مهره گرفته شده در زیر مهره مهاجم قرار می‌گیرد.{newline}یک دسته از مهره‌ها نیز می‌توانند دوباره گرفته شوند تا زمانی که مهره بالایی متعلق به حریف باشد.{newline}به محض اینکه یک مهره یک گرفتن انجام دهد، در نوبت بعدی به سمت خانه خودی بازمی گردد."/>
+        <string id="MxG4217V" text="روستایی"/>
+        <string id="mxuirhkW" text="شما تمام سلاح‌های محاصره دشمن را نابود کردید! زمان عقب نشینی به قلعه فرا رسیده است."/>
+        <string id="mXxVf2rb" text="کتاب"/>
+        <string id="Myb3WrB9" text="نقش‌ها و اثرات رهبر گروه"/>
+        <string id="mZR7eYHa" text="سپر I"/>
+        <string id="MZxaIvnD" text="برای ارتقا x5 [{KEY_NAME}] را نگه دارید"/>
+        <string id="MzxFIyAQ" text="نمایش نوار‌های مقایسه پادشاهی"/>
+        <string id="N0MCVBXb" text="فراموشش کن"/>
+        <string id="n3e3g6Rq" text="شرط"/>
+        <string id="N6O2GtTK" text="آهنگری"/>
+        <string id="n6Q6vv5t" text="شما {GOLD} طلا غارت کردید."/>
+        <string id="N7w6zi0F" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال عقب کشیدن هستند."/>
+        <string id="N7yWipWU" text="نبرد گذرگاه رودخانه{newline}{newline}• پیاده نظام پاداش جزئی می‌گیرد.{newline}• سواره نظام در حالت حمله جریمه متوسط می‌گیرند.{newline}• کمانداران سواره در حالت حمله جریمه جزئی می‌گیرند."/>
+        <string id="N84HlDaV" text="{NUMBER_OF} عدد {ITEM} ({AMOUNT}{GOLD_ICON})"/>
+        <string id="n9qR84YI" text="{PRISONER.NAME} از {SETTLEMENT} فرار کرد."/>
+        <string id="NaAA5kjG" text="صلح را در نظر بگیرید و روزانه{newline}{TRIBUTE_AMOUNT} خراج به مدت {TRIBUTE_DURATION} روز{newline}دریافت کنید. ({SUPPORT})"/>
+        <string id="nAaT19CC" text="{?RULER.GENDER}آرخونس{?}آرخون{\?} {RULER.NAME}"/>
+        <string id="NaNMRPv4" text="اسرایی"/>
+        <string id="NaorUInI" text="گروه‌های ضعیف"/>
+        <string id="NarcUcZA" text="نام جناح دارای کاراکتر‌های نامعتبر است."/>
+        <string id="nbBgbwM2" text="در صف: {NUMBER}"/>
+        <string id="NbgeKwVr" text="کارگاه‌ها"/>
+        <string id="NBv29XpJ" text="در حالی که در آن ارتش هستید، نمی‌توانید آن را منحل کنید."/>
+        <string id="nbw71MCj" text="ساختمان {BUILDING_NAME} در {SETTLEMENT_NAME} تکمیل شد."/>
+        <string id="nCDhsh8s" text="پیشنهاد اتحاد"/>
+        <string id="nDNOn5o2" text="تجهیزات"/>
+        <string id="ndXuPWYV" text="{NUM1}×{NUM2}"/>
+        <string id="Nfm5lLWv" text="{CHILD.NAME} نیاز به توجه فوری شما دارد!"/>
+        <string id="nfQhamAF" text=":سرعت چرخش"/>
+        <string id="NgHSyQem" text="در ارتش"/>
+        <string id="nHGm1wYg" text="نبرد به پایان رسید. برای مشاهده نتایج {leave_key} را فشار دهید"/>
+        <string id="nHkQbLDc" text="با مرکب قابل استفاده نیست"/>
+        <string id="nHSVy0ns" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} از {#IS_LEFT}{#}چپ{#}طرف‌های مختلف{\#}{?IS_MIDDLE}میانی{?}{\?}{?IS_RIGHT}راست{?}{\?} در حال جناح زنی هستند."/>
+        <string id="NiyNgXMe" text="این گروه در حال انحلال است"/>
+        <string id="njnMk5P1" text="لغو یک سیاست"/>
+        <string id="nk0bADtq" text="شما یک دعوت به دوئل را رد کرده‌اید. ارتش شما از این نمایش بزدلی دلسرد می‌شود. روحیه گروه شما کاهش می‌یابد."/>
+        <string id="NkbszXv6" text="سکونت گاه در حال شورش است."/>
+        <string id="NKYem1X0" text="این گروه در ارتش {ARMY_LEADER}{.o} است."/>
+        <string id="nkzKgspT" text="مدیریت پادگان"/>
+        <string id="NLmaID0O" text="{HERO.NAME} توسط {KILLER.NAME} اعدام شد."/>
+        <string id="nMcvafHY" text="فعال"/>
+        <string id="nNDdo3I9" text="شمشیر یک دست"/>
+        <string id="nnr8sANN" text="{PARTY_LIST_TAG}({COUNT} + {WEAK_COUNT}ز)"/>
+        <string id="nNRKCYpR" text="تولید داخلی"/>
+        <string id="NnZ5w9zm" text="{NUM1} ({NUM2})"/>
+        <string id="nojcK4ia" text="{?RULER.GENDER}شاهدخت اعظم{?}شاهزاده اعظم{\?} {RULER.NAME}"/>
+        <string id="nOn3szpl" text="برای ارتقای سطح این شخصیت، مجموعا {SKILL_LEVEL_FOR_LEVEL_UP} تجربه کسب کنید."/>
+        <string id="NPJRmNAY" text="قابل ساخت نیست."/>
+        <string id="NQbqtEqP" text="هزینه: {COUNT}"/>
+        <string id="NqSLYe6b" text=":شهرت"/>
+        <string id="NqtTPVzn" text="صفات"/>
+        <string id="NqXwUNNQ" text="{?BONUS_AMOUNT == 1}سبک{?}{?BONUS_AMOUNT == 2}متوسط{?}سنگین{\?}{\?} تولید کشتی و ارتقا‌های سطح {BONUS_AMOUNT}"/>
+        <string id="NRbNsJ9C" text="این کار تغییرات شما را لغو می‌کند! مطمئن هستید؟"/>
+        <string id="NRpwZGxI" text="سرباز"/>
+        <string id="NsuadmZX" text="نبرد ساحلی روستا{newline}{newline}• سواره نظام و کمانداران سواره در حالت حمله جریمه عمده می‌گیرند."/>
+        <string id="NvJru5Tz" text="فقط مذکر"/>
+        <string id="nVKEUvaC" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} از روزنه‌های تیراندازی استفاده می‌کنند."/>
+        <string id="NvqbkaFD" text="در حالی که {PARTY} در حال غارت {SETTLEMENT} بود، شما به کمک روستا آمدید. تصمیم گرفتید..."/>
+        <string id="nvswKHTZ" text="شما {GOLD_AMOUNT}{GOLD_ICON} پرداخت کردید."/>
+        <string id="nWbp3o3H" text="بهار"/>
+        <string id="nwqUFaU8" text="زمستان"/>
+        <string id="nxQaab9d" text="{SHOPNAME} ({SHOPTYPE})"/>
+        <string id="ny32aoLJ" text="تجهیزات اسب II"/>
+        <string id="nyGRpJT3" text="صف"/>
+        <string id="NYHinaEh" text="در حین نبرد نمی‌توان به موجودی دسترسی داشت!"/>
+        <string id="NZUELfbp" text="در حین محاصره نمی‌توان ارتش را مدیریت کرد"/>
+        <string id="o0OQ5omY" text="برنامه ی ما ماندن در حالت تدافعی است."/>
+        <string id="O10KTShQ" text="دسته"/>
+        <string id="o1LEfpWD" text="برادرزاده دختر"/>
+        <string id="o1MtbgEi" text="مسئله حل نشده"/>
+        <string id="o2ce7bhY" text="این کار عاقلانه‌ای از شماست."/>
+        <string id="O37b0e8r" text="{PRISONER_LORD.LINK} از {PRISONER_FACTION_LINK} به دلیل اعلام صلح آزاد شد."/>
+        <string id="O69Vhqxk" text="پس چقدر می‌خواهید به ما بدهید؟[rf:convo_angry]"/>
+        <string id="o7I8qayN" text="ها! هیچ چیز مثل یک ضربه خوب به شکم به آدم یادآوری نمی‌کند که زنده است، نه؟ به نظر می‌رسد توانستی {OPPONENT_COUNT} حریف را از پا درآوری. بد نیست. اما این هیچ جایزه‌ای برایت ندارد. حالا اگر جای تو بودم، برمی گشتم آنجا و به همه نشان می‌دادم چه کار می‌توانم بکنم..."/>
+        <string id="O9xpd5bn" text="یک بارونس"/>
+        <string id="oAg4dtbB" text="بیست و پنجم"/>
+        <string id="ObTSCxra" text="واسال"/>
+        <string id="OBXNbvkK" text="هنگامی که سعی می‌کنید روستاییان را مجبور به دادن کالا کنید، تعدادی از اهالی برای مقابله جمع می‌شوند. جنگیدن با آن‌ها باعث جنگ با {KINGDOM} می‌شود."/>
+        <string id="Oc85b0Bx" text="از معاریف"/>
+        <string id="OCGaTxac" text="جایزه تورنمنت"/>
+        <string id="OdFPHvtE" text="شورشیان به این سکونت گاه حمله می‌کنند. آیا می‌خواهید دخالت کنید؟"/>
+        <string id="OEax2Y9c" text="غارت کاروان‌ها. جذب و رهبری نیرو‌های راهزن. نفوذ به شهر‌های دشمن. رشوه دادن. فرار از اسارت. غارت روستا‌ها. غارت گروه‌های روستایی."/>
+        <string id="oGflu1jV" text="استفاده از روزنه تیراندازی"/>
+        <string id="OGjq7rpg" text="ما محصولات خود را به بازار {TOWN} می‌بریم."/>
+        <string id="OgRtdJhu" text="نبرد روستا{newline}{newline}• پیاده نظام پاداش جزئی می‌گیرد.{newline}• کمانداران در حالت حمله جریمه متوسط می‌گیرند.{newline}• کمانداران سواره در حالت حمله جریمه متوسط می‌گیرند."/>
+        <string id="ogtgc69b" text="شما شایسته حمل پرچم شناخته شده‌اید. پرچم شما نشان دهنده جایگاه شما و مایه افتخارتان خواهد بود. کدام پرچم را انتخاب می‌کنید؟"/>
+        <string id="OGxk0EXC" text="تورنمنت به پایان رسید. {TOURNAMENT_FINAL_PARTICIPANT_A}{newline}با شکست {TOURNAMENT_FINAL_PARTICIPANT_B} در دور نهای{newline}برنده شد."/>
+        <string id="Ohdrbpiw" text="ولندی"/>
+        <string id="OhLXo0gb" text="فرماندار جنایتکار"/>
+        <string id="OIBpCGYv" text="این گروه کوچک‌تر خواهد شد. اندازه هدف فعلی آن {TARGET_SIZE} است"/>
+        <string id="OiCCv0EL" text="روستا دوران سختی را می‌گذراند. ابزار‌های کشاورزی زنگ زده و شکسته است. بوته‌ها و علف‌های هرز بیرونی‌ترین مزارع را پس گرفته‌اند."/>
+        <string id="oiFt5bEV" text="پاداش ساختمان"/>
+        <string id="oiSW6MyB" text="زره تنه"/>
+        <string id="OJmC1Ckc" text="حریف باقیمانده: {REMAINING_OPPONENT_COUNT}"/>
+        <string id="oKct1ecg" text="دختر"/>
+        <string id="OLKGQGHU" text="من لردِ {TOWNS} هستم."/>
+        <string id="OLyjbawD" text="[بیشتر]"/>
+        <string id="OLZqZZF3" text="اگر ادامه دهید، {GOVERNOR.NAME} به مدت {TRAVEL_DURATION} سفر می‌کند تا فرماندار جدید {SETTLEMENT_NAME} شود. در طول سفر، {GOVERNOR.NAME} در دسترس نخواهد بود و تا زمانی که {GOVERNOR.NAME} نرسد، نمی‌توانید فرماندار {SETTLEMENT_NAME} را تغییر دهید. مطمئن هستید؟"/>
+        <string id="ONGv27TH" text="حالا از چشم من دور شو،‌ای سگ چاپلوس!"/>
+        <string id="OnttNMRn" text="سپر IV"/>
+        <string id="Ooqyo9RB" text="رد دور"/>
+        <string id="OPhlqUVl" text="گفتگو"/>
+        <string id="OpSGWdrk" text="گنگستر"/>
+        <string id="OqCodBZJ" text="همان جا بایست‌ای سگ! نشان بده چه داری!"/>
+        <string id="Or9YduTA" text="خواهر"/>
+        <string id="oRaa1yls" text="مصرفی"/>
+        <string id="OSZUvWbG" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} آماده هستند."/>
+        <string id="ot2M62R8" text="+{BONUS_AMOUNT} پاداش تجربه به سربازان پادگان"/>
+        <string id="oTGDxKW7" text="اعلان جنگ علیه {FACTION}"/>
+        <string id="OtP3heba" text="شما حریف خود را شکست دادید و بازی را برنده شدید!"/>
+        <string id="ou9asw1a" text=":آسیب چرخشی {SWING_DAMAGE_TYPE}"/>
+        <string id="OviaJ1tA" text="سایر"/>
+        <string id="oVSS2Lp5" text="تجهیزات اسب III"/>
+        <string id="OWCoBElc" text="شما توسط {PARTY_NAME} اسیر شدید."/>
+        <string id="owg6SqHF" text="یک امیر"/>
+        <string id="owTlJjJc" text="برادرشوهر"/>
+        <string id="OxiaKT0G" text="استورگی"/>
+        <string id="oYUAuLO7" text="شما سوگند یاد کرده‌اید که حمله نکنید."/>
+        <string id="OzazmGBi" text="خوزایت‌ها"/>
+        <string id="ozYRUrum" text="کمک به بهبود سربازان مجروح در سکونت گاه‌ها."/>
+        <string id="P1VmnfsB" text="ساختمان {BUILDING_NAME} در {SETTLEMENT_NAME} یک سطح ارتقا یافت."/>
+        <string id="P2CRzfV7" text="فروشگاه‌های سکونت گاه"/>
+        <string id="p2WBSIa7" text=":همبستگی"/>
+        <string id="P3SJla9F" text="روستا‌های غارت شده"/>
+        <string id="p4PIzGTP" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} زمین مرتفع را در اختیار دارند."/>
+        <string id="p5Rad7i2" text="گروه جنگی"/>
+        <string id="p8amfQyz" text="مزدوران نمی‌توانند قبایل را اخراج کنند."/>
+        <string id="P8BxiiKd" text="با وجود فقر، به ندرت صدای شکایتی می‌شنوید، انگار که مردم آنقدر شکسته شده‌اند که انتظار هیچ تغییری را ندارند."/>
+        <string id="P8Z3zQyy" text="امن"/>
+        <string id="p9vAIDL1" text="خنجر از پشت"/>
+        <string id="PAa618xe" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال یورش هستند."/>
+        <string id="pAOtyE9u" text="نبرد تپه‌های شنی{newline}{newline}• سواره نظام پاداش بزرگ می‌گیرد.{newline}• کمانداران سواره پاداش بزرگ می‌گیرند."/>
+        <string id="patrolPartyName" text="گشت {SETTLEMENT}"/>
+        <string id="pb4KfhxC" text="سروان‌های شما یک عقب نشینی تاکتیکی را دستور می‌دهند!"/>
+        <string id="pB5anEQq" text="حرکت به موقعیت شروع"/>
+        <string id="pbdrFqb3" text="اجبار به انحلال این ارتش"/>
+        <string id="Pc0zpaGa" text="بله، اینجا چه داریم؟ برای عبور از این نواحی مالیات وجود دارد، مسافر، یا به سکه یا به خون.[if:convo_bared_teeth]"/>
+        <string id="PdXqoa2W" text="در حال حرکت به سمت {SETTLEMENT_NAME}."/>
+        <string id="PE4nuMc7" text="این صفحه مفاهیم بازی را در بنرلرد توضیح می‌دهد"/>
+        <string id="pebUiIkT" text="لباس مخفی کاری"/>
+        <string id="PEKxMxal" text="اکنون می‌توانید فرار کنید."/>
+        <string id="pEm60xEX" text="حریف شما یک مهره را می‌گیرد."/>
+        <string id="PFbLgd1I" text="تسلیم"/>
+        <string id="pgd7Dp78" text="مسکن"/>
+        <string id="pGEIBlLR" text="تصویب"/>
+        <string id="PGl6fYqY" text="انتخاب کمانداران سواره"/>
+        <string id="PGXitpMN" text="{SETTLEMENT_NAME} - ({COMMON_AREA_NAME})"/>
+        <string id="PH7pkve4" text="{ISSUE_NAME}: نیرو‌های شما در حال حل این مشکل هستند."/>
+        <string id="PhF8wNaG" text="روی اسب قابل استفاده نیست"/>
+        <string id="PhoKHbhd" text="نبرد برده شد. برای مشاهده نتایج {leave_key} را فشار دهید"/>
+        <string id="Pia30xtc" text="{?ASKED_LORD.GENDER}{?}{\?} در حال حاضر در {TOWN_NAME} است."/>
+        <string id="pin2L6tH" text="حد مجاز حقوق رد شده"/>
+        <string id="PitdvCJI" text="تغییر فرماندار"/>
+        <string id="pJBz7hhl" text="مردان خود را جمع کنید، کار دیگری داریم!"/>
+        <string id="PJEuE208" text=":شبه نظامیان"/>
+        <string id="pkyASW0A" text="رسیدن به اندازه گروه / پرداخت"/>
+        <string id="pLZeP6L6" text="یورش به دیوار‌ها{?IS_GENERAL_SIDE}{?} از سمت {SIDE_STRING}{\?}"/>
+        <string id="pm0yiOmv" text="درآمد: {DENAR_AMOUNT}{GOLD_ICON}"/>
+        <string id="pMb8Pe12" text="عروس"/>
+        <string id="PMnSk81U" text="پس قصد جنگ داری، گوسفند کوچک؟ بگذار شاخ هایت را ببینیم."/>
+        <string id="PN4Edq9W" text="سلاح‌های نزدیک برد III"/>
+        <string id="pn9KNMxb" text="شما توسط دشمنان محاصره شده‌اید، اما نیروهایتان در وضعیت جنگیدن نیستند. تنها گزینه شما تسلیم شدن است."/>
+        <string id="policypropose" text="پیشنهاد"/>
+        <string id="porKAP64" text="بررسی لغو این سیاست ({SUPPORT}%)"/>
+        <string id="PpPbWYPB" text="واجد شرایط برای مزدوری"/>
+        <string id="pPRYdrk7" text="مدیریت ارتش"/>
+        <string id="PpwmZ4ZN" text="طرف مدافع"/>
+        <string id="pq48aN8d" text="روحیه: {reg1}"/>
+        <string id="pQ9Sxily" text="تبریک، قهرمان! جنگیدن شما آنجا چیزی بود که به یاد ماندنی باشد! به عنوان آخرین مبارز باقی مانده، مسلما جایزه اول را می‌برید: {PRIZE}{GOLD_ICON}."/>
+        <string id="PqfS5lgq" text="{ABSORBED_AMOUNT} آسیب توسط زره‌ای به میزان {ARMOR_AMOUNT} جذب شد."/>
+        <string id="pqfz386V" text="رهبر قبیله"/>
+        <string id="PqOXjfef" text="{PRISONER_LORD.LINK} به دلیل اعلام صلح آزاد شد."/>
+        <string id="prs0jRAy" text="کل"/>
+        <string id="psjAVdkH" text="بازنشانی آیکون"/>
+        <string id="pSjnd6PX" text="شما دوئل را باختید. ارتش شما از شکست شما دلسرد می‌شود. روحیه گروه شما کاهش می‌یابد."/>
+        <string id="pSWt8NXH" text="در حال غارت {SETTLEMENT_NAME} ({RAIDING_PROCESS}%)"/>
+        <string id="pSz4xSqO" text="مهارت {SKILL_NAME} قهرمان باید {MIN_SKILL_AMOUNT} یا بیشتر باشد."/>
+        <string id="pT9TZehy" text="اردوگاه"/>
+        <string id="puwXJDa9" text=":رفاه"/>
+        <string id="pvdKMIL7" text="کشیدن"/>
+        <string id="PVidxUQ8" text="موجودی آذوقه"/>
+        <string id="PvrRFwHM" text="شما {?PAY_OR_GET}به دست خواهید آورد{?}از دست خواهید داد{\?} {TRADE_AMOUNT}{MORALE_ICON}"/>
+        <string id="PVUeymMR" text="در جریان"/>
+        <string id="pwFp1A5W" text="سادیست"/>
+        <string id="PxUrlIvL" text="پاسخ به فراخوان {CALLING_KINGDOM} برای اعلام جنگ علیه {KINGDOM_TO_CALL_TO_WAR_AGAINST}"/>
+        <string id="PYaUEZzn" text="اعلان جنگ را در نظر بگیرید ({SUPPORT})"/>
+        <string id="PylbJEe5" text="تعداد مردان"/>
+        <string id="Q0qrw7F5" text="افزایش تمرکز"/>
+        <string id="Q2alNolf" text="خویشاوند مؤنث من {REFERING_HERO.LINK}"/>
+        <string id="Q2JYjFQl" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال عقب نشینی هستند."/>
+        <string id="Q3hlcBa4" text="بخشی از"/>
+        <string id="Q3KrMlLd" text="یورش!"/>
+        <string id="Q67Wys0i" text="گشت زنی در اطراف {SETTLEMENT_NAME}."/>
+        <string id="Q7ONA10T" text="&lt;b&gt;منجنیق وزنه‌ای&lt;/b&gt;{NEWLINE}تا حدودی نادقیق اما ویرانگر علیه دیوار‌ها."/>
+        <string id="q7xpz1xb" text="روستا‌های وابسته تجاری"/>
+        <string id="Q8mI3b4K" text="هیچ سیاستی انتخاب نشده"/>
+        <string id="Q9h3y2oO" text="هشتم"/>
+        <string id="QA8Gm9PY" text="روز گرمی است، اینطور نیست؟ خودت را با جنگ خسته نکن. آنچه می‌خواهیم به ما بده و می‌رویم.[rf:convo_mocking_revenge]"/>
+        <string id="qaueUlAp" text="خوب. حالا در بیرون مراقب باش. دنیا پر از دزد است، و همه آن‌ها به اندازه ما مهربان نیستند.[ib:closed][rf:convo_bemused]"/>
+        <string id="QAv3upYr" text="شنل"/>
+        <string id="qb31gnpr" text="پاداش رهبر قبیله"/>
+        <string id="QBbBahLv" text="شما اجازه ادامه سفر خود را دارید."/>
+        <string id="qC4OsBt1" text="روستا‌ها (تحت محاصره)"/>
+        <string id="qDSda1OI" text="{DAY} {?DAY_IS_PLURAL}{?}{\?}"/>
+        <string id="QE1XRyUP" text="+{BONUS_AMOUNT_PERCENT}٪ پاداش به سرعت تولید{newline}سلاح‌های محاصره"/>
+        <string id="qe686AAn" text="شما حاکم هستید. تصمیم شما نهای است و هر چیزی را نقض می‌کند."/>
+        <string id="QeeK2rge" text="شما"/>
+        <string id="QFMshJaj" text="جمع شدن در نزدیکی {SETTLEMENT_NAME}."/>
+        <string id="qg0WttZb" text="شما باید بخشی از یک پادشاهی باشید"/>
+        <string id="Qg5suamT" text="شما {BET_AMOUNT} روی {FIGHTER_NAME} شرط بستید اما {?FIGHTER_GENDER}{?}{\?} شکست خورد."/>
+        <string id="qgHblOq4" text="یک کمین را شناسایی کردید."/>
+        <string id="qgL4P2vO" text="شهر مرفه است. مردم خوش تغذیه و نسبتا آسوده به نظر می‌رسند."/>
+        <string id="QgUej8DP" text="هیچ مأموریت فعالی وجود ندارد"/>
+        <string id="qhhLVJAC" text="&lt;b&gt;آماده سازی‌ها&lt;/b&gt;"/>
+        <string id="qHkTYCy0" text="نیرو‌های شما {XP_AMOUNT} تجربه کسب خواهند کرد."/>
+        <string id="qKg44yWp" text="اولویت"/>
+        <string id="QKGVAVcc" text="مهارت‌های فرماندار"/>
+        <string id="QL2t7D44" text="حداکثر کارگاه اضافی"/>
+        <string id="ql8Xr5ap" text="نبرد محاصره{newline}{newline}• کمانداران در حالت حمله جریمه عمده می‌گیرند.{newline}• سواره نظام در حالت حمله جریمه متوسط می‌گیرند.{newline}• کمانداران سواره در حالت حمله جریمه شدید می‌گیرند."/>
+        <string id="QlaGZAHq" text="نیرو‌های کمکی جدید رسیدند!"/>
+        <string id="QLM6DWHB" text="مأموریت(‌های) فعال"/>
+        <string id="qlnXblKO" text="{ISSUE_NAME}: نیرو‌های شما این موضوع را حل کرده‌اند و از مأموریت خود بازگشته‌اند."/>
+        <string id="QLRbhRKL" text="مسئله"/>
+        <string id="qlw2LWgu" text="حرکت به محدوده تیررس"/>
+        <string id="qM8daraD" text="مجموع امتیازات مهارت: {CURRENT_SKILL_POINTS}"/>
+        <string id="QmaVRAkx" text="نتوانستید همه حقوق را بپردازید، گروه شما {reg1} روحیه از دست می‌دهد."/>
+        <string id="qMhCpq9k" text="حداکثر اندازه گروه رد شده"/>
+        <string id="Qn3DCH3d" text="مالک زمین"/>
+        <string id="qNgjr719" text="نیروی محاصره کننده {SETTLEMENT} حمله خود را آغاز کرد!"/>
+        <string id="qpmpTdla" text="معروف"/>
+        <string id="qQLh6S2w" text="امتیاز مهارت {CURRENTAMOUNT}/{TARGETAMOUNT}"/>
+        <string id="qR0s1VvE" text="شکایت‌هایی درباره قیمت‌ها، کمبود‌ها و بازرگانان حریص می‌شنوید، اما نه بیشتر از حد معمول."/>
+        <string id="qSC0t1lY" text="در {DAY_OF_YEAR} سال {YEAR}، {FIRST_HERO} با {SECOND_HERO} ازدواج کرد."/>
+        <string id="qsh0I4Rm" text="حریف شما یک {DICE_ROLL} می‌اندازد."/>
+        <string id="qt7WSK15" text="{SETTLEMENT_NAME} (غارت شده)"/>
+        <string id="QTbZPyha" text="همراه"/>
+        <string id="qtHAlJEk" text="اگر ۱۰۰{GOLD_ICON} شرط ببندید و برنده شوید، {NORMALIZED_EXPECTED_GOLD}{GOLD_ICON} دریافت خواهید کرد"/>
+        <string id="qtmj7h2r" text="0"/>
+        <string id="QtXf82OD" text="سلاح باید دارای آسیب نیزه {THRUST_DAMAGE_TYPE} باشد"/>
+        <string id="quantitysign" text="#"/>
+        <string id="qUtYks66" text="ارتش {ARMY_LEADER.LINK} در نزدیکی {SETTLEMENT_NAME} در حال جمع شدن است."/>
+        <string id="QxdINoOA" text="خویشاوند مؤنث"/>
+        <string id="QxlDIo3q" text="پنجم"/>
+        <string id="QY2nuTFB" text="بیایید عقب نشینی کنیم!"/>
+        <string id="qyahMgD3" text="کاروان ({A0})"/>
+        <string id="qzRbMK8G" text="واسال‌های شما بیشتر به اقدامات دفاعی علیه این دشمن مانند پاسخ به غارت‌ها و محاصره‌های دشمن تمایل خواهند داشت."/>
+        <string id="r312jCKr" text="پیشنهاد صلح"/>
+        <string id="R4eS65oX" text="برخی از روستاییان عصبانی ابزار‌های خود را برداشته و برای مقابله آماده می‌شوند. به نظر می‌رسد اگر ادامه دهید، جنگ در پیش است."/>
+        <string id="R5IOmwN1" text="در حال ساخت اردوگاه محاصره"/>
+        <string id="R6oKMaZ5" text="{MARRIED_HERO.LINK} با {MARRIED_TO.LINK} ازدواج کرد."/>
+        <string id="R7v2UD8b" text="شما یک مهره را حرکت می‌دهید."/>
+        <string id="r7ZX7QAq" text="طرف مهاجم"/>
+        <string id="r9Wtbayx" text="سنگ فلاخن"/>
+        <string id="RaAnj4On" text="مدافعان"/>
+        <string id="rangedtroop" text="دوربرد"/>
+        <string id="ranksign" text="#"/>
+        <string id="rBieLPA7" text="شما از حد مجاز نیرو‌ها عبور کرده‌اید. نیرو‌ها را به طور موقت نگه می‌دارید اما پس از مدتی به سرعت گروه شما را ترک می‌کنند. همچنین کند خواهید شد. مطمئن هستید؟"/>
+        <string id="Rbn9l507" text="پاداش سکونت گاه شورشی"/>
+        <string id="rdbw9TVm" text="سپر II"/>
+        <string id="rDnWQL87" text="نمایش/پاینها کردن غلاف"/>
+        <string id="RdsbyNE2" text="صلح را در نظر بگیرید و روزانه{newline}{TRIBUTE_AMOUNT} خراج به مدت {TRIBUTE_DURATION} روز{newline}بپردازید. ({SUPPORT})"/>
+        <string id="REdb7vbQ" text="{?RULER.GENDER}سلطانا{?}سلطان{\?} {RULER.NAME}"/>
+        <string id="redwEIlW" text="تدارکات"/>
+        <string id="rFvEZJu7" text="{ITEM_NAME} به موجودی {PLAYER.LINK} اضافه شد."/>
+        <string id="rgmnL6sF" text="نبرد کویری{newline}{newline}• سواره نظام پاداش بزرگ می‌گیرد.{newline}• کمانداران سواره پاداش بزرگ می‌گیرند."/>
+        <string id="rGNrtXSx" text="شما به {SETTLEMENT} رسیده‌اید تا به دفاع از سکونت گاه در برابر مهاجمان کمک کنید."/>
+        <string id="RGqPxabq" text="قدرت"/>
+        <string id="rhfgzKtA" text="خراج از {A0}"/>
+        <string id="rHSjMjWX" text="حل تصمیم"/>
+        <string id="RiZ9lNAe" text="سطح دیوار"/>
+        <string id="RjgBIYvH" text="&lt;b&gt;قوچ کوبنده بهبودیافته&lt;/b&gt;{NEWLINE}برای شکستن دروازه‌ها استفاده می‌شود. بهتر از نمونه معمولی."/>
+        <string id="RJJ1Pbjk" text="مزدور در حال جنگ برای {FACTION_INFORMAL_NAME}"/>
+        <string id="RJKLJDdf" text="+{BONUS_AMOUNT} افزایش ظرفیت زندان"/>
+        <string id="RKyiu5MH" text="شاید من و تو بتوانیم معامله‌ای کنیم."/>
+        <string id="rmSkXZlp" text="تورنمنت به پایان رسید. {TOURNAMENT_FINAL_OPPONENT}{newline}با شکست شما در دور نهای{newline}برنده شد."/>
+        <string id="RNQIG1DS" text="آن سوت و زوزه را می‌شنوی؟ آن باد نیست - ارواح کسانی هستند که به ما نافرمانی کردند. آماده باش تا به آن‌ها بپیوندی."/>
+        <string id="RO0a71EP" text="حریف شما یک مانع در برابر شما ساخت، اما تعداد مهره‌های باقی مانده شما برابر است. بازی مساوی شد!"/>
+        <string id="ROB0VcsI" text="قهرمان شما دوئل را برده است. ارتش شما از این پیروزی دلگرم می‌شود. روحیه گروه شما افزایش می‌یابد."/>
+        <string id="RpfgdR45" text="لرد من"/>
+        <string id="rPvzZKFk" text="پادگان ناکافی"/>
+        <string id="rQ5On2GL" text="اندازه گروه اضافی برای هر گروه در قبیله"/>
+        <string id="RqnEjYVe" text="+{RECRUIT_AMOUNT} نیروی جذب شده{?ISPLURAL}‌ها{?} {\?}"/>
+        <string id="rqWJL27J" text="کل طلا"/>
+        <string id="RsBO5aOq" text="سلاح باید دارای آسیب چرخشی {SWING_DAMAGE_TYPE} باشد"/>
+        <string id="RTmDiT0l" text="پاداش اندازه گروه فعلی"/>
+        <string id="rTuptXLg" text="پرچم مهاجم"/>
+        <string id="RU6D7hSR" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال پیشروی هستند."/>
+        <string id="RUcYGbUH" text="امتیاز کافی ندارید"/>
+        <string id="RuHaC2Ck" text="مالیات اسکوتاژ"/>
+        <string id="RvDxHQ73" text=":قیمت"/>
+        <string id="RVfkxgMm" text="{?IS_PRISONER_FOLLOWING}بمان{?}دنبال کن{\?}"/>
+        <string id="rxOK6dn1" text="واجد شرایط برای واسالی"/>
+        <string id="rxxZFVOa" text="{HERO_NAME} می‌تواند {NUMBER} سفارش را تکمیل کند."/>
+        <string id="rY23b263" text="حریف شما یک مهره را حرکت می‌دهد."/>
+        <string id="rZ9aqmaq" text="هدف بهتری وجود دارد. باید به آنجا برویم."/>
+        <string id="RzjMX0Og" text="خوب. حالا برو به راهت. فراموش نکن که زیاد آب بنوشی!"/>
+        <string id="rzsRQkXw" text="{CHAR_NAME} قبلا مهارت {PERK_NAME} را دارد."/>
+        <string id="s1NEbhFL" text="در صف"/>
+        <string id="s2vaPUdG" text="پایه نیزه"/>
+        <string id="S3ymfdwB" text="تغییراتی ایجاد کرده‌اید. آیا می‌خواهید آن‌ها را اعمال کنید؟"/>
+        <string id="s5h0Yarn" text="مدیریت ارتش خود"/>
+        <string id="s6ofDDii" text="سنگر"/>
+        <string id="S9tmCkHz" text="این قهرمان در حال پاکسازی یک منطقه عمومی است."/>
+        <string id="sa2TQu1G" text="این قهرمان درگیر یک مسئله یا مأموریت است."/>
+        <string id="SBp4Ja1u" text="می‌توانید از نقاط تمرکز آزاد برای افزایش حد یادگیری در مهارت‌های فردی استفاده کنید. شخصیت‌ها به ازای هر سطح، {FOCUS_PER_LEVEL} نقطه تمرکز کسب می‌کنند."/>
+        <string id="sbtJb2tL" text="می‌توانید با شرط بندی طلا، جایزه‌ای که می‌برید را افزایش دهید. در هر دور، شانس‌ها متفاوت خواهد بود و هر بار می‌توانید {MAX_AMOUNT}{GOLD_ICON} شرط ببندید."/>
+        <string id="SCAehHN6" text="پسر"/>
+        <string id="sceneExit" text="خروج"/>
+        <string id="SdcpdfaV" text="هی - تو. در کیفت چی داری؟ چه چیزی حمل می‌کنی؟[if:convo_bared_teeth]"/>
+        <string id="SdXS4lxN" text="پاداش رهبر جناح"/>
+        <string id="SEBZa2Lh" text="افزایش همبستگی"/>
+        <string id="secondabbr" text="ث"/>
+        <string id="SeQ0Q7r6" text="مسئله در جریان"/>
+        <string id="settlementtrack" text="ردیابی"/>
+        <string id="sfcbd6QS" text="شما {CURRENT_PROGRESS} امتیاز از {TARGET_PROGRESS} لازم برای موفقیت در این تلاش ترغیب را به دست آورده‌اید."/>
+        <string id="SFddKpPz" text="ممسک"/>
+        <string id="SFg3xgCM" text="نزدیک"/>
+        <string id="sFpNAqHs" text="دلسوز"/>
+        <string id="Sir4XaIL" text="اختصاص اعضای قبیله به {SETTLEMENT_NAME}"/>
+        <string id="Sj9Ux8jS" text="فراری"/>
+        <string id="sJLUbnLl" text="قدرت کل"/>
+        <string id="slightSupportDecision" text="حمایت اندک"/>
+        <string id="slKe6Gyc" text="کل آذوقه ارتش"/>
+        <string id="SLNKWIj5" text="ویژگی شخصیتی {TRAIT_NAME} قهرمان باید {MAX_TRAIT_AMOUNT} یا کمتر باشد."/>
+        <string id="smeltverb" text="ذوب"/>
+        <string id="smithingverb" text="اسلحه سازی"/>
+        <string id="SMws1ws6" text="سپر بزرگ"/>
+        <string id="SNfvAnuV" text="+{BONUS_AMOUNT_PERCENT}٪ پاداش به سرعت تعمیر دیوار"/>
+        <string id="SNVrnzES" text="در حین برخورد نمی‌توان ارتش جمع کرد"/>
+        <string id="snxLc1Wq" text="دو مهره از هر بازیکن روی صفحه قرار می‌گیرند. بازیکنان به نوبت بقیه را روی هر خانه موجود، به جز خانه مرکزی، قرار می‌دهند."/>
+        <string id="snyxby5L" text="بازگشت به خانه"/>
+        <string id="So5yubRS" text="با یک دست قابل استفاده نیست"/>
+        <string id="SojzHoCa" text="فقط مؤنث"/>
+        <string id="spIe8wd8" text="سلاح نیزه یک دست"/>
+        <string id="spkv1rOW" text="تغییر رهبر گروه"/>
+        <string id="SqUphVOm" text="گروه‌ها ({CURRENT} / {LIMIT})"/>
+        <string id="SrfYbg3x" text="رهبر"/>
+        <string id="SRYuaoh1" text="این منطقه دچار ناآرامی مدنی است، با این حال مردم همچنان باید کار‌های روزمره خود را انجام دهند. اکثرا در بازار‌ها نمی‌مانند یا ارتباط چشمی برقرار نمی‌کنند. اما صحبت‌های محرمانه‌ای درباره شورشیان در حومه می‌شنوید. برخی به نظر می‌رسد از شورشیان می‌ترسند، برخی دیگر مخفیانه خوشحالند که حتی برای مدتی کوتاه، اوضاع به نفع ثروتمندان و قدرتمندان تغییر کرده است."/>
+        <string id="Ssbr2dYx" text="فراخوان جنگ"/>
+        <string id="strcharactertypelady" text="لیدی"/>
+        <string id="strongSupportDecision" text="حمایت قوی"/>
+        <string id="stS5PBIr" text="واعظ"/>
+        <string id="Sv4tD65i" text="{PRISONER_LORD.LINK} از {PRISONER_FACTION_LINK} از {CAPTURER_FACTION} با پرداخت باج آزاد شد."/>
+        <string id="svArZT0G" text="جزئیات"/>
+        <string id="Svem1NiV" text="حریف شما بیهوش شده است و شما برنده هستید!"/>
+        <string id="svnxJA0L" text="{HERO} مهارت {SKILL} کافی برای ساخت این سلاح را ندارد."/>
+        <string id="switchToNextElement" text="جابه جایی"/>
+        <string id="SwY4YLMY" text="پرچم اژد‌ها بار دیگر برافراشته است."/>
+        <string id="SydDh9jf" text="شما {COUNT} عدد {ITEM} از {HERO.NAME} دریافت کردید."/>
+        <string id="SYm7rgCX" text="{COMPANION.LINK} از گروه شما جدا شد."/>
+        <string id="szSjkkyl" text="ما باید هدف بعدی خود را انتخاب کنیم."/>
+        <string id="T0aULilA" text="&lt;b&gt;قوچ کوبنده&lt;/b&gt;{NEWLINE}برای شکستن دروازه‌ها استفاده می‌شود. بهتر از نردبان‌های معمولی است"/>
+        <string id="t1hYTrMR" text="در {DAY_OF_YEAR} سال {YEAR}، یک قلمرو سقوط کرد. {FORMAL_NAME} دیگر وجود ندارد."/>
+        <string id="T3JJ7aIV" text="با حداکثر سرعت روی نقشه سوار شوید. روی اسب بجنگید و پاداش سرعت بگیرید."/>
+        <string id="T592iYI4" text="شما یک {DICE_ROLL} می‌اندازید."/>
+        <string id="T5VsEnNE" text="تعداد مردان"/>
+        <string id="t5X1TNBq" text="استفاده از ماشین‌های محاصره{?IS_GENERAL_SIDE}{?} در سمت {SIDE_STRING}{\?}"/>
+        <string id="t6DiaDQ3" text="یک بیگم"/>
+        <string id="t6NXmyoF" text="{.a} {STR}"/>
+        <string id="t6sgwieR" text="ارزش ساخته شده"/>
+        <string id="t6xdCj43" text="اوه، مسلما می‌توانیم، مسلما می‌توانیم. به شرطی که کیف پول چاقی داشته باشید و آماده باشید آن را سبک کنید، البته.[ib:hip][rf:convo_bemused]"/>
+        <string id="T8w5VRAy" text="نیرو‌های دشمن به سمت قلعه عقب نشینی می‌کنند."/>
+        <string id="taaNCsVZ" text="شما با شکست {TOURNAMENT_FINAL_OPPONENT}{newline}در دور نهای،{newline}برنده تورنمنت{newline}می‌شوید."/>
+        <string id="tAMBVG9B" text="سوم"/>
+        <string id="tb6e1wjQ" text="دشمن تمام سلاح‌های محاصره ما را نابود کرد!"/>
+        <string id="TBfUP7n3" text="لانه"/>
+        <string id="TcLnmzr3" text="هنگامی که یک گروه منحل می‌شود، رهبر آن فراری می‌شود و اعضای باقی مانده سعی می‌کنند به یک سکونت گاه متحد نزدیک برسند تا به نیرو‌های دفاعی آن بپیوندند یا در طبیعت پراکنده شوند.{?DOES_DISBANDING_PARTY_HAVE_SHIP}کشتی‌های آن بین اعضای قبیله شما توزیع {newline}می‌شود.{?}{\?} نمی‌توانید این عمل را لغو/کنار بگذارید. مطمئن هستید؟"/>
+        <string id="tDA5dhn3" text="ملکه"/>
+        <string id="TDQId8c9" text="شما یک مانع در برابر حریف خود ساختید و مهره‌های بیشتری دارید. شما بازی را برنده شدید!"/>
+        <string id="tDy1TfDq" text="بازگشت به قهرمان"/>
+        <string id="tdYB3Tzc" text="انجام مجدد"/>
+        <string id="TeWnL9bh" text="شوهرم {REFERING_HERO.LINK}"/>
+        <string id="TgtdcMGS" text="مگسی که کمی می‌پیچد و تقلا می‌کند - ما از پس آن برمی آییم.."/>
+        <string id="thIebQAR" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در پیش قراول سوار هستند."/>
+        <string id="ThZdJyVW" text="برکناری فرماندار"/>
+        <string id="Ti2GeG0U" text="پس از انتخاب، این گزینه یک گزینه تصادفی را مسدود می‌کند."/>
+        <string id="ti5FwD4t" text="گروه ناشناس"/>
+        <string id="TLuaPAIO" text="مالیات‌های {A0}"/>
+        <string id="TlvM7kuQ" text="هجدهم"/>
+        <string id="tMg5AF19" text="در حال حاضر نمی‌توان به مأموریت‌ها دسترسی داشت!"/>
+        <string id="TmKbTxQy" text="خاتون"/>
+        <string id="TNLRC4Gf" text="با یک سلاح کوتاه یک دست بجنگید."/>
+        <string id="tnZ7BfO9" text="پیشنهاد صلح"/>
+        <string id="toK51MD4" text="بازدید"/>
+        <string id="tpjGRDHP" text="دوئل به پایان رسید. برای خروج {leave_key} را نگه دارید."/>
+        <string id="Tqa0r78j" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال ضربه و فرار هستند."/>
+        <string id="tQDbRfMs" text="ما در گرمای نبرد از هم‌جدا شدیم"/>
+        <string id="tqSODeKW" text="خودتان را کشتید!"/>
+        <string id="tributeIncome" text="درآمد خراج"/>
+        <string id="troopclassname" text="{FORMATION_CLASS}"/>
+        <string id="trRLa9pi" text="شما با {PARTY} برخورد کردید. جنگیدن با آن‌ها باعث جنگ با {KINGDOM} می‌شود."/>
+        <string id="tSbH6mTJ" text="با سپر قابل استفاده نیست"/>
+        <string id="Tsn6bCft" text="بخشنده"/>
+        <string id="TSw4tD02" text="واقعا؟ پس امروز مجبورم دستم را کثیف کنم.[ib:aggressive][if:convo_bared_teeth]"/>
+        <string id="TSWen983" text="مأموریت فعال"/>
+        <string id="Tu46dFyH" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} از سلاح‌های محاصره استفاده می‌کنند."/>
+        <string id="TVcqGJ1r" text="قهرمان اصلی زندانی است!"/>
+        <string id="TvmDFK6o" text="{REWARD}"/>
+        <string id="TVQXa0y0" text="نبرد برده شد!"/>
+        <string id="twinfemale" text="دوقلو"/>
+        <string id="twinmale" text="دوقلو"/>
+        <string id="txa5GFWE" text="این گروه در حال حاضر در نبرد است"/>
+        <string id="Txbga7js" text="با نبردی بین {ATTACKER} و {DEFENDER} روبرو می‌شوید"/>
+        <string id="TxeKpK3Y" text="رابطه شما با {HERO.NAME} به مقدار {MAGNITUDE} افزایش یافت و به {VALUE} رسید."/>
+        <string id="txgWn2RJ" text="مزارع محلی"/>
+        <string id="tXl9REtA" text="شبه نظامیان {SETTLEMENT_NAME}"/>
+        <string id="Tyc4aAdz" text="بدون رهبری نیرو، به نبرد بپیوندید."/>
+        <string id="u3c9M8vx" text="یک آرخونس"/>
+        <string id="U3LdMEXb" text="بدهی‌ها"/>
+        <string id="U7etPQA2" text="{FIRSTNAME} {JOB_NAME}"/>
+        <string id="U7Z7f7ZT" text="همسر"/>
+        <string id="U8TPlwW9" text="خوش دیدمت {PLAYER.LINK}. به خاطر کاری که کردی مدیون تو هستم. امیدوارم روزی راهی برای جبران پیدا کنم."/>
+        <string id="U8VHRdwF" text=":زره پا"/>
+        <string id="ua15BlYh" text="بازنشانی همه"/>
+        <string id="uAL3bCfN" text="بار اضافی{newline}{newline}وزن کل زره و سلاح مجهز.{newline}{newline}بار اضافی زیاد سرعت حرکت پیاده را کاهش می‌دهد."/>
+        <string id="UaV0JT87" text="این قهرمان نمی‌تواند این کالا را بسازد."/>
+        <string id="Uaw5VF3D" text="حریف شما می‌خواهد انصراف دهد. آیا پیروزی خود را می‌پذیرید؟ اگر نپذیرید، به بازی ادامه می‌دهید."/>
+        <string id="uawXA7zW" text="در {DAY_OF_YEAR} سال {YEAR}، {NAME} به قتل رسید."/>
+        <string id="UaYsPbER" text="دستمزد پرداخت نشده"/>
+        <string id="uB245vWg" text=":آذوقه"/>
+        <string id="uBxHeyxy" text=":دلاوری"/>
+        <string id="ucHWLtIt" text="+{BONUS_AMOUNT} افزایش خانوار‌های روستا‌های وابسته در روز"/>
+        <string id="uCikaIoq" text="عالی. ببین، من و پسرانم آدم‌های بی‌رحمی نیستیم. اما کمی طمع داریم، که نمی‌شود انکار کرد، پس سخاوتمند باشید.[ib:hip][rf:convo_bemused]"/>
+        <string id="UckVajhO" text="شهرت به دست آمده: + {RENOWN}"/>
+        <string id="UCo8oT1Q" text="استراتژی جنگی"/>
+        <string id="uEiFfbOq" text="{SEASON} {DAY}، {YEAR}"/>
+        <string id="uFDiRV1Z" text="({PRIMARY_ROLE})"/>
+        <string id="uFuDwaYp" text="{HOUR} {?PLURAL_HOURS}{?}{\?}"/>
+        <string id="ug4LiPbb" text="سلاح‌های دوربرد IV"/>
+        <string id="uGahvbVP" text="دفاع از سلاح‌های محاصره{?IS_GENERAL_SIDE}{?} در سمت {SIDE_STRING}{\?}"/>
+        <string id="UgMbCUMO" text="پدرم {REFERING_HERO.LINK}"/>
+        <string id="ugX2RRDY" text="من را گرفتند و برای باج نگه داشتند"/>
+        <string id="uhcIXeba" text="شما در حال دور انداختن وسایل هستید. مطمئن هستید؟"/>
+        <string id="uinDitbl" text="ما باید دیوار‌ها را بشکنیم."/>
+        <string id="UIqPXN62" text="با سلاح‌های پرتابی به دشمنان ضربه بزنید."/>
+        <string id="uixuohBp" text="پروژه‌های سکونت گاه"/>
+        <string id="UJ01br0b" text="این قهرمان مهارت {SKILL} لازم برای تکمیل این سفارش را ندارد."/>
+        <string id="um1Z5swc" text="لیدی {REFERING_HERO.LINK}"/>
+        <string id="uN5gwV05" text="متوفی"/>
+        <string id="uOqdr7FM" text="تبریک! شما بر حریف خود پیروز شدید!"/>
+        <string id="uOqfaqbk" text="{PARTY_LIST_TAG}({COUNT} / {MAX_COUNT})"/>
+        <string id="UOr4UP47" text="بسیار محتاط"/>
+        <string id="UP6yVQ7b" text="حامی"/>
+        <string id="uPZH31zw" text="عمو"/>
+        <string id="uQbT8RwL" text="نبرد دریایی{newline}{newline}• کشتی‌های سبک پاداش عمده می‌گیرند.{newline}• کشتی‌های سنگین جریمه عمده می‌گیرند.{newline}"/>
+        <string id="UQc6zg1Q" text="کوچه‌های در اختیار"/>
+        <string id="ur8kO8iM" text="نکات بازی"/>
+        <string id="UtQhRvS8" text="شوهر"/>
+        <string id="Uu0wzNj3" text="سطح قبیله: {TIER}"/>
+        <string id="uUlO8l6M" text="شنیدم با بعضی از افرادی که برای {COMMON_AREA_OWNER} کار می‌کنند درگیر شدی. خب، این به من ربطی ندارد."/>
+        <string id="uuwm0Kga" text="در"/>
+        <string id="uuyso3mg" text="درآمد از گروه‌ها"/>
+        <string id="uvIL0tP9" text="برد دید"/>
+        <string id="uwPByaQg" text="شروع حمله"/>
+        <string id="UX7reJ3K" text="ما باید برای دفاع از سلاح‌های محاصره مان بشتابیم مبادا دشمن آن‌ها را نابود کند."/>
+        <string id="UxAl9iyi" text="شخصی"/>
+        <string id="UxD6lPXa" text="شما {INFLUENCE} نفوذ به دست آوردید. نفوذ جدید {NEW_INFLUENCE} است."/>
+        <string id="UxyIkWah" text="مزدوران نمی‌توانند سکونت گاه‌ها را ضمیمه کنند."/>
+        <string id="uYFd4meY" text="مأموریت توسط"/>
+        <string id="V03gbccF" text="به یک نیروی دوست ضربه زدید!"/>
+        <string id="V0Kw3O7c" text="آموزش"/>
+        <string id="V0OMMQ1F" text="اجرای باشکوهی بود، {PLAYER.LINK}. ضربه! شکست! شما {OPPONENT_COUNT} نفر از آن‌ها را از پا درآوردید. جمعیت عاشقش شد. و جایزه‌ای به مبلغ {PRIZE}{GOLD_ICON} به دست آوردید."/>
+        <string id="V1FKcYyi" text="{SETTLEMENT_NAME} (غارت شده)"/>
+        <string id="v3cY44N1" text="نمی‌توانید سکونت گاه قبیله حاکم را ضمیمه کنید."/>
+        <string id="v3MZGujs" text="{PRISONER_LORD.LINK} توسط {CAPTOR_FACTION} به اسارت گرفته شد."/>
+        <string id="v4nltcfz" text="{PARTY_LIST_TAG}{TOTAL_COUNT}/{MAX_COUNT} ({COUNT} + {WEAK_COUNT}ز)"/>
+        <string id="v5bJd6mZ" text="+{BONUS_AMOUNT} پاداش به تغییر رفاه"/>
+        <string id="v5bYO6LW" text="مصرف"/>
+        <string id="V7ESaOJU" text="پرچم خود را انتخاب کنید"/>
+        <string id="Vap6ahft" text="مردان! {BEHAVIOUR_NAME_BEGIN}!"/>
+        <string id="Vc9Mx6Jb" text="مأموریت"/>
+        <string id="vdK5SaJN" text="مم. حیف.[ib:aggressive][if:convo_annoyed]"/>
+        <string id="vdKLq8T5" text="دیوار‌ها{newline}سطح {LEVEL}"/>
+        <string id="veiFupWz" text="{?RULER.GENDER}بارونس{?}بارون{\?} {RULER.NAME}"/>
+        <string id="VeJii4gg" text="مأموریت با خیانت ناموفق: {QUEST_TITLE}"/>
+        <string id="VeOqrmx5" text="{LEFT}{FOCUS_ICON}{RIGHT}"/>
+        <string id="VeqwXwYc" text="دشمنان در حال فرار هستند. شما نبرد را برنده شدید."/>
+        <string id="vgXYtMrj" text="بازماندگان نبرد"/>
+        <string id="VHjIJGja" text="شما باید در یک پادشاهی باشید"/>
+        <string id="vhq22OyK" text="رفاه."/>
+        <string id="Vi6ojGrk" text="{FACTION_1_NAME} در برابر {FACTION_2_NAME}"/>
+        <string id="vIpFgbU6" text="زره سبک"/>
+        <string id="VJNJsdif" text="{COMPANION.NAME} به گروه شما پیوست."/>
+        <string id="vK3PVdsN" text="{PRISONER_LORD.LINK} از {PRISONER_FACTION_LINK} از اسارت فرار کرد."/>
+        <string id="VKzM33n0" text="برای ارتقا همه [{KEY_NAME}] را نگه دارید"/>
+        <string id="vLU6nNwp" text="شما {BET_AMOUNT} روی {FIGHTER_NAME} شرط بستید و {?FIGHTER_GENDER}{?}{\?} نبرد را برد. جایزه شما {REWARD_AMOUNT}{GOLD_ICON} است."/>
+        <string id="vn7A8aXV" text="شما خارج از {SETTLEMENT_NAME} هستید. پرچم شما بر فراز دروازه قلعه به اهتزاز درآمده است."/>
+        <string id="vnmy8Bjl" text="کل هزینه‌ها"/>
+        <string id="vo867CHX" text="مأموریت‌های تکمیل شده در سال گذشته"/>
+        <string id="VOYhAyJh" text="برای دنبال کردن، '{MODIFIER_KEY}' + '{CLICK_KEY}' را فشار دهید."/>
+        <string id="VoZBLWay" text="{RULER.NAME} {?RULER.GENDER}خاتون{?}خان{\?}"/>
+        <string id="VpCa9ATa" text="درست است. تو مرده‌ای.[ib:aggressive][if:convo_insulted]"/>
+        <string id="VpKIzJxz" text="سلام، مسافر. ما به تازگی در این سرزمین‌ها پیاده شده‌ایم، به امید کمی شانس در غارت و چپاول، و تو مایه چشم روشنی نیستی؟[rf:convo_mocking_revenge]"/>
+        <string id="vpx7Pa7v" text="پیشنهاد"/>
+        <string id="VPYazFVH" text=":سرعت نیزه"/>
+        <string id="vqHDX6hf" text="+{BONUS_AMOUNT} افزایش وفاداری آبادی"/>
+        <string id="VqpmXU1m" text="با کمان پولادی به دشمنان شلیک کنید."/>
+        <string id="VrTGIQyy" text="+{BONUS_AMOUNT_PERCENT}٪ افزایش کارایی شبه نظامیان"/>
+        <string id="vSr60kDj" text="در {DAY_OF_YEAR} سال {YEAR}، فرزندی از {MOTHER_NAME} به دنیا آمد."/>
+        <string id="VSZGbSEO" text="هیچ کالای منطبقی یافت نشد."/>
+        <string id="vT4MPxNt" text="{PRISONER_LORD.LINK} از {CAPTURER_FACTION} با پرداخت باج آزاد شد."/>
+        <string id="Vvo92lyj" text="جنوبی-امپراتوری"/>
+        <string id="vvUayAoO" text="{HERO.NAME} به قتل رسید."/>
+        <string id="vvXTnr8i" text="اخراج از قبیله"/>
+        <string id="vw1bbcww" text="درگیری پشت متحد {AI_SIDE} {CLASS}"/>
+        <string id="Vw7BUXvw" text="سخاوتمند"/>
+        <string id="VWahbQGh" text="دوست من {REFERING_HERO.LINK}"/>
+        <string id="VWQbVKT4" text="انحلال گروه"/>
+        <string id="vXY5wPgP" text="{BONUS_AMOUNT_PERCENT}٪ {?BONUS_AMOUNT_PERCENT &gt; 0}افزایش{?}کاهش{\?} مصرف آذوقه"/>
+        <string id="vXzJJtYq" text="برنامه ی ما این است که در محدوده تیررس قرار بگیریم و آن‌ها را با تیر باران کنیم."/>
+        <string id="VyJMWO8a" text="{GOLD_AMOUNT}{GOLD_ICON} برداشته شد."/>
+        <string id="VyPwh1CT" text="بردن قهرمان به گروه"/>
+        <string id="vZRYAvYH" text="ولندی‌ها"/>
+        <string id="vZVJNTOD" text="تجربه اهدا"/>
+        <string id="vZzDCjDr" text="در حال حاضر هیچ کس در این شهر تمایل به جذب شدن ندارد."/>
+        <string id="W1seGc3t" text="فشنگ"/>
+        <string id="w3v2S03V" text="رابطه شما با {HERO_NAME} &lt;a style=&quot;IncreaseStyle&quot; &gt;&lt;b&gt;افزایش&lt;/b&gt;&lt;/a&gt; خواهد یافت"/>
+        <string id="W5gPypVY" text="از آهنگری برای ساخت سلاح، تصفیه مواد و ذوب سلاح‌های قدیمی استفاده کنید."/>
+        <string id="w758X31N" text="کالا"/>
+        <string id="w7Q64T2H" text="{PRISONER_LORD.LINK} در حین اسارت توسط {CAPTURER_FACTION} درگذشت."/>
+        <string id="w9beDbTI" text="تغییر حالت دوربین"/>
+        <string id="w9C43LhX" text="آیا می‌خواهید تصمیم {DECISION_NAME} را حل کنید؟"/>
+        <string id="WaQ93uXZ" text="در {DAY_OF_YEAR} سال {YEAR}، {NAME} در حین زایمان درگذشت."/>
+        <string id="WDduTwIB" text="+{BONUS_AMOUNT} افزایش جذب خودکار"/>
+        <string id="wdKJWkNQ" text="گروه‌های گشت زن"/>
+        <string id="wdsJRYRn" text="درست به موقع رسیدی، {PLAYER.LINK}. کمک شما را فراموش نخواهم کرد."/>
+        <string id="Wey28apL" text="قابل پایه گذاری"/>
+        <string id="wFzAKWMX" text="فراخوانی {CALLED_KINGDOM} برای اعلام جنگ علیه {KINGDOM_TO_CALL_TO_WAR_AGAINST}"/>
+        <string id="WharCvcX" text="ما باید از دیوار‌ها دفاع کنیم و نگذاریم دشمن وارد شود."/>
+        <string id="WHED64rw" text="نیروی جدیدی پس از مدتی در اینجا در دسترس خواهد بود."/>
+        <string id="WHtINdhX" text="بیست و سوم"/>
+        <string id="WhuufgY5" text="روابط با معاریف"/>
+        <string id="wib91252" text="حرفه: {PROFESSION}"/>
+        <string id="wifebrotherinlaw" text="برادرزن"/>
+        <string id="wifefatherinlaw" text="پدرزن"/>
+        <string id="wifemotherinlaw" text="مادرزن"/>
+        <string id="wifesisterinlaw" text="خواهرزن"/>
+        <string id="wjb4tZDX" text="سطح: {LEVEL}"/>
+        <string id="WJGCGka2" text="{PRISONER_LORD.LINK} از {PRISONER_FACTION_LINK} توسط {CAPTURER_LORD.LINK} از {CAPTURER_FACTION_LINK} به اسارت گرفته شد."/>
+        <string id="wjuieMsE" text="حریف شما برای این ضربه ۱ امتیاز کسب کرد!"/>
+        <string id="wKbafI9r" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} از برج محاصره تیراندازی می‌کنند."/>
+        <string id="wKgpciSx" text="{AMOUNT}{INFLUENCE_ICON}"/>
+        <string id="WlV9cE5E" text="مزدوران نمی‌توانند سیاست‌های جنگی پیشنهاد دهند."/>
+        <string id="wmpwMa8j" text="{?IS_POSITIVE}+{?}-{\?}{CHANGE}"/>
+        <string id="wNHfL0x0" text="در {DAY_OF_YEAR} سال {YEAR}، {NAME} در نبرد سقوط کرد."/>
+        <string id="wNjhpOOM" text="اعمال مبادله"/>
+        <string id="WPH5Ptyq" text="دوربرد دریایی"/>
+        <string id="wshehbFu" text="مزدوران نمی‌توانند ارتش‌ها را منحل کنند."/>
+        <string id="WsOoZCRR" text="+{BONUS_AMOUNT_PERCENT}٪ افزایش تولید کارگاه"/>
+        <string id="WSoZkkqD" text="نگهبان زندان"/>
+        <string id="wtDdqXGW" text="خب، خوشحالم که به امتیازات باستانی و مقدس ما احترام می‌گذارید."/>
+        <string id="WTR5Lr8W" text="مدافعان زمانی برنده می‌شوند که بتوانند پادشاه خود را به هر لبه صفحه حرکت دهند.{newline}مهاجمان زمانی برنده می‌شوند که پادشاه را بگیرند، یا اگر بتوانند از حرکت همه مدافعان جلوگیری کنند."/>
+        <string id="wTT3Fyzl" text="سِر"/>
+        <string id="WusvipsF" text="بودجه ناکافی!"/>
+        <string id="WVAUoXMY" text="{CURRENT_XP} / {LEVEL_MAX_XP} تجربه"/>
+        <string id="WvyWpbE8" text="هزینه انطباق برای جذب زندانی"/>
+        <string id="wx6DZJ0W" text="+{BONUS_AMOUNT} پاداش به نقاط جان دیوار‌ها"/>
+        <string id="wXQUXa1P" text="نمی‌توانید نقاط تمرکز بیشتری به این مهارت بدهید"/>
+        <string id="wXwZ778J" text="سربازان"/>
+        <string id="WYfjyuHj" text="خب پس... سفر طولانی بود، پس خوب در کیفت را باز کن."/>
+        <string id="wZnsFoQ6" text="فکر نمی‌کنم به درستی همدیگر را شناخته باشیم، دوست من. تو به تازگی جان مرا نجات دادی، و من هنوز نام تو را نمی‌دانم..."/>
+        <string id="wZovddJ9" text="{PRISONER.NAME} از گروه شما فرار کرد."/>
+        <string id="WZTRH6W9" text="اختصاص یافتگان"/>
+        <string id="X1tny9v2" text="غارت‌های موفق"/>
+        <string id="x2mSJAVa" text="بازیکنی برنده می‌شود که حریف فقط یک یا هیچ مهره‌ای نداشته باشد.{newline}{newline}راه دیگر برای برنده شدن، ایجاد مانعی است که همه مهره‌های حریف در یک طرف آن قرار گیرند. هنگامی که مانع ساخته شد، بازیکنی که مهره‌های بیشتری دارد برنده می‌شود."/>
+        <string id="X4qO3jBf" text="{?RULER.GENDER}بانمورمار{?}مورمار{\?} {RULER.NAME}"/>
+        <string id="XaCbpDUv" text="مدتی باید در این منطقه گشت بزنیم."/>
+        <string id="XaFXqGhz" text="گلوله"/>
+        <string id="xaHELVnx" text="برج محاصره (سطح ۱)"/>
+        <string id="xavuhZtN" text="اگر ادامه دهید، {LEADER.NAME} رهبر جدید این گروه خواهد شد.{?DOES_LEADER_NEED_GOLD}{newline}همچنین {PARTY_COST}{GOLD_ICON} برای شما هزینه دارد. {?} {\?}مطمئن{newline}هستید؟"/>
+        <string id="XbdX2AHF" text="سرباز"/>
+        <string id="xbh6Bmhf" text="حمایت فعلی در پادشاهی"/>
+        <string id="XBIPqxA2" text="خالی"/>
+        <string id="XbKMacMQ" text="هزینه حامیان"/>
+        <string id="XbMVn2JV" text="مرکب بارکش"/>
+        <string id="xD3ICb06" text="نبرد برفی{newline}{newline}• سواره نظام پاداش بزرگ می‌گیرد.{newline}• کمانداران سواره پاداش بزرگ می‌گیرند."/>
+        <string id="xD9xlbXt" text="شاهزاده"/>
+        <string id="Xedhfj07" text="{HERO_NAME} برای رسیدن به گروه شما {TRAVEL_DURATION} زمان نیاز دارد. آیا می‌خواهید ادامه دهید؟"/>
+        <string id="xEWwbGVK" text=":دقت"/>
+        <string id="xf4gqDml" text="در حین محاصره نمی‌توان ارتش جمع کرد"/>
+        <string id="XgioIHv6" text="حل تصمیم موجود"/>
+        <string id="xGjug9Sd" text="!"/>
+        <string id="xgwjHi1p" text="لغو"/>
+        <string id="xHc1xhG8" text="دشمنان داخل قلعه را از بین ببرید."/>
+        <string id="XJ6EG3Pa" text="+{BONUS_AMOUNT} پاداش به حد مجاز ذخیره آذوقه"/>
+        <string id="xKa6TwEX" text="اقامت در {SETTLEMENT_NAME}"/>
+        <string id="xmaEEEWd" text="در طول نبرد نمی‌توان قهرمان را اعدام کرد"/>
+        <string id="xmkE6jbm" text="حداکثر کشتی‌های موجود را به {BONUS_AMOUNT} افزایش می‌دهد"/>
+        <string id="XNNvdkul" text="حکومت در {SETTLEMENT_NAME}"/>
+        <string id="XnsAbUE3" text="اخراج"/>
+        <string id="xo2zvOir" text="حریف شما نمی‌تواند حرکتی انجام دهد. نوبت رد می‌شود."/>
+        <string id="xq62HAIO" text="محافظت از{?IS_GENERAL_SIDE}{?} جناح {SIDE_STRING}{\?} متحد {AI_SIDE} {CLASS}"/>
+        <string id="xqeFT0cU" text="به مدت {DAY} {?DAY_IS_PLURAL}{?}{\?}"/>
+        <string id="xqN16a4k" text="بازی تخته‌ای"/>
+        <string id="xqOqriWF" text="نوه دختر"/>
+        <string id="XqV3x4i3" text="پس از انتخاب، این گزینه تلاش ترغیب را به مرحله بعدی می‌برد."/>
+        <string id="xsIU28Za" text="عالی! دیگر خوابیدن روی سنگ سرد و سفت و خوردن سنجاب لاغر."/>
+        <string id="xSKFr3Rs" text="صبر"/>
+        <string id="xT8955dO" text="لباس غیرنظامی"/>
+        <string id="XTubeiTb" text="سپر III"/>
+        <string id="Xv6knZP8" text="-{PRISONERS_AMOUNT} زندانی{?ISPLURAL}‌ها{?} {\?}"/>
+        <string id="xv8T0Il8" text="بازیکن شروع کننده و تعداد خانه‌هایی که می‌توانید هر نوبت حرکت کنید، با پرتاب چهار چوب دو رنگ تعیین می‌شود."/>
+        <string id="xwWUDia6" text="شرط بندی"/>
+        <string id="xWydBJyS" text="شورشی‌های {SETTLEMENT} علیه لرد خودشون، {RULER}، قیام کردن."/>
+        <string id="Xx9EbSwG" text="چکمه"/>
+        <string id="XxLCJb0W" text="صادق"/>
+        <string id="xycMiCIq" text="اخیرا تجارت سودآوری پیدا نکرده‌ام."/>
+        <string id="XzggyCPW" text="این قهرمان مشغول است."/>
+        <string id="xZxbFuDI" text="پس شغال‌ها امشب خوب تغذیه می‌کنند."/>
+        <string id="y0MmmV8C" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال تشکیل حلقه دفاعی در اطراف نیرو‌های دوربرد هستند."/>
+        <string id="y1uH6Og1" text="تجهیزات اسب IV"/>
+        <string id="Y20AQIvo" text="{PRISONER.NAME} توسط {CAPTOR_NAME} اسیر شد!"/>
+        <string id="y3cP8Etv" text="مأموریت لغو شد: {QUEST_TITLE}"/>
+        <string id="y3OKIfj0" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} از پوشش پیاده نظام تیراندازی می‌کنند."/>
+        <string id="Y4fht2kI" text="شخصیت‌های معروف"/>
+        <string id="y4MiEr0H" text="انواع نیرو"/>
+        <string id="Y5byltUT" text="سلطان"/>
+        <string id="y8Catvvn" text="سلاح‌های دوربرد III"/>
+        <string id="y8tOrlnJ" text="یازدهم"/>
+        <string id="yaxwYglT" text="اعزام شده"/>
+        <string id="YbabzW3H" text="شما به مدت {NUMBER_OF_DAYS} {?PLURAL}{?}{\?} در زندان {SETTLEMENT_NAME} بوده‌اید."/>
+        <string id="YbB2IpTR" text="رابطه شما با {HERO.NAME} به مقدار {MAGNITUDE} کاهش یافت و به {VALUE} رسید."/>
+        <string id="yBnwGiuB" text="لرد"/>
+        <string id="Yc4xzip6" text="آیا می‌خواهید {NAME} را اعدام کنید؟"/>
+        <string id="YCYwPPlJ" text="غیرفعال کردن همه آموزش‌ها"/>
+        <string id="YeaFZzXS" text="در {DAY_OF_YEAR} سال {YEAR}، {LEADER_NAME} ایجاد قلمرو جدیدی به نام {KINGDOM_NAME} را اعلام کرد."/>
+        <string id="yeEaBV29" text="ما آن را می‌گیریم. می‌توانی زنده بمانی. حالا برو قبل از اینکه نظرم عوض شود.[ib:closed][if:convo_normal]"/>
+        <string id="yenZGMzi" text="سرعت"/>
+        <string id="YevUiidU" text="رابطه شما با {CLAN_LEADER} به مقدار {MAGNITUDE} کاهش یافت و به {VALUE} رسید."/>
+        <string id="Yf6bHCeW" text="{SETTLEMENT_NAME} (تعرفه)"/>
+        <string id="yFl9N7wz" text="برداشتن"/>
+        <string id="yfNAkFgF" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال تشکیل خط درگیری هستند."/>
+        <string id="YgcirtUD" text="نبرد دشت{newline}{newline}• سواره نظام پاداش بزرگ می‌گیرد.{newline}• کمانداران سواره پاداش بزرگ می‌گیرند."/>
+        <string id="ygY1oKQD" text="ما در خدمت شما هستیم، {?PLAYER.GENDER}خانم{?}آقا{\?}. ما را به سمت کسانی که نیاز به آسیب دارند راهنمایی کنید، و بقیه را ما انجام می‌دهیم.[ib:convo_approving]"/>
+        <string id="YhLweMrP" text="زره‌ها"/>
+        <string id="YifFZaG7" text="مالک گروه"/>
+        <string id="Yj0cQVLH" text="یورش!"/>
+        <string id="yjXoftYs" text="آخرین بار {?IS_IN_SETTLEMENT}در{?}نزدیک{\?} {SETTLEMENT} دیده شده است."/>
+        <string id="YkagFP1z" text="مادرم {REFERING_HERO.LINK}"/>
+        <string id="ykZLXKH3" text="شهرت: {RENOWN}"/>
+        <string id="ylQJwqKH" text="شما غنیمت سختی کسب شده و رایگان را پشت سر می‌گذارید! مطمئن هستید؟"/>
+        <string id="ymBKDAuj" text="نمایش رویداد‌های اخیر در این جنگ"/>
+        <string id="YMIFqVOk" text="آیا مطمئن هستید که می‌خواهید تسلیم شوید؟ همه نیرو‌های شما از دست خواهند رفت!"/>
+        <string id="YNND0kc9" text="نیزه‌های قلاب دار محافظت شده"/>
+        <string id="yNyQ3RFa" text="{HERO.NAME} در حین زایمان درگذشت."/>
+        <string id="yOJAiSf4" text="بدون آرایش"/>
+        <string id="YOSEIvyf" text=":دست زدن"/>
+        <string id="yQiDdDPY" text="اسب سبک"/>
+        <string id="yRQDL2ab" text=":پادگان"/>
+        <string id="yRTV90eN" text="شما باید یک نتیجه را انتخاب کنید."/>
+        <string id="yrvH6Oa1" text="در موقعیت شروع منتظر بمانید!"/>
+        <string id="ySlVPZyF" text="هنگامی که سعی می‌کنید معاریف را مجبور به دادن نیرو کنید، تعدادی از اهالی برای مقابله جمع می‌شوند. جنگیدن با آن‌ها باعث جنگ با {KINGDOM} می‌شود."/>
+        <string id="YSM0lxns" text="هزینه"/>
+        <string id="ySmxkiKH" text="برویم!"/>
+        <string id="ytlsMCCn" text="{DESERTER_COUNT} {?PLURAL}{?}{\?} از {PARTY} فرار کردند."/>
+        <string id="ytYPOCZ8" text="{NUMBER}٪ تکمیل شده"/>
+        <string id="yU35xy1f" text="در حالی که گروه شما در دریا است، نمی‌توانید ارتش ایجاد کنید."/>
+        <string id="YukbQgHJ" text=":سرعت پرتابه"/>
+        <string id="yUo269Us" text="از کمک شما متشکرم، غریبه. هنوز به درستی همدیگر را نشناخته‌ایم، نه؟ نام شما چیست؟"/>
+        <string id="yVLv2Q23" text="ادامه"/>
+        <string id="YvwQL9aa" text=":وزن"/>
+        <string id="yWD4Nwy2" text="ما باید به متحدان خود کمک کنیم."/>
+        <string id="YxEcX6pS" text="در {DAY_OF_YEAR} سال {YEAR}، شما قطعه دوم پرچم اژد‌های کالرادیوس را یافتید."/>
+        <string id="YxKHEUEX" text="تورنمنت به پایان رسید. {TOURNAMENT_FINAL_PARTICIPANT_A}{newline}با شکست {TOURNAMENT_FINAL_PARTICIPANT_B} در دور نهای برنده شد.{newline}شما در دور {TOURNAMENT_ELIMINATED_ROUND} حذف شدید."/>
+        <string id="yXWbcyyV" text="قفل کردن باعث می‌شود {TRANSFERABLE} شما هنگام استفاده از انتقال همه نیرو‌ها در گروه باقی بماند"/>
+        <string id="YYdPfXEP" text="تبلوت یک بازی مهاجمان (سیاه) در برابر مدافعان (سفید) است.{newline}مهاجمان از مدافعان بیشتر هستند، اما مدافعان برای برنده شدن نیازی به گرفتن ندارند. هدف اصلی آن‌ها محافظت از پادشاه خود (مهره مرکزی) است.{newline}پادشاه از قوانین حرکت و گرفتن مشابه سایر مهره‌ها پیروی می‌کند."/>
+        <string id="YYvzM5Dh" text="دور انداختن همه"/>
+        <string id="yzIOcJoK" text="بازیکنی برنده می‌شود که حریفش مسدود شده و دیگر نتواند حرکتی انجام دهد."/>
+        <string id="yZzlItBW" text="این گروه"/>
+        <string id="z0c2pDhZ" text="در صلح"/>
+        <string id="z3AvJZMt" text="قابل خرید در {SETTLEMENT_NAME} به قیمت: {BUY_PRICE}"/>
+        <string id="Z3yCe1HS" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} و {?}{\?}{TROOP_NAMES_END} در حال تجمع مجدد هستند."/>
+        <string id="Z5kGFH7k" text="عدد."/>
+        <string id="Z5RlxyPJ" text="شما به مدت {NUMBER_OF_DAYS} {?PLURAL}{?}{\?} توسط {PARTY_NAME} به اسارت گرفته شده‌اید."/>
+        <string id="Z6sDPstD" text="مزارع روستا"/>
+        <string id="z716wRaB" text="نمی‌توان یک گروه شبه نظامی را منحل کرد"/>
+        <string id="z7vSaa7L" text="تولید در روستا"/>
+        <string id="Z8LeI4ho" text="محافظان"/>
+        <string id="ZaoZKcx9" text="شهرنشینان"/>
+        <string id="ZaseErqk" text="نمی‌توان عقب نشینی کرد، دشمنان در نزدیکی هستند!"/>
+        <string id="zBC5cQic" text="حمایت برای لغو"/>
+        <string id="ZdeswYbM" text="بازرگان پول کافی ندارد! مطمئن هستید؟"/>
+        <string id="ZdqbU2gw" text="پذیرش"/>
+        <string id="zE6OFPRu" text="مالیات سکونت گاه"/>
+        <string id="zEbvDH7V" text="نمی‌توانید از قبیله خود حمایت کنید."/>
+        <string id="zeGAw2IE" text="کشته شده توسط"/>
+        <string id="ZEzxHLaH" text="نمی‌توان زندانیان قهرمان را جذب کرد"/>
+        <string id="zg0q1aqD" text="نمی‌توان یک گروه پادگانی را منحل کرد"/>
+        <string id="Zg5Zmgui" text="ما از بازار {TOWN} به روستای خود بازمی گردیم."/>
+        <string id="ZhiB1EOM" text="زندانی در {SETTLEMENT_NAME}"/>
+        <string id="zkJPFtYn" text="مأموریت تکمیل شد: {QUEST_TITLE}"/>
+        <string id="ZlJIpfWg" text="پاداش سرعت: {SPEED_BONUS}٪."/>
+        <string id="ZMdOAbTd" text="ارتش مهاجم"/>
+        <string id="zNekjGmR" text="جذب زندانی"/>
+        <string id="zNEvBr6R" text="نوبت شما"/>
+        <string id="zNHtgL0S" text="مسابقه به صورت تیراندازی با کمان برگزار می‌شود."/>
+        <string id="ZnsseELq" text="نام جناح باید بین {MIN} تا {MAX} کاراکتر باشد."/>
+        <string id="znxbib0f" text="نمایش آمار برای این کاربرد"/>
+        <string id="zo5hQfll" text="گرگ‌ها اگر بتوانند ۵ گوسفند را از صفحه حذف کنند، برنده می‌شوند.{newline}{newline}گوسفند‌ها اگر بتوانند گرگ‌ها را مسدود کنند تا نتوانند حرکتی انجام دهند، برنده می‌شوند."/>
+        <string id="zpaLDTI4" text="پرداخت کن، و می‌توانی عبور کنی."/>
+        <string id="ZPaw3WuO" text="ولندی‌ها از نوادگان ماجراجویان غربی هستند که قرن‌ها زیر نظر امپراتوری{newline}زندگی کردند تا اینکه پادشاهی مستقل تشکیل دادند. با افول قدرت{newline}امپراتوری، آن‌ها به یک جامعه فئودالی منظم تبدیل شده‌اند که توسط طبقه{newline}ای از اشراف جنگ جو رهبری می‌شود که ترجیح می‌دهند با نیزه و لنس روی{newline}اسب بجنگند."/>
+        <string id="zqihwKAs" text="&lt;b&gt;بالیستا&lt;/b&gt;{NEWLINE}پرتابه‌ها را با تأثیر مرگبار شلیک می‌کند. در برابر سربازان مؤثر است."/>
+        <string id="ZqWOb1jM" text="شما خارج از شهر {SETTLEMENT_NAME} هستید. نمی‌توانید وارد شوید زیرا تحت تعقیب {FACTION_TERM} هستید."/>
+        <string id="ZR2bAa1p" text="سواره نظام سبک"/>
+        <string id="zruLFJDG" text="دفاع از سکونت گاه‌ها در تصمیم گیری وزن بیشتری دارد. گروه همچنین دشمنان را برای مسافت کوتاه تری تعقیب می‌کند."/>
+        <string id="ztP8UKb8" text="انتخاب پیاده نظام"/>
+        <string id="zTxMEKaY" text="در حال حاضر نمی‌توان به منوی ناوگان دسترسی داشت!"/>
+        <string id="ZuLa12aT" text="این روحیه ست... ما یک گروه حرامزاده هستیم که واقعا نمی‌خواهید با آن درگیر شوید.[rf:convo_bemused]"/>
+        <string id="Zuq5mO5e" text="گفتگو با رهبر گروه"/>
+        <string id="ZuRzP6kF" text="در حین نبرد نمی‌توانید ارتش جمع کنید"/>
+        <string id="ZV7bt7Il" text="{newline}{PARTY_NAME} : {PARTY_MORALE}"/>
+        <string id="ZvoyX6DX" text="باتانی"/>
+        <string id="zw5IEUuD" text="{TITLE}: گزارش به روز شد."/>
+        <string id="Zw60OTJe" text="بیشتر مردم راضی هستند، اگرچه شکایت‌هایی درباره افزایش قیمت‌ها، توزیع نابرابر ثروت و مهاجران روستایی می‌شنوید."/>
+        <string id="ZwyPnboN" text="+{BONUS_AMOUNT} پاداش به وفاداری سکونت گاه"/>
+        <string id="zX4C3332" text="پس کشته خواهی شد. آماده شو."/>
+        <string id="zxckitKe" text="شما برای حمله به {PARTY} یورش برده‌اید."/>
+        <string id="ZxcnmaXi" text="شما به {SETTLEMENT} رسیده‌اید تا آن را غارت کنید. با هیچ مقاومتی روبرو نمی‌شوید. غارت این روستا باعث جنگ با {KINGDOM} می‌شود."/>
+        <string id="ZXXNrvvg" text="بازیکنی برنده می‌شود که حریف دیگر هیچ مهره در دست یا روی صفحه نداشته باشد."/>
+        <string id="zzUk6ZaA" text="در حال ترک"/>
+    </strings>
+</base>

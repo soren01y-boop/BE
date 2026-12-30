@@ -1,0 +1,404 @@
+{
+  "_documentation": {
+    "splitReason": "Split from population totals because culture, kingdom, and hero religion assignments are reused by multiple population and religion systems.",
+    "relatedFiles": [
+      "be_initial_population.json",
+      "be_demographic_profiles.json",
+      "be_population_regions.json"
+    ]
+  },
+  "dataVersion": 3,
+  "genderRights": [
+    {
+      "religionId": "GraecoRomanPaganism",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "NiceneChristianity",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "ArianChristianity",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "DonatistChristianity",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "GermanicPaganism",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "SlavicPaganism",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "CelticPaganism",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "Tengrism",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "SarmatianShamanism",
+      "rulerGenderId": "Both",
+      "commanderGenderId": "Both",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "Zoroastrianism",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "Buddhism",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "BerberPaganism",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "UgricPaganism",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    },
+    {
+      "religionId": "BalticPaganism",
+      "rulerGenderId": "Male",
+      "commanderGenderId": "Male",
+      "officeGenderId": "Both"
+    }
+  ],
+  "cultureDefaultReligions": {
+    "alanian": "SarmatianShamanism",
+    "alemannic": "GermanicPaganism",
+    "armenian": "NiceneChristianity",
+    "bandit_bagaudae": "NiceneChristianity",
+    "bandit_bedouin": "GraecoRomanPaganism",
+    "bandit_boiscians": "SarmatianShamanism",
+    "bandit_costobocians": "GraecoRomanPaganism",
+    "bandit_frisians": "GermanicPaganism",
+    "bandit_isaurians": "NiceneChristianity",
+    "bandit_itimarians": "SarmatianShamanism",
+    "bandit_iyad": "NiceneChristianity",
+    "bandit_kofyar": "BerberPaganism",
+    "bandit_kurds": "Zoroastrianism",
+    "bandit_rugians": "GermanicPaganism",
+    "bandit_scots": "CelticPaganism",
+    "bandit_tadzans": "SarmatianShamanism",
+    "bandit_taifals": "GermanicPaganism",
+    "bandit_tongurs": "Tengrism",
+    "bandit_uars": "Tengrism",
+    "bandit_varinians": "GermanicPaganism",
+    "bandit_vidivarians": "SlavicPaganism",
+    "berber": "BerberPaganism",
+    "bosporan": "GraecoRomanPaganism",
+    "burgundian": "GermanicPaganism",
+    "caledonian": "CelticPaganism",
+    "caucasian": "NiceneChristianity",
+    "desert_bandits": "GraecoRomanPaganism",
+    "eastroman": "NiceneChristianity",
+    "forest_bandits": "GermanicPaganism",
+    "frankish": "GermanicPaganism",
+    "gothic": "ArianChristianity",
+    "hibernian": "CelticPaganism",
+    "hunnic": "Tengrism",
+    "kushan": "Buddhism",
+    "lakhmid": "NiceneChristianity",
+    "langobard": "GermanicPaganism",
+    "looters": "GraecoRomanPaganism",
+    "marcomannic": "ArianChristianity",
+    "misri": "NiceneChristianity",
+    "mongol": "Tengrism",
+    "mountain_bandits": "GraecoRomanPaganism",
+    "nordic": "GermanicPaganism",
+    "quadian": "GermanicPaganism",
+    "salihid": "NiceneChristianity",
+    "sarmatian": "SarmatianShamanism",
+    "sassanid": "Zoroastrianism",
+    "saxon": "GermanicPaganism",
+    "sea_raiders": "GermanicPaganism",
+    "slavic": "SlavicPaganism",
+    "steppe_bandits": "Tengrism",
+    "tanukhid": "NiceneChristianity",
+    "vandal": "GermanicPaganism",
+    "westroman": "NiceneChristianity",
+    "xionite": "Tengrism",
+    "afriqi": "DonatistChristianity",
+    "mapungubwe": "ShasheLimpopoSacredTradition",
+    "finnic": "UgricPaganism"
+  },
+  "kingdomReligions": [
+    {
+      "kingdomId": "wre_kingdom",
+      "religionId": "NiceneChristianity"
+    },
+    {
+      "kingdomId": "ere_kingdom",
+      "religionId": "NiceneChristianity"
+    },
+    {
+      "kingdomId": "bosporan_kingdom",
+      "religionId": "GraecoRomanPaganism"
+    },
+    {
+      "kingdomId": "armenian_kingdom",
+      "religionId": "NiceneChristianity"
+    },
+    {
+      "kingdomId": "kartli_kingdom",
+      "religionId": "NiceneChristianity"
+    },
+    {
+      "kingdomId": "lazica_kingdom",
+      "religionId": "NiceneChristianity"
+    },
+    {
+      "kingdomId": "arran_kingdom",
+      "religionId": "Zoroastrianism"
+    },
+    {
+      "kingdomId": "sassanid_kingdom",
+      "religionId": "Zoroastrianism"
+    },
+    {
+      "kingdomId": "kushan_kingdom",
+      "religionId": "Buddhism"
+    },
+    {
+      "kingdomId": "lakhmid_kingdom",
+      "religionId": "NiceneChristianity"
+    },
+    {
+      "kingdomId": "tanukhid_kingdom",
+      "religionId": "NiceneChristianity"
+    },
+    {
+      "kingdomId": "salihid_kingdom",
+      "religionId": "NiceneChristianity"
+    },
+    {
+      "kingdomId": "hunnic_kingdom",
+      "religionId": "Tengrism"
+    },
+    {
+      "kingdomId": "xionite_kingdom",
+      "religionId": "Tengrism"
+    },
+    {
+      "kingdomId": "greuthungian_kingdom",
+      "religionId": "GermanicPaganism"
+    },
+    {
+      "kingdomId": "thervingian_kingdom",
+      "religionId": "GermanicPaganism"
+    },
+    {
+      "kingdomId": "gepid_kingdom",
+      "religionId": "GermanicPaganism"
+    },
+    {
+      "kingdomId": "scirian_kingdom",
+      "religionId": "GermanicPaganism"
+    },
+    {
+      "kingdomId": "marcomannic_kingdom",
+      "religionId": "ArianChristianity"
+    },
+    {
+      "kingdomId": "mongol_kingdom",
+      "religionId": "Tengrism"
+    },
+    {
+      "kingdomId": "misr_kingdom",
+      "religionId": "NiceneChristianity"
+    },
+    {
+      "kingdomId": "barqa_kingdom",
+      "religionId": "BerberPaganism"
+    },
+    {
+      "kingdomId": "afriqiya_kingdom",
+      "religionId": "BerberPaganism"
+    },
+    {
+      "kingdomId": "mapungubwe_kingdom",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "kingdomId": "norge_kingdom",
+      "religionId": "GermanicPaganism"
+    },
+    {
+      "kingdomId": "finnic_kingdom",
+      "religionId": "UgricPaganism"
+    }
+  ],
+  "heroReligions": [
+    {
+      "heroId": "mapungubwe_lord_1_1",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lady_1_1",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lord_1_2",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lady_1_2",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lord_2_1",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lady_2_1",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lord_2_2",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lady_2_2",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lord_3_1",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lady_3_1",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lord_3_2",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lady_3_2",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lord_4_1",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lady_4_1",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lord_4_2",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lady_4_2",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lord_5_1",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lady_5_1",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lord_5_2",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lady_5_2",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lord_6_1",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lady_6_1",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lord_6_2",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "mapungubwe_lady_6_2",
+      "religionId": "ShasheLimpopoSacredTradition"
+    },
+    {
+      "heroId": "norge_harald_fairhair",
+      "religionId": "GermanicPaganism"
+    },
+    {
+      "heroId": "norge_ulf_hrafnsson",
+      "religionId": "GermanicPaganism"
+    },
+    {
+      "heroId": "finnic_lord_1",
+      "religionId": "UgricPaganism"
+    },
+    {
+      "heroId": "finnic_lord_2",
+      "religionId": "UgricPaganism"
+    },
+    {
+      "heroId": "finnic_lord_3",
+      "religionId": "UgricPaganism"
+    },
+    {
+      "heroId": "finnic_lady_1",
+      "religionId": "UgricPaganism"
+    },
+    {
+      "heroId": "finnic_child_1",
+      "religionId": "UgricPaganism"
+    },
+    {
+      "heroId": "finnic_lady_2",
+      "religionId": "UgricPaganism"
+    },
+    {
+      "heroId": "finnic_child_2",
+      "religionId": "UgricPaganism"
+    },
+    {
+      "heroId": "finnic_lady_3",
+      "religionId": "UgricPaganism"
+    },
+    {
+      "heroId": "finnic_child_3",
+      "religionId": "UgricPaganism"
+    }
+  ]
+}

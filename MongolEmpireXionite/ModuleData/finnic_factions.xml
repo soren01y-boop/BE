@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Factions>
+  <Faction id="clan_finnic_narvan" name="{=!}Narvan" tier="5" owner="Hero.finnic_lord_1" culture="Culture.finnic" super_faction="Kingdom.finnic_kingdom" initial_home_settlement="Settlement.town_finnic_narvala" is_noble="true" banner_key="11.25.25.2000.2000.764.764.1.0.0"/>
+  <Faction id="clan_finnic_laukian" name="{=!}Laukian" tier="3" owner="Hero.finnic_lord_2" culture="Culture.finnic" super_faction="Kingdom.finnic_kingdom" initial_home_settlement="Settlement.town_finnic_laukala" is_noble="true" banner_key="11.25.25.2000.2000.764.764.1.0.0"/>
+  <Faction id="clan_finnic_jarvan" name="{=!}Jarvan" tier="3" owner="Hero.finnic_lord_3" culture="Culture.finnic" super_faction="Kingdom.finnic_kingdom" initial_home_settlement="Settlement.town_finnic_jarvala" is_noble="true" banner_key="11.25.25.2000.2000.764.764.1.0.0"/>
+</Factions>

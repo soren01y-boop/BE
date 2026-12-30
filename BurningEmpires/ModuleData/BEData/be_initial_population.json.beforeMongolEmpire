@@ -1,0 +1,273 @@
+{
+  "_documentation": {
+    "splitReason": "Split from reusable profiles, regional culture data, and religion assignments because this file owns settlement population totals and profile references.",
+    "relatedFiles": [
+      "be_demographic_profiles.json",
+      "be_population_regions.json",
+      "be_initial_religions.json"
+    ]
+  },
+  "dataVersion": 3,
+  "settlements": [
+    {
+      "settlementId": "town_V6",
+      "profileId": "roman_core",
+      "totalPopulation": 9500,
+      "source": "Virtual AD374 calibration using Roman urban rank and inhabited-area evidence",
+      "confidence": "High",
+      "religionShares": {
+        "NiceneChristianity": 0.5,
+        "GraecoRomanPaganism": 0.5
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_constantinopolis",
+      "profileId": "roman_core",
+      "totalPopulation": 9000,
+      "source": "Virtual AD374 calibration for the imperial capital",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_alexandria",
+      "profileId": "roman_core",
+      "totalPopulation": 8750,
+      "source": "Virtual AD374 calibration using major eastern Mediterranean urban rank",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_antiochia",
+      "profileId": "roman_core",
+      "totalPopulation": 7750,
+      "source": "Virtual AD374 calibration using major eastern Mediterranean urban rank",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_ctesiphon",
+      "profileId": "eastern_urban",
+      "totalPopulation": 7500,
+      "source": "Virtual AD374 calibration for the Sasanian capital region",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_wre_mediolanum",
+      "profileId": "roman_core",
+      "totalPopulation": 7000,
+      "source": "Virtual AD374 calibration for an imperial residence and major Italian city",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_ephesus",
+      "profileId": "roman_core",
+      "totalPopulation": 6750,
+      "source": "Virtual AD374 calibration using Roman urban rank and inhabited-area evidence",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_thessalonica",
+      "profileId": "roman_core",
+      "totalPopulation": 6500,
+      "source": "Virtual AD374 calibration for a major Balkan city",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_wre_ravenna",
+      "profileId": "roman_core",
+      "totalPopulation": 5500,
+      "source": "Virtual AD374 calibration for the Adriatic administrative centre",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_nisibis",
+      "profileId": "eastern_urban",
+      "totalPopulation": 5500,
+      "source": "Virtual AD374 calibration for the Mesopotamian frontier metropolis",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_wre_aquileia",
+      "profileId": "roman_core",
+      "totalPopulation": 5250,
+      "source": "Virtual AD374 calibration using Roman urban rank and strategic location",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_wre_sirmium",
+      "profileId": "roman_core",
+      "totalPopulation": 5000,
+      "source": "Virtual AD374 calibration for the major Danubian administrative centre",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_marv",
+      "profileId": "eastern_urban",
+      "totalPopulation": 5000,
+      "source": "Virtual AD374 calibration for the Merv oasis urban region",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_baxl",
+      "profileId": "central_asian_urban",
+      "totalPopulation": 4750,
+      "source": "Virtual AD374 calibration for Bactrian urban importance",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_duin",
+      "profileId": "caucasian_frontier",
+      "totalPopulation": 4500,
+      "source": "Virtual AD374 Armenian regional calibration",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_bukhara",
+      "profileId": "central_asian_urban",
+      "totalPopulation": 4500,
+      "source": "Virtual late-antique oasis city calibration",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_goth_panticapaeum",
+      "profileId": "eastern_urban",
+      "totalPopulation": 4250,
+      "source": "Virtual AD374 Bosporan urban calibration",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_mtskheta",
+      "profileId": "caucasian_frontier",
+      "totalPopulation": 4000,
+      "source": "Virtual AD374 Caucasian capital calibration",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_mongol_karakorum",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 4500,
+      "source": "Prototype estimate based on BE town_east_bukhara baseline",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.79,
+        "Buddhism": 0.08,
+        "SteppeShamanism": 0.13
+      },
+      "groups": [],
+      "religionNote": "the Khan's own court. The strongest Tengrist centre in the Ulus: a small settled Buddhist merchant quarter and a fringe of shamanist camp-followers, nothing more."
+    },
+    {
+      "settlementId": "town_mongol_otrar",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 3500,
+      "source": "Prototype estimate for Mongol Empire urban settlement",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.49,
+        "Buddhism": 0.34,
+        "SteppeShamanism": 0.17
+      },
+      "groups": [],
+      "religionNote": "a Silk Road caravan city and the most mixed place in the Ulus. A full Buddhist merchant quarter sits beside a shamanist steppe hinterland, and Tengrism is barely a plurality."
+    },
+    {
+      "settlementId": "castle_mongol_kucha",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1800,
+      "source": "Mongol regional profile, scaled to settlement size",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.29,
+        "Buddhism": 0.57,
+        "SteppeShamanism": 0.14
+      },
+      "groups": [],
+      "religionNote": "the old Buddhist oasis of the Tarim Basin. Buddhism is the clear majority here and Tengrism the minority faith of the Mongol garrison."
+    },
+    {
+      "settlementId": "village_mongol_chagatai",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 700,
+      "source": "Mongol regional profile, scaled to settlement size",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.54,
+        "Buddhism": 0.02,
+        "SteppeShamanism": 0.44
+      },
+      "groups": [],
+      "religionNote": "open-steppe camp where the folk shamans still hold nearly half the ground and Buddhist households are counted on one hand."
+    },
+    {
+      "settlementId": "village_mongol_salkhit",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 650,
+      "source": "Mongol regional profile, scaled to settlement size",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.6,
+        "Buddhism": 0.0,
+        "SteppeShamanism": 0.4
+      },
+      "groups": [],
+      "religionNote": "the deepest shaman country in the Ulus. Not one Buddhist household, and Tengrism only just ahead."
+    },
+    {
+      "settlementId": "village_mongol_zamiin",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 800,
+      "source": "Mongol regional profile, scaled to settlement size",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.57,
+        "Buddhism": 0.03,
+        "SteppeShamanism": 0.4
+      },
+      "groups": [],
+      "religionNote": "steppe camp on the old caravan edge: shamans and sky-worshipers, with a few Buddhist households at the well."
+    },
+    {
+      "settlementId": "village_mongol_khara",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 600,
+      "source": "Mongol regional profile, scaled to settlement size",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.71,
+        "Buddhism": 0.01,
+        "SteppeShamanism": 0.28
+      },
+      "groups": [],
+      "religionNote": "a grazing camp within reach of the capital, so the sky-faith runs high and the shamans are few."
+    },
+    {
+      "settlementId": "village_mongol_hara",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 550,
+      "source": "Mongol regional profile, scaled to settlement size",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.76,
+        "Buddhism": 0.0,
+        "SteppeShamanism": 0.24
+      },
+      "groups": [],
+      "religionNote": "the smallest and most isolated camp: Tengrism and the shamans, no Buddhist household at all."
+    }
+  ]
+}

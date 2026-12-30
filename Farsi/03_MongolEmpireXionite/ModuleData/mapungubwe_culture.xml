@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8'?>
+<SPCultures>
+	<Culture id="mapungubwe" name="{=mapungubwe_culture_name}Mapungubwe" is_main_culture="true" color="0xff8c3a2e" elite_basic_troop="NPCCharacter.mapungubwe_elite_retainer" basic_troop="NPCCharacter.mapungubwe_river_levy" melee_militia_troop="NPCCharacter.mapungubwe_spearhand" ranged_militia_troop="NPCCharacter.mapungubwe_river_scout" melee_elite_militia_troop="NPCCharacter.mapungubwe_hill_sentinel" ranged_elite_militia_troop="NPCCharacter.mapungubwe_river_scout" can_have_settlement="true" start_point_position_x="1123.77" start_point_position_y="42.29" villager_party_template="PartyTemplate.mapungubwe_villager_template" default_party_template="PartyTemplate.mapungubwe_kingdom_hero_party_template" encounter_background_mesh="encounter_empire" faction_banner_key="11.25.10.2000.2000.764.764.1.0.0.304.22.35.476.204.692.834.0.0.90" militia_party_template="PartyTemplate.mapungubwe_militia_template" rebels_party_template="PartyTemplate.mapungubwe_rebels_template" vassal_reward_party_template="PartyTemplate.mapungubwe_vassal_reward_troops_template" text="{=mapungubwe_culture_desc}An alternate-history culture inspired by communities of the Shashe–Limpopo basin: farming, cattle-keeping, ironworking and long-distance exchange. Mapungubwe is an archaeological-period name used here as a campaign label; this culture is not presented as an unchanged medieval nation in the mod’s fourth-century date." tournament_master="NPCCharacter.tournament_master_mapungubwe" villager="NPCCharacter.villager_mapungubwe" caravan_master="NPCCharacter.caravan_master_mapungubwe" armed_trader="NPCCharacter.armed_trader_mapungubwe" caravan_guard="NPCCharacter.caravan_guard_mapungubwe" veteran_caravan_guard="NPCCharacter.veteran_caravan_guard_mapungubwe" prison_guard="NPCCharacter.prison_guard_mapungubwe" guard="NPCCharacter.guard_salihid" blacksmith="NPCCharacter.blacksmith_mapungubwe" weaponsmith="NPCCharacter.weaponsmith_mapungubwe" townswoman="NPCCharacter.townswoman_mapungubwe" townswoman_infant="NPCCharacter.townswoman_infant_mapungubwe" townswoman_child="NPCCharacter.townswoman_child_mapungubwe" townswoman_teenager="NPCCharacter.townswoman_teenager_mapungubwe" townsman="NPCCharacter.townsman_mapungubwe" townsman_infant="NPCCharacter.townsman_infant_mapungubwe" townsman_child="NPCCharacter.townsman_child_mapungubwe" townsman_teenager="NPCCharacter.townsman_teenager_mapungubwe" village_woman="NPCCharacter.village_woman_mapungubwe" villager_male_child="NPCCharacter.villager_child_mapungubwe" villager_male_teenager="NPCCharacter.villager_teenager_mapungubwe" villager_female_child="NPCCharacter.village_woman_child_mapungubwe" villager_female_teenager="NPCCharacter.village_woman_teenager_mapungubwe" ransom_broker="NPCCharacter.ransom_broker_mapungubwe" gangleader_bodyguard="NPCCharacter.gangleader_bodyguard_mapungubwe" merchant_notary="NPCCharacter.merchant_notary_mapungubwe" artisan_notary="NPCCharacter.artisan_notary_mapungubwe" preacher_notary="NPCCharacter.preacher_notary_mapungubwe" rural_notable_notary="NPCCharacter.rural_notable_notary_mapungubwe" shop_worker="NPCCharacter.shop_worker_mapungubwe" tavernkeeper="NPCCharacter.tavernkeeper_mapungubwe" taverngamehost="NPCCharacter.taverngamehost_mapungubwe" musician="NPCCharacter.musician_mapungubwe" tavern_wench="NPCCharacter.tavern_wench_mapungubwe" armorer="NPCCharacter.armorer_mapungubwe" horseMerchant="NPCCharacter.horseMerchant_mapungubwe" barber="NPCCharacter.barber_mapungubwe" merchant="NPCCharacter.merchant_mapungubwe" beggar="NPCCharacter.beggar_mapungubwe" female_beggar="NPCCharacter.female_beggar_mapungubwe" female_dancer="NPCCharacter.female_dancer_mapungubwe" gear_practice_dummy="NPCCharacter.gear_practice_dummy_salihid" gear_dummy="NPCCharacter.gear_dummy_salihid" board_game_type="Seega" default_battle_equipment_roster="EquipmentRoster.civ_template_default_mapungubwe" default_civilian_equipment_roster="EquipmentRoster.civ_template_default_mapungubwe" default_stealth_equipment_roster="EquipmentRoster.civ_template_default_mapungubwe" duel_preset_equipment_roster="EquipmentRoster.duel_preset_template_mapungubwe" marriage_bride_equipment_roster="EquipmentRoster.marriage_female_cutscene_template_mapungubwe" default_character_creation_body_property="BodyProperty.default_character_creation_body_property_mapungubwe" color2="0xffe8cfa8" settlement_patrol_template_level_1="PartyTemplate.mapungubwe_patrol_party_template_level_1" settlement_patrol_template_level_2="PartyTemplate.mapungubwe_patrol_party_template_level_2" settlement_patrol_template_level_3="PartyTemplate.mapungubwe_patrol_party_template_level_3" weapon_practice_stage_1="NPCCharacter.weapon_practice_stage_1_salihid" weapon_practice_stage_2="NPCCharacter.weapon_practice_stage_2_salihid" weapon_practice_stage_3="NPCCharacter.weapon_practice_stage_3_salihid">
+		<caravan_party_templates>
+			<caravan_party_template id="PartyTemplate.mapungubwe_caravan_template"/>
+		</caravan_party_templates>
+		<elite_caravan_party_templates>
+			<caravan_party_template id="PartyTemplate.mapungubwe_elite_caravan_template"/>
+		</elite_caravan_party_templates>
+		<available_ship_hulls/>
+		<vassal_reward_items>
+			<item id="Item.steppe_war_bow"/>
+		</vassal_reward_items>
+		<banner_bearer_replacement_weapons>
+			<item id="Item.be_sarmatian_spatha_1"/>
+			<item id="Item.be_sarmatian_spatha_2"/>
+			<item id="Item.be_sarmatian_spatha_3"/>
+			<item id="Item.be_sarmatian_axe_3"/>
+		</banner_bearer_replacement_weapons>
+		<default_policies>
+			<policy id="policy_royal_guard"/>
+			<policy id="policy_noble_retinues"/>
+			<policy id="policy_cantons"/>
+			<policy id="policy_lords_privy_council"/>
+			<policy id="policy_lawspeakers"/>
+		</default_policies>
+		<male_names>
+			<name name="{=fa_mx_more_56a1be516c9e7bf49824}Tavhuri"/>
+			<name name="{=fa_mx_more_a09417fe5916b74850ef}Muthusi"/>
+			<name name="{=fa_mx_more_f697350805e3abc54ad1}Kavhondo"/>
+			<name name="{=fa_mx_more_852811d3cd8289232ab2}Makhubele"/>
+			<name name="{=fa_mx_more_bf6eefe4051c6dfa9507}Mavhango"/>
+			<name name="{=fa_mx_more_7608787354ff1427749d}Nyalube"/>
+			<name name="{=fa_mx_more_cd5a5410c547bcb3a317}Dambwa"/>
+			<name name="{=fa_mx_more_673e292a5c8f043ea99a}Lushaka"/>
+			<name name="{=fa_mx_more_3ced07c66dd7ce18d06a}Muthudi"/>
+			<name name="{=fa_mx_more_492811e68de0b8410ed4}Sefora"/>
+			<name name="{=fa_mx_more_37da2a31a121995b5acf}Tshivhase"/>
+			<name name="{=fa_mx_more_980e16079e1d35631830}Raluvhimba"/>
+			<name name="{=fa_mx_more_90b818cf4e6f8ee99869}Vhukoni"/>
+			<name name="{=fa_mx_more_d5f7fd46767e51dafcd4}Dovhani"/>
+			<name name="{=fa_mx_more_005618be6744c42868ac}Tshilidzi"/>
+			<name name="{=fa_mx_more_fa3d0a69f6f9b32f02aa}Nyamurari"/>
+		<name name="{=fa_mx_more_4634073d22d5c8d24fb2}Anesu"/><name name="{=fa_mx_more_641e03eb384addf07daa}Anotida"/><name name="{=fa_mx_more_3fb8266fd4d3f56ab51d}Batanai"/><name name="{=fa_mx_more_d0e1ba39df0256261748}Bongai"/><name name="{=fa_mx_more_b194ec71b90f257fe001}Bvumai"/><name name="{=fa_mx_more_9c48e77231b3312f3724}Chamunorwa"/><name name="{=fa_mx_more_eda643efbd19e81f9bed}Chando"/><name name="{=fa_mx_more_118d24153f138ba6c457}Chengeto"/><name name="{=fa_mx_more_c1a9cfe5bbc3efe8a843}Chidamoyo"/><name name="{=fa_mx_more_a39a34fc05a71304528f}Chikomborero"/><name name="{=fa_mx_more_eb4b9c2e612cb80ea8c0}Chitsidzo"/><name name="{=fa_mx_more_383e5b186f7bc0b0439a}Chuma"/><name name="{=fa_mx_more_850af8db5e3d811aac75}Dakarai"/><name name="{=fa_mx_more_3e6058dd008018afc724}Dananai"/><name name="{=fa_mx_more_5ce2558baf26d11d048c}Fungai"/><name name="{=fa_mx_more_5706907afdf71b8ae974}Gamuchirai"/><name name="{=fa_mx_more_8bd32acb6dc7a6a57aab}Garikai"/><name name="{=fa_mx_more_2a7baca5cb93740a33c3}Itai"/><name name="{=fa_mx_more_c886a15978f8d6b92c86}Karikoga"/><name name="{=fa_mx_more_c7f437af072ff4e17d12}Kudakwashe"/><name name="{=fa_mx_more_798e292967cbb4b87261}Kudzai"/><name name="{=fa_mx_more_ced09678109e882703d1}Kudzanai"/><name name="{=fa_mx_more_e18e4499b094897c38b6}Kundai"/><name name="{=fa_mx_more_48942bb34f4455a01ac7}Kushinga"/><name name="{=fa_mx_more_c29230df02c33c0a7ec0}Kutenda"/><name name="{=fa_mx_more_df6b0137eb92d4ce72d1}Mafaro"/><name name="{=fa_mx_more_a37e18ad49cd3f27d5e3}Maita"/><name name="{=fa_mx_more_ee3a68e06d3838de01a4}Makomborero"/><name name="{=fa_mx_more_c7b6b2940d0a38650e03}Masimba"/><name name="{=fa_mx_more_cf1d04aa99c15e5584be}Mazvita"/><name name="{=fa_mx_more_cfe5d8d50f03a7c7bb6e}Muchengeti"/><name name="{=fa_mx_more_2312d279063405f7a036}Mufaro"/><name name="{=fa_mx_more_7bfd24c69906a7162f30}Mukai"/><name name="{=fa_mx_more_a17e72f02da359c959dc}Munashe"/><name name="{=fa_mx_more_d0b0fe746db5afe54682}Munyaradzi"/><name name="{=fa_mx_more_41865bb7dd070e8bf358}Mutsa"/><name name="{=fa_mx_more_9bf035ddc8a38fc80158}Mutsawashe"/><name name="{=fa_mx_more_63cf90abd442695d47a6}Mutumwa"/><name name="{=fa_mx_more_5d4c5ef227ba1f4e3ffd}Ndarama"/><name name="{=fa_mx_more_bfd57890e96c2cb75b3c}Nhamo"/><name name="{=fa_mx_more_1d2611c1763f6254a248}Nhamodzenyika"/><name name="{=fa_mx_more_0d1b33d2549539ca4e36}Nyasha"/><name name="{=fa_mx_more_420e3996d4cb96b5aceb}Pamhidzai"/><name name="{=fa_mx_more_3de6906a0d7853b8cdf0}Panganai"/><name name="{=fa_mx_more_facd17c45f9cde10c8f7}Pfuma"/><name name="{=fa_mx_more_6b60f82f37ffb91cdbf9}Pfumai"/><name name="{=fa_mx_more_e48c8a909ab0b281faea}Rambai"/><name name="{=fa_mx_more_96efc7d2e92043f8b3fb}Ranganai"/><name name="{=fa_mx_more_29be77934392cd090a93}Rudo"/><name name="{=fa_mx_more_49eba9a9888d74df8357}Rufaro"/><name name="{=fa_mx_more_3be583cf39667c653b41}Rugare"/><name name="{=fa_mx_more_0d2a495f7fb498bb0ce4}Rumbidzai"/><name name="{=fa_mx_more_242fdae2d94bfdb3b57c}Rungano"/><name name="{=fa_mx_more_41d5b6a842e684dd1acb}Runyararo"/><name name="{=fa_mx_more_e65482558c48e19f1272}Sekai"/><name name="{=fa_mx_more_d126a4622c0f87ac576a}Shamiso"/><name name="{=fa_mx_more_c3c417166ede4349517f}Shingai"/><name name="{=fa_mx_more_0800084a8e07d43b673e}Simba"/><name name="{=fa_mx_more_af7bd2ec1fcbbc756cfe}Simbarashe"/><name name="{=fa_mx_more_3a805a029519e7be17c3}Simukai"/><name name="{=fa_mx_more_6df2bb1c655c33da08b3}Sungano"/><name name="{=fa_mx_more_fe8ee6a593161e26281e}Tadiwa"/><name name="{=fa_mx_more_92020a427e98a007d07b}Tadiwanashe"/><name name="{=fa_mx_more_8f6fb3feba2101bef3c5}Tafara"/><name name="{=fa_mx_more_99e95c107e23c33a21f1}Tafirenyika"/><name name="{=fa_mx_more_1c28ed47fe83c80d6bf4}Takudzwa"/><name name="{=fa_mx_more_2a3eb1cd091ccd64f5d9}Takunda"/><name name="{=fa_mx_more_f8857fd9352cae2d7427}Tanaka"/><name name="{=fa_mx_more_00b63177c8e13cf6cc37}Tanyaradzwa"/><name name="{=fa_mx_more_7063bb74c37570fba25c}Tariro"/><name name="{=fa_mx_more_2225cb8f65b0ef1f05ed}Tatenda"/><name name="{=fa_mx_more_927390d47bf4f01e5503}Tawananyasha"/><name name="{=fa_mx_more_3474d5860af93f9ec4e2}Tawanda"/><name name="{=fa_mx_more_2a28f3cd4d0eb87589c3}Tendai"/><name name="{=fa_mx_more_65ef438e447f728c6be9}Tichaona"/><name name="{=fa_mx_more_5a9c5f860c0d4b10dcb2}Tinashe"/><name name="{=fa_mx_more_efef7bfa460b8cc635dd}Tinaye"/><name name="{=fa_mx_more_88538fe91c70aaa6fe1a}Tinotenda"/><name name="{=fa_mx_more_b1b2abb1dbaf76c96e53}Tsitsi"/><name name="{=fa_mx_more_6b79ace4f0e61b138be3}Tsungai"/><name name="{=fa_mx_more_4041bfdac25679bddc22}Tsvakai"/><name name="{=fa_mx_more_0f62b2b7e5c0c3126a73}Vimbai"/><name name="{=fa_mx_more_d287dd87e3d4336d5f2a}Vongai"/><name name="{=fa_mx_more_279766ce7be1c941ba98}Wadzanai"/><name name="{=fa_mx_more_75df05a2e938c96094ed}Zhizha"/><name name="{=fa_mx_more_ff76742aa1fe0ce8852e}Zororo"/><name name="{=fa_mx_more_078b9b4746fec37569fa}Edzai"/><name name="{=fa_mx_more_4bad41b76ea9b56ec28c}Chiedza"/><name name="{=fa_mx_more_ecc3215052ac02f0ccc1}Dambudzo"/><name name="{=fa_mx_more_2f077a078374fa639268}Farai"/><name name="{=fa_mx_more_71a815145cc504a23580}Kumbirai"/><name name="{=fa_mx_more_9d91978a019ab3c46896}Kurai"/><name name="{=fa_mx_more_7827d509b3a27b43fd5a}Mbiri"/><name name="{=fa_mx_more_07c91a1aed0f2cf87328}Mudiwa"/><name name="{=fa_mx_more_51f1af0fb8ab3f04bffb}Panashe"/><name name="{=fa_mx_more_28719c60be6f24035a1f}Ratidzo"/><name name="{=fa_mx_more_8af2745a97ef552379d1}Taurai"/><name name="{=fa_mx_more_0d4bd4b62df171cbe5bb}Tonderai"/><name name="{=fa_mx_more_a37168c1118367a167ca}Tongai"/><name name="{=fa_mx_more_effef1cbb0c9ee10d9c1}Zvikomborero"/><name name="{=fa_mx_more_9e490cf2c3df44544a3d}Zuva"/><name name="{=fa_mx_more_f8118eeefdc5c0fb7129}Batsirai"/><name name="{=fa_mx_more_b412c3451f84ef4619c1}Chenjerai"/><name name="{=fa_mx_more_0f8ca48a1c66823cf9d7}Garai"/><name name="{=fa_mx_more_3162eca01c42aadb7676}Mukundi"/><name name="{=fa_mx_more_f72babe5b43bd06670bc}Shingirai"/></male_names>
+		<female_names>
+			<name name="{=fa_mx_more_b2ce67b280702c29ea64}Nyadani"/>
+			<name name="{=fa_mx_more_3c9d9fb6ed76f13b0f89}Vhuhosi"/>
+			<name name="{=fa_mx_more_a8356dfff154c8a843a7}Nyasha"/>
+			<name name="{=fa_mx_more_5b403685ca9d9a782441}Ndivhuwo"/>
+			<name name="{=fa_mx_more_668569aa9755683403fc}Nneka"/>
+			<name name="{=fa_mx_more_f101d706395863054957}Tshifhiwa"/>
+			<name name="{=fa_mx_more_0ccff17ced50df533f7a}Sefora"/>
+			<name name="{=fa_mx_more_af1da6618815392570eb}Munyai"/>
+			<name name="{=fa_mx_more_342ec6ac5e8a07be53d4}Tariro"/>
+			<name name="{=fa_mx_more_b83398e2c43bff0b786b}Nyamiti"/>
+			<name name="{=fa_mx_more_5c2beee2aced6eeafd4a}Vhukoni"/>
+		<name name="{=fa_mx_more_07c3b2b08f7357312984}Anenyasha"/><name name="{=fa_mx_more_cf416b293900ca6904b6}Anerudo"/><name name="{=fa_mx_more_ad13f38638b03b52c73c}Anesu"/><name name="{=fa_mx_more_6ec365d5d17f2759c4e8}Anotida"/><name name="{=fa_mx_more_0e11918c4e7096a83f0a}Bvumai"/><name name="{=fa_mx_more_217400524e22aa6016aa}Chamunorwa"/><name name="{=fa_mx_more_a710dd217cfb57f5c6a2}Chando"/><name name="{=fa_mx_more_ee411f95a30aaae9608f}Chengeto"/><name name="{=fa_mx_more_4cf012e792c015132d3f}Chidamoyo"/><name name="{=fa_mx_more_4d022621c07ac1f67b54}Chidochashe"/><name name="{=fa_mx_more_ddfa654d45c5b332dbff}Chikomborero"/><name name="{=fa_mx_more_3247fd7a987ffa71c1c5}Chipo"/><name name="{=fa_mx_more_87bc18c9b639c2dd34eb}Chitsidzo"/><name name="{=fa_mx_more_4a3e136654af4efc6831}Danai"/><name name="{=fa_mx_more_d3eacc33fd401ae88892}Dananai"/><name name="{=fa_mx_more_5ba1598f817a851227b3}Fadzai"/><name name="{=fa_mx_more_57407ba7cbff7dfbce1d}Fungai"/><name name="{=fa_mx_more_f91866be1072cb897fb0}Gamuchirai"/><name name="{=fa_mx_more_042370673d8085070efb}Garikai"/><name name="{=fa_mx_more_f3b6ba2552e0269610aa}Isheanesu"/><name name="{=fa_mx_more_6399888a48010535736f}Kudzai"/><name name="{=fa_mx_more_ca5c5141ff00b3aa3d75}Kudzanai"/><name name="{=fa_mx_more_03aad6256c354511645a}Kundai"/><name name="{=fa_mx_more_16ed56e3a9fdc1d5be09}Kushinga"/><name name="{=fa_mx_more_4166279ccbe83bedefce}Kutenda"/><name name="{=fa_mx_more_17565a14759672423e5b}Mafaro"/><name name="{=fa_mx_more_9132b5db6d27db27247e}Maidei"/><name name="{=fa_mx_more_b35184f45c2baacf4ddd}Maita"/><name name="{=fa_mx_more_40f30534b9acf4e5c1c0}Makanaka"/><name name="{=fa_mx_more_204239df99270b27f870}Makomborero"/><name name="{=fa_mx_more_1695360d74febb6fa72b}Mazvita"/><name name="{=fa_mx_more_fba9756cdd4bcdbd15e9}Muchengeti"/><name name="{=fa_mx_more_24ecf9b005a551802b88}Mufaro"/><name name="{=fa_mx_more_ef3d3e6c5d3ccd8b8ad3}Munashe"/><name name="{=fa_mx_more_0c33f5a63b1d025aafcc}Mutsa"/><name name="{=fa_mx_more_8c3299857ca70cca89f9}Mutsawashe"/><name name="{=fa_mx_more_8a7608db3826506da2a3}Ndarama"/><name name="{=fa_mx_more_62e7c301079025383da8}Nhamo"/><name name="{=fa_mx_more_cfe9182b0ad1b689822c}Nyaradzai"/><name name="{=fa_mx_more_f538fdb9fc64eeead749}Nyaradzo"/><name name="{=fa_mx_more_42572b52a38522a612eb}Paidamoyo"/><name name="{=fa_mx_more_15aad05a35725bb82173}Pamhidzai"/><name name="{=fa_mx_more_6862b06940dae83f3e8a}Pfuma"/><name name="{=fa_mx_more_f9cf598a0dbc6fc198ab}Pfumai"/><name name="{=fa_mx_more_d52dc7c1241909a02371}Rambai"/><name name="{=fa_mx_more_974dff412cb2c301c86e}Ropafadzo"/><name name="{=fa_mx_more_986fd73665b756722bbb}Rudo"/><name name="{=fa_mx_more_ce990ef35a074c239fdb}Rufaro"/><name name="{=fa_mx_more_003583f628600bccd661}Rugare"/><name name="{=fa_mx_more_44f706c47ebd3b863df2}Rukudzo"/><name name="{=fa_mx_more_7e820daecdc68b15bd21}Rumbidzai"/><name name="{=fa_mx_more_78769f031ace60092fd2}Runako"/><name name="{=fa_mx_more_031f269ee42dd5e51a32}Rungano"/><name name="{=fa_mx_more_5ed034a0abe30422d23f}Runyararo"/><name name="{=fa_mx_more_9c54176f0187b61ed6c9}Rutendo"/><name name="{=fa_mx_more_f17477aed5e4a060ec54}Ruva"/><name name="{=fa_mx_more_3aed64dadcb0dbec3939}Ruvimbo"/><name name="{=fa_mx_more_7cac151f8204e3319b8f}Sarudzai"/><name name="{=fa_mx_more_465fe43d88eb5d0e4ae8}Sekai"/><name name="{=fa_mx_more_95bc76ceba438ea3a2e9}Shamiso"/><name name="{=fa_mx_more_5276390b9092ccffb2c2}Shingai"/><name name="{=fa_mx_more_c707fd71ed53342cd831}Shorai"/><name name="{=fa_mx_more_9d3378719d9533e958ef}Simba"/><name name="{=fa_mx_more_24df394b48732dcf985d}Simukai"/><name name="{=fa_mx_more_be6a6e30d195cdd4232d}Sungano"/><name name="{=fa_mx_more_73fabaf372301f652de5}Tadiwa"/><name name="{=fa_mx_more_1e1523313023e6b8e510}Tadiwanashe"/><name name="{=fa_mx_more_d0846091a24f1078f030}Takudzwa"/><name name="{=fa_mx_more_c47696c2322f5af6e01f}Takunda"/><name name="{=fa_mx_more_829271ead1a76af01245}Tanaka"/><name name="{=fa_mx_more_a33d7a4b3aac42bf850e}Tanyaradzwa"/><name name="{=fa_mx_more_923568ff5a70d329273d}Tatenda"/><name name="{=fa_mx_more_a6441045ec3f09897b1f}Tawananyasha"/><name name="{=fa_mx_more_b9b8de54b412ae5d1e6e}Tawanda"/><name name="{=fa_mx_more_fae95603944e95084499}Tendai"/><name name="{=fa_mx_more_39216c205c7002571f82}Tinashe"/><name name="{=fa_mx_more_2b5571cf4194f65dd256}Tinaye"/><name name="{=fa_mx_more_72fe6545136869e2a148}Tinotenda"/><name name="{=fa_mx_more_48679c328a199035058e}Tsitsi"/><name name="{=fa_mx_more_cca078da867cdb21da97}Tsungai"/><name name="{=fa_mx_more_9bfb676214a181e4b9f2}Varaidzo"/><name name="{=fa_mx_more_655510ef89dc5edfb393}Vimbai"/><name name="{=fa_mx_more_24185dab8dae59725480}Vongai"/><name name="{=fa_mx_more_e9169ad5352c6d06bd04}Wadzanai"/><name name="{=fa_mx_more_11e8c2dd01b3920aa296}Zhizha"/><name name="{=fa_mx_more_f01a23d4f0d8322bf614}Zororo"/><name name="{=fa_mx_more_55fa0bb642d79e0532c1}Kudakwashe"/><name name="{=fa_mx_more_f0716e57b40e9a072a3f}Anotidaishe"/><name name="{=fa_mx_more_504e7e3ecafac08aa48c}Batsirai"/><name name="{=fa_mx_more_9293f2b2cf2a8ec32f22}Chengetai"/><name name="{=fa_mx_more_4d7c43b6a5d4c5b021ce}Farai"/><name name="{=fa_mx_more_7aef1911bcca2ef96e46}Makaita"/><name name="{=fa_mx_more_129fcf79c1edbae437ba}Mudiwa"/><name name="{=fa_mx_more_204c080ac0d83e598e50}Panashe"/><name name="{=fa_mx_more_3b4b242c3a8be4ba34df}Shuvai"/><name name="{=fa_mx_more_be0e606813a56a5e5644}Tafadzwa"/><name name="{=fa_mx_more_1428a34ee4e7a1a52f2d}Zvikomborero"/><name name="{=fa_mx_more_37defd2921a7f7372fdb}Aizivaishe"/><name name="{=fa_mx_more_bbfd10253b64829a28b9}Anashe"/><name name="{=fa_mx_more_16978f786bf531812dd3}Anatswanashe"/><name name="{=fa_mx_more_e9a8eb6a0c3c4026be2a}Anodiwa"/><name name="{=fa_mx_more_c8bedd2a70823c648068}Anokosha"/><name name="{=fa_mx_more_2d25e459bc6d1cbc15d3}Fadziso"/><name name="{=fa_mx_more_24342cb633ab74958404}Simbisai"/><name name="{=fa_mx_more_990e469caca76cedd469}Chiedza"/><name name="{=fa_mx_more_007de6c7e4ad4639d80e}Zuva"/></female_names>
+		<clan_names>
+			<name name="{=fa_mx_more_8be2355413f934361631}House of Mapungubwe"/>
+			<name name="{=fa_mx_more_eebafbd7f75c5f0bd940}House of Bambandyanalo"/>
+			<name name="{=fa_mx_more_93ed7aaa2bf836bff17f}House of Schroda"/>
+			<name name="{=fa_mx_more_d57965f18c04968863bf}House of Shashe"/>
+			<name name="{=fa_mx_more_903f11cbd2cfd083bbab}House of Limpopo"/>
+			<name name="{=fa_mx_more_a844705b1fdef156c4bc}House of Mapela"/>
+		</clan_names>
+		<cultural_feats>
+			<feat id="aserai_cheaper_caravans"/>
+		</cultural_feats>
+		<possible_clan_banner_icon_ids>
+			<icon id="9071"/>
+			<icon id="9072"/>
+			<icon id="9073"/>
+			<icon id="9074"/>
+			<icon id="9075"/>
+			<icon id="9076"/>
+			<icon id="131"/>
+			<icon id="132"/>
+			<icon id="134"/>
+			<icon id="133"/>
+		</possible_clan_banner_icon_ids>
+		<notable_templates>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_0"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_1"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_2"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_3"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_4"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_5"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_6"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_7"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_8"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_9"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_10"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_merchant_1"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_0b"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_1"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_1b"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_1c"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_2"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_2b"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_3"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_4"/>
+			<template name="NPCCharacter.spc_mapungubwe_gangleader_1"/>
+			<template name="NPCCharacter.spc_mapungubwe_gangleader_2"/>
+			<template name="NPCCharacter.spc_mapungubwe_gangleader_3"/>
+			<template name="NPCCharacter.spc_mapungubwe_artisan_1"/>
+			<template name="NPCCharacter.spc_mapungubwe_artisan_2"/>
+			<template name="NPCCharacter.spc_mapungubwe_artisan_3"/>
+			<template name="NPCCharacter.spc_mapungubwe_rural_notable_1"/>
+			<template name="NPCCharacter.spc_mapungubwe_rural_notable_2"/>
+			<template name="NPCCharacter.spc_mapungubwe_headman_1"/>
+			<template name="NPCCharacter.spc_mapungubwe_headman_2"/>
+			<template name="NPCCharacter.spc_mapungubwe_headman_3"/>
+		</notable_templates>
+		<lord_templates>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_0"/>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_1"/>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_2"/>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_3"/>
+		</lord_templates>
+		<rebellion_hero_templates>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_0"/>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_1"/>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_2"/>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_3"/>
+		</rebellion_hero_templates>
+		<tournament_team_templates_one_participant>
+			<template name="NPCCharacter.be_tournament_template_steppe_one_participant_set_v1"/>
+			<template name="NPCCharacter.be_tournament_template_steppe_one_participant_set_v2"/>
+		</tournament_team_templates_one_participant>
+		<tournament_team_templates_two_participant>
+			<template name="NPCCharacter.be_tournament_template_steppe_two_participant_set_v1"/>
+			<template name="NPCCharacter.be_tournament_template_steppe_two_participant_set_v2"/>
+			<template name="NPCCharacter.be_tournament_template_steppe_two_participant_set_v3"/>
+		</tournament_team_templates_two_participant>
+		<tournament_team_templates_four_participant>
+			<template name="NPCCharacter.be_tournament_template_steppe_four_participant_set_v1"/>
+			<template name="NPCCharacter.be_tournament_template_steppe_four_participant_set_v2"/>
+			<template name="NPCCharacter.be_tournament_template_steppe_four_participant_set_v3"/>
+		</tournament_team_templates_four_participant>
+		<basic_mercenary_troops>
+			<template name="NPCCharacter.afriqi_saniah_spearman"/>
+			<template name="NPCCharacter.afriqi_desert_hunter"/>
+			<template name="NPCCharacter.afriqi_rahinah_recruit"/>
+			<template name="NPCCharacter.be_mercenary_kurdish_archer"/>
+		</basic_mercenary_troops>
+	</Culture>
+</SPCultures>

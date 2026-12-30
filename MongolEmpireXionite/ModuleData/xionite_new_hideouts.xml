@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Settlements><Settlement id="hideout_xionite_mapungubwe_01" name="{=xionite_hideout_xionite_mapungubwe_01}Hideout" type="Hideout" posX="319.000" posY="167.000" culture="Culture.forest_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_mapungubwe_01" map_icon="bandit_hideout_b" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_forest" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="forest_hideout_004_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_mapungubwe_02" name="{=xionite_hideout_xionite_mapungubwe_02}Hideout" type="Hideout" posX="595.000" posY="147.000" culture="Culture.forest_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_mapungubwe_02" map_icon="bandit_hideout_b" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_forest" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="bandit_forest_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_mapungubwe_03" name="{=xionite_hideout_xionite_mapungubwe_03}Hideout" type="Hideout" posX="1105.000" posY="143.000" culture="Culture.forest_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_mapungubwe_03" map_icon="bandit_hideout_b" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_forest" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="forest_hideout_004_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_mapungubwe_04" name="{=xionite_hideout_xionite_mapungubwe_04}Hideout" type="Hideout" posX="1069.000" posY="255.000" culture="Culture.forest_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_mapungubwe_04" map_icon="bandit_hideout_b" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_forest" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="bandit_forest_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_north_africa_01" name="{=xionite_hideout_xionite_north_africa_01}Hideout" type="Hideout" posX="885.000" posY="402.000" culture="Culture.desert_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_north_africa_01" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="desert_hideout_002_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_north_africa_02" name="{=xionite_hideout_xionite_north_africa_02}Hideout" type="Hideout" posX="646.000" posY="395.000" culture="Culture.desert_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_north_africa_02" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="desert_hideout_004_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_north_africa_03" name="{=xionite_hideout_xionite_north_africa_03}Hideout" type="Hideout" posX="503.000" posY="407.000" culture="Culture.desert_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_north_africa_03" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="desert_hideout_002_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_north_africa_04" name="{=xionite_hideout_xionite_north_africa_04}Hideout" type="Hideout" posX="233.000" posY="374.000" culture="Culture.desert_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_north_africa_04" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="desert_hideout_004_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_north_africa_05" name="{=xionite_hideout_xionite_north_africa_05}Hideout" type="Hideout" posX="453.000" posY="535.000" culture="Culture.desert_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_north_africa_05" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="desert_hideout_002_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_arabia_01" name="{=xionite_hideout_xionite_arabia_01}Hideout" type="Hideout" posX="1256.000" posY="442.000" culture="Culture.bandit_bedouin">
+	<Components>
+		<Hideout id="hideout_xionite_arabia_01" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="desert_hideout_002_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_arabia_02" name="{=xionite_hideout_xionite_arabia_02}Hideout" type="Hideout" posX="1472.000" posY="576.000" culture="Culture.bandit_bedouin">
+	<Components>
+		<Hideout id="hideout_xionite_arabia_02" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="desert_hideout_004_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_arabia_03" name="{=xionite_hideout_xionite_arabia_03}Hideout" type="Hideout" posX="1460.000" posY="646.000" culture="Culture.bandit_bedouin">
+	<Components>
+		<Hideout id="hideout_xionite_arabia_03" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="desert_hideout_002_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_steppe_01" name="{=xionite_hideout_xionite_steppe_01}Hideout" type="Hideout" posX="1628.000" posY="1365.000" culture="Culture.steppe_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_steppe_01" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="hideout_steppe_001_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_steppe_02" name="{=xionite_hideout_xionite_steppe_02}Hideout" type="Hideout" posX="1663.000" posY="1265.000" culture="Culture.steppe_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_steppe_02" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="hideout_steppe_002_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_steppe_03" name="{=xionite_hideout_xionite_steppe_03}Hideout" type="Hideout" posX="1673.000" posY="1121.000" culture="Culture.steppe_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_steppe_03" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="hideout_steppe_001_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_steppe_04" name="{=xionite_hideout_xionite_steppe_04}Hideout" type="Hideout" posX="1274.000" posY="1308.000" culture="Culture.steppe_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_steppe_04" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="hideout_steppe_002_sv"/>
+	</Locations>
+</Settlement>
+  <Settlement id="hideout_xionite_steppe_05" name="{=xionite_hideout_xionite_steppe_05}Hideout" type="Hideout" posX="1126.000" posY="1364.000" culture="Culture.steppe_bandits">
+	<Components>
+		<Hideout id="hideout_xionite_steppe_05" map_icon="bandit_hideout_a" background_crop_position="0.0" background_mesh="empire_twn_scene_bg" wait_mesh="wait_hideout_desert" gate_rotation="0.0"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.hideout_complex">
+		<Location id="hideout_center" scene_name="hideout_steppe_001_sv"/>
+	</Locations>
+</Settlement>
+  </Settlements>

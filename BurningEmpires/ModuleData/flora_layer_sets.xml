@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer_flora_sets>
+  <layer_flora_set name="be_desert_flora">
+	<layer_flora>
+		<mesh name="flora_dry_plant_k" index="0" density="35.300" seed_index="37" colony_radius="20.000" colony_threshold="0.900" size_min="0.650, 0.650, 0.650" size_max="1.000, 1.000, 1.000" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_dry_plant_m" index="1" density="45.000" seed_index="132" colony_radius="14.300" colony_threshold="0.600" size_min="0.750, 0.750, 0.750" size_max="1.300, 1.300, 1.300" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_dry_plant__mix_grass" index="2" density="15.000" seed_index="83" colony_radius="0.000" colony_threshold="0.000" size_min="0.850, 0.850, 0.850" size_max="1.000, 1.000, 1.000" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="desert_bones" index="3" density="20.000" seed_index="24" colony_radius="10.000" colony_threshold="1.100" size_min="1.050, 1.050, 1.050" size_max="1.400, 1.400, 1.400" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_dry_plant_l" index="4" density="40.000" seed_index="27" colony_radius="20.000" colony_threshold="0.700" size_min="0.300, 0.300, 0.300" size_max="0.800, 0.800, 0.800" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="desert_rubble_stone_01" index="5" density="32.000" seed_index="37" colony_radius="14.400" colony_threshold="0.500" size_min="0.900, 0.900, 0.900" size_max="1.600, 1.600, 1.600" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+</layer_flora_set>
+  <layer_flora_set name="be_grass_field">
+	<layer_flora>
+		<mesh name="flora_grass_a_non_shadow" index="0" density="40.000" seed_index="0" colony_radius="-1.000" colony_threshold="-1.000" size_min="0.650, 0.650, 0.650" size_max="1.150, 1.150, 1.150" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_green_b" index="1" density="22.000" seed_index="2" colony_radius="0.000" colony_threshold="-1.000" size_min="1.250, 1.250, 1.250" size_max="1.450, 1.450, 1.450" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_reed_b" index="2" density="100.000" seed_index="12" colony_radius="24.000" colony_threshold="1.700" size_min="0.650, 0.650, 0.650" size_max="1.550, 1.550, 1.750" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_green_i" index="3" density="24.000" seed_index="4" colony_radius="19.000" colony_threshold="-1.000" size_min="0.650, 0.650, 0.650" size_max="1.550, 1.550, 1.750" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_plant_c" index="4" density="44.000" seed_index="6" colony_radius="35.000" colony_threshold="1.000" size_min="0.950, 0.950, 0.950" size_max="1.550, 1.550, 1.750" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="artemis_yellow" index="5" density="35.000" seed_index="77" colony_radius="15.000" colony_threshold="0.800" size_min="0.950, 0.950, 0.950" size_max="1.550, 1.550, 1.750" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="artemis_white" index="6" density="40.500" seed_index="22" colony_radius="10.000" colony_threshold="0.700" size_min="0.650, 0.650, 0.650" size_max="1.550, 1.550, 1.750" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_shrub_mix" index="7" density="120.000" seed_index="68" colony_radius="22.000" colony_threshold="1.600" size_min="0.650, 0.650, 0.650" size_max="1.000, 1.000, 1.000" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_tree_birch_mix" index="8" density="11.000" seed_index="0" colony_radius="60.000" colony_threshold="1.500" size_min="0.750, 0.750, 0.750" size_max="1.050, 1.050, 1.050" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+</layer_flora_set>
+  <layer_flora_set name="be_grass_steppe">
+	<layer_flora>
+		<mesh name="flora_green__mix_big_leafs" index="0" density="35.000" seed_index="37" colony_radius="0.000" colony_threshold="0.000" size_min="0.650, 0.650, 0.650" size_max="1.000, 1.000, 1.000" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_dry_plant_f" index="1" density="45.000" seed_index="0" colony_radius="0.000" colony_threshold="0.000" size_min="0.750, 0.750, 0.750" size_max="1.300, 1.300, 1.300" albedo_multiplier="0.325, 0.554, 0.243" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_plant__mix" index="2" density="15.000" seed_index="78" colony_radius="0.000" colony_threshold="0.000" size_min="0.650, 0.650, 0.650" size_max="1.000, 1.000, 1.000" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_dry_plant_a" index="3" density="43.000" seed_index="24" colony_radius="20.000" colony_threshold="0.900" size_min="0.650, 0.650, 0.650" size_max="1.300, 1.300, 1.300" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_dry_plant_l" index="4" density="40.000" seed_index="27" colony_radius="20.000" colony_threshold="0.700" size_min="0.300, 0.300, 0.300" size_max="0.800, 0.800, 0.800" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="desert_rubble_stone_01" index="5" density="12.000" seed_index="0" colony_radius="0.000" colony_threshold="0.000" size_min="0.750, 0.750, 0.750" size_max="0.900, 0.900, 0.900" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+</layer_flora_set>
+  <layer_flora_set name="">
+	<layer_flora>
+		<mesh name="flora_grass_a_non_shadow" index="0" density="40.000" seed_index="0" colony_radius="-1.000" colony_threshold="-1.000" size_min="0.650, 0.650, 0.650" size_max="1.150, 1.150, 1.150" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_green_b" index="1" density="22.000" seed_index="2" colony_radius="0.000" colony_threshold="-1.000" size_min="1.250, 1.250, 1.250" size_max="1.450, 1.450, 1.450" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_reed_b" index="2" density="100.000" seed_index="12" colony_radius="24.000" colony_threshold="1.700" size_min="0.650, 0.650, 0.650" size_max="1.550, 1.550, 1.750" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_green_i" index="3" density="24.000" seed_index="4" colony_radius="19.000" colony_threshold="-1.000" size_min="0.650, 0.650, 0.650" size_max="1.550, 1.550, 1.750" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_plant_c" index="4" density="44.000" seed_index="6" colony_radius="35.000" colony_threshold="1.000" size_min="0.950, 0.950, 0.950" size_max="1.550, 1.550, 1.750" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="artemis_yellow" index="5" density="35.000" seed_index="77" colony_radius="15.000" colony_threshold="0.800" size_min="0.950, 0.950, 0.950" size_max="1.550, 1.550, 1.750" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="artemis_white" index="6" density="40.500" seed_index="22" colony_radius="10.000" colony_threshold="0.700" size_min="0.650, 0.650, 0.650" size_max="1.550, 1.550, 1.750" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_shrub_mix" index="7" density="120.000" seed_index="68" colony_radius="22.000" colony_threshold="1.600" size_min="0.650, 0.650, 0.650" size_max="1.000, 1.000, 1.000" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_tree_birch_mix" index="8" density="11.000" seed_index="0" colony_radius="60.000" colony_threshold="1.500" size_min="0.750, 0.750, 0.750" size_max="1.050, 1.050, 1.050" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+</layer_flora_set>
+  <layer_flora_set name="be_desert_grass">
+	<layer_flora>
+		<mesh name="flora_plant_l" index="0" density="35.000" seed_index="39" colony_radius="10.000" colony_threshold="0.500" size_min="0.650, 0.650, 0.650" size_max="1.000, 1.000, 1.000" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_dry_plant_f" index="1" density="45.000" seed_index="0" colony_radius="0.000" colony_threshold="0.000" size_min="0.750, 0.750, 0.750" size_max="1.000, 1.000, 1.000" albedo_multiplier="0.715, 0.875, 0.560" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_dry_plant_a" index="2" density="15.300" seed_index="86" colony_radius="12.700" colony_threshold="0.300" size_min="0.750, 0.750, 0.750" size_max="1.000, 1.000, 1.000" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_dry_plant_g" index="3" density="43.000" seed_index="44" colony_radius="21.200" colony_threshold="0.400" size_min="0.650, 0.650, 0.650" size_max="1.300, 1.300, 1.300" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_dry_plant_l" index="4" density="40.000" seed_index="33" colony_radius="20.000" colony_threshold="0.900" size_min="0.800, 0.800, 0.800" size_max="1.200, 1.200, 1.200" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="desert_rubble_stone_01" index="5" density="23.000" seed_index="29" colony_radius="10.000" colony_threshold="0.400" size_min="1.150, 1.150, 1.150" size_max="1.400, 1.400, 1.400" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+	<layer_flora>
+		<mesh name="flora_shrub_mix" index="6" density="12.000" seed_index="11" colony_radius="15.300" colony_threshold="1.000" size_min="0.650, 0.650, 0.650" size_max="1.250, 1.250, 1.250" albedo_multiplier="1.000, 1.000, 1.000" weight_offset="0.500"/>
+	</layer_flora>
+</layer_flora_set>
+</layer_flora_sets>

@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Quest id="quest_1_seven_wonders" title="{=BEQuest1Text001}'Seven Wonders'" rewardGold="7000" durationDays="365">
+
+	<Giver characterId="quest_npc_philo" settlementId="town_ere_constantinopolis" locationId="tavern" spawn="true" repeatable="false" />
+
+	<OfferDialog>
+		<NpcLine text="{=BEQuest1Text002}Hail there traveller, might I borrow a moment of your time? " />
+		<PlayerOptions>
+			<Option text="{=BEQuest1Text003}What can i do for you?">
+				<NpcLine text="{=BEQuest1Text004}I am Philo, of Byzantium, a learned man and author of	 “De septem orbis miraculis”, a novel whose purpose is singular; to bring the might and beauty of man’s greatest architectural achievements to all who read it." />
+				<NextOptions>
+                <Option text="{=BEQuest1Text005}Go on.">
+                    <NpcLine text="{=BEQuest1Text006}You see, I have gathered some knowledge about these sights from many ancient authors, but I have never seen them for myself. So i'm looking for someone who'll visit each wonder and give a detailed account of them. Interested?" />
+                    <NextOptions>
+                        <Option text="{=BEQuest1Text007}Indeed, my journey is sure to take me eastward. I can certainly visit those wonders for you!">
+                            <NpcLine text="{=BEQuest1Text008}Splendid! I will pay you well once you've returned with the accounts of all the seven wonders! Good luck on your travels!" />
+                            <Actions>
+                                <Action type="StartQuest" />
+                            </Actions>
+                        </Option>
+					<Option text="{=BEQuest1Text009}Tell me about the Great Pyramid!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text010}The construction of the Pyramids at Memphis is beyond the strength of men and their description is beyond belief, for they are mountains placed on top of mountains, and it is not easy for the mind to grasp how the huge masses of hewn stone could have been raised; and all have doubts concerning the huge force of the mechanical devices needed to bring the massive structures together!" />
+					</Option>
+					<Option text="{=BEQuest1Text011}Tell me about the Hanging Gardens of Babylon!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text012}The Hanging Garden suspends its plants in the air, having shoots which are supported away from the ground. The tree roots which hang above the ground, assuredly cover the earth and take the place of a floor. Here grow grasses which are perennially green, and trees whose leaves move in the breeze. The branches are made soft by constant moisture and so the leaves grow more densely. The roots, which are never removed, exude water continuously, and this circulates through the pores of the roots which are buried and pressed into the ground, keeping the trees naturally firm and thick. And so the cultivator, in his many ways, has created strength through nature; this certainly is a work of regal splendour giving much pleasure suspended above the heads of onlookers." />
+					</Option>
+					<Option text="{=BEQuest1Text013}Tell me about the Colossus of Rhodus!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text014}You can still see the feet of the mighty Colossus, the rest of the body collapsed hundreds of years ago when an earthquake shook the island...The artist used so much bronze for the work that there was almost a shortage of metals, for all the earth’s mines were exploited in carrying out the project. You will remember that Zeus deluged the Rhodians with great wealth so that they might devote it to honouring the Sun as they had undertaken to produce a statue of the god that would stretch right from the earth to the sky. The workmen fortified the statue of the Colossus from the inside by hewn stones joined together by iron bolts, and the bars which are used on the stones to bring the joins together seem to have been fashioned by the hammers of the Cyclops. Whatever part of the work remains hidden is greater than that which can be seen; for the onlooker, transfixed in admiration, can only doubt that such vast masses of bronze could have been melted down and cast, wonder by what clamps they have been held, to what kind of blows they have been subjected and what strenuous exertions have brought them into being." />
+					</Option>
+					<Option text="{=BEQuest1Text015}Tell me about Statue of Zeus!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text016}As Kronos is Zeus’s father in heaven, so Phidias is his father in Elis. Immortal nature gave birth to the former, but the hands of Phidias, which alone have satisfied the gods, begat the latter. Blessed is Phidias who, alone, has seen the king of the world and has re-created his awesome presence for all to see. If it belittles Zeus to call him the son of Phidias, might we still not consider his mother to be Art, by which means Phidias created Zeus’s likeness. We honour the other Wonders of the World with our admiration, but this is the only one that we venerate. For however much a work of art is to be admired, the image of Zeus is sacrosanct. If labour is worthy of praise, then an immortal being must truly be worthy of reverence" />
+					</Option>	
+					<Option text="{=BEQuest1Text017}Tell me about the Temple of Artemis!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text018}The unique Temple of Artemis at Ephesos is the abode of gods. Whoever has gazed upon it will believe that the heavenly world of the immortals has changed places with the earth. The Giants, or Aloidae, who undertook to conquer Olympus with mountains, have now built not a temple but a dwelling fit for gods. Just as work in progress surpasses its foundation, so art, by its boldness, surpasses the work in progress. The artist, isolated from everyone because his work was known only to him, dug trenches to an immense depth and exhausted the mountain quarries in laying his extensive foundations." />
+					</Option>
+					<Option text="{=BEQuest1Text019}Tell me about the Pharos of Alexandria!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text020}Legend has it that the people of the island of Pharos were wreckers; hence, Ptolemaios I Soter had the lighthouse built to help guide ships into port at night! It is said to be the tallest tower of the world, it's light visible over thirty miles!" />
+					</Option>
+					<Option text="{=BEQuest1Text021}Tell me about the Mausoleum at Halicarnassus!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text022}It is likely that Mausolus started to plan the tomb before his death, as part of the building works in Halicarnassus, so that when he died, Artemisia continued the building project. However, Artemisia spared no expense in building the tomb. She sent messengers to Greece to find the most talented artists of the time. These included Scopas, the man who had supervised the rebuilding of the Temple of Artemis at Ephesus." />
+					</Option>
+					 <Option text="{=BEQuest1Text023}I doubt i'll travel so far into the east, you'll better ask someone else.">
+						<NpcLine text="{=BEQuest1Text024}If you change your mind, you know where to find me!" />
+					</Option>
+                    </NextOptions>
+                </Option>
+                <Option text="{=BEQuest1Text025}I'm not interested.">
+                </Option>
+				</NextOptions>
+			</Option>
+		</PlayerOptions>
+	</OfferDialog>
+
+	<AfterCompletedDialog>
+		<NpcLine text="{=BEQuest1Text026}Thank you again! Your name will most certainly be accredited to in my next published work." />
+	</AfterCompletedDialog>
+
+	<Objectives>
+		<Objective id="scout_pyramids" type="VisitSettlement" startOnAccept="true" amount="1"
+				   logTitle="{=BEQuest1Text027}Wonder of the World: The Great Pyramid"
+				   logText="{=BEQuest1Text028}Explore the Great Pyramids">
+			<Params>
+				<Param key="settlementId" value="be_wonder_pyramids" />				
+			</Params>
+		</Objective>
+		<Objective id="scout_hanging_gardens" type="VisitSettlement" startOnAccept="true" amount="1"
+				   logTitle="{=BEQuest1Text029}Wonder of the World: Hanging Gardens of Babylon"
+				   logText="{=BEQuest1Text030}Explore the Hanging Gardens of Babylon">
+			<Params>
+				<Param key="settlementId" value="be_wonder_hanging_gardens" />				
+			</Params>
+		</Objective>
+		<Objective id="scout_colossus" type="VisitSettlement" startOnAccept="true" amount="1"
+				   logTitle="{=BEQuest1Text031}Wonder of the World: Colossus of Rhodus"
+				   logText="{=BEQuest1Text032}Explore the Colossus of Rhodus">
+			<Params>
+				<Param key="settlementId" value="be_wonder_colossus" />				
+			</Params>
+		</Objective>
+		<Objective id="scout_statue_zeus" type="VisitSettlement" startOnAccept="true" amount="1"
+				   logTitle="{=BEQuest1Text033}Wonder of the World: Statue of Zeus"
+				   logText="{=BEQuest1Text034}Explore the Statue of Zeus at Olympia">
+			<Params>
+				<Param key="settlementId" value="be_wonder_statue_zeus" />				
+			</Params>
+		</Objective>
+		<Objective id="scout_temple_artemis" type="VisitSettlement" startOnAccept="true" amount="1"
+				   logTitle="{=BEQuest1Text035}Wonder of the World: Temple of Artemis"
+				   logText="{=BEQuest1Text036}Explore the Temple of Artemis at Ephesus">
+			<Params>
+				<Param key="settlementId" value="be_wonder_temple_artemis" />				
+			</Params>
+		</Objective>
+		<Objective id="scout_pharos" type="VisitSettlement" startOnAccept="true" amount="1"
+				   logTitle="{=BEQuest1Text037}Wonder of the World: Pharos Lighthouse"
+				   logText="{=BEQuest1Text038}Explore the Pharos Lighthouse at Alexandria">
+			<Params>
+				<Param key="settlementId" value="be_wonder_pharos_lighthouse" />				
+			</Params>
+		</Objective>
+		<Objective id="scout_mausoleum" type="VisitSettlement" startOnAccept="true" amount="1"
+				   logTitle="{=BEQuest1Text039}Wonder of the World: Mausoleum at Halicarnassus"
+				   logText="{=BEQuest1Text040}Explore the Mausoleum at Halicarnassus">
+			<Params>
+				<Param key="settlementId" value="be_wonder_mausoleum_halicarnassus" />				
+			</Params>
+		</Objective>
+		<Objective id="return_giver_seven_wonders" type="TalkToNpc" startOnAccept="false"
+				   logTitle="{=BEQuest1Text041}Return to Philo of Byzantium"
+				   logText="{=BEQuest1Text042}Return to Philo of Byzantium with your accounts of the Wonders to help him finish the book 'De septem orbis miraculis'.">
+			<Params>
+				<Param key="npcId" value="quest_npc_philo" />			
+			</Params>
+		</Objective>
+	</Objectives>
+
+	<Dialogs>
+
+		<Dialog id="mission_in_progress_seven_wonders">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_philo" />
+				<Condition type="ObjectiveStarted" objectiveId="return_giver_seven_wonders" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest1Text043}Have you explored all the seven Wonders?" />
+			<PlayerOptions>
+				<Option text="{=BEQuest1Text044}Not yet.">
+					<NpcLine text="{=BEQuest1Text045}Please return to me once you have! I'm eager to read your account!" />
+				</Option>
+					<Option text="{=BEQuest1Text046}Tell me about the Great Pyramid!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text047}The construction of the Pyramids at Memphis is beyond the strength of men and their description is beyond belief, for they are mountains placed on top of mountains, and it is not easy for the mind to grasp how the huge masses of hewn stone could have been raised; and all have doubts concerning the huge force of the mechanical devices needed to bring the massive structures together!" />
+					</Option>
+					<Option text="{=BEQuest1Text048}Tell me about the Hanging Gardens of Babylon!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text049}The Hanging Garden suspends its plants in the air, having shoots which are supported away from the ground. The tree roots which hang above the ground, assuredly cover the earth and take the place of a floor. Here grow grasses which are perennially green, and trees whose leaves move in the breeze. The branches are made soft by constant moisture and so the leaves grow more densely. The roots, which are never removed, exude water continuously, and this circulates through the pores of the roots which are buried and pressed into the ground, keeping the trees naturally firm and thick. And so the cultivator, in his many ways, has created strength through nature; this certainly is a work of regal splendour giving much pleasure suspended above the heads of onlookers." />
+					</Option>
+					<Option text="{=BEQuest1Text050}Tell me about the Colossus of Rhodus!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text051}You can still see the feet of the mighty Colossus, the rest of the body collapsed hundreds of years ago when an earthquake shook the island...The artist used so much bronze for the work that there was almost a shortage of metals, for all the earth’s mines were exploited in carrying out the project. You will remember that Zeus deluged the Rhodians with great wealth so that they might devote it to honouring the Sun as they had undertaken to produce a statue of the god that would stretch right from the earth to the sky. The workmen fortified the statue of the Colossus from the inside by hewn stones joined together by iron bolts, and the bars which are used on the stones to bring the joins together seem to have been fashioned by the hammers of the Cyclops. Whatever part of the work remains hidden is greater than that which can be seen; for the onlooker, transfixed in admiration, can only doubt that such vast masses of bronze could have been melted down and cast, wonder by what clamps they have been held, to what kind of blows they have been subjected and what strenuous exertions have brought them into being." />
+					</Option>
+					<Option text="{=BEQuest1Text052}Tell me about the Statue of Zeus!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text053}As Kronos is Zeus’s father in heaven, so Phidias is his father in Elis. Immortal nature gave birth to the former, but the hands of Phidias, which alone have satisfied the gods, begat the latter. Blessed is Phidias who, alone, has seen the king of the world and has re-created his awesome presence for all to see. If it belittles Zeus to call him the son of Phidias, might we still not consider his mother to be Art, by which means Phidias created Zeus’s likeness. We honour the other Wonders of the World with our admiration, but this is the only one that we venerate. For however much a work of art is to be admired, the image of Zeus is sacrosanct. If labour is worthy of praise, then an immortal being must truly be worthy of reverence" />
+					</Option>	
+					<Option text="{=BEQuest1Text054}Tell me about the Temple of Artemis!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text055}The unique Temple of Artemis at Ephesos is the abode of gods. Whoever has gazed upon it will believe that the heavenly world of the immortals has changed places with the earth. The Giants, or Aloidae, who undertook to conquer Olympus with mountains, have now built not a temple but a dwelling fit for gods. Just as work in progress surpasses its foundation, so art, by its boldness, surpasses the work in progress. The artist, isolated from everyone because his work was known only to him, dug trenches to an immense depth and exhausted the mountain quarries in laying his extensive foundations." />
+					</Option>
+					<Option text="{=BEQuest1Text056}Tell me about the Pharos of Alexandria!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text057}Legend has it that the people of the island of Pharos were wreckers; hence, Ptolemaios I Soter had the lighthouse built to help guide ships into port at night! It is said to be the tallest tower of the world, it's light visible over thirty miles!" />
+					</Option>
+					<Option text="{=BEQuest1Text058}Tell me about the Mausoleum at Halicarnassus!" returnToMenu="true">
+						<NpcLine text="{=BEQuest1Text059}It is likely that Mausolus started to plan the tomb before his death, as part of the building works in Halicarnassus, so that when he died, Artemisia continued the building project. However, Artemisia spared no expense in building the tomb. She sent messengers to Greece to find the most talented artists of the time. These included Scopas, the man who had supervised the rebuilding of the Temple of Artemis at Ephesus." />
+					</Option>
+					 <Option text="{=BEQuest1Text060}That's all for now.">
+					</Option>
+			</PlayerOptions>
+		</Dialog>
+
+		<Dialog id="turn_in_quest_seven_wonders">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_philo" />
+				<Condition type="ObjectiveCompleted" objectiveId="return_giver_seven_wonders" />
+				<Condition type="ObjectiveCompleted" objectiveId="scout_pyramids" />
+				<Condition type="ObjectiveCompleted" objectiveId="scout_hanging_gardens" />
+				<Condition type="ObjectiveCompleted" objectiveId="scout_colossus" />
+				<Condition type="ObjectiveCompleted" objectiveId="scout_statue_zeus" />
+				<Condition type="ObjectiveCompleted" objectiveId="scout_temple_artemis" />
+				<Condition type="ObjectiveCompleted" objectiveId="scout_pharos" />
+				<Condition type="ObjectiveCompleted" objectiveId="scout_mausoleum" />
+				<Condition type="QuestCompleted" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest1Text061}It's good to see you again! Did you have a chance to visit all of the Wonders during your long journey?" />
+			<PlayerOptions>
+				<Option text="{=BEQuest1Text062}Yes, Philo, i've explored all of them, here's my account!">
+					<NpcLine text="{=BEQuest1Text063}Thank you, my friend! It is quite the undertaking to gaze upon all the seven great Wonders in one lifetime, this I know, and thus I sought to bring them to the common populace of all the world, by virtue of a written description of each. By reading of each of these wonders, one digests their majesty in a different way; their mind is etched with the visage of these structures for all time, unlike simply gazing upon them once, for after they leave, this image will be forgotten, purged from memory in place of memories anew. Unburdened by the weight of travel, my book finds its purpose. Please accept this gold as your payment! It's Well deserved!" />
+					<Actions>
+						<Action type="GiveRewards" />
+						<Action type="CompleteQuestSuccess" />
+					</Actions>
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+
+	</Dialogs>
+
+	<Rewards>
+		<Gold amount="7000" />
+	    <Renown amount="70"/>
+		<Influence amount="70"/>
+	</Rewards>
+
+</Quest>

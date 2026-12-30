@@ -1,0 +1,283 @@
+{
+  "_documentation": {
+    "splitReason": "Split from settlement population assignments because demographic profiles are reusable templates with an independent editing lifecycle.",
+    "relatedFiles": [
+      "be_initial_population.json",
+      "be_population_regions.json",
+      "be_initial_religions.json"
+    ]
+  },
+  "dataVersion": 3,
+  "profiles": [
+    {
+      "id": "roman_core",
+      "townOccupancy": 0.375,
+      "castleOccupancy": 0.375,
+      "villageOccupancy": 0.35,
+      "annualNetGrowthRate": 0.0025,
+      "ageShares": {
+        "Child": 0.36,
+        "Adult": 0.54,
+        "Elder": 0.1
+      },
+      "townClassShares": {
+        "Nobility": 0.04,
+        "Citizens": 0.4,
+        "Freemen": 0.42,
+        "Slaves": 0.14
+      },
+      "castleClassShares": {
+        "Nobility": 0.08,
+        "Citizens": 0.15,
+        "Freemen": 0.62,
+        "Slaves": 0.15
+      },
+      "villageClassShares": {
+        "Nobility": 0.03,
+        "Citizens": 0.0293,
+        "Freemen": 0.7807,
+        "Slaves": 0.16
+      }
+    },
+    {
+      "id": "roman_provincial",
+      "townOccupancy": 0.3,
+      "castleOccupancy": 0.325,
+      "villageOccupancy": 0.3,
+      "annualNetGrowthRate": 0.0035,
+      "ageShares": {
+        "Child": 0.36,
+        "Adult": 0.54,
+        "Elder": 0.1
+      },
+      "townClassShares": {
+        "Nobility": 0.04,
+        "Citizens": 0.36,
+        "Freemen": 0.45,
+        "Slaves": 0.15
+      },
+      "castleClassShares": {
+        "Nobility": 0.08,
+        "Citizens": 0.12,
+        "Freemen": 0.65,
+        "Slaves": 0.15
+      },
+      "villageClassShares": {
+        "Nobility": 0.03,
+        "Citizens": 0.0195,
+        "Freemen": 0.8005,
+        "Slaves": 0.15
+      }
+    },
+    {
+      "id": "roman_frontier",
+      "townOccupancy": 0.225,
+      "castleOccupancy": 0.3,
+      "villageOccupancy": 0.225,
+      "annualNetGrowthRate": 0.005,
+      "ageShares": {
+        "Child": 0.36,
+        "Adult": 0.54,
+        "Elder": 0.1
+      },
+      "townClassShares": {
+        "Nobility": 0.04,
+        "Citizens": 0.28,
+        "Freemen": 0.53,
+        "Slaves": 0.15
+      },
+      "castleClassShares": {
+        "Nobility": 0.08,
+        "Citizens": 0.12,
+        "Freemen": 0.65,
+        "Slaves": 0.15
+      },
+      "villageClassShares": {
+        "Nobility": 0.03,
+        "Citizens": 0.0195,
+        "Freemen": 0.8005,
+        "Slaves": 0.15
+      }
+    },
+    {
+      "id": "eastern_urban",
+      "townOccupancy": 0.325,
+      "castleOccupancy": 0.325,
+      "villageOccupancy": 0.3,
+      "annualNetGrowthRate": 0.0035,
+      "ageShares": {
+        "Child": 0.36,
+        "Adult": 0.54,
+        "Elder": 0.1
+      },
+      "townClassShares": {
+        "Nobility": 0.05,
+        "Citizens": 0.34,
+        "Freemen": 0.46,
+        "Slaves": 0.15
+      },
+      "castleClassShares": {
+        "Nobility": 0.09,
+        "Citizens": 0.12,
+        "Freemen": 0.64,
+        "Slaves": 0.15
+      },
+      "villageClassShares": {
+        "Nobility": 0.03,
+        "Citizens": 0.0296,
+        "Freemen": 0.7904,
+        "Slaves": 0.15
+      }
+    },
+    {
+      "id": "caucasian_frontier",
+      "townOccupancy": 0.225,
+      "castleOccupancy": 0.275,
+      "villageOccupancy": 0.225,
+      "annualNetGrowthRate": 0.005,
+      "ageShares": {
+        "Child": 0.36,
+        "Adult": 0.54,
+        "Elder": 0.1
+      },
+      "townClassShares": {
+        "Nobility": 0.06,
+        "Citizens": 0.22,
+        "Freemen": 0.6,
+        "Slaves": 0.12
+      },
+      "castleClassShares": {
+        "Nobility": 0.1,
+        "Citizens": 0.1,
+        "Freemen": 0.68,
+        "Slaves": 0.12
+      },
+      "villageClassShares": {
+        "Nobility": 0.03,
+        "Citizens": 0.0198,
+        "Freemen": 0.8502,
+        "Slaves": 0.1
+      }
+    },
+    {
+      "id": "germanic_settled",
+      "townOccupancy": 0.175,
+      "castleOccupancy": 0.225,
+      "villageOccupancy": 0.2,
+      "annualNetGrowthRate": 0.008,
+      "ageShares": {
+        "Child": 0.36,
+        "Adult": 0.54,
+        "Elder": 0.1
+      },
+      "townClassShares": {
+        "Nobility": 0.05,
+        "Citizens": 0.1,
+        "Freemen": 0.75,
+        "Slaves": 0.1
+      },
+      "castleClassShares": {
+        "Nobility": 0.1,
+        "Citizens": 0.08,
+        "Freemen": 0.72,
+        "Slaves": 0.1
+      },
+      "villageClassShares": {
+        "Nobility": 0.03,
+        "Citizens": 0.0099,
+        "Freemen": 0.8901,
+        "Slaves": 0.07
+      }
+    },
+    {
+      "id": "northern_tribal",
+      "townOccupancy": 0.15,
+      "castleOccupancy": 0.2,
+      "villageOccupancy": 0.175,
+      "annualNetGrowthRate": 0.008,
+      "ageShares": {
+        "Child": 0.36,
+        "Adult": 0.54,
+        "Elder": 0.1
+      },
+      "townClassShares": {
+        "Nobility": 0.05,
+        "Citizens": 0.08,
+        "Freemen": 0.8,
+        "Slaves": 0.07
+      },
+      "castleClassShares": {
+        "Nobility": 0.1,
+        "Citizens": 0.06,
+        "Freemen": 0.78,
+        "Slaves": 0.06
+      },
+      "villageClassShares": {
+        "Nobility": 0.03,
+        "Citizens": 0.0099,
+        "Freemen": 0.9101,
+        "Slaves": 0.05
+      }
+    },
+    {
+      "id": "steppe_migratory",
+      "townOccupancy": 0.1,
+      "castleOccupancy": 0.15,
+      "villageOccupancy": 0.125,
+      "annualNetGrowthRate": 0.008,
+      "ageShares": {
+        "Child": 0.36,
+        "Adult": 0.54,
+        "Elder": 0.1
+      },
+      "townClassShares": {
+        "Nobility": 0.07,
+        "Citizens": 0.05,
+        "Freemen": 0.8,
+        "Slaves": 0.08
+      },
+      "castleClassShares": {
+        "Nobility": 0.12,
+        "Citizens": 0.05,
+        "Freemen": 0.75,
+        "Slaves": 0.08
+      },
+      "villageClassShares": {
+        "Nobility": 0.03,
+        "Citizens": 0.01,
+        "Freemen": 0.91,
+        "Slaves": 0.05
+      }
+    },
+    {
+      "id": "central_asian_urban",
+      "townOccupancy": 0.25,
+      "castleOccupancy": 0.275,
+      "villageOccupancy": 0.25,
+      "annualNetGrowthRate": 0.005,
+      "ageShares": {
+        "Child": 0.36,
+        "Adult": 0.54,
+        "Elder": 0.1
+      },
+      "townClassShares": {
+        "Nobility": 0.05,
+        "Citizens": 0.25,
+        "Freemen": 0.55,
+        "Slaves": 0.15
+      },
+      "castleClassShares": {
+        "Nobility": 0.09,
+        "Citizens": 0.12,
+        "Freemen": 0.64,
+        "Slaves": 0.15
+      },
+      "villageClassShares": {
+        "Nobility": 0.03,
+        "Citizens": 0.0494,
+        "Freemen": 0.7706,
+        "Slaves": 0.15
+      }
+    }
+  ]
+}

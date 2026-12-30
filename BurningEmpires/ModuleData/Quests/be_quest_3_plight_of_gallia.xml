@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Quest id="quest_3_plight_of_gallia" title="{=BEQuest3Text001}'Plight Of Gallia'" rewardGold="5000" durationDays="365">
+
+	<Giver characterId="quest_npc_ausonius" settlementId="town_wre_burdigala" locationId="lordshall" spawn="true" repeatable="false" />
+
+	<OfferDialog>
+		<NpcLine text="{=BEQuest3Text002}Good day to you, Stranger! Do you happen to be that mercenary I keep hearing about?" />
+		<PlayerOptions>
+			<Option text="{=BEQuest3Text003}Possibly...Do you need help with something?">
+				<NpcLine text="{=BEQuest3Text004}That's right. I have a little problem with rebelling farmers, slaves and brigands in Gallia. They call themselves the 'Bagaudae', freedom fighters against tyranny. What a load of manure! These bands do nothing more than terrorize honest folk and pillage the countryside. They must be dealt with..." />
+				<NextOptions>
+                <Option text="{=BEQuest3Text005}So you want me to hunt down this rabble?">
+                    <NpcLine text="{=BEQuest3Text006}Yes, if you're up to the task. These brigands tend to form large raiding parties, nearing the size of armies, but of course they lack weapons and discipline, so they would pose little threat to an experienced commander." />
+                    <NextOptions>
+                        <Option text="{=BEQuest3Text007}Alright, I'll deal with these Bagaudae. What can you offer in return?">
+                            <NpcLine text="{=BEQuest3Text008}You'll have to clear out the countryside, which means at least 10 raiding parties. I can pay 500 coins for each, and I'll give you an excellent piece of armor as a reward!" />
+                            <Actions>
+                                <Action type="StartQuest" />
+                            </Actions>
+                        </Option>
+						<Option text="{=BEQuest3Text009}Where can I find these bands?" returnToMenu="true">
+						<NpcLine text="{=BEQuest3Text010}They dwell mostly to the north of here, you'll find these wretches all over Gallia. Believe me, it won't take long until you run into some of them..." />
+						</Option>
+						<Option text="{=BEQuest3Text011}Why did the Bagaudae rebel against Rome?" returnToMenu="true">
+						<NpcLine text="{=BEQuest3Text012}You know how it is; the common folk always complain about taxation, corruption and wealthy landowners. Of course there is truth to that, but that doesn't excuse banditry and murder." />
+						</Option>
+						<Option text="{=BEQuest3Text013}No, thank you, I'm not interested.">
+						</Option>
+					</NextOptions>
+                </Option>
+				</NextOptions>
+			</Option>
+            <Option text="{=BEQuest3Text014}No, you're confusing me with someone.">
+            </Option>	
+		</PlayerOptions>
+	</OfferDialog>
+
+	<AfterCompletedDialog>
+		<NpcLine text="{=BEQuest3Text015}The roads of Gallia are much safer thanks to you." />
+	</AfterCompletedDialog>
+
+	<Objectives>
+		<Objective id="kill_bandits_plight_of_gallia" type="DefeatBandits" startOnAccept="true" amount="10"
+				   logTitle="{=BEQuest3Text016}Confront the Bagaudae"
+				   logText="{=BEQuest3Text017}Personally destroy 10 bands of bagaudae.">
+			<Params>
+				<Param key="banditFactionId" value="bandit_bagaudae" />
+			</Params>
+		</Objective>
+
+		<Objective id="return_giver_plight_of_gallia" type="TalkToNpc" startOnAccept="false"
+				   logTitle="{=BEQuest3Text018}Report back to Ausonius"
+				   logText="{=BEQuest3Text019}Return to Ausonius in Burdigala and let him know that the Bagaudae are dealt with.">
+			<Params>
+				<Param key="npcId" value="quest_npc_ausonius" />
+			</Params>
+		</Objective>
+	</Objectives>
+
+	<Dialogs>
+
+		<Dialog id="mission_in_progress_plight_of_gallia">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_ausonius" />
+				<Condition type="ObjectiveStarted" objectiveId="kill_bandits_plight_of_gallia" />
+				<Condition type="ObjectiveCompleted" objectiveId="kill_bandits_plight_of_gallia" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest3Text020}Have you dealt with those brigands yet?" />
+			<PlayerOptions>
+				<Option text="{=BEQuest3Text021}Still working on it.">
+					<NpcLine text="{=BEQuest3Text022}There are some smaller settlements they like to use as their base of operation. Keep your eyes open!" />
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+
+		<Dialog id="turn_in_quest_plight_of_gallia">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_ausonius" />
+				<Condition type="ObjectiveCompleted" objectiveId="return_giver_plight_of_gallia" />
+				<Condition type="ObjectiveCompleted" objectiveId="kill_bandits_plight_of_gallia" />
+				<Condition type="QuestCompleted" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest3Text023}I've heard you've been busy on the roads. Are the Bagaudae dealt with?" />
+			<PlayerOptions>
+				<Option text="{=BEQuest3Text024}Ten parties down. But I have a feeling this will not silence them for long...">
+					<NpcLine text="{=BEQuest3Text025}True, there will always be those desperate enough to turn to open rebellion, but for the time being, the roads are safe, and Gallia can breath again! Thank you for your service, here's your well deserved reward!" />
+					<Actions>
+						<Action type="GiveRewards" />
+						<Action type="CompleteQuestSuccess" />
+					</Actions>
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+
+	</Dialogs>
+
+	<Rewards>
+		<Gold amount="5000" />
+		<Item id="be_lorica_squamata_metal" amount="1"/>
+		<Renown amount="50"/>
+		<Influence amount="50"/>
+	</Rewards>
+
+</Quest>

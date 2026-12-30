@@ -1,0 +1,728 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NPCCharacters>
+
+	
+	
+	
+	
+	
+	
+	
+	
+	<NPCCharacter id="barqa_lord_1_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=barqa_lord_1_1_name}Iaudas of the Lawata" age="52" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="00D2A80C5888044B566A8C8553B47BC63C958887563B99397899937673A873A900EF76030EB4C8393444400000000000000000000000190D0000000009DC2000" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="15" />
+			<Trait id="Valor" value="14" />
+			<Trait id="BalancedFightingSkills" value="13" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Mercy" value="-1" />
+			<Trait id="Authoritarian" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="berber_king" />
+			<EquipmentSet id="berber_king_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="barqa_lord_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=barqa_lord_1_2_name}Antalas" age="30" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="001BC80FD20029D4B0756DC7E73391E83ED18336C8A3EA45F1FBF5347FE34E0E00BBA6030BDAB6550000000000000000000000000000000000000000056C1002" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Valor" value="14" />
+			<Trait id="BalancedFightingSkills" value="13" />
+			<Trait id="Commander" value="9" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="berber_lord" />
+			<EquipmentSet id="berber_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="barqa_lord_1_3" skill_template="SkillSet.spc_tactician_skills" name="{=barqa_lord_1_3_name}Carcasan" age="27" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0023D80FC0B419C359612685DC95D86A87E97B7B9831D98E997A9F96486BAB8800BA76030B7B88AC0000000000000000000000004AFC4086000000004B6C30C4" /></face>
+		<skills />
+		<Traits>
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Commander" value="10" />
+			<Trait id="Calculating" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="berber_lord" />
+			<EquipmentSet id="berber_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="barqa_lord_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=barqa_lord_2_1_name}Masties of the Hawwara" age="44" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0008D00D80143081D7B778857E7A7657A64A8AD428124467A737AA378477A2C400C876030CB8B67600000000000000000000000000000000000000004F8C2142" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="13" />
+			<Trait id="Manager" value="12" />
+			<Trait id="Valor" value="12" />
+			<Trait id="Generosity" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="berber_lord" />
+			<EquipmentSet id="berber_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="barqa_lord_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=barqa_lord_2_2_name}Ierna" age="25" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0026A40FD8CC10930F7DCFFEB8FC7FD79AC8C9B1546CA00FFFC7B0FF8544C76903FF36350FCEFFFF00000000000000000000000000000000000000004FFC9144" /></face>
+		<skills />
+		<Traits>
+			<Trait id="BalancedFightingSkills" value="13" />
+			<Trait id="Calculating" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="berber_lord" />
+			<EquipmentSet id="berber_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="barqa_lady_1_1" skill_template="SkillSet.spc_tactician_skills" name="{=barqa_lady_1_1_name}Tala" age="33" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="000AB80A5100000F7366AA8A7A984AB77498867B8448354384B95B7B58EE631A00A766030A5677C5000000000000000000000000000000000000000043543083" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="13" />
+			<Trait id="Manager" value="12" />
+			<Trait id="Authoritarian" value="1" />
+			<Trait id="Honor" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="berber_lady" />
+			<EquipmentSet id="berber_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="barqa_lady_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=barqa_lady_1_2_name}Tiziri" age="22" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="001BE00FD42C00021E76AB97E6E53D849576EB65908F5B0699B684637898DBDA0055560305356B5400000000000000000000000000000000000000001EAC2003" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Mercy" value="1" />
+			<Trait id="Generosity" value="1" />
+			<Trait id="Politician" value="10" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="berber_lady" />
+			<EquipmentSet id="berber_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="barqa_lady_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=barqa_lady_2_1_name}Dihya" age="36" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="000DEC08D22C200B0879F7C38A143D4193CC00B5A5A2898AC9BDBF2D75AD54AC01777613074BD80500000000000000000000000000000000000000007EEC1044" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Manager" value="13" />
+			<Trait id="Politician" value="11" />
+			<Trait id="Calculating" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="berber_lady" />
+			<EquipmentSet id="berber_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	<NPCCharacter id="afr_lord_1_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=afr_lord_1_1_name}Tacfarinas" age="58" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.afriqi" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0023B00F1D0012C4A2089C9B5558478ACE4B5E799F638E03A6AB9F5B013BCB6703A776350A3A77450000000000000000000000004AFC4086000000005B5C9086" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="15" />
+			<Trait id="Politician" value="14" />
+			<Trait id="Manager" value="13" />
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+			<Trait id="Authoritarian" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="afriqi_king" />
+			<EquipmentSet id="afriqi_king_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="afr_lord_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=afr_lord_1_2_name}Cresconius" age="31" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.afriqi" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0020C40E40A014828978583B754A6A82D93A9677363C35859D6548A3489B78C300CD06030CAC7AAD0000000000000000000000004AFC408600000000539C9046" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="10" />
+			<Trait id="Valor" value="12" />
+			<Trait id="BalancedFightingSkills" value="13" />
+			<Trait id="Honor" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="afriqi_lord" />
+			<EquipmentSet id="afriqi_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="afr_lord_1_3" skill_template="SkillSet.spc_tactician_skills" name="{=afr_lord_1_3_name}Firmus" age="44" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.afriqi" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="000A20081ECC224FCE7485BAAA53EAD5915DB36D66996D18B5AC57976BCCC6A50089560308A7BF580000000000000000000000004AFC40860000000037143142" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Manager" value="11" />
+			<Trait id="Politician" value="10" />
+			<Trait id="BalancedFightingSkills" value="11" />
+			<Trait id="Generosity" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="afriqi_lord" />
+			<EquipmentSet id="afriqi_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="afr_lady_1_1" skill_template="SkillSet.spc_tactician_skills" name="{=afr_lady_1_1_name}Fortunata" age="36" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.afriqi" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="000A0C06D0001003375C6686878BA8B397A76B4A5578A248937987D38AA87658002A9603023985730000000000000000000000004AFC4086000000002E542083" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="14" />
+			<Trait id="Manager" value="13" />
+			<Trait id="Authoritarian" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="afriqi_lady" />
+			<EquipmentSet id="afriqi_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="afr_lady_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=afr_lady_1_2_name}Cypriana" age="19" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.afriqi" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="000A5C0AD100100B7C85565766536767C17786A6848A7343CBA687418A9EA0350067660306953573000000000000000000000000000000000000000058CC1004" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Mercy" value="1" />
+			<Trait id="Generosity" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="afriqi_lady" />
+			<EquipmentSet id="afriqi_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="afr_lord_2_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=afr_lord_2_1_name}Gildo" age="52" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.afriqi" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="000D0008C0883509DF795D5C4DA2569BA8239862B3866420934C6D9D8A2767B5009776030989AFAC0000000000000000000000004AFC40860000000027347104" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="15" />
+			<Trait id="Politician" value="14" />
+			<Trait id="Manager" value="13" />
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+			<Trait id="Authoritarian" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="afriqi_king" />
+			<EquipmentSet id="afriqi_king_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="afr_lord_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=afr_lord_2_2_name}Donatus" age="27" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.afriqi" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0020D40FC00019568B766244532367858759835C4171844A2793C5339194B89A0077760307973554000000000000000000000000000000000000000042F44042" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="10" />
+			<Trait id="Valor" value="12" />
+			<Trait id="BalancedFightingSkills" value="13" />
+			<Trait id="Honor" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="afriqi_lord" />
+			<EquipmentSet id="afriqi_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="afr_lady_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=afr_lady_2_1_name}Adeodata" age="33" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.afriqi" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0008D80A40FC2006787923B2894C1876576A99878D3399A69A9458DBD37C726A00C396030C6B36870000000000000000000000004AFC4086000000006BA40043" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="14" />
+			<Trait id="Manager" value="13" />
+			<Trait id="Authoritarian" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="afriqi_lady" />
+			<EquipmentSet id="afriqi_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+<NPCCharacter id="misr_lord_1_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=misr_lord_1_1_name}Pahor" age="52" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0023DC0FD70029122C74AAA72871478B87BB7164AB72DC07AB6964768C6B428900BE26030BBD98EA0000000000000000000000004AFC408600000000477C7084" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="15" />
+			<Trait id="Manager" value="14" />
+			<Trait id="Commander" value="11" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_king" />
+			<EquipmentSet id="misri_king_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lady_1_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lady_1_1_name}Tsenpetnefer" age="44" voice="ironic" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="002BBC0FD10019C30475611FF6207FF44EF0836510666F102C9B77FB7F93206A0040660304EC89B4000000000000000000000000000000000000000042949002" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="15" />
+			<Trait id="Manager" value="14" />
+			<Trait id="Commander" value="11" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lady" />
+			<EquipmentSet id="misri_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_1_2_name}Patermoute" age="31" voice="softspoken" default_group="Ranged" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0020C00FC02C24449979694A7910F65AC6C9F19A62A059885C98A0F48AFEA52900B006030B8789820000000000000000000000000000000000000000357C70C4" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="15" />
+			<Trait id="Manager" value="14" />
+			<Trait id="Commander" value="11" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_1_3" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_1_3_name}Paphnouti" age="27" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="00136C0013CC22CF0CFDE63B82571411035A00154F84CF601C1B0EE1ABD99C390977769A07F40DF300000000000000000000000044FC1002000000002CDC50C5" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="15" />
+			<Trait id="Manager" value="14" />
+			<Trait id="Commander" value="11" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_1_4" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_1_4_name}Pishoy" age="22" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0026000E5D143A59685F2BDABBCBA95B4897366CDAA34938EBB11A7AA5A4795903BFF6350B79C65B0000000000000000000000000000000000000000257C00C4" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="15" />
+			<Trait id="Manager" value="14" />
+			<Trait id="Commander" value="11" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_2_1_name}Pachomios" age="49" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="000AB80D0000300E7F780427FF53DF9A757786625F805776F5550F2F8C95A03700FF06030F64380B00000000000000000000000000000000000000003BFC9042" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Manager" value="14" />
+			<Trait id="Politician" value="12" />
+			<Trait id="Commander" value="10" />
+			<Trait id="Generosity" value="1" />
+			<Trait id="Honor" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lady_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lady_2_1_name}Tamouthe" age="41" voice="softspoken" default_group="Ranged" is_hero="true" is_female="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="00109C0C5100300A288B985473911B503968935C5463D22FEBEDCF276D6449580097B603095853750000000000000000000000000000000000000000532C2083" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Manager" value="14" />
+			<Trait id="Politician" value="12" />
+			<Trait id="Commander" value="10" />
+			<Trait id="Generosity" value="1" />
+			<Trait id="Honor" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lady" />
+			<EquipmentSet id="misri_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_2_2_name}Shenoute" age="36" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0011AC0C988C044B566A8C8553B47BC63C958887563B99397899937673A873A900EF76030EB4C8393444400000000000000000000000190D0000000009DC2000" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Manager" value="14" />
+			<Trait id="Politician" value="12" />
+			<Trait id="Commander" value="10" />
+			<Trait id="Generosity" value="1" />
+			<Trait id="Honor" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_2_3" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_2_3_name}Pakhom" age="58" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0023CC06C000108504FBF1009E0F00DFF4010FF3E940AFF18A8FEF2B6A0A007E05677657067A6FFE000000000000000000000000000000000000000078DC3086" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Manager" value="14" />
+			<Trait id="Politician" value="12" />
+			<Trait id="Commander" value="10" />
+			<Trait id="Generosity" value="1" />
+			<Trait id="Honor" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_2_4" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_2_4_name}Horos" age="24" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0010DC0B8E5832CDDF26BF862B061FA278F48F7D278394053679A0798380C37700A946030AFFAFA70000000000000000000000000000000000000000215C4106" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Manager" value="14" />
+			<Trait id="Politician" value="12" />
+			<Trait id="Commander" value="10" />
+			<Trait id="Generosity" value="1" />
+			<Trait id="Honor" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_3_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_3_1_name}Silko" age="45" voice="softspoken" default_group="Ranged" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0020F40D1C44038478C88898792B57A9CB2C0EDD878AAE2E5D68BF5B8D7C89E7009AF603093EBAF4000000000000000000000000000000000000000013243004" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="14" />
+			<Trait id="Valor" value="13" />
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Daring" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lady_3_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lady_3_1_name}Taisi" age="39" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0013B80B94FC20023AAB3B3E6BE56787A5FC67D159746787A976A83053EC656C008D160308E7DBD40000000000000000000000000000000000000000130430C4" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="14" />
+			<Trait id="Valor" value="13" />
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Daring" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lady" />
+			<EquipmentSet id="misri_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_3_2" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_3_2_name}Pakhom" age="33" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0020F40B974403C278A84BA86314598C889D0FDD878AAE2EAC9C4457687A8AD700A676030A34C855000000000000000000000000000000000000000033543105" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="14" />
+			<Trait id="Valor" value="13" />
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Daring" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_3_3" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_3_3_name}Charamobis" age="26" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0010A80FC0CC1012E625AAFA0F30006D64498CD5678457A47764A374589328C9005B86030539B5B600000000000000000000000000000000000000000A9C4102" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="14" />
+			<Trait id="Valor" value="13" />
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Daring" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_4_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_4_1_name}Sarabammon" age="47" voice="softspoken" default_group="Ranged" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0010300A4000034F3A86A2D35201EA9984DB83042155C50F79CC99317EA1511900A526030AD5AB64000000000000000000000000000000000000000043547042" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Calculating" value="14" />
+			<Trait id="Commander" value="12" />
+			<Trait id="Roguery" value="12" />
+			<Trait id="Daring" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lady_4_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lady_4_1_name}Taloušēm" age="35" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0013C40A540000029987DDA6A4A42696279C74B7BC195B84C6A99A75607B8A750098660309888386000000000000000000000000000000000000000069242083" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Calculating" value="14" />
+			<Trait id="Commander" value="12" />
+			<Trait id="Roguery" value="12" />
+			<Trait id="Daring" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lady" />
+			<EquipmentSet id="misri_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_4_2" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_4_2_name}Pamin" age="38" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0023D80D0EFC3A16F999F5577F6FFB0B90B9FAC56923C00F6C7D9FF8A715BCAD0086F6030865AC6B00000000000000000000000000000000000000001EFC40C6" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Calculating" value="14" />
+			<Trait id="Commander" value="12" />
+			<Trait id="Roguery" value="12" />
+			<Trait id="Daring" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_4_3" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_4_3_name}Pambō" age="29" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0020B80E4EB43014C9AB5D5876A8B0A79C983C8CE900E489C7F5B77C798AA6BD00A776030A8437FB0000000000000000000000004AFC4086000000005B445105" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Calculating" value="14" />
+			<Trait id="Commander" value="12" />
+			<Trait id="Roguery" value="12" />
+			<Trait id="Daring" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_5_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_5_1_name}Pana" age="43" voice="softspoken" default_group="Ranged" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0013600FDE70300EB894246A34775339751E552244D675979E7287384ED79D9704DF26460D776886000000000000000000000000000000000000000015B49082" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="13" />
+			<Trait id="Tactics" value="13" />
+			<Trait id="Calculating" value="12" />
+			<Trait id="Cunning" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lady_5_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lady_5_1_name}Tasōni" age="38" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0005D80D140000047B96AA803D460D9873B588D9A366BB009F5743C5800C20970047860304493AF80000000000000000000000004AFC4086000000003E8C20C3" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="13" />
+			<Trait id="Tactics" value="13" />
+			<Trait id="Calculating" value="12" />
+			<Trait id="Cunning" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lady" />
+			<EquipmentSet id="misri_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_5_2" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_5_2_name}Panau" age="34" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="000098078C001144A8AD59168C474A5C97E65AA289996A83427CA579924B785903FC86350FFCDCBC000000000000000000000000000000000000000049F40042" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="13" />
+			<Trait id="Tactics" value="13" />
+			<Trait id="Calculating" value="12" />
+			<Trait id="Cunning" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="misr_lord_5_3" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_5_3_name}Panine" age="28" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="001BB80D1900090BF076560A8877FF7F38F0860F0090F043C4B6403F8CFFFE0000FF06030F80F0F100000000000000000000000000000000000000003BFC1002" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="13" />
+			<Trait id="Tactics" value="13" />
+			<Trait id="Calculating" value="12" />
+			<Trait id="Cunning" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_lord" />
+			<EquipmentSet id="misri_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+	
+	<NPCCharacter id="misr_lord_6_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=misr_lord_6_1_name}Pahor" age="44" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0023EC0FC0B419145C76C95B05969369A0BB7036B920BA5FFCC785838B6F75B900BC36030B8EAE7E0000000000000000000000004AFC4086000000002B744042" /></face>
+		<skills />
+		<Traits>
+			<Trait id="Manager" value="13" />
+			<Trait id="Commander" value="12" />
+			<Trait id="Politician" value="10" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="misri_king" />
+			<EquipmentSet id="misri_king_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+
+<NPCCharacter id="afriqiya_leader_cinithi" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_cinithi_name}Iulius Chinitius" age="31" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0020C40E40A014828978583B754A6A82D93A9677363C35859D6548A3489B78C300CD06030CAC7AAD0000000000000000000000004AFC408600000000539C9046"/></face>
+		<skills/>
+		<Traits>
+			<Trait id="Commander" value="10"/>
+			<Trait id="Valor" value="12"/>
+			<Trait id="BalancedFightingSkills" value="13"/>
+			<Trait id="Honor" value="1"/>
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="afriqi_lord"/>
+			<EquipmentSet id="afriqi_lord_civ" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqiya_leader_numidae" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_numidae_name}Iader Mastanes" age="44" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="000A20081ECC224FCE7485BAAA53EAD5915DB36D66996D18B5AC57976BCCC6A50089560308A7BF580000000000000000000000004AFC40860000000037143142"/></face>
+		<skills/>
+		<Traits>
+			<Trait id="Manager" value="11"/>
+			<Trait id="Politician" value="10"/>
+			<Trait id="BalancedFightingSkills" value="11"/>
+			<Trait id="Generosity" value="1"/>
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="afriqi_lord"/>
+			<EquipmentSet id="afriqi_lord_civ" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqiya_leader_mauri" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=afriqiya_leader_mauri_name}Masties Nubel" age="52" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="000D0008C0883509DF795D5C4DA2569BA8239862B3866420934C6D9D8A2767B5009776030989AFAC0000000000000000000000004AFC40860000000027347104"/></face>
+		<skills/>
+		<Traits>
+			<Trait id="Commander" value="15"/>
+			<Trait id="Politician" value="14"/>
+			<Trait id="Manager" value="13"/>
+			<Trait id="BalancedFightingSkills" value="12"/>
+			<Trait id="Honor" value="1"/>
+			<Trait id="Calculating" value="1"/>
+			<Trait id="Authoritarian" value="1"/>
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="afriqi_king"/>
+			<EquipmentSet id="afriqi_king_civ" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqiya_leader_gaetuli" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_gaetuli_name}Afer Iugur" age="27" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0020D40FC00019568B766244532367858759835C4171844A2793C5339194B89A0077760307973554000000000000000000000000000000000000000042F44042"/></face>
+		<skills/>
+		<Traits>
+			<Trait id="Commander" value="10"/>
+			<Trait id="Valor" value="12"/>
+			<Trait id="BalancedFightingSkills" value="13"/>
+			<Trait id="Honor" value="1"/>
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="afriqi_lord"/>
+			<EquipmentSet id="afriqi_lord_civ" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqiya_leader_austuriani" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_austuriani_name}Cabaon" age="30" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="001BC80FD20029D4B0756DC7E73391E83ED18336C8A3EA45F1FBF5347FE34E0E00BBA6030BDAB6550000000000000000000000000000000000000000056C1002"/></face>
+		<skills/>
+		<Traits>
+			<Trait id="Valor" value="14"/>
+			<Trait id="BalancedFightingSkills" value="13"/>
+			<Trait id="Commander" value="9"/>
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="berber_lord"/>
+			<EquipmentSet id="berber_lord_civ" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqiya_leader_macae" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_macae_name}Hanno Macae" age="25" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+		<face>
+		<BodyProperties version="4" key="0026A40FD8CC10930F7DCFFEB8FC7FD79AC8C9B1546CA00FFFC7B0FF8544C76903FF36350FCEFFFF00000000000000000000000000000000000000004FFC9144"/></face>
+		<skills/>
+		<Traits>
+			<Trait id="BalancedFightingSkills" value="13"/>
+			<Trait id="Calculating" value="1"/>
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="berber_lord"/>
+			<EquipmentSet id="berber_lord_civ" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+</NPCCharacters>

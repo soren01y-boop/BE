@@ -1,0 +1,1694 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Settlements><Settlement id="town_mongol_karakorum" name="{=mongol_karakorum}Karakorum" owner="Faction.clan_mongol_padeshah" posX="1480.000" posY="1296.000" culture="Culture.mongol" gate_posX="1482.945" gate_posY="1293.301" text="{=mongol_karakorum_description}The camp that became a city. Karakorum sits where the Orkhon runs out of the Khangai, and every spring the horde comes down to it with felt, horses and tribute. There is no wall; there are four gates to the four quarters of the world, and behind them the Khan's own court, the smiths, the caravan yards and a temple for every faith the merchants bring with them.">
+	<Components>
+		<Town id="town_comp_mongol_karakorum" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="khuzait_town_e" scene_name_1="khuzait_town_e" scene_name_2="khuzait_town_e" scene_name_3="khuzait_town_e0"/>
+		<Location id="arena" scene_name="arena_khuzait_a"/>
+		<Location id="tavern" scene_name="khuzait_tavern_a"/>
+		<Location id="lordshall" scene_name_1="khuzait_castle_keep_a_l1_interior" scene_name_2="khuzait_castle_keep_a_l2_interior" scene_name_3="khuzait_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="khuzait_dungeon_stealth"/>
+		<Location id="house_1" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_2" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_3" scene_name="khuzait_house_c_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement><Settlement id="town_mongol_otrar" name="{=mongol_otrar}Otrar" owner="Faction.clan_mongol_malek" posX="1592.000" posY="1288.000" culture="Culture.mongol" gate_posX="1589.357" gate_posY="1285.134" text="{=mongol_otrar_description}Otrar guards the Syr Darya where the caravan road from Khwarazm meets the steppe. Its walls are mud and its wealth is tolls: silk, silver, and the caravans that cross between the settled south and the grass. A town held by a clan whose loyalty is measured in the tax it forwards.">
+	<Components>
+		<Town id="town_comp_mongol_otrar" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="khuzait_town_004" scene_name_1="khuzait_town_004" scene_name_2="khuzait_town_004" scene_name_3="khuzait_town_004"/>
+		<Location id="arena" scene_name="arena_khuzait_a"/>
+		<Location id="tavern" scene_name="khuzait_tavern_a"/>
+		<Location id="lordshall" scene_name_1="khuzait_castle_keep_a_l1_interior" scene_name_2="khuzait_castle_keep_a_l2_interior" scene_name_3="khuzait_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="khuzait_dungeon_stealth"/>
+		<Location id="house_1" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_2" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_3" scene_name="khuzait_house_c_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement><Settlement id="castle_mongol_kucha" name="{=mongol_kucha}Kucha" owner="Faction.clan_mongol_padeshah" posX="1424.000" posY="1320.000" culture="Culture.mongol" gate_posX="1422.035" gate_posY="1320.667" text="{=mongol_kucha_description}Kucha lies on the northern rim of the Taklamakan, an oasis of orchards and irrigation canals on the Silk Road. Its people are farmers and caravan handlers, and its castle watches the passes toward the Tarim Basin. Whoever holds Kucha holds the road that runs east.">
+	<Components>
+		<Town id="castle_comp_mongol_kucha" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="khuzait_castle_002" scene_name_1="khuzait_castle_002" scene_name_2="khuzait_castle_002" scene_name_3="khuzait_castle_002"/>
+		<Location id="lordshall" scene_name_1="khuzait_castle_keep_a_l1_interior" scene_name_2="khuzait_castle_keep_a_l2_interior" scene_name_3="khuzait_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="khuzait_dungeon_stealth"/>
+	</Locations>
+</Settlement><Settlement id="village_mongol_chagatai" name="{=mongol_chagatai}Chagatai" posX="1464.000" posY="1248.000" culture="Culture.mongol" text="{=mongol_chagatai_description}A camp of herders below the mountains, where the grazing is good and the winter is not. Felt tents, horse lines, and a well that decides who owns the pasture.">
+	<Components>
+		<Village id="village_comp_mongol_chagatai" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mongol_sighnaq" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="khuzait_village_a" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_mongol_salkhit" name="{=mongol_salkhit}Salkhit" posX="1380.92" posY="1344.56" culture="Culture.mongol" text="{=mongol_salkhit_description}A wind-scoured village on the open grass. Its people keep sheep and a few horses, and they pay their lord in wool and in the young men who ride with his horde each spring.">
+	<Components>
+		<Village id="village_comp_mongol_salkhit" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_mongol_kucha" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="khuzait_village_l" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_mongol_zamiin" name="{=mongol_zamiin}Zamiin" posX="1408.000" posY="1288.000" culture="Culture.mongol" text="{=mongol_zamiin_description}A road village where the caravan track from the south crosses a shallow river. There is a ford, a smithy, and a market that fills for two weeks a year and is empty for the rest.">
+	<Components>
+		<Village id="village_comp_mongol_zamiin" village_type="VillageType.steppe_horse_ranch" hearth="1000" bound="Settlement.castle_mongol_kucha" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="khuzait_village_e" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_mongol_khara" name="{=mongol_khara}Khara" posX="1559.921" posY="1296.251" culture="Culture.mongol" text="{=mongol_khara_description}Black earth and black water: a herding camp at the edge of a salt marsh. Its families move twice a year and leave almost nothing behind them.">
+	<Components>
+		<Village id="village_comp_mongol_khara" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_mongol_otrar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="khuzait_village_l" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_mongol_hara" name="{=mongol_hara}Hara" posX="1568.000" posY="1248.000" culture="Culture.mongol" text="{=mongol_hara_description}A cluster of tents and a stone pen at the foot of a low ridge. The grazing is thin, the horses are hardy, and the men are known as riders before they are known as anything else.">
+	<Components>
+		<Village id="village_comp_mongol_hara" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_mongol_otrar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="khuzait_village_e" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="town_arab_medina" name="{=be_rashidun_medina}Medina" owner="Faction.clan_rashidun" posX="1086.600" posY="639.550" culture="Culture.arab" gate_posX="1089.230" gate_posY="637.4498" text="{=be_rashidun_medina_desc}Medina, the city of the Prophet and the seat of the Rashidun Caliphate. From here the armies of the faith marched into Syria and Iraq, and at Yarmouk and al-Qadisiyya the two great empires of that age were broken.">
+	<Components>
+		<Town id="town_comp_arab_medina" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_quba" name="{=be_village_rashidun_quba}Quba" posX="1062.000" posY="632.000" culture="Culture.arab" text="{=be_village_rashidun_quba_desc}A village in the Hijaz, bound to Medina. Its mosque was the first that the Prophet built after the Flight.">
+	<Components>
+		<Village id="village_comp_rashidun_quba" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_arab_medina" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_badr" name="{=be_village_rashidun_badr}Badr" posX="1104.000" posY="630.000" culture="Culture.arab" text="{=be_village_rashidun_badr_desc}A village in the Hijaz, bound to Medina. At its wells the believers won their first battle in the year 2.">
+	<Components>
+		<Village id="village_comp_rashidun_badr" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_arab_medina" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="town_afriqiya_utica" name="{=town_afriqiya_utica}Utica" owner="Faction.clan_cinithi" posX="414.480" posY="742.760" culture="Culture.berber" gate_posX="415.880" gate_posY="739.960" text="{=afriqiya_site_desc_town_afriqiya_utica}">
+		<Components>
+			<Town id="town_comp_town_afriqiya_utica" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="780">
+				<Buildings>
+					<Building id="building_settlement_fortifications" level="2"/>
+					<Building id="building_settlement_barracks" level="1"/>
+					<Building id="building_settlement_training_fields" level="1"/>
+					<Building id="building_settlement_guard_house" level="0"/>
+					<Building id="building_settlement_siege_workshop" level="1"/>
+					<Building id="building_settlement_tax_office" level="1"/>
+					<Building id="building_settlement_warehouse" level="1"/>
+					<Building id="building_settlement_marketplace" level="1"/>
+					<Building id="building_settlement_waterworks" level="2"/>
+					<Building id="building_settlement_mason" level="1"/>
+					<Building id="building_settlement_roads_and_paths" level="3"/>
+					<Building id="building_settlement_courthouse" level="0"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.town_complex">
+			<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+			<Location id="arena" scene_name="arena_aserai_a"/>
+			<Location id="tavern" scene_name="aserai_tavern_interior"/>
+			<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+			<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+			<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+			<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+		</Locations>
+		<CommonAreas>
+			<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+			<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		</CommonAreas>
+	</Settlement>
+<Settlement id="town_afriqiya_leptis_magna" name="{=town_afriqiya_leptis_magna}Leptis Magna" owner="Faction.clan_macae" posX="534.420" posY="694.790" culture="Culture.berber" gate_posX="535.820" gate_posY="691.990" text="{=afriqiya_site_desc_town_afriqiya_leptis_magna}">
+		<Components>
+			<Town id="town_comp_town_afriqiya_leptis_magna" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="780">
+				<Buildings>
+					<Building id="building_settlement_fortifications" level="2"/>
+					<Building id="building_settlement_barracks" level="1"/>
+					<Building id="building_settlement_training_fields" level="1"/>
+					<Building id="building_settlement_guard_house" level="0"/>
+					<Building id="building_settlement_siege_workshop" level="1"/>
+					<Building id="building_settlement_tax_office" level="1"/>
+					<Building id="building_settlement_warehouse" level="1"/>
+					<Building id="building_settlement_marketplace" level="1"/>
+					<Building id="building_settlement_waterworks" level="2"/>
+					<Building id="building_settlement_mason" level="1"/>
+					<Building id="building_settlement_roads_and_paths" level="3"/>
+					<Building id="building_settlement_courthouse" level="0"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.town_complex">
+			<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+			<Location id="arena" scene_name="arena_aserai_a"/>
+			<Location id="tavern" scene_name="aserai_tavern_interior"/>
+			<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+			<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+			<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+			<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+		</Locations>
+		<CommonAreas>
+			<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+			<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		</CommonAreas>
+	</Settlement>
+<Settlement id="castle_afriqiya_bulla_regia" name="{=castle_afriqiya_bulla_regia}Bulla Regia" owner="Faction.clan_ifriqiya_1" posX="459.010" posY="618.970" culture="Culture.berber" gate_posX="457.605" gate_posY="617.258" text="{=afriqiya_site_desc_castle_afriqiya_bulla_regia}">
+		<Components>
+			<Town id="castle_comp_castle_afriqiya_bulla_regia" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+				<Buildings>
+					<Building id="building_castle_fortifications" level="1"/>
+					<Building id="building_castle_barracks" level="1"/>
+					<Building id="building_castle_training_fields" level="1"/>
+					<Building id="building_castle_guard_house" level="0"/>
+					<Building id="building_castle_siege_workshop" level="1"/>
+					<Building id="building_castle_castallans_office" level="1"/>
+					<Building id="building_castle_granary" level="1"/>
+					<Building id="building_castle_craftmans_quarters" level="1"/>
+					<Building id="building_castle_farmlands" level="1"/>
+					<Building id="building_castle_mason" level="1"/>
+					<Building id="building_castle_roads_and_paths" level="1"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.castle_complex">
+			<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+			<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		</Locations>
+	</Settlement>
+<Settlement id="castle_afriqiya_zama" name="{=castle_afriqiya_zama}Zama" owner="Faction.clan_ifriqiya_1" posX="285.020" posY="548.360" culture="Culture.berber" gate_posX="283.615" gate_posY="546.648" text="{=afriqiya_site_desc_castle_afriqiya_zama}">
+		<Components>
+			<Town id="castle_comp_castle_afriqiya_zama" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+				<Buildings>
+					<Building id="building_castle_fortifications" level="1"/>
+					<Building id="building_castle_barracks" level="1"/>
+					<Building id="building_castle_training_fields" level="1"/>
+					<Building id="building_castle_guard_house" level="0"/>
+					<Building id="building_castle_siege_workshop" level="1"/>
+					<Building id="building_castle_castallans_office" level="1"/>
+					<Building id="building_castle_granary" level="1"/>
+					<Building id="building_castle_craftmans_quarters" level="1"/>
+					<Building id="building_castle_farmlands" level="1"/>
+					<Building id="building_castle_mason" level="1"/>
+					<Building id="building_castle_roads_and_paths" level="1"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.castle_complex">
+			<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+			<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		</Locations>
+	</Settlement>
+<Settlement id="town_afriqiya_hippo_regius" name="{=town_afriqiya_hippo_regius}Hippo Regius" owner="Faction.clan_mauri" posX="200.060" posY="667.190" culture="Culture.berber" gate_posX="201.460" gate_posY="664.390" text="{=afriqiya_site_desc_town_afriqiya_hippo_regius}">
+		<Components>
+			<Town id="town_comp_town_afriqiya_hippo_regius" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="780">
+				<Buildings>
+					<Building id="building_settlement_fortifications" level="2"/>
+					<Building id="building_settlement_barracks" level="1"/>
+					<Building id="building_settlement_training_fields" level="1"/>
+					<Building id="building_settlement_guard_house" level="0"/>
+					<Building id="building_settlement_siege_workshop" level="1"/>
+					<Building id="building_settlement_tax_office" level="1"/>
+					<Building id="building_settlement_warehouse" level="1"/>
+					<Building id="building_settlement_marketplace" level="1"/>
+					<Building id="building_settlement_waterworks" level="2"/>
+					<Building id="building_settlement_mason" level="1"/>
+					<Building id="building_settlement_roads_and_paths" level="3"/>
+					<Building id="building_settlement_courthouse" level="0"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.town_complex">
+			<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+			<Location id="arena" scene_name="arena_aserai_a"/>
+			<Location id="tavern" scene_name="aserai_tavern_interior"/>
+			<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+			<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+			<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+			<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+		</Locations>
+		<CommonAreas>
+			<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+			<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		</CommonAreas>
+	</Settlement>
+<Settlement id="town_afriqiya_cirta" name="{=town_afriqiya_cirta}Cirta" owner="Faction.clan_numidae" posX="105.670" posY="677.750" culture="Culture.berber" gate_posX="107.070" gate_posY="674.950" text="{=afriqiya_site_desc_town_afriqiya_cirta}">
+		<Components>
+			<Town id="town_comp_town_afriqiya_cirta" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="780">
+				<Buildings>
+					<Building id="building_settlement_fortifications" level="2"/>
+					<Building id="building_settlement_barracks" level="1"/>
+					<Building id="building_settlement_training_fields" level="1"/>
+					<Building id="building_settlement_guard_house" level="0"/>
+					<Building id="building_settlement_siege_workshop" level="1"/>
+					<Building id="building_settlement_tax_office" level="1"/>
+					<Building id="building_settlement_warehouse" level="1"/>
+					<Building id="building_settlement_marketplace" level="1"/>
+					<Building id="building_settlement_waterworks" level="2"/>
+					<Building id="building_settlement_mason" level="1"/>
+					<Building id="building_settlement_roads_and_paths" level="3"/>
+					<Building id="building_settlement_courthouse" level="0"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.town_complex">
+			<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+			<Location id="arena" scene_name="arena_aserai_a"/>
+			<Location id="tavern" scene_name="aserai_tavern_interior"/>
+			<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+			<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+			<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+			<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+		</Locations>
+		<CommonAreas>
+			<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+			<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		</CommonAreas>
+	</Settlement>
+<Settlement id="castle_afriqiya_theveste" name="{=castle_afriqiya_theveste}Theveste" owner="Faction.clan_numidae" posX="64.850" posY="558.400" culture="Culture.berber" gate_posX="63.445" gate_posY="556.688" text="{=afriqiya_site_desc_castle_afriqiya_theveste}">
+		<Components>
+			<Town id="castle_comp_castle_afriqiya_theveste" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+				<Buildings>
+					<Building id="building_castle_fortifications" level="1"/>
+					<Building id="building_castle_barracks" level="1"/>
+					<Building id="building_castle_training_fields" level="1"/>
+					<Building id="building_castle_guard_house" level="0"/>
+					<Building id="building_castle_siege_workshop" level="1"/>
+					<Building id="building_castle_castallans_office" level="1"/>
+					<Building id="building_castle_granary" level="1"/>
+					<Building id="building_castle_craftmans_quarters" level="1"/>
+					<Building id="building_castle_farmlands" level="1"/>
+					<Building id="building_castle_mason" level="1"/>
+					<Building id="building_castle_roads_and_paths" level="1"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.castle_complex">
+			<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+			<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		</Locations>
+	</Settlement>
+<Settlement id="castle_afriqiya_lambaesis" name="{=castle_afriqiya_lambaesis}Lambaesis" owner="Faction.clan_gaetuli" posX="107.640" posY="465.150" culture="Culture.berber" gate_posX="106.235" gate_posY="463.438" text="{=afriqiya_site_desc_castle_afriqiya_lambaesis}">
+		<Components>
+			<Town id="castle_comp_castle_afriqiya_lambaesis" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+				<Buildings>
+					<Building id="building_castle_fortifications" level="1"/>
+					<Building id="building_castle_barracks" level="1"/>
+					<Building id="building_castle_training_fields" level="1"/>
+					<Building id="building_castle_guard_house" level="0"/>
+					<Building id="building_castle_siege_workshop" level="1"/>
+					<Building id="building_castle_castallans_office" level="1"/>
+					<Building id="building_castle_granary" level="1"/>
+					<Building id="building_castle_craftmans_quarters" level="1"/>
+					<Building id="building_castle_farmlands" level="1"/>
+					<Building id="building_castle_mason" level="1"/>
+					<Building id="building_castle_roads_and_paths" level="1"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.castle_complex">
+			<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+			<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		</Locations>
+	</Settlement>
+<Settlement id="castle_afriqiya_oea" name="{=castle_afriqiya_oea}Oea / Tripoli" owner="Faction.clan_austuriani" posX="354.760" posY="438.250" culture="Culture.berber" gate_posX="353.355" gate_posY="436.538" text="{=afriqiya_site_desc_castle_afriqiya_oea}">
+		<Components>
+			<Town id="castle_comp_castle_afriqiya_oea" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+				<Buildings>
+					<Building id="building_castle_fortifications" level="1"/>
+					<Building id="building_castle_barracks" level="1"/>
+					<Building id="building_castle_training_fields" level="1"/>
+					<Building id="building_castle_guard_house" level="0"/>
+					<Building id="building_castle_siege_workshop" level="1"/>
+					<Building id="building_castle_castallans_office" level="1"/>
+					<Building id="building_castle_granary" level="1"/>
+					<Building id="building_castle_craftmans_quarters" level="1"/>
+					<Building id="building_castle_farmlands" level="1"/>
+					<Building id="building_castle_mason" level="1"/>
+					<Building id="building_castle_roads_and_paths" level="1"/>
+				</Buildings>
+			</Town>
+		</Components>
+		<Locations complex_template="LocationComplexTemplate.castle_complex">
+			<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+			<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		</Locations>
+	</Settlement>
+<Settlement id="village_afriqiya_thugga" name="{=village_afriqiya_thugga}Thugga (Dougga)" posX="454.555" posY="774.430" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thugga}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_thugga" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_africa_carthago" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_thuburbo_maius" name="{=village_afriqiya_thuburbo_maius}Thuburbo Maius" posX="482.846" posY="768.445" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thuburbo_maius}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_thuburbo_maius" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_africa_carthago" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_hadrumetum" name="{=village_afriqiya_hadrumetum}Hadrumetum" posX="447.857" posY="817.313" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_hadrumetum}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_hadrumetum" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_africa_carthago" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_thysdrus" name="{=village_afriqiya_thysdrus}Thysdrus" posX="478.000" posY="811.000" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thysdrus}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_thysdrus" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_africa_carthago" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_sufetula" name="{=village_afriqiya_sufetula}Sufetula" posX="430.997" posY="807.173" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_sufetula}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_sufetula" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_africa_carthago" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_tiddis" name="{=village_afriqiya_tiddis}Tiddis" posX="121.860" posY="648.987" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_tiddis}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_tiddis" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_afriqiya_cirta" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_ammaedara" name="{=village_afriqiya_ammaedara}Ammaedara" posX="96.850" posY="558.400" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_ammaedara}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_ammaedara" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_afriqiya_theveste" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_thagaste" name="{=village_afriqiya_thagaste}Thagaste" posX="182.86" posY="633.93" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thagaste}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_thagaste" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_afriqiya_hippo_regius" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_madauros" name="{=village_afriqiya_madauros}Madauros" posX="232.960" posY="666.050" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_madauros}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_madauros" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_afriqiya_hippo_regius" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_thamugadi" name="{=village_afriqiya_thamugadi}Thamugadi" posX="139.640" posY="465.150" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thamugadi}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_thamugadi" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_afriqiya_lambaesis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_sabratha" name="{=village_afriqiya_sabratha}Sabratha" posX="318.760" posY="438.250" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_sabratha}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_sabratha" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_afriqiya_oea" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_gholaia" name="{=village_afriqiya_gholaia}Gholaia (Bu Njem)" posX="386.760" posY="438.250" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_gholaia}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_gholaia" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_afriqiya_oea" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_ghirza" name="{=village_afriqiya_ghirza}Ghirza" posX="567.500" posY="695.480" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_ghirza}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_ghirza" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_afriqiya_leptis_magna" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_tacape" name="{=village_afriqiya_tacape}Tacape" posX="535.500" posY="659.480" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_tacape}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_tacape" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_afriqiya_leptis_magna" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_gigthis" name="{=village_afriqiya_gigthis}Gigthis" posX="499.500" posY="695.480" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_gigthis}">
+	<Components>
+		<Village id="village_comp_village_afriqiya_gigthis" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_afriqiya_leptis_magna" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="town_mongol_avarga" name="{=town_mongol_avarga}Avarga" owner="Faction.clan_mongol_padeshah" posX="1549.687" posY="1342.147" culture="Culture.mongol" gate_posX="1552.632" gate_posY="1339.448" text="{=town_mongol_avarga_desc}">
+	<Components>
+		<Town id="town_comp_town_mongol_avarga" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="khuzait_town_e" scene_name_1="khuzait_town_e" scene_name_2="khuzait_town_e" scene_name_3="khuzait_town_e0"/>
+		<Location id="arena" scene_name="arena_khuzait_a"/>
+		<Location id="tavern" scene_name="khuzait_tavern_a"/>
+		<Location id="lordshall" scene_name_1="khuzait_castle_keep_a_l1_interior" scene_name_2="khuzait_castle_keep_a_l2_interior" scene_name_3="khuzait_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="khuzait_dungeon_stealth"/>
+		<Location id="house_1" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_2" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_3" scene_name="khuzait_house_c_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_mongol_kherlen" name="{=village_mongol_kherlen}Kherlen Pastures" posX="1326.360" posY="1344.184" culture="Culture.mongol" text="{=village_mongol_kherlen_desc}">
+	<Components>
+		<Village id="village_comp_village_mongol_kherlen" village_type="VillageType.steppe_horse_ranch" hearth="1000" bound="Settlement.town_mongol_avarga" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="khuzait_village_e" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="castle_mongol_onon" name="{=castle_mongol_onon}Onon Watch" owner="Faction.clan_mongol_padeshah" posX="1250.070" posY="1370.220" culture="Culture.mongol" gate_posX="1248.105" gate_posY="1370.887" text="{=castle_mongol_onon_desc}">
+	<Components>
+		<Town id="castle_comp_castle_mongol_onon" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="khuzait_castle_002" scene_name_1="khuzait_castle_002" scene_name_2="khuzait_castle_002" scene_name_3="khuzait_castle_002"/>
+		<Location id="lordshall" scene_name_1="khuzait_castle_keep_a_l1_interior" scene_name_2="khuzait_castle_keep_a_l2_interior" scene_name_3="khuzait_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="khuzait_dungeon_stealth"/>
+	</Locations>
+</Settlement><Settlement id="village_mongol_ongon" name="{=village_mongol_ongon}Ongon Pasture" posX="1465.680" posY="1359.710" culture="Culture.mongol" text="{=village_mongol_ongon_desc}">
+	<Components>
+		<Village id="village_comp_village_mongol_ongon" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_mongol_onon" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="khuzait_village_l" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="town_mongol_sighnaq" name="{=town_mongol_sighnaq}Sighnaq" owner="Faction.clan_mongol_jalair" posX="1526.620" posY="1251.690" culture="Culture.mongol" gate_posX="1523.977" gate_posY="1248.824" text="{=town_mongol_sighnaq_desc}">
+	<Components>
+		<Town id="town_comp_town_mongol_sighnaq" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="khuzait_town_004" scene_name_1="khuzait_town_004" scene_name_2="khuzait_town_004" scene_name_3="khuzait_town_004"/>
+		<Location id="arena" scene_name="arena_khuzait_a"/>
+		<Location id="tavern" scene_name="khuzait_tavern_a"/>
+		<Location id="lordshall" scene_name_1="khuzait_castle_keep_a_l1_interior" scene_name_2="khuzait_castle_keep_a_l2_interior" scene_name_3="khuzait_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="khuzait_dungeon_stealth"/>
+		<Location id="house_1" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_2" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_3" scene_name="khuzait_house_c_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement><Settlement id="castle_mongol_taraz" name="{=castle_mongol_taraz}Taraz" owner="Faction.clan_mongol_arulad" posX="1448.850" posY="1227.730" culture="Culture.mongol" gate_posX="1446.885" gate_posY="1228.397" text="{=castle_mongol_taraz_desc}">
+	<Components>
+		<Town id="castle_comp_castle_mongol_taraz" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="khuzait_castle_002" scene_name_1="khuzait_castle_002" scene_name_2="khuzait_castle_002" scene_name_3="khuzait_castle_002"/>
+		<Location id="lordshall" scene_name_1="khuzait_castle_keep_a_l1_interior" scene_name_2="khuzait_castle_keep_a_l2_interior" scene_name_3="khuzait_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="khuzait_dungeon_stealth"/>
+	</Locations>
+</Settlement><Settlement id="village_mongol_talas" name="{=village_mongol_talas}Talas" posX="1500.550" posY="1198.730" culture="Culture.mongol" text="{=village_mongol_talas_desc}">
+	<Components>
+		<Village id="village_comp_village_mongol_talas" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_mongol_taraz" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="khuzait_village_a" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="town_mongol_jand" name="{=town_mongol_jand}Jand" owner="Faction.clan_mongol_malek" posX="1558.970" posY="1221.840" culture="Culture.mongol" gate_posX="1556.327" gate_posY="1218.974" text="{=town_mongol_jand_desc}">
+	<Components>
+		<Town id="town_comp_town_mongol_jand" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="khuzait_town_004" scene_name_1="khuzait_town_004" scene_name_2="khuzait_town_004" scene_name_3="khuzait_town_004"/>
+		<Location id="arena" scene_name="arena_khuzait_a"/>
+		<Location id="tavern" scene_name="khuzait_tavern_a"/>
+		<Location id="lordshall" scene_name_1="khuzait_castle_keep_a_l1_interior" scene_name_2="khuzait_castle_keep_a_l2_interior" scene_name_3="khuzait_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="khuzait_dungeon_stealth"/>
+		<Location id="house_1" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_2" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_3" scene_name="khuzait_house_c_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement><Settlement id="castle_mongol_almaliq" name="{=castle_mongol_almaliq}Almaliq" owner="Faction.clan_mongol_suldus" posX="1629.932" posY="1234.026" culture="Culture.mongol" gate_posX="1627.967" gate_posY="1234.693" text="{=castle_mongol_almaliq_desc}">
+	<Components>
+		<Town id="castle_comp_castle_mongol_almaliq" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="khuzait_castle_002" scene_name_1="khuzait_castle_002" scene_name_2="khuzait_castle_002" scene_name_3="khuzait_castle_002"/>
+		<Location id="lordshall" scene_name_1="khuzait_castle_keep_a_l1_interior" scene_name_2="khuzait_castle_keep_a_l2_interior" scene_name_3="khuzait_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="khuzait_dungeon_stealth"/>
+	</Locations>
+</Settlement><Settlement id="town_mongol_yarkand" name="{=town_mongol_yarkand}Yarkand" owner="Faction.clan_mongol_besud" posX="1629.150" posY="1169.720" culture="Culture.mongol" gate_posX="1626.507" gate_posY="1166.854" text="{=town_mongol_yarkand_desc}">
+	<Components>
+		<Town id="town_comp_town_mongol_yarkand" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="khuzait_town_004" scene_name_1="khuzait_town_004" scene_name_2="khuzait_town_004" scene_name_3="khuzait_town_004"/>
+		<Location id="arena" scene_name="arena_khuzait_a"/>
+		<Location id="tavern" scene_name="khuzait_tavern_a"/>
+		<Location id="lordshall" scene_name_1="khuzait_castle_keep_a_l1_interior" scene_name_2="khuzait_castle_keep_a_l2_interior" scene_name_3="khuzait_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="khuzait_dungeon_stealth"/>
+		<Location id="house_1" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_2" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_3" scene_name="khuzait_house_c_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_mongol_khotan" name="{=village_mongol_khotan}Khotan Road" posX="1517.743" posY="1172.267" culture="Culture.mongol" text="{=village_mongol_khotan_desc}">
+	<Components>
+		<Village id="village_comp_village_mongol_khotan" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mongol_yarkand" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="khuzait_village_a" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="castle_mongol_beshbalik" name="{=castle_mongol_beshbalik}Beshbalik" owner="Faction.clan_mongol_jalair" posX="1591.742" posY="1122.036" culture="Culture.mongol" gate_posX="1589.777" gate_posY="1122.703" text="{=castle_mongol_beshbalik_desc}">
+	<Components>
+		<Town id="castle_comp_castle_mongol_beshbalik" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="khuzait_castle_002" scene_name_1="khuzait_castle_002" scene_name_2="khuzait_castle_002" scene_name_3="khuzait_castle_002"/>
+		<Location id="lordshall" scene_name_1="khuzait_castle_keep_a_l1_interior" scene_name_2="khuzait_castle_keep_a_l2_interior" scene_name_3="khuzait_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="khuzait_dungeon_stealth"/>
+	</Locations>
+</Settlement><Settlement id="village_mongol_ili" name="{=village_mongol_ili}Ili Pastures" posX="1472.810" posY="1135.680" culture="Culture.mongol" text="{=village_mongol_ili_desc}">
+	<Components>
+		<Village id="village_comp_village_mongol_ili" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_mongol_beshbalik" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="khuzait_village_l" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="town_mongol_samarkand" name="{=town_mongol_samarkand}Samarkand" owner="Faction.clan_mongol_padeshah" posX="1641.640" posY="1072.110" culture="Culture.mongol" gate_posX="1638.997" gate_posY="1069.244" text="{=town_mongol_samarkand_desc}">
+	<Components>
+		<Town id="town_comp_town_mongol_samarkand" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="khuzait_town_004" scene_name_1="khuzait_town_004" scene_name_2="khuzait_town_004" scene_name_3="khuzait_town_004"/>
+		<Location id="arena" scene_name="arena_khuzait_a"/>
+		<Location id="tavern" scene_name="khuzait_tavern_a"/>
+		<Location id="lordshall" scene_name_1="khuzait_castle_keep_a_l1_interior" scene_name_2="khuzait_castle_keep_a_l2_interior" scene_name_3="khuzait_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="khuzait_dungeon_stealth"/>
+		<Location id="house_1" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_2" scene_name="khuzait_house_c_interior_a_house"/>
+		<Location id="house_3" scene_name="khuzait_house_c_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_mongol_karakorum_01" name="{=Settlements.Settlement.name.village_mongol_karakorum_01}Karakorum South" posX="1480.000" posY="1276.000" culture="Culture.mongol" text="{=Village.description.village_mongol_karakorum_01}A small settlement serving the surrounding countryside near Karakorum.">
+    <Components>
+      <Village id="village_comp_mongol_karakorum_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mongol_karakorum" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+    </Components>
+    <Locations complex_template="LocationComplexTemplate.village_complex">
+      <Location id="village_center" scene_name="khuzait_village_a" max_prosperity="1000"/>
+    </Locations>
+    <CommonAreas>
+      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+    </CommonAreas>
+  </Settlement>
+  <Settlement id="village_mongol_karakorum_02" name="{=Settlements.Settlement.name.village_mongol_karakorum_02}Karakorum Southeast" posX="1500.000" posY="1290.000" culture="Culture.mongol" text="{=Village.description.village_mongol_karakorum_02}A small settlement serving the surrounding countryside near Karakorum.">
+    <Components>
+      <Village id="village_comp_mongol_karakorum_02" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mongol_karakorum" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+    </Components>
+    <Locations complex_template="LocationComplexTemplate.village_complex">
+      <Location id="village_center" scene_name="khuzait_village_a" max_prosperity="1000"/>
+    </Locations>
+    <CommonAreas>
+      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+    </CommonAreas>
+  </Settlement>
+  <Settlement id="village_mongol_karakorum_03" name="{=Settlements.Settlement.name.village_mongol_karakorum_03}Karakorum Northeast" posX="1494.000" posY="1312.000" culture="Culture.mongol" text="{=Village.description.village_mongol_karakorum_03}A small settlement serving the surrounding countryside near Karakorum.">
+    <Components>
+      <Village id="village_comp_mongol_karakorum_03" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_mongol_karakorum" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+    </Components>
+    <Locations complex_template="LocationComplexTemplate.village_complex">
+      <Location id="village_center" scene_name="khuzait_village_l" max_prosperity="1000"/>
+    </Locations>
+    <CommonAreas>
+      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+    </CommonAreas>
+  </Settlement>
+  <Settlement id="village_mongol_jand_01" name="{=Settlements.Settlement.name.village_mongol_jand_01}Jand Northwest" posX="1543.000" posY="1233.800" culture="Culture.mongol" text="{=Village.description.village_mongol_jand_01}A small settlement serving the surrounding countryside near Jand.">
+    <Components>
+      <Village id="village_comp_mongol_jand_01" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_mongol_jand" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+    </Components>
+    <Locations complex_template="LocationComplexTemplate.village_complex">
+      <Location id="village_center" scene_name="khuzait_village_e" max_prosperity="1000"/>
+    </Locations>
+    <CommonAreas>
+      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+    </CommonAreas>
+  </Settlement>
+  <Settlement id="village_mongol_jand_02" name="{=Settlements.Settlement.name.village_mongol_jand_02}Jand Southwest" posX="1543.000" posY="1207.800" culture="Culture.mongol" text="{=Village.description.village_mongol_jand_02}A small settlement serving the surrounding countryside near Jand.">
+    <Components>
+      <Village id="village_comp_mongol_jand_02" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mongol_jand" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+    </Components>
+    <Locations complex_template="LocationComplexTemplate.village_complex">
+      <Location id="village_center" scene_name="khuzait_village_a" max_prosperity="1000"/>
+    </Locations>
+    <CommonAreas>
+      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+    </CommonAreas>
+  </Settlement>
+  <Settlement id="village_mongol_jand_03" name="{=Settlements.Settlement.name.village_mongol_jand_03}Jand South" posX="1565.000" posY="1201.800" culture="Culture.mongol" text="{=Village.description.village_mongol_jand_03}A small settlement serving the surrounding countryside near Jand.">
+    <Components>
+      <Village id="village_comp_mongol_jand_03" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mongol_jand" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+    </Components>
+    <Locations complex_template="LocationComplexTemplate.village_complex">
+      <Location id="village_center" scene_name="khuzait_village_a" max_prosperity="1000"/>
+    </Locations>
+    <CommonAreas>
+      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+    </CommonAreas>
+  </Settlement>
+  <Settlement id="village_mongol_samarkand_01" name="{=Settlements.Settlement.name.village_mongol_samarkand_01}Samarkand South" posX="1641.600" posY="1052.100" culture="Culture.mongol" text="{=Village.description.village_mongol_samarkand_01}A small settlement serving the surrounding countryside near Samarkand.">
+    <Components>
+      <Village id="village_comp_mongol_samarkand_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mongol_samarkand" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+    </Components>
+    <Locations complex_template="LocationComplexTemplate.village_complex">
+      <Location id="village_center" scene_name="khuzait_village_a" max_prosperity="1000"/>
+    </Locations>
+    <CommonAreas>
+      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+    </CommonAreas>
+  </Settlement>
+  <Settlement id="village_mongol_samarkand_02" name="{=Settlements.Settlement.name.village_mongol_samarkand_02}Samarkand Southeast" posX="1626.423" posY="1088.457" culture="Culture.mongol" text="{=Village.description.village_mongol_samarkand_02}A small settlement serving the surrounding countryside near Samarkand.">
+    <Components>
+      <Village id="village_comp_mongol_samarkand_02" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mongol_samarkand" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+    </Components>
+    <Locations complex_template="LocationComplexTemplate.village_complex">
+      <Location id="village_center" scene_name="khuzait_village_a" max_prosperity="1000"/>
+    </Locations>
+    <CommonAreas>
+      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+    </CommonAreas>
+  </Settlement>
+  <Settlement id="village_mongol_samarkand_03" name="{=Settlements.Settlement.name.village_mongol_samarkand_03}Samarkand Northeast" posX="1646.443" posY="1104.337" culture="Culture.mongol" text="{=Village.description.village_mongol_samarkand_03}A small settlement serving the surrounding countryside near Samarkand.">
+    <Components>
+      <Village id="village_comp_mongol_samarkand_03" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mongol_samarkand" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+    </Components>
+    <Locations complex_template="LocationComplexTemplate.village_complex">
+      <Location id="village_center" scene_name="khuzait_village_a" max_prosperity="1000"/>
+    </Locations>
+    <CommonAreas>
+      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+    </CommonAreas>
+  </Settlement>
+  <Settlement id="village_mongol_almaliq_01" name="{=Settlements.Settlement.name.village_mongol_almaliq_01}Almaliq West" posX="1610.400" posY="1233.600" culture="Culture.mongol" text="{=Village.description.village_mongol_almaliq_01}A small settlement serving the surrounding countryside near Almaliq.">
+    <Components>
+      <Village id="village_comp_mongol_almaliq_01" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_mongol_almaliq" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+    </Components>
+    <Locations complex_template="LocationComplexTemplate.village_complex">
+      <Location id="village_center" scene_name="khuzait_village_e" max_prosperity="1000"/>
+    </Locations>
+    <CommonAreas>
+      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+    </CommonAreas>
+  </Settlement>
+  <Settlement id="village_mongol_almaliq_02" name="{=Settlements.Settlement.name.village_mongol_almaliq_02}Almaliq Southwest" posX="1624.417" posY="1212.901" culture="Culture.mongol" text="{=Village.description.village_mongol_almaliq_02}A small settlement serving the surrounding countryside near Almaliq.">
+    <Components>
+      <Village id="village_comp_mongol_almaliq_02" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_mongol_almaliq" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+    </Components>
+    <Locations complex_template="LocationComplexTemplate.village_complex">
+      <Location id="village_center" scene_name="khuzait_village_e" max_prosperity="1000"/>
+    </Locations>
+    <CommonAreas>
+      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+    </CommonAreas>
+  </Settlement>
+  <Settlement id="village_mongol_almaliq_03" name="{=Settlements.Settlement.name.village_mongol_almaliq_03}Almaliq Southeast" posX="1647.927" posY="1213.501" culture="Culture.mongol" text="{=Village.description.village_mongol_almaliq_03}A small settlement serving the surrounding countryside near Almaliq.">
+    <Components>
+      <Village id="village_comp_mongol_almaliq_03" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_mongol_almaliq" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+    </Components>
+    <Locations complex_template="LocationComplexTemplate.village_complex">
+      <Location id="village_center" scene_name="khuzait_village_e" max_prosperity="1000"/>
+    </Locations>
+    <CommonAreas>
+      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+    </CommonAreas>
+  </Settlement>
+<Settlement id="village_barqa_ammonium_01" name="{=village_name_village_barqa_ammonium_01}Aghurmi" posX="777.846" posY="716.548" culture="Culture.berber" text="{=fa_mx_more_3595fcbe390b8aff2a31}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_barqa_ammonium_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_africa_ammonium" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_barqa_ammonium_02" name="{=village_name_village_barqa_ammonium_02}Umm el-Obeid" posX="816.042" posY="676.559" culture="Culture.berber" text="{=fa_mx_more_e9b308126285bf4e487e}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_barqa_ammonium_02" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_africa_ammonium" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_bulla_regia_01" name="{=village_name_village_afriqiya_bulla_regia_01}Simitthus" posX="486.723" posY="602.970" culture="Culture.berber" text="{=fa_mx_more_87adca11eaffc8c0c7f4}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_afriqiya_bulla_regia_01" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.castle_afriqiya_bulla_regia" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_bulla_regia_02" name="{=village_name_village_afriqiya_bulla_regia_02}Chemtou" posX="427.833" posY="636.970" culture="Culture.berber" text="{=fa_mx_more_d4635fb6c6a1b92b60a0}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_afriqiya_bulla_regia_02" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_afriqiya_bulla_regia" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_zama_01" name="{=village_name_village_afriqiya_zama_01}Maktar" posX="317.020" posY="548.360" culture="Culture.berber" text="{=fa_mx_more_ce6bd148d4942145da50}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_afriqiya_zama_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_afriqiya_zama" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_zama_02" name="{=village_name_village_afriqiya_zama_02}Sicca Veneria" posX="249.020" posY="548.360" culture="Culture.berber" text="{=fa_mx_more_cd6da08654e0cf54f288}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_afriqiya_zama_02" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.castle_afriqiya_zama" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_barqa_paraetonium_01" name="{=village_name_village_barqa_paraetonium_01}Umm er-Rakham" posX="835.094" posY="732.799" culture="Culture.berber" text="{=fa_mx_more_bc9ddcc758879f85991e}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_barqa_paraetonium_01" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_ere_paraetonium" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_barqa_paraetonium_02" name="{=village_name_village_barqa_paraetonium_02}Baqbaq" posX="807.445" posY="735.914" culture="Culture.berber" text="{=fa_mx_more_840ed3c2ef68cdcc2222}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_barqa_paraetonium_02" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_ere_paraetonium" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_utica_01" name="{=village_name_village_afriqiya_utica_01}Thuburbo Minus" posX="421.697" posY="711.036" culture="Culture.berber" text="{=fa_mx_more_44def7536adf1e5e50f6}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_afriqiya_utica_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_afriqiya_utica" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_afriqiya_utica_02" name="{=village_name_village_afriqiya_utica_02}Tunes" posX="384.87" posY="764.16" culture="Culture.berber" text="{=fa_mx_more_8e90acfb02a68cb5fb17}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_afriqiya_utica_02" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_afriqiya_utica" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_barqa_ptolemais_01" name="{=village_name_village_barqa_ptolemais_01}Balagrae" posX="709.72" posY="728.79" culture="Culture.berber" text="{=fa_mx_more_39cbc8edbdfb51bda54f}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_barqa_ptolemais_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_ptolemais" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_barqa_ptolemais_02" name="{=village_name_village_barqa_ptolemais_02}Berenice" posX="711.817" posY="746.881" culture="Culture.berber" text="{=fa_mx_more_7a6e800e98ba2d749643}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_barqa_ptolemais_02" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_ere_ptolemais" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_geat_hrafnsholt_01" name="{=geat_name_village_geat_hrafnsholt_01}Kveldvik" posX="532.900" posY="1362.900" culture="Culture.nordic" text="{=fa_mx_more_19920d57e36c4930a8f5}A Nordic village of the Geats.">
+	<Components>
+		<Village id="village_comp_geat_hrafnsholt_01" village_type="VillageType.lumberjack" hearth="1000" gate_rotation="0.758" bound="Settlement.town_geat_hrafnsholt" background_crop_position="0.0" background_mesh="gui_bg_village_sturgia" wait_mesh="wait_sturgia_village" castle_background_mesh="gui_bg_castle_sturgia"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_manarmanis" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_geat_hrafnsholt_02" name="{=geat_name_village_geat_hrafnsholt_02}Haukadal" posX="500.300" posY="1347.700" culture="Culture.nordic" text="{=fa_mx_more_180c3b90cd40949cfec1}A Nordic village of the Geats.">
+	<Components>
+		<Village id="village_comp_geat_hrafnsholt_02" village_type="VillageType.cattle_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.town_geat_hrafnsholt" background_crop_position="0.0" background_mesh="gui_bg_village_sturgia" wait_mesh="wait_sturgia_village" castle_background_mesh="gui_bg_castle_sturgia"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_manarmanis" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_geat_skjoldborg_01" name="{=geat_name_village_geat_skjoldborg_01}Lindholt" posX="430.22" posY="1334.39" culture="Culture.nordic" text="{=fa_mx_more_980bfd8e093106fd6c35}A Nordic village of the Geats.">
+	<Components>
+		<Village id="village_comp_geat_skjoldborg_01" village_type="VillageType.sheep_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.castle_geat_skjoldborg" background_crop_position="0.0" background_mesh="gui_bg_village_sturgia" wait_mesh="wait_sturgia_village" castle_background_mesh="gui_bg_castle_sturgia"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_manarmanis" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_geat_skjoldborg_02" name="{=geat_name_village_geat_skjoldborg_02}Sunnavellir" posX="448.400" posY="1345.800" culture="Culture.nordic" text="{=fa_mx_more_13c3c32c0c574e760898}A Nordic village of the Geats.">
+	<Components>
+		<Village id="village_comp_geat_skjoldborg_02" village_type="VillageType.wheat_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.castle_geat_skjoldborg" background_crop_position="0.0" background_mesh="gui_bg_village_sturgia" wait_mesh="wait_sturgia_village" castle_background_mesh="gui_bg_castle_sturgia"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_manarmanis" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_geat_bjornvik_01" name="{=geat_name_village_geat_bjornvik_01}Ulvagerdi" posX="393.086" posY="1295.374" culture="Culture.nordic" text="{=fa_mx_more_ff0a49c855e25f1ad80c}A Nordic village of the Geats.">
+	<Components>
+		<Village id="village_comp_geat_bjornvik_01" village_type="VillageType.trapper" hearth="1000" gate_rotation="0.758" bound="Settlement.town_geat_bjornvik" background_crop_position="0.0" background_mesh="gui_bg_village_sturgia" wait_mesh="wait_sturgia_village" castle_background_mesh="gui_bg_castle_sturgia"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_manarmanis" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_geat_bjornvik_02" name="{=geat_name_village_geat_bjornvik_02}Vardal" posX="406.700" posY="1303.400" culture="Culture.nordic" text="{=fa_mx_more_92f06f46cde80cd78af3}A Nordic village of the Geats.">
+	<Components>
+		<Village id="village_comp_geat_bjornvik_02" village_type="VillageType.iron_mine" hearth="1000" gate_rotation="0.758" bound="Settlement.town_geat_bjornvik" background_crop_position="0.0" background_mesh="gui_bg_village_sturgia" wait_mesh="wait_sturgia_village" castle_background_mesh="gui_bg_castle_sturgia"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_manarmanis" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_geat_eikaborg_01" name="{=geat_name_village_geat_eikaborg_01}Hringtun" posX="383.640" posY="1302.720" culture="Culture.nordic" text="{=fa_mx_more_0e88e3831cfb57165d0e}A Nordic village of the Geats.">
+	<Components>
+		<Village id="village_comp_geat_eikaborg_01" village_type="VillageType.cattle_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.castle_geat_eikaborg" background_crop_position="0.0" background_mesh="gui_bg_village_sturgia" wait_mesh="wait_sturgia_village" castle_background_mesh="gui_bg_castle_sturgia"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_manarmanis" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_geat_eikaborg_02" name="{=geat_name_village_geat_eikaborg_02}Keldby" posX="375.500" posY="1336.200" culture="Culture.nordic" text="{=fa_mx_more_752ebd6513160c785534}A Nordic village of the Geats.">
+	<Components>
+		<Village id="village_comp_geat_eikaborg_02" village_type="VillageType.clay_mine" hearth="1000" gate_rotation="0.758" bound="Settlement.castle_geat_eikaborg" background_crop_position="0.0" background_mesh="gui_bg_village_sturgia" wait_mesh="wait_sturgia_village" castle_background_mesh="gui_bg_castle_sturgia"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_manarmanis" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="town_geat_hrafnsholt" name="{=geat_name_town_geat_hrafnsholt}Hrafnsholt" owner="Faction.clan_geatish_2" posX="525.630" posY="1335.850" culture="Culture.nordic" gate_posX="523.1965" gate_posY="1334.0630" text="{=fa_mx_more_f2d750a39e8443bd883b}A Nordic city of the Geats.">
+	<Components>
+		<Town id="town_comp_town_geat_hrafnsholt" is_castle="false" background_crop_position="0.0" background_mesh="gui_bg_town_sturgia" wait_mesh="wait_sturgia_town" gate_rotation="0.808" prosperity="3000">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="be_germanic_city_mesovium" scene_name_1="be_germanic_city_mesovium" scene_name_2="be_germanic_city_mesovium" scene_name_3="be_germanic_city_mesovium"/>
+		<Location id="arena" scene_name="be_germanic_arena_mesovium"/>
+		<Location id="tavern" scene_name="be_germanic_tavern_mesovium"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_mesovium" scene_name_2="be_germanic_keep_mesovium" scene_name_3="be_germanic_keep_mesovium"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+		<Location id="house_1" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_2" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_3" scene_name="be_germanic_house_mesovium"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="castle_geat_skjoldborg" name="{=geat_name_castle_geat_skjoldborg}Skjoldborg" owner="Faction.clan_geatish_1" posX="438.820" posY="1319.510" culture="Culture.nordic" gate_posX="438.7401" gate_posY="1318.0720">
+	<Components>
+		<Town id="castle_comp_castle_geat_skjoldborg" is_castle="true" background_crop_position="0.0" background_mesh="gui_bg_castle_sturgia" wait_mesh="wait_sturgia_town" gate_rotation="0.908" prosperity="3000">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="be_germanic_castle_cruptoritis" scene_name_1="be_germanic_castle_cruptoritis" scene_name_2="be_germanic_castle_cruptoritis" scene_name_3="be_germanic_castle_cruptoritis"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_cruptoritis" scene_name_2="be_germanic_keep_cruptoritis" scene_name_3="be_germanic_keep_cruptoritis"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+  <Settlement id="town_geat_bjornvik" name="{=geat_name_town_geat_bjornvik}Bjornvik" owner="Faction.clan_geatish_2" posX="399.160" posY="1282.760" culture="Culture.nordic" gate_posX="396.7265" gate_posY="1280.9730" text="{=fa_mx_more_5b20e93ff068479ebab9}A Nordic city of the Geats.">
+	<Components>
+		<Town id="town_comp_town_geat_bjornvik" is_castle="false" background_crop_position="0.0" background_mesh="gui_bg_town_sturgia" wait_mesh="wait_sturgia_town" gate_rotation="0.808" prosperity="3000">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="be_germanic_city_mesovium" scene_name_1="be_germanic_city_mesovium" scene_name_2="be_germanic_city_mesovium" scene_name_3="be_germanic_city_mesovium"/>
+		<Location id="arena" scene_name="be_germanic_arena_mesovium"/>
+		<Location id="tavern" scene_name="be_germanic_tavern_mesovium"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_mesovium" scene_name_2="be_germanic_keep_mesovium" scene_name_3="be_germanic_keep_mesovium"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+		<Location id="house_1" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_2" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_3" scene_name="be_germanic_house_mesovium"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="castle_geat_eikaborg" name="{=geat_name_castle_geat_eikaborg}Eikaborg" owner="Faction.clan_geatish_1" posX="369.640" posY="1302.720" culture="Culture.nordic" gate_posX="369.5601" gate_posY="1301.2820">
+	<Components>
+		<Town id="castle_comp_castle_geat_eikaborg" is_castle="true" background_crop_position="0.0" background_mesh="gui_bg_castle_sturgia" wait_mesh="wait_sturgia_town" gate_rotation="0.908" prosperity="3000">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="be_germanic_castle_cruptoritis" scene_name_1="be_germanic_castle_cruptoritis" scene_name_2="be_germanic_castle_cruptoritis" scene_name_3="be_germanic_castle_cruptoritis"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_cruptoritis" scene_name_2="be_germanic_keep_cruptoritis" scene_name_3="be_germanic_keep_cruptoritis"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+  <Settlement id="town_norge_nidaros" name="{=norge_settlement_town_norge_nidaros}Nidaros" owner="Faction.clan_norge_yngling" posX="616.250" posY="1344.400" culture="Culture.nordic" gate_posX="613.8165" gate_posY="1342.6130" text="{=norge_city_desc}A Nordic city of Norge.">
+	<Components>
+		<Town id="town_comp_norge_nidaros" is_castle="false" background_crop_position="0.0" background_mesh="gui_bg_town_sturgia" wait_mesh="wait_sturgia_town" gate_rotation="0.808" prosperity="3000">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="be_germanic_city_mesovium" scene_name_1="be_germanic_city_mesovium" scene_name_2="be_germanic_city_mesovium" scene_name_3="be_germanic_city_mesovium"/>
+		<Location id="arena" scene_name="be_germanic_arena_mesovium"/>
+		<Location id="tavern" scene_name="be_germanic_tavern_mesovium"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_mesovium" scene_name_2="be_germanic_keep_mesovium" scene_name_3="be_germanic_keep_mesovium"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+		<Location id="house_1" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_2" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_3" scene_name="be_germanic_house_mesovium"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_norge_fiskevik" name="{=norge_settlement_village_norge_fiskevik}Fiskevik" posX="592.426" posY="1324.644" culture="Culture.nordic" text="{=norge_village_desc}A Nordic village of Norge.">
+	<Components>
+		<Village id="village_comp_norge_fiskevik" village_type="VillageType.fisherman" hearth="1000" gate_rotation="0.758" bound="Settlement.town_norge_nidaros" background_crop_position="0.0" background_mesh="gui_bg_village_sturgia" wait_mesh="wait_sturgia_village" castle_background_mesh="gui_bg_castle_sturgia"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_manarmanis" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="castle_norge_hrafnheim" name="{=norge_settlement_castle_norge_hrafnheim}Hrafnheim" owner="Faction.clan_norge_yngling" posX="599.870" posY="1360.010" culture="Culture.nordic" gate_posX="599.7901" gate_posY="1358.5720">
+	<Components>
+		<Town id="castle_comp_norge_hrafnheim" is_castle="true" background_crop_position="0.0" background_mesh="gui_bg_castle_sturgia" wait_mesh="wait_sturgia_town" gate_rotation="0.908" prosperity="3000">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="be_germanic_castle_cruptoritis" scene_name_1="be_germanic_castle_cruptoritis" scene_name_2="be_germanic_castle_cruptoritis" scene_name_3="be_germanic_castle_cruptoritis"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_cruptoritis" scene_name_2="be_germanic_keep_cruptoritis" scene_name_3="be_germanic_keep_cruptoritis"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+  <Settlement id="village_norge_skogheim" name="{=norge_settlement_village_norge_skogheim}Skogheim" posX="565.976" posY="1338.204" culture="Culture.nordic" text="{=norge_village_desc}A Nordic village of Norge.">
+	<Components>
+		<Village id="village_comp_norge_skogheim" village_type="VillageType.lumberjack" hearth="1000" gate_rotation="0.758" bound="Settlement.castle_norge_hrafnheim" background_crop_position="0.0" background_mesh="gui_bg_village_sturgia" wait_mesh="wait_sturgia_village" castle_background_mesh="gui_bg_castle_sturgia"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_manarmanis" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="town_norge_bergen" name="{=norge_settlement_town_norge_bergen}Bergen" owner="Faction.clan_norge_yngling" posX="583.000" posY="1368.130" culture="Culture.nordic" gate_posX="580.5665" gate_posY="1366.3430" text="{=norge_city_desc}A Nordic city of Norge.">
+	<Components>
+		<Town id="town_comp_norge_bergen" is_castle="false" background_crop_position="0.0" background_mesh="gui_bg_town_sturgia" wait_mesh="wait_sturgia_town" gate_rotation="0.808" prosperity="3000">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="be_germanic_city_mesovium" scene_name_1="be_germanic_city_mesovium" scene_name_2="be_germanic_city_mesovium" scene_name_3="be_germanic_city_mesovium"/>
+		<Location id="arena" scene_name="be_germanic_arena_mesovium"/>
+		<Location id="tavern" scene_name="be_germanic_tavern_mesovium"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_mesovium" scene_name_2="be_germanic_keep_mesovium" scene_name_3="be_germanic_keep_mesovium"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+		<Location id="house_1" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_2" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_3" scene_name="be_germanic_house_mesovium"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_norge_kornvik" name="{=norge_settlement_village_norge_kornvik}Kornvik" posX="562.116" posY="1364.044" culture="Culture.nordic" text="{=norge_village_desc}A Nordic village of Norge.">
+	<Components>
+		<Village id="village_comp_norge_kornvik" village_type="VillageType.wheat_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.town_norge_bergen" background_crop_position="0.0" background_mesh="gui_bg_village_sturgia" wait_mesh="wait_sturgia_village" castle_background_mesh="gui_bg_castle_sturgia"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_manarmanis" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="castle_norge_skallaborg" name="{=norge_settlement_castle_norge_skallaborg}Skallaborg" owner="Faction.clan_norge_hrafnsson" posX="576.370" posY="1349.400" culture="Culture.nordic" gate_posX="576.2901" gate_posY="1347.9620">
+	<Components>
+		<Town id="castle_comp_norge_skallaborg" is_castle="true" background_crop_position="0.0" background_mesh="gui_bg_castle_sturgia" wait_mesh="wait_sturgia_town" gate_rotation="0.908" prosperity="3000">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="be_germanic_castle_cruptoritis" scene_name_1="be_germanic_castle_cruptoritis" scene_name_2="be_germanic_castle_cruptoritis" scene_name_3="be_germanic_castle_cruptoritis"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_cruptoritis" scene_name_2="be_germanic_keep_cruptoritis" scene_name_3="be_germanic_keep_cruptoritis"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+  <Settlement id="village_norge_hestgard" name="{=norge_settlement_village_norge_hestgard}Hestgard" posX="553.996" posY="1348.854" culture="Culture.nordic" text="{=norge_village_desc}A Nordic village of Norge.">
+	<Components>
+		<Village id="village_comp_norge_hestgard" village_type="VillageType.cattle_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.castle_norge_skallaborg" background_crop_position="0.0" background_mesh="gui_bg_village_sturgia" wait_mesh="wait_sturgia_village" castle_background_mesh="gui_bg_castle_sturgia"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_manarmanis" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  </Settlements>

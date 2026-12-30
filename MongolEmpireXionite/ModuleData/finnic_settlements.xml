@@ -1,0 +1,457 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Settlements><Settlement id="castle_finnic_kivava" name="{=!}Kivava" owner="Faction.clan_finnic_narvan" posX="755.97" posY="1351.77" culture="Culture.finnic" gate_posX="755.9822" gate_posY="1350.3290" text="{=!}A Finnic tribal stronghold.">
+	<Components>
+		<Town id="castle_comp_finnic_kivava" is_castle="true" background_crop_position="0.0" background_mesh="gui_bg_castle_battania" wait_mesh="wait_battania_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="be_germanic_castle_cruptoritis" scene_name_1="be_germanic_castle_cruptoritis" scene_name_2="be_germanic_castle_cruptoritis" scene_name_3="be_germanic_castle_cruptoritis"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_cruptoritis" scene_name_2="be_germanic_keep_cruptoritis" scene_name_3="be_germanic_keep_cruptoritis"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+  <Settlement id="town_finnic_laukala" name="{=!}Laukala" owner="Faction.clan_finnic_laukian" posX="865.19" posY="1346.23" culture="Culture.finnic" gate_posX="868.2340" gate_posY="1344.6850" text="{=!}A Finnic tribal stronghold.">
+	<Components>
+		<Town id="town_comp_finnic_laukala" is_castle="false" background_crop_position="0.0" background_mesh="gui_bg_town_battania" wait_mesh="wait_battania_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="be_germanic_city_mesovium" scene_name_1="be_germanic_city_mesovium" scene_name_2="be_germanic_city_mesovium" scene_name_3="be_germanic_city_mesovium"/>
+		<Location id="arena" scene_name="be_germanic_arena_mesovium"/>
+		<Location id="tavern" scene_name="be_germanic_tavern_mesovium"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_mesovium" scene_name_2="be_germanic_keep_mesovium" scene_name_3="be_germanic_keep_mesovium"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+		<Location id="house_1" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_2" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_3" scene_name="be_germanic_house_mesovium"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="town_finnic_jarvala" name="{=!}Jarvala" owner="Faction.clan_finnic_jarvan" posX="960.57" posY="1341.27" culture="Culture.finnic" gate_posX="963.6140" gate_posY="1339.7250" text="{=!}A Finnic tribal stronghold.">
+	<Components>
+		<Town id="town_comp_finnic_jarvala" is_castle="false" background_crop_position="0.0" background_mesh="gui_bg_town_battania" wait_mesh="wait_battania_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="be_germanic_city_mesovium" scene_name_1="be_germanic_city_mesovium" scene_name_2="be_germanic_city_mesovium" scene_name_3="be_germanic_city_mesovium"/>
+		<Location id="arena" scene_name="be_germanic_arena_mesovium"/>
+		<Location id="tavern" scene_name="be_germanic_tavern_mesovium"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_mesovium" scene_name_2="be_germanic_keep_mesovium" scene_name_3="be_germanic_keep_mesovium"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+		<Location id="house_1" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_2" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_3" scene_name="be_germanic_house_mesovium"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="castle_finnic_rautala" name="{=!}Rautala" owner="Faction.clan_finnic_jarvan" posX="944.85" posY="1305.06" culture="Culture.finnic" gate_posX="944.8622" gate_posY="1303.6190" text="{=!}A Finnic tribal stronghold.">
+	<Components>
+		<Town id="castle_comp_finnic_rautala" is_castle="true" background_crop_position="0.0" background_mesh="gui_bg_castle_battania" wait_mesh="wait_battania_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="be_germanic_castle_cruptoritis" scene_name_1="be_germanic_castle_cruptoritis" scene_name_2="be_germanic_castle_cruptoritis" scene_name_3="be_germanic_castle_cruptoritis"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_cruptoritis" scene_name_2="be_germanic_keep_cruptoritis" scene_name_3="be_germanic_keep_cruptoritis"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+  <Settlement id="town_finnic_rantala" name="{=!}Rantala" owner="Faction.clan_finnic_laukian" posX="894.4" posY="1313.49" culture="Culture.finnic" gate_posX="897.4440" gate_posY="1311.9450" text="{=!}A Finnic tribal stronghold.">
+	<Components>
+		<Town id="town_comp_finnic_rantala" is_castle="false" background_crop_position="0.0" background_mesh="gui_bg_town_battania" wait_mesh="wait_battania_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="be_germanic_city_mesovium" scene_name_1="be_germanic_city_mesovium" scene_name_2="be_germanic_city_mesovium" scene_name_3="be_germanic_city_mesovium"/>
+		<Location id="arena" scene_name="be_germanic_arena_mesovium"/>
+		<Location id="tavern" scene_name="be_germanic_tavern_mesovium"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_mesovium" scene_name_2="be_germanic_keep_mesovium" scene_name_3="be_germanic_keep_mesovium"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+		<Location id="house_1" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_2" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_3" scene_name="be_germanic_house_mesovium"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="town_finnic_narvala" name="{=!}Narvala" owner="Faction.clan_finnic_narvan" posX="827.6" posY="1306.07" culture="Culture.finnic" gate_posX="830.6440" gate_posY="1304.5250" text="{=!}A Finnic tribal stronghold.">
+	<Components>
+		<Town id="town_comp_finnic_narvala" is_castle="false" background_crop_position="0.0" background_mesh="gui_bg_town_battania" wait_mesh="wait_battania_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="be_germanic_city_mesovium" scene_name_1="be_germanic_city_mesovium" scene_name_2="be_germanic_city_mesovium" scene_name_3="be_germanic_city_mesovium"/>
+		<Location id="arena" scene_name="be_germanic_arena_mesovium"/>
+		<Location id="tavern" scene_name="be_germanic_tavern_mesovium"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_mesovium" scene_name_2="be_germanic_keep_mesovium" scene_name_3="be_germanic_keep_mesovium"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+		<Location id="house_1" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_2" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_3" scene_name="be_germanic_house_mesovium"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="town_finnic_metsava" name="{=!}Metsava" owner="Faction.clan_finnic_narvan" posX="742.78" posY="1321.62" culture="Culture.finnic" gate_posX="745.8240" gate_posY="1320.0750" text="{=!}A Finnic tribal stronghold.">
+	<Components>
+		<Town id="town_comp_finnic_metsava" is_castle="false" background_crop_position="0.0" background_mesh="gui_bg_town_battania" wait_mesh="wait_battania_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="be_germanic_city_mesovium" scene_name_1="be_germanic_city_mesovium" scene_name_2="be_germanic_city_mesovium" scene_name_3="be_germanic_city_mesovium"/>
+		<Location id="arena" scene_name="be_germanic_arena_mesovium"/>
+		<Location id="tavern" scene_name="be_germanic_tavern_mesovium"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_mesovium" scene_name_2="be_germanic_keep_mesovium" scene_name_3="be_germanic_keep_mesovium"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+		<Location id="house_1" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_2" scene_name="be_germanic_house_mesovium"/>
+		<Location id="house_3" scene_name="be_germanic_house_mesovium"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="castle_finnic_hongava" name="{=!}Hongava" owner="Faction.clan_finnic_laukian" posX="843.86" posY="1342.47" culture="Culture.finnic" gate_posX="843.8722" gate_posY="1341.0290" text="{=!}A Finnic tribal stronghold.">
+	<Components>
+		<Town id="castle_comp_finnic_hongava" is_castle="true" background_crop_position="0.0" background_mesh="gui_bg_castle_battania" wait_mesh="wait_battania_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="be_germanic_castle_cruptoritis" scene_name_1="be_germanic_castle_cruptoritis" scene_name_2="be_germanic_castle_cruptoritis" scene_name_3="be_germanic_castle_cruptoritis"/>
+		<Location id="lordshall" scene_name_1="be_germanic_keep_cruptoritis" scene_name_2="be_germanic_keep_cruptoritis" scene_name_3="be_germanic_keep_cruptoritis"/>
+		<Location id="prison" scene_name="sturgia_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+  <Settlement id="village_finnic_kivava_1" name="{=!}Kivava Ala" posX="776.902" posY="1321.012" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_kivava_1" village_type="VillageType.lumberjack" hearth="1000" gate_rotation="0.758" bound="Settlement.castle_finnic_kivava" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_kivava_2" name="{=!}Kivava Yla" posX="724.932" posY="1347.422" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_kivava_2" village_type="VillageType.fisherman" hearth="1000" gate_rotation="0.758" bound="Settlement.castle_finnic_kivava" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_laukala_1" name="{=!}Laukala Ala" posX="879.582" posY="1355.522" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_laukala_1" village_type="VillageType.wheat_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.town_finnic_laukala" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_laukala_2" name="{=!}Laukala Yla" posX="856.782" posY="1326.892" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_laukala_2" village_type="VillageType.cattle_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.town_finnic_laukala" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_jarvala_1" name="{=!}Jarvala Ala" posX="932.012" posY="1378.272" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_jarvala_1" village_type="VillageType.lumberjack" hearth="1000" gate_rotation="0.758" bound="Settlement.town_finnic_jarvala" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_jarvala_2" name="{=!}Jarvala Yla" posX="930.912" posY="1331.892" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_jarvala_2" village_type="VillageType.fisherman" hearth="1000" gate_rotation="0.758" bound="Settlement.town_finnic_jarvala" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_rautala_1" name="{=!}Rautala Ala" posX="926.862" posY="1306.512" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_rautala_1" village_type="VillageType.wheat_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.castle_finnic_rautala" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_rautala_2" name="{=!}Rautala Yla" posX="963.102" posY="1293.382" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_rautala_2" village_type="VillageType.cattle_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.castle_finnic_rautala" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_rantala_1" name="{=!}Rantala Ala" posX="894.172" posY="1282.852" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_rantala_1" village_type="VillageType.lumberjack" hearth="1000" gate_rotation="0.758" bound="Settlement.town_finnic_rantala" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_rantala_2" name="{=!}Rantala Yla" posX="868.282" posY="1298.722" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_rantala_2" village_type="VillageType.fisherman" hearth="1000" gate_rotation="0.758" bound="Settlement.town_finnic_rantala" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_narvala_1" name="{=!}Narvala Ala" posX="827.852" posY="1282.932" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_narvala_1" village_type="VillageType.wheat_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.town_finnic_narvala" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_narvala_2" name="{=!}Narvala Yla" posX="807.122" posY="1316.142" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_narvala_2" village_type="VillageType.cattle_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.town_finnic_narvala" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_metsava_1" name="{=!}Metsava Ala" posX="725.192" posY="1327.482" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_metsava_1" village_type="VillageType.lumberjack" hearth="1000" gate_rotation="0.758" bound="Settlement.town_finnic_metsava" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_metsava_2" name="{=!}Metsava Yla" posX="733.472" posY="1304.152" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_metsava_2" village_type="VillageType.fisherman" hearth="1000" gate_rotation="0.758" bound="Settlement.town_finnic_metsava" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_hongava_1" name="{=!}Hongava Ala" posX="809.442" posY="1329.552" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_hongava_1" village_type="VillageType.wheat_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.castle_finnic_hongava" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  <Settlement id="village_finnic_hongava_2" name="{=!}Hongava Yla" posX="804.582" posY="1343.242" culture="Culture.finnic" text="{=!}A Finnic village.">
+	<Components>
+		<Village id="village_comp_finnic_hongava_2" village_type="VillageType.cattle_farm" hearth="1000" gate_rotation="0.758" bound="Settlement.castle_finnic_hongava" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="wait_battania_village" castle_background_mesh="gui_bg_castle_battania"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_germanic_village_singone" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+  </Settlements>

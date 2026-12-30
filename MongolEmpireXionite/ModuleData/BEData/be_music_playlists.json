@@ -1,0 +1,865 @@
+{
+ "version": 3,
+ "tracks": [
+  {
+   "id": "burning_empires",
+   "file": "be_main_Burning_Empires.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 20481,
+   "durationSeconds": 210.483333
+  },
+  {
+   "id": "in_their_hour_of_need",
+   "file": "be_combat_In_Their_Hour_Of_Need.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 20482,
+   "durationSeconds": 240
+  },
+  {
+   "id": "barbarian_hordes",
+   "file": "be_combat_Barbarian_Hordes.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 20483,
+   "durationSeconds": 224.337347
+  },
+  {
+   "id": "legions_on_the_march",
+   "file": "be_combat_Legions_On_The_March.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 20484,
+   "durationSeconds": 186.017959
+  },
+  {
+   "id": "ceremony_of_the_damned",
+   "file": "be_ambient_Ceremony_Of_The_Damned.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 20485,
+   "durationSeconds": 220.032313
+  },
+  {
+   "id": "on_the_borders_of_civilization",
+   "file": "be_ambient_On_the_Borders_of_Civilization.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 20486,
+   "durationSeconds": 253.660499
+  },
+  {
+   "id": "wrath_of_the_old_gods",
+   "file": "be_ambient_Wrath_Of_The_Old_Gods.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 20487,
+   "durationSeconds": 207.847619
+  },
+  {
+   "id": "pagan_reverie",
+   "file": "be_ambient_Pagan_Reverie.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 20488,
+   "durationSeconds": 132
+  },
+  {
+   "id": "a_red_sunrise",
+   "file": "be_ambient_A_Red_Sunrise.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 20489,
+   "durationSeconds": 184
+  },
+  {
+   "id": "imperial_sunset",
+   "file": "be_ambient_Imperial_Sunset.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 204810,
+   "durationSeconds": 200
+  },
+  {
+   "id": "smoldering_ruins",
+   "file": "be_ambient_Smoldering_Ruins.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 204811,
+   "durationSeconds": 154.710748
+  },
+  {
+   "id": "shadows_on_the_sands",
+   "file": "be_ambient_Shadows_On_The_Sand.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 204812,
+   "durationSeconds": 130.041338
+  },
+  {
+   "id": "the_city_which_had_taken_the_whole_world",
+   "file": "be_ambient_The_City_Which_Had_Taken_The_Whole_World_Was_Itself_Taken.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 204813,
+   "durationSeconds": 242.851247
+  },
+  {
+   "id": "darkening_horizons",
+   "file": "be_ambient_Darkening_Horizons.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 204814,
+   "durationSeconds": 162
+  },
+  {
+   "id": "the_doom_of_the_west",
+   "file": "be_ambient_The_Doom_Of_The_West.mp3",
+   "enabled": true,
+   "volume": 1.0,
+   "psaiThemeId": 204815,
+   "durationSeconds": 188
+  },
+  {
+   "id": "ambient_01",
+   "file": "be_ambient_Ambient_01.mp3",
+   "enabled": false,
+   "volume": 1.0,
+   "psaiThemeId": 204816,
+   "durationSeconds": 152.450612
+  },
+  {
+   "id": "ambient_german",
+   "file": "be_ambient_ambient_german.mp3",
+   "enabled": false,
+   "volume": 1.0,
+   "psaiThemeId": 204817,
+   "durationSeconds": 79.584
+  },
+  {
+   "id": "orchestral_test",
+   "file": "be_ambient_orchestral_test.mp3",
+   "enabled": false,
+   "volume": 1.0,
+   "psaiThemeId": 204818,
+   "durationSeconds": 129.648
+  },
+  {
+   "id": "roman_ambient_1",
+   "file": "be_ambient_roman_empire_score_-_Roman_Ambient_1.mp3",
+   "enabled": false,
+   "volume": 1.0,
+   "psaiThemeId": 204819,
+   "durationSeconds": 154.070204
+  },
+  {
+   "id": "roman_ambient_2",
+   "file": "be_ambient_roman_empire_score_-_Roman_Ambient_2.mp3",
+   "enabled": false,
+   "volume": 1.0,
+   "psaiThemeId": 204820,
+   "durationSeconds": 178.076735
+  },
+  {
+   "id": "roman_demo",
+   "file": "be_ambient_RomanDemo.mp3",
+   "enabled": false,
+   "volume": 1.0,
+   "psaiThemeId": 204821,
+   "durationSeconds": 74.161633
+  },
+  {
+   "id": "town_arabic_1",
+   "file": "be_ambient_town_arabic_1.mp3",
+   "enabled": false,
+   "volume": 1.0,
+   "psaiThemeId": 204822,
+   "durationSeconds": 253.100408
+  },
+  {
+   "id": "roman_battle_1",
+   "file": "be_combat_empire_score_-_Roman_Battle_1.mp3",
+   "enabled": false,
+   "volume": 1.0,
+   "psaiThemeId": 204823,
+   "durationSeconds": 153.077551
+  }
+ ],
+ "cultureTagGroups": {
+  "romans": [
+   "eastroman",
+   "westroman",
+   "bosporan",
+   "misri",
+   "afriqi"
+  ],
+  "germanic_tribes": [
+   "alemannic",
+   "burgundian",
+   "frankish",
+   "langobard",
+   "marcomannic",
+   "nordic",
+   "quadian",
+   "saxon",
+   "vandal"
+  ],
+  "celtic_tribes": [
+   "caledonian",
+   "hibernian"
+  ],
+  "gothic_tribes": [
+   "gothic"
+  ],
+  "slavic_tribes": [
+   "slavic"
+  ],
+  "huns": [
+   "hunnic"
+  ],
+  "steppe_peoples": [
+   "alanian",
+   "kushan",
+   "sarmatian",
+   "xionite",
+   "mongol"
+  ],
+  "armenia": [
+   "armenian"
+  ],
+  "caucasus": [
+   "caucasian"
+  ],
+  "sassanids_vassals": [
+   "sassanid",
+   "lakhmid"
+  ],
+  "arabian_tribes": [
+   "salihid",
+   "tanukhid"
+  ],
+  "maurians": [
+   "berber"
+  ]
+ },
+ "rules": [
+  {
+   "id": "main_menu",
+   "contexts": [
+    "main_menu",
+    "historical_campaign_menu"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 300,
+   "playbackSource": "custom",
+   "selection": "cycle",
+   "entries": [
+    {
+     "trackId": "burning_empires",
+     "weight": 1.0
+    }
+   ],
+   "fadeSeconds": 2.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "battle_victory_continue_current",
+   "contexts": [
+    "battle_victory"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "continue_current",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "battle_defeat_continue_current",
+   "contexts": [
+    "battle_defeat"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "continue_current",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "naval_custom_battle_menu_vanilla",
+   "contexts": [
+    "naval_custom_battle_menu"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "campaign_sea_vanilla",
+   "contexts": [
+    "campaign_sea"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "naval_battle_vanilla",
+   "contexts": [
+    "naval_battle"
+   ],
+   "sceneIds": [],
+   "missionIds": [
+    "NavalBattle"
+   ],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "naval_raid_battle_vanilla",
+   "contexts": [
+    "naval_raid_battle"
+   ],
+   "sceneIds": [],
+   "missionIds": [
+    "NavalRaid"
+   ],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "naval_custom_battle_vanilla",
+   "contexts": [
+    "naval_custom_battle"
+   ],
+   "sceneIds": [],
+   "missionIds": [
+    "NavalCustomBattle"
+   ],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "naval_custom_raid_battle_vanilla",
+   "contexts": [
+    "naval_custom_raid_battle"
+   ],
+   "sceneIds": [],
+   "missionIds": [
+    "NavalRaidCustomBattle"
+   ],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "naval_story_battle_vanilla",
+   "contexts": [
+    "naval_story_battle"
+   ],
+   "sceneIds": [],
+   "missionIds": [
+    "HelpAnAllySetPieceBattle"
+   ],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "naval_story_mixed_vanilla",
+   "contexts": [
+    "naval_story_mixed"
+   ],
+   "sceneIds": [],
+   "missionIds": [
+    "NavalStorylineWoundedBeastBattle"
+   ],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "naval_story_scripted_vanilla",
+   "contexts": [
+    "naval_story_scripted"
+   ],
+   "sceneIds": [],
+   "missionIds": [
+    "NavalCaptivityBattle",
+    "BlockedEstuary",
+    "NavalStorylinePirateBattle",
+    "FloatingFortressSetPieceBattleMission"
+   ],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "naval_story_stealth_vanilla",
+   "contexts": [
+    "naval_story_stealth"
+   ],
+   "sceneIds": [],
+   "missionIds": [
+    "NavalStorylineQuest5SetPieceBattleMission"
+   ],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "naval_story_silenced_vanilla",
+   "contexts": [
+    "naval_story_silenced"
+   ],
+   "sceneIds": [],
+   "missionIds": [
+    "NavalFinalConversationMission",
+    "NavalStorylineAlleyFight"
+   ],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "naval_battle_victory_vanilla",
+   "contexts": [
+    "naval_battle_victory"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1100,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "naval_battle_defeat_vanilla",
+   "contexts": [
+    "naval_battle_defeat"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1100,
+   "playbackSource": "vanilla",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "retirement_retreat_custom",
+   "contexts": [
+    "other_combat"
+   ],
+   "sceneIds": [
+    "be_battle_terrain_pannonia_01"
+   ],
+   "missionIds": [],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "custom",
+   "selection": "random",
+   "entries": [
+    {
+     "trackId": "roman_demo",
+     "weight": 1.0
+    },
+    {
+     "trackId": "roman_ambient_1",
+     "weight": 1.0
+    },
+    {
+     "trackId": "roman_ambient_2",
+     "weight": 1.0
+    },
+    {
+     "trackId": "the_doom_of_the_west",
+     "weight": 1.0
+    }
+   ],
+   "fadeSeconds": 2.0,
+   "gapMinSeconds": 30.0,
+   "gapMaxSeconds": 120.0
+  },
+  {
+   "id": "settlement_scenes_silent",
+   "contexts": [
+    "tavern",
+    "temple"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 1000,
+   "playbackSource": "silent",
+   "selection": "cycle",
+   "entries": [],
+   "fadeSeconds": 0.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "land_combat_all_cultures",
+   "contexts": [
+    "field_battle",
+    "siege_battle",
+    "hideout",
+    "tournament",
+    "arena",
+    "stealth",
+    "other_combat"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [],
+   "matchAllCultureTags": [],
+   "priority": 220,
+   "playbackSource": "custom",
+   "selection": "random",
+   "entries": [
+    {
+     "trackId": "in_their_hour_of_need",
+     "weight": 1.0
+    },
+    {
+     "trackId": "barbarian_hordes",
+     "weight": 1.0
+    },
+    {
+     "trackId": "legions_on_the_march",
+     "weight": 1.0
+    },
+    {
+     "trackId": "roman_battle_1",
+     "weight": 1.0
+    },
+    {
+     "trackId": "burning_empires",
+     "weight": 1.0
+    }
+   ],
+   "fadeSeconds": 2.0,
+   "gapMinSeconds": 0.0,
+   "gapMaxSeconds": 0.0
+  },
+  {
+   "id": "ambient_romans",
+   "contexts": [
+    "campaign_land",
+    "campaign_conversation",
+    "town_menu",
+    "crafting",
+    "wonder",
+    "town_center",
+    "keep",
+    "village"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [
+    "romans"
+   ],
+   "matchAllCultureTags": [],
+   "priority": 120,
+   "playbackSource": "custom",
+   "selection": "random",
+   "entries": [
+    {
+     "trackId": "imperial_sunset",
+     "weight": 1.0
+    },
+    {
+     "trackId": "smoldering_ruins",
+     "weight": 1.0
+    },
+    {
+     "trackId": "the_city_which_had_taken_the_whole_world",
+     "weight": 1.0
+    },
+    {
+     "trackId": "orchestral_test",
+     "weight": 1.0
+    },
+    {
+     "trackId": "ambient_01",
+     "weight": 1.0
+    },
+    {
+     "trackId": "roman_ambient_1",
+     "weight": 1.0
+    },
+    {
+     "trackId": "roman_ambient_2",
+     "weight": 1.0
+    },
+    {
+     "trackId": "roman_demo",
+     "weight": 1.0
+    },
+    {
+     "trackId": "the_doom_of_the_west",
+     "weight": 1.0
+    }
+   ],
+   "fadeSeconds": 2.0,
+   "gapMinSeconds": 30.0,
+   "gapMaxSeconds": 120.0
+  },
+  {
+   "id": "ambient_germanic",
+   "contexts": [
+    "campaign_land",
+    "campaign_conversation",
+    "town_menu",
+    "crafting",
+    "wonder",
+    "town_center",
+    "keep",
+    "village"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [
+    "germanic_tribes",
+    "gothic_tribes",
+    "celtic_tribes",
+    "slavic_tribes"
+   ],
+   "matchAllCultureTags": [],
+   "priority": 120,
+   "playbackSource": "custom",
+   "selection": "random",
+   "entries": [
+    {
+     "trackId": "ceremony_of_the_damned",
+     "weight": 1.0
+    },
+    {
+     "trackId": "on_the_borders_of_civilization",
+     "weight": 1.0
+    },
+    {
+     "trackId": "wrath_of_the_old_gods",
+     "weight": 1.0
+    },
+    {
+     "trackId": "ambient_german",
+     "weight": 1.0
+    },
+    {
+     "trackId": "pagan_reverie",
+     "weight": 1.0
+    },
+    {
+     "trackId": "darkening_horizons",
+     "weight": 1.0
+    }
+   ],
+   "fadeSeconds": 2.0,
+   "gapMinSeconds": 30.0,
+   "gapMaxSeconds": 120.0
+  },
+  {
+   "id": "ambient_huns",
+   "contexts": [
+    "campaign_land",
+    "campaign_conversation",
+    "town_menu",
+    "crafting",
+    "wonder",
+    "town_center",
+    "keep",
+    "village"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [
+    "huns",
+    "steppe_peoples"
+   ],
+   "matchAllCultureTags": [],
+   "priority": 120,
+   "playbackSource": "custom",
+   "selection": "random",
+   "entries": [
+    {
+     "trackId": "on_the_borders_of_civilization",
+     "weight": 1.0
+    },
+    {
+     "trackId": "a_red_sunrise",
+     "weight": 3.0
+    },
+    {
+     "trackId": "imperial_sunset",
+     "weight": 1.0
+    },
+    {
+     "trackId": "smoldering_ruins",
+     "weight": 1.0
+    },
+    {
+     "trackId": "darkening_horizons",
+     "weight": 1.0
+    }
+   ],
+   "fadeSeconds": 2.0,
+   "gapMinSeconds": 30.0,
+   "gapMaxSeconds": 120.0
+  },
+  {
+   "id": "ambient_eastern",
+   "contexts": [
+    "campaign_land",
+    "campaign_conversation",
+    "town_menu",
+    "crafting",
+    "wonder",
+    "town_center",
+    "keep",
+    "village"
+   ],
+   "sceneIds": [],
+   "missionIds": [],
+   "matchAnyCultureTags": [
+    "armenia",
+    "caucasus",
+    "sassanids_vassals",
+    "arabian_tribes",
+    "maurians"
+   ],
+   "matchAllCultureTags": [],
+   "priority": 120,
+   "playbackSource": "custom",
+   "selection": "random",
+   "entries": [
+    {
+     "trackId": "shadows_on_the_sands",
+     "weight": 1.0
+    },
+    {
+     "trackId": "town_arabic_1",
+     "weight": 1.0
+    },
+    {
+     "trackId": "imperial_sunset",
+     "weight": 1.0
+    },
+    {
+     "trackId": "darkening_horizons",
+     "weight": 1.0
+    }
+   ],
+   "fadeSeconds": 2.0,
+   "gapMinSeconds": 30.0,
+   "gapMaxSeconds": 120.0
+  }
+ ],
+ "_readme": [
+  "DOCUMENTATION NOTE (added v0.14.0) -- the game DOES use this file.",
+  "It is read by Burning Empires' own BEMusicDataRepository, which the mod's",
+  "DLL calls at runtime. It is not listed in SubModule.xml because BE loads it",
+  "from its BEData folder, not through an XmlNode.",
+  "Contains cultureTagGroups.steppe_peoples = [alanian, kushan, sarmatian, xionite, mongol]."
+ ]
+}

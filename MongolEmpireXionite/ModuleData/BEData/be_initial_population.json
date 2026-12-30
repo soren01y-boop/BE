@@ -1,0 +1,1751 @@
+{
+  "_documentation": {
+    "splitReason": "Split from reusable profiles, regional culture data, and religion assignments because this file owns settlement population totals and profile references.",
+    "relatedFiles": [
+      "be_demographic_profiles.json",
+      "be_population_regions.json",
+      "be_initial_religions.json"
+    ]
+  },
+  "dataVersion": 3,
+  "settlements": [
+    {
+      "settlementId": "town_V6",
+      "profileId": "roman_core",
+      "totalPopulation": 9500,
+      "source": "Virtual AD374 calibration using Roman urban rank and inhabited-area evidence",
+      "confidence": "High",
+      "religionShares": {
+        "NiceneChristianity": 0.5,
+        "GraecoRomanPaganism": 0.5
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_constantinopolis",
+      "profileId": "roman_core",
+      "totalPopulation": 9000,
+      "source": "Virtual AD374 calibration for the imperial capital",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_alexandria",
+      "profileId": "roman_core",
+      "totalPopulation": 8750,
+      "source": "Virtual AD374 calibration using major eastern Mediterranean urban rank",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_antiochia",
+      "profileId": "roman_core",
+      "totalPopulation": 7750,
+      "source": "Virtual AD374 calibration using major eastern Mediterranean urban rank",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_ctesiphon",
+      "profileId": "eastern_urban",
+      "totalPopulation": 7500,
+      "source": "Virtual AD374 calibration for the Sasanian capital region",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_wre_mediolanum",
+      "profileId": "roman_core",
+      "totalPopulation": 7000,
+      "source": "Virtual AD374 calibration for an imperial residence and major Italian city",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_ephesus",
+      "profileId": "roman_core",
+      "totalPopulation": 6750,
+      "source": "Virtual AD374 calibration using Roman urban rank and inhabited-area evidence",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_thessalonica",
+      "profileId": "roman_core",
+      "totalPopulation": 6500,
+      "source": "Virtual AD374 calibration for a major Balkan city",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_wre_ravenna",
+      "profileId": "roman_core",
+      "totalPopulation": 5500,
+      "source": "Virtual AD374 calibration for the Adriatic administrative centre",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_nisibis",
+      "profileId": "eastern_urban",
+      "totalPopulation": 5500,
+      "source": "Virtual AD374 calibration for the Mesopotamian frontier metropolis",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_wre_aquileia",
+      "profileId": "roman_core",
+      "totalPopulation": 5250,
+      "source": "Virtual AD374 calibration using Roman urban rank and strategic location",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_wre_sirmium",
+      "profileId": "roman_core",
+      "totalPopulation": 5000,
+      "source": "Virtual AD374 calibration for the major Danubian administrative centre",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_marv",
+      "profileId": "eastern_urban",
+      "totalPopulation": 5000,
+      "source": "Virtual AD374 calibration for the Merv oasis urban region",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_baxl",
+      "profileId": "central_asian_urban",
+      "totalPopulation": 4750,
+      "source": "Virtual AD374 calibration for Bactrian urban importance",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_duin",
+      "profileId": "caucasian_frontier",
+      "totalPopulation": 4500,
+      "source": "Virtual AD374 Armenian regional calibration",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_bukhara",
+      "profileId": "central_asian_urban",
+      "totalPopulation": 4500,
+      "source": "Virtual late-antique oasis city calibration",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_goth_panticapaeum",
+      "profileId": "eastern_urban",
+      "totalPopulation": 4250,
+      "source": "Virtual AD374 Bosporan urban calibration",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_mtskheta",
+      "profileId": "caucasian_frontier",
+      "totalPopulation": 4000,
+      "source": "Virtual AD374 Caucasian capital calibration",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_mongol_karakorum",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 12000,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "town_mongol_otrar",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 10000,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "castle_mongol_kucha",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 2000,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Regional gameplay representation; city-level and kingdom-level distributions are calibrated separately."
+    },
+    {
+      "settlementId": "village_mongol_chagatai",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1100,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "village_mongol_salkhit",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1100,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "village_mongol_zamiin",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1100,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "village_mongol_khara",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1100,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "village_mongol_hara",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1100,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "castle_ere_pelusium",
+      "profileId": "roman_provincial",
+      "totalPopulation": 3200,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "NiceneChristianity": 0.72,
+        "GraecoRomanPaganism": 0.18,
+        "DonatistChristianity": 0.1
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_ere_mothis",
+      "profileId": "roman_provincial",
+      "totalPopulation": 2600,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "NiceneChristianity": 0.7,
+        "GraecoRomanPaganism": 0.2,
+        "DonatistChristianity": 0.1
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_ere_oxyrhynchus",
+      "profileId": "roman_provincial",
+      "totalPopulation": 4800,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "NiceneChristianity": 0.74,
+        "GraecoRomanPaganism": 0.16,
+        "DonatistChristianity": 0.1
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_ptolemais_hermiou",
+      "profileId": "roman_provincial",
+      "totalPopulation": 6200,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "NiceneChristianity": 0.71,
+        "GraecoRomanPaganism": 0.19,
+        "DonatistChristianity": 0.1
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_ere_paraetonium",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1900,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "NiceneChristianity": 0.55,
+        "BerberPaganism": 0.3,
+        "GraecoRomanPaganism": 0.15
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_ptolemais",
+      "profileId": "roman_provincial",
+      "totalPopulation": 10400,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "NiceneChristianity": 0.48,
+        "BerberPaganism": 0.27,
+        "DonatistChristianity": 0.15,
+        "GraecoRomanPaganism": 0.1
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_africa_ammonium",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1400,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.6,
+        "GraecoRomanPaganism": 0.22,
+        "NiceneChristianity": 0.18
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_africa_carthago",
+      "profileId": "roman_core",
+      "totalPopulation": 8000,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Carthage)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_afriqiya_utica",
+      "profileId": "roman_core",
+      "totalPopulation": 4000,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Utica)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_afriqiya_leptis_magna",
+      "profileId": "roman_core",
+      "totalPopulation": 4000,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Leptis Magna)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_afriqiya_bulla_regia",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1500,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Bulla Regia)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_afriqiya_zama",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1500,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Zama)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_afriqiya_hippo_regius",
+      "profileId": "roman_core",
+      "totalPopulation": 4000,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Hippo Regius)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_afriqiya_cirta",
+      "profileId": "roman_core",
+      "totalPopulation": 4000,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Cirta)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_afriqiya_theveste",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1500,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Theveste)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_afriqiya_lambaesis",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1500,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Lambaesis)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_afriqiya_oea",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 2000,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Oea / Tripoli)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_thugga",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Thugga (Dougga))",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_thuburbo_maius",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Thuburbo Maius)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_hadrumetum",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Hadrumetum)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_thysdrus",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Thysdrus)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_sufetula",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Sufetula)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_tiddis",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Tiddis)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_ammaedara",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Ammaedara)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_thagaste",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Thagaste)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_madauros",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Madauros)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_thamugadi",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Thamugadi)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_sabratha",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Sabratha)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_gholaia",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Gholaia (Bu Njem))",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_ghirza",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Ghirza)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_tacape",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Tacape)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_gigthis",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Gigthis)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_mapungubwe_hill",
+      "profileId": "roman_provincial",
+      "totalPopulation": 5000,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "town_mapungubwe_k2",
+      "profileId": "roman_provincial",
+      "totalPopulation": 3000,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "town_mapungubwe_schroda",
+      "profileId": "roman_provincial",
+      "totalPopulation": 2300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "town_mapungubwe_mapela",
+      "profileId": "roman_provincial",
+      "totalPopulation": 2100,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "town_mapungubwe_shashe",
+      "profileId": "roman_provincial",
+      "totalPopulation": 1900,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "town_mapungubwe_limpopo",
+      "profileId": "roman_provincial",
+      "totalPopulation": 1900,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "town_mapungubwe_east_market",
+      "profileId": "roman_provincial",
+      "totalPopulation": 1800,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "castle_mapungubwe_shashe",
+      "profileId": "roman_provincial",
+      "totalPopulation": 1100,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "castle_mapungubwe_mapela",
+      "profileId": "roman_provincial",
+      "totalPopulation": 1000,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "castle_mapungubwe_limpopo",
+      "profileId": "roman_provincial",
+      "totalPopulation": 900,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_01",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_02",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_03",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_04",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_05",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_06",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_07",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_08",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_09",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_10",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_11",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_12",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_13",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_14",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_15",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_16",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_17",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_18",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_19",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_20",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_21",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_22",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_23",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_24",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_25",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_26",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_27",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_28",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_29",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "village_mapungubwe_30",
+      "profileId": "roman_frontier",
+      "totalPopulation": 300,
+      "source": "Alternate-history gameplay calibration; religion shares are a design assumption, not a measured archaeological statistic.",
+      "confidence": "Low",
+      "groups": [],
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      }
+    },
+    {
+      "settlementId": "town_mongol_avarga",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 11000,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "village_mongol_kherlen",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1100,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "castle_mongol_onon",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 2000,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "village_mongol_ongon",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1100,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "town_mongol_sighnaq",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 10000,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "castle_mongol_taraz",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 2000,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "village_mongol_talas",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1100,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "town_mongol_jand",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 12000,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.25,
+        "Buddhism": 0.55,
+        "SteppeShamanism": 0.2
+      },
+      "groups": [],
+      "religionNote": "Gameplay diversity choice: Buddhist-majority caravan town; this is not asserted as a historical census."
+    },
+    {
+      "settlementId": "castle_mongol_almaliq",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 2000,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "town_mongol_yarkand",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 13000,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "village_mongol_khotan",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1100,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "castle_mongol_beshbalik",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 2000,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "village_mongol_ili",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1100,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.7045454545454546,
+        "Buddhism": 0.14545454545454545,
+        "SteppeShamanism": 0.15
+      },
+      "groups": [],
+      "religionNote": "Calibrated as part of the user-requested 100,000-person Mongol realm; local shares are weighted to 60/20/20 overall."
+    },
+    {
+      "settlementId": "town_mongol_samarkand",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 11000,
+      "source": "User-requested Mongol kingdom-wide 100,000 population calibration; gameplay religion variation",
+      "confidence": "Low",
+      "religionShares": {
+        "Tengrism": 0.25,
+        "Buddhism": 0.2,
+        "SteppeShamanism": 0.55
+      },
+      "groups": [],
+      "religionNote": "Gameplay diversity choice: Steppe-Shamanism-majority town; this is not asserted as a historical census."
+    },
+    {
+      "settlementId": "town_norge_nidaros",
+      "profileId": "northern_tribal",
+      "totalPopulation": 900,
+      "source": "User-requested Norge total 4,000 distributed over 2 towns, 2 castles and 4 bound villages.",
+      "confidence": "Medium",
+      "religionShares": {
+        "GermanicPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_norge_hrafnheim",
+      "profileId": "northern_tribal",
+      "totalPopulation": 500,
+      "source": "User-requested Norge total 4,000 distributed over 2 towns, 2 castles and 4 bound villages.",
+      "confidence": "Medium",
+      "religionShares": {
+        "GermanicPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_norge_bergen",
+      "profileId": "northern_tribal",
+      "totalPopulation": 900,
+      "source": "User-requested Norge total 4,000 distributed over 2 towns, 2 castles and 4 bound villages.",
+      "confidence": "Medium",
+      "religionShares": {
+        "GermanicPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_norge_skallaborg",
+      "profileId": "northern_tribal",
+      "totalPopulation": 500,
+      "source": "User-requested Norge total 4,000 distributed over 2 towns, 2 castles and 4 bound villages.",
+      "confidence": "Medium",
+      "religionShares": {
+        "GermanicPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_norge_fiskevik",
+      "profileId": "northern_tribal",
+      "totalPopulation": 300,
+      "source": "User-requested Norge total 4,000 distributed over 2 towns, 2 castles and 4 bound villages.",
+      "confidence": "Medium",
+      "religionShares": {
+        "GermanicPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_norge_skogheim",
+      "profileId": "northern_tribal",
+      "totalPopulation": 300,
+      "source": "User-requested Norge total 4,000 distributed over 2 towns, 2 castles and 4 bound villages.",
+      "confidence": "Medium",
+      "religionShares": {
+        "GermanicPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_norge_kornvik",
+      "profileId": "northern_tribal",
+      "totalPopulation": 300,
+      "source": "User-requested Norge total 4,000 distributed over 2 towns, 2 castles and 4 bound villages.",
+      "confidence": "Medium",
+      "religionShares": {
+        "GermanicPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_norge_hestgard",
+      "profileId": "northern_tribal",
+      "totalPopulation": 300,
+      "source": "User-requested Norge total 4,000 distributed over 2 towns, 2 castles and 4 bound villages.",
+      "confidence": "Medium",
+      "religionShares": {
+        "GermanicPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_finnic_kivava",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_finnic_laukala",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 1100,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_finnic_jarvala",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 1100,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_finnic_rautala",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_finnic_rantala",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 1100,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_finnic_narvala",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 1100,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_finnic_metsava",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 1100,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_finnic_hongava",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_kivava_1",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 900,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_kivava_2",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 900,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_laukala_1",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_laukala_2",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_jarvala_1",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_jarvala_2",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_rautala_1",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 900,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_rautala_2",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 900,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_rantala_1",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_rantala_2",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_narvala_1",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_narvala_2",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_metsava_1",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_metsava_2",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 700,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_hongava_1",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 900,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_finnic_hongava_2",
+      "currentCultureId": "finnic",
+      "currentReligionId": "UgricPaganism",
+      "profileId": "northern_tribal",
+      "totalPopulation": 900,
+      "source": "Finnic user-requested design total 20000",
+      "confidence": "Low",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "groups": []
+    }
+  ]
+}

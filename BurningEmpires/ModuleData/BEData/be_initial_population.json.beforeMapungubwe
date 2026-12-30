@@ -1,0 +1,812 @@
+{
+  "_documentation": {
+    "splitReason": "Split from reusable profiles, regional culture data, and religion assignments because this file owns settlement population totals and profile references.",
+    "relatedFiles": [
+      "be_demographic_profiles.json",
+      "be_population_regions.json",
+      "be_initial_religions.json"
+    ]
+  },
+  "dataVersion": 3,
+  "settlements": [
+    {
+      "settlementId": "town_V6",
+      "profileId": "roman_core",
+      "totalPopulation": 9500,
+      "source": "Virtual AD374 calibration using Roman urban rank and inhabited-area evidence",
+      "confidence": "High",
+      "religionShares": {
+        "NiceneChristianity": 0.5,
+        "GraecoRomanPaganism": 0.5
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_constantinopolis",
+      "profileId": "roman_core",
+      "totalPopulation": 9000,
+      "source": "Virtual AD374 calibration for the imperial capital",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_alexandria",
+      "profileId": "roman_core",
+      "totalPopulation": 8750,
+      "source": "Virtual AD374 calibration using major eastern Mediterranean urban rank",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_antiochia",
+      "profileId": "roman_core",
+      "totalPopulation": 7750,
+      "source": "Virtual AD374 calibration using major eastern Mediterranean urban rank",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_ctesiphon",
+      "profileId": "eastern_urban",
+      "totalPopulation": 7500,
+      "source": "Virtual AD374 calibration for the Sasanian capital region",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_wre_mediolanum",
+      "profileId": "roman_core",
+      "totalPopulation": 7000,
+      "source": "Virtual AD374 calibration for an imperial residence and major Italian city",
+      "confidence": "High",
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_ephesus",
+      "profileId": "roman_core",
+      "totalPopulation": 6750,
+      "source": "Virtual AD374 calibration using Roman urban rank and inhabited-area evidence",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_thessalonica",
+      "profileId": "roman_core",
+      "totalPopulation": 6500,
+      "source": "Virtual AD374 calibration for a major Balkan city",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_wre_ravenna",
+      "profileId": "roman_core",
+      "totalPopulation": 5500,
+      "source": "Virtual AD374 calibration for the Adriatic administrative centre",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_nisibis",
+      "profileId": "eastern_urban",
+      "totalPopulation": 5500,
+      "source": "Virtual AD374 calibration for the Mesopotamian frontier metropolis",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_wre_aquileia",
+      "profileId": "roman_core",
+      "totalPopulation": 5250,
+      "source": "Virtual AD374 calibration using Roman urban rank and strategic location",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_wre_sirmium",
+      "profileId": "roman_core",
+      "totalPopulation": 5000,
+      "source": "Virtual AD374 calibration for the major Danubian administrative centre",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_marv",
+      "profileId": "eastern_urban",
+      "totalPopulation": 5000,
+      "source": "Virtual AD374 calibration for the Merv oasis urban region",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_baxl",
+      "profileId": "central_asian_urban",
+      "totalPopulation": 4750,
+      "source": "Virtual AD374 calibration for Bactrian urban importance",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_duin",
+      "profileId": "caucasian_frontier",
+      "totalPopulation": 4500,
+      "source": "Virtual AD374 Armenian regional calibration",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_bukhara",
+      "profileId": "central_asian_urban",
+      "totalPopulation": 4500,
+      "source": "Virtual late-antique oasis city calibration",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_goth_panticapaeum",
+      "profileId": "eastern_urban",
+      "totalPopulation": 4250,
+      "source": "Virtual AD374 Bosporan urban calibration",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_east_mtskheta",
+      "profileId": "caucasian_frontier",
+      "totalPopulation": 4000,
+      "source": "Virtual AD374 Caucasian capital calibration",
+      "confidence": "Medium",
+      "groups": []
+    },
+    {
+      "settlementId": "town_mongol_karakorum",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 4500,
+      "source": "Prototype estimate based on BE town_east_bukhara baseline",
+      "confidence": "Low",
+      "religionShares": {
+     "Tengrism": 0.6,
+     "SteppeShamanism": 0.2,
+     "Buddhism": 0.2
+    },
+      "groups": [],
+      "religionNote": "the Khan's own court. The strongest Tengrist centre in the Ulus: a small settled Buddhist merchant quarter and a fringe of shamanist camp-followers, nothing more."
+    },
+    {
+      "settlementId": "town_mongol_otrar",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 3500,
+      "source": "Prototype estimate for Mongol Empire urban settlement",
+      "confidence": "Low",
+      "religionShares": {
+     "Tengrism": 0.6,
+     "SteppeShamanism": 0.2,
+     "Buddhism": 0.2
+    },
+      "groups": [],
+      "religionNote": "a Silk Road caravan city and the most mixed place in the Ulus. A full Buddhist merchant quarter sits beside a shamanist steppe hinterland, and Tengrism is barely a plurality."
+    },
+    {
+      "settlementId": "castle_mongol_kucha",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 1800,
+      "source": "Mongol regional profile, scaled to settlement size",
+      "confidence": "Low",
+      "religionShares": {
+     "Tengrism": 0.6,
+     "SteppeShamanism": 0.2,
+     "Buddhism": 0.2
+    },
+      "groups": [],
+      "religionNote": "the old Buddhist oasis of the Tarim Basin. Buddhism is the clear majority here and Tengrism the minority faith of the Mongol garrison."
+    },
+    {
+      "settlementId": "village_mongol_chagatai",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 700,
+      "source": "Mongol regional profile, scaled to settlement size",
+      "confidence": "Low",
+      "religionShares": {
+     "Tengrism": 0.6,
+     "SteppeShamanism": 0.2,
+     "Buddhism": 0.2
+    },
+      "groups": [],
+      "religionNote": "open-steppe camp where the folk shamans still hold nearly half the ground and Buddhist households are counted on one hand."
+    },
+    {
+      "settlementId": "village_mongol_salkhit",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 650,
+      "source": "Mongol regional profile, scaled to settlement size",
+      "confidence": "Low",
+      "religionShares": {
+     "Tengrism": 0.6,
+     "SteppeShamanism": 0.2,
+     "Buddhism": 0.2
+    },
+      "groups": [],
+      "religionNote": "the deepest shaman country in the Ulus. Not one Buddhist household, and Tengrism only just ahead."
+    },
+    {
+      "settlementId": "village_mongol_zamiin",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 800,
+      "source": "Mongol regional profile, scaled to settlement size",
+      "confidence": "Low",
+      "religionShares": {
+     "Tengrism": 0.6,
+     "SteppeShamanism": 0.2,
+     "Buddhism": 0.2
+    },
+      "groups": [],
+      "religionNote": "steppe camp on the old caravan edge: shamans and sky-worshipers, with a few Buddhist households at the well."
+    },
+    {
+      "settlementId": "village_mongol_khara",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 600,
+      "source": "Mongol regional profile, scaled to settlement size",
+      "confidence": "Low",
+      "religionShares": {
+     "Tengrism": 0.6,
+     "SteppeShamanism": 0.2,
+     "Buddhism": 0.2
+    },
+      "groups": [],
+      "religionNote": "a grazing camp within reach of the capital, so the sky-faith runs high and the shamans are few."
+    },
+    {
+      "settlementId": "village_mongol_hara",
+      "profileId": "steppe_migratory",
+      "totalPopulation": 550,
+      "source": "Mongol regional profile, scaled to settlement size",
+      "confidence": "Low",
+      "religionShares": {
+     "Tengrism": 0.6,
+     "SteppeShamanism": 0.2,
+     "Buddhism": 0.2
+    },
+      "groups": [],
+      "religionNote": "the smallest and most isolated camp: Tengrism and the shamans, no Buddhist household at all."
+    },
+    {
+      "settlementId": "castle_ere_pelusium",
+      "profileId": "roman_provincial",
+      "totalPopulation": 3200,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "NiceneChristianity": 0.72,
+        "GraecoRomanPaganism": 0.18,
+        "DonatistChristianity": 0.1
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_ere_mothis",
+      "profileId": "mediterranean_urban",
+      "totalPopulation": 2600,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "NiceneChristianity": 0.7,
+        "GraecoRomanPaganism": 0.2,
+        "DonatistChristianity": 0.1
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_ere_oxyrhynchus",
+      "profileId": "roman_provincial",
+      "totalPopulation": 4800,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "NiceneChristianity": 0.74,
+        "GraecoRomanPaganism": 0.16,
+        "DonatistChristianity": 0.1
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_ptolemais_hermiou",
+      "profileId": "mediterranean_urban",
+      "totalPopulation": 6200,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "NiceneChristianity": 0.71,
+        "GraecoRomanPaganism": 0.19,
+        "DonatistChristianity": 0.1
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_ere_paraetonium",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1900,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "NiceneChristianity": 0.55,
+        "BerberPaganism": 0.3,
+        "GraecoRomanPaganism": 0.15
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_ere_ptolemais",
+      "profileId": "mediterranean_urban",
+      "totalPopulation": 10400,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "NiceneChristianity": 0.48,
+        "BerberPaganism": 0.27,
+        "DonatistChristianity": 0.15,
+        "GraecoRomanPaganism": 0.1
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_africa_ammonium",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1400,
+      "source": "v0.39.5 Africa phase 1 - rank-weighted estimate from Roman civic rank and site area",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.6,
+        "GraecoRomanPaganism": 0.22,
+        "NiceneChristianity": 0.18
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_africa_carthago",
+      "profileId": "roman_core",
+      "totalPopulation": 8000,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Carthage)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_afriqiya_utica",
+      "profileId": "roman_core",
+      "totalPopulation": 4000,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Utica)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_afriqiya_leptis_magna",
+      "profileId": "roman_core",
+      "totalPopulation": 4000,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Leptis Magna)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_afriqiya_bulla_regia",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1500,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Bulla Regia)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_afriqiya_zama",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1500,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Zama)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_afriqiya_hippo_regius",
+      "profileId": "roman_core",
+      "totalPopulation": 4000,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Hippo Regius)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "town_afriqiya_cirta",
+      "profileId": "roman_core",
+      "totalPopulation": 4000,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Cirta)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_afriqiya_theveste",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1500,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Theveste)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_afriqiya_lambaesis",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1500,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Lambaesis)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "castle_afriqiya_oea",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 2000,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Oea / Tripoli)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_thugga",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Thugga (Dougga))",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_thuburbo_maius",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Thuburbo Maius)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_hadrumetum",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Hadrumetum)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_thysdrus",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Thysdrus)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_sufetula",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Sufetula)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_tiddis",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Tiddis)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_ammaedara",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Ammaedara)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_thagaste",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Thagaste)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_madauros",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Madauros)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_thamugadi",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Thamugadi)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_sabratha",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Sabratha)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_gholaia",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Gholaia (Bu Njem))",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_ghirza",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Ghirza)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_tacape",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Tacape)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    {
+      "settlementId": "village_afriqiya_gigthis",
+      "profileId": "desert_nomadic",
+      "totalPopulation": 1200,
+      "source": "Afriqiya gameplay-design draft: 50,000-person balance target; not a historical estimate (Gigthis)",
+      "confidence": "Low",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "groups": []
+    },
+    { "settlementId": "town_arab_medina", "profileId": "roman_frontier", "totalPopulation": 7200, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The Prophet's city and the Caliphate's capital", "confidence": "Low" }, { "settlementId": "town_arab_hira", "profileId": "roman_frontier", "totalPopulation": 7500, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The old Lakhmid capital on the Euphrates", "confidence": "Low" }, { "settlementId": "town_arab_dumatha", "profileId": "roman_frontier", "totalPopulation": 5000, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The market town on the Wadi Sirhan road", "confidence": "Low" }, { "settlementId": "castle_arab_baclanaza", "profileId": "roman_frontier", "totalPopulation": 2200, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The northern frontier castle", "confidence": "Low" }, { "settlementId": "castle_arab_balsara", "profileId": "roman_frontier", "totalPopulation": 2400, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The castle above the Basran marshes", "confidence": "Low" }, { "settlementId": "castle_arab_cora", "profileId": "roman_frontier", "totalPopulation": 2000, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The western desert castle", "confidence": "Low" }, { "settlementId": "castle_arab_erupa", "profileId": "roman_frontier", "totalPopulation": 1900, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The Highland castle on the Syrian road", "confidence": "Low" }, { "settlementId": "village_rashidun_quba", "profileId": "roman_frontier", "totalPopulation": 700, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The oasis village outside Medina", "confidence": "Low" }, { "settlementId": "village_rashidun_badr", "profileId": "roman_frontier", "totalPopulation": 650, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The well at Badr", "confidence": "Low" }, { "settlementId": "village_arab_amata", "profileId": "roman_frontier", "totalPopulation": 620, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A date-palm village of the Hijaz", "confidence": "Low" }, { "settlementId": "village_arab_bete", "profileId": "roman_frontier", "totalPopulation": 600, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A Bedouin settlement of the interior", "confidence": "Low" }, { "settlementId": "village_arab_gabare", "profileId": "roman_frontier", "totalPopulation": 680, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A caravan halt of the northern desert", "confidence": "Low" }, { "settlementId": "village_arab_modiana", "profileId": "roman_frontier", "totalPopulation": 640, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A farming village of the wadi", "confidence": "Low" }, { "settlementId": "village_arab_obora", "profileId": "roman_frontier", "totalPopulation": 580, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A herding village of the Najd", "confidence": "Low" }, { "settlementId": "village_arab_ostama", "profileId": "roman_frontier", "totalPopulation": 560, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A well-village of the desert edge", "confidence": "Low" }, { "settlementId": "village_arab_sevia", "profileId": "roman_frontier", "totalPopulation": 610, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A village on the pilgrim road", "confidence": "Low" }, { "settlementId": "village_arab_thapaua", "profileId": "roman_frontier", "totalPopulation": 590, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A southern oasis village", "confidence": "Low" }, { "settlementId": "village_arab_adari", "profileId": "roman_frontier", "totalPopulation": 630, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A village of the eastern oases", "confidence": "Low" }, { "settlementId": "village_arab_idirara", "profileId": "roman_frontier", "totalPopulation": 570, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A tribal settlement of the interior", "confidence": "Low" }, { "settlementId": "village_arab_larsa", "profileId": "roman_frontier", "totalPopulation": 660, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A market village of the Euphrates", "confidence": "Low" }, { "settlementId": "village_arab_rheganna", "profileId": "roman_frontier", "totalPopulation": 600, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A village of the Syrian steppe", "confidence": "Low" }, { "settlementId": "village_arab_satula", "profileId": "roman_frontier", "totalPopulation": 650, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): An irrigated village of the wadi", "confidence": "Low" }, { "settlementId": "village_arab_themna", "profileId": "roman_frontier", "totalPopulation": 580, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A hamlet of the Yemen road", "confidence": "Low" }, { "settlementId": "town_ere_petra", "profileId": "roman_frontier", "totalPopulation": 6000, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The rock city of the Nabataeans, now of the Caliphate", "confidence": "Low" }, { "settlementId": "town_ere_bostra", "profileId": "roman_frontier", "totalPopulation": 5600, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The caravan city of the Hauran", "confidence": "Low" }, { "settlementId": "village_ere_aelana", "profileId": "roman_frontier", "totalPopulation": 640, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The Red Sea port village below Petra", "confidence": "Low" }, { "settlementId": "village_ere_areopolis", "profileId": "roman_frontier", "totalPopulation": 600, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A village of the Moabite hills", "confidence": "Low" }, { "settlementId": "village_ere_mampsis", "profileId": "roman_frontier", "totalPopulation": 590, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A halt on the Petra road", "confidence": "Low" }, { "settlementId": "village_ere_aelia", "profileId": "roman_frontier", "totalPopulation": 660, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A farming village of the Bostra plain", "confidence": "Low" }, { "settlementId": "village_ere_damascus", "profileId": "roman_frontier", "totalPopulation": 800, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The oasis village in the Ghouta", "confidence": "Low" }, { "settlementId": "village_ere_tripolis", "profileId": "roman_frontier", "totalPopulation": 620, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): A coastal village of the Phoenician shore", "confidence": "Low" }, { "settlementId": "village_ere_tyrus", "profileId": "roman_frontier", "totalPopulation": 700, "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "groups": [], "source": "Rashidun Caliphate calibration (this module): The village at the Tyrian purple vats", "confidence": "Low" }
+  ]
+}

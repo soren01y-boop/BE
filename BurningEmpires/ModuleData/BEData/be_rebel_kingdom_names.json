@@ -1,0 +1,896 @@
+{
+ "dataVersion": 1,
+ "towns": [
+  {
+   "settlementId": "town_sarmatian_gelda",
+   "names": [
+    "Alania",
+    "Sarmatia",
+    "Scythia"
+   ]
+  },
+  {
+   "settlementId": "town_sarmatian_siracena",
+   "names": [
+    "Sarmatia",
+    "Alania",
+    "Scythia"
+   ]
+  },
+  {
+   "settlementId": "town_sarmatian_uspe",
+   "names": [
+    "Scythia",
+    "Alania",
+    "Sarmatia"
+   ]
+  },
+  {
+   "settlementId": "town_german_bicurgium",
+   "names": [
+    "Alemannia",
+    "Raetia"
+   ]
+  },
+  {
+   "settlementId": "town_german_segodunum",
+   "names": [
+    "Raetia",
+    "Alemannia"
+   ]
+  },
+  {
+   "settlementId": "town_east_arsamosata",
+   "names": [
+    "Armenia",
+    "Sophene",
+    "Urartu"
+   ]
+  },
+  {
+   "settlementId": "town_east_duin",
+   "names": [
+    "Armenia",
+    "Urartu",
+    "Iberia"
+   ]
+  },
+  {
+   "settlementId": "town_east_tushpa",
+   "names": [
+    "Urartu",
+    "Armenia",
+    "Vaspurakan"
+   ]
+  },
+  {
+   "settlementId": "town_goth_panticapaeum",
+   "names": [
+    "Bosporus",
+    "Cimmeria",
+    "Maeotia"
+   ]
+  },
+  {
+   "settlementId": "town_goth_tanais",
+   "names": [
+    "Maeotia",
+    "Bosporus",
+    "Cimmeria"
+   ]
+  },
+  {
+   "settlementId": "town_german_ascaucalis",
+   "names": [
+    "Burgundy",
+    "Lugia",
+    "Silesia"
+   ]
+  },
+  {
+   "settlementId": "town_german_lugidunum",
+   "names": [
+    "Lugia",
+    "Burgundy",
+    "Silesia"
+   ]
+  },
+  {
+   "settlementId": "town_celt_alata",
+   "names": [
+    "Caledonia",
+    "Pictland",
+    "Albion"
+   ]
+  },
+  {
+   "settlementId": "town_celt_corda",
+   "names": [
+    "Pictland",
+    "Caledonia",
+    "Albion"
+   ]
+  },
+  {
+   "settlementId": "town_east_archaeopolis",
+   "names": [
+    "Colchis",
+    "Lazica",
+    "Iberia"
+   ]
+  },
+  {
+   "settlementId": "town_east_gabala",
+   "names": [
+    "Caucasian Albania",
+    "Iberia",
+    "Colchis"
+   ]
+  },
+  {
+   "settlementId": "town_east_mtskheta",
+   "names": [
+    "Iberia",
+    "Colchis",
+    "Caucasian Albania"
+   ]
+  },
+  {
+   "settlementId": "town_ere_alexandria",
+   "names": [
+    "Egypt",
+    "Aegyptus",
+    "Thebaid"
+   ]
+  },
+  {
+   "settlementId": "town_ere_ancyra",
+   "names": [
+    "Galatia",
+    "Anatolia",
+    "Cappadocia"
+   ]
+  },
+  {
+   "settlementId": "town_ere_antiochia",
+   "names": [
+    "Syria",
+    "Seleucia",
+    "Phoenicia"
+   ]
+  },
+  {
+   "settlementId": "town_ere_bostra",
+   "names": [
+    "Arabia",
+    "Nabataea",
+    "Trachonitis"
+   ]
+  },
+  {
+   "settlementId": "town_ere_constantinopolis",
+   "names": [
+    "Thrace",
+    "Byzantium",
+    "Haemimontus"
+   ]
+  },
+  {
+   "settlementId": "town_ere_corinthus",
+   "names": [
+    "Achaea",
+    "Hellas",
+    "Peloponnese"
+   ]
+  },
+  {
+   "settlementId": "town_ere_ephesus",
+   "names": [
+    "Ionia",
+    "Asia",
+    "Lydia"
+   ]
+  },
+  {
+   "settlementId": "town_ere_hadrianopolis",
+   "names": [
+    "Thrace",
+    "Haemimontus",
+    "Moesia"
+   ]
+  },
+  {
+   "settlementId": "town_ere_iconium",
+   "names": [
+    "Lycaonia",
+    "Pisidia",
+    "Anatolia"
+   ]
+  },
+  {
+   "settlementId": "town_ere_marcianopolis",
+   "names": [
+    "Moesia",
+    "Dacia",
+    "Scythia Minor"
+   ]
+  },
+  {
+   "settlementId": "town_ere_petra",
+   "names": [
+    "Lazica",
+    "Colchis",
+    "Iberia"
+   ]
+  },
+  {
+   "settlementId": "town_ere_ptolemais",
+   "names": [
+    "Cyrenaica",
+    "Libya",
+    "Pentapolis"
+   ]
+  },
+  {
+   "settlementId": "town_ere_ptolemais_hermiou",
+   "names": [
+    "Thebaid",
+    "Egypt",
+    "Aegyptus"
+   ]
+  },
+  {
+   "settlementId": "town_ere_ratiaria",
+   "names": [
+    "Dacia",
+    "Moesia",
+    "Pannonia"
+   ]
+  },
+  {
+   "settlementId": "town_ere_sebasteia",
+   "names": [
+    "Armenia Minor",
+    "Cappadocia",
+    "Pontus"
+   ]
+  },
+  {
+   "settlementId": "town_ere_synnada",
+   "names": [
+    "Phrygia",
+    "Anatolia",
+    "Pisidia"
+   ]
+  },
+  {
+   "settlementId": "town_ere_thessalonica",
+   "names": [
+    "Macedonia",
+    "Thessaly",
+    "Achaea"
+   ]
+  },
+  {
+   "settlementId": "town_german_bogadium",
+   "names": [
+    "Francia",
+    "Belgica",
+    "Austrasia"
+   ]
+  },
+  {
+   "settlementId": "town_goth_apulum",
+   "names": [
+    "Dacia",
+    "Gothia",
+    "Transylvania"
+   ]
+  },
+  {
+   "settlementId": "town_goth_carsidava",
+   "names": [
+    "Dacia",
+    "Moesia",
+    "Gothia"
+   ]
+  },
+  {
+   "settlementId": "town_goth_doros",
+   "names": [
+    "Taurica",
+    "Crimea",
+    "Gothia"
+   ]
+  },
+  {
+   "settlementId": "town_goth_galtis",
+   "names": [
+    "Gothia",
+    "Dacia",
+    "Scythia"
+   ]
+  },
+  {
+   "settlementId": "town_goth_olbia",
+   "names": [
+    "Scythia",
+    "Olbia",
+    "Taurica"
+   ]
+  },
+  {
+   "settlementId": "town_goth_polondava",
+   "names": [
+    "Dacia",
+    "Gothia",
+    "Moesia"
+   ]
+  },
+  {
+   "settlementId": "town_goth_romula",
+   "names": [
+    "Dacia",
+    "Moesia",
+    "Gothia"
+   ]
+  },
+  {
+   "settlementId": "town_goth_serimum",
+   "names": [
+    "Gothia",
+    "Taurica",
+    "Scythia"
+   ]
+  },
+  {
+   "settlementId": "town_celt_eblana",
+   "names": [
+    "Hibernia",
+    "Eire",
+    "Leinster"
+   ]
+  },
+  {
+   "settlementId": "town_hun_atil",
+   "names": [
+    "Hunnia",
+    "Scythia",
+    "Transoxiana"
+   ]
+  },
+  {
+   "settlementId": "town_hun_daik",
+   "names": [
+    "Scythia",
+    "Hunnia",
+    "Sogdia"
+   ]
+  },
+  {
+   "settlementId": "town_hun_naxarius",
+   "names": [
+    "Transoxiana",
+    "Hunnia",
+    "Sogdia"
+   ]
+  },
+  {
+   "settlementId": "town_hun_norossus",
+   "names": [
+    "Hunnia",
+    "Sarmatia",
+    "Scythia"
+   ]
+  },
+  {
+   "settlementId": "town_east_baxl",
+   "names": [
+    "Bactria",
+    "Tokharistan",
+    "Sogdia"
+   ]
+  },
+  {
+   "settlementId": "town_east_karnasa",
+   "names": [
+    "Sogdia",
+    "Bactria",
+    "Tokharistan"
+   ]
+  },
+  {
+   "settlementId": "town_arab_hira",
+   "names": [
+    "Mesopotamia",
+    "Arabia",
+    "Babylonia"
+   ]
+  },
+  {
+   "settlementId": "town_german_mesovium",
+   "names": [
+    "Lombardy",
+    "Pannonia",
+    "Italia"
+   ]
+  },
+  {
+   "settlementId": "town_german_casurgis",
+   "names": [
+    "Bohemia",
+    "Moravia",
+    "Marcomannia"
+   ]
+  },
+  {
+   "settlementId": "town_german_angulus",
+   "names": [
+    "Anglia",
+    "Saxony",
+    "Scandinavia"
+   ]
+  },
+  {
+   "settlementId": "town_german_codanus",
+   "names": [
+    "Danmark",
+    "Scandinavia",
+    "Jutland"
+   ]
+  },
+  {
+   "settlementId": "town_german_hrefnesholt",
+   "names": [
+    "Scandinavia",
+    "Svealand",
+    "Geatland"
+   ]
+  },
+  {
+   "settlementId": "town_german_teuste",
+   "names": [
+    "Jutland",
+    "Danmark",
+    "Anglia"
+   ]
+  },
+  {
+   "settlementId": "town_german_laugaritium",
+   "names": [
+    "Moravia",
+    "Quadia",
+    "Bohemia"
+   ]
+  },
+  {
+   "settlementId": "town_arab_dumatha",
+   "names": [
+    "Arabia",
+    "Dumat",
+    "Nabataea"
+   ]
+  },
+  {
+   "settlementId": "town_goth_gelonus",
+   "names": [
+    "Scythia",
+    "Sarmatia",
+    "Roxolania"
+   ]
+  },
+  {
+   "settlementId": "town_sarmatian_trissum",
+   "names": [
+    "Sarmatia",
+    "Scythia",
+    "Alania"
+   ]
+  },
+  {
+   "settlementId": "town_east_abarshar",
+   "names": [
+    "Khorasan",
+    "Persia",
+    "Parthia"
+   ]
+  },
+  {
+   "settlementId": "town_east_aspahan",
+   "names": [
+    "Persia",
+    "Media",
+    "Parthia"
+   ]
+  },
+  {
+   "settlementId": "town_east_ctesiphon",
+   "names": [
+    "Mesopotamia",
+    "Assyria",
+    "Babylonia"
+   ]
+  },
+  {
+   "settlementId": "town_east_ecbatana",
+   "names": [
+    "Media",
+    "Persia",
+    "Atropatene"
+   ]
+  },
+  {
+   "settlementId": "town_east_ganzaga",
+   "names": [
+    "Atropatene",
+    "Media",
+    "Caucasian Albania"
+   ]
+  },
+  {
+   "settlementId": "town_east_gor",
+   "names": [
+    "Persis",
+    "Persia",
+    "Carmania"
+   ]
+  },
+  {
+   "settlementId": "town_east_komis",
+   "names": [
+    "Parthia",
+    "Hyrcania",
+    "Khorasan"
+   ]
+  },
+  {
+   "settlementId": "town_east_marv",
+   "names": [
+    "Margiana",
+    "Khorasan",
+    "Sogdia"
+   ]
+  },
+  {
+   "settlementId": "town_east_nisibis",
+   "names": [
+    "Assyria",
+    "Mesopotamia",
+    "Osroene"
+   ]
+  },
+  {
+   "settlementId": "town_east_phrada",
+   "names": [
+    "Drangiana",
+    "Arachosia",
+    "Gedrosia"
+   ]
+  },
+  {
+   "settlementId": "town_east_pura",
+   "names": [
+    "Gedrosia",
+    "Makran",
+    "Carmania"
+   ]
+  },
+  {
+   "settlementId": "town_german_tulifurdum",
+   "names": [
+    "Saxony",
+    "Angria",
+    "Thuringia"
+   ]
+  },
+  {
+   "settlementId": "town_goth_navarum",
+   "names": [
+    "Slavonia",
+    "Sarmatia",
+    "Venedia"
+   ]
+  },
+  {
+   "settlementId": "town_goth_sarum",
+   "names": [
+    "Venedia",
+    "Slavonia",
+    "Sarmatia"
+   ]
+  },
+  {
+   "settlementId": "town_north_oium",
+   "names": [
+    "Oium",
+    "Venedia",
+    "Slavonia"
+   ]
+  },
+  {
+   "settlementId": "town_arab_palmyra",
+   "names": [
+    "Palmyra",
+    "Syria",
+    "Arabia"
+   ]
+  },
+  {
+   "settlementId": "town_german_carrodunum",
+   "names": [
+    "Vandalia",
+    "Germania",
+    "Silesia"
+   ]
+  },
+  {
+   "settlementId": "town_V6",
+   "names": [
+    "Italia",
+    "Latium",
+    "Etruria"
+   ]
+  },
+  {
+   "settlementId": "town_wre_bracara",
+   "names": [
+    "Gallaecia",
+    "Lusitania",
+    "Hispania"
+   ]
+  },
+  {
+   "settlementId": "town_wre_burdigala",
+   "names": [
+    "Aquitania",
+    "Gaul",
+    "Gallia"
+   ]
+  },
+  {
+   "settlementId": "town_wre_caesaraugusta",
+   "names": [
+    "Tarraconensis",
+    "Hispania",
+    "Celtiberia"
+   ]
+  },
+  {
+   "settlementId": "town_wre_carthagonova",
+   "names": [
+    "Carthaginensis",
+    "Hispania",
+    "Baetica"
+   ]
+  },
+  {
+   "settlementId": "town_wre_durocortorum",
+   "names": [
+    "Belgica",
+    "Gaul",
+    "Gallia"
+   ]
+  },
+  {
+   "settlementId": "town_wre_eboracum",
+   "names": [
+    "Britannia",
+    "Albion",
+    "Caledonia"
+   ]
+  },
+  {
+   "settlementId": "town_wre_emirita",
+   "names": [
+    "Lusitania",
+    "Hispania",
+    "Gallaecia"
+   ]
+  },
+  {
+   "settlementId": "town_wre_londinium",
+   "names": [
+    "Britannia",
+    "Albion",
+    "Anglia"
+   ]
+  },
+  {
+   "settlementId": "town_wre_lugdunum",
+   "names": [
+    "Gaul",
+    "Gallia",
+    "Lugdunensis"
+   ]
+  },
+  {
+   "settlementId": "town_wre_massalia",
+   "names": [
+    "Narbonensis",
+    "Provence",
+    "Gallia"
+   ]
+  },
+  {
+   "settlementId": "town_wre_mediolanum",
+   "names": [
+    "Italia",
+    "Lombardy",
+    "Cisalpine Gaul"
+   ]
+  },
+  {
+   "settlementId": "town_wre_ravenna",
+   "names": [
+    "Romagna",
+    "Italia",
+    "Adriatic"
+   ]
+  },
+  {
+   "settlementId": "town_wre_salona",
+   "names": [
+    "Dalmatia",
+    "Illyria",
+    "Pannonia"
+   ]
+  },
+  {
+   "settlementId": "town_wre_savaria",
+   "names": [
+    "Pannonia",
+    "Noricum",
+    "Illyria"
+   ]
+  },
+  {
+   "settlementId": "town_wre_sirmium",
+   "names": [
+    "Illyria",
+    "Pannonia",
+    "Moesia"
+   ]
+  },
+  {
+   "settlementId": "town_wre_sopianae",
+   "names": [
+    "Pannonia",
+    "Dacia",
+    "Noricum"
+   ]
+  },
+  {
+   "settlementId": "town_wre_syracusae",
+   "names": [
+    "Sicily",
+    "Magna Graecia",
+    "Sikelia"
+   ]
+  },
+  {
+   "settlementId": "town_wre_tarentum",
+   "names": [
+    "Magna Graecia",
+    "Apulia",
+    "Calabria"
+   ]
+  },
+  {
+   "settlementId": "town_wre_treverorum",
+   "names": [
+    "Belgica",
+    "Gallia",
+    "Germania Inferior"
+   ]
+  },
+  {
+   "settlementId": "town_wre_turonum",
+   "names": [
+    "Touraine",
+    "Gaul",
+    "Gallia"
+   ]
+  },
+  {
+   "settlementId": "town_wre_vindelicum",
+   "names": [
+    "Raetia",
+    "Noricum",
+    "Vindelicia"
+   ]
+  },
+  {
+   "settlementId": "town_east_bukhara",
+   "names": [
+    "Sogdia",
+    "Transoxiana",
+    "Bactria"
+   ]
+  },
+  {
+   "settlementId": "town_east_dauaba",
+   "names": [
+    "Transoxiana",
+    "Sogdia",
+    "Tokharistan"
+   ]
+  },
+  {
+   "settlementId": "town_east_kath",
+   "names": [
+    "Khwarezm",
+    "Sogdia",
+    "Transoxiana"
+   ]
+  },
+  {
+   "settlementId": "town_mongol_karakorum",
+   "names": [
+    "Mongol Empire",
+    "Karakorum Khanate"
+   ]
+  },
+  {
+   "settlementId": "town_mongol_otrar",
+   "names": [
+    "Otrar Khanate",
+    "Mongol Empire"
+   ]
+  },
+  {
+   "settlementId": "castle_ere_pelusium",
+   "names": [
+    "Pelusium",
+    "Sin",
+    "Tineh"
+   ]
+  },
+  {
+   "settlementId": "castle_ere_mothis",
+   "names": [
+    "Mareotis",
+    "Marea",
+    "Kom el-Dikka"
+   ]
+  },
+  {
+   "settlementId": "castle_ere_oxyrhynchus",
+   "names": [
+    "Oxyrhynchus",
+    "Bahnasa",
+    "Per Medjed"
+   ]
+  },
+  {
+   "settlementId": "castle_ere_paraetonium",
+   "names": [
+    "Paraetonium",
+    "Marsa Matruh",
+    "Ammonia"
+   ]
+  },
+  {
+   "settlementId": "castle_africa_ammonium",
+   "names": [
+    "Ammonium",
+    "Siwa",
+    "Ammoneion"
+   ]
+  },
+  {
+   "settlementId": "town_africa_carthago",
+   "names": [
+    "Africa",
+    "Carthago",
+    "Zeugitana",
+    "Byzacena"
+   ]
+  }
+ ],
+ "_readme": [
+  "DOCUMENTATION NOTE (added v0.14.0) -- the game DOES use this file.",
+  "Read by Burning Empires' BERebelKingdomNameRepository, called from this",
+  "mod's DLL. Not in SubModule.xml because BE loads it from its BEData folder.",
+  "Carries rebel names for town_mongol_karakorum and town_mongol_otrar."
+ ]
+}

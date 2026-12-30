@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NPCCharacters>
+	<NPCCharacter id="mapungubwe_lord_1_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Tavhuri Mavhula" age="54" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="15" />
+			<Trait id="Politician" value="14" />
+			<Trait id="Manager" value="13" />
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+			<Trait id="Authoritarian" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lord" />
+			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lord_2_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Kavhondo" age="51" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="15" />
+			<Trait id="Politician" value="14" />
+			<Trait id="Manager" value="13" />
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+			<Trait id="Authoritarian" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lord" />
+			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lord_3_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Mavhango" age="50" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="15" />
+			<Trait id="Politician" value="14" />
+			<Trait id="Manager" value="13" />
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+			<Trait id="Authoritarian" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lord" />
+			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lord_4_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Dambwa" age="47" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="15" />
+			<Trait id="Politician" value="14" />
+			<Trait id="Manager" value="13" />
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+			<Trait id="Authoritarian" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lord" />
+			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lord_5_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Muthudi" age="52" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="15" />
+			<Trait id="Politician" value="14" />
+			<Trait id="Manager" value="13" />
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+			<Trait id="Authoritarian" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lord" />
+			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lord_6_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Raluvhimba" age="48" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Commander" value="15" />
+			<Trait id="Politician" value="14" />
+			<Trait id="Manager" value="13" />
+			<Trait id="BalancedFightingSkills" value="12" />
+			<Trait id="Honor" value="1" />
+			<Trait id="Calculating" value="1" />
+			<Trait id="Authoritarian" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lord" />
+			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_river_levy" default_group="Infantry" level="6" name="{=!}Riverland Levy" occupation="Soldier" is_basic_troop="true" culture="Culture.mapungubwe">
+		<face>
+			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
+		</face>
+		<skills>
+			<skill id="Athletics" value="20" />
+			<skill id="Riding" value="20" />
+			<skill id="OneHanded" value="20" />
+			<skill id="TwoHanded" value="20" />
+			<skill id="Polearm" value="20" />
+			<skill id="Bow" value="20" />
+			<skill id="Crossbow" value="20" />
+			<skill id="Throwing" value="20" />
+		</skills>
+		<upgrade_targets>
+			<upgrade_target id="NPCCharacter.mapungubwe_spearhand" />
+			<upgrade_target id="NPCCharacter.mapungubwe_river_scout" />
+		</upgrade_targets>
+		<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_1" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_leather_small" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_leather_small" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_spearhand" default_group="Infantry" level="11" name="{=!}Trained Spearhand" occupation="Soldier" culture="Culture.mapungubwe">
+		<face>
+			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
+		</face>
+		<skills>
+			<skill id="Athletics" value="40" />
+			<skill id="Riding" value="40" />
+			<skill id="OneHanded" value="40" />
+			<skill id="TwoHanded" value="40" />
+			<skill id="Polearm" value="40" />
+			<skill id="Bow" value="40" />
+			<skill id="Crossbow" value="40" />
+			<skill id="Throwing" value="40" />
+		</skills>
+		<upgrade_targets>
+			<upgrade_target id="NPCCharacter.mapungubwe_shielded_river_guard" />
+		</upgrade_targets>
+		<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_shielded_river_guard" default_group="Infantry" level="16" name="{=!}Shielded River Guard" occupation="Soldier" culture="Culture.mapungubwe">
+		<face>
+			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
+		</face>
+		<skills>
+			<skill id="Athletics" value="80" />
+			<skill id="Riding" value="80" />
+			<skill id="OneHanded" value="80" />
+			<skill id="TwoHanded" value="80" />
+			<skill id="Polearm" value="80" />
+			<skill id="Bow" value="80" />
+			<skill id="Crossbow" value="80" />
+			<skill id="Throwing" value="80" />
+		</skills>
+		<upgrade_targets>
+			<upgrade_target id="NPCCharacter.mapungubwe_hill_sentinel" />
+		</upgrade_targets>
+		<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_hill_sentinel" default_group="Infantry" level="21" name="{=!}Hill Sentinel" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
+		<face>
+			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
+		</face>
+		<skills />
+		<upgrade_targets />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_river_scout" default_group="Ranged" level="11" name="{=!}River Scout" occupation="Soldier" culture="Culture.mapungubwe">
+		<face>
+			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
+		</face>
+		<skills>
+			<skill id="Athletics" value="40" />
+			<skill id="Riding" value="40" />
+			<skill id="OneHanded" value="40" />
+			<skill id="TwoHanded" value="40" />
+			<skill id="Polearm" value="40" />
+			<skill id="Bow" value="40" />
+			<skill id="Crossbow" value="40" />
+			<skill id="Throwing" value="40" />
+		</skills>
+		<upgrade_targets />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_household_retainer" default_group="Infantry" level="21" name="{=!}Household Retainer" occupation="Soldier" culture="Culture.mapungubwe">
+		<face>
+			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
+		</face>
+		<skills>
+			<skill id="Athletics" value="80" />
+			<skill id="Riding" value="80" />
+			<skill id="OneHanded" value="80" />
+			<skill id="TwoHanded" value="80" />
+			<skill id="Polearm" value="80" />
+			<skill id="Bow" value="80" />
+			<skill id="Crossbow" value="80" />
+			<skill id="Throwing" value="80" />
+		</skills>
+		<upgrade_targets>
+			<upgrade_target id="NPCCharacter.mapungubwe_elite_retainer" />
+		</upgrade_targets>
+		<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_elite_retainer" default_group="Infantry" level="26" name="{=!}Royal Court Guard" occupation="Soldier" culture="Culture.mapungubwe">
+		<face>
+			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
+		</face>
+		<skills>
+			<skill id="Athletics" value="80" />
+			<skill id="Riding" value="80" />
+			<skill id="OneHanded" value="80" />
+			<skill id="TwoHanded" value="80" />
+			<skill id="Polearm" value="80" />
+			<skill id="Bow" value="80" />
+			<skill id="Crossbow" value="80" />
+			<skill id="Throwing" value="80" />
+		</skills>
+		<upgrade_targets />
+		<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lady_1_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_1_1_name}Nyadani" age="45" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lady" />
+			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lord_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_1_2_name}Muthusi" age="26" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lord" />
+			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lady_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_1_2_name}Tariro" age="22" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lady" />
+			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lady_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_2_1_name}Vhuhosi" age="44" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lady" />
+			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lord_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_2_2_name}Makhubele" age="25" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lord" />
+			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lady_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_2_2_name}Nyamiti" age="21" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lady" />
+			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lady_3_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_3_1_name}Nyasha" age="43" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lady" />
+			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lord_3_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_3_2_name}Nyalube" age="24" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lord" />
+			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lady_3_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_3_2_name}Nneka" age="20" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lady" />
+			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lady_4_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_4_1_name}Ndivhuwo" age="42" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lady" />
+			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lord_4_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_4_2_name}Lushaka" age="23" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lord" />
+			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lady_4_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_4_2_name}Sefora" age="19" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lady" />
+			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lady_5_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_5_1_name}Tshifhiwa" age="41" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lady" />
+			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lord_5_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_5_2_name}Tshivhase" age="22" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lord" />
+			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lady_5_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_5_2_name}Vhukoni" age="18" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lady" />
+			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lady_6_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_6_1_name}Munyai" age="40" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lady" />
+			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lord_6_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_6_2_name}Dovhani" age="21" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lord" />
+			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="mapungubwe_lady_6_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_6_2_name}Tshilidzi" age="18" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+		<face>
+			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
+		</face>
+		<skills />
+		<Traits>
+			<Trait id="Politician" value="11" />
+			<Trait id="Manager" value="10" />
+			<Trait id="Mercy" value="1" />
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="mapungubwe_lady" />
+			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
+		</Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="be_temple_priest_mapungubwe" default_group="Infantry" name="{=BETemplePriestName}Priest" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+		<face>
+			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_deep" />
+		</face>
+		<skills />
+		<Equipments>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.tunic_with_rolled_cloth" />
+				<equipment slot="Cape" id="Item.wrapped_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+</NPCCharacters>

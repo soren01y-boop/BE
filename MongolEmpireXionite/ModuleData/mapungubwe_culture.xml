@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf8'?>
+<SPCultures>
+	<Culture id="mapungubwe" name="{=mapungubwe_culture_name}Mapungubwe" is_main_culture="true" color="0xff8c3a2e" elite_basic_troop="NPCCharacter.mapungubwe_elite_retainer" basic_troop="NPCCharacter.mapungubwe_river_levy" melee_militia_troop="NPCCharacter.mapungubwe_spearhand" ranged_militia_troop="NPCCharacter.mapungubwe_river_scout" melee_elite_militia_troop="NPCCharacter.mapungubwe_hill_sentinel" ranged_elite_militia_troop="NPCCharacter.mapungubwe_river_scout" can_have_settlement="true" start_point_position_x="1123.77" start_point_position_y="42.29" villager_party_template="PartyTemplate.mapungubwe_villager_template" default_party_template="PartyTemplate.mapungubwe_kingdom_hero_party_template" encounter_background_mesh="encounter_empire" faction_banner_key="11.25.10.2000.2000.764.764.1.0.0.304.22.35.476.204.692.834.0.0.90" militia_party_template="PartyTemplate.mapungubwe_militia_template" rebels_party_template="PartyTemplate.mapungubwe_rebels_template" vassal_reward_party_template="PartyTemplate.mapungubwe_vassal_reward_troops_template" text="{=mapungubwe_culture_desc}An alternate-history culture inspired by communities of the Shashe–Limpopo basin: farming, cattle-keeping, ironworking and long-distance exchange. Mapungubwe is an archaeological-period name used here as a campaign label; this culture is not presented as an unchanged medieval nation in the mod’s fourth-century date." tournament_master="NPCCharacter.tournament_master_mapungubwe" villager="NPCCharacter.villager_mapungubwe" caravan_master="NPCCharacter.caravan_master_mapungubwe" armed_trader="NPCCharacter.armed_trader_mapungubwe" caravan_guard="NPCCharacter.caravan_guard_mapungubwe" veteran_caravan_guard="NPCCharacter.veteran_caravan_guard_mapungubwe" prison_guard="NPCCharacter.prison_guard_mapungubwe" guard="NPCCharacter.guard_salihid" blacksmith="NPCCharacter.blacksmith_mapungubwe" weaponsmith="NPCCharacter.weaponsmith_mapungubwe" townswoman="NPCCharacter.townswoman_mapungubwe" townswoman_infant="NPCCharacter.townswoman_infant_mapungubwe" townswoman_child="NPCCharacter.townswoman_child_mapungubwe" townswoman_teenager="NPCCharacter.townswoman_teenager_mapungubwe" townsman="NPCCharacter.townsman_mapungubwe" townsman_infant="NPCCharacter.townsman_infant_mapungubwe" townsman_child="NPCCharacter.townsman_child_mapungubwe" townsman_teenager="NPCCharacter.townsman_teenager_mapungubwe" village_woman="NPCCharacter.village_woman_mapungubwe" villager_male_child="NPCCharacter.villager_child_mapungubwe" villager_male_teenager="NPCCharacter.villager_teenager_mapungubwe" villager_female_child="NPCCharacter.village_woman_child_mapungubwe" villager_female_teenager="NPCCharacter.village_woman_teenager_mapungubwe" ransom_broker="NPCCharacter.ransom_broker_mapungubwe" gangleader_bodyguard="NPCCharacter.gangleader_bodyguard_mapungubwe" merchant_notary="NPCCharacter.merchant_notary_mapungubwe" artisan_notary="NPCCharacter.artisan_notary_mapungubwe" preacher_notary="NPCCharacter.preacher_notary_mapungubwe" rural_notable_notary="NPCCharacter.rural_notable_notary_mapungubwe" shop_worker="NPCCharacter.shop_worker_mapungubwe" tavernkeeper="NPCCharacter.tavernkeeper_mapungubwe" taverngamehost="NPCCharacter.taverngamehost_mapungubwe" musician="NPCCharacter.musician_mapungubwe" tavern_wench="NPCCharacter.tavern_wench_mapungubwe" armorer="NPCCharacter.armorer_mapungubwe" horseMerchant="NPCCharacter.horseMerchant_mapungubwe" barber="NPCCharacter.barber_mapungubwe" merchant="NPCCharacter.merchant_mapungubwe" beggar="NPCCharacter.beggar_mapungubwe" female_beggar="NPCCharacter.female_beggar_mapungubwe" female_dancer="NPCCharacter.female_dancer_mapungubwe" gear_practice_dummy="NPCCharacter.gear_practice_dummy_salihid" gear_dummy="NPCCharacter.gear_dummy_salihid" board_game_type="Seega" default_battle_equipment_roster="EquipmentRoster.civ_template_default_mapungubwe" default_civilian_equipment_roster="EquipmentRoster.civ_template_default_mapungubwe" default_stealth_equipment_roster="EquipmentRoster.civ_template_default_mapungubwe" duel_preset_equipment_roster="EquipmentRoster.duel_preset_template_mapungubwe" marriage_bride_equipment_roster="EquipmentRoster.marriage_female_cutscene_template_mapungubwe" default_character_creation_body_property="BodyProperty.default_character_creation_body_property_mapungubwe" color2="0xffe8cfa8" settlement_patrol_template_level_1="PartyTemplate.mapungubwe_patrol_party_template_level_1" settlement_patrol_template_level_2="PartyTemplate.mapungubwe_patrol_party_template_level_2" settlement_patrol_template_level_3="PartyTemplate.mapungubwe_patrol_party_template_level_3" weapon_practice_stage_1="NPCCharacter.weapon_practice_stage_1_salihid" weapon_practice_stage_2="NPCCharacter.weapon_practice_stage_2_salihid" weapon_practice_stage_3="NPCCharacter.weapon_practice_stage_3_salihid">
+		<caravan_party_templates>
+			<caravan_party_template id="PartyTemplate.mapungubwe_caravan_template"/>
+		</caravan_party_templates>
+		<elite_caravan_party_templates>
+			<caravan_party_template id="PartyTemplate.mapungubwe_elite_caravan_template"/>
+		</elite_caravan_party_templates>
+		<available_ship_hulls/>
+		<vassal_reward_items>
+			<item id="Item.steppe_war_bow"/>
+		</vassal_reward_items>
+		<banner_bearer_replacement_weapons>
+			<item id="Item.be_sarmatian_spatha_1"/>
+			<item id="Item.be_sarmatian_spatha_2"/>
+			<item id="Item.be_sarmatian_spatha_3"/>
+			<item id="Item.be_sarmatian_axe_3"/>
+		</banner_bearer_replacement_weapons>
+		<default_policies>
+			<policy id="policy_royal_guard"/>
+			<policy id="policy_noble_retinues"/>
+			<policy id="policy_cantons"/>
+			<policy id="policy_lords_privy_council"/>
+			<policy id="policy_lawspeakers"/>
+		</default_policies>
+		<male_names>
+			<name name="{=!}Tavhuri"/>
+			<name name="{=!}Muthusi"/>
+			<name name="{=!}Kavhondo"/>
+			<name name="{=!}Makhubele"/>
+			<name name="{=!}Mavhango"/>
+			<name name="{=!}Nyalube"/>
+			<name name="{=!}Dambwa"/>
+			<name name="{=!}Lushaka"/>
+			<name name="{=!}Muthudi"/>
+			<name name="{=!}Sefora"/>
+			<name name="{=!}Tshivhase"/>
+			<name name="{=!}Raluvhimba"/>
+			<name name="{=!}Vhukoni"/>
+			<name name="{=!}Dovhani"/>
+			<name name="{=!}Tshilidzi"/>
+			<name name="{=!}Nyamurari"/>
+		<name name="Anesu"/><name name="Anotida"/><name name="Batanai"/><name name="Bongai"/><name name="Bvumai"/><name name="Chamunorwa"/><name name="Chando"/><name name="Chengeto"/><name name="Chidamoyo"/><name name="Chikomborero"/><name name="Chitsidzo"/><name name="Chuma"/><name name="Dakarai"/><name name="Dananai"/><name name="Fungai"/><name name="Gamuchirai"/><name name="Garikai"/><name name="Itai"/><name name="Karikoga"/><name name="Kudakwashe"/><name name="Kudzai"/><name name="Kudzanai"/><name name="Kundai"/><name name="Kushinga"/><name name="Kutenda"/><name name="Mafaro"/><name name="Maita"/><name name="Makomborero"/><name name="Masimba"/><name name="Mazvita"/><name name="Muchengeti"/><name name="Mufaro"/><name name="Mukai"/><name name="Munashe"/><name name="Munyaradzi"/><name name="Mutsa"/><name name="Mutsawashe"/><name name="Mutumwa"/><name name="Ndarama"/><name name="Nhamo"/><name name="Nhamodzenyika"/><name name="Nyasha"/><name name="Pamhidzai"/><name name="Panganai"/><name name="Pfuma"/><name name="Pfumai"/><name name="Rambai"/><name name="Ranganai"/><name name="Rudo"/><name name="Rufaro"/><name name="Rugare"/><name name="Rumbidzai"/><name name="Rungano"/><name name="Runyararo"/><name name="Sekai"/><name name="Shamiso"/><name name="Shingai"/><name name="Simba"/><name name="Simbarashe"/><name name="Simukai"/><name name="Sungano"/><name name="Tadiwa"/><name name="Tadiwanashe"/><name name="Tafara"/><name name="Tafirenyika"/><name name="Takudzwa"/><name name="Takunda"/><name name="Tanaka"/><name name="Tanyaradzwa"/><name name="Tariro"/><name name="Tatenda"/><name name="Tawananyasha"/><name name="Tawanda"/><name name="Tendai"/><name name="Tichaona"/><name name="Tinashe"/><name name="Tinaye"/><name name="Tinotenda"/><name name="Tsitsi"/><name name="Tsungai"/><name name="Tsvakai"/><name name="Vimbai"/><name name="Vongai"/><name name="Wadzanai"/><name name="Zhizha"/><name name="Zororo"/><name name="Edzai"/><name name="Chiedza"/><name name="Dambudzo"/><name name="Farai"/><name name="Kumbirai"/><name name="Kurai"/><name name="Mbiri"/><name name="Mudiwa"/><name name="Panashe"/><name name="Ratidzo"/><name name="Taurai"/><name name="Tonderai"/><name name="Tongai"/><name name="Zvikomborero"/><name name="Zuva"/><name name="Batsirai"/><name name="Chenjerai"/><name name="Garai"/><name name="Mukundi"/><name name="Shingirai"/></male_names>
+		<female_names>
+			<name name="{=!}Nyadani"/>
+			<name name="{=!}Vhuhosi"/>
+			<name name="{=!}Nyasha"/>
+			<name name="{=!}Ndivhuwo"/>
+			<name name="{=!}Nneka"/>
+			<name name="{=!}Tshifhiwa"/>
+			<name name="{=!}Sefora"/>
+			<name name="{=!}Munyai"/>
+			<name name="{=!}Tariro"/>
+			<name name="{=!}Nyamiti"/>
+			<name name="{=!}Vhukoni"/>
+		<name name="Anenyasha"/><name name="Anerudo"/><name name="Anesu"/><name name="Anotida"/><name name="Bvumai"/><name name="Chamunorwa"/><name name="Chando"/><name name="Chengeto"/><name name="Chidamoyo"/><name name="Chidochashe"/><name name="Chikomborero"/><name name="Chipo"/><name name="Chitsidzo"/><name name="Danai"/><name name="Dananai"/><name name="Fadzai"/><name name="Fungai"/><name name="Gamuchirai"/><name name="Garikai"/><name name="Isheanesu"/><name name="Kudzai"/><name name="Kudzanai"/><name name="Kundai"/><name name="Kushinga"/><name name="Kutenda"/><name name="Mafaro"/><name name="Maidei"/><name name="Maita"/><name name="Makanaka"/><name name="Makomborero"/><name name="Mazvita"/><name name="Muchengeti"/><name name="Mufaro"/><name name="Munashe"/><name name="Mutsa"/><name name="Mutsawashe"/><name name="Ndarama"/><name name="Nhamo"/><name name="Nyaradzai"/><name name="Nyaradzo"/><name name="Paidamoyo"/><name name="Pamhidzai"/><name name="Pfuma"/><name name="Pfumai"/><name name="Rambai"/><name name="Ropafadzo"/><name name="Rudo"/><name name="Rufaro"/><name name="Rugare"/><name name="Rukudzo"/><name name="Rumbidzai"/><name name="Runako"/><name name="Rungano"/><name name="Runyararo"/><name name="Rutendo"/><name name="Ruva"/><name name="Ruvimbo"/><name name="Sarudzai"/><name name="Sekai"/><name name="Shamiso"/><name name="Shingai"/><name name="Shorai"/><name name="Simba"/><name name="Simukai"/><name name="Sungano"/><name name="Tadiwa"/><name name="Tadiwanashe"/><name name="Takudzwa"/><name name="Takunda"/><name name="Tanaka"/><name name="Tanyaradzwa"/><name name="Tatenda"/><name name="Tawananyasha"/><name name="Tawanda"/><name name="Tendai"/><name name="Tinashe"/><name name="Tinaye"/><name name="Tinotenda"/><name name="Tsitsi"/><name name="Tsungai"/><name name="Varaidzo"/><name name="Vimbai"/><name name="Vongai"/><name name="Wadzanai"/><name name="Zhizha"/><name name="Zororo"/><name name="Kudakwashe"/><name name="Anotidaishe"/><name name="Batsirai"/><name name="Chengetai"/><name name="Farai"/><name name="Makaita"/><name name="Mudiwa"/><name name="Panashe"/><name name="Shuvai"/><name name="Tafadzwa"/><name name="Zvikomborero"/><name name="Aizivaishe"/><name name="Anashe"/><name name="Anatswanashe"/><name name="Anodiwa"/><name name="Anokosha"/><name name="Fadziso"/><name name="Simbisai"/><name name="Chiedza"/><name name="Zuva"/></female_names>
+		<clan_names>
+			<name name="{=!}House of Mapungubwe"/>
+			<name name="{=!}House of Bambandyanalo"/>
+			<name name="{=!}House of Schroda"/>
+			<name name="{=!}House of Shashe"/>
+			<name name="{=!}House of Limpopo"/>
+			<name name="{=!}House of Mapela"/>
+		</clan_names>
+		<cultural_feats>
+			<feat id="aserai_cheaper_caravans"/>
+		</cultural_feats>
+		<possible_clan_banner_icon_ids>
+			<icon id="9071"/>
+			<icon id="9072"/>
+			<icon id="9073"/>
+			<icon id="9074"/>
+			<icon id="9075"/>
+			<icon id="9076"/>
+			<icon id="131"/>
+			<icon id="132"/>
+			<icon id="134"/>
+			<icon id="133"/>
+		</possible_clan_banner_icon_ids>
+		<notable_templates>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_0"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_1"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_2"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_3"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_4"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_5"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_6"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_7"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_8"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_9"/>
+			<template name="NPCCharacter.spc_wanderer_mapungubwe_10"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_merchant_1"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_0b"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_1"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_1b"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_1c"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_2"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_2b"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_3"/>
+			<template name="NPCCharacter.spc_notable_mapungubwe_4"/>
+			<template name="NPCCharacter.spc_mapungubwe_gangleader_1"/>
+			<template name="NPCCharacter.spc_mapungubwe_gangleader_2"/>
+			<template name="NPCCharacter.spc_mapungubwe_gangleader_3"/>
+			<template name="NPCCharacter.spc_mapungubwe_artisan_1"/>
+			<template name="NPCCharacter.spc_mapungubwe_artisan_2"/>
+			<template name="NPCCharacter.spc_mapungubwe_artisan_3"/>
+			<template name="NPCCharacter.spc_mapungubwe_rural_notable_1"/>
+			<template name="NPCCharacter.spc_mapungubwe_rural_notable_2"/>
+			<template name="NPCCharacter.spc_mapungubwe_headman_1"/>
+			<template name="NPCCharacter.spc_mapungubwe_headman_2"/>
+			<template name="NPCCharacter.spc_mapungubwe_headman_3"/>
+		</notable_templates>
+		<lord_templates>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_0"/>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_1"/>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_2"/>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_3"/>
+		</lord_templates>
+		<rebellion_hero_templates>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_0"/>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_1"/>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_2"/>
+			<template name="NPCCharacter.spc_mapungubwe_rebel_lord_3"/>
+		</rebellion_hero_templates>
+		<tournament_team_templates_one_participant>
+			<template name="NPCCharacter.be_tournament_template_steppe_one_participant_set_v1"/>
+			<template name="NPCCharacter.be_tournament_template_steppe_one_participant_set_v2"/>
+		</tournament_team_templates_one_participant>
+		<tournament_team_templates_two_participant>
+			<template name="NPCCharacter.be_tournament_template_steppe_two_participant_set_v1"/>
+			<template name="NPCCharacter.be_tournament_template_steppe_two_participant_set_v2"/>
+			<template name="NPCCharacter.be_tournament_template_steppe_two_participant_set_v3"/>
+		</tournament_team_templates_two_participant>
+		<tournament_team_templates_four_participant>
+			<template name="NPCCharacter.be_tournament_template_steppe_four_participant_set_v1"/>
+			<template name="NPCCharacter.be_tournament_template_steppe_four_participant_set_v2"/>
+			<template name="NPCCharacter.be_tournament_template_steppe_four_participant_set_v3"/>
+		</tournament_team_templates_four_participant>
+		<basic_mercenary_troops>
+			<template name="NPCCharacter.afriqi_saniah_spearman"/>
+			<template name="NPCCharacter.afriqi_desert_hunter"/>
+			<template name="NPCCharacter.afriqi_rahinah_recruit"/>
+			<template name="NPCCharacter.be_mercenary_kurdish_archer"/>
+		</basic_mercenary_troops>
+	</Culture>
+</SPCultures>

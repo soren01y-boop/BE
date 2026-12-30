@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Quest id="be_quest_5_forge_of_the_gods" title="{=BEQuest5Text001}'Forge of the Gods'" rewardGold="1000" durationDays="30">
+
+	<Giver characterId="quest_npc_rufius" settlementId="town_V6" locationId="lordshall" spawn="true" repeatable="false" />
+
+	
+  <OfferDialog id="offer_forge_of_the_gods">
+    <NpcLine text="{=BEQuest5Text002}Welcome! May the Gods watch over you!"/>
+    
+    <PlayerOptions>
+      <Option text="{=BEQuest5Text003}Who are you?">
+        <NpcLine text="{=BEQuest5Text004}My name is Rufius Caeionius Sabinus, priest of Jupiter and faithful follower of the old ways."/>
+        
+        <NextOptions>
+          <Option text="{=BEQuest5Text005}You look troubled.">
+            <NpcLine text="{=BEQuest5Text006}Indeed, I am! There are dark times ahead. There's a bad omen every single day, I can barely sleep at night. And now, I hear that the forge of Vulcan,  Mount Aetna has erupted! Rome has drawn the ire of the Gods, for too many of us forsake them in favour of the 'One God'."/>
+            
+            <NextOptions>
+              <Option text="{=BEQuest5Text007}We live in dire times, of that there can be no doubt. But is there anything we can do to appease Vulcan, and calm his forge?">
+                <NpcLine text="{=BEQuest5Text008}We must do what can be done, even if it's not much. The restoration of our traditions starts with you, my friend!&#10;To regain the favor of the Gods, you must travel to Mount Aetna and seek the shrine of Vulcan, the god of fire! A grand offering should calm his temper. If you visit the mountain, please report the magnitude of the devastation! Here, take this gold for your journey."/>
+						<Actions>
+							<Action type="StartQuest" />		
+						</Actions>
+			  </Option>
+			  <Option text="{=BEQuest5Text009}Your superstitions are a relic of the past, I'll have nothing to do with it!">
+				<NpcLine text="{=BEQuest5Text010}Be gone, then."/>
+			  </Option>
+            </NextOptions>
+       </Option>
+		  
+          <Option text="{=BEQuest5Text011}I'm sorry, I have to be on my way...">
+            <NpcLine text="{=BEQuest5Text012}Suit yourself."/>
+          </Option>
+        </NextOptions>
+      </Option>
+      
+      <Option text="{=BEQuest5Text013}Goodbye.">
+        <NpcLine text="{=BEQuest5Text014}Safe travels."/>
+      </Option>
+    </PlayerOptions>
+  </OfferDialog>
+  
+	<AfterCompletedDialog>
+		<NpcLine text="{=BEQuest5Text015}Mount Aetna's fires are still burning, we can only hope Vulcan's wrath will diminish in time." />
+	</AfterCompletedDialog>
+
+	<Objectives>
+		<Objective id="scout_village_forge_of_the_gods" type="VisitSettlement" startOnAccept="true" amount="1"
+				   logTitle="{=BEQuest5Text016}Visit Mount Aetna"
+				   logText="{=BEQuest5Text017}Travel to the Mount Aetna and honor the Shrine of Vulcan. (Optional: Visit at night)">
+			<Params>
+				<Param key="settlementId" value="be_wonder_etna" />				
+			</Params>
+		</Objective>
+		
+		<Objective id="return_giver_forge_of_the_gods" type="TalkToNpc" startOnAccept="false"
+				   logTitle="{=BEQuest5Text018}Report back to the Rufius Caeionius Sabinus"
+				   logText="{=BEQuest5Text019}Return to Rome and tell Rufius Caeionius Sabinus about your journey to Mount Aetna.">
+			<Params>
+				<Param key="npcId" value="quest_npc_rufius" />
+			</Params>
+		</Objective>
+	</Objectives>
+
+	<Dialogs>
+
+		<Dialog id="mission_in_progress_forge_of_the_gods">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_rufius" />
+				<Condition type="ObjectiveStarted" objectiveId="scout_village_forge_of_the_gods" />
+				<Condition type="ObjectiveCompleted" objectiveId="scout_village_forge_of_the_gods" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest5Text020}Have you visited Vulcan's shrine yet?" />
+			<PlayerOptions>
+				<Option text="{=BEQuest5Text021}Not yet.">
+					<NpcLine text="{=BEQuest5Text022}Make haste then! Vulcan's wrath grows every day." />
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+
+		<Dialog id="turn_in_quest_forge_of_the_gods">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_rufius" />
+				<Condition type="ObjectiveCompleted" objectiveId="return_giver_forge_of_the_gods" />
+				<Condition type="ObjectiveCompleted" objectiveId="scout_village_forge_of_the_gods" />	
+				<Condition type="QuestCompleted" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest5Text023}You've been to Vulcan's Shrine then? What did you see?" />
+			<PlayerOptions>
+				<Option text="{=BEQuest5Text024}I have. Mount Aetna is engulfed in smoke and there's a river of fire flowing down it's slopes. The area is devastated and there's little sign of life...">
+					<NpcLine text="{=BEQuest5Text025}Gods, have mercy on us! Thank you for honoring Vulcan in such a dangerous time, now, we can only pray that the forge of the Gods will settle once more. Here's the payment I've promised you." />
+					<Actions>
+						<Action type="GiveRewards" />
+						<Action type="CompleteQuestSuccess" />
+					</Actions>
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+
+	</Dialogs>
+
+	<Rewards>
+		<Gold amount="1000" />
+		<Renown amount="10"/>
+		<Influence amount="10"/>
+	</Rewards>
+
+</Quest>

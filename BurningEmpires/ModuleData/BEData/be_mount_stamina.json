@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 6,
+  "simulation": {
+    "intervalSeconds": 0.1,
+    "maximumStepSeconds": 0.25,
+    "maximumSpeedDetectionFactor": 0.92,
+    "standingSpeedThreshold": 0.35,
+    "activeRecoveryMaximumSpeedFactor": 0.45,
+    "aiStaminaSimulationEnabled": true,
+    "aiGlobalUpdatesPerSecond": 10.0,
+    "aiMaximumUpdatesPerFrame": 1,
+    "aiMaximumElapsedSeconds": 120.0,
+    "aiMaximumEffortDrainMultiplier": 1.0,
+    "aiMinimumNormalizedStamina": 0.20,
+    "aiNormalizedStaminaBands": [1.0, 0.8, 0.6, 0.4, 0.2],
+    "aiPerformanceTelemetryEnabled": false
+  },
+  "fallbackFamilyProfileId": "equid",
+  "fallbackRoleProfileId": "riding",
+  "packAnimalRoleProfileId": "pack",
+  "familyProfiles": [
+    {
+      "id": "equid",
+      "familyTypes": [1],
+      "minimumMaximumEffortSeconds": 60.0,
+      "maximumMaximumEffortSeconds": 90.0,
+      "referenceDifficulty": 80.0,
+      "exhaustedMaximumSpeedFactor": 0.60,
+      "activeRecoveryFullRecoverySeconds": 180.0,
+      "standingFullRecoverySeconds": 300.0
+    },
+    {
+      "id": "camel",
+      "familyTypes": [2],
+      "minimumMaximumEffortSeconds": 270.0,
+      "maximumMaximumEffortSeconds": 450.0,
+      "referenceDifficulty": 100.0,
+      "exhaustedMaximumSpeedFactor": 0.65,
+      "activeRecoveryFullRecoverySeconds": 360.0,
+      "standingFullRecoverySeconds": 240.0
+    },
+    {
+      "id": "elephant",
+      "familyTypes": [10],
+      "minimumMaximumEffortSeconds": 45.0,
+      "maximumMaximumEffortSeconds": 75.0,
+      "referenceDifficulty": 80.0,
+      "exhaustedMaximumSpeedFactor": 0.70,
+      "activeRecoveryFullRecoverySeconds": 420.0,
+      "standingFullRecoverySeconds": 360.0
+    }
+  ],
+  "roleProfiles": [
+    {
+      "id": "pack",
+      "itemCategoryIds": ["sumpter_horse"],
+      "capacityMultiplier": 0.85
+    },
+    {
+      "id": "riding",
+      "itemCategoryIds": ["horse"],
+      "capacityMultiplier": 1.0
+    },
+    {
+      "id": "war",
+      "itemCategoryIds": ["war_horse"],
+      "capacityMultiplier": 1.10
+    },
+    {
+      "id": "noble",
+      "itemCategoryIds": ["noble_horse"],
+      "capacityMultiplier": 1.20
+    }
+  ]
+}

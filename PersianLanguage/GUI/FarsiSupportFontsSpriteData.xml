@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SpriteData>
+  <SpriteCategories>
+    <SpriteCategory>
+      <Name>ui_arabic_fonts</Name>
+      <AlwaysLoad />
+      <SpriteSheetCount>6</SpriteSheetCount>
+      <SpriteSheetSize ID="1" Width="2048" Height="2048" />
+      <SpriteSheetSize ID="2" Width="2048" Height="2048" />
+      <SpriteSheetSize ID="3" Width="2048" Height="2048" />
+      <SpriteSheetSize ID="4" Width="2048" Height="2048" />
+      <SpriteSheetSize ID="5" Width="2048" Height="2048" />
+      <SpriteSheetSize ID="6" Width="2048" Height="2048" />
+    </SpriteCategory>
+  </SpriteCategories>
+  <SpriteParts>
+    <SpritePart>
+      <SheetID>1</SheetID>
+      <Name>aboodedcF1-Bold-GM</Name>
+      <Width>2048</Width>
+      <Height>2048</Height>
+      <SheetX>0</SheetX>
+      <SheetY>0</SheetY>
+      <CategoryName>ui_arabic_fonts</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>2</SheetID>
+      <Name>AlBattar</Name>
+      <Width>2048</Width>
+      <Height>2048</Height>
+      <SheetX>0</SheetX>
+      <SheetY>0</SheetY>
+      <CategoryName>ui_arabic_fonts</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>3</SheetID>
+      <Name>Amiri-Bold-GM</Name>
+      <Width>2048</Width>
+      <Height>2048</Height>
+      <SheetX>0</SheetX>
+      <SheetY>0</SheetY>
+      <CategoryName>ui_arabic_fonts</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>4</SheetID>
+      <Name>ElMessiri-Regular-GM</Name>
+      <Width>2048</Width>
+      <Height>2048</Height>
+      <SheetX>0</SheetX>
+      <SheetY>0</SheetY>
+      <CategoryName>ui_arabic_fonts</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>5</SheetID>
+      <Name>motken</Name>
+      <Width>2048</Width>
+      <Height>2048</Height>
+      <SheetX>0</SheetX>
+      <SheetY>0</SheetY>
+      <CategoryName>ui_arabic_fonts</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>6</SheetID>
+      <Name>Samim</Name>
+      <Width>2048</Width>
+      <Height>2048</Height>
+      <SheetX>0</SheetX>
+      <SheetY>0</SheetY>
+      <CategoryName>ui_arabic_fonts</CategoryName>
+    </SpritePart>
+  </SpriteParts>
+  <Sprites>
+    <GenericSprite>
+      <Name>aboodedcF1-Bold-GM</Name>
+      <SpritePartName>aboodedcF1-Bold-GM</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>AlBattar</Name>
+      <SpritePartName>AlBattar</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>Amiri-Bold-GM</Name>
+      <SpritePartName>Amiri-Bold-GM</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>ElMessiri-Regular-GM</Name>
+      <SpritePartName>ElMessiri-Regular-GM</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>motken</Name>
+      <SpritePartName>motken</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>Samim</Name>
+      <SpritePartName>Samim</SpritePartName>
+    </GenericSprite>
+  </Sprites>
+</SpriteData>

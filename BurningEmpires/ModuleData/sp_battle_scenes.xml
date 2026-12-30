@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SPBattleScenes>
+  <Scene id="battle_terrain_001" terrain="Plain" forest_density="Low" map_indices="5, 55, 30, 40"/>
+  <Scene id="battle_terrain_003" terrain="Plain" map_indices="85, 100, 10, 45, 110"/>
+  <Scene id="battle_terrain_004" terrain="Plain" forest_density="Low" map_indices="5, 55, 30, 40"/>
+  <Scene id="battle_terrain_005" terrain="Plain" forest_density="Low" map_indices="85, 100, 110, 150"/>
+  <Scene id="battle_terrain_006" terrain="Steppe" map_indices="130, 65"/>
+  <Scene id="battle_terrain_007" terrain="Steppe" map_indices="130, 65"/>
+  <Scene id="battle_terrain_008" terrain="Desert" map_indices="185, 165"/>
+  <Scene id="battle_terrain_009" terrain="Desert" map_indices="80, 165"/>
+  <Scene id="battle_terrain_010" terrain="Desert" map_indices="70, 115"/>
+  <Scene id="battle_terrain_011" terrain="Plain" map_indices="1"/>
+  <Scene id="battle_terrain_012" terrain="Steppe" map_indices="130, 95, 60"/>
+  <Scene id="battle_terrain_013" terrain="Steppe" map_indices="130, 95"/>
+  <Scene id="battle_terrain_014" terrain="Steppe" map_indices="50, 20, 35"/>
+  <Scene id="battle_terrain_015" terrain="Steppe" map_indices="95, 50, 20, 60"/>
+  <Scene id="battle_terrain_017" terrain="Steppe" map_indices="3, 4"/>
+  <Scene id="battle_terrain_018" terrain="Steppe" map_indices="3, 2, 50, 95"/>
+  <Scene id="battle_terrain_019" terrain="Steppe" map_indices="130, 65"/>
+  <Scene id="battle_terrain_020" terrain="Steppe" map_indices="200, 210"/>
+  <Scene id="battle_terrain_021" terrain="Plain" map_indices="200"/>
+  <Scene id="battle_terrain_022" terrain="Desert" map_indices="70, 115"/>
+  <Scene id="battle_terrain_023" terrain="Plain" forest_density="Low" map_indices="110, 85, 45, 10"/>
+  <Scene id="battle_terrain_024" terrain="Plain" forest_density="Low" map_indices="110, 85, 45, 10"/>
+  <Scene id="battle_terrain_025" terrain="Plain" forest_density="Low" map_indices="110, 85, 45, 10, 100"/>
+  <Scene id="battle_terrain_026" terrain="Plain" map_indices="110, 85, 45, 10, 100"/>
+  <Scene id="battle_terrain_027" terrain="Plain" map_indices="3"/>
+  <Scene id="battle_terrain_028" terrain="Plain" map_indices="25, 60, 40"/>
+  <Scene id="battle_terrain_029" terrain="Plain" map_indices="110, 5"/>
+  <Scene id="battle_terrain_030" terrain="Steppe" map_indices="210, 2"/>
+  <Scene id="battle_terrain_031" terrain="Steppe" map_indices="195"/>
+  <Scene id="battle_terrain_032" terrain="Plain" map_indices="100, 175"/>
+  <Scene id="battle_terrain_034" terrain="Plain" map_indices="1, 5, 85, 65, 30, 40, 45, 100, 55"/>
+  <Scene id="battle_terrain_O" terrain="Plain" map_indices="85, 100, 110, 150"/>
+  <Scene id="battle_terrain_a" terrain="Plain" map_indices="5, 55, 30, 40"/>
+  <Scene id="battle_terrain_b" terrain="Desert" map_indices="80, 185, 165"/>
+  <Scene id="battle_terrain_biome_005" terrain="Plain" map_indices="215"/>
+  <Scene id="battle_terrain_biome_006" terrain="Plain" map_indices="215"/>
+  <Scene id="battle_terrain_biome_012" terrain="Plain" map_indices="5, 55, 30, 40, 60, 25"/>
+  <Scene id="battle_terrain_biome_025" terrain="Plain" map_indices="1"/>
+  <Scene id="battle_terrain_biome_027" terrain="Plain" map_indices="100"/>
+  <Scene id="battle_terrain_biome_028" terrain="Plain" map_indices="100"/>
+  <Scene id="battle_terrain_biome_030" terrain="Plain" map_indices="1"/>
+  <Scene id="battle_terrain_biome_034" terrain="Plain" map_indices="1, 5, 85, 65, 30, 40, 45, 100, 55"/>
+  <Scene id="battle_terrain_biome_040" terrain="Steppe" map_indices="195"/>
+  <Scene id="battle_terrain_biome_044" terrain="Plain" map_indices="200"/>
+  <Scene id="battle_terrain_biome_046" terrain="Plain" map_indices="45"/>
+  <Scene id="battle_terrain_biome_047" terrain="Plain" map_indices="85, 10, 45, 110, 100, 5"/>
+  <Scene id="battle_terrain_biome_048" terrain="Plain" map_indices="1"/>
+  <Scene id="battle_terrain_biome_050" terrain="Plain" map_indices="175"/>
+  <Scene id="battle_terrain_biome_053" terrain="Plain" map_indices="3"/>
+  <Scene id="battle_terrain_biome_065" terrain="Desert" map_indices="4"/>
+  <Scene id="battle_terrain_biome_067" terrain="Desert" map_indices="115, 70"/>
+  <Scene id="battle_terrain_biome_075" terrain="Desert" map_indices="4, 205"/>
+  <Scene id="battle_terrain_biome_076" terrain="Desert" map_indices="50, 20, 35"/>
+  <Scene id="battle_terrain_biome_083" terrain="Desert" map_indices="50, 20, 35, 4"/>
+  <Scene id="battle_terrain_biome_088" terrain="Plain" map_indices="3"/>
+  <Scene id="battle_terrain_biome_092" terrain="Plain" map_indices="1"/>
+  <Scene id="battle_terrain_biome_094" terrain="Plain" map_indices="5, 55, 30, 40, 65"/>
+  <Scene id="battle_terrain_biome_096" terrain="Plain" map_indices="65, 25, 3"/>
+  <Scene id="battle_terrain_biome_097" terrain="Plain" map_indices="5, 55, 30, 40, 65"/>
+  <Scene id="battle_terrain_biome_098" terrain="Plain" map_indices="5, 55, 30, 40, 65"/>
+  <Scene id="battle_terrain_biome_106" terrain="Plain" map_indices="85, 110, 45, 10, 100"/>
+  <Scene id="battle_terrain_biome_107" terrain="Plain" map_indices="5, 55, 30, 40, 65"/>
+  <Scene id="battle_terrain_biome_130" terrain="Plain" map_indices="215"/>
+  <Scene id="battle_terrain_biome_131" terrain="Plain" map_indices="5, 55, 30, 40, 65"/>
+  <Scene id="battle_terrain_biome_148" terrain="Steppe" map_indices="195, 185"/>
+  <Scene id="battle_terrain_biome_149" terrain="Steppe" map_indices="3"/>
+  <Scene id="battle_terrain_d" terrain="Desert" map_indices="115, 70, 80"/>
+  <Scene id="battle_terrain_f" terrain="Plain" map_indices="5, 55, 30, 40"/>
+  <Scene id="battle_terrain_g" terrain="Desert" map_indices="185, 165"/>
+  <Scene id="battle_terrain_h" terrain="Plain" forest_density="Low" map_indices="5, 55, 30, 40"/>
+  <Scene id="battle_terrain_i" terrain="Plain" map_indices="150, 175"/>
+  <Scene id="battle_terrain_k" terrain="Plain" forest_density="Low" map_indices="85, 100, 10, 45"/>
+  <Scene id="battle_terrain_m" terrain="Plain" map_indices="85, 100, 10, 45, 110"/>
+  <Scene id="battle_terrain_n" terrain="Plain" forest_density="Low" map_indices="5, 55, 30, 40"/>
+  <Scene id="battle_terrain_p" terrain="Plain" forest_density="Low" map_indices="5, 55, 30, 40, 25"/>
+  <Scene id="battle_terrain_s" terrain="Plain" map_indices="25, 60, 130"/>
+  <Scene id="battle_terrain_t" terrain="Plain" forest_density="Low" map_indices="5, 55, 30, 40"/>
+  <Scene id="battle_terrain_u" terrain="Plain" forest_density="Low" map_indices="5, 55, 30, 40"/>
+  <Scene id="battle_terrain_v" terrain="Plain" forest_density="Low" map_indices="5, 55, 30, 40"/>
+  <Scene id="battle_terrain_y" terrain="Desert" map_indices="205"/>
+  <Scene id="battle_terrain_z" terrain="Plain" map_indices="150, 100, 110"/>
+  <Scene id="be_battle_terrain_britannia_01" terrain="Plain" map_indices="110"/>
+  <Scene id="be_battle_terrain_britannia_02" terrain="Plain" map_indices="110"/>
+  <Scene id="be_battle_terrain_britannia_03" terrain="Plain" map_indices="110"/>
+  <Scene id="be_battle_terrain_germania_01" terrain="Plain" map_indices="85"/>
+  <Scene id="be_battle_terrain_germania_02" terrain="Plain" map_indices="85"/>
+  <Scene id="be_battle_terrain_germania_03" terrain="Plain" map_indices="85"/>
+  <Scene id="be_battle_terrain_germania_04" terrain="Plain" map_indices="85"/>
+  <Scene id="be_battle_terrain_italia_01" terrain="Plain" map_indices="55"/>
+  <Scene id="be_battle_terrain_italia_02" terrain="Plain" map_indices="55"/>
+  <Scene id="be_battle_terrain_italia_03" terrain="Plain" map_indices="55"/>
+  <Scene id="be_battle_terrain_jazygia_01" terrain="Plain" map_indices="65"/>
+  <Scene id="be_battle_terrain_jazygia_02" terrain="Plain" map_indices="65"/>
+  <Scene id="be_battle_terrain_pannonia_01" terrain="Plain" map_indices="5, 55, 30, 40"/>
+  <Scene id="be_battle_terrain_pannonia_02" terrain="Plain" map_indices="30"/>
+  <Scene id="be_battle_terrain_pannonia_03" terrain="Plain" map_indices="30"/>
+  <Scene id="be_battle_terrain_sarmatia_01" terrain="Plain" map_indices="130"/>
+  <Scene id="be_battle_terrain_sarmatia_02" terrain="Plain" map_indices="130"/>
+  <Scene id="be_battle_terrain_scandinavia_01" terrain="Plain" map_indices="45"/>
+  <Scene id="be_battle_terrain_scandinavia_03" terrain="Plain" map_indices="45"/>
+  <Scene id="be_wonder_altars_of_alexander" terrain="Plain" map_indices="216"/>
+  <Scene id="be_wonder_cimbrian_dolmen" terrain="Plain" map_indices="217"/>
+  <Scene id="be_wonder_colossus" terrain="Plain" map_indices="218"/>
+  <Scene id="be_wonder_devils_dykes" terrain="Plain" map_indices="219"/>
+  <Scene id="be_wonder_donars_oak" terrain="Plain" map_indices="220"/>
+  <Scene id="be_wonder_etna" terrain="Plain" map_indices="244"/>
+  <Scene id="be_wonder_grove_of_alcis" terrain="Plain" map_indices="221"/>
+  <Scene id="be_wonder_grove_of_baduhena" terrain="Plain" map_indices="222"/>
+  <Scene id="be_wonder_grove_of_semnon" terrain="Plain" map_indices="223"/>
+  <Scene id="be_wonder_hadrians_wall" terrain="Plain" map_indices="224"/>
+  <Scene id="be_wonder_hanging_gardens" terrain="Plain" map_indices="225"/>
+  <Scene id="be_wonder_irminsul" terrain="Plain" map_indices="226"/>
+  <Scene id="be_wonder_kurgan_elnapa" terrain="Plain" map_indices="227"/>
+  <Scene id="be_wonder_kurgan_pasyris" terrain="Plain" map_indices="228"/>
+  <Scene id="be_wonder_kurgan_sarbacum" terrain="Plain" map_indices="229"/>
+  <Scene id="be_wonder_mausoleum_halicarnassus" terrain="Plain" map_indices="230"/>
+  <Scene id="be_wonder_nemrut" terrain="Plain" map_indices="231"/>
+  <Scene id="be_wonder_newgrange" terrain="Plain" map_indices="232"/>
+  <Scene id="be_wonder_pharos_lighthouse" terrain="Plain" map_indices="233"/>
+  <Scene id="be_wonder_pyramids" terrain="Plain" map_indices="234"/>
+  <Scene id="be_wonder_rostam" terrain="Plain" map_indices="235"/>
+  <Scene id="be_wonder_standing_stone" terrain="Plain" map_indices="236"/>
+  <Scene id="be_wonder_statue_zeus" terrain="Plain" map_indices="237"/>
+  <Scene id="be_wonder_stone_fields" terrain="Plain" map_indices="238"/>
+  <Scene id="be_wonder_stonehenge" terrain="Plain" map_indices="239"/>
+  <Scene id="be_wonder_temple_artemis" terrain="Plain" map_indices="240"/>
+  <Scene id="be_wonder_tower_of_hercules" terrain="Plain" map_indices="241"/>
+  <Scene id="be_wonder_trajans_bridge" terrain="Plain" map_indices="242"/>
+  <Scene id="be_wonder_tropaea_drusi" terrain="Plain" map_indices="243"/>
+</SPBattleScenes>

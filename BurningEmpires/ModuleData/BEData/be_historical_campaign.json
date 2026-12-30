@@ -1,0 +1,957 @@
+{
+  "dataVersion": 10,
+  "campaignOptionsDefaults": {
+    "friendlyTroopsReceivedDamage": "Realistic",
+    "recruitmentDifficulty": "Realistic",
+    "mapMovementSpeed": "Realistic",
+    "persuasionDifficulty": "Realistic",
+    "combatAIDifficulty": "Veteran",
+    "clanMemberBattleDeathChance": "DisableBattleDeathForClanMembers",
+    "heroBattleDeathChance": "DisableBattleDeathForAllHeroes",
+    "stealthAndDisguiseDifficulty": "Veteran",
+    "autoAllocateClanMemberPerks": false
+  },
+  
+  "playerStartingResources": {
+    "gold": 500,
+    "items": [
+      {
+        "itemId": "grain",
+        "amount": 1,
+        "modifierId": ""
+      }
+    ]
+  },
+
+  "candidates": [
+    {
+      "id": "stilicho",
+      "order": 1,
+      "heroId": "wre_lord_13_1",
+      "clanId": "clan_wre_13",
+      "isMercenary": true,
+      "homeSettlementId": "town_wre_sirmium",
+      "backstoryTextId": "BEHistoricalStilichoBackstory",
+      "goalsTextId": "BEHistoricalStilichoGoals",
+      "campaignGoalEntries": [
+        "BEHistoricalStilichoGoal01",
+        "BEHistoricalStilichoGoal02",
+        "BEHistoricalStilichoGoal03",
+        "BEHistoricalStilichoGoal04",
+        "BEHistoricalStilichoGoal05",
+        "BEHistoricalStilichoGoal06"
+      ],
+      "companyTextId": "BEHistoricalStilichoCompany",
+      "backstoryStatus": "provisional",
+      "goalsStatus": "provisional",
+      "preview": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": {
+            "itemId": "be_unique_sword_caliburnus"
+          },
+          "Item1": {
+            "itemId": "be_unique_shield_stilicho"
+          },
+          "Item2": {
+            "itemId": ""
+          },
+          "Item3": {
+            "itemId": ""
+          },
+          "Head": {
+            "itemId": ""
+          },
+          "Body": {
+            "itemId": "be_rome_muscles_red"
+          },
+          "Leg": {
+            "itemId": "be_roman_blackshoe_royalgreaves"
+          },
+          "Gloves": {
+            "itemId": ""
+          },
+          "Cape": {
+            "itemId": "be_cape_frilled_dyed"
+          }
+        },
+        "apparentAge": 25,
+        "backgroundImageId": "HistoricalCampaign\\Backgrounds\\stilicho"
+      },
+      "playerEquipment": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": { "itemId": "be_roman_semispatha_1" },
+          "Item1": { "itemId": "be_unique_shield_stilicho" },
+          "Item2": { "itemId": "" },
+          "Item3": { "itemId": "" },
+          "Head": { "itemId": "" },
+          "Body": { "itemId": "be_romecoptic_2" },
+          "Leg": { "itemId": "be_roman_shoes_black" },
+          "Gloves": { "itemId": "" },
+          "Cape": { "itemId": "be_roman_cloak_black" },
+          "Horse": { "itemId": "old_horse" },
+          "HorseHarness": { "itemId": "be_roman_horse_harness_light_red" }
+        }
+      },
+      "playerSkills": {
+        "oneHanded": 5,
+        "twoHanded": 5,
+        "polearm": 5,
+        "bow": 0,
+        "crossbow": 0,
+        "throwing": 0,
+        "riding": 10,
+        "athletics": 10,
+        "crafting": 0,
+        "tactics": 0,
+        "scouting": 0,
+        "roguery": 0,
+        "charm": 0,
+        "leadership": 0,
+        "trade": 0,
+        "steward": 0,
+        "medicine": 0,
+        "engineering": 0
+      }
+    },
+    {
+      "id": "anthemius",
+      "order": 2,
+      "isMercenary": true,
+      "heroId": "ere_lord_15_1",
+      "clanId": "clan_ere_15",
+      "homeSettlementId": "town_ere_ancyra",
+      "backstoryTextId": "BEHistoricalAnthemiusBackstory",
+      "goalsTextId": "BEHistoricalAnthemiusGoals",
+      "campaignGoalEntries": [
+        "BEHistoricalAnthemiusGoal01",
+        "BEHistoricalAnthemiusGoal02",
+        "BEHistoricalAnthemiusGoal03",
+        "BEHistoricalAnthemiusGoal04",
+        "BEHistoricalAnthemiusGoal05"
+      ],
+      "companyTextId": "BEHistoricalAnthemiusCompany",
+      "backstoryStatus": "provisional",
+      "goalsStatus": "provisional",
+      "preview": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": {
+            "itemId": "be_rome_weapon_podlodow_spatha"
+          },
+          "Item1": {
+            "itemId": "be_gar_shield_constantini_seniores"
+          },
+          "Item2": {
+            "itemId": ""
+          },
+          "Item3": {
+            "itemId": ""
+          },
+          "Head": {
+            "itemId": ""
+          },
+          "Body": {
+            "itemId": "be_rome_muscles_blue"
+          },
+          "Leg": {
+            "itemId": "be_roman_blackshoe_royalgreaves"
+          },
+          "Gloves": {
+            "itemId": ""
+          },
+          "Cape": {
+            "itemId": "be_cape_frilled_white"
+          }
+        },
+        "apparentAge": 25,
+        "backgroundImageId": "HistoricalCampaign\\Backgrounds\\anthemius"
+      },
+      "playerEquipment": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": { "itemId": "be_roman_semispatha_1" },
+          "Item1": { "itemId": "" },
+          "Item2": { "itemId": "" },
+          "Item3": { "itemId": "" },
+          "Head": { "itemId": "" },
+          "Body": { "itemId": "be_romecoptic_4" },
+          "Leg": { "itemId": "be_roman_shoes" },
+          "Gloves": { "itemId": "" },
+          "Cape": { "itemId": "be_roman_cloak_yellow" },
+          "Horse": { "itemId": "be_unique_horse_babylonius" },
+          "HorseHarness": { "itemId": "be_roman_horse_harness_light_blue" }
+        }
+      },
+      "playerSkills": {
+        "oneHanded": 5,
+        "twoHanded": 5,
+        "polearm": 5,
+        "bow": 0,
+        "crossbow": 0,
+        "throwing": 0,
+        "riding": 10,
+        "athletics": 10,
+        "crafting": 0,
+        "tactics": 0,
+        "scouting": 0,
+        "roguery": 0,
+        "charm": 0,
+        "leadership": 0,
+        "trade": 0,
+        "steward": 0,
+        "medicine": 0,
+        "engineering": 0
+      }
+    },
+    {
+      "id": "hermeric",
+      "order": 3,
+      "isMercenary": true,
+      "heroId": "quadian_lord_4_1",
+      "clanId": "clan_quadian_4",
+      "homeSettlementId": "town_german_laugaritium",
+      "backstoryTextId": "BEHistoricalHermericBackstory",
+      "goalsTextId": "BEHistoricalHermericGoals",
+      "campaignGoalEntries": [
+        "BEHistoricalHermericGoal01",
+        "BEHistoricalHermericGoal02",
+        "BEHistoricalHermericGoal03",
+        "BEHistoricalHermericGoal04",
+        "BEHistoricalHermericGoal05",
+        "BEHistoricalHermericGoal06"
+      ],
+      "companyTextId": "BEHistoricalHermericCompany",
+      "backstoryStatus": "provisional",
+      "goalsStatus": "provisional",
+      "preview": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": {
+            "itemId": "be_german_2h_axe_1"
+          },
+          "Item1": {
+            "itemId": "be_dac_nord_shield_e"
+          },
+          "Item2": {
+            "itemId": "be_german_spatha_vimose"
+          },
+          "Item3": {
+            "itemId": "be_unique_spear_ranja"
+          },
+          "Head": {
+            "itemId": ""
+          },
+          "Body": {
+            "itemId": "be_german_maille_long"
+          },
+          "Leg": {
+            "itemId": "be_roman_brownshoe_greaves"
+          },
+          "Gloves": {
+            "itemId": "be_bracelet_gold"
+          },
+          "Cape": {
+            "itemId": "be_safran_cloak_b_brown"
+          }
+        },
+        "apparentAge": 25,
+        "backgroundImageId": "HistoricalCampaign\\Backgrounds\\hermeric"
+      },
+      "playerEquipment": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": { "itemId": "be_german_axe_1" },
+          "Item1": { "itemId": "be_unique_spear_ranja" },
+          "Item2": { "itemId": "" },
+          "Item3": { "itemId": "" },
+          "Head": { "itemId": "" },
+          "Body": { "itemId": "be_german_tunic_1_brown" },
+          "Leg": { "itemId": "be_german_campagi_red" },
+          "Gloves": { "itemId": "" },
+          "Cape": { "itemId": "battania_cloak_b" },
+          "Horse": { "itemId": "" },
+          "HorseHarness": { "itemId": "" }
+        }
+      },
+      "playerSkills": {
+        "oneHanded": 5,
+        "twoHanded": 5,
+        "polearm": 5,
+        "bow": 0,
+        "crossbow": 0,
+        "throwing": 0,
+        "riding": 0,
+        "athletics": 25,
+        "crafting": 0,
+        "tactics": 0,
+        "scouting": 0,
+        "roguery": 0,
+        "charm": 0,
+        "leadership": 0,
+        "trade": 0,
+        "steward": 0,
+        "medicine": 0,
+        "engineering": 0
+      }
+    },
+    {
+      "id": "alaric",
+      "order": 4,
+      "isMercenary": true,
+      "heroId": "thervingian_lord_3_1",
+      "clanId": "clan_thervingian_3",
+      "homeSettlementId": "town_goth_apulum",
+      "backstoryTextId": "BEHistoricalAlaricBackstory",
+      "companyTextId": "BEHistoricalAlaricCompany",
+      "goalsTextId": "BEHistoricalAlaricGoals",
+      "campaignGoalEntries": [
+        "BEHistoricalAlaricGoal01",
+        "BEHistoricalAlaricGoal02",
+        "BEHistoricalAlaricGoal03",
+        "BEHistoricalAlaricGoal04",
+        "BEHistoricalAlaricGoal05",
+        "BEHistoricalAlaricGoal06"
+      ],
+      "backstoryStatus": "provisional",
+      "goalsStatus": "provisional",
+      "preview": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": {
+            "itemId": "be_german_spatha_nydam"
+          },
+          "Item1": {
+            "itemId": "be_gothic_shield_trapez_b"
+          },
+          "Item2": {
+            "itemId": "be_german_sica"
+          },
+          "Item3": {
+            "itemId": ""
+          },
+          "Head": {
+            "itemId": ""
+          },
+          "Body": {
+            "itemId": "be_germ_body_mail_long_noble"
+          },
+          "Leg": {
+            "itemId": "be_roman_brownshoe_greaves"
+          },
+          "Gloves": {
+            "itemId": "be_bracelet_gold"
+          },
+          "Cape": {
+            "itemId": "be_goth_cape_levente_b2"
+          }
+        },
+        "apparentAge": 25,
+        "backgroundImageId": "HistoricalCampaign\\Backgrounds\\alaric"
+      },
+      "playerEquipment": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": { "itemId": "be_german_semispatha_1" },
+          "Item1": { "itemId": "be_unique_spear_ranja" },
+          "Item2": { "itemId": "" },
+          "Item3": { "itemId": "" },
+          "Head": { "itemId": "" },
+          "Body": { "itemId": "be_german_tunic_2_orange" },
+          "Leg": { "itemId": "be_german_campagi" },
+          "Gloves": { "itemId": "" },
+          "Cape": { "itemId": "be_unique_torc_gutani" },
+          "Horse": { "itemId": "" },
+          "HorseHarness": { "itemId": "" }
+        }
+      },
+      "playerSkills": {
+        "oneHanded": 5,
+        "twoHanded": 5,
+        "polearm": 5,
+        "bow": 0,
+        "crossbow": 0,
+        "throwing": 0,
+        "riding": 0,
+        "athletics": 25,
+        "crafting": 0,
+        "tactics": 0,
+        "scouting": 0,
+        "roguery": 0,
+        "charm": 0,
+        "leadership": 0,
+        "trade": 0,
+        "steward": 0,
+        "medicine": 0,
+        "engineering": 0
+      }
+    },
+    {
+      "id": "alatheus",
+      "order": 5,
+      "isMercenary": true,
+      "heroId": "greuthungian_lord_4_1",
+      "clanId": "clan_greuthungian_4",
+      "homeSettlementId": "town_goth_serimum",
+      "backstoryTextId": "BEHistoricalAlatheusBackstory",
+      "companyTextId": "BEHistoricalAlatheusCompany",
+      "goalsTextId": "BEHistoricalAlatheusGoals",
+      "campaignGoalEntries": [
+        "BEHistoricalAlatheusGoal01",
+        "BEHistoricalAlatheusGoal02",
+        "BEHistoricalAlatheusGoal03",
+        "BEHistoricalAlatheusGoal04",
+        "BEHistoricalAlatheusGoal05"
+      ],
+      "backstoryStatus": "provisional",
+      "goalsStatus": "provisional",
+      "preview": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": {
+            "itemId": "be_german_axe_3"
+          },
+          "Item1": {
+            "itemId": "be_gothic_shield_trapez_a"
+          },
+          "Item2": {
+            "itemId": "be_german_spatha_nydam"
+          },
+          "Item3": {
+            "itemId": "be_unique_lance_tilarids"
+          },
+          "Head": {
+            "itemId": ""
+          },
+          "Body": {
+            "itemId": "be_germ_body_mail_long_gray"
+          },
+          "Leg": {
+            "itemId": "be_campagimanica_1"
+          },
+          "Gloves": {
+            "itemId": "be_bracelet_gold"
+          },
+          "Cape": {
+            "itemId": "be_safran_cloak_a_yellow"
+          }
+        },
+        "apparentAge": 25,
+        "backgroundImageId": "HistoricalCampaign\\Backgrounds\\alatheus"
+      },
+      "playerEquipment": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": { "itemId": "be_german_axe_1" },
+          "Item1": { "itemId": "be_unique_lance_tilarids" },
+          "Item2": { "itemId": "" },
+          "Item3": { "itemId": "" },
+          "Head": { "itemId": "" },
+          "Body": { "itemId": "be_germandecor3" },
+          "Leg": { "itemId": "be_german_campagi_legwrapbrown" },
+          "Gloves": { "itemId": "" },
+          "Cape": { "itemId": "a_battania_cloak_a" },
+          "Horse": { "itemId": "old_horse" },
+          "HorseHarness": { "itemId": "be_german_horse_harness_light" }
+        }
+      },
+      "playerSkills": {
+        "oneHanded": 5,
+        "twoHanded": 5,
+        "polearm": 5,
+        "bow": 0,
+        "crossbow": 0,
+        "throwing": 0,
+        "riding": 10,
+        "athletics": 25,
+        "crafting": 0,
+        "tactics": 0,
+        "scouting": 0,
+        "roguery": 0,
+        "charm": 0,
+        "leadership": 0,
+        "trade": 0,
+        "steward": 0,
+        "medicine": 0,
+        "engineering": 0
+      }
+    },
+    {
+      "id": "mundzuk",
+      "order": 6,
+      "isMercenary": true,
+      "heroId": "hunnic_lord_8_1",
+      "clanId": "clan_hunnic_8",
+      "homeSettlementId": "town_hun_atil",
+      "backstoryTextId": "BEHistoricalMundzukBackstory",
+      "goalsTextId": "BEHistoricalMundzukGoals",
+      "campaignGoalEntries": [
+        "BEHistoricalMundzukGoal01",
+        "BEHistoricalMundzukGoal02",
+        "BEHistoricalMundzukGoal03",
+        "BEHistoricalMundzukGoal04",
+        "BEHistoricalMundzukGoal05",
+        "BEHistoricalMundzukGoal06"
+      ],
+      "companyTextId": "BEHistoricalMundzukCompany",
+      "backstoryStatus": "provisional",
+      "goalsStatus": "provisional",
+      "preview": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": {
+            "itemId": "be_hunnic_dagger_1"
+          },
+          "Item1": {
+            "itemId": "be_hun_bow_2"
+          },
+          "Item2": {
+            "itemId": "be_arrows_4"
+          },
+          "Item3": {
+            "itemId": "be_hunnic_spatha_abrau"
+          },
+          "Head": {
+            "itemId": ""
+          },
+          "Body": {
+            "itemId": "be_lamellar_scorilo_heavy"
+          },
+          "Leg": {
+            "itemId": "be_cjiaba_hun_boots2_dark"
+          },
+          "Gloves": {
+            "itemId": "be_bracelet_gold"
+          },
+          "Cape": {
+            "itemId": "be_hun_cape_levente_b1"
+          }
+        },
+        "apparentAge": 25,
+        "backgroundImageId": "HistoricalCampaign\\Backgrounds\\mundzuk"
+      },
+      "playerEquipment": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": { "itemId": "be_hunnic_axe_1" },
+          "Item1": { "itemId": "be_composite_bow_1" },
+          "Item2": { "itemId": "be_arrows_1" },
+          "Item3": { "itemId": "" },
+          "Head": { "itemId": "" },
+          "Body": { "itemId": "be_mongol_kaftan_a1" },
+          "Leg": { "itemId": "steppe_leather_boots" },
+          "Gloves": { "itemId": "" },
+          "Cape": { "itemId": "battania_civil_cape" },
+          "Horse": { "itemId": "be_unique_horse_tulpar" },
+          "HorseHarness": { "itemId": "be_hun_horse_harness_light" }
+        }
+      },
+      "playerSkills": {
+        "oneHanded": 5,
+        "twoHanded": 5,
+        "polearm": 5,
+        "bow": 15,
+        "crossbow": 0,
+        "throwing": 0,
+        "riding": 30,
+        "athletics": 5,
+        "crafting": 0,
+        "tactics": 0,
+        "scouting": 0,
+        "roguery": 0,
+        "charm": 0,
+        "leadership": 0,
+        "trade": 0,
+        "steward": 0,
+        "medicine": 0,
+        "engineering": 0
+      }
+    },
+    {
+      "id": "respendial",
+      "order": 7,
+      "isMercenary": true,
+      "heroId": "alanian_lord_4_1",
+      "clanId": "clan_alanian_4",
+      "homeSettlementId": "town_sarmatian_uspe",
+      "backstoryTextId": "BEHistoricalRespendialBackstory",
+      "goalsTextId": "BEHistoricalRespendialGoals",
+      "campaignGoalEntries": [
+        "BEHistoricalRespendialGoal01",
+        "BEHistoricalRespendialGoal02",
+        "BEHistoricalRespendialGoal03",
+        "BEHistoricalRespendialGoal04",
+        "BEHistoricalRespendialGoal05"
+      ],
+      "companyTextId": "BEHistoricalRespendialCompany",
+      "backstoryStatus": "provisional",
+      "goalsStatus": "provisional",
+      "preview": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": {
+            "itemId": "be_sarmatian_spatha_kamyshevskaya"
+          },
+          "Item1": {
+            "itemId": "be_composite_bow_2"
+          },
+          "Item2": {
+            "itemId": "be_arrows_2"
+          },
+          "Item3": {
+            "itemId": "be_hunnic_spatha_abrau"
+          },
+          "Head": {
+            "itemId": ""
+          },
+          "Body": {
+            "itemId": "be_cjiaba_sarmatian_armor2_bronze"
+          },
+          "Leg": {
+            "itemId": "be_sas_leg_armour_plate_bronze"
+          },
+          "Gloves": {
+            "itemId": "be_sas_manica_half_bronze"
+          },
+          "Cape": {
+            "itemId": "be_cape_frilled_dyed"
+          }
+        },
+        "apparentAge": 25,
+        "backgroundImageId": "HistoricalCampaign\\Backgrounds\\respendial"
+      },
+      "playerEquipment": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": { "itemId": "be_sarmatian_spear_1" },
+          "Item1": { "itemId": "be_composite_bow_1" },
+          "Item2": { "itemId": "be_arrows_1" },
+          "Item3": { "itemId": "" },
+          "Head": { "itemId": "be_scythian_hat_aa" },
+          "Body": { "itemId": "be_cjiaba_sarmat_kaftan2" },
+          "Leg": { "itemId": "be_schyth_boot" },
+          "Gloves": { "itemId": "" },
+          "Cape": { "itemId": "" },
+          "Horse": { "itemId": "be_unique_horse_ippa" },
+          "HorseHarness": { "itemId": "be_sarmatian_horse_harness_light" }
+        }
+      },
+      "playerSkills": {
+        "oneHanded": 5,
+        "twoHanded": 5,
+        "polearm": 5,
+        "bow": 5,
+        "crossbow": 0,
+        "throwing": 0,
+        "riding": 30,
+        "athletics": 5,
+        "crafting": 0,
+        "tactics": 0,
+        "scouting": 0,
+        "roguery": 0,
+        "charm": 0,
+        "leadership": 0,
+        "trade": 0,
+        "steward": 0,
+        "medicine": 0,
+        "engineering": 0
+      }
+    },
+    {
+      "id": "hamazasp",
+      "order": 8,
+      "isMercenary": true,
+      "heroId": "armenian_lord_6_1",
+      "clanId": "clan_armenian_6",
+      "homeSettlementId": "town_east_duin",
+      "backstoryTextId": "BEHistoricalHamazaspBackstory",
+      "companyTextId": "BEHistoricalHamazaspCompany",
+      "goalsTextId": "BEHistoricalHamazaspGoals",
+      "campaignGoalEntries": [
+        "BEHistoricalHamazaspGoal01",
+        "BEHistoricalHamazaspGoal02",
+        "BEHistoricalHamazaspGoal03",
+        "BEHistoricalHamazaspGoal04",
+        "BEHistoricalHamazaspGoal05",
+        "BEHistoricalHamazaspGoal06"
+      ],
+      "backstoryStatus": "provisional",
+      "goalsStatus": "provisional",
+      "preview": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": {
+            "itemId": "be_eastern_axe_5"
+          },
+          "Item1": {
+            "itemId": "be_eastern_mace_1"
+          },
+          "Item2": {
+            "itemId": "be_sassanid_bow_2"
+          },
+          "Item3": {
+            "itemId": "arrow_emp_1_a"
+          },
+          "Head": {
+            "itemId": ""
+          },
+          "Body": {
+            "itemId": "be_caucasian_scale_armour_decor"
+          },
+          "Leg": {
+            "itemId": "be_sas_leg_armour_plate_iron"
+          },
+          "Gloves": {
+            "itemId": "be_sas_manica_iron"
+          },
+          "Cape": {
+            "itemId": "a_battania_cloak_a"
+          }
+        },
+        "apparentAge": 25,
+        "backgroundImageId": "HistoricalCampaign\\Backgrounds\\hamazasp"
+      },
+      "playerEquipment": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": { "itemId": "be_generic_club_4" },
+          "Item1": { "itemId": "" },
+          "Item2": { "itemId": "" },
+          "Item3": { "itemId": "" },
+          "Head": { "itemId": "" },
+          "Body": { "itemId": "be_dz_armenian_tunic_3" },
+          "Leg": { "itemId": "be_dz_roman_calcei" },
+          "Gloves": { "itemId": "" },
+          "Cape": { "itemId": "a_battania_cloak_a" },
+          "Horse": { "itemId": "be_unique_horse_chermak" },
+          "HorseHarness": { "itemId": "be_sas_saddle_1" }
+        }
+      },
+      "playerSkills": {
+        "oneHanded": 5,
+        "twoHanded": 5,
+        "polearm": 5,
+        "bow": 5,
+        "crossbow": 0,
+        "throwing": 0,
+        "riding": 10,
+        "athletics": 10,
+        "crafting": 0,
+        "tactics": 0,
+        "scouting": 0,
+        "roguery": 0,
+        "charm": 0,
+        "leadership": 0,
+        "trade": 0,
+        "steward": 0,
+        "medicine": 0,
+        "engineering": 0
+      }
+    },
+    {
+      "id": "yazdegerd",
+      "order": 9,
+      "isMercenary": true,
+      "heroId": "sassanid_lord_9_1",
+      "clanId": "clan_sassanid_9",
+      "homeSettlementId": "town_east_ctesiphon",
+      "backstoryTextId": "BEHistoricalYazdegerdBackstory",
+      "companyTextId": "BEHistoricalYazdegerdCompany",
+      "goalsTextId": "BEHistoricalYazdegerdGoals",
+      "campaignGoalEntries": [
+        "BEHistoricalYazdegerdGoal01",
+        "BEHistoricalYazdegerdGoal02",
+        "BEHistoricalYazdegerdGoal03",
+        "BEHistoricalYazdegerdGoal04",
+        "BEHistoricalYazdegerdGoal05",
+        "BEHistoricalYazdegerdGoal06",
+        "BEHistoricalYazdegerdGoal07"
+      ],
+      "backstoryStatus": "provisional",
+      "goalsStatus": "provisional",
+      "preview": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": {
+            "itemId": "be_eastern_mace_2"
+          },
+          "Item1": {
+            "itemId": "be_sas_round_shield_2"
+          },
+          "Item2": {
+            "itemId": "be_eastern_twohander_1"
+          },
+          "Item3": {
+            "itemId": "be_eastern_spatha_3"
+          },
+          "Head": {
+            "itemId": "be_sas_shapur_ii_crown_hair_a"
+          },
+          "Body": {
+            "itemId": "be_sas_muscle_armour_lamellar"
+          },
+          "Leg": {
+            "itemId": "be_sas_leg_armour_plate_bronze"
+          },
+          "Gloves": {
+            "itemId": "be_bracelet_silver"
+          },
+          "Cape": {
+            "itemId": "be_sas_cloak_3"
+          }
+        },
+        "apparentAge": 25,
+        "backgroundImageId": "HistoricalCampaign\\Backgrounds\\yazdegerd"
+      },
+      "playerEquipment": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": { "itemId": "be_eastern_semispatha_1" },
+          "Item1": { "itemId": "" },
+          "Item2": { "itemId": "" },
+          "Item3": { "itemId": "" },
+          "Head": { "itemId": "be_unique_crown_yazdegerd" },
+          "Body": { "itemId": "be_sassanid_tunic_cloak_noble2" },
+          "Leg": { "itemId": "be_sas_persian_shoes" },
+          "Gloves": { "itemId": "" },
+          "Cape": { "itemId": "" },
+          "Horse": { "itemId": "old_horse" },
+          "HorseHarness": { "itemId": "be_sas_saddle_1" }
+        }
+      },
+      "playerSkills": {
+        "oneHanded": 5,
+        "twoHanded": 5,
+        "polearm": 5,
+        "bow": 0,
+        "crossbow": 0,
+        "throwing": 0,
+        "riding": 25,
+        "athletics": 25,
+        "crafting": 0,
+        "tactics": 0,
+        "scouting": 0,
+        "roguery": 0,
+        "charm": 0,
+        "leadership": 0,
+        "trade": 0,
+        "steward": 0,
+        "medicine": 0,
+        "engineering": 0
+      }
+    },
+    {
+      "id": "khasidat",
+      "order": 10,
+      "isMercenary": true,
+      "heroId": "tanukhid_lady_5_1",
+      "clanId": "clan_tanukhid_5",
+      "homeSettlementId": "town_arab_palmyra",
+      "backstoryTextId": "BEHistoricalKhasidatBackstory",
+      "companyTextId": "BEHistoricalKhasidatCompany",
+      "goalsTextId": "BEHistoricalKhasidatGoals",
+      "campaignGoalEntries": [
+        "BEHistoricalKhasidatGoal01",
+        "BEHistoricalKhasidatGoal02",
+        "BEHistoricalKhasidatGoal03",
+        "BEHistoricalKhasidatGoal04",
+        "BEHistoricalKhasidatGoal05",
+        "BEHistoricalKhasidatGoal06",
+        "BEHistoricalKhasidatGoal07"
+      ],
+      "backstoryStatus": "provisional",
+      "goalsStatus": "provisional",
+      "preview": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": {
+            "itemId": "be_eastern_dagger_1"
+          },
+          "Item1": {
+            "itemId": "be_eastern_semispatha_1"
+          },
+          "Item2": {
+            "itemId": "be_shield_leather_boss"
+          },
+          "Item3": {
+            "itemId": ""
+          },
+          "Head": {
+            "itemId": "be_desert_headdress"
+          },
+          "Body": {
+            "itemId": "be_palmyra_linothorax_armor_a"
+          },
+          "Leg": {
+            "itemId": "be_sas_leg_armour_plate_bronze"
+          },
+          "Gloves": {
+            "itemId": "be_bracelet_gold"
+          },
+          "Cape": {
+            "itemId": "be_roman_scarf_short_dyed"
+          }
+        },
+        "apparentAge": 25,
+        "backgroundImageId": "HistoricalCampaign\\Backgrounds\\khasidat"
+      },
+      "playerEquipment": {
+        "equipmentTier": 5,
+        "equipmentRosterId": "spc_wanderer_eastroman_0",
+        "equipmentSlots": {
+          "Item0": { "itemId": "be_eastern_dagger_1" },
+          "Item1": { "itemId": "" },
+          "Item2": { "itemId": "" },
+          "Item3": { "itemId": "" },
+          "Head": { "itemId": "" },
+          "Body": { "itemId": "be_aserai_tunic_waistcoat_white" },
+          "Leg": { "itemId": "be_sas_persian_shoes_dark" },
+          "Gloves": { "itemId": "" },
+          "Cape": { "itemId": "" },
+          "Horse": { "itemId": "be_unique_camel_marmaros" },
+          "HorseHarness": { "itemId": "camel_saddle" }
+        }
+      },
+      "playerSkills": {
+        "oneHanded": 0,
+        "twoHanded": 0,
+        "polearm": 0,
+        "bow": 0,
+        "crossbow": 0,
+        "throwing": 0,
+        "riding": 30,
+        "athletics": 25,
+        "crafting": 0,
+        "tactics": 0,
+        "scouting": 0,
+        "roguery": 0,
+        "charm": 10,
+        "leadership": 0,
+        "trade": 0,
+        "steward": 0,
+        "medicine": 0,
+        "engineering": 0
+      }
+    }
+  ]
+}

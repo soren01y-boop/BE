@@ -1,0 +1,147 @@
+{
+  "dataVersion": 3,
+  "cultureRelations": [
+    {
+      "fromId": "westroman",
+      "toId": "alemannic",
+      "value": -15
+    },
+    {
+      "fromId": "alemannic",
+      "toId": "westroman",
+      "value": -30
+    },
+    {
+      "fromId": "westroman",
+      "toId": "frankish",
+      "value": -15
+    },
+    {
+      "fromId": "frankish",
+      "toId": "westroman",
+      "value": -30
+    },
+    {
+      "fromId": "westroman",
+      "toId": "gothic",
+      "value": -30
+    },
+    {
+      "fromId": "gothic",
+      "toId": "westroman",
+      "value": -30
+    },
+    {
+      "fromId": "westroman",
+      "toId": "vandal",
+      "value": -30
+    },
+    {
+      "fromId": "vandal",
+      "toId": "westroman",
+      "value": -30
+    },
+    {
+      "fromId": "eastroman",
+      "toId": "gothic",
+      "value": -15
+    },
+    {
+      "fromId": "gothic",
+      "toId": "eastroman",
+      "value": -30
+    },
+    {
+      "fromId": "eastroman",
+      "toId": "sassanid",
+      "value": -30
+    },
+    {
+      "fromId": "sassanid",
+      "toId": "eastroman",
+      "value": -30
+    },
+    {
+      "fromId": "sassanid",
+      "toId": "armenian",
+      "value": -15
+    },
+    {
+      "fromId": "armenian",
+      "toId": "sassanid",
+      "value": -30
+    },
+    {
+      "fromId": "hunnic",
+      "toId": "gothic",
+      "value": -15
+    },
+    {
+      "fromId": "gothic",
+      "toId": "hunnic",
+      "value": -30
+    }
+  ],
+  "religionRelations": [
+    {
+      "fromId": "NiceneChristianity",
+      "toId": "ArianChristianity",
+      "value": -15
+    },
+    {
+      "fromId": "ArianChristianity",
+      "toId": "NiceneChristianity",
+      "value": -15
+    },
+    {
+      "fromId": "NiceneChristianity",
+      "toId": "DonatistChristianity",
+      "value": -15
+    },
+    {
+      "fromId": "DonatistChristianity",
+      "toId": "NiceneChristianity",
+      "value": -30
+    },
+    {
+      "fromId": "NiceneChristianity",
+      "toId": "GraecoRomanPaganism",
+      "value": -15
+    },
+    {
+      "fromId": "GraecoRomanPaganism",
+      "toId": "NiceneChristianity",
+      "value": -15
+    },
+    {
+      "fromId": "ArianChristianity",
+      "toId": "GermanicPaganism",
+      "value": 10
+    },
+    {
+      "fromId": "GermanicPaganism",
+      "toId": "ArianChristianity",
+      "value": 10
+    },
+    {
+      "fromId": "NiceneChristianity",
+      "toId": "Zoroastrianism",
+      "value": -15
+    },
+    {
+      "fromId": "Zoroastrianism",
+      "toId": "NiceneChristianity",
+      "value": -15
+    },
+    {
+      "fromId": "Buddhism",
+      "toId": "Zoroastrianism",
+      "value": 10
+    },
+    {
+      "fromId": "Zoroastrianism",
+      "toId": "Buddhism",
+      "value": 10
+    }
+  ]
+}

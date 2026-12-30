@@ -1,0 +1,219 @@
+{
+  "dataVersion": 1,
+  "cultureScenes": [
+    {
+      "cultureId": "westroman",
+      "sceneName": "be_temple_roman_01"
+    },
+    {
+      "cultureId": "eastroman",
+      "sceneName": "be_temple_roman_01"
+    },
+    {
+      "cultureId": "bosporan",
+      "sceneName": "be_temple_roman_01"
+    },
+    {
+      "cultureId": "alanian",
+      "sceneName": "be_temple_nomadic_01"
+    },
+    {
+      "cultureId": "hunnic",
+      "sceneName": "be_temple_nomadic_01"
+    },
+    {
+      "cultureId": "sarmatian",
+      "sceneName": "be_temple_nomadic_01"
+    },
+    {
+      "cultureId": "xionite",
+      "sceneName": "be_temple_nomadic_01"
+    },
+    {
+      "cultureId": "armenian",
+      "sceneName": "be_temple_eastern_01"
+    },
+    {
+      "cultureId": "caucasian",
+      "sceneName": "be_temple_eastern_01"
+    },
+    {
+      "cultureId": "kushan",
+      "sceneName": "be_temple_eastern_01"
+    },
+    {
+      "cultureId": "lakhmid",
+      "sceneName": "be_temple_eastern_01"
+    },
+    {
+      "cultureId": "salihid",
+      "sceneName": "be_temple_eastern_01"
+    },
+    {
+      "cultureId": "sassanid",
+      "sceneName": "be_temple_eastern_01"
+    },
+    {
+      "cultureId": "tanukhid",
+      "sceneName": "be_temple_eastern_01"
+    },
+    {
+      "cultureId": "alemannic",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "burgundian",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "caledonian",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "frankish",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "gothic",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "hibernian",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "langobard",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "marcomannic",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "nordic",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "quadian",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "saxon",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "slavic",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "vandal",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "mongol",
+      "sceneName": "be_temple_nomadic_01"
+    },
+    {
+      "cultureId": "misri",
+      "sceneName": "be_temple_roman_01"
+    },
+    {
+      "cultureId": "berber",
+      "sceneName": "be_temple_nomadic_01"
+    },
+    {
+      "cultureId": "afriqi",
+      "sceneName": "be_temple_roman_01"
+    },
+    {
+      "cultureId": "mapungubwe",
+      "sceneName": "be_temple_barbarian_01"
+    },
+    {
+      "cultureId": "finnic",
+      "sceneName": "be_temple_barbarian_01"
+    }
+  ],
+  "religionLevels": [
+    {
+      "religionId": "NiceneChristianity",
+      "level": "christian",
+      "fallbackLevel": ""
+    },
+    {
+      "religionId": "ArianChristianity",
+      "level": "christian",
+      "fallbackLevel": ""
+    },
+    {
+      "religionId": "DonatistChristianity",
+      "level": "christian",
+      "fallbackLevel": ""
+    },
+    {
+      "religionId": "GraecoRomanPaganism",
+      "level": "graeco_roman_pagan",
+      "fallbackLevel": ""
+    },
+    {
+      "religionId": "GermanicPaganism",
+      "level": "germanic_pagan",
+      "fallbackLevel": ""
+    },
+    {
+      "religionId": "CelticPaganism",
+      "level": "celtic_pagan",
+      "fallbackLevel": ""
+    },
+    {
+      "religionId": "SlavicPaganism",
+      "level": "slavic_pagan",
+      "fallbackLevel": ""
+    },
+    {
+      "religionId": "SarmatianShamanism",
+      "level": "sarmatian_pagan",
+      "fallbackLevel": ""
+    },
+    {
+      "religionId": "Tengrism",
+      "level": "tengri",
+      "fallbackLevel": ""
+    },
+    {
+      "religionId": "Zoroastrianism",
+      "level": "zoroastrian",
+      "fallbackLevel": ""
+    },
+    {
+      "religionId": "Buddhism",
+      "level": "buddhist",
+      "fallbackLevel": ""
+    },
+    {
+      "religionId": "BerberPaganism",
+      "level": "berber_pagan",
+      "fallbackLevel": "graeco_roman_pagan"
+    },
+    {
+      "religionId": "UgricPaganism",
+      "level": "ugric_pagan",
+      "fallbackLevel": "tengri"
+    },
+    {
+      "religionId": "BalticPaganism",
+      "level": "baltic_pagan",
+      "fallbackLevel": "slavic_pagan"
+    },
+    {
+      "religionId": "SteppeShamanism",
+      "level": "tengri",
+      "fallbackLevel": ""
+    },
+    {
+      "religionId": "ShasheLimpopoSacredTradition",
+      "level": "graeco_roman_pagan",
+      "fallbackLevel": ""
+    }
+  ]
+}

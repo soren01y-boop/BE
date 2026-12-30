@@ -1,0 +1,703 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<base type="string">
+    <tags>
+        <tag language="Farsi"/>
+    </tags>
+    <strings>
+        <string id="2k7adlh7" text="در حالی که کمی تجربه کم دارید، پر از انرژی جوانی هستید و کاملا مشتاق برای سال‌های طولانی ماجراجویی پیش‌رو هستید."/>
+        <string id="5MxTYApM" text="این سن مناسب برای شروع است، سال‌ها تجربه دارید و به اندازه کافی پیر هستید که مردم به شما احترام بگذارند و زیر پرچم شما جمع شوند."/>
+        <string id="aKaGaOQx" text="{CLAN_LEADER.NAME}{.o} کلان"/>
+        <string id="BE_CC_ParentsWantedTitle" text="والدین شما می‌خواستند شما..."/>
+        <string id="BE_CULTURE_VISUAL_MAPPING_MISSING_BODY" text="Burning Empires نتوانست خانواده بصری فرهنگ '{CULTURE_ID}' را تشخیص دهد. جایگزینی بصری برای این فرهنگ غیرفعال شده است؛ شناسه فرهنگ اصلی آن به‌جای استفاده بی‌صدا از یک پس‌زمینه نامرتبط Empire به Bannerlord ارسال می‌شود."/>
+        <string id="BE_CULTURE_VISUAL_MAPPING_MISSING_TITLE" text="نگاشت بصری فرهنگ موجود نیست"/>
+        <string id="BE_HIDEOUT_TEXT" text="از کنار یک سکونتگاه کوچک متعلق به {BANDIT_FACTION} می‌گذرید. این منطقه توسط مردان مسلح محافظت می‌شود، اما فعلا از حضور شما بی‌خبرند..."/>
+        <string id="BE_LoyaltyCultureRelations" text="روابط فرهنگی جمعیت"/>
+        <string id="BE_LoyaltyPersonalCultureReputation" text="اعتبار فرهنگی فرمانروا"/>
+        <string id="BE_LoyaltyPersonalReligionReputation" text="اعتبار مذهبی فرمانروا"/>
+        <string id="BE_LoyaltyReligionRelations" text="روابط مذهبی جمعیت"/>
+        <string id="BE_MCM_AllowKingdomExile" text="اجازه پادشاهی‌های در تبعید"/>
+        <string id="BE_MCM_AllowKingdomExileHint" text="پادشاهی‌های بی‌زمین آینده ممکن است در تبعید ادامه دهند تا زمانی که امید بازسازی واقع‌بینانه داشته باشند. تغییر این تنظیم پادشاهی‌هایی که قبلا در تبعید هستند را تغییر نمی‌دهد."/>
+        <string id="BE_MCM_AllowRebelKingdoms" text="اجازه تشکیل پادشاهی‌های شورشی"/>
+        <string id="BE_MCM_AllowRebelKingdomsHint" text="وقتی یک قبیله شورشی شهر از دوره 30 روزه شورش عادی Bannerlord جان سالم به در ببرد، اجازه دهید پادشاهی تأسیس کند. خود شورش شهر تغییر نمی‌کند."/>
+        <string id="BE_MCM_ChampionSystemLog" text="گزارش سیستم چمپیون"/>
+        <string id="BE_MCM_ChampionSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای بارگذاری داده‌های چمپیون، ایجاد، جایگاه‌های در انتظار، مالکیت، جانشینی، پیوستن به گروه، آزادسازی، چرخه عمر میخانه و دوئل‌ها."/>
+        <string id="BE_MCM_ClassMobilityRate" text="نرخ تحرک طبقاتی"/>
+        <string id="BE_MCM_ClassMobilityRateHint" text="ضریب اعمال‌شده به جابجایی تدریجی بین طبقات جمعیتی."/>
+        <string id="BE_MCM_CombatGroup" text="مبارزه/{=BE_MCM_MountStaminaGroup}استقامت مرکب"/>
+        <string id="BE_MCM_CreateNewCampaignLog" text="ایجاد گزارش کمپین جدید"/>
+        <string id="BE_MCM_CreateNewCampaignLogHint" text="خروجی گزارش هنگام ایجاد یک کمپین جدید"/>
+        <string id="BE_MCM_CtrlSpaceTimeAccelerationMultiplier" text="سرعت تسریع زمان Ctrl+Space"/>
+        <string id="BE_MCM_CtrlSpaceTimeAccelerationMultiplierHint" text="ضریب جریان زمان استفاده‌شده هنگام نگه داشتن Ctrl+Space. رها کردن هر یک از کلیدها تنظیم سرعت جریان زمان عادی را بازمی‌گرداند."/>
+        <string id="BE_MCM_CulturalReligiousSystemsGroup" text="سیستم‌های فرهنگی و مذهبی"/>
+        <string id="BE_MCM_CulturalTransformationRate" text="نرخ تحول فرهنگی"/>
+        <string id="BE_MCM_CulturalTransformationRateHint" text="ضریب اعمال‌شده به پیشرفت تحول فرهنگی سکونتگاه."/>
+        <string id="BE_MCM_CultureLoyaltyMultiplier" text="اثر فرهنگ بر وفاداری"/>
+        <string id="BE_MCM_CultureLoyaltyMultiplierHint" text="ضریب برای روابط فرهنگی وزن‌دار جمعیتی در وفاداری سکونتگاه."/>
+        <string id="BE_MCM_CultureReputationChangeMultiplier" text="تغییرات اعتبار فرهنگی شخصی"/>
+        <string id="BE_MCM_CultureReputationChangeMultiplierHint" text="ضریب برای تغییرات اعتبار یک فرد در میان گروه‌های فرهنگی."/>
+        <string id="BE_MCM_CultureSecurityMultiplier" text="اثر فرهنگ بر امنیت"/>
+        <string id="BE_MCM_CultureSecurityMultiplierHint" text="ضریب برای روابط فرهنگی وزن‌دار جمعیتی در امنیت سکونتگاه."/>
+        <string id="BE_MCM_DaylightLockThreshold" text="آستانه قفل روشنایی روز"/>
+        <string id="BE_MCM_DaylightLockThresholdHint" text="قفل کردن روشنایی روز Main_map در ساعت 09:00 زمانی که سرعت زمان مؤثر نهایی به این ضریب برسد. زمان کمپین با سرعت MCM انتخاب‌شده و سرعت عادی یا تند Bannerlord ادامه می‌یابد."/>
+        <string id="BE_MCM_DebugLogGroup" text="گزارش اشکال‌زدایی"/>
+        <string id="BE_MCM_DisplayName" text="Burning Empires"/>
+        <string id="BE_MCM_ElephantAIAttackChance" text="شانس حمله هوش مصنوعی فیل"/>
+        <string id="BE_MCM_ElephantAIAttackChanceHint" text="شانس اینکه یک فیل کنترل‌شده توسط هوش مصنوعی واجد شرایط در هر ارزیابی حمله ویژه خود را انجام دهد. پیش‌فرض 1 درصد است."/>
+        <string id="BE_MCM_ElephantRiderCameraDistance" text="فاصله دوربین سوار فیل"/>
+        <string id="BE_MCM_ElephantRiderCameraDistanceHint" text="فاصله اضافی دوربین استفاده‌شده زمانی که بازیکن سوار فیل است."/>
+        <string id="BE_MCM_EnableCtrlSpaceTimeAcceleration" text="فعال‌سازی تسریع زمان Ctrl+Space"/>
+        <string id="BE_MCM_EnableCtrlSpaceTimeAccelerationHint" text="در Main_map، نگه داشتن Ctrl+Space برای استفاده از ضریب جریان زمان میانبر. رها کردن هر یک از کلیدها بلافاصله ضریب پیکربندی‌شده عادی را بازمی‌گرداند. میانبر حالت توقف، عادی یا تند Bannerlord را تغییر نمی‌دهد."/>
+        <string id="BE_MCM_EnableMountStamina" text="فعال‌سازی استقامت مرکب"/>
+        <string id="BE_MCM_EnableMountStaminaHint" text="این تنظیم را خاموش کنید تا سیستم استقامت مرکب غیرفعال شود."/>
+        <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancy" text="فعال‌سازی بارداری خودکار زوج بازیکن"/>
+        <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancyHint" text="فقط بررسی روزانه خودکار بارداری vanilla برای بازیکن و همسر را کنترل می‌کند. غیرفعال کردن آن بارداری موجود را پایان نمی‌دهد و بارداری ناشی از گفتگوی همسر یا Mod دیگر را مسدود نمی‌کند."/>
+        <string id="BE_MCM_FirstMeetingRelations" text="روابط اولین ملاقات مذهبی بر بازیکن اثر می‌گذارد"/>
+        <string id="BE_MCM_FirstMeetingRelationsHint" text="اعمال نگرش مذهبی یک NPC وقتی آن NPC برای اولین بار با بازیکن صحبت می‌کند."/>
+        <string id="BE_MCM_GovernmentGroup" text="حکومت"/>
+        <string id="BE_MCM_HistoricalCampaignLog" text="گزارش کمپین تاریخی"/>
+        <string id="BE_MCM_HistoricalCampaignLogHint" text="خروجی تشخیص‌های زمان اجرا برای داده‌های کاندید، پیش‌نمایش‌ها، اعتبارسنجی، ظهور ایمن و انتقال هویت بازیکن."/>
+        <string id="BE_MCM_HistoricalSimulationGroup" text="شبیه‌سازی تاریخی"/>
+        <string id="BE_MCM_LifeGroup" text="زندگی"/>
+        <string id="BE_MCM_MusicSystemLog" text="گزارش سیستم موسیقی"/>
+        <string id="BE_MCM_MusicSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای داده‌های موسیقی سفارشی، تطبیق زمینه، انتخاب آهنگ، انتقال کانال و بازگشت به موسیقی vanilla."/>
+        <string id="BE_MCM_OnlyHistoricalChampions" text="فقط استفاده از چمپیون‌های تاریخی"/>
+        <string id="BE_MCM_OnlyHistoricalChampionsHint" text="وقتی فعال باشد، فقط چمپیون‌های تاریخی استفاده می‌شوند؛ پس از مرگ آن‌ها، هیچ چمپیون غیرتاریخی برای جایگزینی آن‌ها تولید نمی‌شود. وقتی غیرفعال باشد، چمپیون‌های تاریخی همچنان ظاهر می‌شوند، اما چمپیون‌های تولیدشده متناسب با فرهنگ، جای خالی‌ها را پس از مرگ پر می‌کنند."/>
+        <string id="BE_MCM_OnlyHistoricalCompanions" text="فقط استفاده از همراهان تاریخی"/>
+        <string id="BE_MCM_OnlyHistoricalCompanionsHint" text="همراهان تاریخی ثابت Burning Empires را نگه دارید، اما ایجاد سرگردان‌های تصادفی اضافی را متوقف کنید. سرگردان‌های تصادفی موجود چرخه عمر عادی خود را حفظ می‌کنند."/>
+        <string id="BE_MCM_OutputDebugLog" text="خروجی گزارش اشکال‌زدایی"/>
+        <string id="BE_MCM_OutputDebugLogHint" text="کلید اصلی خروجی گزارش اشکال‌زدایی. اگر غیرفعال باشد، هیچ گزارشی برای Burning Empires خروجی داده نمی‌شود"/>
+        <string id="BE_MCM_PersonalCultureLoyaltyMultiplier" text="اثر اعتبار فرهنگی شخصی بر وفاداری"/>
+        <string id="BE_MCM_PersonalCultureLoyaltyMultiplierHint" text="ضریب برای اثر اعتبار فرهنگی مالک و فرماندار بر وفاداری سکونتگاه."/>
+        <string id="BE_MCM_PersonalCultureSecurityMultiplier" text="اثر اعتبار فرهنگی شخصی بر امنیت"/>
+        <string id="BE_MCM_PersonalCultureSecurityMultiplierHint" text="ضریب برای اثر اعتبار فرهنگی مالک و فرماندار بر امنیت سکونتگاه."/>
+        <string id="BE_MCM_PersonalReligionLoyaltyMultiplier" text="اثر اعتبار مذهبی شخصی بر وفاداری"/>
+        <string id="BE_MCM_PersonalReligionLoyaltyMultiplierHint" text="ضریب برای اثر اعتبار مذهبی مالک و فرماندار بر وفاداری سکونتگاه."/>
+        <string id="BE_MCM_PersonalReligionSecurityMultiplier" text="اثر اعتبار مذهبی شخصی بر امنیت"/>
+        <string id="BE_MCM_PersonalReligionSecurityMultiplierHint" text="ضریب برای اثر اعتبار مذهبی مالک و فرماندار بر امنیت سکونتگاه."/>
+        <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplier" text="شانس بارداری خودکار زوج بازیکن"/>
+        <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplierHint" text="مقیاس‌دهی به شانس بارداری روزانه vanilla زمانی که مادر در محدوده باروری عادی Burning Empires یعنی 16 تا 45 سال قرار دارد. 100% به معنای شانس vanilla بدون تغییر است، نه بارداری تضمینی هر روز. این تنظیم نمی‌تواند محدوده سن باروری را گسترش دهد. بارداری ناشی از گفتگوی همسر یا Mod دیگر تحت تأثیر قرار نمی‌گیرد."/>
+        <string id="BE_MCM_PopulationGrowthRate" text="نرخ رشد جمعیت"/>
+        <string id="BE_MCM_PopulationGrowthRateHint" text="ضریب اعمال‌شده به رشد خالص طبیعی جمعیت."/>
+        <string id="BE_MCM_PopulationMigrationRate" text="نرخ مهاجرت جمعیت"/>
+        <string id="BE_MCM_PopulationMigrationRateHint" text="ضریب اعمال‌شده به مهاجرت طبیعی جمعیت."/>
+        <string id="BE_MCM_PopulationReligionSystemLog" text="گزارش سیستم جمعیت و مذهب"/>
+        <string id="BE_MCM_PopulationReligionSystemLogHint" text="خروجی گزارش برای بررسی داده‌های جمعیت و مذهب."/>
+        <string id="BE_MCM_PopulationSystemsGroup" text="سیستم‌های جمعیتی"/>
+        <string id="BE_MCM_ReligionLoyaltyMultiplier" text="اثر مذهب بر وفاداری"/>
+        <string id="BE_MCM_ReligionLoyaltyMultiplierHint" text="ضریب برای روابط مذهبی وزن‌دار جمعیتی در وفاداری سکونتگاه."/>
+        <string id="BE_MCM_ReligionReputationChangeMultiplier" text="تغییرات اعتبار مذهبی شخصی"/>
+        <string id="BE_MCM_ReligionReputationChangeMultiplierHint" text="ضریب برای تغییرات اعتبار یک فرد در میان گروه‌های مذهبی."/>
+        <string id="BE_MCM_ReligionSecurityMultiplier" text="اثر مذهب بر امنیت"/>
+        <string id="BE_MCM_ReligionSecurityMultiplierHint" text="ضریب برای روابط مذهبی وزن‌دار جمعیتی در امنیت سکونتگاه."/>
+        <string id="BE_MCM_ReligiousTransformationRate" text="نرخ تحول مذهبی"/>
+        <string id="BE_MCM_ReligiousTransformationRateHint" text="ضریب اعمال‌شده به پیشرفت تحول مذهبی سکونتگاه."/>
+        <string id="BE_MCM_SettlementStabilityGroup" text="پایداری سکونتگاه"/>
+        <string id="BE_MCM_SlaveConstructionMultiplier" text="اثر کار برده بر ساخت‌وساز"/>
+        <string id="BE_MCM_SlaveConstructionMultiplierHint" text="ضریب برای پاداش ساخت‌وساز کوچک دائمی که توسط بردگان بزرگسال فراهم می‌شود. پاداش نهایی نمی‌تواند از 10 درصد تجاوز کند."/>
+        <string id="BE_MCM_TimeFlowSpeed" text="سرعت جریان زمان"/>
+        <string id="BE_MCM_TimeFlowSpeedHint" text="جریان زمان نسبت به سرعت عادی کمپین بازی. طول تقویم و فصل تغییر نمی‌کند."/>
+        <string id="BE_MCM_TimeGroup" text="زمان"/>
+        <string id="BE_MCM_WarPopulationLossMultiplier" text="تلفات جمعیتی جنگ"/>
+        <string id="BE_MCM_WarPopulationLossMultiplierHint" text="ضریب اعمال‌شده به مرگ‌ها، بردگی و آوارگی ناشی از یورش‌ها و پیامدهای محاصره."/>
+        <string id="BE_MCM_WonderSystemLog" text="گزارش سیستم شگفتی"/>
+        <string id="BE_MCM_WonderSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای کشف شگفتی، صحنه‌ها، ساکنان، حیوانات، نشانه‌های زمین و مخفیگاه‌ها."/>
+        <string id="BE_MountStaminaUiDisableFailedBody" text="استقامت مرکب خاموش شد، اما UIExtenderEx هنگام حذف قلاب‌های HUD آن خطایی گزارش کرد. هیچ رفتار جدید ماموریت استقامت مرکب شروع نشد. قبل از آزمایش حالت غیرفعال، بازی را کاملا دوباره راه‌اندازی کنید. خطای فنی: {ERROR}"/>
+        <string id="BE_MountStaminaUiDisableFailedTitle" text="استقامت مرکب نیاز به راه‌اندازی مجدد دارد"/>
+        <string id="BE_MountStaminaUiEnableFailedBody" text="استقامت مرکب برای این نبرد غیرفعال شد زیرا HUD آن ثبت نشد. هیچ شبیه‌سازی استقامت مرکب یا محدودیت سرعتی شروع نشد. بازی را کاملا دوباره راه‌اندازی کنید، UIExtenderEx و GUI/PrefabExtensions/Mission/MountStaminaBar.xml را بررسی کنید، سپس دوباره تلاش کنید. خطای فنی: {ERROR}"/>
+        <string id="BE_MountStaminaUiEnableFailedTitle" text="استقامت مرکب در دسترس نیست"/>
+        <string id="BE_SecurityCultureRelations" text="روابط فرهنگی جمعیت"/>
+        <string id="BE_SecurityPersonalCultureReputation" text="اعتبار فرهنگی فرمانروا"/>
+        <string id="BE_SecurityPersonalReligionReputation" text="اعتبار مذهبی فرمانروا"/>
+        <string id="BE_SecurityReligionRelations" text="روابط مذهبی جمعیت"/>
+        <string id="BE_SlaveLaborConstruction" text="کار برده"/>
+        <string id="be_temple_tell_me_about_faith" text="درباره {BE_RELIGION_NAME} برایم بگو."/>
+        <string id="BE_TIME_CTRL_SPACE_PATCH_INCOMPATIBLE_MESSAGE" text="وصله تسریع زمان Ctrl+Space در Burning Empires با روش ورودی نقشه Bannerlord 1.4.7 پشتیبانی‌شده مطابقت نداشت. Burning Empires فقط میانبر Ctrl+Space را غیرفعال کرد؛ Space معمولی و سرعت جریان زمان پیکربندی‌شده همچنان در دسترس هستند. جزئیات فنی: {DETAIL} سایر Modهایی که ورودی MapScreen را وصله می‌کنند را غیرفعال کنید یا فایل‌های بازی پشتیبانی‌شده را بازیابی کنید، سپس بازی را دوباره راه‌اندازی کنید."/>
+        <string id="BE_TIME_CTRL_SPACE_PATCH_INCOMPATIBLE_TITLE" text="تسریع Ctrl+Space در Burning Empires در دسترس نیست"/>
+        <string id="BE_TIME_DAYLIGHT_PATCH_INCOMPATIBLE_MESSAGE" text="وصله قفل روشنایی روز Main_map در Burning Empires با روش Bannerlord 1.4.7 پشتیبانی‌شده مطابقت نداشت. Burning Empires فقط قفل روشنایی روز ساعت 09:00 را برای این جلسه غیرفعال کرد؛ پیشرفت عادی زمان فعال باقی می‌ماند. جزئیات فنی: {DETAIL} سایر Modهایی که MapScreen.TickVisuals را وصله می‌کنند را غیرفعال کنید یا فایل‌های بازی پشتیبانی‌شده را بازیابی کنید، سپس بازی را دوباره راه‌اندازی کنید."/>
+        <string id="BE_TIME_DAYLIGHT_PATCH_INCOMPATIBLE_TITLE" text="قفل روشنایی روز Burning Empires در دسترس نیست"/>
+        <string id="BEAgeGroupsTitle" text="گروه‌های سنی"/>
+        <string id="BEArianTempleExplanation" text="ما خدای یگانه را می‌پرستیم و مسیح را به‌عنوان پسری که به خواست پدر پدید آمد، گرامی می‌داریم."/>
+        <string id="BEArmorCraftingAbandon" text="رها کردن"/>
+        <string id="BEArmorCraftingAbandonBody" text="این آیتم ناتمام را از بین می‌برد. فقط floor(مواد پیش‌پرداخت × کار باقی‌مانده / کل کار) بازگردانده می‌شود."/>
+        <string id="BEArmorCraftingAbandonConfirm" text="رها کردن پروژه"/>
+        <string id="BEArmorCraftingAbandonTitle" text="رها کردن {ITEM}؟"/>
+        <string id="BEArmorCraftingArmorTab" text="زره"/>
+        <string id="BEArmorCraftingAvailableItems" text=":آیتم‌های موجود"/>
+        <string id="BEArmorCraftingBody" text="زره بدن"/>
+        <string id="BEArmorCraftingCamel" text="زره شتر"/>
+        <string id="BEArmorCraftingCancel" text="لغو"/>
+        <string id="BEArmorCraftingChooseCraftspeople" text="انتخاب صنعتگران"/>
+        <string id="BEArmorCraftingChooseCraftspeopleBody" text="{PRIMARY} {ITEM} را خواهد ساخت. دستیاران اختیاری را انتخاب کنید، یا همه را بدون علامت بگذارید تا فقط با {PRIMARY} آهنگری شود. مواد در زمان تأیید مصرف می‌شوند. کار فقط در شهرها، از ۰۹:۰۰ تا ۲۰:۰۰، با پیشرفت زمان پیش می‌رود."/>
+        <string id="BEArmorCraftingChooseProject" text="یک پروژه را برای ادامه، تخصیص مجدد یا رها کردن انتخاب کنید."/>
+        <string id="BEArmorCraftingConfirmForge" text="آهنگری"/>
+        <string id="BEArmorCraftingConfirmTeam" text="تأیید تیم"/>
+        <string id="BEArmorCraftingContinue" text="ادامه"/>
+        <string id="BEArmorCraftingCurrentSkill" text="آهنگر فعلی: {SKILL}"/>
+        <string id="BEArmorCraftingDifficulty" text="سختی"/>
+        <string id="BEArmorCraftingElephant" text="زره فیل"/>
+        <string id="BEArmorCraftingForge" text="آهنگری"/>
+        <string id="BEArmorCraftingHand" text="دستکش‌ها و بازوبندها"/>
+        <string id="BEArmorCraftingHelmet" text="کلاهخودها"/>
+        <string id="BEArmorCraftingHeroLeft" text="{HERO} دیگر نمی‌تواند روی {ITEM} کار کند و آن پروژه زره را ترک کرده است."/>
+        <string id="BEArmorCraftingHorse" text="زره اسب"/>
+        <string id="BEArmorCraftingInterruptedBody" text="هیچ جایگزینی انتخاب نشد. کار روی {ITEM} قطع شد؛ مواد، پیشرفت و آیتم در حال ساخت آن ذخیره شده باقی می‌مانند."/>
+        <string id="BEArmorCraftingInterruptedTitle" text="ساخت زره قطع شد"/>
+        <string id="BEArmorCraftingInvestment" text="سرمایه‌گذاری مواد"/>
+        <string id="BEArmorCraftingInvestmentDescription" text="۱۰۰٪ تا ۲۰۰٪ را انتخاب کنید. مواد بیشتر شانس تعدیل‌کننده بهتر را افزایش می‌دهد؛ نتایج تضمین نمی‌شوند."/>
+        <string id="BEArmorCraftingLeg" text="چکمه‌ها و زره پا"/>
+        <string id="BEArmorCraftingManage" text="مدیریت پروژه‌ها"/>
+        <string id="BEArmorCraftingMaterials" text="مواد"/>
+        <string id="BEArmorCraftingNoArtisans" text="هیچ صنعتگر تخصیص‌یافته‌ای وجود ندارد"/>
+        <string id="BEArmorCraftingNoProjectsBody" text="هیچ پروژه زرهی برای مدیریت وجود ندارد."/>
+        <string id="BEArmorCraftingNoProjectsTitle" text="هیچ پروژه زرهی وجود ندارد"/>
+        <string id="BEArmorCraftingProjectActions" text="پروژه: {ITEM}"/>
+        <string id="BEArmorCraftingProjectActionsBody" text="ادامه/تخصیص مجدد را انتخاب کنید تا کل تیم به صورت اتمی جایگزین شود، یا رها کردن را انتخاب کنید تا کار در حال انجام از بین برود و مواد بر اساس کار باقی‌مانده بازگردانده شود."/>
+        <string id="BEArmorCraftingProjectDifficulty" text="سختی: {DIFFICULTY}"/>
+        <string id="BEArmorCraftingReassign" text="ادامه / تخصیص مجدد"/>
+        <string id="BEArmorCraftingReassignBody" text="تیم کامل را انتخاب کنید. تخصیص قدیمی تا زمانی که تأیید موفق نشود بدون تغییر باقی می‌ماند."/>
+        <string id="BEArmorCraftingRecipe" text="ساخت مورد نیاز: {SKILL} | ساعات کاری پایه: {HOURS} مواد: {MATERIALS}"/>
+        <string id="BEArmorCraftingReplacementBody" text="همه افرادی که به {ITEM} اختصاص یافته‌اند در دسترس نیستند. یک یا چند قهرمان در دسترس را برای ادامه انتخاب کنید، یا برای وقفه در پروژه لغو کنید."/>
+        <string id="BEArmorCraftingReplacementTitle" text="انتخاب صنعتگران جایگزین"/>
+        <string id="BEArmorCraftingRequiredSkill" text="ساخت مورد نیاز: {SKILL}"/>
+        <string id="BEArmorCraftingSelect" text="انتخاب"/>
+        <string id="BEArmorCraftingSelectedSmithUnavailable" text="آهنگر انتخاب شده دیگر برای این پروژه زره در دسترس نیست."/>
+        <string id="BEArmorCraftingShoulder" text="شنل‌ها و رداها"/>
+        <string id="BEArmorCraftingSkill" text="ساخت {SKILL}"/>
+        <string id="BEArmorCraftingSkip" text="فعلا رد کن"/>
+        <string id="BEArmorCraftingStartDisabledHint" text="یک آیتم انتخاب کنید، همه مواد مورد نیاز را فراهم کنید، و مطمئن شوید یک صنعتگر واجد شرایط در دسترس است."/>
+        <string id="BEArmorCraftingStarted" text="کار روی {ITEM} شروع شد."/>
+        <string id="BEArmorCraftingStartHint" text="شروع این پروژه ساخت زره."/>
+        <string id="BEArmorCraftingTier" text="رده {TIER}"/>
+        <string id="BEArmorCraftingTooltipArtisans" text="صنعتگران"/>
+        <string id="BEArmorCraftingTooltipProgress" text="پیشرفت"/>
+        <string id="BEArmorCraftingTooltipRemaining" text="ساعات کاری باقی‌مانده"/>
+        <string id="BEArmorCraftingTooltipState" text="وضعیت پروژه"/>
+        <string id="BEArmorCraftingTooltipTown" text="شروع شده در"/>
+        <string id="BEArmorCraftingUnfinishedBody" text="شما پروژه‌های زره ناتمام دارید. آیا می‌خواهید آنها را اکنون مدیریت کنید؟"/>
+        <string id="BEArmorCraftingUnfinishedTitle" text="پروژه‌های زره ناتمام"/>
+        <string id="BEArmorCraftingUnknownHero" text="یک صنعتگر"/>
+        <string id="BEArmorCraftingWipDetails" text="{ITEM} پیشرفت: {PROGRESS}% ساعات کاری باقی‌مانده: {HOURS} شروع شده در: {TOWN} صنعتگران: {ARTISANS}"/>
+        <string id="BEArmorCraftingWipProtected" text="این کار در حال انجام را نمی‌توان فروخت، دور انداخت، منتقل کرد، تجهیز کرد، اهدا کرد، ذبح کرد یا ذوب کرد."/>
+        <string id="BEArmorCraftingWipProxy" text="کار زره در حال انجام"/>
+        <string id="BEArmorCraftingWorkHours" text="ساعات کاری پایه: {HOURS}"/>
+        <string id="BEArmorCraftingWorkStartedNotification" text="ساخت زره: {ITEM} - {PROGRESS}% کامل شد."/>
+        <string id="BECampaignCleanupDeferredBody" text="Bannerlord ذخیره انتخاب‌شده را حذف کرد، اما Burning Empires نمی‌توانست به طور ایمن اثبات کند که پوشه کمپین کامل منسوخ شده است. شناسه کمپین: {CAMPAIGN_ID} جایگاه ذخیره حذف‌شده: {SAVE_NAME} دلیل: {REASON} جایگاه حذف‌شده دقیق توسط سنگ قبر حذف آن محافظت می‌شود. سایر داده‌های کمپین به جای حدس زدن یا حذف بازگشتی حفظ شدند."/>
+        <string id="BECampaignCleanupDeferredTitle" text="پاکسازی پوشه کمپین به تعویق افتاد"/>
+        <string id="BEChampionDataErrorBody" text="ایجاد چمپیون غیرفعال شد زیرا داده‌های آن نامعتبر است: {REASON}"/>
+        <string id="BEChampionDataErrorTitle" text="داده‌های چمپیون بارگذاری نشد"/>
+        <string id="BECitizensToNobilityRateLine" text="شهروندان به اشرافیت: {PERCENT}%"/>
+        <string id="BECivilizationContributionLevelLine" text="{NAME} (سطح {LEVEL}): +{VALUE}"/>
+        <string id="BECivilizationContributionLine" text="{NAME}: +{VALUE}"/>
+        <string id="BECivilizationSourcesLabel" text="منابع تمدن"/>
+        <string id="BEClassMobilityAnnualLimitsTitle" text="محدودیت‌های انتقال سالانه"/>
+        <string id="BEClassMobilityCarryOverTitle" text="انتقال کسری"/>
+        <string id="BEClassMobilityCivilizationFactor" text="مؤلفه تمدن: {PERCENT}%"/>
+        <string id="BEClassMobilityDirectionCitizensFreemen" text="شهروندان به آزادگان"/>
+        <string id="BEClassMobilityDirectionCitizensNobility" text="شهروندان به اشرافیت"/>
+        <string id="BEClassMobilityDirectionFreemenCitizens" text="آزادگان به شهروندان"/>
+        <string id="BEClassMobilityDirectionNobilityCitizens" text="اشرافیت به شهروندان"/>
+        <string id="BEClassMobilityDirectionSlavesFreemen" text="بردگان به آزادگان"/>
+        <string id="BEClassMobilityDownwardRule" text="طبقات بالایی مازاد با نرخ مجاور منطبق، مقیاس‌شده توسط پشتیبانی نهادی ضعیف، به پایین حرکت می‌کنند."/>
+        <string id="BEClassMobilityInfluencingFactorsTitle" text="عوامل تأثیرگذار"/>
+        <string id="BEClassMobilityLastUpdateTitle" text="آخرین به‌روزرسانی"/>
+        <string id="BEClassMobilityMultiplierLine" text="تنظیم تحرک طبقاتی: {MULTIPLIER}x"/>
+        <string id="BEClassMobilityNextThirtyDaysTitle" text="۳۰ روز آینده"/>
+        <string id="BEClassMobilityRemainderLine" text="{NAME}: {BEFORE} -&gt; {AFTER}"/>
+        <string id="BEClassMobilitySecurityFactor" text="مؤلفه امنیت: {PERCENT}%"/>
+        <string id="BEClassMobilitySupportFactor" text="پشتیبانی نهادی: {PERCENT}%"/>
+        <string id="BEClassMobilitySupportFormula" text="پشتیبانی نهادی = تمدن × ۶۰٪ + امنیت × ۴۰٪"/>
+        <string id="BEClassMobilityTargetShareLine" text="{NAME}: {PERCENT}%"/>
+        <string id="BEClassMobilityTargetSharesTitle" text="سهم‌های هدف طبقاتی"/>
+        <string id="BECulturalCompositionTitle" text="ترکیب فرهنگی"/>
+        <string id="BECustomBattleConfigurationErrorBody" text="نبرد سفارشی نمی‌تواند شروع شود زیرا فهرست دستی نگهداری‌شده آن نامعتبر است: {REASON} فایل BE ModuleData Source Files/CustomBattle/be_custom_battle_roster.xml را اصلاح کنید، گردش کار Builder validate، dry-run و pack را اجرا کنید، سپس بازی را دوباره راه‌اندازی کنید."/>
+        <string id="BECustomBattleConfigurationErrorTitle" text="خطای پیکربندی نبرد سفارشی"/>
+        <string id="BECustomBattleRuntimeErrorBody" text="نبرد سفارشی نتوانست عملیات درخواستی را کامل کند: {REASON} به منوی نبرد سفارشی بازگردید و دوباره تلاش کنید. اگر مشکل تکرار شد، بازی را دوباره راه‌اندازی کنید."/>
+        <string id="BECustomBattleRuntimeErrorTitle" text="خطای زمان اجرای نبرد سفارشی"/>
+        <string id="BEDonatistTempleExplanation" text="ما معتقدیم که کلیسا باید پاک بماند و خادمان آن نباید تحت آزار و شکنجه ایمان را خیانت کنند."/>
+        <string id="BEElephantExtensionErrorBody" text="{REASON}"/>
+        <string id="BEElephantExtensionErrorTitle" text="افزونه فیل شروع نشد"/>
+        <string id="BEEncyclopediaSettlementReligionSummary" text="مذهب: {RELIGION}"/>
+        <string id="BEEncyclopediaValueNone" text="هیچ"/>
+        <string id="BEExpectedClassMobilityTitle" text="تحرک طبقاتی مورد انتظار"/>
+        <string id="BEExternalSaveDataSyncFailedText" text="آخرین عکس فوری خارجی جمعیت و مذهب نمی‌توانست به ذخیره بازی پیوند داده شود. ذخیره بازی ادامه خواهد یافت، اما داده سفارشی ممکن است به آخرین عکس فوری خارجی معتبر قبلی بازگردد."/>
+        <string id="BEExternalSaveDataSyncFailedTitle" text="همگام‌سازی ذخیره خارجی شکست خورد"/>
+        <string id="BEExternalSaveDeletedPreflightText" text="Burning Empires ثبت کرد که این جایگاه ذخیره از طریق صفحه ذخیره‌های Bannerlord حذف شده است. عکس‌های فوری قدیمی و داده بازیابی جاسازی‌شده بازیابی نخواهند شد. بارگذاری این .sav دستی بازیابی‌شده داده سفارشی را دوباره مقداردهی اولیه می‌کند."/>
+        <string id="BEExternalSaveDeletedText" text="این جایگاه ذخیره قبلا از طریق صفحه ذخیره‌های Bannerlord حذف شده بود. Burning Empires مرجع بازیابی جاسازی‌شده قدیمی را نادیده گرفته است تا داده خارجی حذف‌شده نتواند خود را بازسازی کند."/>
+        <string id="BEExternalSaveDeletedTitle" text="داده ذخیره خارجی حذف شد"/>
+        <string id="BEExternalSaveDeleteFailureBody" text="Burning Empires نتوانست داده خارجی را پس از تأیید Bannerlord مبنی بر حذف یک ذخیره، حذف کند. چه اتفاقی افتاد: فایل .sav اصلی حذف شد، اما Windows از حذف بخشی از داده خارجی منطبق Burning Empires خودداری کرد. سنگ قبر حذف فعال باقی می‌ماند، بنابراین وظایف ذخیره تأخیری و داده بازیابی از بازیابی جایگاه حذف‌شده مسدود می‌شوند. کمپین تأثیرگرفته: {CAMPAIGN_ID} جایگاه ذخیره تأثیرگرفته: {SAVE_NAME} مسیر باقی‌مانده: {PATH} دلیل فنی: {REASON} برنامه چه کرد: سایر ذخیره‌ها در دسترس باقی می‌مانند. Burning Empires جایگاه حذف‌شده را از یک عکس فوری قدیمی بارگذاری یا بازنویسی نخواهد کرد. چه باید کرد: Bannerlord را ببندید، تأیید کنید که هیچ ویرایشگر یا برنامه پشتیبان‌گیری از مسیر فهرست‌شده استفاده نمی‌کند، سپس آن مسیر را دستی حذف کنید. سایر پوشه‌های کمپین را حذف نکنید."/>
+        <string id="BEExternalSaveDeleteFailureTitle" text="داده ذخیره خارجی نمی‌توانست به طور کامل حذف شود"/>
+        <string id="BEExternalSaveDeleteIdentityBody" text="Bannerlord فایل .sav انتخاب‌شده را حذف کرد، اما Burning Empires نتوانست UniqueGameId آن را از فراداده ذخیره بخواند. چه اتفاقی افتاد: پوشه داده خارجی با هر دو شناسه کمپین و نام جایگاه ذخیره کلید خورده است. نام جایگاه به تنهایی کافی نیست زیرا دو کمپین مختلف می‌توانند از یک نام استفاده کنند. جایگاه ذخیره تأثیرگرفته: {SAVE_NAME} برنامه چه کرد: Burning Empires همه داده‌های خارجی را حفظ کرد به جای حدس زدن اینکه کدام پوشه کمپین باید حذف شود. هیچ ذخیره دیگری تغییر نکرد. چه باید کرد: بازی را ببندید و فقط در صورت نیاز به حذف دستی جایگاه خارجی بدون تطابق، BESavedata/campaigns را بررسی کنید. پوشه کمپین دیگری را فقط به خاطر داشتن جایگاهی با همان نام حذف نکنید."/>
+        <string id="BEExternalSaveDeleteIdentityTitle" text="داده ذخیره خارجی حفظ شد"/>
+        <string id="BEExternalSaveDeleteSyncBody" text="Bannerlord فایل .sav انتخاب‌شده را حذف کرد، اما Burning Empires نتوانست همگام‌سازی حذف داده خارجی منطبق را کامل کند. چه اتفاقی افتاد: یک خطای غیرمنتظره فایل یا فهرست، پاکسازی خارجی را پس از حذف ذخیره اصلی قطع کرد. شناسه کمپین: {CAMPAIGN_ID} جایگاه ذخیره: {SAVE_NAME} دلیل فنی: {REASON} برنامه چه کرد: خطا مهار شد تا نتواند بازی را خاتمه دهد یا ذخیره دیگری را تغییر دهد. فایل‌های خارجی موجود وقتی مالکیت آنها تأیید نشد، در جای خود باقی ماندند. چه باید کرد: Bannerlord را ببندید، BESavedata/campaigns/{CAMPAIGN_ID} را بررسی کنید، و فقط پوشه جایگاه حذف‌شده را در صورت باقی ماندن حذف کنید. هر کمپین و جایگاه دیگری را نگه دارید."/>
+        <string id="BEExternalSaveDeleteSyncTitle" text="حذف ذخیره خارجی ناقص بود"/>
+        <string id="BEExternalSaveFallbackText" text="داده خارجی این ذخیره آسیب دیده بود. بازی به طور خودکار آخرین پشتیبان خارجی موجود برای این جایگاه ذخیره را بارگذاری کرده است."/>
+        <string id="BEExternalSaveFallbackTitle" text="داده ذخیره خارجی بازیابی شد"/>
+        <string id="BEExternalSaveIndexFailedText" text="ذخیره بازی و داده خارجی آن نوشته شدند، اما فهرست پشتیبان خارجی نمی‌توانست به‌روزرسانی شود. هیچ پشتیبان موجودی حذف نشد."/>
+        <string id="BEExternalSaveIndexFailedTitle" text="به‌روزرسانی فهرست ذخیره خارجی شکست خورد"/>
+        <string id="BEExternalSaveMrsText" text="هیچ عکس فوری داده خارجی قابل استفاده‌ای برای این ذخیره بارگذاری نشد. بازی داده بازیابی حداقلی ذخیره‌شده در فایل .sav را بارگذاری کرده است."/>
+        <string id="BEExternalSaveMrsTitle" text="بازیابی عکس فوری خارجی استفاده شد"/>
+        <string id="BEExternalSaveMultipleWarningsTitle" text="هشدارها"/>
+        <string id="BEExternalSavePreflightCancel" text="لغو"/>
+        <string id="BEExternalSavePreflightFailureBody" text="این ذخیره حاوی فراداده داده خارجی Burning Empires است، اما اعتبارسنجی پیش از بارگذاری نمی‌توانست کامل شود. بازی بارگذاری را لغو کرده است تا ذخیره کمپین و داده‌های خارجی جمعیت، مذهب، شگفتی، کمپین تاریخی و سفارشی آن نتوانند به اشتباه ترکیب شوند. ذخیره: {SAVE_NAME} نوع خطا: {ERROR_TYPE} جزئیات: {ERROR_MESSAGE} این ذخیره را بازنویسی نکنید. هم فایل .sav اصلی و هم پوشه BurningEmpires\BESavedata منطبق را نگه دارید، سپس گزارش زمان اجرای Burning Empires را بررسی کنید یا این جزئیات را به تیم توسعه گزارش دهید."/>
+        <string id="BEExternalSavePreflightFailureTitle" text="اعتبارسنجی ذخیره Burning Empires شکست خورد"/>
+        <string id="BEExternalSavePreflightFallbackText" text="داده خارجی فعال برای این جایگاه ذخیره فیزیکی آسیب دیده است، اما یک پشتیبان معتبر همان جایگاه موجود است. بارگذاری را برای بازیابی آن انتخاب کنید، یا لغو را برای بازگشت به صفحه ذخیره‌های بازی انتخاب کنید."/>
+        <string id="BEExternalSavePreflightFallbackTitle" text="داده ذخیره خارجی آسیب دیده است"/>
+        <string id="BEExternalSavePreflightLoad" text="بارگذاری"/>
+        <string id="BEExternalSavePreflightMigrate" text="بارگذاری و انتقال"/>
+        <string id="BEExternalSavePreflightMrsText" text="هیچ عکس فوری خارجی معتبری برای این جایگاه ذخیره فیزیکی موجود نیست. اگر ادامه دهید، Burning Empires داده بازیابی حداقلی ذخیره‌شده در همین .sav را پس از بازیابی توسط Bannerlord اعتبارسنجی می‌کند. هشدار شکست نهایی فقط در صورتی نشان داده می‌شود که آن داده بازیابی جاسازی‌شده نیز اعتبارسنجی را رد کند."/>
+        <string id="BEExternalSavePreflightMrsTitle" text="عکس‌های فوری خارجی نیاز به بازیابی جاسازی‌شده دارند"/>
+        <string id="BEExternalSavePreflightOk" text="تأیید"/>
+        <string id="BEExternalSavePreparationFailedText" text="داده‌های جمعیت و مذهب نمی‌توانستند قبل از ذخیره آماده شوند. ذخیره بازی ادامه خواهد یافت، اما داده سفارشی ممکن است به آخرین عکس فوری خارجی معتبر قبلی بازگردد."/>
+        <string id="BEExternalSavePreparationFailedTitle" text="آماده‌سازی داده سفارشی شکست خورد"/>
+        <string id="BEExternalSaveUnavailableText" text=":همه عکس‌های فوری خارجی همان جایگاه در دسترس نیستند و محموله بازیابی حداقلی جاسازی‌شده در این .sav قابل اعتماد نیست. دلیل فنی"/>
+        <string id="BEExternalSaveUnavailableTitle" text="داده ذخیره خارجی در دسترس نیست"/>
+        <string id="BEExternalSaveWarningOk" text="تأیید"/>
+        <string id="BEExternalSaveWriteFailedText" text="عکس فوری خارجی جمعیت و مذهب نمی‌توانست نوشته شود. ذخیره بازی ادامه خواهد یافت، اما داده سفارشی ممکن است به آخرین عکس فوری خارجی معتبر قبلی بازگردد."/>
+        <string id="BEExternalSaveWriteFailedTitle" text="ذخیره خارجی شکست خورد"/>
+        <string id="BEFoundingReligionCancel" text="لغو"/>
+        <string id="BEFoundingReligionChoicePending" text="قبل از ایجاد پادشاهی دیگر، یک مذهب رسمی برای پادشاهی در انتظار انتخاب کنید."/>
+        <string id="BEFoundingReligionConfirm" text="بنیان‌گذاری پادشاهی"/>
+        <string id="BEFoundingReligionDescription" text="مذهب رسمی پادشاهی جدید خود را انتخاب کنید. مذاهبی که بیش از ۲۵٪ پیروان داخلی دارند ابتدا فهرست می‌شوند؛ در غیر این صورت هر مذهب رسمی با پیروان داخلی فهرست می‌شود."/>
+        <string id="BEFoundingReligionGovernorCancel" text="من به زمان بیشتری برای بررسی این موضوع نیاز دارم."/>
+        <string id="BEFoundingReligionGovernorErrorBody" text="{REASON}"/>
+        <string id="BEFoundingReligionGovernorErrorTitle" text="انتخاب مذهب رسمی در دسترس نیست"/>
+        <string id="BEFoundingReligionGovernorGlobalFallback" text="هیچ مذهب رسمی پیروان داخلی ندارد. این داده کمپین غیرعادی است؛ پس از تأیید هشدار، همه مذاهب رسمی پیکربندی‌شده در دسترس خواهند بود."/>
+        <string id="BEFoundingReligionGovernorPrompt" text="قبل از نام‌گذاری پادشاهی، کدام ایمان مذهب رسمی آن خواهد بود؟"/>
+        <string id="BEFoundingReligionGovernorUnavailable" text="ما نمی‌توانیم پادشاهی را بنیان‌گذاری کنیم تا زمانی که داده‌های مذهب رسمی آن در دسترس باشد."/>
+        <string id="BEFoundingReligionInvalid" text="مذهب بنیان‌گذاری انتخاب‌شده معتبر نیست."/>
+        <string id="BEFoundingReligionNoDomesticFormalFaith" text="هیچ مذهب رسمی با پیروان داخلی برای پادشاهی جدید یافت نشد. این داده کمپین غیرمنتظره است. پس از این هشدار، هر مذهب رسمی پیکربندی‌شده به عنوان جایگزین در دسترس خواهد بود."/>
+        <string id="BEFoundingReligionNoDomesticFormalFaithTitle" text="هیچ جمعیت مذهب رسمی داخلی وجود ندارد"/>
+        <string id="BEFoundingReligionReplayFailed" text="پادشاهی پس از انتخاب مذهب رسمی آن نمی‌توانست ایجاد شود: {REASON}"/>
+        <string id="BEFoundingReligionTitle" text="انتخاب مذهب رسمی"/>
+        <string id="BEFoundingReligionUnavailable" text="هیچ مذهب رسمی معتبری برای پادشاهی جدید موجود نیست."/>
+        <string id="BEFreemenToCitizensRateLine" text="آزادگان به شهروندان: {PERCENT}%"/>
+        <string id="BEGenericTempleExplanation" text="این ایمان پرستندگان خود را از طریق آیین‌ها، آموزه‌ها و تعهدات مشترک به جامعه‌شان پیوند می‌دهد."/>
+        <string id="BEGoToTemple" text="رفتن به معبد"/>
+        <string id="BEGovernmentCancel" text="لغو"/>
+        <string id="BEGovernmentChangeMainstreamCulture" text="تغییر فرهنگ غالب"/>
+        <string id="BEGovernmentChangeStateReligion" text="تغییر مذهب رسمی"/>
+        <string id="BEGovernmentChooseMainstreamCultureDescription" text="یک فرهنگ را برای پیشنهاد انتخاب کنید. این پیشنهاد {INFLUENCE} نفوذ هزینه دارد و توسط کلان‌های اشرافی پادشاهی تصمیم‌گیری می‌شود."/>
+        <string id="BEGovernmentChooseMainstreamCultureTitle" text="انتخاب فرهنگ غالب"/>
+        <string id="BEGovernmentChooseStateReligionDescription" text="یک مذهب را برای پیشنهاد انتخاب کنید. این پیشنهاد {INFLUENCE} نفوذ هزینه دارد و توسط کلان‌های اشرافی پادشاهی تصمیم‌گیری می‌شود."/>
+        <string id="BEGovernmentChooseStateReligionTitle" text="انتخاب مذهب رسمی"/>
+        <string id="BEGovernmentCultureBreakdown" text="تفکیک فرهنگ"/>
+        <string id="BEGovernmentCultureComposition" text="جمعیت فرهنگی داخلی"/>
+        <string id="BEGovernmentCultureInsufficientInfluence" text="نفوذ کافی برای ارائه این پیشنهاد وجود ندارد."/>
+        <string id="BEGovernmentCultureLoadFailure" text="داده‌های جمعیت فرهنگی بارگذاری نشد: {ERROR}"/>
+        <string id="BEGovernmentCultureProposalCostHint" text="پیشنهاد یک فرهنگ غالب جدید برای {INFLUENCE} نفوذ."/>
+        <string id="BEGovernmentCultureProposalCreated" text="پیشنهاد فرهنگ غالب ایجاد شد. تصمیمات پادشاهی را باز کنید تا رأی اشراف حل شود."/>
+        <string id="BEGovernmentCultureRulerOnly" text="فقط حاکم می‌تواند فرهنگ غالب را تغییر دهد."/>
+        <string id="BEGovernmentCultureTab" text="فرهنگ"/>
+        <string id="BEGovernmentInsufficientInfluence" text="نفوذ کافی برای ارائه این پیشنهاد وجود ندارد."/>
+        <string id="BEGovernmentMainstreamCultureAffinity" text="تمایل به فرهنگ غالب: {VALUE}"/>
+        <string id="BEGovernmentMainstreamCultureTitle" text="فرهنگ غالب"/>
+        <string id="BEGovernmentNoCulturePopulation" text="هیچ داده جمعیت فرهنگی داخلی واجد شرایطی موجود نیست."/>
+        <string id="BEGovernmentNoEligibleCulture" text="هیچ فرهنگ دیگری در حال حاضر واجد شرایط برای پیشنهاد فرهنگ غالب نیست."/>
+        <string id="BEGovernmentNoEligibleReligion" text="هیچ مذهب دیگری در حال حاضر واجد شرایط برای پیشنهاد مذهب رسمی نیست."/>
+        <string id="BEGovernmentNoKingdom" text="شما در حال حاضر عضو هیچ پادشاهی نیستید."/>
+        <string id="BEGovernmentNoMainstreamCulture" text="هیچ فرهنگ غالبی تعیین نشده است."/>
+        <string id="BEGovernmentNoReligionPopulation" text="هیچ داده جمعیت مذهبی داخلی واجد شرایطی موجود نیست."/>
+        <string id="BEGovernmentNoStateReligion" text="هیچ مذهب رسمی تعیین نشده است."/>
+        <string id="BEGovernmentPendingCultureVote" text="یک پیشنهاد فرهنگ غالب در انتظار تصمیم‌گیری است."/>
+        <string id="BEGovernmentPendingStateReligionVote" text="یک پیشنهاد مذهب رسمی در انتظار تصمیم‌گیری است."/>
+        <string id="BEGovernmentPlayerCulture" text="فرهنگ شما: {CULTURE}"/>
+        <string id="BEGovernmentPlayerReligion" text="مذهب شما: {RELIGION}"/>
+        <string id="BEGovernmentProposalCostHint" text="پیشنهاد یک مذهب رسمی جدید برای {INFLUENCE} نفوذ."/>
+        <string id="BEGovernmentProposalCreated" text="پیشنهاد مذهب رسمی ایجاد شد. تصمیمات پادشاهی را باز کنید تا رأی اشراف حل شود."/>
+        <string id="BEGovernmentPropose" text="پیشنهاد"/>
+        <string id="BEGovernmentReligionBreakdown" text="تفکیک مذهب"/>
+        <string id="BEGovernmentReligionComposition" text="جمعیت مذهبی داخلی"/>
+        <string id="BEGovernmentReligionTab" text="مذهب"/>
+        <string id="BEGovernmentRulerOnly" text="فقط حاکم می‌تواند مذهب رسمی را تغییر دهد."/>
+        <string id="BEGovernmentSelectedCulturePopulation" text="جمعیت: {POPULATION}"/>
+        <string id="BEGovernmentSelectedCultureShare" text="سهم جمعیت داخلی: {SHARE}"/>
+        <string id="BEGovernmentSelectedReligionPopulation" text="پیروان: {POPULATION}"/>
+        <string id="BEGovernmentSelectedReligionShare" text="سهم جمعیت داخلی: {SHARE}"/>
+        <string id="BEGovernmentStateReligionAffinity" text="تمایل به مذهب رسمی: {VALUE}"/>
+        <string id="BEGovernmentStateReligionTitle" text="مذهب رسمی"/>
+        <string id="BEGovernmentTab" text="حکومت"/>
+        <string id="BEGovernmentUnknownCulture" text="فرهنگ ناشناخته"/>
+        <string id="BEGovernmentUnknownPlayerCulture" text="فرهنگ ناشناخته"/>
+        <string id="BEHeroReligionLabel" text=":مذهب"/>
+        <string id="BEHistoricalBackgroundUnavailable" text="تصویر پس‌زمینه تاریخی پیکربندی‌شده در دسترس نیست."/>
+        <string id="BEHistoricalBackstoryTitle" text="پیشینه داستان"/>
+        <string id="BEHistoricalCampaignGoalQuestTitle" text="اهداف کمپین {HERO}"/>
+        <string id="BEHistoricalCampaignMenuEntry" text="کمپین تاریخی       :شعله‌ی امپراتوری‌ها"/>
+        <string id="BEHistoricalCampaignMenuHint" text="به‌عنوان یک شخصیت تاریخی موجود بدون ساخت شخصیت سفارشی بازی کنید."/>
+        <string id="BEHistoricalCampaignTitle" text="کمپین تاریخی"/>
+        <string id="BEHistoricalCompanyTitle" text="گروه"/>
+        <string id="BEHistoricalConfirm" text="شروع کمپین"/>
+        <string id="BEHistoricalErrorNoCandidates" text="هیچ نامزد کمپین تاریخی پیکربندی نشده است."/>
+        <string id="BEHistoricalErrorPreviewHeroMissing" text="شخصیت تاریخی انتخاب‌شده نمی‌تواند پیش‌نمایش شود زیرا داده‌های قهرمان موجود نیست."/>
+        <string id="BEHistoricalErrorTextMissing" text="این شخصیت فاقد متن بومی‌سازی‌شده مورد نیاز است."/>
+        <string id="BEHistoricalFeatsTitle" text="شاهکارهای فرهنگی"/>
+        <string id="BEHistoricalGoalsTitle" text="اهداف"/>
+        <string id="BEHistoricalPreviewConfigErrorBody" text="این یک خطای پیکربندی playerEquipment انتخاب شخصیت کمپین تاریخی است. معنی این: بازی نتوانست یک یا چند آیتم پیش‌نمایش یا فهرست تجهیزات پیکربندی‌شده برای {CHARACTER_NAME} ({HERO_ID}) را در BE ModuleData Source Files/BEData/be_historical_campaign.json پیدا کند. چرا رخ داد: یک itemId یا equipmentRosterId وجود ندارد، غلط املایی دارد، یا در ModuleData فعلی بارگذاری نشده است. جدول انتخاب از یک جایگزین بصری ایمن استفاده می‌کند، اما شروع کمپین تا زمانی که playerEquipment معتبر نباشد مسدود است زیرا قهرمان انتخاب‌شده باید تجهیزات نبرد JSON دقیق را دریافت کند. برنامه چه کرد: فقط پیش‌نمایش موقت از جایگزین استفاده کرد. هیچ تجهیزات قهرمان واقعی تغییر نکرد. جزئیات پیکربندی: {ISSUES} چگونه اصلاح کنیم: BE ModuleData Source Files/BEData/be_historical_campaign.json را باز کنید، فیلد playerEquipment، جایگاه، یا شناسه شیء فهرست‌شده را اصلاح کنید، سپس به ترتیب BE ModuleData Builder/BEModuleDataBuilder.exe validate، dry-run و pack را اجرا کنید. کمپین تاریخی را دوباره باز کنید و پیش‌نمایش را بررسی کنید."/>
+        <string id="BEHistoricalPreviewConfigErrorTitle" text="پیکربندی تجهیزات پیش‌نمایش کمپین تاریخی نیاز به توجه دارد"/>
+        <string id="BEHistoricalPreviewConfigIssueLine" text="فیلد یا جایگاه: {FIELD} شناسه شیء پیکربندی‌شده: {OBJECT_ID} جایگزین استفاده‌شده: {FALLBACK}"/>
+        <string id="BEHistoricalPreviewUnavailable" text="پیش‌نمایش شخصیت در دسترس نیست."/>
+        <string id="BEInfrastructureContributionLevelLine" text="{NAME} (سطح {LEVEL}): +{VALUE}"/>
+        <string id="BEInfrastructureContributionLine" text="{NAME}: +{VALUE}"/>
+        <string id="BEInfrastructureSourcesLabel" text="منابع ظرفیت"/>
+        <string id="BEKingdomCompositionLine" text="{NAME}: {COUNT} ({PERCENT}%)"/>
+        <string id="BEKingdomGovernmentConfigurationErrorBody" text="Burning Empires ویژگی‌های جدید حکومت، پیشنهاد مذهب رسمی، بنیان‌گذاری مذهب توسط بازیکن، و تبدیل مذهب را برای این جلسه غیرفعال کرد زیرا BEData/{FILE} قابل استفاده نبود. داده‌های ذخیره‌شده مذهب پادشاهی و قهرمان موجود تغییر نکرد. چه اتفاقی افتاد: {REASON} چگونه اصلاح کنیم: BE ModuleData Source Files/BEData/{FILE} را اصلاح کنید، سپس قبل از راه‌اندازی مجدد بازی، BE ModuleData Builder validate، dry-run و pack را اجرا کنید."/>
+        <string id="BEKingdomGovernmentConfigurationErrorTitle" text="خطای پیکربندی حکومت پادشاهی"/>
+        <string id="BEKingdomPopulationInformationTitle" text="اطلاعات جمعیت"/>
+        <string id="BEKingdomPopulationNotInitialized" text="داده‌های جمعیت و مذهب مقداردهی اولیه نشده‌اند."/>
+        <string id="BEKingdomPopulationReligionTitle" text="جمعیت و مذهب"/>
+        <string id="BEKingdomStateReligionLine" text="مذهب رسمی: {VALUE}"/>
+        <string id="BEKingdomTotalPopulationLine" text="کل جمعیت: {VALUE}"/>
+        <string id="BELastClassMobilityLine" text="{NAME}: {VALUE}"/>
+        <string id="BELifePatchErrorBody" text="Burning Empires وصله سازگاری {PATCH} را اعمال نکرد زیرا این نسخه بازی دیگر با قرارداد پشتیبانی‌شده ۱.۴.۸ مطابقت ندارد. روش اصلی بازی بدون تغییر باقی ماند. جزئیات فنی: {DETAIL}"/>
+        <string id="BELifePatchErrorTitle" text="خطای سازگاری چرخه حیات"/>
+        <string id="BEMigrationFailedTitle" text="ذخیره قدیمی Burning Empires نمی‌تواند منتقل شود"/>
+        <string id="BEMigrationFailureBody" text="Burning Empires بارگذاری این کمپین را متوقف کرد زیرا داده سفارشی آن نمی‌توانست به طور ایمن منتقل شود. چه اتفاقی افتاد: ذخیره نسخه داده {SOURCE_VERSION} را اعلام می‌کند، در حالی که این نسخه نیاز به نسخه {TARGET_VERSION} دارد. زنجیره انتقال مداوم ماژول یا اعتبارسنجی آن شکست خورد. دلیل فنی: {REASON} برنامه چه کرد: هیچ داده جمعیت، مذهب، رابطه، اعتبار، شگفتی، کمپین تاریخی، یا مقدار سفارشی به کمپین در حال اجرا متعهد نشد. فایل .sav اصلی و عکس‌های فوری خارجی آن تغییر نکردند. چه باید کرد: ذخیره اصلی و پوشه کمپین BESavedata منطبق را با هم نگه دارید. یک نسخه Burning Empires که از این نسخه منبع پشتیبانی می‌کند را بازیابی کنید، یا مرحله انتقال و اعتبارسنجی مداوم ماژول گمشده را قبل از تلاش مجدد اضافه کنید."/>
+        <string id="BEMigrationOrdinarySaveBlockedBody" text="Burning Empires {OPERATION} را مسدود کرد زیرا این جلسه حاوی داده منتقل‌شده از یک ذخیره قدیمی‌تر است. چرا این اتفاق افتاد: ذخیره اصلی نسخه قدیمی به عنوان نقطه بازگردانی حفظ می‌شود. ذخیره عادی غیرفعال است تا زمانی که Save As انتقال مورد نیاز موفق شود. چه باید کرد: این پیام را ببندید و از اعلان انتقال برای وارد کردن یک نام ذخیره جدید و منحصربه‌فرد استفاده کنید. پس از موفقیت آن Save As، همه دستورات ذخیره عادی و ذخیره‌های خودکار شاخه‌های خاص دوباره در دسترس قرار می‌گیرند."/>
+        <string id="BEMigrationOrdinarySaveBlockedTitle" text="ذخیره به طور موقت مسدود است"/>
+        <string id="BEMigrationSaveAsBody" text="این کمپین از نسخه داده Burning Empires {SOURCE_VERSION} بارگذاری شده و به نسخه {TARGET_VERSION} منتقل شده است. معنی این: داده منتقل‌شده در حال حاضر فقط در حافظه نگهداری می‌شود. Burning Empires ذخیره قدیمی را بازنویسی نخواهد کرد. شما باید یک جایگاه ذخیره جدید قبل از استفاده از ذخیره سریع، ذخیره خودکار، ذخیره، یا ذخیره و خروج ایجاد کنید. ماژول‌های منتقل‌شده: {MODULES} چه باید کرد: یک نام ذخیره جدید و منحصربه‌فرد در زیر وارد کنید و ذخیره کمپین منتقل‌شده را انتخاب کنید. جایگاه جدید بخشی از همان کمپین Bannerlord باقی می‌ماند، اما هویت شاخه ذخیره Burning Empires خود و سه جایگاه ذخیره خودکار خود را دریافت می‌کند."/>
+        <string id="BEMigrationSaveAsConfirm" text="ذخیره کمپین منتقل‌شده"/>
+        <string id="BEMigrationSaveAsLater" text="هنوز نه"/>
+        <string id="BEMigrationSaveAsTitle" text="ذخیره کمپین منتقل‌شده"/>
+        <string id="BEMigrationSavedNotice" text="کمپین منتقل‌شده Burning Empires در جایگاه جدید خود ذخیره شد."/>
+        <string id="BEMigrationSaveFailedBody" text="Bannerlord نتوانست عملیات Save As مورد نیاز را کامل کند. چه اتفاقی افتاد: داده منتقل‌شده Burning Empires فقط در حافظه باقی می‌ماند، بنابراین ذخیره‌های عادی هنوز برای محافظت از ذخیره اصلی نسخه قدیمی مسدود هستند. چه باید کرد: بررسی کنید که پوشه ذخیره قابل نوشتن است و فضای دیسک کافی موجود است. این پیام را ببندید، سپس وقتی اعلان انتقال دوباره ظاهر شد، یک نام ذخیره جدید متفاوت وارد کنید."/>
+        <string id="BEMigrationSaveFailedTitle" text="کمپین منتقل‌شده ذخیره نشد"/>
+        <string id="BEMigrationSaveNameCharacters" text="فقط از حروف، اعداد و فاصله استفاده کنید."/>
+        <string id="BEMigrationSaveNameEmpty" text="یک نام برای ذخیره منتقل‌شده وارد کنید."/>
+        <string id="BEMigrationSaveNameExists" text="یک نام جدید انتخاب کنید. یک ذخیره موجود نباید در طول انتقال بازنویسی شود."/>
+        <string id="BEMigrationSaveNameLong" text="نام ذخیره باید کمتر از ۳۰ کاراکتر باشد."/>
+        <string id="BEMigrationSaveNameReserved" text="آن نام برای ذخیره‌های خودکار رزرو شده است."/>
+        <string id="BEMinimalRecoveryMissingTitle" text="داده بازیابی Burning Empires گم شده است"/>
+        <string id="BEModuleVersionInvalidTitle" text="نسخه‌های ماژول ذخیره Burning Empires ناسازگار هستند"/>
+        <string id="BEOlderBackupTitle" text="پشتیبان قدیمی‌تر Burning Empires موجود است"/>
+        <string id="BEOlderSaveTitle" text="ذخیره قدیمی‌تر Burning Empires"/>
+        <string id="BEPlayerSlaveDispositionConfirm" text="تأیید"/>
+        <string id="BEPlayerSlaveDispositionDescription" text="شما {COUNT} برده را در طول حمله اسیر کردید.{NEWLINE}{SUMMARY}{NEWLINE}انتخاب کنید که با آن‌ها چه شود."/>
+        <string id="BEPlayerSlaveDispositionNoFief" text="قبیله شما صاحب هیچ شهر یا قلعه‌ای نیست."/>
+        <string id="BEPlayerSlaveDispositionRelease" text="آزاد کردن آن‌ها"/>
+        <string id="BEPlayerSlaveDispositionResettle" text="اسکان آن‌ها در یکی از تیول‌های من"/>
+        <string id="BEPlayerSlaveDispositionSell" text="فروش آن‌ها"/>
+        <string id="BEPlayerSlaveDispositionTitle" text="جمعیت اسیرشده"/>
+        <string id="BEPlayerSlaveFiefBack" text="بازگشت"/>
+        <string id="BEPlayerSlaveFiefConfirm" text="تأیید"/>
+        <string id="BEPlayerSlaveFiefDescription" text="یک شهر یا قلعه متعلق به قبیله خود را انتخاب کنید."/>
+        <string id="BEPlayerSlaveFiefOption" text="{SETTLEMENT} ({CAPACITY} ظرفیت باقی‌مانده)"/>
+        <string id="BEPlayerSlaveFiefTitle" text="انتخاب مقصد"/>
+        <string id="BEPlayerSlaveSoldResult" text="اسیران به قیمت {GOLD} دنار فروخته شدند و در بازارهای برده اطراف پراکنده شدند."/>
+        <string id="BEPlayerSlaveSoldTitle" text="اسیران فروخته شدند"/>
+        <string id="BEPopulationAgeAdults" text="بزرگسالان"/>
+        <string id="BEPopulationAgeChildren" text="کودکان"/>
+        <string id="BEPopulationAgeElders" text="سالخوردگان"/>
+        <string id="BEPopulationCapacityTitle" text="ظرفیت جمعیت"/>
+        <string id="BEPopulationClassCitizens" text="شهروندان"/>
+        <string id="BEPopulationClassCompositionLine" text="{NAME}: {COUNT} ({PERCENT}%)"/>
+        <string id="BEPopulationClassFreemen" text="آزادگان"/>
+        <string id="BEPopulationClassNobility" text="اشرافیت"/>
+        <string id="BEPopulationClassSlaves" text="بردگان"/>
+        <string id="BEPopulationCompositionLine" text="{NAME}: {COUNT} ({PERCENT}%)"/>
+        <string id="BEPopulationCompositionOther" text="سایر"/>
+        <string id="BEPopulationInformationTitle" text="اطلاعات جمعیت"/>
+        <string id="BEPopulationReligionAuditLogFailed" text="گزارش حسابرسی نمی‌توانست نوشته شود."/>
+        <string id="BEPopulationReligionAuditText" text="برخی داده‌های جمعیت یا مذهب از مقادیر پیش‌فرض استفاده می‌کنند. سکونتگاه‌ها: {SETTLEMENTS}، قهرمانان: {HEROES}. جزئیات در اینجا نوشته شد: {PATH}"/>
+        <string id="BEPopulationReligionAuditTitle" text="داده‌های جمعیت و مذهب نیاز به بررسی دارند"/>
+        <string id="BEQuestTemplateAlreadyCompleted" text="شما قبلا مأموریت من را کامل کرده‌اید."/>
+        <string id="BEQuestTemplateArenaNotFound" text="مکان آرنا در این سکونتگاه یافت نشد."/>
+        <string id="BEQuestTemplateAttackParty" text="به {PARTY_NAME} حمله کنید."/>
+        <string id="BEQuestTemplateConversationStartFailed" text="شروع گفتگو شکست خورد: {ERROR}"/>
+        <string id="BEQuestTemplateDefaultOfferAccept" text="می‌پذیرم."/>
+        <string id="BEQuestTemplateDefaultOfferAsk" text="بله. چه نیاز دارید؟"/>
+        <string id="BEQuestTemplateDefaultOfferDecline" text="الان نه."/>
+        <string id="BEQuestTemplateDefaultOfferDescription" text="من یک مأموریت دارم: {QUEST_TITLE}. آیا می‌پذیرید؟"/>
+        <string id="BEQuestTemplateDefaultOfferGreeting" text="درود. آیا به دنبال کاری هستید؟"/>
+        <string id="BEQuestTemplateDefaultPoachersPartyName" text="گروه شکارچیان غیرقانونی"/>
+        <string id="BEQuestTemplateDefaultTitle" text="مأموریت XML"/>
+        <string id="BEQuestTemplateDuelLostRetry" text="شما دوئل را باختید. می‌توانید از منوی آرنا دوباره تلاش کنید."/>
+        <string id="BEQuestTemplateDuelStartError" text="خطای شروع دوئل: {ERROR}"/>
+        <string id="BEQuestTemplateDuelTargetNotFound" text="هدف دوئل یافت نشد: {TARGET_ID}"/>
+        <string id="BEQuestTemplateGiverSpawnError" text="خطای تولید دهنده مأموریت: {ERROR}"/>
+        <string id="BEQuestTemplateInvalidPrisonerActionObjective" text="RemovePrisoners نیاز به هدف CaptureHero یا CapturePrisoners دارد."/>
+        <string id="BEQuestTemplateInvalidTroopFallback" text="شناسه سرباز '{TROOP_ID}' نامعتبر است؛ به جای آن غارتگران تولید شدند."/>
+        <string id="BEQuestTemplateItemNotFound" text="آیتم یافت نشد: {ITEM_ID}"/>
+        <string id="BEQuestTemplateMissingGiver" text="دهنده مأموریت '{GIVER_ID}' برای مأموریت '{QUEST_ID}' نمی‌توانست بارگذاری شود. ورودی NPCCharacters XML آن را بررسی کنید."/>
+        <string id="BEQuestTemplateMissingHeroParameter" text="هدف CaptureHero فاقد پارامتر heroId است."/>
+        <string id="BEQuestTemplateMissingSettlementParameter" text="DefeatQuestParty فاقد settlementId برای هدف {OBJECTIVE_ID} است."/>
+        <string id="BEQuestTemplateNoBanditClan" text="هیچ کلان راهزنی برای DefeatQuestParty یافت نشد."/>
+        <string id="BEQuestTemplateNoPoachersVillage" text="هیچ روستای مناسبی برای مأموریت شکارچیان غیرقانونی یافت نشد."/>
+        <string id="BEQuestTemplateNotEnoughGold" text="طلا کافی نیست."/>
+        <string id="BEQuestTemplateObjectiveComplete" text="هدف کامل شد: {OBJECTIVE}."/>
+        <string id="BEQuestTemplatePoachersDefeatedByOthers" text="شکارچیان غیرقانونی قبلا توسط شخص دیگری رسیدگی شده‌اند - مأموریت دیگر نمی‌تواند کامل شود."/>
+        <string id="BEQuestTemplatePoachersLeaderNotFound" text="رهبر شکارچیان غیرقانونی یافت نشد."/>
+        <string id="BEQuestTemplatePoachersPartyNotFound" text="گروه شکارچیان غیرقانونی یافت نشد."/>
+        <string id="BEQuestTemplatePoachersVillageSelected" text="روستای شکارچیان غیرقانونی = {VILLAGE}"/>
+        <string id="BEQuestTemplatePrisonerHandedOver" text="{HERO} به دهنده مأموریت تحویل داده شد."/>
+        <string id="BEQuestTemplateQuestFailed" text="مأموریت شکست خورد."/>
+        <string id="BEQuestTemplateRequiredItemMissing" text="شما هیچ‌کدام از آیتم‌های مورد نیاز را ندارید."/>
+        <string id="BEQuestTemplateSettlementScouted" text="{SETTLEMENT} شناسایی شد!"/>
+        <string id="BEQuestTemplateStartDuel" text="شروع دوئل تشریفاتی"/>
+        <string id="BEQuestTemplateStarted" text="مأموریت شروع شد: {QUEST_ID}"/>
+        <string id="BEQuestTemplateStartFailed" text="شروع مأموریت شکست خورد: {ERROR}"/>
+        <string id="BEQuestTemplateTalkToPartyLeader" text="نزدیک شوید و با رهبر {PARTY_NAME} صحبت کنید"/>
+        <string id="BEQuestTemplateTargetPrisonerNotFound" text="زندانی هدف در فهرست زندان شما یافت نشد."/>
+        <string id="BEQuestTemplateUnknownAction" text="اقدام مأموریت ناشناخته: {ACTION_TYPE}"/>
+        <string id="BEQuestTemplateUnknownObjective" text="شناسه هدف ناشناخته: {OBJECTIVE_ID}"/>
+        <string id="BEQuestTemplateUnknownSettlement" text="شناسه سکونتگاه ناشناخته '{SETTLEMENT_ID}' برای هدف {OBJECTIVE_ID}."/>
+        <string id="BERebelKingdomErrorBody" text="{REASON}"/>
+        <string id="BERebelKingdomErrorTitle" text="پادشاهی شورشی نمی‌توانست بنیان‌گذاری شود"/>
+        <string id="BERecruitmentPopulationGroup" text="{CULTURE} {CLASS} -{COUNT}"/>
+        <string id="BERecruitmentPopulationHintHeader" text=":جمعیتی که هنگام تأیید سربازگیری کسر می‌شود"/>
+        <string id="BERecruitmentPopulationHintReligion" text="گروه‌های مذهبی به‌صورت متناسب از هر استخر جمعیتی کسر می‌شوند."/>
+        <string id="BERecruitmentPopulationMoreGroups" text="+{COUNT} گروه دیگر"/>
+        <string id="BERecruitmentPopulationSummary" text="جمعیت: {DETAILS}"/>
+        <string id="BEReligionArianChristianity" text="مسیحیت آریانی"/>
+        <string id="BEReligionBalticPaganism" text="بت‌پرستی بالتیک"/>
+        <string id="BEReligionBerberPaganism" text="بت‌پرستی بربری"/>
+        <string id="BEReligionBuddhism" text="بودیسم"/>
+        <string id="BEReligionCelticPaganism" text="بت‌پرستی سلتی"/>
+        <string id="BEReligionDonatistChristianity" text="مسیحیت دوناتیستی"/>
+        <string id="BEReligionGermanicPaganism" text="بت‌پرستی ژرمنی"/>
+        <string id="BEReligionGraecoRomanPaganism" text="بت‌پرستی یونانی-رومی"/>
+        <string id="BEReligionNiceneChristianity" text="مسیحیت نیقیه"/>
+        <string id="BEReligionSarmatianShamanism" text="شامانیسم سارماتی"/>
+        <string id="BEReligionSlavicPaganism" text="بت‌پرستی اسلاوی"/>
+        <string id="BEReligionTengrism" text="تنگریسم"/>
+        <string id="BEReligionUgricPaganism" text="بت‌پرستی اوگری"/>
+        <string id="BEReligionZoroastrianism" text="زرتشتی‌گری"/>
+        <string id="BEReligiousCompositionTitle" text="ترکیب مذهبی"/>
+        <string id="BERenameSettlementCancel" text="لغو"/>
+        <string id="BERenameSettlementConfirm" text="تأیید"/>
+        <string id="BERenameSettlementDescription" text="نام جدید این سکونتگاه را وارد کنید."/>
+        <string id="BERenameSettlementEmpty" text="یک نام برای سکونتگاه وارد کنید."/>
+        <string id="BERenameSettlementOption" text="تغییر نام این سکونتگاه"/>
+        <string id="BERenameSettlementTitle" text="تغییر نام سکونتگاه"/>
+        <string id="BERenameSettlementUnauthorized" text="فقط قبیله حاکم سکونتگاه یا فرمانروای پادشاهی آن می‌تواند نام آن را تغییر دهد."/>
+        <string id="BESandboxCampaignMenuEntry" text="بازی آزاد           :شعله‌ی امپراتوری‌ها"/>
+        <string id="BESaveBranchCompatibilityBody" text="Burning Empires ذخیره‌های خودکار شاخه‌های خاص را برای این جلسه بازی غیرفعال کرد. چه اتفاقی افتاد: قلاب ذخیره خودکار قفل‌شده با نسخه یا قرارداد UI فهرست ذخیره گم شده، شکست خورده، یا با Mod دیگری تضاد دارد. اجرای هر دو پیاده‌سازی می‌تواند شاخه ذخیره دیگری را بازنویسی کند، فراخوانی ذخیره Bannerlord را دو بار فراخوانی کند، یا یک فهرست ذخیره نامعتبر بسازد. جزئیات فنی: {REASON} برنامه چه کرد: هیچ تلاشی برای بازگشت به جایگاه‌های saveauto1-3 جهانی انجام نشد. اگر تضاد بر SavedGameGroup تأثیر بگذارد، سلسله‌مراتب شاخه BE نیز غیرفعال می‌شود و فهرست ذخیره تخت اصلی حفظ می‌شود. ذخیره دستی، ذخیره سریع، Save As، ذخیره و خروج، و بارگذاری در دسترس باقی می‌مانند. چه باید کرد: این گزارش را نگه دارید، مالک Harmony یا UIExtenderEx فهرست‌شده را با لیست ماژول‌های فعال مقایسه کنید، و Modی را که همان روش ذخیره یا پیش‌ساخته SavedGameGroup را تغییر می‌دهد غیرفعال یا به‌روزرسانی کنید. پس از تغییر لیست ماژول، Bannerlord را دوباره راه‌اندازی کنید."/>
+        <string id="BESaveBranchCompatibilityTitle" text="ذخیره‌های خودکار شاخه غیرفعال شدند"/>
+        <string id="BESettlementBaseCapacityLine" text="ظرفیت پایه: {CAPACITY}"/>
+        <string id="BESettlementCivilizationBonusHidden" text="پاداش تمدن: {VALUE}"/>
+        <string id="BESettlementCivilizationBonusLine" text="پاداش تمدن: +{CAPACITY}"/>
+        <string id="BESettlementCivilizationLevelHidden" text="سطح تمدن: {VALUE}"/>
+        <string id="BESettlementCivilizationLevelLine" text="سطح تمدن: {LEVEL} / ۱۰"/>
+        <string id="BESettlementCultureConversionHidden" text="تبدیل فرهنگ: {VALUE}"/>
+        <string id="BESettlementCultureConversionLine" text="تبدیل فرهنگ: {TARGET} ({PROGRESS}%)"/>
+        <string id="BESettlementCultureConversionNone" text="تبدیل فرهنگ: هیچ"/>
+        <string id="BESettlementCurrentCultureLine" text="فرهنگ فعلی: {CULTURE}"/>
+        <string id="BESettlementCurrentReligionLine" text="مذهب فعلی: {RELIGION}"/>
+        <string id="BESettlementDominantCultureLine" text="فرهنگ غالب: {CULTURE}"/>
+        <string id="BESettlementDominantReligionLine" text="مذهب غالب: {RELIGION}"/>
+        <string id="BESettlementInformationNotInitialized" text="داده‌های جمعیت و مذهب مقداردهی اولیه نشده‌اند."/>
+        <string id="BESettlementInformationTitle" text="اطلاعات سکونتگاه"/>
+        <string id="BESettlementInfrastructureBonusHidden" text="پاداش‌های زیرساخت: {VALUE}"/>
+        <string id="BESettlementInfrastructureBonusLine" text="پاداش‌های زیرساخت: +{CAPACITY}"/>
+        <string id="BESettlementPopulationCapLine" text="سقف جمعیت: {CAPACITY}"/>
+        <string id="BESettlementReligionConversionHidden" text="تبدیل مذهب: {VALUE}"/>
+        <string id="BESettlementReligionConversionLine" text="تبدیل مذهب: {TARGET} ({PROGRESS}%)"/>
+        <string id="BESettlementReligionConversionNone" text="تبدیل مذهب: هیچ"/>
+        <string id="BESettlementSecurityContribution" text="امنیت"/>
+        <string id="BESettlementTotalPopulationLine" text="کل جمعیت: {POPULATION}"/>
+        <string id="BESlaveLaborConstructionSpeed" text="کار برده: +{PERCENT}% سرعت ساخت"/>
+        <string id="BESlavesToFreemenRateLine" text="بردگان به آزادگان: {PERCENT}%"/>
+        <string id="BESocialClassesTitle" text="طبقات اجتماعی"/>
+        <string id="BEStateCultureDecisionApprove" text="تأیید"/>
+        <string id="BEStateCultureDecisionApproved" text="{KINGDOM} {CULTURE} را به عنوان فرهنگ غالب خود پذیرفته است."/>
+        <string id="BEStateCultureDecisionApproveDescription" text="پذیرش {CULTURE} به عنوان فرهنگ غالب."/>
+        <string id="BEStateCultureDecisionChooseDescription" text="اشراف پذیرش {CULTURE} را به عنوان فرهنگ غالب بررسی کرده‌اند. به عنوان حاکم، می‌توانید نتیجه آنها را محترم بشمارید یا هزینه نفوذ سلطنتی معمول را بپردازید تا نتیجه دیگری را انتخاب کنید."/>
+        <string id="BEStateCultureDecisionChooseTitle" text="حل رأی‌گیری فرهنگ غالب"/>
+        <string id="BEStateCultureDecisionReject" text="رد"/>
+        <string id="BEStateCultureDecisionRejectDescription" text="حفظ فرهنگ غالب فعلی."/>
+        <string id="BEStateCultureDecisionRejected" text="{KINGDOM} فرهنگ غالب فعلی خود را حفظ کرده است."/>
+        <string id="BEStateCultureDecisionSecondaryEffects" text="فرهنگ تأییدشده بلافاصله به فرهنگ غالب معتبر پادشاهی تبدیل می‌شود."/>
+        <string id="BEStateCultureDecisionSupportDescription" text="{PROPOSER} پیشنهاد می‌دهد که {KINGDOM} {CULTURE} را به عنوان فرهنگ غالب خود بپذیرد. کلان‌های اشرافی پادشاهی در مورد این پیشنهاد رأی خواهند داد."/>
+        <string id="BEStateCultureDecisionSupportTitle" text="رأی‌گیری در مورد فرهنگ غالب"/>
+        <string id="BEStateCultureDecisionTitle" text="تغییر فرهنگ غالب"/>
+        <string id="BEStateReligionDecisionApprove" text="تأیید"/>
+        <string id="BEStateReligionDecisionApproved" text="{KINGDOM} {RELIGION} را به عنوان مذهب رسمی خود پذیرفته است."/>
+        <string id="BEStateReligionDecisionApproveDescription" text="پذیرش {RELIGION} به عنوان مذهب رسمی."/>
+        <string id="BEStateReligionDecisionChooseDescription" text="اشراف پذیرش {RELIGION} را به عنوان مذهب رسمی بررسی کرده‌اند. به عنوان حاکم، می‌توانید نتیجه آنها را محترم بشمارید یا هزینه نفوذ سلطنتی معمول را بپردازید تا نتیجه دیگری را انتخاب کنید."/>
+        <string id="BEStateReligionDecisionChooseTitle" text="حل رأی‌گیری مذهب رسمی"/>
+        <string id="BEStateReligionDecisionReject" text="رد"/>
+        <string id="BEStateReligionDecisionRejectDescription" text="حفظ مذهب رسمی فعلی."/>
+        <string id="BEStateReligionDecisionRejected" text="{KINGDOM} مذهب رسمی فعلی خود را حفظ کرده است."/>
+        <string id="BEStateReligionDecisionSecondaryEffects" text="وفاداری و امنیت سکونتگاه بلافاصله از مذهب رسمی تازه تأییدشده از طریق مدل موجود پایداری جمعیت استفاده می‌کنند."/>
+        <string id="BEStateReligionDecisionSupportDescription" text="{PROPOSER} پیشنهاد می‌دهد که {KINGDOM} {RELIGION} را به عنوان مذهب رسمی خود بپذیرد. کلان‌های اشرافی پادشاهی در مورد این پیشنهاد رأی خواهند داد."/>
+        <string id="BEStateReligionDecisionSupportTitle" text="رأی‌گیری در مورد مذهب رسمی"/>
+        <string id="BEStateReligionDecisionTitle" text="تغییر مذهب رسمی"/>
+        <string id="BETempleAlreadyFollower" text="شما از قبل از این ایمان پیروی می‌کنید."/>
+        <string id="BETempleAskToConvert" text="می‌خواهم این ایمان را بپذیرم."/>
+        <string id="BETempleConversationLeave" text="سؤال دیگری ندارم."/>
+        <string id="BETempleConversionComplete" text="اکنون از {BE_RELIGION_NAME} پیروی می‌کنید."/>
+        <string id="BETempleConvertConfirmation" text="این یک تعهد جدی است. آیا واقعا می‌خواهی از {BE_RELIGION_NAME} پیروی کنی؟"/>
+        <string id="BETempleConvertNo" text="هنوز نه."/>
+        <string id="BETempleConvertYes" text="بله. این ایمان را می‌پذیرم."/>
+        <string id="BETempleInvalidFaith" text="این کشیش نمی‌تواند تغییر دین رسمی ارائه دهد."/>
+        <string id="BETemplePriestGreeting" text="خوش آمدید. چه چیزی از این معبد می‌خواهید؟"/>
+        <string id="BETempleReligionExplanation" text="{BE_RELIGION_EXPLANATION}"/>
+        <string id="BETempleSceneConfigurationErrorBody" text="ورودی معبد غیرفعال شده است زیرا Burning Empires نتوانست یک صحنه معبد معتبر وابسته به فرهنگ و سطح نمایش مذهب را بارگذاری کند. چه اتفاقی افتاد: {REASON} پیکربندی درگیر: سکونتگاه: {SETTLEMENT} فرهنگ: {CULTURE} مذهب: {RELIGION} صحنه: {SCENE} سطح درخواستی: {LEVEL} سطح جایگزین: {FALLBACK} برنامه چه کرد: ورودی منوی معبد پنهان شد تا بازیکن نتواند وارد صحنه نادرست یا خالی شود. هیچ داده‌ای از سکونتگاه، مذهب، جمعیت، ذخیره یا صحنه تغییر نکرد. چگونه برطرف کنیم: فایل BE ModuleData Source Files/BEData/be_temple_scenes.json را باز کنید و نگاشت فرهنگ، مذهب، صحنه یا سطح ذکرشده را اصلاح کنید. تأیید کنید که SceneObj/{SCENE}/scene.xscene شامل سطح درخواستی است، سپس BE ModuleData Builder/BEModuleDataBuilder.exe را با دستورات validate، dry-run و pack اجرا کنید. یک جلسه آزمایشی جدید شروع کنید و ورودی معبد را دوباره بررسی کنید."/>
+        <string id="BETempleSceneConfigurationErrorTitle" text="خطای پیکربندی صحنه معبد"/>
+        <string id="BETempleUnavailable" text="معبد آماده پذیرش بازدیدکنندگان نیست."/>
+        <string id="BEUnsupportedDevelopmentSaveTitle" text="داده ذخیره توسعه پشتیبانی‌نشده"/>
+        <string id="BEVillageHearthContribution" text="کانون"/>
+        <string id="BEVillageHearthLevelContribution" text="سطح کانون"/>
+        <string id="BEVillageIrrigationContribution" text="آبیاری"/>
+        <string id="BEWonderExplore" text="کاوش"/>
+        <string id="BEWonderLeave" text="ترک کردن"/>
+        <string id="BEWonderMissionPrerequisitesMissing" text="این صحنه شگفتی نتوانست همه سیستم‌های کاوش مورد نیاز را برقرار کند. مأموریت به‌صورت ایمن بسته شد."/>
+        <string id="BEWonderPlayerSpawnMissing" text="این صحنه شگفتی هیچ نقطه ظهور معتبری برای بازیکن ندارد. مأموریت کاوش به‌صورت ایمن بسته شد."/>
+        <string id="CCR_Education_Choice_Cataphract" text="یک کاتافراکت شوید."/>
+        <string id="CCR_Education_Choice_Commander" text="ارتش‌ها را رهبری کنید."/>
+        <string id="CCR_Education_Choice_Court" text="بخشی از دربار باشید."/>
+        <string id="CCR_Education_Choice_crafting" text="یک حرفه بیاموزید."/>
+        <string id="CCR_Education_Choice_defense" text="یاد بگیرید چگونه از خود دفاع کنید."/>
+        <string id="CCR_Education_Choice_Druzhina" text="به یک دروژینا بپیوندید."/>
+        <string id="CCR_Education_Choice_Faris" text="یک فارس شوید."/>
+        <string id="CCR_Education_Choice_farmer" text="به مزارع رسیدگی کنید."/>
+        <string id="CCR_Education_Choice_Hearthguard" text="وارد گارد خانگی شوید."/>
+        <string id="CCR_Education_Choice_KhanGuard" text="وارد گارد خان شوید."/>
+        <string id="CCR_Education_Choice_Knight" text="یک شوالیه شوید."/>
+        <string id="CCR_Education_Choice_lady" text="یک فرد با نفوذ شوید"/>
+        <string id="CCR_Education_Choice_religious" text="یک {?PLAYER.GENDER}بانوی{?}مرد{\?} ایمان باشید."/>
+        <string id="CCR_Education_Choice_scholar" text="یک دانشمند شوید."/>
+        <string id="CCR_Education_Choice_trade" text="یک تاجر شوید."/>
+        <string id="CCR_Education_Choice_trickery" text="بدانید چگونه دیگران را فریب دهید."/>
+        <string id="CCR_Family_Choice_AArtisans" text="صنعتگران"/>
+        <string id="CCR_Family_Choice_AFarmers" text="کشاورزان"/>
+        <string id="CCR_Family_Choice_AMamluks" text="مملوک‌ها"/>
+        <string id="CCR_Family_Choice_AMerchant" text="تجار"/>
+        <string id="CCR_Family_Choice_ARais" text="رئیس‌ها"/>
+        <string id="CCR_Family_Choice_AThugs" text="اراذل"/>
+        <string id="CCR_Family_Choice_Bartisans" text="صنعتگران"/>
+        <string id="CCR_Family_Choice_Bbards" text="نوازندگان"/>
+        <string id="CCR_Family_Choice_Bchieftains" text="رؤسای قبیله"/>
+        <string id="CCR_Family_Choice_Bfarmers" text="کشاورزان"/>
+        <string id="CCR_Family_Choice_Bforesters" text="جنگلبانان"/>
+        <string id="CCR_Family_Choice_Bhealers" text="شفادهندگان"/>
+        <string id="CCR_Family_Choice_Earistocrates" text="اشراف"/>
+        <string id="CCR_Family_Choice_Eartisans" text="صنعتگران"/>
+        <string id="CCR_Family_Choice_Efreeholders" text="زمین‌داران آزاد"/>
+        <string id="CCR_Family_Choice_Emerchants" text="تجار"/>
+        <string id="CCR_Family_Choice_Esoldiers" text="جنگجویان"/>
+        <string id="CCR_Family_Choice_Evagabonds" text="سرگردانان"/>
+        <string id="CCR_Family_Choice_Kartisans" text="صنعتگران"/>
+        <string id="CCR_Family_Choice_Kmerchants" text="تجار"/>
+        <string id="CCR_Family_Choice_Knomads" text="کوچ‌نشینان"/>
+        <string id="CCR_Family_Choice_Knoyans" text="نویان‌ها"/>
+        <string id="CCR_Family_Choice_Kthugs" text="اراذل"/>
+        <string id="CCR_Family_Choice_Kwarriors" text="جنگجویان"/>
+        <string id="CCR_Family_Choice_Oartisans" text="صنعتگران"/>
+        <string id="CCR_Family_Choice_Obarons" text="اشراف"/>
+        <string id="CCR_Family_Choice_Omercenaries" text="مزدوران"/>
+        <string id="CCR_Family_Choice_Omerchants" text="تجار"/>
+        <string id="CCR_Family_Choice_Osoldiers" text="جنگجویان"/>
+        <string id="CCR_Family_Choice_Oyeomens" text="مهاجران"/>
+        <string id="CCR_Family_Choice_Sartisans" text="صنعتگران"/>
+        <string id="CCR_Family_Choice_Sboyars" text="بویارها"/>
+        <string id="CCR_Family_Choice_Sfarmers" text="کشاورزان"/>
+        <string id="CCR_Family_Choice_Smerchants" text="تجار"/>
+        <string id="CCR_Family_Choice_Sraiders" text="غارتگران"/>
+        <string id="CCR_Family_Choice_Swarriors" text="جنگجویان"/>
+        <string id="CCR_Family_Choice_Vartisans" text="صنعتگران"/>
+        <string id="CCR_Family_Choice_Vbarons" text="اشراف"/>
+        <string id="CCR_Family_Choice_Vmercenaries" text="مزدوران"/>
+        <string id="CCR_Family_Choice_Vmerchants" text="تجار"/>
+        <string id="CCR_Family_Choice_Vsoldiers" text="جنگجویان"/>
+        <string id="CCR_Family_Choice_Vyeomens" text="مهاجران"/>
+        <string id="CCR_Idiom_choice_armed" text="مردان مسلح هرگز گرسنه نمی‌مانند."/>
+        <string id="CCR_Idiom_choice_bold" text="بخت با جسور یار است."/>
+        <string id="CCR_Idiom_choice_conquer" text="فتح بدون خطر، پیروزی بدون شکوه است."/>
+        <string id="CCR_Idiom_choice_fighter" text="بهتر است در باغی جنگجو باشی تا در جنگی باغبان."/>
+        <string id="CCR_Idiom_choice_forwarned" text="آگاه بودن، مسلح بودن است."/>
+        <string id="CCR_Idiom_choice_healthy" text="ذهن سالم در بدن سالم."/>
+        <string id="CCR_Idiom_choice_invention" text="نیاز، مادر اختراع است."/>
+        <string id="CCR_Idiom_choice_means" text="هدف وسیله را توجیه می‌کند."/>
+        <string id="CCR_Idiom_choice_prevention" text="پیشگیری بهتر از درمان است."/>
+        <string id="CCR_Idiom_choice_wellbegun" text="شروع خوب نیمی از کار است."/>
+        <string id="CCR_Reason_crafting" text="برای تمرین حرفه خود"/>
+        <string id="CCR_Reason_desc_crafting" text="صنعتگری بخش مهمی از زندگی شما بوده است، اما مهارت شما کافی نبود. بنابراین تصمیم گرفتید سفری را برای بهبود آن آغاز کنید."/>
+        <string id="CCR_Reason_desc_forced_out" text="پس از آخرین اختلاف با شما، والدینتان شما را اخراج کردند. بدون جایی برای رفتن، ماجراجویی تنها کاری بود که می‌توانستید انجام دهید."/>
+        <string id="CCR_Reason_desc_helping" text="با آموزش دیدن در پزشکی، تصمیم گرفتید بیرون بروید و به نیازمندان کمک کنید، زیرا با جنگ‌ها بسیاری رنج کشیده‌اند."/>
+        <string id="CCR_Reason_desc_history" text="با تمام جنگ‌های کالرادیا، راه‌های زیادی وجود دارد که یکی می‌تواند نام {?PLAYER.GENDER}خود{?}خود{\?} را در تاریخ حک کند."/>
+        <string id="CCR_Reason_desc_loss" text="پس از از دست دادن کسی که به شما نزدیک بود، رفتید تا ببینید آیا می‌توانید آن خلأ را پر کنید"/>
+        <string id="CCR_Reason_desc_money" text="همیشه می‌خواستید ثروتمند شوید، و برای شما واضح بود که ماندن در خانه هرگز این امکان را به شما نمی‌دهد."/>
+        <string id="CCR_Reason_desc_power" text="با دیدن اینکه قدرتمندان چه مزایای زیادی دارند، به یک ماجراجویی پیوستید تا به آن‌ها بپیوندید، یا حتی جایگزینشان شوید."/>
+        <string id="CCR_Reason_desc_prove_worth" text="با اهمیت زیاد دادن به مهارت جنگی خود، فکر کردید هیچ جای بهتری از کالرادیا برای اثبات قدرتتان وجود ندارد."/>
+        <string id="CCR_Reason_desc_revenge" text="پس از اینکه به شما ظلم شد، نیاز به انتقام را احساس کردید. با این هدف، در سراسر کالرادیا سرگردان شدید تا غرامت بگیرید."/>
+        <string id="CCR_Reason_desc_travel" text="وسوسه سفر برای شما بیش از حد بود، زیرا همیشه آرزوی دیدن دنیا را داشتید."/>
+        <string id="CCR_Reason_forced_out" text="پس از اخراج اجباری."/>
+        <string id="CCR_Reason_helping" text="برای کمک به نیازمندان"/>
+        <string id="CCR_Reason_history" text="برای ثبت در تاریخ"/>
+        <string id="CCR_Reason_loss" text="پس از از دست دادن یک عزیز"/>
+        <string id="CCR_Reason_money" text="در جستجوی پول"/>
+        <string id="CCR_Reason_power" text="برای تبدیل شدن به یکی از قدرتمندان"/>
+        <string id="CCR_Reason_prove_worth" text="برای اثبات مهارت‌های جنگی خود"/>
+        <string id="CCR_Reason_revenge" text="برای انتقام."/>
+        <string id="CCR_Reason_travel" text="برای کشف دنیا."/>
+        <string id="CCR_Start_Choice_Aarcher" text="کماندار"/>
+        <string id="CCR_Start_Choice_Acaravaner" text="یک کارواندار"/>
+        <string id="CCR_Start_Choice_Acraftman" text="یک صنعتگر"/>
+        <string id="CCR_Start_Choice_Adesertbandit" text="یک راهزن بیابانی"/>
+        <string id="CCR_Start_Choice_Afaris" text="یک فارس"/>
+        <string id="CCR_Start_Choice_Afarmer" text="یک کشاورز"/>
+        <string id="CCR_Start_Choice_Ahorsearcher" text="کماندار سواره"/>
+        <string id="CCR_Start_Choice_Amamluke" text="مملوک"/>
+        <string id="CCR_Start_Choice_Amerchant" text="خدمتکار یک تاجر"/>
+        <string id="CCR_Start_Choice_Bcraftman" text="یک صنعتگر"/>
+        <string id="CCR_Start_Choice_Bdruid" text="یک درویید"/>
+        <string id="CCR_Start_Choice_Bfian" text="عضوی از فیانا"/>
+        <string id="CCR_Start_Choice_Bforestbandit" text="یک راهزن جنگلی"/>
+        <string id="CCR_Start_Choice_Bforester" text="یک جنگلبان"/>
+        <string id="CCR_Start_Choice_Bkern" text="بخشی از کرن"/>
+        <string id="CCR_Start_Choice_Bmerchant" text="خدمتکار یک تاجر"/>
+        <string id="CCR_Start_Choice_Bscout" text="پیشاهنگ"/>
+        <string id="CCR_Start_Choice_Bwildling" text="وحشی"/>
+        <string id="CCR_Start_Choice_Earcher" text="کماندار"/>
+        <string id="CCR_Start_Choice_Ecavalry" text="یک پیشاهنگ"/>
+        <string id="CCR_Start_Choice_Ecommander" text="یک سنتوریون"/>
+        <string id="CCR_Start_Choice_Ecraftman" text="یک صنعتگر"/>
+        <string id="CCR_Start_Choice_Eengineer" text="شاگرد یک مهندس"/>
+        <string id="CCR_Start_Choice_Ehorsearcher" text="کماندار سواره"/>
+        <string id="CCR_Start_Choice_Elegionary" text="لژیونر"/>
+        <string id="CCR_Start_Choice_Elooter" text="یک غارتگر"/>
+        <string id="CCR_Start_Choice_Emerchant" text="خدمتکار یک تاجر"/>
+        <string id="CCR_Start_Choice_Epeasant" text="یک رعیت"/>
+        <string id="CCR_Start_Choice_Kcavalry" text="بخشی از سواره‌نظام"/>
+        <string id="CCR_Start_Choice_Kcraftman" text="یک صنعتگر"/>
+        <string id="CCR_Start_Choice_Kfarmer" text="یک کشاورز"/>
+        <string id="CCR_Start_Choice_Khorsearcher" text="کماندار سواره"/>
+        <string id="CCR_Start_Choice_Kinfantry" text="پیاده‌نظام"/>
+        <string id="CCR_Start_Choice_Kkhanguard" text="بخشی از گارد خان"/>
+        <string id="CCR_Start_Choice_Kmerchant" text="خدمتکار یک تاجر"/>
+        <string id="CCR_Start_Choice_Knomad" text="یک کوچ‌نشین"/>
+        <string id="CCR_Start_Choice_Ksteppebandit" text="یک راهزن استپ"/>
+        <string id="CCR_Start_Choice_Sarcher" text="کماندار"/>
+        <string id="CCR_Start_Choice_Scraftman" text="یک صنعتگر"/>
+        <string id="CCR_Start_Choice_Sdruzhina" text="عضوی از یک دروژینا"/>
+        <string id="CCR_Start_Choice_Sfur_hunter" text="شکارچی خز"/>
+        <string id="CCR_Start_Choice_Sinfantry" text="بخشی از پیاده‌نظام"/>
+        <string id="CCR_Start_Choice_Smerchant" text="خدمتکار یک تاجر"/>
+        <string id="CCR_Start_Choice_Speasant" text="یک رعیت"/>
+        <string id="CCR_Start_Choice_Ssearaider" text="یک غارتگر"/>
+        <string id="CCR_Start_Choice_Sshocktroop" text="سرباز تهاجمی"/>
+        <string id="CCR_Start_Choice_Vbandit" text="یک راهزن"/>
+        <string id="CCR_Start_Choice_Vcavalry" text="یک پیشاهنگ"/>
+        <string id="CCR_Start_Choice_Vchamberlain" text="همراه یک اشراف"/>
+        <string id="CCR_Start_Choice_Vcrossbowman" text="یک شکارچی"/>
+        <string id="CCR_Start_Choice_Vguild" text="شاگرد یک صنعتگر"/>
+        <string id="CCR_Start_Choice_Vinfantry" text="یک سرباز تازه‌کار"/>
+        <string id="CCR_Start_Choice_Vknight" text="یک شوالیه"/>
+        <string id="CCR_Start_Choice_Vmerchant" text="خدمتکار یک تاجر"/>
+        <string id="CCR_Start_Choice_Vserf" text="یک برده آزادشده"/>
+        <string id="dzXaXKaC" text="بسیار خوب."/>
+        <string id="ePD5Afvy" text="در حالی که از اوج خود گذشته‌اید، هنوز زمان کافی برای آن آخرین ماجراجویی بزرگ برای شما وجود دارد. و تمام تجربه لازم برای غلبه بر هر چیزی را دارید!"/>
+        <string id="HDFEAYDk" text="سن شروع"/>
+        <string id="HLI5zAMV" text="شهرهای زیر فرمان حاکمان باتانیایی ۲۰٪ شانس بیشتری دارن که شبه‌نظامی‌هاشون به‌صورت کهنه‌کار ظاهر بشن."/>
+        <string id="maEmutDP" text="جاده‌ها و مسیرها"/>
+        <string id="NUlVFRtK" text="شما در اوج خود هستید. هنوز کمی انرژی جوانی دارید اما مقدار قابل توجهی تجربه نیز در کارنامه خود دارید."/>
+        <string id="O4cknzhW" text="آبیاری"/>
+        <string id="ruHt0Ub5" text=""/>
+        <string id="VlOGrGSn" text="شخصیت شما مسیر ماجراجویی را در سن... آغاز کرد"/>
+        <string id="W6pKpEoT" text="آماده می‌شی تا یه ماجراجویی بزرگ رو در کالرادیا شروع کنی! این هم شخصیت توئه. اگه آماده‌ای ادامه بده، یا برگرد و تغییرش بده."/>
+        <string id="WXAaWZVf" text="بازگشت"/>
+        <string id="Xaw2CoCG" text="تولید اسب، قاطر، گاو و گوسفند در روستاهای زیر فرمان حاکمان خوزایتی ۲۵٪ بیشتره."/>
+        <string id="XgFU1pCx" text="شما در خانواده‌ای از... متولد شدید"/>
+        <string id="yS7PvrTD" text="تأیید"/>
+    </strings>
+</base>

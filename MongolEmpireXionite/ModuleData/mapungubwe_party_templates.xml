@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<partyTemplates>
+	<MBPartyTemplate id="mapungubwe_villager_template">
+		<stacks>
+			<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_mapungubwe" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="mapungubwe_militia_template">
+		<stacks>
+			<PartyTemplateStack min_value="14" max_value="36" troop="NPCCharacter.mapungubwe_spearhand" />
+			<PartyTemplateStack min_value="8" max_value="22" troop="NPCCharacter.mapungubwe_river_scout" />
+			<PartyTemplateStack min_value="6" max_value="16" troop="NPCCharacter.mapungubwe_shielded_river_guard" />
+			<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.mapungubwe_hill_sentinel" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="mapungubwe_rebels_template">
+		<stacks>
+			<PartyTemplateStack min_value="25" max_value="70" troop="NPCCharacter.mapungubwe_river_levy" />
+			<PartyTemplateStack min_value="10" max_value="35" troop="NPCCharacter.mapungubwe_river_levy" />
+			<PartyTemplateStack min_value="8" max_value="28" troop="NPCCharacter.mapungubwe_river_scout" />
+			<PartyTemplateStack min_value="5" max_value="18" troop="NPCCharacter.mapungubwe_spearhand" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="mapungubwe_kingdom_hero_party_template">
+		<stacks>
+			<PartyTemplateStack min_value="8" max_value="14" troop="NPCCharacter.mapungubwe_river_levy" />
+			<PartyTemplateStack min_value="12" max_value="24" troop="NPCCharacter.mapungubwe_spearhand" />
+			<PartyTemplateStack min_value="12" max_value="24" troop="NPCCharacter.mapungubwe_shielded_river_guard" />
+			<PartyTemplateStack min_value="3" max_value="8" troop="NPCCharacter.mapungubwe_hill_sentinel" />
+			<PartyTemplateStack min_value="4" max_value="10" troop="NPCCharacter.mapungubwe_river_scout" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="mapungubwe_vassal_reward_troops_template">
+		<stacks>
+			<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.mapungubwe_spearhand" />
+			<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.mapungubwe_shielded_river_guard" />
+			<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.mapungubwe_river_scout" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="mapungubwe_caravan_template">
+		<stacks>
+			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.armed_trader_afriqi" />
+			<PartyTemplateStack min_value="4" max_value="8" troop="NPCCharacter.caravan_guard_afriqi" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="mapungubwe_elite_caravan_template">
+		<stacks>
+			<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.armed_trader_afriqi" />
+			<PartyTemplateStack min_value="4" max_value="10" troop="NPCCharacter.veteran_caravan_guard_afriqi" />
+			<PartyTemplateStack min_value="2" max_value="4" troop="NPCCharacter.mapungubwe_spearhand" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="mapungubwe_patrol_party_template_level_1">
+		<stacks>
+			<PartyTemplateStack min_value="4" max_value="8" troop="NPCCharacter.mapungubwe_river_levy" />
+			<PartyTemplateStack min_value="2" max_value="4" troop="NPCCharacter.mapungubwe_river_scout" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="mapungubwe_patrol_party_template_level_2">
+		<stacks>
+			<PartyTemplateStack min_value="4" max_value="8" troop="NPCCharacter.mapungubwe_spearhand" />
+			<PartyTemplateStack min_value="3" max_value="5" troop="NPCCharacter.mapungubwe_river_scout" />
+			<PartyTemplateStack min_value="2" max_value="4" troop="NPCCharacter.mapungubwe_shielded_river_guard" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="mapungubwe_patrol_party_template_level_3">
+		<stacks>
+			<PartyTemplateStack min_value="4" max_value="8" troop="NPCCharacter.mapungubwe_shielded_river_guard" />
+			<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.mapungubwe_hill_sentinel" />
+			<PartyTemplateStack min_value="3" max_value="5" troop="NPCCharacter.mapungubwe_river_scout" />
+		</stacks>
+	</MBPartyTemplate>
+</partyTemplates>

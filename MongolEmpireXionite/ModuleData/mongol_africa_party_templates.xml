@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='utf-8'?>
+<partyTemplates>
+
+	<!-- ============ MISRI (EGYPT) ============ -->
+	<MBPartyTemplate id="villager_misri_template">
+		<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_salihid" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="militia_misri_template">
+		<stacks>
+		<PartyTemplateStack min_value="14" max_value="36" troop="NPCCharacter.misri_militia_spearman" />
+		<PartyTemplateStack min_value="8" max_value="22" troop="NPCCharacter.misri_militia_archer" />
+		<PartyTemplateStack min_value="6" max_value="16" troop="NPCCharacter.misri_rahinah_recruit" />
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.misri_rahinah_recruit" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="rebels_misri_template">
+		<stacks>
+		<PartyTemplateStack min_value="25" max_value="70" troop="NPCCharacter.misri_tribesman" />
+		<PartyTemplateStack min_value="10" max_value="35" troop="NPCCharacter.misri_tribesman" />
+		<PartyTemplateStack min_value="8" max_value="28" troop="NPCCharacter.misri_desert_skirmisher" />
+		<PartyTemplateStack min_value="5" max_value="18" troop="NPCCharacter.misri_rahinah_recruit" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="kingdom_hero_party_misri_template">
+		<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_tribesman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_saniah_spearman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_saniah_spearman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_desert_hunter" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_tribesman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_saniah_spearman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_saniah_spearman" />
+				<PartyTemplateStack min_value="3" max_value="7" troop="NPCCharacter.misri_light_horseman" />
+		<PartyTemplateStack min_value="3" max_value="6" troop="NPCCharacter.misri_light_horseman" />
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.misri_light_horseman" />
+		<PartyTemplateStack min_value="3" max_value="6" troop="NPCCharacter.misri_light_horseman" />
+		<PartyTemplateStack min_value="1" max_value="3" troop="NPCCharacter.misri_amlah_horseman" />
+		</stacks>
+	
+</MBPartyTemplate>
+	<MBPartyTemplate id="vassal_reward_troops_misri_template">
+		<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.misri_saniah_spearman" />
+		<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.misri_saniah_spearman" />
+		<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.misri_rahinah_recruit" />
+		</stacks>
+	</MBPartyTemplate>
+
+	<!-- ============ BERBER (MAGHREB) ============ -->
+	<MBPartyTemplate id="villager_berber_template">
+		<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_salihid" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="militia_berber_template">
+		<stacks>
+		<PartyTemplateStack min_value="14" max_value="36" troop="NPCCharacter.berber_militia_spearman" />
+		<PartyTemplateStack min_value="8" max_value="22" troop="NPCCharacter.berber_militia_archer" />
+		<PartyTemplateStack min_value="6" max_value="16" troop="NPCCharacter.berber_light_horseman" />
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.berber_light_horseman" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="rebels_berber_template">
+		<stacks>
+		<PartyTemplateStack min_value="25" max_value="70" troop="NPCCharacter.berber_tribesman" />
+		<PartyTemplateStack min_value="10" max_value="35" troop="NPCCharacter.berber_tribesman" />
+		<PartyTemplateStack min_value="8" max_value="28" troop="NPCCharacter.berber_desert_skirmisher" />
+		<PartyTemplateStack min_value="5" max_value="18" troop="NPCCharacter.berber_light_horseman" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="kingdom_hero_party_berber_template">
+		<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_tribesman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_light_horseman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_light_horseman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_amlah_horseman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_light_horseman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_light_horseman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_ashab_horseman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_light_horseman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_amlah_horseman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_tribesman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_light_horseman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_ashab_horseman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_ashab_horseman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_ashab_horseman" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="vassal_reward_troops_berber_template">
+		<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.berber_ashab_horseman" />
+		<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.berber_ashab_horseman" />
+		<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.berber_light_horseman" />
+		</stacks>
+	</MBPartyTemplate>
+
+<MBPartyTemplate id="patrol_party_misri_template_level_1">
+		<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.arab_militia_spearman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.arab_militia_archer" />
+		</stacks>
+	</MBPartyTemplate>
+<MBPartyTemplate id="patrol_party_berber_template_level_1">
+		<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.arab_militia_spearman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.arab_militia_archer" />
+		</stacks>
+	</MBPartyTemplate>
+<MBPartyTemplate id="patrol_party_misri_template_level_2">
+		<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.arab_militia_spearman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.arab_militia_archer" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_tribesman" />
+		</stacks>
+	</MBPartyTemplate>
+<MBPartyTemplate id="patrol_party_berber_template_level_2">
+		<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.arab_militia_spearman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.arab_militia_archer" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_tribesman" />
+		</stacks>
+	</MBPartyTemplate>
+<MBPartyTemplate id="patrol_party_misri_template_level_3">
+		<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.arab_militia_spearman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.arab_militia_archer" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.misri_tribesman" />
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.misri_tribesman" />
+		</stacks>
+	</MBPartyTemplate>
+<MBPartyTemplate id="patrol_party_berber_template_level_3">
+		<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.arab_militia_spearman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.arab_militia_archer" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.berber_tribesman" />
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.berber_tribesman" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="caravan_misri_template">
+		<stacks>
+			<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.misri_tribesman" />
+			<PartyTemplateStack min_value="3" max_value="9" troop="NPCCharacter.misri_saniah_spearman" />
+			<PartyTemplateStack min_value="2" max_value="6" troop="NPCCharacter.villager_salihid" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="elite_caravan_misri_template">
+		<stacks>
+			<PartyTemplateStack min_value="6" max_value="16" troop="NPCCharacter.misri_saniah_spearman" />
+			<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.misri_tribesman" />
+			<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.caravan_guard_misri" />
+			<PartyTemplateStack min_value="2" max_value="6" troop="NPCCharacter.villager_salihid" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="caravan_berber_template">
+		<stacks>
+			<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.berber_tribesman" />
+			<PartyTemplateStack min_value="3" max_value="9" troop="NPCCharacter.berber_amlah_horseman" />
+			<PartyTemplateStack min_value="2" max_value="6" troop="NPCCharacter.villager_salihid" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="elite_caravan_berber_template">
+		<stacks>
+			<PartyTemplateStack min_value="6" max_value="16" troop="NPCCharacter.berber_amlah_horseman" />
+			<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.berber_tribesman" />
+			<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.caravan_guard_berber" />
+			<PartyTemplateStack min_value="2" max_value="6" troop="NPCCharacter.villager_salihid" />
+		</stacks>
+	</MBPartyTemplate>
+<MBPartyTemplate id="villager_afriqi_template">
+		<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_salihid" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="militia_afriqi_template">
+		<stacks>
+		<PartyTemplateStack min_value="14" max_value="36" troop="NPCCharacter.afriqi_militia_spearman" />
+		<PartyTemplateStack min_value="8" max_value="22" troop="NPCCharacter.afriqi_militia_archer" />
+		<PartyTemplateStack min_value="6" max_value="16" troop="NPCCharacter.afriqi_rahinah_recruit" />
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.afriqi_rahinah_recruit" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="rebels_afriqi_template">
+		<stacks>
+		<PartyTemplateStack min_value="25" max_value="70" troop="NPCCharacter.afriqi_tribesman" />
+		<PartyTemplateStack min_value="10" max_value="35" troop="NPCCharacter.afriqi_tribesman" />
+		<PartyTemplateStack min_value="8" max_value="28" troop="NPCCharacter.afriqi_desert_skirmisher" />
+		<PartyTemplateStack min_value="5" max_value="18" troop="NPCCharacter.afriqi_rahinah_recruit" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="kingdom_hero_party_afriqi_template">
+		<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_tribesman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_saniah_spearman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_saniah_spearman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_desert_hunter" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_tribesman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_rahinah_recruit" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_saniah_spearman" />
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.afriqi_saniah_spearman" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="vassal_reward_troops_afriqi_template">
+		<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.afriqi_saniah_spearman" />
+		<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.afriqi_saniah_spearman" />
+		<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.afriqi_rahinah_recruit" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="caravan_afriqi_template">
+		<stacks>
+			<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.afriqi_tribesman" />
+			<PartyTemplateStack min_value="3" max_value="9" troop="NPCCharacter.afriqi_saniah_spearman" />
+			<PartyTemplateStack min_value="2" max_value="6" troop="NPCCharacter.villager_salihid" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="elite_caravan_afriqi_template">
+		<stacks>
+			<PartyTemplateStack min_value="6" max_value="16" troop="NPCCharacter.afriqi_saniah_spearman" />
+			<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.afriqi_tribesman" />
+			<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.caravan_guard_afriqi" />
+			<PartyTemplateStack min_value="2" max_value="6" troop="NPCCharacter.villager_salihid" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="patrol_party_afriqi_template_level_1">
+		<stacks>
+			<PartyTemplateStack min_value="6" max_value="18" troop="NPCCharacter.afriqi_rahinah_recruit" />
+			<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.afriqi_militia_spearman" />
+			<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.afriqi_desert_skirmisher" />
+			<PartyTemplateStack min_value="2" max_value="7" troop="NPCCharacter.afriqi_desert_hunter" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="patrol_party_afriqi_template_level_2">
+		<stacks>
+			<PartyTemplateStack min_value="6" max_value="18" troop="NPCCharacter.afriqi_rahinah_recruit" />
+			<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.afriqi_militia_spearman" />
+			<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.afriqi_desert_skirmisher" />
+			<PartyTemplateStack min_value="2" max_value="7" troop="NPCCharacter.afriqi_desert_hunter" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="patrol_party_afriqi_template_level_3">
+		<stacks>
+			<PartyTemplateStack min_value="6" max_value="18" troop="NPCCharacter.afriqi_rahinah_recruit" />
+			<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.afriqi_militia_spearman" />
+			<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.afriqi_desert_skirmisher" />
+			<PartyTemplateStack min_value="2" max_value="7" troop="NPCCharacter.afriqi_desert_hunter" />
+		</stacks>
+	</MBPartyTemplate>
+</partyTemplates>

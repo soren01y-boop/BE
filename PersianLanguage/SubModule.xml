@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module>
+  <Id value="PersianLanguage" />
+  <Name value="Persian Language" />
+  <Version value="v1.4.8" />
+  <DefaultModule value="false" />
+  <ModuleCategory value="Singleplayer"/>
+  <ModuleType value="Community" />
+  <Url value="https://www.nexusmods.com/mountandblade2bannerlord/mods/9289" />
+	<DependedModules>
+		<DependedModule Id="Bannerlord.Harmony" />
+		<DependedModule Id="Bannerlord.ButterLib" />
+		<DependedModule Id="Bannerlord.UIExtenderEx" />
+		<DependedModule Id="Bannerlord.MBOptionScreen" />
+	</DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="Bannerlord.FarsiSupport" />
+      <DLLName value="FarsiSupport.dll" />
+      <SubModuleClassType value="FarsiSupport.SubModule" /> 
+		<Tags /> 
+
+    </SubModule>
+  </SubModules>
+</Module>

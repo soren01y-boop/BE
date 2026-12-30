@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Kingdoms><Kingdom id="mongol_kingdom" owner="Hero.mongol_padeshah" banner_key="11.25.25.2000.2000.764.764.1.0.0" primary_banner_color="0xff8d291a" secondary_banner_color="0xffdfd6cd" color="FF8d291a" color2="FFdfd6cd" culture="Culture.mongol" settlement_banner_mesh="encounter_flag_a" flag_mesh="info_screen_flags_b" name="{=mongol_empire_name}Mongol Ulus" short_name="{=mongol_empire_short}Mongol Horde" title="{=mongol_empire_title}Mongol Ulus" ruler_title="{=mongol_ruler_title}Khan" text="{=mongol_empire_description}The Ulus of the Mongols — the people of the felt-walled tents. Out of the Onon and Kerulen valleys the tribes rode behind Temujin, who broke the Khereid, the Naiman and the Merkit, and in the Year of the Tiger was raised on white felt as Khan of all who dwell in tents. Horse and bow are its wealth, the clan is its law, and the camp of the horde is its capital: a people that moves with the seasons and takes tribute from the settled lands it passes. Above them is the Eternal Blue Sky; below them, the grass sea." initial_home_settlement="Settlement.town_mongol_karakorum">
+	<relationships>
+		<relationship kingdom="Kingdom.hunnic_kingdom" value="20" isAtWar="false"/><relationship kingdom="Kingdom.kushan_kingdom" value="10" isAtWar="false"/><relationship kingdom="Kingdom.sassanid_kingdom" value="-15" isAtWar="false"/></relationships>
+	<policies>
+		<policy id="policy_noble_retinues"/>
+		<policy id="policy_castle_charters"/>
+		<policy id="policy_kings_mercenaries"/>
+		<policy id="policy_royal_guard"/>
+	</policies>
+</Kingdom></Kingdoms>

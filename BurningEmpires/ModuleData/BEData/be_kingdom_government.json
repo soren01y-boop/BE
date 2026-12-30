@@ -1,0 +1,46 @@
+{
+  "dataVersion": 2,
+  "stateReligion": {
+    "proposalInfluenceCost": 100,
+    "minimumDomesticPopulationShare": 0.25,
+    "allowPlayerReligionBelowPopulationThreshold": true,
+    "aiMayChangeStateReligion": false
+  },
+  "stateCulture": {
+    "proposalInfluenceCost": 100,
+    "minimumDomesticPopulationShare": 0.40,
+    "allowPlayerCultureBelowPopulationThreshold": true,
+    "aiMayChangeMainstreamCulture": false
+  },
+  "nobleVote": {
+    "targetReligionScore": 1,
+    "currentStateReligionScore": -1,
+    "highRulerRelationThreshold": 20,
+    "highRulerRelationScore": 1,
+    "lowRulerRelationThreshold": -20,
+    "lowRulerRelationScore": -1
+  },
+  "heroReligionConversion": {
+    "cooldownDays": 7,
+    "normalSuccessRelationChange": 2,
+    "normalFailureRelationChange": -4,
+    "criticalSuccessRelationChange": 3,
+    "criticalFailureRelationChange": -9
+  },
+  "religionColors": [
+    { "religionId": "GraecoRomanPaganism", "color": "#C96C43FF" },
+    { "religionId": "NiceneChristianity", "color": "#4C81C9FF" },
+    { "religionId": "ArianChristianity", "color": "#8B65C7FF" },
+    { "religionId": "DonatistChristianity", "color": "#C8A742FF" },
+    { "religionId": "GermanicPaganism", "color": "#648A4AFF" },
+    { "religionId": "SlavicPaganism", "color": "#4BA3A2FF" },
+    { "religionId": "CelticPaganism", "color": "#B2678AFF" },
+    { "religionId": "Tengrism", "color": "#C46E28FF" },
+    { "religionId": "SarmatianShamanism", "color": "#8D7562FF" },
+    { "religionId": "Zoroastrianism", "color": "#D49A42FF" },
+    { "religionId": "Buddhism", "color": "#A85A95FF" },
+    { "religionId": "BerberPaganism", "color": "#6FA27AFF" },
+    { "religionId": "UgricPaganism", "color": "#5876A8FF" },
+    { "religionId": "BalticPaganism", "color": "#A97853FF" }
+  ]
+}

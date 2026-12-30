@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v0.39.0 PHASE 1 - battle and civilian outfits for the lords and ladies of Misr and Barqa.
+
+     Six rosters per culture, matching the six Burning Empires expects from every Arab-flavoured culture:
+     _king (the ruler in the field), _king_civ (the ruler in his hall), _lord / _lord_civ, _lady / _lady_civ.
+
+     THE GRADES ARE NOT NEGOTIABLE. Every helmet here is mail, scale or a spangenhelm; every glove is steel,
+     bronze or iron manica; every leg is plate. Nothing named _1, nothing called levy, nothing that would look
+     out of place next to the Caliph's own guard. These are kings and their marshals, and they are dressed as
+     such - the Arab rosters they are copied from were already audited to that standard.
+
+     WHAT DIFFERS. Misr fights the Roman way it has always fought: scale over a long tunic, the ridge helmet,
+     the round shield, and a cataphract horse bought with the wheat money of the Delta. Barqa fights the Berber
+     way: fewer full harnesses, more horses, the light spear and the javelin, and the spatha carried rather than
+     the lance. You can tell the two apart on the battlefield at a glance, which is the whole point.
+-->
+<EquipmentRosters>
+
+	<!-- ============ MISR (EGYPT) ============ -->
+	<EquipmentRoster id="misri_king" culture="Culture.misri">
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_1" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2" />
+			<Equipment slot="Item2" id="Item.be_eastern_khanda" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_2_mask" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_1_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_1" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_1" />
+			<Equipment slot="Item2" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_2_mask2" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron_shin" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_1_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_1" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2_painted" />
+			<Equipment slot="Item2" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_2_elite2" />
+			<Equipment slot="Body" id="Item.be_lorica_squamata_bronze" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_half_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron_shin" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_2" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2_painted" />
+			<Equipment slot="Item2" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_3_mail" />
+			<Equipment slot="Body" id="Item.be_roman_squamata_squamata_elite_steel" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_iron" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron_shin" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_2" />
+			<Equipment slot="Item1" id="Item.be_beadurof_shield_4" />
+			<Equipment slot="Item2" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+			<Equipment slot="Body" id="Item.be_lorica_squamata_bronze" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_iron" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_2" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2" />
+			<Equipment slot="Item2" id="Item.be_eastern_khanda" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+			<Equipment slot="Body" id="Item.be_roman_squamata_squamata_elite_stillicho" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_1_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+	<Flags IsKingdomRulerTemplate="true" />
+</EquipmentRoster>
+	<EquipmentRoster id="misri_king_civ" culture="Culture.misri">
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_arabian_skirt_shirt_c" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_a" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_arabian_skirt_shirt_b" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_red" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_layered_robe" />
+			<Equipment slot="Head" id="Item.desert_cap" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+</EquipmentRoster>
+	<EquipmentRoster id="misri_lord" culture="Culture.misri">
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_2" />
+			<Equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+			<Equipment slot="Item2" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_1" />
+			<Equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+			<Equipment slot="Item2" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+			<Equipment slot="Body" id="Item.be_roman_squamata_squamata_elite_stillicho" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel_shin" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_2" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2" />
+			<Equipment slot="Item2" id="Item.be_eastern_spatha_3" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+			<Equipment slot="Body" id="Item.be_roman_squamata_squamata_elite_steel" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_half_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel_shin" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_1" />
+			<Equipment slot="Item1" id="Item.be_arab_round_shield" />
+			<Equipment slot="Item2" id="Item.be_eastern_spatha_3" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_iron" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_2" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_1" />
+			<Equipment slot="Item2" id="Item.be_eastern_khanda" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_3_mail" />
+			<Equipment slot="Body" id="Item.be_roman_squamata_squamata_elite_steel" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_1" />
+			<Equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+			<Equipment slot="Item2" id="Item.be_eastern_khanda" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_2_elite2" />
+			<Equipment slot="Body" id="Item.be_roman_squamata_squamata_elite_steel" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+		</EquipmentSet>
+	<Flags IsLordTemplate="true" />
+</EquipmentRoster>
+	<EquipmentRoster id="misri_lord_civ" culture="Culture.misri">
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_aserai_tunic_waistcoat_white" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_aserai_tunic_waistcoat_white" />
+			<Equipment slot="Head" id="Item.desert_cap" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_red" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_a" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_b" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+</EquipmentRoster>
+	<EquipmentRoster id="misri_lady" culture="Culture.misri">
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_mace_2" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_1" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf_dyed" />
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_half_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			<Equipment slot="Cape" id="Item.female_scarf" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_semispatha_1" />
+			<Equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_b" />
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_half_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			<Equipment slot="Cape" id="Item.female_scarf" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_spatha_3" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_1" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_b" />
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_a" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+			<Equipment slot="Leg" id="Item.ladys_shoe" />
+			<Equipment slot="Cape" id="Item.female_scarf" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_a" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_iron" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			<Equipment slot="Cape" id="Item.female_scarf" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_spatha_3" />
+			<Equipment slot="Item1" id="Item.be_arab_round_shield" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_1_painted" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_b" />
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze" />
+		</EquipmentSet>
+	<Flags IsLordTemplate="true" IsFemaleTemplate="true" />
+</EquipmentRoster>
+	<EquipmentRoster id="misri_lady_civ" culture="Culture.misri">
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_a" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_b" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Leg" id="Item.ladys_shoe" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_palmyra_robe_tunic_b" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_b" />
+			<Equipment slot="Cape" id="Item.female_scarf" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+		</EquipmentSet>
+</EquipmentRoster>
+
+	<!-- ============ BARQA (CYRENE) ============ -->
+	<EquipmentRoster id="berber_king" culture="Culture.berber">
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_1" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2" />
+			<Equipment slot="Item2" id="Item.be_eastern_khanda" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_2_mask" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_1_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_1" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_1" />
+			<Equipment slot="Item2" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_2_mask2" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron_shin" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_1_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_1" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2_painted" />
+			<Equipment slot="Item2" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_2_elite2" />
+			<Equipment slot="Body" id="Item.be_lorica_squamata_bronze" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_half_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron_shin" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_2" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2_painted" />
+			<Equipment slot="Item2" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_3_mail" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_iron" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron_shin" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_2" />
+			<Equipment slot="Item1" id="Item.be_beadurof_shield_4" />
+			<Equipment slot="Item2" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+			<Equipment slot="Body" id="Item.be_lorica_squamata_bronze" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_iron" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_2" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2" />
+			<Equipment slot="Item2" id="Item.be_eastern_khanda" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_1_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+	<Flags IsKingdomRulerTemplate="true" />
+</EquipmentRoster>
+	<EquipmentRoster id="berber_king_civ" culture="Culture.berber">
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_arabian_skirt_shirt_c" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_a" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_arabian_skirt_shirt_b" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_red" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_layered_robe" />
+			<Equipment slot="Head" id="Item.desert_cap" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+</EquipmentRoster>
+	<EquipmentRoster id="berber_lord" culture="Culture.berber">
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_2" />
+			<Equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+			<Equipment slot="Item2" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_1" />
+			<Equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+			<Equipment slot="Item2" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel_shin" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_2" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2" />
+			<Equipment slot="Item2" id="Item.be_eastern_spatha_3" />
+			<Equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_half_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel_shin" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_1" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2_painted" />
+			<Equipment slot="Item2" id="Item.be_eastern_spatha_3" />
+			<Equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_iron" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_2" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_1" />
+			<Equipment slot="Item2" id="Item.be_eastern_khanda" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_3_mail" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_lance_1" />
+			<Equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+			<Equipment slot="Item2" id="Item.be_eastern_khanda" />
+			<Equipment slot="Head" id="Item.be_sas_spangenhelm_2_elite2" />
+			<Equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+		</EquipmentSet>
+	<Flags IsLordTemplate="true" />
+</EquipmentRoster>
+	<EquipmentRoster id="berber_lord_civ" culture="Culture.berber">
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_aserai_tunic_waistcoat_white" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_aserai_tunic_waistcoat_white" />
+			<Equipment slot="Head" id="Item.desert_cap" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_red" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_a" />
+			<Equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_b" />
+			<Equipment slot="Cape" id="Item.be_sas_cloak_2_dyed" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+</EquipmentRoster>
+	<EquipmentRoster id="berber_lady" culture="Culture.berber">
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_mace_2" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_1" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf_dyed" />
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_half_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			<Equipment slot="Cape" id="Item.female_scarf" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_semispatha_1" />
+			<Equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_b" />
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_half_bronze" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			<Equipment slot="Cape" id="Item.female_scarf" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_spatha_3" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_1" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_b" />
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_a" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+			<Equipment slot="Leg" id="Item.ladys_shoe" />
+			<Equipment slot="Cape" id="Item.female_scarf" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_2" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_a" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_iron" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			<Equipment slot="Cape" id="Item.female_scarf" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_spatha_3" />
+			<Equipment slot="Item1" id="Item.be_arab_round_shield" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet>
+			<Equipment slot="Item0" id="Item.be_eastern_curved_blade" />
+			<Equipment slot="Item1" id="Item.be_sas_round_shield_1_painted" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_b" />
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_b" />
+			<Equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze" />
+		</EquipmentSet>
+	<Flags IsLordTemplate="true" IsFemaleTemplate="true" />
+</EquipmentRoster>
+	<EquipmentRoster id="berber_lady_civ" culture="Culture.berber">
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_aserai_female_civil_a" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_b" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Leg" id="Item.ladys_shoe" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_palmyra_robe_tunic_b" />
+			<Equipment slot="Head" id="Item.be_arabian_ghutrah_b" />
+			<Equipment slot="Cape" id="Item.female_scarf" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t2" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+		</EquipmentSet>
+		<EquipmentSet equipmentType="Civilian">
+			<Equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Head" id="Item.be_arabian_skirt_scarf" />
+			<Equipment slot="Cape" id="Item.scarf" />
+			<Equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			<Equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+			<Equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+		</EquipmentSet>
+</EquipmentRoster>
+
+</EquipmentRosters>

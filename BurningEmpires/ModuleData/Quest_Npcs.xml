@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+-->
+<NPCCharacters>
+<!--SWORD OF MARS-->
+  <NPCCharacter id="quest_npc_oricos"
+                name="{=quest_npc_oricos}Oricos the Bladesmith"
+				is_hero="true"
+                  age="70"
+                  voice="earnest"
+                  default_group="Infantry"
+                  level="10"
+                  culture="Culture.sarmatian"
+                  occupation="RansomBroker"
+				  skill_template="SkillSet.spc_notable_vlandia_merch1"
+                  face_mesh_cache="true">
+      <face>
+        <BodyProperties version="4" age="70" weight="0.475" build="0.525" key="001534055CCC2484BE0E87E0F3D746D48746B25254847A9454BC3ACB877A116A009A260209877A2A00000000000000000000000044FC10020000000045341046" />
+      </face>
+      <Equipments>
+        <EquipmentRoster>
+        <equipment slot="Item0" id="Item.peasant_hammer_1_t1" />
+        <equipment slot="Body" id="Item.be_sarmatian_kaftan_a" />
+        <equipment slot="Leg" id="Item.be_cjiaba_sarmatian_boots2" />
+        <equipment slot="Cape" id="Item.be_hun_cape_levente_a2" />
+        </EquipmentRoster>
+        <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.peasant_hammer_1_t1" />
+        <equipment slot="Body" id="Item.be_sarmatian_kaftan_a" />
+        <equipment slot="Leg" id="Item.be_cjiaba_sarmatian_boots2" />
+        <equipment slot="Cape" id="Item.be_hun_cape_levente_a2" />
+        </EquipmentRoster>
+      </Equipments>
+    </NPCCharacter>
+	
+  <NPCCharacter id="quest_npc_spakos"
+                name="{=quest_npc_spakos}Spakos"
+				is_hero="true"
+                  age="30"
+                  voice="earnest"
+                  default_group="Infantry"
+                  level="10"
+                  culture="Culture.sarmatian"
+                  occupation="RansomBroker"
+				  skill_template="SkillSet.cavalry_lightcavalry_heavycavalry_highestlevel_template_skills"
+                  face_mesh_cache="true">
+      <face>
+        <BodyProperties version="4" age="30" weight="0.175" build="0.925" key="0013000FDD00288A8C7B5FBF8C79F85C48A8879D8694B79B87C774565277561900EFE6020EBB6B46000000000000000000000000000000000000000071D43142" />
+      </face>
+      <Equipments>
+        <EquipmentRoster>
+        <equipment slot="Item0" id="Item.be_unique_sword_of_mars" />
+        <equipment slot="Item1" id="Item.be_hunic_shield_large_b1" />			   
+        <equipment slot="Head" id="Item.be_sarmatian_lamellar_helmet" />	   
+        <equipment slot="Body" id="Item.be_cjiaba_sarmatian_armor" />
+        <equipment slot="Leg" id="Item.be_cjiaba_sarmatian_boots2" />
+		<equipment slot="Gloves" id="Item.be_bracelet_gold"/>	   
+        <equipment slot="Cape" id="Item.be_cape_frilled_brown" />
+        </EquipmentRoster>
+        <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.be_unique_sword_of_mars" />
+        <equipment slot="Item1" id="Item.be_hunic_shield_large_b1" />			   
+        <equipment slot="Head" id="Item.be_sarmatian_lamellar_helmet" />	   
+        <equipment slot="Body" id="Item.be_cjiaba_sarmatian_armor" />
+        <equipment slot="Leg" id="Item.be_cjiaba_sarmatian_boots2" />   
+		<equipment slot="Gloves" id="Item.be_bracelet_gold"/>	   
+        <equipment slot="Cape" id="Item.be_cape_frilled_brown" />
+        </EquipmentRoster>
+      </Equipments>
+    </NPCCharacter>
+<!--SEVEN WONDERS-->
+  <NPCCharacter id="quest_npc_philo"
+                name="{=quest_npc_philo}Philo of Byzantium"
+				is_hero="true"
+                  age="66"
+                  voice="softspoken"
+                  default_group="Infantry"
+                  level="10"
+                  culture="Culture.eastroman"
+                  occupation="RansomBroker"
+				  skill_template="SkillSet.cavalry_lightcavalry_heavycavalry_highestlevel_template_skills"
+                  face_mesh_cache="true">
+        <face>
+            <BodyProperties version="4" age="66" weight="0.3" build="0.6" key="000ADC0FCFCC038E3D38B65122600AD02FEE2A646411F7F894359F648858075D059776570985629500000000000000000000000044FC1002000000006F244086" />
+        </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.be_roman_spatha_1" />
+        <equipment slot="Body" id="Item.be_romecoptic_6" />
+        <equipment slot="Cape" id="Item.be_roman_cloak_dyed2" />
+        <equipment slot="Leg" id="Item.be_roman_shoes" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.be_roman_spatha_1" />
+        <equipment slot="Body" id="Item.be_romecoptic_6" />
+        <equipment slot="Cape" id="Item.be_roman_cloak_dyed2" />
+        <equipment slot="Leg" id="Item.be_roman_shoes" />
+      </EquipmentRoster>
+    </Equipments>
+    </NPCCharacter>
+<!--PLIGHT OF GALLIA-->
+  <NPCCharacter id="quest_npc_ausonius"
+                name="{=quest_npc_ausonius}Decimus Magnus Ausonius"
+				is_hero="true"
+                  age="50"
+                  voice="curt"
+                  default_group="Infantry"
+                  level="10"
+                  culture="Culture.westroman"
+                  occupation="RansomBroker"
+				  skill_template="SkillSet.cavalry_lightcavalry_heavycavalry_highestlevel_template_skills"
+                  face_mesh_cache="true">
+        <face>
+            <BodyProperties version="4" age="50" weight="1" build="0.6" key="0013AC098000200F529573F0FF4FA09EA8377825906056465009000F7A00DFC90086F6020825BFFF00000000000000000000000000000000000000002B0C4082" />
+        </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.be_roman_spatha_3" />
+        <equipment slot="Body" id="Item.be_romecoptic_7" />
+        <equipment slot="Cape" id="Item.be_roman_cloak_white" />
+        <equipment slot="Leg" id="Item.be_roman_shoes_black" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.be_roman_spatha_3" />
+        <equipment slot="Body" id="Item.be_romecoptic_7" />
+        <equipment slot="Cape" id="Item.be_roman_cloak_white" />
+        <equipment slot="Leg" id="Item.be_roman_shoes_black" />
+      </EquipmentRoster>
+    </Equipments>
+    </NPCCharacter>
+<!--THE HIDDEN ONES-->
+  <NPCCharacter id="quest_npc_civilis"
+                name="{=quest_npc_civilis}Governor Civilis"
+				is_hero="true"
+                  age="50"
+                  voice="curt"
+                  default_group="Infantry"
+                  level="10"
+                  culture="Culture.westroman"
+                  occupation="RansomBroker"
+				  skill_template="SkillSet.cavalry_lightcavalry_heavycavalry_highestlevel_template_skills"
+                  face_mesh_cache="true">
+        <face>
+            <BodyProperties version="4" age="50" weight="1" build="0.6" key="000D640D0F0002CD87437C9628C8D883649386B378C34369C65C77C4D584BAAC00A436020A948B8500000000000000000000000000000000000000005B5C7142" />
+        </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.be_roman_spatha_3" />
+        <equipment slot="Body" id="Item.be_romecoptic_4" />
+        <equipment slot="Cape" id="Item.be_roman_cloak_royal_dyed2" />
+        <equipment slot="Leg" id="Item.be_roman_shoes_black" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.be_roman_spatha_3" />
+        <equipment slot="Body" id="Item.be_romecoptic_4" />
+        <equipment slot="Cape" id="Item.be_roman_cloak_royal_dyed2" />
+        <equipment slot="Leg" id="Item.be_roman_shoes_black" />
+      </EquipmentRoster>
+    </Equipments>
+    </NPCCharacter>
+	
+  <NPCCharacter id="quest_troop_arcanus"
+                name="{=quest_troop_arcanus}Arcanus"
+                  default_group="Infantry"
+				  level="31"
+                  culture="Culture.westroman"
+                  occupation="Soldier"
+				  is_hidden_encyclopedia="true" 
+				  skill_template="SkillSet.cavalry_lightcavalry_heavycavalry_highestlevel_template_skills">
+		<face>
+			<face_key_template value="BodyProperty.fighter_westroman" />
+		</face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.be_roman_dagger_1" />
+        <equipment slot="Item1" id="Item.be_shield_leather_boss" />
+        <equipment slot="Item2" id="Item.be_martiobarbuli" />
+        <equipment slot="Item3" id="Item.be_martiobarbuli" />		
+        <equipment slot="Head" id="Item.be_paenula_roman_brown" />	   
+        <equipment slot="Body" id="Item.be_roman_mail_short_dyed" />
+        <equipment slot="Leg" id="Item.be_roman_brownshoe_greaves" />   
+		<equipment slot="Gloves" id="Item.be_bracelet_gold"/>	   
+        <equipment slot="Cape" id="Item.be_roman_scarf_short_brown" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.be_roman_semispatha_1" />
+        <equipment slot="Item1" id="Item.be_shield_leather_boss" />
+        <equipment slot="Item2" id="Item.be_arcuballista_a" />
+        <equipment slot="Item3" id="Item.be_bolt_a" />			   
+        <equipment slot="Head" id="Item.be_paenula_roman_dyed" />	   
+        <equipment slot="Body" id="Item.be_roman_armor_mail_sleeved_dyed" />
+        <equipment slot="Leg" id="Item.be_roman_blackshoe_greaves" />   
+		<equipment slot="Gloves" id="Item.be_bracelet_silver"/>	   
+        <equipment slot="Cape" id="Item.be_roman_scarf_short_brown" />
+      </EquipmentRoster>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.be_roman_dagger_1" />
+        <equipment slot="Item1" id="Item.be_shield_leather_boss" />
+        <equipment slot="Item2" id="Item.be_roman_javelin_2" />
+        <equipment slot="Item3" id="Item.be_plumbata_heavy" />		   
+        <equipment slot="Head" id="Item.be_paenula_roman_brown" />	   
+        <equipment slot="Body" id="Item.be_roman_mail_short_dyed2" />
+        <equipment slot="Leg" id="Item.be_roman_blackshoe_redstitch" />   
+		<equipment slot="Gloves" id="Item.be_bracelet_bronze"/>	   
+        <equipment slot="Cape" id="Item.be_roman_scarf_short_brown" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.be_roman_dagger_1" />
+        <equipment slot="Item1" id="Item.be_shield_leather_boss" />
+        <equipment slot="Item2" id="Item.be_martiobarbuli" />
+        <equipment slot="Item3" id="Item.be_martiobarbuli" />		
+        <equipment slot="Head" id="Item.be_paenula_roman_brown" />	   
+        <equipment slot="Body" id="Item.be_roman_mail_short_dyed" />
+        <equipment slot="Leg" id="Item.be_roman_brownshoe_greaves" />   
+		<equipment slot="Gloves" id="Item.be_bracelet_gold"/>	   
+        <equipment slot="Cape" id="Item.be_roman_scarf_short_brown" />
+      </EquipmentRoster>
+    </Equipments>
+    </NPCCharacter>
+<!--FORGE OF THE GODS-->
+  <NPCCharacter id="quest_npc_rufius"
+                name="{=quest_npc_rufius}Rufius Caeionius Sabinus"
+				is_hero="true"
+                  age="50"
+                  voice="curt"
+                  default_group="Infantry"
+                  level="10"
+                  culture="Culture.westroman"
+                  occupation="RansomBroker"
+				  skill_template="SkillSet.cavalry_lightcavalry_heavycavalry_highestlevel_template_skills"
+                  face_mesh_cache="true">
+        <face>
+            <BodyProperties version="4" age="50" weight="1" build="0.6" key="000D640D0F0002CD87437C9628C8D883649386B378C34369C65C77C4D584BAAC00A436020A948B8500000000000000000000000000000000000000005B5C7142" />
+        </face>
+    <Equipments>
+      <EquipmentRoster>
+        <equipment slot="Item0" id="Item.be_roman_spatha_3" />
+        <equipment slot="Body" id="Item.be_romecoptic_1" />
+        <equipment slot="Cape" id="Item.be_palmyra_robe_cloak_white" />
+        <equipment slot="Leg" id="Item.be_roman_shoes_black" />
+      </EquipmentRoster>
+      <EquipmentRoster civilian="true">
+        <equipment slot="Item0" id="Item.be_roman_spatha_3" />
+        <equipment slot="Body" id="Item.be_romecoptic_1" />
+        <equipment slot="Cape" id="Item.be_palmyra_robe_cloak_white" />
+        <equipment slot="Leg" id="Item.be_roman_shoes_black" />
+      </EquipmentRoster>
+    </Equipments>
+    </NPCCharacter>
+	
+</NPCCharacters>

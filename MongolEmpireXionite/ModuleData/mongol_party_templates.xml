@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<partyTemplates>
+	<MBPartyTemplate id="villager_mongol_template">
+		<stacks>
+		<PartyTemplateStack min_value="12" max_value="30" troop="NPCCharacter.mongol_tribesman" />
+		<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.mongol_desert_skirmisher" />
+		<PartyTemplateStack min_value="3" max_value="9" troop="NPCCharacter.mongol_tribesman" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="militia_mongol_template">
+		<stacks>
+		<PartyTemplateStack min_value="14" max_value="36" troop="NPCCharacter.mongol_militia_spearman" />
+		<PartyTemplateStack min_value="8" max_value="22" troop="NPCCharacter.mongol_militia_archer" />
+		<PartyTemplateStack min_value="6" max_value="16" troop="NPCCharacter.mongol_militia_spearman" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="caravan_mongol_template">
+		<stacks>
+		<PartyTemplateStack min_value="8" max_value="22" troop="NPCCharacter.mongol_desert_skirmisher" />
+		<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.mongol_desert_hunter" />
+		<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.mongol_militia_spearman" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="elite_caravan_mongol_template">
+		<stacks>
+		<PartyTemplateStack min_value="10" max_value="26" troop="NPCCharacter.mongol_desert_hunter" />
+		<PartyTemplateStack min_value="5" max_value="14" troop="NPCCharacter.mongol_ashab_horseman" />
+		<PartyTemplateStack min_value="4" max_value="10" troop="NPCCharacter.mongol_desert_hunter" />
+		<PartyTemplateStack min_value="2" max_value="6" troop="NPCCharacter.mongol_ashab_horseman" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="patrol_party_mongol_template_level_1">
+		<stacks>
+		<PartyTemplateStack min_value="8" max_value="20" troop="NPCCharacter.mongol_militia_spearman" />
+		<PartyTemplateStack min_value="6" max_value="16" troop="NPCCharacter.mongol_tribesman" />
+		<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.mongol_militia_archer" />
+		<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.mongol_desert_skirmisher" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="patrol_party_mongol_template_level_2">
+		<stacks>
+		<PartyTemplateStack min_value="8" max_value="20" troop="NPCCharacter.mongol_rahinah_recruit" />
+		<PartyTemplateStack min_value="6" max_value="16" troop="NPCCharacter.mongol_desert_skirmisher" />
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.mongol_rahinah_spearman" />
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.mongol_desert_hunter" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="patrol_party_mongol_template_level_3">
+		<stacks>
+		<PartyTemplateStack min_value="8" max_value="20" troop="NPCCharacter.mongol_rahinah_spearman" />
+		<PartyTemplateStack min_value="6" max_value="16" troop="NPCCharacter.mongol_bowman" />
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.mongol_saniah_spearman" />
+		<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.mongol_desert_hunter" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="rebels_mongol_template">
+		<stacks>
+		<PartyTemplateStack min_value="25" max_value="70" troop="NPCCharacter.mongol_tribesman" />
+		<PartyTemplateStack min_value="10" max_value="35" troop="NPCCharacter.mongol_tribesman" />
+		<PartyTemplateStack min_value="8" max_value="28" troop="NPCCharacter.mongol_desert_skirmisher" />
+		<PartyTemplateStack min_value="5" max_value="18" troop="NPCCharacter.mongol_desert_hunter" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="kingdom_hero_party_mongol_template">
+		<stacks>
+		<PartyTemplateStack min_value="14" max_value="36" troop="NPCCharacter.mongol_desert_skirmisher" />
+		<PartyTemplateStack min_value="10" max_value="26" troop="NPCCharacter.mongol_desert_hunter" />
+		<PartyTemplateStack min_value="6" max_value="18" troop="NPCCharacter.mongol_ashab_horseman" />
+		<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.mongol_ashab_horseman" />
+		<PartyTemplateStack min_value="6" max_value="16" troop="NPCCharacter.mongol_desert_hunter" />
+		<PartyTemplateStack min_value="3" max_value="9" troop="NPCCharacter.mongol_amlah_horseman" />
+		<PartyTemplateStack min_value="2" max_value="7" troop="NPCCharacter.mongol_amlah_horseman" />
+		<PartyTemplateStack min_value="2" max_value="6" troop="NPCCharacter.mongol_amlah_horseman" />
+		<PartyTemplateStack min_value="4" max_value="12" troop="NPCCharacter.mongol_rahinah_recruit" />
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.mongol_desert_skirmisher" />
+		<PartyTemplateStack min_value="1" max_value="4" troop="NPCCharacter.mongol_ashab_cataphract" />
+		</stacks>
+	</MBPartyTemplate>
+	<MBPartyTemplate id="vassal_reward_troops_mongol_template">
+		<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.mongol_amlah_horseman" />
+		<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.mongol_amlah_horseman" />
+		<PartyTemplateStack min_value="2" max_value="8" troop="NPCCharacter.mongol_ashab_horseman" />
+		</stacks>
+	</MBPartyTemplate>
+</partyTemplates>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Quest id="quest_4_the_hidden_ones"
+       title="{=BEQuest4Title}'The Hidden Ones'"
+       rewardGold="3000"
+       durationDays="365">
+
+  <Giver characterId="quest_npc_civilis" settlementId="town_wre_londinium" locationId="lordshall" spawn="true" repeatable="false"/>
+
+  <OfferDialog id="offer_the_hidden_ones">
+    <NpcLine text="{=BEQuest4Text001}Good day to you! You're not from around here, are you?"/>
+    
+    <PlayerOptions>
+      <Option text="{=BEQuest4Text002}No, i've just arrived. Why do you ask?">
+        <NpcLine text="{=BEQuest4Text003}That's good! Perhaps you could help me with something, but you must keep this a secret!"/>
+        
+        <NextOptions>
+          <Option text="{=BEQuest4Text004}Tell me more about this problem, and I'll see if I can be of service.">
+            <NpcLine text="{=BEQuest4Text005}Of course. Here's the situation; Agents of the Arcani have infiltrated Londinium. They have killed one of my informants and tried to bribe the other. I don't know who I can trust anymore. I had thought that we overcame the Great Conspiracy, but it's roots run deeper than I ever imagined..."/>
+            
+            <NextOptions>
+              <Option text="{=BEQuest4Text006}Agents in Londinium working against Roman interests? Is there anything we can do?">
+                <NpcLine text="{=BEQuest4Text007}We must draw them out of the shadows. I know they want me dead for my role in their persecution, so I will spread the word that I'm spending some time on my estate near Moridunum, alone, and far from the city guard. If I'm right, they'll be waiting for me there in ambush."/>
+					<NextOptions>
+					<Option text="{=BEQuest4Text008}That's a good plan. Not without risk, but I can handle it!">
+						<NpcLine text="{=BEQuest4Text009}You're right, there are no guarantees when it comes to dealing with the Arcani. They are very experienced fighters and masters of ambush, but above all, they are corrupt to the core. Be cautious, and trust no one!"/>
+						<Actions>
+						<Action type="StartQuest"/>
+						</Actions>
+					</Option>
+					<Option text="{=BEQuest4Text010}This sounds too risky for me.">
+						<NpcLine text="{=BEQuest4Text011}I understand, of course..."/>
+					</Option>
+					</NextOptions>
+              </Option>
+		      <Option text="{=BEQuest4Text012}What was this 'Great Conspiracy'?" returnToMenu="true">
+				<NpcLine text="{=BEQuest4Text013}Not too long ago, there was a coordinated attack on Britannia. Picts from the north, Hibernians from the west and Saxons from the east, but the worst of all, it turned out to be planned by some of our own officials, like that accursed Valentinus, who bribed our garrisons and corrupted the Arcani. After a year long campaign, we pushed back the invaders and rounded up the traitors, but at a great cost."/>
+			  </Option>	
+			  <Option text="{=BEQuest4Text014}And who are the Arcani exactly?" returnToMenu="true">
+				<NpcLine text="{=BEQuest4Text015}The Arcani were an ancient organisation, a specialized military reconnaissance force, who protected Britannia for centuries. Their official duty was to serve as couriers and intelligence gatherers for our generals, seeking information about disturbances among neighbouring nations. But in the decades preceding the conspiracy, they became corrupted, bribed with great sums of plunder, or at least, promises of it, to reveal to the enemy from time to time what was happening on our side. The most faithful agents of Rome turned into the greatest asset of the enemy..."/>
+			  </Option>
+              <Option text="{=BEQuest4Text016}This sounds too risky for me.">
+                <NpcLine text="{=BEQuest4Text017}Very well. But speak of this to no one."/>
+              </Option>
+            </NextOptions>
+          </Option>
+		  
+           <Option text="{=BEQuest4Text018}Who are you?" returnToMenu="true">
+            <NpcLine text="{=BEQuest4Text019}My name is Civilis, i serve as Vicarius of Britannia."/>
+           </Option>
+		   
+          <Option text="{=BEQuest4Text020}No, i don't want to be involved.">
+            <NpcLine text="{=BEQuest4Text021}Suit yourself."/>
+          </Option>
+        </NextOptions>
+      </Option>
+      
+      <Option text="{=BEQuest4Text022}Goodbye.">
+        <NpcLine text="{=BEQuest4Text023}Safe travels."/>
+      </Option>
+    </PlayerOptions>
+  </OfferDialog>
+
+	<AfterCompletedDialog>
+		<NpcLine text="{=BEQuest4Text024}The Arcani pose no threat anymore, thanks to you." />
+	</AfterCompletedDialog>
+	
+	<Objectives>
+		<Objective id="deal_poachers_hidden_ones" type="DefeatQuestParty" startOnAccept="true"
+				   logTitle="{=BEQuest4Text025}Ambush the Ambushers"
+				   logText="{=BEQuest4Text026}Find the Arcani near the village of Moridunum.">
+			<Params>
+				<Param key="settlementId" value="village_wre_moridunum" />
+				<Param key="partyName" value="{=BEQuest4Text027}Arcani" />
+				<Param key="troopId" value="quest_troop_arcanus" />
+				<Param key="troopCount" value="30" />
+				<Param key="itemId" value="leather"/>
+				<Param key="itemCount" value="1"/>
+			</Params>
+		</Objective>
+
+		<Objective id="return_giver" type="TalkToNpc"
+				   logTitle="{=BEQuest4Text028}Report back to Civilis"
+				   logText="{=BEQuest4Text029}Return to Civilis in Londinium and let him know the Arcani have been dealt with.">
+			<Params>
+				<Param key="npcId" value="quest_npc_civilis" />
+			</Params>
+		</Objective>
+	</Objectives>
+  <Dialogs>
+
+		<Dialog id="mission_in_progress_hidden_ones">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_civilis" />
+				<Condition type="ObjectiveStarted" objectiveId="deal_poachers_hidden_ones" />
+				<Condition type="ObjectiveCompleted" objectiveId="deal_poachers_hidden_ones" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest4Text030}How is our plan coming along?" />
+			<PlayerOptions>
+				<Option text="{=BEQuest4Text031}Still working on it.">
+					<NpcLine text="{=BEQuest4Text032}You mustn't tarry, it's just a matter of time until they learn of our trap!" />
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+
+		<Dialog id="talk_to_poachers_hidden_ones">
+			<Conditions>
+				<Condition type="TalkToObjectivePartyLeader" objectiveId="deal_poachers_hidden_ones" />
+				<Condition type="ObjectiveStarted" objectiveId="deal_poachers_hidden_ones" />
+				<Condition type="ObjectiveCompleted" objectiveId="deal_poachers_hidden_ones" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest4Text033}Wait a minute, you're not Civilis! What's your business here?" />
+			<PlayerOptions>
+				<Option text="{=BEQuest4Text034}He sent me in his place, and good warriors with me. Your little conspiracy is over, prepare to die!">
+					<NpcLine text="{=BEQuest4Text035}That's the last mistake you'll ever make. Arcani, Strike!" />
+					<Actions>
+						<Action type="StartBattleObjectiveParty" objectiveId="deal_poachers_hidden_ones" />
+					</Actions>
+				</Option>
+				<Option text="{=BEQuest4Text036}He sent me in his place, and good warriors with me. But there's no need for bloodshed, I can pay 1000 gold to disband your company!">
+					<Conditions>
+						<Condition type="PlayerGoldAtLeast" value="1000"/>
+					</Conditions>
+					<NpcLine text="{=BEQuest4Text037}Thank you for your gold, your generosity will be remembered! However, I cannot allow you to walk away from this encounter alive. Arcani, Strike!" />
+					<Actions>
+						<Action type="TakeGold" value="1000"/>
+						<Action type="StartBattleObjectiveParty" objectiveId="deal_poachers_hidden_ones" />
+					</Actions>	
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+
+		<Dialog id="turn_in_quest_hidden_ones">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_civilis" />
+				<Condition type="ObjectiveCompleted" objectiveId="return_giver" />
+				<Condition type="ObjectiveCompleted" objectiveId="deal_poachers_hidden_ones" />
+				<Condition type="QuestCompleted" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest4Text038}I'm so glad you've returned, i was worried to death!" />
+			<PlayerOptions>
+				<Option text="{=BEQuest4Text039}Naturally. If they had killed me, you'd be next. But I'm alive and the Arcani have been dealt with.">
+					<NpcLine text="{=BEQuest4Text040}Thank you so much! You've done a great service, not just for me, but for Rome itself! Here's your reward." />
+					<Actions>
+						<Action type="GiveRewards" />
+						<Action type="CompleteQuestSuccess" />
+					</Actions>
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+
+	</Dialogs>
+
+	<Rewards>
+		<Gold amount="3000" />
+		<Renown amount="30"/>
+		<Influence amount="30"/>
+	</Rewards>
+
+</Quest>

@@ -1,0 +1,2622 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<NPCCharacters><NPCCharacter id="armed_trader_salihid" default_group="Ranged" level="16" name="{=arab_npc_armed_trader}Armed Trader" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.arab" is_basic_troop="true">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="80"/>
+		<skill id="Riding" value="10"/>
+		<skill id="OneHanded" value="60"/>
+		<skill id="TwoHanded" value="40"/>
+		<skill id="Polearm" value="40"/>
+		<skill id="Bow" value="30"/>
+		<skill id="Crossbow" value="70"/>
+		<skill id="Throwing" value="30"/>
+	</skills>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="armorer_salihid" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.arab" name="{=jx8ohENz}Armorer" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="artisan_notary_salihid" default_group="Infantry" name="{=ECxiXTbF}Artisan Notary" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="barber_salihid" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" name="{=WH7EGGIg}Barber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="beggar_salihid" default_group="Infantry" name="{=malebeggar}Beggar" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.beggar"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.torn_bandit_clothes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.torn_bandit_clothes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.bandit_envelope_dress_v1"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="blacksmith_salihid" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.arab" name="{=bNnQt4jN}Blacksmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="caravan_guard_salihid" default_group="Cavalry" level="21" name="{=arab_npc_caravan_guard}Caravan Guard" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.arab">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="40"/>
+		<skill id="Riding" value="100"/>
+		<skill id="OneHanded" value="110"/>
+		<skill id="TwoHanded" value="15"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="40"/>
+		<skill id="Crossbow" value="60"/>
+		<skill id="Throwing" value="15"/>
+	</skills>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_arab_round_shield"/>
+			<equipment slot="Head" id="Item.be_hunic_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_caucasian_armour_mail"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_arab_round_shield"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_1"/>
+			<equipment slot="Body" id="Item.be_caucasian_armour_mail"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_arab_round_shield"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_3"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_arab_round_shield"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_3"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_arab_round_shield"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_1"/>
+			<equipment slot="Body" id="Item.be_caucasian_armour_mail"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<equipment slot="Horse" id="Item.be_eastern_horse_t2"/>
+		<equipment slot="HorseHarness" id="Item.light_harness"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="caravan_master_salihid" default_group="Infantry" level="26" name="{=arab_npc_caravan_master}Caravan Master" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.arab">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="130"/>
+		<skill id="Riding" value="130"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="80"/>
+		<skill id="Polearm" value="60"/>
+		<skill id="Bow" value="80"/>
+		<skill id="Crossbow" value="20"/>
+		<skill id="Throwing" value="50"/>
+	</skills>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_3"/>
+			<equipment slot="Body" id="Item.be_caucasian_armour_mail"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_1"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.be_hunic_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_3"/>
+			<equipment slot="Body" id="Item.be_caucasian_armour_mail"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="female_beggar_salihid" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}Beggar" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.female_beggar"/>
+	</face>
+	<skills/>
+	
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.torn_bandit_clothes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.plain_dress"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.aserai_villager_female_headdress"/>
+			<equipment slot="Body" id="Item.bandit_envelope_dress_v1"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="female_dancer_salihid" default_group="Infantry" name="{=X3KYysuv}Dancer" is_female="true" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress_with_pouch"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="gangleader_bodyguard_salihid" default_group="Infantry" name="{=LNNXiPyV}Gang Leader Bodyguard" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_axe_2"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_axe_2"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.pilgrim_hood"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Cape" id="Item.scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.pilgrim_hood"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Cape" id="Item.scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="gear_dummy_salihid" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.arab" name="{=fa_mx_arab_gear_dummy}Gear Dummy" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_obsolete="true">
+	<face>
+		<face_key_template value="BodyProperty.guard"/>
+	</face>
+	<skills/>
+	<Traits/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.nomad_helmet"/>
+			<equipment slot="Body" id="Item.steppe_armor"/>
+			<equipment slot="Leg" id="Item.leather_boots"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="gear_practice_dummy_salihid" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.arab" name="{=fa_mx_arab_gear_dummy}Gear Dummy" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.guard"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_b"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="guard_salihid" default_group="Infantry" level="4" occupation="Soldier" culture="Culture.arab" name="{=guardnoun}Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills>
+		<skill id="OneHanded" value="50"/>
+		<skill id="TwoHanded" value="50"/>
+		<skill id="Polearm" value="50"/>
+		<skill id="Crossbow" value="50"/>
+		<skill id="Bow" value="50"/>
+		<skill id="Throwing" value="50"/>
+	</skills>
+	<Traits/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item1" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.be_hunic_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item1" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.be_hunic_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="horseMerchant_salihid" default_group="Infantry" is_hero="false" occupation="HorseTrader" culture="Culture.arab" name="{=79ElOr2x}Horse Trader" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_b"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="merchant_notary_salihid" default_group="Infantry" name="{=reoVAtrE}Merchant Notary" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="merchant_salihid" default_group="Infantry" is_hero="false" occupation="GoodsTrader" culture="Culture.arab" name="{=thbcgVVO}Trader" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_b"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.half_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_b"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.half_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="musician_salihid" default_group="Infantry" is_hero="false" name="{=zfCoeglY}Musician" occupation="Musician" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="preacher_notary_salihid" default_group="Infantry" name="{=bLMGbLF8}Preacher Notary" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="prison_guard_salihid" default_group="Infantry" level="4" culture="Culture.arab" occupation="PrisonGuard" name="{=XgjXfmM1}Prison Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills>
+		
+		<skill id="OneHanded" value="50"/>
+		<skill id="TwoHanded" value="50"/>
+		<skill id="Polearm" value="50"/>
+		<skill id="Crossbow" value="50"/>
+		<skill id="Bow" value="50"/>
+		<skill id="Throwing" value="50"/>
+	</skills>
+	
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item1" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Head" id="Item.be_hunic_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_caucasian_armour_mail"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item1" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Head" id="Item.be_hunic_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_caucasian_armour_mail"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="ransom_broker_salihid" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}Ransom Broker" occupation="RansomBroker" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="rural_notable_notary_salihid" default_group="Infantry" name="{=AlmaRAib}Rural Notable Notary" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="shop_worker_salihid" default_group="Infantry" name="{=275LD0Gh}Shop Worker" occupation="ShopWorker" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.half_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.half_apron"/>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_0b" name="{=fa_mx_more_7cd4c92e5ce2d3b7e102}{FIRSTNAME} the Broker" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" occupation="Merchant" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_be_persian_fighter"/></face>
+	
+	<Traits>
+		
+		<Trait id="Commander" value="4"/>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_1" name="{=fa_mx_more_6be5095f0eb4faf6c2d4}{FIRSTNAME} the Warehouser" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_vlandia_1" occupation="Merchant">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_f_be_arabic_woman"/></face>
+	
+	<skills/>
+	<Traits>
+		
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_1b" name="{=fa_mx_more_1f40d82ffdebfe933980}{FIRSTNAME} the Heiress" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_vlandia_1b" occupation="Merchant">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_f_be_persian_woman"/></face>
+	
+	<skills/>
+	<Traits>
+		
+		<Trait id="Commander" value="2"/>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_1c" name="{=fa_mx_more_ba97ee77977dca53b8a8}{FIRSTNAME} the Wineseller" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_be_roman_fighter"/></face>
+	
+	<skills/>
+	<Traits>
+		
+		<Trait id="Commander" value="4"/>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_2" name="{=fa_mx_more_5d8ed2cc5814e1f33b4f}Puritan male preacher" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_vlandia_2" occupation="Preacher">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/></face>
+	
+	<skills/>
+	<Traits>
+		
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Honor" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_2b" name="{=fa_mx_more_692743866f0e4acdaf11}{FIRSTNAME} the Silkseller" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_f_be_roman_woman"/></face>
+	
+	<skills/>
+	<Traits>
+		
+		<Trait id="Commander" value="4"/>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_3" name="{=fa_mx_more_57a68475afc453274431}Rebellious female preacher" voice="earnest" is_template="true" default_group="Infantry" is_female="true" culture="Culture.arab" skill_template="SkillSet.spc_notable_vlandia_3" occupation="Preacher">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/></face>
+	
+	<skills/>
+	<Traits>
+		
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Honor" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_4" name="{=fa_mx_more_947955dacb17b31d9d5e}Female preacher" voice="softspoken" is_template="true" default_group="Infantry" is_female="true" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Preacher">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_misri_roman"/></face>
+	
+	<skills/>
+	<Traits>
+		
+		<Trait id="Honor" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_merchant_1" name="{=fa_mx_more_19f9166f48a45fcab815}{FIRSTNAME} the Cautious Merchant" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/></face>
+	
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_artisan_1" name="{=fa_mx_more_9abe3b019ed7d0b352b9}{FIRSTNAME} the Rebellious Artisan" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_misri_roman"/></face>
+	
+	<skills/>
+	<Traits>
+		<Trait id="SteppeHair" value="1"/>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Calculating" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_artisan_2" name="{=fa_mx_more_9e4d11caa887b1010ae3}{FIRSTNAME} the Conservative Artisan" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_misri_local"/></face>
+	
+	<skills/>
+	<Traits>
+		<Trait id="SteppeHair" value="1"/>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_artisan_3" name="{=fa_mx_more_1ef033da70317a58677b}{FIRSTNAME} the Devious Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_berber_roman"/></face>
+	
+	<skills/>
+	<Traits>
+		<Trait id="SteppeHair" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Honor" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_gangleader_1" name="{=fa_mx_more_0e7daaf1f8698d55c27d}Standard male gang leader" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_gangleader_1" occupation="GangLeader">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_berber_local"/></face>
+	
+	<Traits>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Mercy" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_gangleader_2" name="{=fa_mx_more_c1ca86e1dc9ab40d1d33}Female gang leader" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_gangleader_2" occupation="GangLeader">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_berber_roman"/></face>
+	
+	<Traits>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Mercy" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_gangleader_3" name="{=fa_mx_more_744513c79e17db2b6a8d}Male gang leader" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_gangleader_3" occupation="GangLeader">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_afriqi_roman"/></face>
+	
+	<Traits>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_headman_1" name="{=fa_mx_more_38cd0e26b8958c1bfc0d}{FIRSTNAME} the Rebellious Headman" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_headman_1" occupation="Headman">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_be_arabic_fighter"/></face>
+	
+	<skills/>
+	<Traits>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Calculating" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_headman_2" name="{=fa_mx_more_c354ffd9b5755682dd4d}{FIRSTNAME} the Conservative Headman" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_headman_2" occupation="Headman">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_be_persian_fighter"/></face>
+	
+	<skills/>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_headman_3" name="{=fa_mx_more_4baa3f14f4dd32e3f9a4}{FIRSTNAME} the Devious Headman" voice="softspoken" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_headman_3" occupation="Headman">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_be_roman_fighter"/></face>
+	
+	<skills/>
+	<Traits>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Honor" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_leader_0" name="{arab_notable_leader_of}of the Arabs" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_swordsman_skills_ruler" occupation="Lord">
+	<face>
+		<BodyProperties version="4" key="0010980E4000300F4B38768C99630548C185D76A5D99869477A3C9567BD5836902CBC6240C8D97570000000000000000000000000000000000000000638C7004"/></face>
+	
+	<skills/>
+	<Traits>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Commander" value="12"/>
+		<Trait id="HorseArcherFightingSkills" value="7"/>
+	</Traits>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_axe_3"/>
+			<equipment slot="Item1" id="Item.be_eastern_2h_axe_1"/>
+			<equipment slot="Item2" id="Item.be_sassanid_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+			<equipment slot="Head" id="Item.be_sogdian_charsadda_helmet"/>
+			<equipment slot="Body" id="Item.be_kushan_gambeson_scale"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2_dyed"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel"/>
+			<equipment slot="Horse" id="Item.steppe_war_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_3"/>
+			<equipment slot="Body" id="Item.be_sassanid_tunic_cloak_dyed1"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2_dyed"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_boots"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_leader_1" name="{arab_notable_leader_of}of the Arabs" voice="softspoken" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_swordsman_skills_ruler" occupation="Lord">
+	<face>
+		<BodyProperties version="4" key="0020DC0FCFB41994C97BBD349415FF69D7883C8CE900E4899C7ACF968B7C548800A776030A7B9C4B0000000000000000000000004AFC4086000000005B4450C5"/></face>
+	
+	<skills/>
+	<Traits>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Commander" value="12"/>
+		<Trait id="KnightFightingSkills" value="6"/>
+	</Traits>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_eastern_lance_2"/>
+			<equipment slot="Item2" id="Item.curved_round_shield"/>
+			<equipment slot="Head" id="Item.be_sogdian_charsadda_helmet_aventail"/>
+			<equipment slot="Body" id="Item.be_kushan_gambeson_scale"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2_dyed"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel"/>
+			<equipment slot="Horse" id="Item.steppe_war_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_3"/>
+			<equipment slot="Body" id="Item.be_sassanid_tunic_cloak_dyed1"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2_dyed"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_boots"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_rural_notable_1" name="{=fa_mx_more_abf384a2d85040440154}{FIRSTNAME} the Crafty Elder" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="RuralNotable">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_misri_roman"/></face>
+	
+	<Traits>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_salihid_rural_notable_2" name="{=fa_mx_more_5d04339d90b8fe727293}{FIRSTNAME} the Proud Elder" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="RuralNotable">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_misri_local"/></face>
+	
+	<Traits>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Calculating" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_0" name="{=XuxARPTM}{FIRSTNAME} Bitterdraught" voice="earnest" age="29" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_0_skills">
+	<face>
+		<BodyProperties version="4" key="0013DC0E400032CF3A38580C9933054AC185AD637554DFA48FA94FB67BD58369009456030974C8950000000000000000000000000000000000000000633C3142"/></face>
+	
+	<Traits>
+		
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+		<EquipmentSet id="arab_wanderer"/>
+		<EquipmentSet id="arab_companion"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_1" name="{=ntkipfCV}{FIRSTNAME} the Loud" voice="earnest" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_1_skills">
+	<face>
+		<BodyProperties version="4" key="0010B80D0F0010837F76648F6799F00379F0866254C690F3C4B64F398C95A03704E776460E70007400000000000000000000000000000000000000003BDC4002"/></face>
+	
+	<Traits>
+		
+		<Trait id="Valor" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+		<EquipmentSet id="arab_companion"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_10" name="{=6CAbkgS4}{FIRSTNAME} the Wainwright" voice="ironic" age="21" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_10_skills">
+	<face>
+		<BodyProperties version="4" key="0026B00FD1B41001FE7A58AAB781489029F27B4A857690009D4EBBC47FBDE5AB0090360209B431C20000000000000000000000000000000000000000712C9144"/></face>
+	
+	<Traits>
+		
+		
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Mercy" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+		<EquipmentSet id="arab_companion"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_2" name="{=7lg12a57}{FIRSTNAME} the Brave" voice="earnest" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_2_skills">
+	<face>
+		<BodyProperties version="4" key="0029600FC0FC12C2C937973875C9BA582748889E22C597B85BA968A29CC31A63030FF63500523A8800000000000000000000000000000000000000001C047044"/></face>
+	
+	<Traits>
+		
+		<Trait id="Valor" value="1"/>
+		<Trait id="Honor" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+		<EquipmentSet id="arab_companion"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_3" name="{=ZCc3VFat}{FIRSTNAME} the Grizzled" voice="curt" age="27" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_3_skills">
+	<face>
+		<BodyProperties version="4" key="00265C0540883002288667090F1070FB993B8AB1B9AA805277FF404D84F9A31000EF18020E88F6990E000000000000000000000050F870820000000007E030C2"/></face>
+	
+	<Traits>
+		
+		<Trait id="Honor" value="1"/>
+		<Trait id="Mercy" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+		<EquipmentSet id="arab_companion"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_4" name="{=8o5SDCCJ}{FIRSTNAME} the Shark" voice="ironic" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_4_skills">
+	<face>
+		<BodyProperties version="4" key="000DC00F002C06088883B389F486AB47BB96B1477C4C69697A92AD668B62778600B786030B5997AA0000000000000000000000000000000000000000416C9102"/></face>
+	
+	<Traits>
+		
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Mercy" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+		<EquipmentSet id="arab_companion"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_5" name="{=WvwWX4me}{FIRSTNAME} Barrelchest" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_5_skills">
+	<face>
+		<BodyProperties version="4" key="0029B40FCFE43399089F8C00997FF08A6885A9A3B920B9FF2CC8CFC75A518132004DF60304B9576C0000000000000000000000000000000000000000468C40C4"/></face>
+	
+	<Traits>
+		
+		<Trait id="Honor" value="1"/>
+		<Trait id="Generosity" value="1"/>
+		
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+		<EquipmentSet id="arab_companion"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_6" name="{=OArAImbM}{FIRSTNAME} of the Hills" voice="curt" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_6_skills">
+	<face>
+		<BodyProperties version="4" key="0010B00980001A1497466A46CBA4712C38C5B6C82A28688A997ADA8579656ABA00934603093A3755000000000000000000000000000000000000000053242102"/></face>
+	
+	<Traits>
+		
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Valor" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+		<EquipmentSet id="arab_companion"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_7" name="{=zoaTZMm7}{FIRSTNAME} the Huntress" voice="ironic" age="21" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_7_skills">
+	<face>
+		<BodyProperties version="4" key="000D68081F002007D96D19A9C67A29C25BA9B1797B558A77299DA1AB8BB64E8A0094F60309A8AEFE0000000000000000000000000000000000000000533C1002"/></face>
+	
+	<Traits>
+		
+		
+		
+		<Trait id="Valor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+		<EquipmentSet id="arab_companion"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_8" name="{=hrMatilh}{FIRSTNAME} the Smith" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_female="false" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_8_skills">
+	<face>
+		<BodyProperties version="4" key="000B000B40000000700000000006080003000000000000080000000008070000000667A406000000000000000000000000000000000000000000000000F00000"/></face>
+	
+	<Traits>
+		
+		
+		
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Calculating" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+		<EquipmentSet id="arab_companion"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_9" name="{=7apnGFz7}{FIRSTNAME} the Black" voice="ironic" age="20" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_9_skills">
+	<face>
+		<BodyProperties version="4" key="0020A00D9400001563A558A937987897796414B9576A739689BE54A7A878622D00547603056879A70000000000000000000000004AFC408600000000209C10C3"/></face>
+	
+	<Traits>
+		
+		
+		<Trait id="Valor" value="1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Mercy" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+		<EquipmentSet id="arab_companion"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="tavern_wench_salihid" default_group="Infantry" name="{=z6RMWTaA}Tavern Maid" is_female="true" is_hero="false" occupation="TavernWench" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress"/>
+			<equipment slot="Head" id="Item.head_wrapped"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress_with_pouch"/>
+			<equipment slot="Head" id="Item.head_wrapped"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress_with_pouch"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress_with_pouch"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="taverngamehost_salihid" default_group="Infantry" is_hero="false" name="{=twCIejxn}Game Host" occupation="TavernGameHost" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="tavernkeeper_salihid" default_group="Infantry" is_hero="false" name="{=CsjtWt1g}Tavern Keeper" occupation="Tavernkeeper" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.half_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="tournament_master_salihid" default_group="Infantry" is_hero="false" occupation="ArenaMaster" culture="Culture.arab" name="{=IHKXNP9H}Tournament Master" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townsman_child_salihid" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.villager_salihid"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="salihid_bat_template_medium"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townsman_infant_salihid" name="{=maleinfant}Infant" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.villager_salihid"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="salihid_bat_template_medium"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townsman_salihid" default_group="Infantry" name="{=muu5cofb}Townsman" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_townsman_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townsman_teenager_salihid" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.villager_salihid"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="salihid_bat_template_medium"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townswoman_child_salihid" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_salihid"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_a"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="salihid_bat_template_medium"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townswoman_infant_salihid" name="{=femaleinfant}Infant" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_salihid"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="salihid_bat_template_medium"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townswoman_salihid" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_townswoman}Townswoman" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.steppe_robe"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_b"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.steppe_robe"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_b"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.steppe_robe"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_a"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.steppe_robe"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_aserai_female_civil_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townswoman_teenager_salihid" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_salihid"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_b"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.steppe_robe"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.steppe_robe"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="salihid_bat_template_medium"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="veteran_caravan_guard_salihid" default_group="Cavalry" level="26" name="{=arab_npc_veteran_caravan_guard}Veteran Caravan Guard" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.arab">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="80"/>
+		<skill id="Riding" value="130"/>
+		<skill id="OneHanded" value="130"/>
+		<skill id="TwoHanded" value="80"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="50"/>
+		<skill id="Crossbow" value="60"/>
+		<skill id="Throwing" value="20"/>
+	</skills>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_arab_round_shield"/>
+			<equipment slot="Head" id="Item.be_hunic_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_axe_2"/>
+			<equipment slot="Item2" id="Item.be_arab_round_shield"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_1"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_axe_2"/>
+			<equipment slot="Item2" id="Item.be_arab_round_shield"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_3"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_axe_2"/>
+			<equipment slot="Item2" id="Item.be_arab_round_shield"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_3"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_axe_2"/>
+			<equipment slot="Item2" id="Item.be_arab_round_shield"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_1"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+		</EquipmentRoster>
+		<equipment slot="Horse" id="Item.be_eastern_horse_t2"/>
+		<equipment slot="HorseHarness" id="Item.be_sas_saddle_2"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="village_woman_child_salihid" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_salihid"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="village_woman_salihid" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_peasant_woman}Peasant Woman" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.steppe_robe"/>
+			<equipment slot="Leg" id="Item.leather_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_a"/>
+			<equipment slot="Leg" id="Item.leather_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_b"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.leather_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.steppe_robe"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.plain_dress"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_a"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.leather_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_a"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.leather_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_b"/>
+			<equipment slot="Leg" id="Item.leather_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.steppe_robe"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_aserai_female_civil_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="village_woman_teenager_salihid" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_salihid"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_a"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_aserai_female_civil_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="villager_child_salihid" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.villager_salihid"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="salihid_bat_template_medium"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="villager_salihid" default_group="Infantry" level="1" name="{=arab_npc_peasant}Peasant" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.be_arabic_tribesman"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Cape" id="Item.scarf"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_a"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			<equipment slot="Cape" id="Item.scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_b"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_b"/>
+			<equipment slot="Cape" id="Item.scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_polearm_1_t1"/>
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_a"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_polearm_1_t1"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_polearm_1_t1"/>
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_b"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_polearm_1_t1"/>
+			<equipment slot="Cape" id="Item.scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_2haxe_1_t1"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_2haxe_1_t1"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Cape" id="Item.scarf"/>
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_2haxe_1_t1"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_2haxe_1_t1"/>
+			<equipment slot="Head" id="Item.be_arabian_ghutrah_a"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="villager_teenager_salihid" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.villager_salihid"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="salihid_bat_template_medium"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="weapon_practice_stage_1_salihid" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.arab" name="{=fa_mx_arab_weapon_dummy}Weapon Dummy" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.guard"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item2" id="Item.be_eastern_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_arab_round_shield"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_eastern_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_arab_round_shield"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_eastern_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="weapon_practice_stage_2_salihid" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.arab" name="{=fa_mx_arab_weapon_dummy}Weapon Dummy" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.guard"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_arab_round_shield"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_arab_round_shield"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_eastern_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_arab_round_shield"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_eastern_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="weapon_practice_stage_3_salihid" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.arab" name="{=fa_mx_arab_weapon_dummy}Weapon Dummy" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.guard"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_arab_round_shield"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_axe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_arab_round_shield"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_eastern_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_axe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_axe_2"/>
+			<equipment slot="Item2" id="Item.be_eastern_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="weaponsmith_salihid" default_group="Infantry" is_hero="false" occupation="Weaponsmith" culture="Culture.arab" name="{=UaN2lfwi}Weaponsmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Head" id="Item.desert_cap"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spatha_2"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_wanderer"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_tournament_template_arab_four_participant_set_v1" default_group="Infantry" level="6" name="{=!}be_tournament_template_steppe_four_participant_set_v1" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level6_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.eastern_spear_1_t2_blunt"/>
+			<equipment slot="Item1" id="Item.eastern_wicker_sparring_shield"/>
+			<equipment slot="Item2" id="Item.eastern_javelin_1_t2_blunt"/>
+			<equipment slot="Item3" id="Item.be_roman_spatha_blunt"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_composite_bow_1"/>
+			<equipment slot="Item1" id="Item.tournament_arrows"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_blunt"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_composite_bow_1"/>
+			<equipment slot="Item1" id="Item.default_arrows"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.eastern_spear_1_t2_blunt"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_tournament_template_arab_four_participant_set_v2" default_group="Infantry" level="6" name="{=!}be_tournament_template_steppe_four_participant_set_v2" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level6_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_composite_bow_1"/>
+			<equipment slot="Item1" id="Item.tournament_arrows"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_composite_bow_1"/>
+			<equipment slot="Item1" id="Item.tournament_arrows"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_composite_bow_1"/>
+			<equipment slot="Item1" id="Item.tournament_arrows"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.eastern_spear_1_t2_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_tournament_template_arab_four_participant_set_v3" default_group="Infantry" level="6" name="{=!}be_tournament_template_steppe_four_participant_set_v3" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level6_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_composite_bow_1"/>
+			<equipment slot="Item1" id="Item.tournament_arrows"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_composite_bow_1"/>
+			<equipment slot="Item1" id="Item.tournament_arrows"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.eastern_spear_1_t2_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.eastern_spear_1_t2_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_tournament_template_arab_one_participant_set_v1" default_group="Infantry" level="6" name="{=!}be_tournament_template_steppe_one_participant_set_v1" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level6_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_roman_spatha_blunt"/>
+			<equipment slot="Item1" id="Item.eastern_javelin_1_t2_blunt"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_tournament_template_arab_one_participant_set_v2" default_group="Infantry" level="6" name="{=!}be_tournament_template_steppe_one_participant_set_v2" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level6_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.khuzait_polearm_1_t4_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_tournament_template_arab_two_participant_set_v1" default_group="Infantry" level="6" name="{=!}be_tournament_template_steppe_two_participant_set_v1" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level6_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.eastern_spear_1_t2_blunt"/>
+			<equipment slot="Item1" id="Item.eastern_wicker_sparring_shield"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_blunt"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_composite_bow_1"/>
+			<equipment slot="Item1" id="Item.tournament_arrows"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_blunt"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_tournament_template_arab_two_participant_set_v2" default_group="Infantry" level="6" name="{=!}be_tournament_template_steppe_two_participant_set_v2" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level6_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_composite_bow_1"/>
+			<equipment slot="Item1" id="Item.tournament_arrows"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.eastern_spear_1_t2_blunt"/>
+			<equipment slot="Item1" id="Item.be_roman_spatha_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_tournament_template_arab_two_participant_set_v3" default_group="Infantry" level="6" name="{=!}be_tournament_template_steppe_two_participant_set_v3" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level6_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid"/>
+	</face>
+	<skills/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.eastern_spear_1_t2_blunt"/>
+			<equipment slot="Item1" id="Item.eastern_wicker_sparring_shield"/>
+			<equipment slot="Item2" id="Item.eastern_javelin_1_t2_blunt"/>
+			<equipment slot="Item3" id="Item.be_roman_spatha_blunt"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.eastern_spear_1_t2_blunt"/>
+			<equipment slot="Item1" id="Item.be_roman_spatha_blunt"/>
+			<equipment slot="Horse" id="Item.khuzait_horse_tournament"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_companion_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+
+<NPCCharacter id="child_education_templates_stage_2_page_0_branch_0_arab" name="{=!}child_education_templates_stage_2_page_0_branch_0_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Head" id="Item.be_hunic_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_8_page_0_branch_0_arab" name="{=!}child_education_templates_stage_8_page_0_branch_0_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Head" id="Item.be_hunic_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_2_page_0_branch_1_arab" name="{=!}child_education_templates_stage_2_page_0_branch_1_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Head" id="Item.be_hunic_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_8_page_0_branch_1_arab" name="{=!}child_education_templates_stage_8_page_0_branch_1_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Head" id="Item.be_hunic_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_2_page_0_branch_2_arab" name="{=!}child_education_templates_stage_2_page_0_branch_2_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_8_page_0_branch_2_arab" name="{=!}child_education_templates_stage_8_page_0_branch_2_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_2_page_0_branch_3_arab" name="{=!}child_education_templates_stage_2_page_0_branch_3_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_8_page_0_branch_3_arab" name="{=!}child_education_templates_stage_8_page_0_branch_3_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_2_page_0_branch_4_arab" name="{=!}child_education_templates_stage_2_page_0_branch_4_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_8_page_0_branch_4_arab" name="{=!}child_education_templates_stage_8_page_0_branch_4_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_2_page_0_branch_5_arab" name="{=!}child_education_templates_stage_2_page_0_branch_5_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_8_page_0_branch_5_arab" name="{=!}child_education_templates_stage_8_page_0_branch_5_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_sas_dura_chainmail_armour"/>
+			<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>	
+	<NPCCharacter id="be_temple_priest_arab" default_group="Infantry" name="{=BETemplePriestName}Priest" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+		<face>
+			<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid"/>
+		</face>
+		<skills/>
+		<Equipments>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+				<equipment slot="Cape" id="Item.wrapped_scarf"/>
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+				<equipment slot="Cape" id="Item.a_battania_cloak_a"/>
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.be_palmyra_robe_tunic_a"/>
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+				<equipment slot="Cape" id="Item.wrapped_scarf"/>
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+				<equipment slot="Head" id="Item.desert_cap"/>
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Cape" id="Item.wrapped_scarf"/>
+				<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+				<equipment slot="Head" id="Item.desert_cap"/>
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			</EquipmentRoster>
+			<EquipmentRoster civilian="true">
+				<equipment slot="Cape" id="Item.wrapped_scarf"/>
+				<equipment slot="Body" id="Item.be_palmyra_robe_tunic_b"/>
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Cape" id="Item.wrapped_scarf"/>
+				<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a"/>
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			</EquipmentRoster>
+			<EquipmentSet id="arab_wanderer"/>
+		</Equipments>
+	</NPCCharacter>
+</NPCCharacters>

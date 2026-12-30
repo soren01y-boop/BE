@@ -1,0 +1,2092 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NPCCharacters>
+
+	
+	
+	<NPCCharacter id="misri_tribesman" default_group="Infantry" level="6" name="{=misri_troop_tribesman}Nile Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="20" />
+		<skill id="Riding" value="20" />
+		<skill id="OneHanded" value="20" />
+		<skill id="TwoHanded" value="20" />
+		<skill id="Polearm" value="20" />
+		<skill id="Bow" value="20" />
+		<skill id="Crossbow" value="20" />
+		<skill id="Throwing" value="20" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_rahinah_recruit" />
+		<upgrade_target id="NPCCharacter.misri_desert_skirmisher" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_1" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_leather_small" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_leather_small" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_rahinah_recruit" default_group="Infantry" level="11" name="{=misri_troop_rahinah_recruit}Nile Spearman" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="40" />
+		<skill id="Riding" value="40" />
+		<skill id="OneHanded" value="40" />
+		<skill id="TwoHanded" value="40" />
+		<skill id="Polearm" value="40" />
+		<skill id="Bow" value="40" />
+		<skill id="Crossbow" value="40" />
+		<skill id="Throwing" value="40" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_rahinah_spearman" />
+		<upgrade_target id="NPCCharacter.misri_light_horseman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_rahinah_spearman" default_group="Infantry" level="16" name="{=misri_troop_rahinah_spearman}Veteran Spearman" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="80" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_saniah_spearman" />
+		<upgrade_target id="NPCCharacter.misri_saniah_warrior" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_saniah_spearman" default_group="Infantry" level="21" name="{=misri_troop_saniah_spearman}Palace Spearman" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_curved_blade" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_saniah_warrior" default_group="Infantry" level="21" name="{=misri_troop_saniah_warrior}Palace Guard" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_curved_blade" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_desert_skirmisher" default_group="Ranged" level="11" name="{=misri_troop_desert_skirmisher}Nile Archer" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="40" />
+		<skill id="Riding" value="40" />
+		<skill id="OneHanded" value="40" />
+		<skill id="TwoHanded" value="40" />
+		<skill id="Polearm" value="40" />
+		<skill id="Bow" value="40" />
+		<skill id="Crossbow" value="40" />
+		<skill id="Throwing" value="40" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_desert_slinger" />
+		<upgrade_target id="NPCCharacter.misri_desert_hunter" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_desert_slinger" default_group="Ranged" level="16" name="{=misri_troop_desert_slinger}Slinger" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_veteran_slinger" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_3" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_2" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_desert_hunter" default_group="Ranged" level="16" name="{=misri_troop_desert_hunter}Bowman" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="80" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_bowman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_3" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_2" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_veteran_slinger" default_group="Ranged" level="21" name="{=misri_troop_veteran_slinger}Veteran Slinger" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="120" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_3" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_2" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_bowman" default_group="Ranged" level="21" name="{=misri_troop_bowman}Nile Marksman" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_3" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_2" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_light_horseman" default_group="Cavalry" level="16" name="{=misri_troop_light_horseman}Camel Rider" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="80" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_desert_horseman" />
+		<upgrade_target id="NPCCharacter.misri_camel_warrior" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_1" />
+				<equipment slot="Item2" id="Item.be_arab_round_shield" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_aserai_robe_c_chain" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+				<equipment slot="Cape" id="Item.wrapped_scarf" />
+				<equipment slot="Horse" id="Item.be_eastern_camel_t2" />
+				<equipment slot="HorseHarness" id="Item.camel_saddle" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spatha_2" />
+				<equipment slot="Item2" id="Item.be_arab_round_shield" />
+				<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_2" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_eastern_camel_t2" />
+				<equipment slot="HorseHarness" id="Item.camel_saddle" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_desert_horseman" default_group="Cavalry" level="21" name="{=misri_troop_desert_horseman}Camel Lancer" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_amlah_horseman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spatha_3" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_eastern_camel_black" />
+				<equipment slot="HorseHarness" id="Item.be_camel_scale_armor_iron" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_camel_warrior" default_group="Cavalry" level="21" name="{=misri_troop_camel_warrior}Camel Archer" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_camel_cataphract" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spatha_3" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_eastern_camel_black" />
+				<equipment slot="HorseHarness" id="Item.be_camel_scale_armor_iron" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_camel_cataphract" default_group="Cavalry" level="26" name="{=misri_troop_camel_cataphract}Camel Cataphract" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="130" />
+		<skill id="Riding" value="130" />
+		<skill id="OneHanded" value="130" />
+		<skill id="TwoHanded" value="130" />
+		<skill id="Polearm" value="130" />
+		<skill id="Bow" value="130" />
+		<skill id="Crossbow" value="130" />
+		<skill id="Throwing" value="130" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spatha_3" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_roman_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spatha_3" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_roman_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_amlah_horseman" default_group="Cavalry" level="26" name="{=misri_troop_amlah_horseman}Desert Horseman" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="130" />
+		<skill id="Riding" value="130" />
+		<skill id="OneHanded" value="130" />
+		<skill id="TwoHanded" value="130" />
+		<skill id="Polearm" value="130" />
+		<skill id="Bow" value="130" />
+		<skill id="Crossbow" value="130" />
+		<skill id="Throwing" value="130" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spatha_3" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_roman_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spatha_3" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_roman_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_militia_spearman" default_group="Infantry" level="11" name="{=misri_troop_militia_spearman}Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills />
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_militia_archer" default_group="Ranged" level="11" name="{=misri_troop_militia_archer}Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills />
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_militia_veteran_spearman" default_group="Infantry" level="21" name="{=misri_troop_militia_veteran_spearman}Veteran Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills />
+	<upgrade_targets />
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_militia_veteran_archer" default_group="Ranged" level="21" name="{=misri_troop_militia_veteran_archer}Veteran Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills />
+	<upgrade_targets />
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_wadiah_footman" default_group="Infantry" level="11" name="{=misri_troop_wadiah_footman}Delta Footman" occupation="Soldier" is_basic_troop="true" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="40" />
+		<skill id="Riding" value="40" />
+		<skill id="OneHanded" value="40" />
+		<skill id="TwoHanded" value="40" />
+		<skill id="Polearm" value="40" />
+		<skill id="Bow" value="40" />
+		<skill id="Crossbow" value="40" />
+		<skill id="Throwing" value="40" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_wadiah_veteran" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_wadiah_veteran" default_group="Infantry" level="16" name="{=misri_troop_wadiah_veteran}Delta Veteran" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="80" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_ashab_horseman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_ashab_horseman" default_group="Cavalry" level="21" name="{=misri_troop_ashab_horseman}Noble Horseman" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_ashab_cavalryman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spatha_3" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_eastern_camel_black" />
+				<equipment slot="HorseHarness" id="Item.be_camel_scale_armor_iron" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_ashab_cavalryman" default_group="Cavalry" level="26" name="{=misri_troop_ashab_cavalryman}Noble Cavalryman" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="130" />
+		<skill id="Riding" value="130" />
+		<skill id="OneHanded" value="130" />
+		<skill id="TwoHanded" value="130" />
+		<skill id="Polearm" value="130" />
+		<skill id="Bow" value="130" />
+		<skill id="Crossbow" value="130" />
+		<skill id="Throwing" value="130" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.misri_ashab_cataphract" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spatha_3" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_roman_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spatha_3" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_roman_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="misri_ashab_cataphract" default_group="Cavalry" level="31" name="{=misri_troop_ashab_cataphract}Royal Cataphract" occupation="Soldier" culture="Culture.misri">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
+	<skills>
+		<skill id="Athletics" value="160" />
+		<skill id="Riding" value="160" />
+		<skill id="OneHanded" value="160" />
+		<skill id="TwoHanded" value="160" />
+		<skill id="Polearm" value="160" />
+		<skill id="Bow" value="160" />
+		<skill id="Crossbow" value="160" />
+		<skill id="Throwing" value="160" />
+	</skills>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spatha_3" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Leg" id="Item.be_sas_persian_boots2" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				
+				<equipment slot="Horse" id="Item.be_eastern_camel_black" />
+				<equipment slot="HorseHarness" id="Item.be_camel_scale_armor_iron" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_tribesman" default_group="Infantry" level="6" name="{=berber_troop_tribesman}Berber Tribesman" occupation="Soldier" is_basic_troop="true" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="20" />
+		<skill id="Riding" value="20" />
+		<skill id="OneHanded" value="20" />
+		<skill id="TwoHanded" value="20" />
+		<skill id="Polearm" value="20" />
+		<skill id="Bow" value="20" />
+		<skill id="Crossbow" value="20" />
+		<skill id="Throwing" value="20" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_rahinah_recruit" />
+		<upgrade_target id="NPCCharacter.berber_desert_skirmisher" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_rahinah_recruit" default_group="Infantry" level="11" name="{=berber_troop_rahinah_recruit}Spear Recruit" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="40" />
+		<skill id="Riding" value="40" />
+		<skill id="OneHanded" value="40" />
+		<skill id="TwoHanded" value="40" />
+		<skill id="Polearm" value="40" />
+		<skill id="Bow" value="40" />
+		<skill id="Crossbow" value="40" />
+		<skill id="Throwing" value="40" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_rahinah_spearman" />
+		<upgrade_target id="NPCCharacter.berber_light_horseman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_rahinah_spearman" default_group="Infantry" level="16" name="{=berber_troop_rahinah_spearman}Veteran Spearman" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="80" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_saniah_spearman" />
+		<upgrade_target id="NPCCharacter.berber_saniah_warrior" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_saniah_spearman" default_group="Infantry" level="21" name="{=berber_troop_saniah_spearman}Tribal Guard" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_saniah_warrior" default_group="Infantry" level="21" name="{=berber_troop_saniah_warrior}Highland Guard" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_desert_skirmisher" default_group="Ranged" level="11" name="{=berber_troop_desert_skirmisher}Javelin Scout" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="40" />
+		<skill id="Riding" value="40" />
+		<skill id="OneHanded" value="40" />
+		<skill id="TwoHanded" value="40" />
+		<skill id="Polearm" value="40" />
+		<skill id="Bow" value="40" />
+		<skill id="Crossbow" value="40" />
+		<skill id="Throwing" value="40" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_desert_slinger" />
+		<upgrade_target id="NPCCharacter.berber_desert_hunter" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item2" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item1" id="Item.be_celtic_javelin_1" />
+				<equipment slot="Item2" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_desert_slinger" default_group="Ranged" level="16" name="{=berber_troop_desert_slinger}Javelin Thrower" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_veteran_slinger" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item2" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item1" id="Item.be_celtic_javelin_1" />
+				<equipment slot="Item2" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_desert_hunter" default_group="Ranged" level="16" name="{=berber_troop_desert_hunter}Javelin Hunter" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="80" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_bowman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item2" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item1" id="Item.be_celtic_javelin_1" />
+				<equipment slot="Item2" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_veteran_slinger" default_group="Ranged" level="21" name="{=berber_troop_veteran_slinger}Veteran Javelineer" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="120" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item2" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item1" id="Item.be_celtic_javelin_1" />
+				<equipment slot="Item2" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_bowman" default_group="Ranged" level="21" name="{=berber_troop_bowman}Tribal Bowman" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item2" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item1" id="Item.be_celtic_javelin_1" />
+				<equipment slot="Item2" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_light_horseman" default_group="Cavalry" level="16" name="{=berber_troop_light_horseman}Berber Horseman" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="80" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_desert_horseman" />
+		<upgrade_target id="NPCCharacter.berber_camel_warrior" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_2" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_blue" />
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_desert_horseman" default_group="Cavalry" level="21" name="{=berber_troop_desert_horseman}Desert Horseman" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_amlah_horseman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_2" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_blue" />
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_camel_warrior" default_group="Cavalry" level="21" name="{=berber_troop_camel_warrior}Mounted Javelineer" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_camel_cataphract" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_2" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_blue" />
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_camel_cataphract" default_group="Cavalry" level="26" name="{=berber_troop_camel_cataphract}Heavy Cataphract" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="130" />
+		<skill id="Riding" value="130" />
+		<skill id="OneHanded" value="130" />
+		<skill id="TwoHanded" value="130" />
+		<skill id="Polearm" value="130" />
+		<skill id="Bow" value="130" />
+		<skill id="Crossbow" value="130" />
+		<skill id="Throwing" value="130" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_2" />
+				<equipment slot="Item1" id="Item.be_eastern_curved_blade" />
+				<equipment slot="Item2" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item3" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_amlah_horseman" default_group="Cavalry" level="26" name="{=berber_troop_amlah_horseman}Noble Horseman" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="130" />
+		<skill id="Riding" value="130" />
+		<skill id="OneHanded" value="130" />
+		<skill id="TwoHanded" value="130" />
+		<skill id="Polearm" value="130" />
+		<skill id="Bow" value="130" />
+		<skill id="Crossbow" value="130" />
+		<skill id="Throwing" value="130" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_2" />
+				<equipment slot="Item1" id="Item.be_eastern_curved_blade" />
+				<equipment slot="Item2" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item3" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_militia_spearman" default_group="Infantry" level="11" name="{=berber_troop_militia_spearman}Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills />
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_leather" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_militia_archer" default_group="Ranged" level="11" name="{=berber_troop_militia_archer}Militia Javelineer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills />
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item2" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_militia_veteran_spearman" default_group="Infantry" level="21" name="{=berber_troop_militia_veteran_spearman}Veteran Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills />
+	<upgrade_targets />
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_leather" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_militia_veteran_archer" default_group="Ranged" level="21" name="{=berber_troop_militia_veteran_archer}Veteran Militia Javelineer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills />
+	<upgrade_targets />
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item2" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_wadiah_footman" default_group="Infantry" level="11" name="{=berber_troop_wadiah_footman}Tribal Footman" occupation="Soldier" is_basic_troop="true" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="40" />
+		<skill id="Riding" value="40" />
+		<skill id="OneHanded" value="40" />
+		<skill id="TwoHanded" value="40" />
+		<skill id="Polearm" value="40" />
+		<skill id="Bow" value="40" />
+		<skill id="Crossbow" value="40" />
+		<skill id="Throwing" value="40" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_wadiah_veteran" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_wadiah_veteran" default_group="Infantry" level="16" name="{=berber_troop_wadiah_veteran}Tribal Veteran" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="80" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_ashab_horseman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_ashab_horseman" default_group="Cavalry" level="21" name="{=berber_troop_ashab_horseman}Noble Horseman" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_ashab_cavalryman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_2" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1" />
+				<equipment slot="Item1" id="Item.be_eastern_javelin_2" />
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_bronze" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_blue" />
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_ashab_cavalryman" default_group="Cavalry" level="26" name="{=berber_troop_ashab_cavalryman}Noble Cavalryman" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="130" />
+		<skill id="Riding" value="130" />
+		<skill id="OneHanded" value="130" />
+		<skill id="TwoHanded" value="130" />
+		<skill id="Polearm" value="130" />
+		<skill id="Bow" value="130" />
+		<skill id="Crossbow" value="130" />
+		<skill id="Throwing" value="130" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.berber_ashab_cataphract" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_2" />
+				<equipment slot="Item1" id="Item.be_eastern_curved_blade" />
+				<equipment slot="Item2" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item3" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="berber_ashab_cataphract" default_group="Cavalry" level="31" name="{=berber_troop_ashab_cataphract}Tribal Champion" occupation="Soldier" culture="Culture.berber">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
+	<skills>
+		<skill id="Athletics" value="160" />
+		<skill id="Riding" value="160" />
+		<skill id="OneHanded" value="160" />
+		<skill id="TwoHanded" value="160" />
+		<skill id="Polearm" value="160" />
+		<skill id="Bow" value="160" />
+		<skill id="Crossbow" value="160" />
+		<skill id="Throwing" value="160" />
+	</skills>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_2" />
+				<equipment slot="Item1" id="Item.be_eastern_curved_blade" />
+				<equipment slot="Item2" id="Item.be_eastern_javelin_1" />
+				<equipment slot="Item3" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3" />
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_tribesman" default_group="Infantry" level="6" name="{=afriqi_troop_tribesman}Colonus Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="20" />
+		<skill id="Riding" value="20" />
+		<skill id="OneHanded" value="20" />
+		<skill id="TwoHanded" value="20" />
+		<skill id="Polearm" value="20" />
+		<skill id="Bow" value="20" />
+		<skill id="Crossbow" value="20" />
+		<skill id="Throwing" value="20" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_rahinah_recruit" />
+		<upgrade_target id="NPCCharacter.afriqi_desert_skirmisher" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_1" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_leather_small" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_leather_small" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_rahinah_recruit" default_group="Infantry" level="11" name="{=afriqi_troop_rahinah_recruit}Auxiliary Spearman" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="40" />
+		<skill id="Riding" value="40" />
+		<skill id="OneHanded" value="40" />
+		<skill id="TwoHanded" value="40" />
+		<skill id="Polearm" value="40" />
+		<skill id="Bow" value="40" />
+		<skill id="Crossbow" value="40" />
+		<skill id="Throwing" value="40" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_rahinah_spearman" />
+		<upgrade_target id="NPCCharacter.afriqi_light_horseman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_rahinah_spearman" default_group="Infantry" level="16" name="{=afriqi_troop_rahinah_spearman}Veteran Legionary" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="80" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_saniah_spearman" />
+		<upgrade_target id="NPCCharacter.afriqi_saniah_warrior" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_saniah_spearman" default_group="Infantry" level="21" name="{=afriqi_troop_saniah_spearman}Elite Spearman" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_curved_blade" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_saniah_warrior" default_group="Infantry" level="21" name="{=afriqi_troop_saniah_warrior}Palace Guard" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_curved_blade" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel" />
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_desert_skirmisher" default_group="Ranged" level="11" name="{=afriqi_troop_desert_skirmisher}Sagittarius Recruit" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="40" />
+		<skill id="Riding" value="40" />
+		<skill id="OneHanded" value="40" />
+		<skill id="TwoHanded" value="40" />
+		<skill id="Polearm" value="40" />
+		<skill id="Bow" value="40" />
+		<skill id="Crossbow" value="40" />
+		<skill id="Throwing" value="40" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_desert_slinger" />
+		<upgrade_target id="NPCCharacter.afriqi_desert_hunter" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_scarf" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.wrapped_desert_cap" />
+				<equipment slot="Body" id="Item.be_arabian_skirt_shirt_a" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_desert_slinger" default_group="Ranged" level="16" name="{=afriqi_troop_desert_slinger}Slinger" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_veteran_slinger" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_3" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_2" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_desert_hunter" default_group="Ranged" level="16" name="{=afriqi_troop_desert_hunter}Archer" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="80" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_bowman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_3" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_2" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_veteran_slinger" default_group="Ranged" level="21" name="{=afriqi_troop_veteran_slinger}Veteran Sagittarius" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="120" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_3" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_2" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_bowman" default_group="Ranged" level="21" name="{=afriqi_troop_bowman}Elite Sagittarius" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_3" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_mail" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_1" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_2" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_light_horseman" default_group="Cavalry" level="16" name="{=afriqi_troop_light_horseman}Eques Recruit" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="80" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_desert_horseman" />
+		<upgrade_target id="NPCCharacter.afriqi_camel_warrior" />
+	</upgrade_targets>
+	<Equipments><EquipmentSet id="afriqi_cavalry_light" /></Equipments></NPCCharacter>
+<NPCCharacter id="afriqi_desert_horseman" default_group="Cavalry" level="21" name="{=afriqi_troop_desert_horseman}Veteran Eques" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_amlah_horseman" />
+	</upgrade_targets>
+	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
+<NPCCharacter id="afriqi_camel_warrior" default_group="Cavalry" level="21" name="{=afriqi_troop_camel_warrior}Mounted Sagittarius" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_camel_cataphract" />
+	</upgrade_targets>
+	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
+<NPCCharacter id="afriqi_camel_cataphract" default_group="Cavalry" level="26" name="{=afriqi_troop_camel_cataphract}Heavy Cataphract" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="130" />
+		<skill id="Riding" value="130" />
+		<skill id="OneHanded" value="130" />
+		<skill id="TwoHanded" value="130" />
+		<skill id="Polearm" value="130" />
+		<skill id="Bow" value="130" />
+		<skill id="Crossbow" value="130" />
+		<skill id="Throwing" value="130" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
+<NPCCharacter id="afriqi_amlah_horseman" default_group="Cavalry" level="26" name="{=afriqi_troop_amlah_horseman}Elite Eques" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="130" />
+		<skill id="Riding" value="130" />
+		<skill id="OneHanded" value="130" />
+		<skill id="TwoHanded" value="130" />
+		<skill id="Polearm" value="130" />
+		<skill id="Bow" value="130" />
+		<skill id="Crossbow" value="130" />
+		<skill id="Throwing" value="130" />
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
+<NPCCharacter id="afriqi_militia_spearman" default_group="Infantry" level="11" name="{=afriqi_troop_militia_spearman}Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills />
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_militia_archer" default_group="Ranged" level="11" name="{=afriqi_troop_militia_archer}Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills />
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_militia_veteran_spearman" default_group="Infantry" level="21" name="{=afriqi_troop_militia_veteran_spearman}Veteran Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills />
+	<upgrade_targets />
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_militia_veteran_archer" default_group="Ranged" level="21" name="{=afriqi_troop_militia_veteran_archer}Veteran Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills />
+	<upgrade_targets />
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_bow_2" />
+				<equipment slot="Item1" id="Item.be_eastern_spear_1" />
+				<equipment slot="Head" id="Item.desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_wadiah_footman" default_group="Infantry" level="11" name="{=afriqi_troop_wadiah_footman}Carthaginian Footman" occupation="Soldier" is_basic_troop="true" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="40" />
+		<skill id="Riding" value="40" />
+		<skill id="OneHanded" value="40" />
+		<skill id="TwoHanded" value="40" />
+		<skill id="Polearm" value="40" />
+		<skill id="Bow" value="40" />
+		<skill id="Crossbow" value="40" />
+		<skill id="Throwing" value="40" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_wadiah_veteran" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_wadiah_veteran" default_group="Infantry" level="16" name="{=afriqi_troop_wadiah_veteran}Carthaginian Veteran" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="80" />
+		<skill id="Riding" value="80" />
+		<skill id="OneHanded" value="80" />
+		<skill id="TwoHanded" value="80" />
+		<skill id="Polearm" value="80" />
+		<skill id="Bow" value="80" />
+		<skill id="Crossbow" value="80" />
+		<skill id="Throwing" value="80" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_ashab_horseman" />
+	</upgrade_targets>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2" />
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron" />
+				<equipment slot="Head" id="Item.be_desert_cap" />
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic" />
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed" />
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark" />
+			</EquipmentRoster>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="afriqi_ashab_horseman" default_group="Cavalry" level="21" name="{=afriqi_troop_ashab_horseman}Noble Eques" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="100" />
+		<skill id="Riding" value="100" />
+		<skill id="OneHanded" value="100" />
+		<skill id="TwoHanded" value="100" />
+		<skill id="Polearm" value="100" />
+		<skill id="Bow" value="100" />
+		<skill id="Crossbow" value="100" />
+		<skill id="Throwing" value="100" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_ashab_cavalryman" />
+	</upgrade_targets>
+	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
+<NPCCharacter id="afriqi_ashab_cavalryman" default_group="Cavalry" level="26" name="{=afriqi_troop_ashab_cavalryman}Noble Cavalryman" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="130" />
+		<skill id="Riding" value="130" />
+		<skill id="OneHanded" value="130" />
+		<skill id="TwoHanded" value="130" />
+		<skill id="Polearm" value="130" />
+		<skill id="Bow" value="130" />
+		<skill id="Crossbow" value="130" />
+		<skill id="Throwing" value="130" />
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.afriqi_ashab_cataphract" />
+	</upgrade_targets>
+	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
+<NPCCharacter id="afriqi_ashab_cataphract" default_group="Cavalry" level="31" name="{=afriqi_troop_ashab_cataphract}Carthaginian Cataphract" occupation="Soldier" culture="Culture.afriqi">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
+	<skills>
+		<skill id="Athletics" value="160" />
+		<skill id="Riding" value="160" />
+		<skill id="OneHanded" value="160" />
+		<skill id="TwoHanded" value="160" />
+		<skill id="Polearm" value="160" />
+		<skill id="Bow" value="160" />
+		<skill id="Crossbow" value="160" />
+		<skill id="Throwing" value="160" />
+	</skills>
+	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
+</NPCCharacters>

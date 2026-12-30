@@ -1,0 +1,1093 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BECustomBattleRoster schemaVersion="1">
+  <Faction cultureId="alanian">
+	<Commanders>
+		<Commander id="alanian_lord_1_1"/>
+		<Commander id="alanian_lord_4_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_alanian_dismounted_guard">
+			<Troop id="be_alanian_dismounted_guard"/>
+			<Troop id="be_alanian_dismounted_warrior"/>
+			<Troop id="be_alanian_karaves_guard"/>
+			<Troop id="be_alanian_militia_spearman"/>
+			<Troop id="be_alanian_militia_veteran_spearman"/>
+			<Troop id="guard_alanian"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_alanian_militia_archer">
+			<Troop id="be_alanian_militia_archer"/>
+			<Troop id="be_alanian_militia_veteran_archer"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_alanian_elite_charger">
+			<Troop id="be_alanian_elite_charger"/>
+			<Troop id="be_alanian_heavy_cataphract"/>
+			<Troop id="be_alanian_royal_cataphract"/>
+			<Troop id="be_alanian_steppe_cataphract"/>
+			<Troop id="be_alanian_steppe_charger"/>
+			<Troop id="be_alanian_steppe_horseman"/>
+			<Troop id="be_alanian_steppe_noble"/>
+			<Troop id="be_alanian_trained_charger"/>
+			<Troop id="be_alanian_tribesman"/>
+			<Troop id="be_alanian_young_noble"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_alanian_cataphract_archer">
+			<Troop id="be_alanian_cataphract_archer"/>
+			<Troop id="be_alanian_horse_archer"/>
+			<Troop id="be_alanian_horse_skirmisher"/>
+			<Troop id="be_alanian_outrider"/>
+			<Troop id="be_alanian_veteran_horse_archer"/>
+			<Troop id="be_alanian_veteran_skirmisher"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="alemannic">
+	<Commanders>
+		<Commander id="lord_2_1"/>
+		<Commander id="alemannic_lord_1_2"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_alamannic_noble_swordsman">
+			<Troop id="be_alamannic_noble_swordsman"/>
+			<Troop id="be_alamannic_oathsworn"/>
+			<Troop id="be_alamannic_swordsman"/>
+			<Troop id="be_alamannic_veteran_swordsman"/>
+			<Troop id="be_germanic_axeman"/>
+			<Troop id="be_germanic_degn"/>
+			<Troop id="be_germanic_longspear_footman"/>
+			<Troop id="be_germanic_militia_spearman"/>
+			<Troop id="be_germanic_militia_veteran_spearman"/>
+			<Troop id="be_germanic_recruit"/>
+			<Troop id="be_germanic_spearman"/>
+			<Troop id="be_germanic_trained_spearman"/>
+			<Troop id="be_germanic_veteran_degn"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_germanic_archer">
+			<Troop id="be_germanic_archer"/>
+			<Troop id="be_germanic_hunter"/>
+			<Troop id="be_germanic_hurler"/>
+			<Troop id="be_germanic_militia_archer"/>
+			<Troop id="be_germanic_militia_veteran_archer"/>
+			<Troop id="be_germanic_slinger"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_alamannic_oathsworn_rider">
+			<Troop id="be_alamannic_oathsworn_rider"/>
+			<Troop id="be_germanic_horseman"/>
+			<Troop id="be_germanic_veteran_horseman"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_germanic_scout">
+			<Troop id="be_germanic_scout"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="armenian">
+	<Commanders>
+		<Commander id="armenian_lord_1_1"/>
+		<Commander id="armenian_lord_6_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_armenian_elite_spearman">
+			<Troop id="be_armenian_elite_spearman"/>
+			<Troop id="be_armenian_footman"/>
+			<Troop id="be_armenian_militia_spearman"/>
+			<Troop id="be_armenian_militia_veteran_spearman"/>
+			<Troop id="be_armenian_recruit"/>
+			<Troop id="be_armenian_spearman"/>
+			<Troop id="be_armenian_trained_footman"/>
+			<Troop id="be_armenian_vanguard"/>
+			<Troop id="be_armenian_veteran_footman"/>
+			<Troop id="be_armenian_veteran_spearman"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_armenian_bowman">
+			<Troop id="be_armenian_bowman"/>
+			<Troop id="be_armenian_heavy_slinger"/>
+			<Troop id="be_armenian_hurler"/>
+			<Troop id="be_armenian_militia_archer"/>
+			<Troop id="be_armenian_militia_veteran_archer"/>
+			<Troop id="be_armenian_slinger"/>
+			<Troop id="be_armenian_veteran_bowman"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_armenian_azat_horseman">
+			<Troop id="be_armenian_azat_horseman"/>
+			<Troop id="be_armenian_azat_knight"/>
+			<Troop id="be_armenian_azat_rider"/>
+			<Troop id="be_armenian_elite_nakharar"/>
+			<Troop id="be_armenian_nakharar"/>
+			<Troop id="be_armenian_rider"/>
+			<Troop id="be_armenian_veteran_rider"/>
+		</MeleeCavalry>
+		<RangedCavalry/>
+	</Troops>
+</Faction>
+  <Faction cultureId="bosporan">
+	<Commanders>
+		<Commander id="bosporan_lord_1_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_bosporan_armed_citizen">
+			<Troop id="be_bosporan_armed_citizen"/>
+			<Troop id="be_bosporan_heavy_infantryman"/>
+			<Troop id="be_bosporan_heavy_spearman"/>
+			<Troop id="be_bosporan_infantryman"/>
+			<Troop id="be_bosporan_militia_spearman"/>
+			<Troop id="be_bosporan_militia_veteran_spearman"/>
+			<Troop id="be_bosporan_militiaman"/>
+			<Troop id="be_bosporan_spearman"/>
+			<Troop id="be_bosporant_sergeant"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_bosporan_archer">
+			<Troop id="be_bosporan_archer"/>
+			<Troop id="be_bosporan_bowman"/>
+			<Troop id="be_bosporan_heavy_javelinman"/>
+			<Troop id="be_bosporan_javelinman"/>
+			<Troop id="be_bosporan_militia_archer"/>
+			<Troop id="be_bosporan_militia_veteran_archer"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_bosporan_cataphract">
+			<Troop id="be_bosporan_cataphract"/>
+			<Troop id="be_bosporan_cavalry_guard"/>
+			<Troop id="be_bosporan_cavalryman"/>
+			<Troop id="be_bosporan_elite_cataphract"/>
+			<Troop id="be_bosporan_heavy_retainer"/>
+			<Troop id="be_bosporan_mounted_retainer"/>
+			<Troop id="be_bosporan_noble_retainer"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_bosporan_cavalry_archer">
+			<Troop id="be_bosporan_cavalry_archer"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="burgundian">
+	<Commanders>
+		<Commander id="burgundian_lord_1_1"/>
+		<Commander id="burgundian_lord_1_3"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_burgundian_noble_retainer">
+			<Troop id="be_burgundian_noble_retainer"/>
+			<Troop id="be_burgundian_retainer"/>
+			<Troop id="be_germanic_axeman"/>
+			<Troop id="be_germanic_degn"/>
+			<Troop id="be_germanic_longspear_footman"/>
+			<Troop id="be_germanic_militia_spearman"/>
+			<Troop id="be_germanic_militia_veteran_spearman"/>
+			<Troop id="be_germanic_recruit"/>
+			<Troop id="be_germanic_spearman"/>
+			<Troop id="be_germanic_trained_spearman"/>
+			<Troop id="be_germanic_veteran_degn"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_germanic_archer">
+			<Troop id="be_germanic_archer"/>
+			<Troop id="be_germanic_hunter"/>
+			<Troop id="be_germanic_hurler"/>
+			<Troop id="be_germanic_militia_archer"/>
+			<Troop id="be_germanic_militia_veteran_archer"/>
+			<Troop id="be_germanic_slinger"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_burgundian_hendinos_guard">
+			<Troop id="be_burgundian_hendinos_guard"/>
+			<Troop id="be_burgundian_mounted_guard"/>
+			<Troop id="be_burgundian_mounted_retainer"/>
+			<Troop id="be_germanic_horseman"/>
+			<Troop id="be_germanic_veteran_horseman"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_germanic_scout">
+			<Troop id="be_germanic_scout"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="caledonian">
+	<Commanders>
+		<Commander id="lord_5_1"/>
+		<Commander id="votadinian_lord_1_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_caledonian_black_blade">
+			<Troop id="be_caledonian_black_blade"/>
+			<Troop id="be_caledonian_chosen_blade"/>
+			<Troop id="be_caledonian_highland_noble"/>
+			<Troop id="be_caledonian_highland_swordsman"/>
+			<Troop id="be_caledonian_highland_veteran"/>
+			<Troop id="be_celtic_chosen_warrior"/>
+			<Troop id="be_celtic_clansman"/>
+			<Troop id="be_celtic_light_spearman"/>
+			<Troop id="be_celtic_master_spearman"/>
+			<Troop id="be_celtic_militia_spearman"/>
+			<Troop id="be_celtic_militia_veteran_spearman"/>
+			<Troop id="be_celtic_spearman"/>
+			<Troop id="be_celtic_veteran_spearman"/>
+			<Troop id="be_celtic_warrior"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_celtic_bowman">
+			<Troop id="be_celtic_bowman"/>
+			<Troop id="be_celtic_chosen_skirmisher"/>
+			<Troop id="be_celtic_elite_skirmisher"/>
+			<Troop id="be_celtic_militia_archer"/>
+			<Troop id="be_celtic_militia_veteran_archer"/>
+			<Troop id="be_celtic_skirmisher"/>
+			<Troop id="be_celtic_trained_skirmisher"/>
+			<Troop id="be_celtic_veteran_bowman"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_celtic_mounted_warrior">
+			<Troop id="be_celtic_mounted_warrior"/>
+		</MeleeCavalry>
+		<RangedCavalry/>
+	</Troops>
+</Faction>
+  <Faction cultureId="caucasian">
+	<Commanders>
+		<Commander id="arran_lord_1_1"/>
+		<Commander id="kartli_lord_1_1"/>
+		<Commander id="lazica_lord_1_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_caucasian_axeman">
+			<Troop id="be_caucasian_axeman"/>
+			<Troop id="be_caucasian_axemaster"/>
+			<Troop id="be_caucasian_chosen_spearman"/>
+			<Troop id="be_caucasian_heavy_axeman"/>
+			<Troop id="be_caucasian_heavy_spearman"/>
+			<Troop id="be_caucasian_militia_spearman"/>
+			<Troop id="be_caucasian_militia_veteran_spearman"/>
+			<Troop id="be_caucasian_mountain_man"/>
+			<Troop id="be_caucasian_noble_spearman"/>
+			<Troop id="be_caucasian_trained_axeman"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_caucasian_adept_slinger">
+			<Troop id="be_caucasian_adept_slinger"/>
+			<Troop id="be_caucasian_expert_slinger"/>
+			<Troop id="be_caucasian_master_slinger"/>
+			<Troop id="be_caucasian_militia_archer"/>
+			<Troop id="be_caucasian_militia_veteran_archer"/>
+			<Troop id="be_caucasian_sentinel"/>
+			<Troop id="be_caucasian_slinger"/>
+			<Troop id="be_caucasian_watchman"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_caucasian_aznauri">
+			<Troop id="be_caucasian_aznauri"/>
+			<Troop id="be_caucasian_elite_aznauri"/>
+			<Troop id="be_caucasian_mounted_companion"/>
+			<Troop id="be_caucasian_mounted_scout"/>
+			<Troop id="be_caucasian_mounted_veteran"/>
+		</MeleeCavalry>
+		<RangedCavalry/>
+	</Troops>
+</Faction>
+  <Faction cultureId="eastroman">
+	<Commanders>
+		<Commander id="ere_lord_1_1"/>
+		<Commander id="ere_lord_1_2"/>
+		<Commander id="ere_lord_15_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_er_elite_candidatus">
+			<Troop id="be_er_elite_candidatus"/>
+			<Troop id="be_er_elite_infantry_2"/>
+			<Troop id="be_er_elite_vexillarius"/>
+			<Troop id="be_er_infantry_2"/>
+			<Troop id="be_er_infantry_3"/>
+			<Troop id="be_er_infantry_4"/>
+			<Troop id="be_er_infantry_5"/>
+			<Troop id="be_er_infantry_6"/>
+			<Troop id="be_er_militia_spearman"/>
+			<Troop id="be_er_militia_veteran_spearman"/>
+			<Troop id="be_er_recruit"/>
+			<Troop id="be_er_spear_4"/>
+			<Troop id="be_er_spear_5"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_er_militia_archer">
+			<Troop id="be_er_militia_archer"/>
+			<Troop id="be_er_militia_veteran_archer"/>
+			<Troop id="be_er_ranged_2"/>
+			<Troop id="be_er_ranged_3"/>
+			<Troop id="be_er_ranged_4"/>
+			<Troop id="be_er_ranged_5"/>
+			<Troop id="be_er_skirmisher_3"/>
+			<Troop id="be_er_skirmisher_4"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_er_elite_cav_3">
+			<Troop id="be_er_elite_cav_3"/>
+			<Troop id="be_er_elite_cav_4"/>
+			<Troop id="be_er_elite_cav_5"/>
+			<Troop id="be_er_elite_cav_6"/>
+			<Troop id="be_er_elite_draconarius"/>
+			<Troop id="be_er_skirmisher_mounted_3"/>
+			<Troop id="be_er_skirmisher_mounted_4"/>
+			<Troop id="be_er_skirmisher_mounted_5"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_er_ranged_mounted_5">
+			<Troop id="be_er_ranged_mounted_5"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="frankish">
+	<Commanders>
+		<Commander id="frankish_lord_1_1"/>
+		<Commander id="frankish_lord_1_3"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_frankish_axe_veteran">
+			<Troop id="be_frankish_axe_veteran"/>
+			<Troop id="be_frankish_axemaster"/>
+			<Troop id="be_frankish_champion"/>
+			<Troop id="be_frankish_heerbann"/>
+			<Troop id="be_frankish_heerbann_veteran"/>
+			<Troop id="be_germanic_axeman"/>
+			<Troop id="be_germanic_degn"/>
+			<Troop id="be_germanic_longspear_footman"/>
+			<Troop id="be_germanic_militia_spearman"/>
+			<Troop id="be_germanic_militia_veteran_spearman"/>
+			<Troop id="be_germanic_recruit"/>
+			<Troop id="be_germanic_spearman"/>
+			<Troop id="be_germanic_trained_spearman"/>
+			<Troop id="be_germanic_veteran_degn"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_germanic_archer">
+			<Troop id="be_germanic_archer"/>
+			<Troop id="be_germanic_hunter"/>
+			<Troop id="be_germanic_hurler"/>
+			<Troop id="be_germanic_militia_archer"/>
+			<Troop id="be_germanic_militia_veteran_archer"/>
+			<Troop id="be_germanic_slinger"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_germanic_horseman">
+			<Troop id="be_germanic_horseman"/>
+			<Troop id="be_germanic_veteran_horseman"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_germanic_scout">
+			<Troop id="be_germanic_scout"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="gothic">
+	<Commanders>
+		<Commander id="gepid_lord_1_1"/>
+		<Commander id="greuthungian_lord_1_1"/>
+		<Commander id="scirian_lord_1_1"/>
+		<Commander id="thervingian_lord_1_1"/>
+		<Commander id="vesian_lord_1_1"/>
+		<Commander id="thervingian_lord_3_1"/>
+		<Commander id="greuthungian_lord_4_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_gothic_chosen_gadrauht">
+			<Troop id="be_gothic_chosen_gadrauht"/>
+			<Troop id="be_gothic_drauht_footman"/>
+			<Troop id="be_gothic_elite_spadigg"/>
+			<Troop id="be_gothic_frijai_levy"/>
+			<Troop id="be_gothic_gadrauht"/>
+			<Troop id="be_gothic_militia_spearman"/>
+			<Troop id="be_gothic_militia_veteran_spearman"/>
+			<Troop id="be_gothic_noble_warrior"/>
+			<Troop id="be_gothic_spadigg"/>
+			<Troop id="be_gothic_stiuriligg_footman"/>
+			<Troop id="be_gothic_warrior"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_gothic_junda_slinger">
+			<Troop id="be_gothic_junda_slinger"/>
+			<Troop id="be_gothic_militia_archer"/>
+			<Troop id="be_gothic_militia_veteran_archer"/>
+			<Troop id="be_gothic_skirmisher"/>
+			<Troop id="be_gothic_waithja_archer"/>
+			<Troop id="be_gothic_waithja_marksman"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_gothic_andbaht_lancer">
+			<Troop id="be_gothic_andbaht_lancer"/>
+			<Troop id="be_gothic_garding"/>
+			<Troop id="be_gothic_lancer"/>
+			<Troop id="be_gothic_noble_horseman"/>
+			<Troop id="be_gothic_saio_horseman"/>
+			<Troop id="be_gothic_scout"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_gothic_outrider">
+			<Troop id="be_gothic_outrider"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="hibernian">
+	<Commanders>
+		<Commander id="scottish_lord_1_1"/>
+		<Commander id="scottish_lord_2_4"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_celtic_chosen_warrior">
+			<Troop id="be_celtic_chosen_warrior"/>
+			<Troop id="be_celtic_clansman"/>
+			<Troop id="be_celtic_light_spearman"/>
+			<Troop id="be_celtic_master_spearman"/>
+			<Troop id="be_celtic_militia_spearman"/>
+			<Troop id="be_celtic_militia_veteran_spearman"/>
+			<Troop id="be_celtic_spearman"/>
+			<Troop id="be_celtic_veteran_spearman"/>
+			<Troop id="be_celtic_warrior"/>
+			<Troop id="be_hibernian_elite_reaver"/>
+			<Troop id="be_hibernian_king's_guard"/>
+			<Troop id="be_hibernian_noble_reaver"/>
+			<Troop id="be_hibernian_retainer"/>
+			<Troop id="be_hibernian_veteran_reaver"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_celtic_bowman">
+			<Troop id="be_celtic_bowman"/>
+			<Troop id="be_celtic_chosen_skirmisher"/>
+			<Troop id="be_celtic_elite_skirmisher"/>
+			<Troop id="be_celtic_militia_archer"/>
+			<Troop id="be_celtic_militia_veteran_archer"/>
+			<Troop id="be_celtic_skirmisher"/>
+			<Troop id="be_celtic_trained_skirmisher"/>
+			<Troop id="be_celtic_veteran_bowman"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_celtic_mounted_warrior">
+			<Troop id="be_celtic_mounted_warrior"/>
+		</MeleeCavalry>
+		<RangedCavalry/>
+	</Troops>
+</Faction>
+  <Faction cultureId="hunnic">
+	<Commanders>
+		<Commander id="lord_6_1"/>
+		<Commander id="sabir_lord_1_1"/>
+		<Commander id="hunnic_lord_4_1"/>
+		<Commander id="hunnic_lord_8_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_hunnic_militia_spearman">
+			<Troop id="be_hunnic_militia_spearman"/>
+			<Troop id="be_hunnic_militia_veteran_spearman"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_hunnic_militia_archer">
+			<Troop id="be_hunnic_militia_archer"/>
+			<Troop id="be_hunnic_militia_veteran_archer"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_hunnic_bakhadir">
+			<Troop id="be_hunnic_bakhadir"/>
+			<Troop id="be_hunnic_kermek"/>
+			<Troop id="be_hunnic_lancer"/>
+			<Troop id="be_hunnic_saban"/>
+			<Troop id="be_hunnic_saban_raider"/>
+			<Troop id="be_hunnic_veteran_lancer"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_hunnic_baganin">
+			<Troop id="be_hunnic_baganin"/>
+			<Troop id="be_hunnic_bagyl"/>
+			<Troop id="be_hunnic_buri_horse_archer"/>
+			<Troop id="be_hunnic_chosen_horse_archer"/>
+			<Troop id="be_hunnic_elite_tarkhan"/>
+			<Troop id="be_hunnic_horse_archer"/>
+			<Troop id="be_hunnic_saban_archer"/>
+			<Troop id="be_hunnic_shad_baganin"/>
+			<Troop id="be_hunnic_tarkhan"/>
+			<Troop id="be_hunnic_urus_horse_archer"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="kushan">
+	<Commanders>
+		<Commander id="kushan_lord_1_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_kushan_axeman">
+			<Troop id="be_kushan_axeman"/>
+			<Troop id="be_kushan_chosen_axeman"/>
+			<Troop id="be_kushan_guard"/>
+			<Troop id="be_kushan_hillman"/>
+			<Troop id="be_kushan_light_axeman"/>
+			<Troop id="be_kushan_militia_spearman"/>
+			<Troop id="be_kushan_militia_veteran_spearman"/>
+			<Troop id="be_kushan_noble_warrior"/>
+			<Troop id="be_kushan_warrior"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_kushan_archer">
+			<Troop id="be_kushan_archer"/>
+			<Troop id="be_kushan_militia_archer"/>
+			<Troop id="be_kushan_militia_veteran_archer"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_kushan_chosen_horseman">
+			<Troop id="be_kushan_chosen_horseman"/>
+			<Troop id="be_kushan_elite_companion"/>
+			<Troop id="be_kushan_horseman"/>
+			<Troop id="be_kushan_light_horseman"/>
+			<Troop id="be_kushan_noble_companion"/>
+			<Troop id="be_kushan_noble_horseman"/>
+			<Troop id="be_kushan_elephant_rider"/>
+			<Troop id="be_kushan_armored_elephant_rider"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_kushan_horse_archer">
+			<Troop id="be_kushan_horse_archer"/>
+			<Troop id="be_kushan_master_horse_archer"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="lakhmid">
+	<Commanders>
+		<Commander id="lakhmid_lord_1_1"/>
+		<Commander id="lakhmid_lord_1_2"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_arabic_militia_spearman">
+			<Troop id="be_arabic_militia_spearman"/>
+			<Troop id="be_arabic_militia_veteran_spearman"/>
+			<Troop id="be_arabic_rahinah_recruit"/>
+			<Troop id="be_arabic_rahinah_spearman"/>
+			<Troop id="be_arabic_saniah_spearman"/>
+			<Troop id="be_arabic_saniah_warrior"/>
+			<Troop id="be_arabic_tribesman"/>
+			<Troop id="be_lakhmid_wadiah_footman"/>
+			<Troop id="be_lakhmid_wadiah_veteran"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_arabic_bowman">
+			<Troop id="be_arabic_bowman"/>
+			<Troop id="be_arabic_desert_hunter"/>
+			<Troop id="be_arabic_desert_skirmisher"/>
+			<Troop id="be_arabic_desert_slinger"/>
+			<Troop id="be_arabic_militia_archer"/>
+			<Troop id="be_arabic_militia_veteran_archer"/>
+			<Troop id="be_arabic_veteran_slinger"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_arabic_amlah_horseman">
+			<Troop id="be_arabic_amlah_horseman"/>
+			<Troop id="be_arabic_camel_cataphract"/>
+			<Troop id="be_arabic_camel_warrior"/>
+			<Troop id="be_arabic_desert_horseman"/>
+			<Troop id="be_arabic_light_horseman"/>
+			<Troop id="be_lakhmid_ashab_cataphract"/>
+			<Troop id="be_lakhmid_ashab_cavalryman"/>
+			<Troop id="be_lakhmid_ashab_horseman"/>
+		</MeleeCavalry>
+		<RangedCavalry/>
+	</Troops>
+</Faction>
+  <Faction cultureId="langobard">
+	<Commanders>
+		<Commander id="langobard_lord_1_1"/>
+		<Commander id="langobard_lady_2_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_langobard_noble_warrior">
+			<Troop id="be_langobard_noble_warrior"/>
+			<Troop id="be_langobard_warrior"/>
+			<Troop id="be_langobard_wolf_champion"/>
+			<Troop id="be_langobard_wolf_veteran"/>
+			<Troop id="be_langobard_wolf_warrior"/>
+			<Troop id="be_suebian_champion"/>
+			<Troop id="be_suebian_chosen_warrior"/>
+			<Troop id="be_suebian_elite_champion"/>
+			<Troop id="be_suebian_skilled_warrior"/>
+			<Troop id="be_suebian_young_warrior"/>
+			<Troop id="be_germanic_axeman"/>
+			<Troop id="be_germanic_degn"/>
+			<Troop id="be_germanic_longspear_footman"/>
+			<Troop id="be_germanic_militia_spearman"/>
+			<Troop id="be_germanic_militia_veteran_spearman"/>
+			<Troop id="be_germanic_recruit"/>
+			<Troop id="be_germanic_spearman"/>
+			<Troop id="be_germanic_trained_spearman"/>
+			<Troop id="be_germanic_veteran_degn"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_germanic_archer">
+			<Troop id="be_germanic_archer"/>
+			<Troop id="be_germanic_hunter"/>
+			<Troop id="be_germanic_hurler"/>
+			<Troop id="be_germanic_militia_archer"/>
+			<Troop id="be_germanic_militia_veteran_archer"/>
+			<Troop id="be_germanic_slinger"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_germanic_horseman">
+			<Troop id="be_germanic_horseman"/>
+			<Troop id="be_germanic_veteran_horseman"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_germanic_scout">
+			<Troop id="be_germanic_scout"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="marcomannic">
+	<Commanders>
+		<Commander id="marcomannic_lady_1_1"/>
+		<Commander id="quadian_lord_4_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_marcomannic_elite_guard">
+			<Troop id="be_marcomannic_elite_guard"/>
+			<Troop id="be_marcomannic_guard"/>
+			<Troop id="be_marcomannic_longspear_fighter"/>
+			<Troop id="be_marcomannic_longspear_noble"/>
+			<Troop id="be_marcomannic_longspear_warrior"/>
+			<Troop id="be_suebian_champion"/>
+			<Troop id="be_suebian_chosen_warrior"/>
+			<Troop id="be_suebian_elite_champion"/>
+			<Troop id="be_suebian_skilled_warrior"/>
+			<Troop id="be_suebian_young_warrior"/>
+			<Troop id="be_germanic_axeman"/>
+			<Troop id="be_germanic_degn"/>
+			<Troop id="be_germanic_longspear_footman"/>
+			<Troop id="be_germanic_militia_spearman"/>
+			<Troop id="be_germanic_militia_veteran_spearman"/>
+			<Troop id="be_germanic_recruit"/>
+			<Troop id="be_germanic_spearman"/>
+			<Troop id="be_germanic_trained_spearman"/>
+			<Troop id="be_germanic_veteran_degn"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_germanic_archer">
+			<Troop id="be_germanic_archer"/>
+			<Troop id="be_germanic_hunter"/>
+			<Troop id="be_germanic_hurler"/>
+			<Troop id="be_germanic_militia_archer"/>
+			<Troop id="be_germanic_militia_veteran_archer"/>
+			<Troop id="be_germanic_slinger"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_germanic_horseman">
+			<Troop id="be_germanic_horseman"/>
+			<Troop id="be_germanic_veteran_horseman"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_germanic_scout">
+			<Troop id="be_germanic_scout"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="nordic">
+	<Commanders>
+		<Commander id="angle_lord_1_1"/>
+		<Commander id="danish_lord_1_1"/>
+		<Commander id="geatish_lord_1_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_nordic_armoured_berserker">
+			<Troop id="be_nordic_armoured_berserker"/>
+			<Troop id="be_nordic_berserker"/>
+			<Troop id="be_nordic_elite_huscarl"/>
+			<Troop id="be_nordic_footman"/>
+			<Troop id="be_nordic_hearthguard"/>
+			<Troop id="be_nordic_hirdman"/>
+			<Troop id="be_nordic_huscarl"/>
+			<Troop id="be_nordic_militia_spearman"/>
+			<Troop id="be_nordic_militia_veteran_spearman"/>
+			<Troop id="be_nordic_noble_hirdman"/>
+			<Troop id="be_nordic_seasoned_footman"/>
+			<Troop id="be_nordic_thrall"/>
+			<Troop id="be_nordic_thrall_footman"/>
+			<Troop id="be_nordic_veteran_hirdman"/>
+			<Troop id="guard_nordic"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_nordic_bowman">
+			<Troop id="be_nordic_bowman"/>
+			<Troop id="be_nordic_heavy_javelinman"/>
+			<Troop id="be_nordic_javelinman"/>
+			<Troop id="be_nordic_militia_archer"/>
+			<Troop id="be_nordic_militia_veteran_archer"/>
+			<Troop id="be_nordic_slinger"/>
+			<Troop id="be_nordic_thrall_huntsman"/>
+			<Troop id="be_nordic_veteran_slinger"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_nordic_cavalryman">
+			<Troop id="be_nordic_cavalryman"/>
+		</MeleeCavalry>
+		<RangedCavalry/>
+	</Troops>
+</Faction>
+  <Faction cultureId="quadian">
+	<Commanders>
+		<Commander id="quadian_lord_1_1"/>
+		<Commander id="quadian_lord_2_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_quadian_armoured_footman">
+			<Troop id="be_quadian_armoured_footman"/>
+			<Troop id="be_quadian_footman"/>
+			<Troop id="be_quadian_noble_footman"/>
+			<Troop id="be_germanic_axeman"/>
+			<Troop id="be_germanic_degn"/>
+			<Troop id="be_germanic_longspear_footman"/>
+			<Troop id="be_germanic_militia_spearman"/>
+			<Troop id="be_germanic_militia_veteran_spearman"/>
+			<Troop id="be_germanic_recruit"/>
+			<Troop id="be_germanic_spearman"/>
+			<Troop id="be_germanic_trained_spearman"/>
+			<Troop id="be_germanic_veteran_degn"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_germanic_archer">
+			<Troop id="be_germanic_archer"/>
+			<Troop id="be_germanic_hunter"/>
+			<Troop id="be_germanic_hurler"/>
+			<Troop id="be_germanic_militia_archer"/>
+			<Troop id="be_germanic_militia_veteran_archer"/>
+			<Troop id="be_germanic_slinger"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_quadian_noble_horseman">
+			<Troop id="be_quadian_noble_horseman"/>
+			<Troop id="be_quadian_royal_horseman"/>
+			<Troop id="be_germanic_horseman"/>
+			<Troop id="be_germanic_veteran_horseman"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_germanic_scout">
+			<Troop id="be_germanic_scout"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="salihid">
+	<Commanders>
+		<Commander id="salihid_lord_1_1"/>
+		<Commander id="salihid_lord_1_4"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_salihid_guard">
+			<Troop id="be_salihid_guard"/>
+			<Troop id="be_arabic_militia_spearman"/>
+			<Troop id="be_arabic_militia_veteran_spearman"/>
+			<Troop id="be_arabic_rahinah_recruit"/>
+			<Troop id="be_arabic_rahinah_spearman"/>
+			<Troop id="be_arabic_saniah_spearman"/>
+			<Troop id="be_arabic_saniah_warrior"/>
+			<Troop id="be_arabic_tribesman"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_arabic_bowman">
+			<Troop id="be_arabic_bowman"/>
+			<Troop id="be_arabic_desert_hunter"/>
+			<Troop id="be_arabic_desert_skirmisher"/>
+			<Troop id="be_arabic_desert_slinger"/>
+			<Troop id="be_arabic_militia_archer"/>
+			<Troop id="be_arabic_militia_veteran_archer"/>
+			<Troop id="be_arabic_veteran_slinger"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_salihid_chosen_radif">
+			<Troop id="be_arabic_amlah_horseman"/>
+			<Troop id="be_arabic_camel_cataphract"/>
+			<Troop id="be_arabic_camel_warrior"/>
+			<Troop id="be_arabic_desert_horseman"/>
+			<Troop id="be_arabic_light_horseman"/>
+			<Troop id="be_salihid_chosen_radif"/>
+			<Troop id="be_salihid_elite_radif"/>
+			<Troop id="be_salihid_mounted_guard"/>
+			<Troop id="be_salihid_mounted_radif"/>
+		</MeleeCavalry>
+		<RangedCavalry/>
+	</Troops>
+</Faction>
+  <Faction cultureId="sarmatian">
+	<Commanders>
+		<Commander id="jazyg_lord_1_1"/>
+		<Commander id="sarmatian_lady_1_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_sarmatian_militia_spearman">
+			<Troop id="be_sarmatian_militia_spearman"/>
+			<Troop id="be_sarmatian_militia_veteran_spearman"/>
+			<Troop id="be_sarmatian_plainsman"/>
+			<Troop id="be_sarmatian_slave_levy"/>
+			<Troop id="be_sarmatian_spearman"/>
+			<Troop id="be_sarmatian_veteran_spearman"/>
+			<Troop id="guard_sarmatian"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_sarmatian_foot_archer">
+			<Troop id="be_sarmatian_foot_archer"/>
+			<Troop id="be_sarmatian_marksman"/>
+			<Troop id="be_sarmatian_militia_archer"/>
+			<Troop id="be_sarmatian_militia_veteran_archer"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_sarmatian_armoured_lancer">
+			<Troop id="be_sarmatian_armoured_lancer"/>
+			<Troop id="be_sarmatian_cataphract"/>
+			<Troop id="be_sarmatian_free_rider"/>
+			<Troop id="be_sarmatian_lancer"/>
+			<Troop id="be_sarmatian_scaled_lancer"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_sarmatian_chosen_raider">
+			<Troop id="be_sarmatian_chosen_raider"/>
+			<Troop id="be_sarmatian_elite_horsemaster"/>
+			<Troop id="be_sarmatian_horse_archer"/>
+			<Troop id="be_sarmatian_horse_guard"/>
+			<Troop id="be_sarmatian_horsemaster"/>
+			<Troop id="be_sarmatian_noble_horse_archer"/>
+			<Troop id="be_sarmatian_raider"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="sassanid">
+	<Commanders>
+		<Commander id="sassanid_lord_1_1"/>
+		<Commander id="sassanid_lord_9_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_sassanid_azad_noble">
+			<Troop id="be_sassanid_azad_noble"/>
+			<Troop id="be_sassanid_levy"/>
+			<Troop id="be_sassanid_militia_spearman"/>
+			<Troop id="be_sassanid_militia_veteran_spearman"/>
+			<Troop id="be_sassanid_neizagdar_footman"/>
+			<Troop id="be_sassanid_neizagdar_guardsman"/>
+			<Troop id="be_sassanid_pahlavan"/>
+			<Troop id="be_sassanid_paygan_footman"/>
+			<Troop id="be_sassanid_paygan_spearman"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_sassanid_archer">
+			<Troop id="be_sassanid_archer"/>
+			<Troop id="be_sassanid_hurler"/>
+			<Troop id="be_sassanid_kamandar"/>
+			<Troop id="be_sassanid_militia_archer"/>
+			<Troop id="be_sassanid_militia_veteran_archer"/>
+			<Troop id="be_sassanid_naft_thrower"/>
+			<Troop id="be_sassanid_royal_kamandar"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_sassanid_aswar_cataphract">
+			<Troop id="be_sassanid_aswar_cataphract"/>
+			<Troop id="be_sassanid_aswar_rider"/>
+			<Troop id="be_sassanid_darig"/>
+			<Troop id="be_sassanid_gyan_aspar"/>
+			<Troop id="be_sassanid_immortal"/>
+			<Troop id="be_sassanid_immortal_cataphract"/>
+			<Troop id="be_sassanid_pastigban_cataphract"/>
+			<Troop id="be_sassanid_scout"/>
+			<Troop id="be_sassanid_elephant_rider"/>
+			<Troop id="be_sassanid_armored_elephant_rider"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_sassanid_aswar_archer">
+			<Troop id="be_sassanid_aswar_archer"/>
+			<Troop id="be_sassanid_aswar_cataphract_archer"/>
+			<Troop id="be_sassanid_grivpan_cataphract"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="saxon">
+	<Commanders>
+		<Commander id="saxon_lord_1_1"/>
+		<Commander id="saxon_lord_2_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_saxon_duguth">
+			<Troop id="be_saxon_duguth"/>
+			<Troop id="be_saxon_gedriht"/>
+			<Troop id="be_saxon_geoguth"/>
+			<Troop id="be_saxon_gesith"/>
+			<Troop id="be_saxon_royal_gesith"/>
+			<Troop id="be_germanic_axeman"/>
+			<Troop id="be_germanic_degn"/>
+			<Troop id="be_germanic_longspear_footman"/>
+			<Troop id="be_germanic_militia_spearman"/>
+			<Troop id="be_germanic_militia_veteran_spearman"/>
+			<Troop id="be_germanic_recruit"/>
+			<Troop id="be_germanic_spearman"/>
+			<Troop id="be_germanic_trained_spearman"/>
+			<Troop id="be_germanic_veteran_degn"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_germanic_archer">
+			<Troop id="be_germanic_archer"/>
+			<Troop id="be_germanic_hunter"/>
+			<Troop id="be_germanic_hurler"/>
+			<Troop id="be_germanic_militia_archer"/>
+			<Troop id="be_germanic_militia_veteran_archer"/>
+			<Troop id="be_germanic_slinger"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_germanic_horseman">
+			<Troop id="be_germanic_horseman"/>
+			<Troop id="be_germanic_veteran_horseman"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_germanic_scout">
+			<Troop id="be_germanic_scout"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="slavic">
+	<Commanders>
+		<Commander id="antean_lord_1_1"/>
+		<Commander id="lord_4_1"/>
+		<Commander id="sclavenian_lord_1_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_slavic_axe_veteran">
+			<Troop id="be_slavic_axe_veteran"/>
+			<Troop id="be_slavic_axe_warrior"/>
+			<Troop id="be_slavic_drugar"/>
+			<Troop id="be_slavic_elite_drugar"/>
+			<Troop id="be_slavic_freeman"/>
+			<Troop id="be_slavic_hero"/>
+			<Troop id="be_slavic_militia_spearman"/>
+			<Troop id="be_slavic_militia_veteran_spearman"/>
+			<Troop id="be_slavic_seasoned_shieldbearer"/>
+			<Troop id="be_slavic_shieldbearer"/>
+			<Troop id="be_slavic_sword_veteran"/>
+			<Troop id="be_slavic_veteran_shieldbearer"/>
+			<Troop id="be_slavic_young_warrior"/>
+			<Troop id="guard_slavic"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_slavic_ambusher">
+			<Troop id="be_slavic_ambusher"/>
+			<Troop id="be_slavic_bowman"/>
+			<Troop id="be_slavic_chosen_bowman"/>
+			<Troop id="be_slavic_huntsman"/>
+			<Troop id="be_slavic_javelinman"/>
+			<Troop id="be_slavic_militia_archer"/>
+			<Troop id="be_slavic_militia_veteran_archer"/>
+			<Troop id="be_slavic_trained_javelinman"/>
+		</RangedInfantry>
+		<MeleeCavalry/>
+		<RangedCavalry defaultTroopId="be_slavic_mounted_javelinman">
+			<Troop id="be_slavic_mounted_javelinman"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="tanukhid">
+	<Commanders>
+		<Commander id="tanukhid_lady_1_1"/>
+		<Commander id="tanukhid_lady_5_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_tanukhid_assassin">
+			<Troop id="be_tanukhid_assassin"/>
+			<Troop id="be_tanukhid_fierce_warrior"/>
+			<Troop id="be_tanukhid_savage_warrior"/>
+			<Troop id="be_arabic_militia_spearman"/>
+			<Troop id="be_arabic_militia_veteran_spearman"/>
+			<Troop id="be_arabic_rahinah_recruit"/>
+			<Troop id="be_arabic_rahinah_spearman"/>
+			<Troop id="be_arabic_saniah_spearman"/>
+			<Troop id="be_arabic_saniah_warrior"/>
+			<Troop id="be_arabic_tribesman"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_tanukhid_ambusher">
+			<Troop id="be_tanukhid_ambusher"/>
+			<Troop id="be_arabic_bowman"/>
+			<Troop id="be_arabic_desert_hunter"/>
+			<Troop id="be_arabic_desert_skirmisher"/>
+			<Troop id="be_arabic_desert_slinger"/>
+			<Troop id="be_arabic_militia_archer"/>
+			<Troop id="be_arabic_militia_veteran_archer"/>
+			<Troop id="be_arabic_veteran_slinger"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_tanukhid_dawsarah">
+			<Troop id="be_tanukhid_dawsarah"/>
+			<Troop id="be_tanukhid_elite_dawsarah"/>
+			<Troop id="be_tanukhid_lancer"/>
+			<Troop id="be_tanukhid_noble_lancer"/>
+			<Troop id="be_tanukhid_royal_dawsarah"/>
+			<Troop id="be_arabic_amlah_horseman"/>
+			<Troop id="be_arabic_camel_cataphract"/>
+			<Troop id="be_arabic_camel_warrior"/>
+			<Troop id="be_arabic_desert_horseman"/>
+			<Troop id="be_arabic_light_horseman"/>
+		</MeleeCavalry>
+		<RangedCavalry/>
+	</Troops>
+</Faction>
+  <Faction cultureId="vandal">
+	<Commanders>
+		<Commander id="vandal_lord_1_1"/>
+		<Commander id="vandal_lord_1_2"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_vandal_night_raider">
+			<Troop id="be_vandal_night_raider"/>
+			<Troop id="be_vandal_noble_raider"/>
+			<Troop id="be_germanic_axeman"/>
+			<Troop id="be_germanic_degn"/>
+			<Troop id="be_germanic_longspear_footman"/>
+			<Troop id="be_germanic_militia_spearman"/>
+			<Troop id="be_germanic_militia_veteran_spearman"/>
+			<Troop id="be_germanic_recruit"/>
+			<Troop id="be_germanic_spearman"/>
+			<Troop id="be_germanic_trained_spearman"/>
+			<Troop id="be_germanic_veteran_degn"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_germanic_archer">
+			<Troop id="be_germanic_archer"/>
+			<Troop id="be_germanic_hunter"/>
+			<Troop id="be_germanic_hurler"/>
+			<Troop id="be_germanic_militia_archer"/>
+			<Troop id="be_germanic_militia_veteran_archer"/>
+			<Troop id="be_germanic_slinger"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_vandal_chosen_marauder">
+			<Troop id="be_vandal_chosen_marauder"/>
+			<Troop id="be_vandal_elite_marauder"/>
+			<Troop id="be_vandal_marauder"/>
+			<Troop id="be_germanic_horseman"/>
+			<Troop id="be_germanic_veteran_horseman"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_germanic_scout">
+			<Troop id="be_germanic_scout"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="westroman">
+	<Commanders>
+		<Commander id="wre_lord_1_1"/>
+		<Commander id="wre_lord_1_3"/>
+		<Commander id="wre_lord_13_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_wr_elite_candidatus">
+			<Troop id="be_wr_elite_candidatus"/>
+			<Troop id="be_wr_elite_infantry_2"/>
+			<Troop id="be_wr_elite_vexillarius"/>
+			<Troop id="be_wr_infantry_2"/>
+			<Troop id="be_wr_infantry_3"/>
+			<Troop id="be_wr_infantry_4"/>
+			<Troop id="be_wr_infantry_5"/>
+			<Troop id="be_wr_infantry_6"/>
+			<Troop id="be_wr_militia_spearman"/>
+			<Troop id="be_wr_militia_veteran_spearman"/>
+			<Troop id="be_wr_recruit"/>
+			<Troop id="be_wr_spear_4"/>
+			<Troop id="be_wr_spear_5"/>
+			<Troop id="guard_westroman"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_wr_militia_archer">
+			<Troop id="be_wr_militia_archer"/>
+			<Troop id="be_wr_militia_veteran_archer"/>
+			<Troop id="be_wr_ranged_2"/>
+			<Troop id="be_wr_ranged_3"/>
+			<Troop id="be_wr_ranged_4"/>
+			<Troop id="be_wr_ranged_5"/>
+			<Troop id="be_wr_skirmisher_3"/>
+			<Troop id="be_wr_skirmisher_4"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_wr_elite_cav_3">
+			<Troop id="be_wr_elite_cav_3"/>
+			<Troop id="be_wr_elite_cav_4"/>
+			<Troop id="be_wr_elite_cav_5"/>
+			<Troop id="be_wr_elite_cav_6"/>
+			<Troop id="be_wr_elite_draconarius"/>
+			<Troop id="be_wr_skirmisher_mounted_3"/>
+			<Troop id="be_wr_skirmisher_mounted_4"/>
+			<Troop id="be_wr_skirmisher_mounted_5"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_wr_ranged_mounted_5">
+			<Troop id="be_wr_ranged_mounted_5"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+  <Faction cultureId="xionite">
+	<Commanders>
+		<Commander id="xionite_lord_1_1"/>
+		<Commander id="xionite_lord_2_1"/>
+	</Commanders>
+	<Troops>
+		<MeleeInfantry defaultTroopId="be_xionite_militia_spearman">
+			<Troop id="be_xionite_militia_spearman"/>
+			<Troop id="be_xionite_militia_veteran_spearman"/>
+			<Troop id="guard_xionite"/>
+		</MeleeInfantry>
+		<RangedInfantry defaultTroopId="be_xionite_militia_archer">
+			<Troop id="be_xionite_militia_archer"/>
+			<Troop id="be_xionite_militia_veteran_archer"/>
+		</RangedInfantry>
+		<MeleeCavalry defaultTroopId="be_xionite_cataphract">
+			<Troop id="be_xionite_cataphract"/>
+			<Troop id="be_xionite_charger"/>
+			<Troop id="be_xionite_elite_cataphract"/>
+			<Troop id="be_xionite_heavy_charger"/>
+			<Troop id="be_xionite_heavy_vanguard"/>
+			<Troop id="be_xionite_noble_charger"/>
+			<Troop id="be_xionite_vanguard"/>
+		</MeleeCavalry>
+		<RangedCavalry defaultTroopId="be_xionite_cavalry_archer">
+			<Troop id="be_xionite_cavalry_archer"/>
+			<Troop id="be_xionite_elite_cavalry_archer"/>
+			<Troop id="be_xionite_hunter"/>
+			<Troop id="be_xionite_marauder"/>
+			<Troop id="be_xionite_outrider"/>
+			<Troop id="be_xionite_raider"/>
+			<Troop id="be_xionite_reaver"/>
+			<Troop id="be_xionite_trained_cavalry_archer"/>
+			<Troop id="be_xionite_tribesman"/>
+		</RangedCavalry>
+	</Troops>
+</Faction>
+</BECustomBattleRoster>

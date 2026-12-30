@@ -1,0 +1,242 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NPCCharacters><NPCCharacter id="finnic_lord_1" name="{=fa_mx_more_706509fce39cc965efc5}Valto Narvan" age="42" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<!--face_key value="0016ff8fc000274d9ebf61ffb76ea46ea4959af6f9a58e3dc8756149d64b84a8000ee65d09b1e944000000000000000000000000000000000000000000a07080" /-->
+		<BodyProperties version="4" key="000A680340A027D417968747E46B85649C7D8B846255587AC64779BCD135787800E9C6030E5B5BB60000000000000000000000004AFC40860000000007E42142"/>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_slav_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_slavic_shield_square_a1"/>
+			<equipment slot="Item2" id="Item.be_slav_spear_3"/>
+			<equipment slot="Head" id="Item.be_tsaritsyno_helmet"/>
+			<equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves_b"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_c"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_slav_spatha_3"/>
+			<equipment slot="Body" id="Item.be_slavic_tunic_c"/>
+			<equipment slot="Leg" id="Item.be_german_campagi_red"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_c"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+  <NPCCharacter id="finnic_lord_2" name="{=fa_mx_more_c7b9cd98748181a57106}Ahti Laukian" age="39" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="00086C0780CC1483565577A85770A89EC83847547E393964B04E9779675BA97B00DCC6030D1324BA0000000000000000000000004AFC40860000000035BC3042"/>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="slavic_lord"/>
+		<EquipmentSet id="slavic_lord_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+  <NPCCharacter id="finnic_lord_3" name="{=fa_mx_more_c5a8333ed99af3eb0d99}Kauko Jarvan" age="36" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="000D180F1A1424CA49BC610A858A78B2C8C6996926766BA63984A92D9367877700E936030E89C63A0000000000000000000000004AFC40860000000019D40082"/>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="slavic_lord"/>
+		<EquipmentSet id="slavic_lord_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+  <NPCCharacter id="finnic_lady_1" skill_template="SkillSet.spc_tactician_skills" name="{=fa_mx_more_0aea0298c95ef7336bb7}Ilma Narvan" age="39" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.finnic" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0005440FD11400063455B8C685E8A85458AD5D26A557DAE754B3794DBC32649500A286030A385C660000000000000000000000000000000000000000395420C3"/>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="slavic_lady"/>
+		<EquipmentSet id="slavic_lady_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+  <NPCCharacter id="finnic_child_1" name="{=fa_mx_more_cc89d5a9e8205b18e89c}Kaleva Narvan" age="20" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="00086C0780CC1483565577A85770A89EC83847547E393964B04E9779675BA97B00DCC6030D1324BA0000000000000000000000004AFC40860000000035BC3042"/>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="slavic_lord"/>
+		<EquipmentSet id="slavic_lord_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+  <NPCCharacter id="finnic_lady_2" skill_template="SkillSet.spc_tactician_skills" name="{=fa_mx_more_9b7c7c8b9d9feae3a404}Aino Laukian" age="37" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.finnic" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0008600D9044200AA7B87B7896CBCB96B97E936578566A7A73737B8768838436009D8603096C82870000000000000000000000000000000000000000493C3083"/>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="slavic_lady"/>
+		<EquipmentSet id="slavic_lady_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+  <NPCCharacter id="finnic_child_2" skill_template="SkillSet.spc_tactician_skills" name="{=fa_mx_more_92e7bd2f01327f919f18}Kerttu Laukian" age="18" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.finnic" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0008C403402C00022898A59396845596983C598A9B73B7BE36538686B7A9967B005656030579D84400000000000000000000000000000000000000002C941043"/>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="slavic_lady"/>
+		<EquipmentSet id="slavic_lady_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+  <NPCCharacter id="finnic_lady_3" skill_template="SkillSet.spc_tactician_skills" name="{=fa_mx_more_b73f7c18042f817851bb}Vira Jarvan" age="35" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.finnic" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0008C403402C00022898A59396845596983C598A9B73B7BE36538686B7A9967B005656030579D84400000000000000000000000000000000000000002C941043"/>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="slavic_lady"/>
+		<EquipmentSet id="slavic_lady_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+  <NPCCharacter id="finnic_child_3" name="{=fa_mx_more_e79afd39916f5f3a6726}Toivo Jarvan" age="18" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="00086C0780CC1483565577A85770A89EC83847547E393964B04E9779675BA97B00DCC6030D1324BA0000000000000000000000004AFC40860000000035BC3042"/>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="slavic_lord"/>
+		<EquipmentSet id="slavic_lord_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+  
+<!-- v0.49.4: generic BE temple priest for this culture -->
+<NPCCharacter id="be_temple_priest_finnic" default_group="Infantry" name="{=BETemplePriestName}Priest" occupation="Townsfolk" culture="Culture.finnic" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+	<face>
+		<face_key_template value="BodyProperty.be_slavic_man"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_germ_leathercap"/>
+			<equipment slot="Body" id="Item.be_german_tunic_1"/>
+			<equipment slot="Leg" id="Item.be_german_campagi"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.be_dacian_hat_b"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_german_tunic_1"/>
+			<equipment slot="Leg" id="Item.be_german_campagi"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_germandecor4"/>
+			<equipment slot="Head" id="Item.be_dacian_hat_dyed"/>
+			<equipment slot="Leg" id="Item.be_german_campagi"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_german_tunic_1"/>
+			<equipment slot="Head" id="Item.be_dacian_hat_c1"/>
+			<equipment slot="Leg" id="Item.be_german_campagi"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+			<equipment slot="Head" id="Item.be_dacian_hat_c1"/>
+			<equipment slot="Leg" id="Item.be_german_campagi"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_german_tunic_1"/>
+			<equipment slot="Head" id="Item.be_germ_leathercap3"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_german_campagi"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_dacian_hat_dyed"/>
+			<equipment slot="Body" id="Item.be_german_doubletunic_1"/>
+			<equipment slot="Leg" id="Item.be_german_campagi"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_thorsberg_safran_b"/>
+			<equipment slot="Head" id="Item.be_dacian_hat_dyed1"/>
+			<equipment slot="Leg" id="Item.be_german_campagi"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_germ_leathercap"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_german_doubletunic_1_dyed"/>
+			<equipment slot="Leg" id="Item.be_german_campagi"/>
+		</EquipmentRoster>
+		<EquipmentSet id="npc_wanderer_equipment_template_slavic"/>
+	</Equipments>
+</NPCCharacter>
+
+</NPCCharacters>

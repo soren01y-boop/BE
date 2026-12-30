@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CustomBattleScenes>
+  <Scene id="be_arab_village_zenobia" name="{=be_arab_village_zenobia}Zenobia (Arabian)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_armenian_castle_balaberd" name="{=be_armenian_castle_balaberd}Balaberd (Armenia)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_armenian_city_duin" name="{=be_armenian_city_duin}Duin (Armenia)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_battle_terrain_britannia_01" name="{=be_custom_battle_scene_britannia_01}Britannia Battlefield 01 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_britannia_02" name="{=be_custom_battle_scene_britannia_02}Britannia Battlefield 02 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_britannia_03" name="{=be_custom_battle_scene_britannia_03}Britannia Battlefield 03 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_germania_01" name="{=be_custom_battle_scene_germania_01}Germania Battlefield 01 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_germania_02" name="{=be_custom_battle_scene_germania_02}Germania Battlefield 02 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_germania_03" name="{=be_custom_battle_scene_germania_03}Germania Battlefield 03 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_germania_04" name="{=be_custom_battle_scene_germania_04}Germania Battlefield 04 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_italia_01" name="{=be_custom_battle_scene_italia_01}Italia Battlefield 01 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_italia_02" name="{=be_custom_battle_scene_italia_02}Italia Battlefield 02 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_italia_03" name="{=be_custom_battle_scene_italia_03}Italia Battlefield 03 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_jazygia_01" name="{=be_custom_battle_scene_jazygia_01}Jazygia Battlefield 01 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_jazygia_02" name="{=be_custom_battle_scene_jazygia_02}Jazygia Battlefield 02 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_pannonia_01" name="{=be_custom_battle_scene_pannonia_01}Pannonia Battlefield 01 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_pannonia_02" name="{=be_custom_battle_scene_pannonia_02}Pannonia Battlefield 02 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_pannonia_03" name="{=be_custom_battle_scene_pannonia_03}Pannonia Battlefield 03 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_sarmatia_01" name="{=be_custom_battle_scene_sarmatia_01}Sarmatia Battlefield 01 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_sarmatia_02" name="{=be_custom_battle_scene_sarmatia_02}Sarmatia Battlefield 02 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_scandinavia_01" name="{=be_custom_battle_scene_scandinavia_01}Scandinavia Battlefield 01 (Plain)" terrain="Plain"/>
+  <Scene id="be_battle_terrain_scandinavia_03" name="{=be_custom_battle_scene_scandinavia_03}Scandinavia Battlefield 03 (Plain)" terrain="Plain"/>
+  <Scene id="be_celtic_village_devana" name="{=be_celtic_village_devana}Devana (Caledonian)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_eastern_castle_dokhtar" name="{=be_eastern_castle_dokhtar}Dokhtar (Sassanid)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_eastern_city_ctesiphon" name="{=be_eastern_city_ctesiphon}Ctesiphon (Sassanid)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_germanic_castle_cruptoritis" name="{=be_germanic_castle_cruptoritis}Cruptoritis (Germanic)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_germanic_castle_riusiava" name="{=be_germanic_castle_riusiava}Riusiava (Germanic)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_germanic_city_mesovium" name="{=be_germanic_city_mesovium}Mesovium (Germanic)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_germanic_village_fabiranum" name="{=be_germanic_village_fabiranum}Fabiranum (Germanic)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_germanic_village_lucarottea" name="{=be_germanic_village_lucarottea}Lucarottea (Germanic)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_germanic_village_manarmanis" name="{=be_germanic_village_manarmanis}Manarmanis (Germanic)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_germanic_village_riusiava_1" name="{=be_germanic_village_riusiava_1}Riusiava 1 (Germanic)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_germanic_village_riusiava_2" name="{=be_germanic_village_riusiava_2}Riusiava 2 (Germanic)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_germanic_village_setideva" name="{=be_germanic_village_setideva}Setideva (Germanic)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_germanic_village_singone" name="{=be_germanic_village_singone}Singone (Germanic)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_germanic_village_susudata" name="{=be_germanic_village_susudata}Susudata (Germanic)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_germanic_village_teuderium" name="{=be_germanic_village_teuderium}Teuderium (Germanic)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_hunnic_castle_udon" name="{=be_hunnic_castle_udon}Udon (Hunnic)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_hunnic_city_atil" name="{=be_hunnic_city_atil}Atil (Hunnic)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_hunnic_village_shir" name="{=be_hunnic_village_shir}Shir (Hunnic)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_pontic_city_tanais" name="{=be_pontic_city_tanais}Tanais (Gothic)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_roman_castle_argentoratum" name="{=be_roman_castle_argentoratum}Argentoratum (Roman)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_roman_castle_trajectum" name="{=be_roman_castle_trajectum}Trajectum (Roman)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_roman_city_alexandria" name="{=be_roman_city_alexandria}Alexandria (Roman)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_roman_city_sopianae" name="{=be_roman_city_sopianae}Sopianae (Roman)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_roman_village_aletum" name="{=be_roman_village_aletum}Aletum (Roman)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_roman_village_ammaia" name="{=be_roman_village_ammaia}Ammaia (Roman)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_roman_village_basilia" name="{=be_roman_village_basilia}Basilia (Roman)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_roman_village_cambodunum" name="{=be_roman_village_cambodunum}Cambodunum (Roman)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_roman_village_flavia_solva" name="{=be_roman_village_flavia_solva}Flavia Solva (Roman)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_roman_village_herculia" name="{=be_roman_village_herculia}Herculia (Roman)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_roman_village_iuvavum" name="{=be_roman_village_iuvavum}Iuvavum (Roman)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_roman_village_sabiona" name="{=be_roman_village_sabiona}Sabiona (Roman)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_sarmatian_castle_zurobara" name="{=be_sarmatian_castle_zurobara}Zurobara (Sarmatian)" terrain="Plain" is_siege_map="true"></Scene>
+  <Scene id="be_sarmatian_village_lizicis" name="{=be_sarmatian_village_lizicis}Lizicis (Sarmatian)" terrain="Plain" is_village_map="true"></Scene>
+  <Scene id="be_wonder_altars_of_alexander" name="{=be_wonder_altars_of_alexander} Altars of Alexander" terrain="Plain"/>
+  <Scene id="be_wonder_cimbrian_dolmen" name="{=be_wonder_cimbrian_dolmen} Cimbrian Dolmen" terrain="Plain"/>
+  <Scene id="be_wonder_colossus" name="{=be_wonder_colossus}  The Colossus of Rhodus (Wonder)" terrain="Plain"/>
+  <Scene id="be_wonder_devils_dykes" name="{=be_wonder_devils_dykes} Devil's Dykes" terrain="Plain"/>
+  <Scene id="be_wonder_donars_oak" name="{=be_wonder_donars_oak} Donar's Oak" terrain="Plain"/>
+  <Scene id="be_wonder_etna" name="{=be_wonder_etna} Mount Aetna" terrain="Plain"/>
+  <Scene id="be_wonder_grove_of_alcis" name="{=be_wonder_grove_of_alcis} Grove of Alcis" terrain="Plain"/>
+  <Scene id="be_wonder_grove_of_baduhena" name="{=be_wonder_grove_of_baduhena} Grove of Baduhenna" terrain="Plain"/>
+  <Scene id="be_wonder_grove_of_semnon" name="{=be_wonder_grove_of_semnon} Grove of Semnon" terrain="Plain"/>
+  <Scene id="be_wonder_hadrians_wall" name="{=be_wonder_hadrians_wall} Wall of Hadrianus" terrain="Plain"/>
+  <Scene id="be_wonder_hanging_gardens" name="{=be_wonder_hanging_gardens}  The Hanging Gardens of Babylon (Wonder)" terrain="Plain"/>
+  <Scene id="be_wonder_irminsul" name="{=be_wonder_irminsul} Irminsul" terrain="Plain"/>
+  <Scene id="be_wonder_kurgan_elnapa" name="{=be_wonder_kurgan_elnapa} Kurgan near Elnapa" terrain="Plain"/>
+  <Scene id="be_wonder_kurgan_pasyris" name="{=be_wonder_kurgan_pasyris} Kurgan near Pasyris" terrain="Plain"/>
+  <Scene id="be_wonder_kurgan_sarbacum" name="{=be_wonder_kurgan_sarbacum} Kurgan near Sarbacum" terrain="Plain"/>
+  <Scene id="be_wonder_mausoleum_halicarnassus" name="{=be_wonder_mausoleum_halicarnassus}  The Mausoleum at Halicarnassus (Wonder)" terrain="Plain"/>
+  <Scene id="be_wonder_nemrut" name="{=be_wonder_nemrut} Mount Nemrut" terrain="Plain"/>
+  <Scene id="be_wonder_newgrange" name="{=be_wonder_newgrange} Ancient Burial Mound" terrain="Plain"/>
+  <Scene id="be_wonder_pharos_lighthouse" name="{=be_wonder_pharos_lighthouse}  The Pharos of Alexandria (Wonder)" terrain="Plain"/>
+  <Scene id="be_wonder_pyramids" name="{=be_wonder_pyramids}  The Great Pyramid (Wonder)" terrain="Plain"/>
+  <Scene id="be_wonder_rostam" name="{=be_wonder_rostam} Necropolis of Rostam" terrain="Plain"/>
+  <Scene id="be_wonder_standing_stone" name="{=be_wonder_standing_stone} Standing Stone" terrain="Plain"/>
+  <Scene id="be_wonder_statue_zeus" name="{=be_wonder_statue_zeus}  The Statue of Zeus at Olympia (Wonder)" terrain="Plain"/>
+  <Scene id="be_wonder_stone_fields" name="{=be_wonder_stone_fields} Stone Fields of Carnac" terrain="Plain"/>
+  <Scene id="be_wonder_stonehenge" name="{=be_wonder_stonehenge} Stonehenge" terrain="Plain"/>
+  <Scene id="be_wonder_temple_artemis" name="{=be_wonder_temple_artemis}  The Temple of Artemis at Ephesus (Wonder)" terrain="Plain"/>
+  <Scene id="be_wonder_tower_of_hercules" name="{=be_wonder_tower_of_hercules} Tower of Hercules" terrain="Plain"/>
+  <Scene id="be_wonder_trajans_bridge" name="{=be_wonder_trajans_bridge} Bridge of Traianus" terrain="Plain"/>
+  <Scene id="be_wonder_tropaea_drusi" name="{=be_wonder_tropaea_drusi} Tropaea Drusi" terrain="Plain"/>
+</CustomBattleScenes>

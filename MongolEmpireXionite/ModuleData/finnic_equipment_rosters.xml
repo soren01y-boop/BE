@@ -1,0 +1,604 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<EquipmentRosters><EquipmentRoster id="child_template_finnic_noble_male" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_fur"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_fur"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a1"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><Flags IsChildEquipmentTemplate="true" IsFemaleTemplate="false" IsLordTemplate="true"/></EquipmentRoster><EquipmentRoster id="child_template_finnic_noble_female" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_fur"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_fur"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a1"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><Flags IsChildEquipmentTemplate="true" IsFemaleTemplate="true" IsLordTemplate="true"/></EquipmentRoster><EquipmentRoster id="child_template_finnic_townsman_male" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a1"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_fur"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a1"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><Flags IsChildEquipmentTemplate="true" IsFemaleTemplate="false"/></EquipmentRoster><EquipmentRoster id="child_template_finnic_townsman_female" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a1"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a1"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_fur"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><Flags IsChildEquipmentTemplate="true" IsFemaleTemplate="true"/></EquipmentRoster><EquipmentRoster id="child_template_finnic_villager_male" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_fur"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><Flags IsChildEquipmentTemplate="true" IsFemaleTemplate="false"/></EquipmentRoster><EquipmentRoster id="child_template_finnic_villager_female" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_fur"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><Flags IsChildEquipmentTemplate="true" IsFemaleTemplate="false"/></EquipmentRoster><EquipmentRoster id="teenager_template_finnic_noble_male" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a"/><Equipment slot="Leg" id="Item.be_german_campagi"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a"/><Equipment slot="Leg" id="Item.be_german_campagi"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a"/><Equipment slot="Leg" id="Item.be_german_campagi"/></EquipmentSet><Flags IsTeenagerEquipmentTemplate="true" IsFemaleTemplate="false" IsLordTemplate="true"/></EquipmentRoster><EquipmentRoster id="teenager_template_finnic_noble_female" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.laced_dress"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.dress_with_overall"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Leg" id="Item.ladys_shoe"/><Equipment slot="Body" id="Item.plain_dress"/></EquipmentSet><Flags IsTeenagerEquipmentTemplate="true" IsFemaleTemplate="true" IsLordTemplate="true"/></EquipmentRoster><EquipmentRoster id="teenager_template_finnic_townsman_male" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a1"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.cloth_apron"/><Equipment slot="Leg" id="Item.be_german_campagi"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.monk_robe"/><Equipment slot="Leg" id="Item.be_german_campagi"/></EquipmentSet><Flags IsTeenagerEquipmentTemplate="true" IsFemaleTemplate="false"/></EquipmentRoster><EquipmentRoster id="teenager_template_finnic_townsman_female" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.dress_with_overall"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.laced_dress"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Leg" id="Item.ladys_shoe"/><Equipment slot="Body" id="Item.dress_with_overall"/></EquipmentSet><Flags IsTeenagerEquipmentTemplate="true" IsFemaleTemplate="true"/></EquipmentRoster><EquipmentRoster id="teenager_template_finnic_villager_male" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.cloth_apron"/><Equipment slot="Leg" id="Item.be_german_campagi"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Head" id="Item.be_dacian_hat_b"/><Equipment slot="Body" id="Item.be_slavic_tunic_a"/><Equipment slot="Leg" id="Item.be_german_campagi"/><Equipment slot="Cape" id="Item.battania_scarf_a"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.monk_robe"/><Equipment slot="Leg" id="Item.be_german_campagi"/></EquipmentSet><Flags IsTeenagerEquipmentTemplate="true" IsFemaleTemplate="false"/></EquipmentRoster><EquipmentRoster id="teenager_template_finnic_villager_female" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.plain_dress"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.laced_dress"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet><EquipmentSet civilian="true"><Equipment slot="Leg" id="Item.ladys_shoe"/><Equipment slot="Body" id="Item.dress_with_overall"/></EquipmentSet><Flags IsTeenagerEquipmentTemplate="true" IsFemaleTemplate="true"/></EquipmentRoster><EquipmentRoster id="comingofage_kid_finnic_cutscene_template" culture="Culture.finnic"><EquipmentSet><Equipment slot="Body" id="Item.be_slavic_tunic_fur"/><Equipment slot="Leg" id="Item.be_german_campagi"/></EquipmentSet></EquipmentRoster><EquipmentRoster id="villager_infant_finnic" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a"/></EquipmentSet></EquipmentRoster><EquipmentRoster id="village_woman_infant_finnic" culture="Culture.finnic"><EquipmentSet civilian="true"><Equipment slot="Body" id="Item.be_slavic_tunic_a"/><Equipment slot="Leg" id="Item.ladys_shoe"/></EquipmentSet></EquipmentRoster><EquipmentRoster id="child_education_equipments_stage_1_page_0_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_0_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_0_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_0_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_0_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_0_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_0_branch_default_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_1_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_1_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_1_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_1_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_1_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_1_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_2_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_2_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_2_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_2_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_2_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.leather_apron"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_1_page_2_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.half_apron"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_0_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Head" id="Item.be_tsaritsyno_helmet_cap"/>
+		<Equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_0_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Head" id="Item.be_dacian_hat_dyed1"/>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_0_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.leather_apron"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_0_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_0_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_0_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_0_branch_child_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_0_branch_default_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_1_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Head" id="Item.be_tsaritsyno_helmet_cap"/>
+		<Equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_1_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Head" id="Item.be_dacian_hat_dyed1"/>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_1_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.leather_apron"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_1_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_1_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_1_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_1_branch_child_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_2_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Head" id="Item.be_tsaritsyno_helmet_cap"/>
+		<Equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_2_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Head" id="Item.be_dacian_hat_dyed1"/>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_2_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.leather_apron"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_2_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_2_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_2_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_2_page_2_branch_child_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_0_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_0_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_0_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Cape" id="Item.battania_cloak_b"/>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_0_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_0_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_0_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_0_branch_default_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_1_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_1_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_1_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_1_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_1_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_1_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_2_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_2_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_2_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.half_apron"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_2_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Cape" id="Item.battania_scarf_a"/>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_2_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_3_page_2_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_0_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_0_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_0_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_0_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_0_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_0_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_0_branch_default_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_1_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_1_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_1_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_1_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_1_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_1_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_2_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.rough_fur_armor"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_2_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_2_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_2_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_2_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_4_page_2_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_0_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Head" id="Item.be_tsaritsyno_helmet_cap"/>
+		<Equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_0_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Head" id="Item.be_dacian_hat_dyed1"/>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_0_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_0_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_0_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_0_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_0_branch_default_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_1_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Head" id="Item.be_tsaritsyno_helmet_cap"/>
+		<Equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_1_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Head" id="Item.be_dacian_hat_dyed1"/>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_1_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_1_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_1_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_1_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_2_branch_0_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Head" id="Item.be_tsaritsyno_helmet_cap"/>
+		<Equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_2_branch_1_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Head" id="Item.be_dacian_hat_dyed1"/>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a1"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_2_branch_2_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.monk_robe"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_2_branch_3_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_2_branch_4_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_a"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  <EquipmentRoster id="child_education_equipments_stage_5_page_2_branch_5_finnic" culture="Culture.finnic">
+	<EquipmentSet>
+		<Equipment slot="Body" id="Item.be_slavic_tunic_fur"/>
+		<Equipment slot="Leg" id="Item.be_german_campagi"/>
+	</EquipmentSet>
+</EquipmentRoster>
+  </EquipmentRosters>

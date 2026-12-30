@@ -1,0 +1,1224 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<NPCCharacters><NPCCharacter id="spc_wanderer_mongol_0" name="{=spc_wanderer_mongol_0}{FIRSTNAME} of the Steppe" voice="earnest" age="29" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_0_skills">
+	<face>
+		<BodyProperties version="4" key="001EE80C54143480FA599A9768D689AE39275F5A9ECF9400396E104F188B7EC400CCA6030CBBDC6F0000000000000000000000000000000000000000018C5084"/></face>
+	<Traits>
+		
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_companion_equipment_template_mongol" civilian="true"/>
+		<EquipmentSet id="npc_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_companion_equipment_template_mongol"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_mongol_1" name="{=spc_wanderer_mongol_1}{FIRSTNAME} the Far Rider" voice="earnest" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_1_skills">
+	<face>
+		<BodyProperties version="4" key="000AE00B9DCC1914781AEBFF9E9A849F49786FED8656843576A6B3C766B5297400CBF6030CE74AFF00000000000000000000000044FC1002000000002F841045"/></face>
+	<Traits>
+		
+		<Trait id="Valor" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_companion_equipment_template_mongol" civilian="true"/>
+		<EquipmentSet id="npc_companion_equipment_template_mongol"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_mongol_2" name="{=spc_wanderer_mongol_2}{FIRSTNAME} of the Ordu" voice="earnest" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_2_skills">
+	<face>
+		<BodyProperties version="4" key="0023C40E4014120EC987BC389441CA769D5DFD77B001E4899A6C7F5C839FB49800B586030B9EDA3E0000000000000000000000004AFC408600000000616C30C5"/></face>
+	<Traits>
+		
+		<Trait id="Valor" value="1"/>
+		<Trait id="Honor" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_companion_equipment_template_mongol" civilian="true"/>
+		<EquipmentSet id="npc_companion_equipment_template_mongol"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_mongol_3" name="{=spc_wanderer_mongol_3}{FIRSTNAME} the Quiet Bow" voice="curt" age="27" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_3_skills">
+	<face>
+		<BodyProperties version="4" key="001BC80FD82C1790FA873EFFFFF0C04DCD39E06CB4BC9E01F38E2EDC814C95D700CBD6030C0DEC5D0000000000000000000000004AFC4086000000003D8C9045"/></face>
+	<Traits>
+		
+		<Trait id="Honor" value="1"/>
+		<Trait id="Mercy" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_companion_equipment_template_mongol" civilian="true"/>
+		<EquipmentSet id="npc_companion_equipment_template_mongol"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_wanderer_mongol_4" name="{=spc_wanderer_mongol_4}{FIRSTNAME} of the Horse Herd" voice="ironic" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_4_skills">
+	<face>
+		<BodyProperties version="4" key="001EB40D98FC115410FB79B27B5F859EA218DF6CE16FDE1E54E01C1C6A1110BA00AD66030A0ACDEA0000000000000000000000004AFC40860000000059443045"/></face>
+	<Traits>
+		
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Mercy" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_companion_equipment_template_mongol" civilian="true"/>
+		<EquipmentSet id="npc_companion_equipment_template_mongol"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="mongol_amlah_horseman" default_group="Cavalry" level="26" name="{=mongol_troop_amlah_horseman}Heavy Lancer" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="130"/>
+		<skill id="Riding" value="130"/>
+		<skill id="OneHanded" value="130"/>
+		<skill id="TwoHanded" value="130"/>
+		<skill id="Polearm" value="130"/>
+		<skill id="Bow" value="130"/>
+		<skill id="Crossbow" value="130"/>
+		<skill id="Throwing" value="130"/>
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_gold"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_gold"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_gold"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_gold"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_ashab_cavalryman" default_group="Cavalry" level="26" name="{=mongol_troop_ashab_cavalryman}Noble Cavalryman" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="130"/>
+		<skill id="Riding" value="130"/>
+		<skill id="OneHanded" value="130"/>
+		<skill id="TwoHanded" value="130"/>
+		<skill id="Polearm" value="130"/>
+		<skill id="Bow" value="130"/>
+		<skill id="Crossbow" value="130"/>
+		<skill id="Throwing" value="130"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_ashab_cataphract"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_gold"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_gold"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_gold"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_gold"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_camel_cataphract" default_group="Cavalry" level="26" name="{=mongol_troop_camel_cataphract}Cataphract" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="130"/>
+		<skill id="Riding" value="130"/>
+		<skill id="OneHanded" value="130"/>
+		<skill id="TwoHanded" value="130"/>
+		<skill id="Polearm" value="130"/>
+		<skill id="Bow" value="130"/>
+		<skill id="Crossbow" value="130"/>
+		<skill id="Throwing" value="130"/>
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_gold"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_gold"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_gold"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_gold"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_ashab_cataphract" default_group="Cavalry" level="31" name="{=mongol_troop_ashab_cataphract}Noble Cataphract" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_sun"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_sun"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_sun"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_sun"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_ashab_horseman" default_group="Cavalry" level="21" name="{=mongol_troop_ashab_horseman}Noble Horseman" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="100"/>
+		<skill id="Riding" value="100"/>
+		<skill id="OneHanded" value="100"/>
+		<skill id="TwoHanded" value="100"/>
+		<skill id="Polearm" value="100"/>
+		<skill id="Bow" value="100"/>
+		<skill id="Crossbow" value="100"/>
+		<skill id="Throwing" value="100"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_ashab_cavalryman"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_half_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_half_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_iron"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_half_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_bowman" default_group="Ranged" level="21" name="{=mongol_troop_bowman}Elite Horse Archer" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="100"/>
+		<skill id="Riding" value="100"/>
+		<skill id="OneHanded" value="100"/>
+		<skill id="TwoHanded" value="100"/>
+		<skill id="Polearm" value="100"/>
+		<skill id="Bow" value="100"/>
+		<skill id="Crossbow" value="100"/>
+		<skill id="Throwing" value="100"/>
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_3"/>
+			<equipment slot="Item1" id="Item.be_arrows_3"/>
+			<equipment slot="Item2" id="Item.be_arrows_3"/>
+			<equipment slot="Item3" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_4"/>
+			<equipment slot="Item1" id="Item.be_arrows_3"/>
+			<equipment slot="Item2" id="Item.be_arrows_3"/>
+			<equipment slot="Item3" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_3"/>
+			<equipment slot="Item1" id="Item.be_arrows_3"/>
+			<equipment slot="Item2" id="Item.be_arrows_3"/>
+			<equipment slot="Item3" id="Item.be_eastern_spear_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_camel_warrior" default_group="Cavalry" level="21" name="{=mongol_troop_camel_warrior}Horse Archer" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="100"/>
+		<skill id="Riding" value="100"/>
+		<skill id="OneHanded" value="100"/>
+		<skill id="TwoHanded" value="100"/>
+		<skill id="Polearm" value="100"/>
+		<skill id="Bow" value="100"/>
+		<skill id="Crossbow" value="100"/>
+		<skill id="Throwing" value="100"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_camel_cataphract"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_half_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_half_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_iron"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_half_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_desert_horseman" default_group="Cavalry" level="21" name="{=mongol_troop_desert_horseman}Lancer" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="100"/>
+		<skill id="Riding" value="100"/>
+		<skill id="OneHanded" value="100"/>
+		<skill id="TwoHanded" value="100"/>
+		<skill id="Polearm" value="100"/>
+		<skill id="Bow" value="100"/>
+		<skill id="Crossbow" value="100"/>
+		<skill id="Throwing" value="100"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_amlah_horseman"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_half_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_half_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_iron"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_half_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_militia_veteran_archer" default_group="Ranged" level="21" name="{=mongol_troop_militia_veteran_archer}Veteran Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_1"/>
+			<equipment slot="Item1" id="Item.be_arrows_1"/>
+			<equipment slot="Item2" id="Item.be_arrows_1"/>
+			<equipment slot="Item3" id="Item.be_hunnic_axe_1"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_1"/>
+			<equipment slot="Item2" id="Item.be_arrows_1"/>
+			<equipment slot="Item3" id="Item.be_eastern_spear_1"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_militia_veteran_spearman" default_group="Infantry" level="21" name="{=mongol_troop_militia_veteran_spearman}Veteran Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_javelin_1"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_b"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_saniah_spearman" default_group="Infantry" level="21" name="{=mongol_troop_saniah_spearman}Guard Spearman" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="100"/>
+		<skill id="Riding" value="100"/>
+		<skill id="OneHanded" value="100"/>
+		<skill id="TwoHanded" value="100"/>
+		<skill id="Polearm" value="100"/>
+		<skill id="Bow" value="100"/>
+		<skill id="Crossbow" value="100"/>
+		<skill id="Throwing" value="100"/>
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_large_b1"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_axe_3"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_large_b1"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_3"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_javelin_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_large_b1"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_saniah_warrior" default_group="Infantry" level="21" name="{=mongol_troop_saniah_warrior}Heavy Guard" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="100"/>
+		<skill id="Riding" value="100"/>
+		<skill id="OneHanded" value="100"/>
+		<skill id="TwoHanded" value="100"/>
+		<skill id="Polearm" value="100"/>
+		<skill id="Bow" value="100"/>
+		<skill id="Crossbow" value="100"/>
+		<skill id="Throwing" value="100"/>
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_large_b1"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_axe_3"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_large_b1"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_3"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_javelin_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_large_b1"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_veteran_slinger" default_group="Ranged" level="21" name="{=mongol_troop_veteran_slinger}Veteran Horse Archer" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="100"/>
+		<skill id="Riding" value="100"/>
+		<skill id="OneHanded" value="100"/>
+		<skill id="TwoHanded" value="100"/>
+		<skill id="Polearm" value="100"/>
+		<skill id="Bow" value="100"/>
+		<skill id="Crossbow" value="100"/>
+		<skill id="Throwing" value="120"/>
+	</skills>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_3"/>
+			<equipment slot="Item1" id="Item.be_arrows_3"/>
+			<equipment slot="Item2" id="Item.be_arrows_3"/>
+			<equipment slot="Item3" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_4"/>
+			<equipment slot="Item1" id="Item.be_arrows_3"/>
+			<equipment slot="Item2" id="Item.be_arrows_3"/>
+			<equipment slot="Item3" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_3"/>
+			<equipment slot="Item1" id="Item.be_arrows_3"/>
+			<equipment slot="Item2" id="Item.be_arrows_3"/>
+			<equipment slot="Item3" id="Item.be_eastern_spear_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_desert_hunter" default_group="Ranged" level="16" name="{=mongol_troop_desert_hunter}Steppe Hunter" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="80"/>
+		<skill id="Riding" value="80"/>
+		<skill id="OneHanded" value="80"/>
+		<skill id="TwoHanded" value="80"/>
+		<skill id="Polearm" value="80"/>
+		<skill id="Bow" value="80"/>
+		<skill id="Crossbow" value="80"/>
+		<skill id="Throwing" value="80"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_bowman"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_3"/>
+			<equipment slot="Item1" id="Item.be_arrows_3"/>
+			<equipment slot="Item2" id="Item.be_arrows_3"/>
+			<equipment slot="Item3" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_3"/>
+			<equipment slot="Item1" id="Item.be_arrows_3"/>
+			<equipment slot="Item2" id="Item.be_arrows_3"/>
+			<equipment slot="Item3" id="Item.be_eastern_spear_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_arrows_2"/>
+			<equipment slot="Item3" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_desert_slinger" default_group="Ranged" level="16" name="{=mongol_troop_desert_slinger}Horse Archer" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="80"/>
+		<skill id="Riding" value="80"/>
+		<skill id="OneHanded" value="80"/>
+		<skill id="TwoHanded" value="80"/>
+		<skill id="Polearm" value="80"/>
+		<skill id="Bow" value="80"/>
+		<skill id="Crossbow" value="80"/>
+		<skill id="Throwing" value="100"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_veteran_slinger"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_3"/>
+			<equipment slot="Item1" id="Item.be_arrows_3"/>
+			<equipment slot="Item2" id="Item.be_arrows_3"/>
+			<equipment slot="Item3" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_iron"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_3"/>
+			<equipment slot="Item1" id="Item.be_arrows_3"/>
+			<equipment slot="Item2" id="Item.be_arrows_3"/>
+			<equipment slot="Item3" id="Item.be_eastern_spear_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_arrows_2"/>
+			<equipment slot="Item3" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_light_horseman" default_group="Cavalry" level="16" name="{=mongol_troop_light_horseman}Light Horseman" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="80"/>
+		<skill id="Riding" value="80"/>
+		<skill id="OneHanded" value="80"/>
+		<skill id="TwoHanded" value="80"/>
+		<skill id="Polearm" value="80"/>
+		<skill id="Bow" value="80"/>
+		<skill id="Crossbow" value="80"/>
+		<skill id="Throwing" value="80"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_desert_horseman"/>
+		<upgrade_target id="NPCCharacter.mongol_camel_warrior"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_half_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_half_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_iron"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_half_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze_shin"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_rahinah_spearman" default_group="Infantry" level="16" name="{=mongol_troop_rahinah_spearman}Veteran Spearman" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="80"/>
+		<skill id="Riding" value="80"/>
+		<skill id="OneHanded" value="80"/>
+		<skill id="TwoHanded" value="80"/>
+		<skill id="Polearm" value="80"/>
+		<skill id="Bow" value="80"/>
+		<skill id="Crossbow" value="80"/>
+		<skill id="Throwing" value="80"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_saniah_spearman"/>
+		<upgrade_target id="NPCCharacter.mongol_saniah_warrior"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Item2" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_leather"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_leather"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_wadiah_veteran" default_group="Infantry" level="16" name="{=mongol_troop_wadiah_veteran}Tribal Veteran" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="80"/>
+		<skill id="Riding" value="80"/>
+		<skill id="OneHanded" value="80"/>
+		<skill id="TwoHanded" value="80"/>
+		<skill id="Polearm" value="80"/>
+		<skill id="Bow" value="80"/>
+		<skill id="Crossbow" value="80"/>
+		<skill id="Throwing" value="80"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_ashab_horseman"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Item2" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_leather"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_leather"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_desert_skirmisher" default_group="Ranged" level="11" name="{=mongol_troop_desert_skirmisher}Mounted Scout" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="40"/>
+		<skill id="Riding" value="40"/>
+		<skill id="OneHanded" value="40"/>
+		<skill id="TwoHanded" value="40"/>
+		<skill id="Polearm" value="40"/>
+		<skill id="Bow" value="40"/>
+		<skill id="Crossbow" value="40"/>
+		<skill id="Throwing" value="40"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_desert_slinger"/>
+		<upgrade_target id="NPCCharacter.mongol_desert_hunter"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_arrows_2"/>
+			<equipment slot="Item3" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_arrows_2"/>
+			<equipment slot="Item3" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_1"/>
+			<equipment slot="Item1" id="Item.be_arrows_1"/>
+			<equipment slot="Item2" id="Item.be_arrows_1"/>
+			<equipment slot="Item3" id="Item.be_hunnic_axe_1"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_militia_archer" default_group="Ranged" level="11" name="{=mongol_troop_militia_archer}Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills/>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_1"/>
+			<equipment slot="Item1" id="Item.be_arrows_1"/>
+			<equipment slot="Item2" id="Item.be_arrows_1"/>
+			<equipment slot="Item3" id="Item.be_hunnic_axe_1"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_1"/>
+			<equipment slot="Item2" id="Item.be_arrows_1"/>
+			<equipment slot="Item3" id="Item.be_eastern_spear_1"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_militia_spearman" default_group="Infantry" level="11" name="{=mongol_troop_militia_spearman}Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills/>
+	<upgrade_targets>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_javelin_1"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_b"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_rahinah_recruit" default_group="Infantry" level="11" name="{=mongol_troop_rahinah_recruit}Foot Spearman" occupation="Soldier" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="40"/>
+		<skill id="Riding" value="40"/>
+		<skill id="OneHanded" value="40"/>
+		<skill id="TwoHanded" value="40"/>
+		<skill id="Polearm" value="40"/>
+		<skill id="Bow" value="40"/>
+		<skill id="Crossbow" value="40"/>
+		<skill id="Throwing" value="40"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_rahinah_spearman"/>
+		<upgrade_target id="NPCCharacter.mongol_light_horseman"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_javelin_1"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_javelin_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_b"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_hunnic_axe_1"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spear_1"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_wadiah_footman" default_group="Infantry" level="11" name="{=mongol_troop_wadiah_footman}Tribal Footman" occupation="Soldier" is_basic_troop="true" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="40"/>
+		<skill id="Riding" value="40"/>
+		<skill id="OneHanded" value="40"/>
+		<skill id="TwoHanded" value="40"/>
+		<skill id="Polearm" value="40"/>
+		<skill id="Bow" value="40"/>
+		<skill id="Crossbow" value="40"/>
+		<skill id="Throwing" value="40"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_wadiah_veteran"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_javelin_1"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_javelin_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_b"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+			<equipment slot="Item1" id="Item.be_hunnic_axe_1"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spear_1"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hun_hat_tied"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots1"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_tribesman" default_group="Infantry" level="6" name="{=mongol_troop_tribesman}Steppe Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="20"/>
+		<skill id="Riding" value="20"/>
+		<skill id="OneHanded" value="20"/>
+		<skill id="TwoHanded" value="20"/>
+		<skill id="Polearm" value="20"/>
+		<skill id="Bow" value="20"/>
+		<skill id="Crossbow" value="20"/>
+		<skill id="Throwing" value="20"/>
+	</skills>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_rahinah_recruit"/>
+		<upgrade_target id="NPCCharacter.mongol_desert_skirmisher"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_1"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_javelin_1"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spear_1"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_javelin_1"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_b"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_eastern_spear_1"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a1"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+</NPCCharacters>

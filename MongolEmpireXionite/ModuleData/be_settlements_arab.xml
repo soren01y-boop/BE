@@ -1,0 +1,1422 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- The eleven settlements Burning Empires gives the "salihid" culture: Dumatha,
+     Baclanaza, Erupa and eight villages. Re-declared with culture "Arab" so the whole
+     realm of salihid_kingdom — Medina, Quba and Badr included — is one culture.
+     Positions, owners, buildings, scenes and trade goods are untouched.
+
+     v0.35.0: the nine Lakhmid settlements (Hira, Balsara, Cora and six villages) join the
+     same realm with culture "Arab". Their six villages had no owner at all in Burning
+     Empires, so they are now owned by the clan that holds their parent town or castle —
+     otherwise nobody would ever hold them. --><Settlements><Settlement id="castle_arab_baclanaza" name="{=Settlements.Settlement.name.castle_arab_baclanaza}Baclanaza" owner="Faction.clan_salihid_2" posX="1038.544" posY="696.945" culture="Culture.arab" gate_posX="1038.97" gate_posY="699.1195">
+	<Components>
+		<Town id="castle_comp_arab_baclanaza" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_a" scene_name_1="aserai_castle_a" scene_name_2="aserai_castle_a" scene_name_3="aserai_castle_a"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement><Settlement id="castle_arab_erupa" name="{=Settlements.Settlement.name.castle_arab_erupa}Erupa" owner="Faction.clan_salihid_1" posX="1062.347" posY="768.181" culture="Culture.arab" gate_posX="1061.136" gate_posY="770.035">
+	<Components>
+		<Town id="castle_comp_arab_erupa" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_002" scene_name_2="aserai_castle_002" scene_name_3="aserai_castle_002"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement><Settlement id="town_arab_dumatha" name="{=rashidun_name_town_arab_dumatha}Dumat al-Jandal" owner="Faction.clan_lakhmid_1" posX="1076.428" posY="738.021" culture="Culture.arab" gate_posX="1074.079" gate_posY="736.2412" text="{=rashidun_desc_town_arab_dumatha}Dumat al-Jandal, the oasis and fortified settlement of al-Jawf. The campaign marker represents the historical oasis; its exact in-game placement is approximate.">
+	<Components>
+		<Town id="town_comp_arab_dumatha" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_f" scene_name_1="aserai_town_f" scene_name_2="aserai_town_f" scene_name_3="aserai_town_f"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_amata" name="{=Settlements.Settlement.name.village_arab_amata}Amata" posX="1032.379" posY="767.228" culture="Culture.arab" text="{=Amata}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_amata" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_arab_erupa" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_bete" name="{=Settlements.Settlement.name.village_arab_bete}Bete" posX="1095.703" posY="729.776" culture="Culture.arab" text="{=Bete}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_bete" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_dumatha" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_gabare" name="{=Settlements.Settlement.name.village_arab_gabare}Gabare" posX="1084.453" posY="790.834" culture="Culture.arab" text="{=Gabare}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_gabare" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_erupa" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_modiana" name="{=Settlements.Settlement.name.village_arab_modiana}Modiana" posX="1013.047" posY="674.695" culture="Culture.arab" text="{=Modiana}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_modiana" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_arab_baclanaza" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_obora" name="{=Settlements.Settlement.name.village_arab_obora}Obora" posX="1053.218" posY="732.968" culture="Culture.arab" text="{=Obora}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_obora" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_arab_dumatha" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_ostama" name="{=Settlements.Settlement.name.village_arab_ostama}Ostama" posX="1022.174" posY="703.491" culture="Culture.arab" text="{=Ostama}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_ostama" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_arab_baclanaza" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_j" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_sevia" name="{=Settlements.Settlement.name.village_arab_sevia}Sevia" posX="1094.444" posY="761.282" culture="Culture.arab" text="{=Sevia}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_sevia" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_arab_dumatha" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_k" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_thapaua" name="{=Settlements.Settlement.name.village_arab_thapaua}Thapaua" posX="1074.183" posY="703.791" culture="Culture.arab" text="{=Thapaua}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_thapaua" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_arab_dumatha" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="town_arab_hira" name="{=Settlements.Settlement.name.town_arab_hira}Hira" owner="Faction.clan_lakhmid_2" posX="1174.941" posY="788.26" culture="Culture.arab" gate_posX="1175.492" gate_posY="785.3644" text="{=town_arab_hira_desc}The old Lakhmid capital on the Euphrates, a city of brick and date-palms that lived by the desert caravan roads.">
+	<Components>
+		<Town id="town_comp_arab_hira" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_e" scene_name_1="aserai_town_e" scene_name_2="aserai_town_e" scene_name_3="aserai_town_e"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement><Settlement id="castle_arab_balsara" name="{=rashidun_name_castle_arab_balsara}Basra" owner="Faction.clan_rashidun_sahm" posX="1245.89" posY="774.247" culture="Culture.arab" gate_posX="1243.691" gate_posY="773.987" text="{=rashidun_desc_castle_arab_balsara}Basra (al-Basrah), the early garrison settlement founded under Caliph Umar. This legacy castle-class entry is retained as a gameplay strongpoint; its internal ID is preserved.">
+	<Components>
+		<Town id="castle_comp_arab_balsara" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_d" scene_name_1="aserai_castle_d" scene_name_2="aserai_castle_d" scene_name_3="aserai_castle_d"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement><Settlement id="castle_arab_cora" name="{=Settlements.Settlement.name.castle_arab_cora}Cora" owner="Faction.clan_lakhmid_1" posX="1172.857" posY="740.526" culture="Culture.arab" gate_posX="1172.176" gate_posY="742.6331">
+	<Components>
+		<Town id="castle_comp_arab_cora" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_002" scene_name_2="aserai_castle_002" scene_name_3="aserai_castle_002"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement><Settlement id="village_arab_adari" owner="Faction.clan_lakhmid_2" name="{=Settlements.Settlement.name.village_arab_adari}Adari" posX="1252.572" posY="744.567" culture="Culture.arab" text="{=Adari}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_adari" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_arab_balsara" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_k" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_idirara" owner="Faction.clan_rashidun_harith" name="{=Settlements.Settlement.name.village_arab_idirara}Idirara" posX="1134.001" posY="824.682" culture="Culture.arab" text="{=Idirara}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_idirara" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_arab_hira" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="be_arab_village_zenobia" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_larsa" owner="Faction.clan_rashidun_zuhra" name="{=Settlements.Settlement.name.village_arab_larsa}Larsa" posX="1212.76" posY="776.351" culture="Culture.arab" text="{=Larsa}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_larsa" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_arab_hira" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_g" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_rheganna" owner="Faction.clan_rashidun_aws" name="{=Settlements.Settlement.name.village_arab_rheganna}Rheganna" posX="1132.433" posY="790.529" culture="Culture.arab" text="{=Rheganna}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_rheganna" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_arab_hira" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_satula" owner="Faction.clan_rashidun_khazraj" name="{=Settlements.Settlement.name.village_arab_satula}Satula" posX="1218.293" posY="730.425" culture="Culture.arab" text="{=Satula}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_satula" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_cora" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_arab_themna" owner="Faction.clan_lakhmid_1" name="{=Settlements.Settlement.name.village_arab_themna}Themna" posX="1143.739" posY="762.801" culture="Culture.arab" text="{=Themna}A town in Arabia.">
+	<Components>
+		<Village id="village_comp_arab_themna" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_hira" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_b" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+
+<!-- v0.38.0: Petra and Bostra, with their seven dependent villages, join the Rashidun
+     Caliphate (clan_rashidun). Burning Empires declares them as eastroman; these
+     overrides re-declare the same ids with culture Arab and the Caliphate as owner.
+     Positions, scenes, buildings, prosperity and everything else are untouched. -->
+<Settlement id="town_ere_petra" name="{=Settlements.Settlement.name.town_ere_petra}Petra" owner="Faction.clan_rashidun_zuhra" posX="1009.74" posY="737.81" culture="Culture.arab" gate_posX="1012.103" gate_posY="737.8875" text="{=Petra}A city in Palaestina">
+	<Components>
+		<Town id="town_comp_ere_petra" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_g" scene_name_1="aserai_town_g" scene_name_2="aserai_town_g" scene_name_3="aserai_town_g"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="town_ere_bostra" name="{=Settlements.Settlement.name.town_ere_bostra}Bostra" owner="Faction.clan_salihid_2" posX="1013.356" posY="787.124" culture="Culture.arab" gate_posX="1013.752" gate_posY="784.2892" text="{=Bostra}A city in Palaestina">
+	<Components>
+		<Town id="town_comp_ere_bostra" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_a" scene_name_1="aserai_town_a" scene_name_2="aserai_town_a" scene_name_3="aserai_town_a"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_aelana" owner="Faction.clan_rashidun" name="{=rashidun_name_village_ere_aelana}Aila" posX="990.655" posY="719.887" culture="Culture.arab" text="{=rashidun_desc_village_ere_aelana}Aila (Aelana), the Red Sea port at the head of the Gulf of Aqaba.">
+	<Components>
+		<Village id="village_comp_ere_aelana" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_ere_petra" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_aelia" owner="Faction.clan_salihid_1" name="{=rashidun_name_village_ere_aelia}Jerusalem" posX="985.436" posY="770.713" culture="Culture.arab" text="{=rashidun_desc_village_ere_aelia}Jerusalem (Aelia / al-Quds), the city surrendered to Caliph Umar in 637 CE.">
+	<Components>
+		<Village id="village_comp_ere_aelia" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_ere_bostra" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="empire_village_004" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_areopolis" owner="Faction.clan_rashidun" name="{=Settlements.Settlement.name.village_ere_areopolis}Areopolis" posX="1007.114" posY="760.353" culture="Culture.arab" text="{=Areopolis}A town in Palaestina.">
+	<Components>
+		<Village id="village_comp_ere_areopolis" village_type="VillageType.iron_mine" hearth="1000" bound="Settlement.town_ere_petra" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_damascus" owner="Faction.clan_salihid_2" name="{=Settlements.Settlement.name.village_ere_damascus}Damascus" posX="1008.731" posY="812.731" culture="Culture.arab" text="{=Damascus}A town in Palaestina.">
+	<Components>
+		<Village id="village_comp_ere_damascus" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_ere_bostra" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="empire_village_004" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_mampsis" owner="Faction.clan_rashidun" name="{=Settlements.Settlement.name.village_ere_mampsis}Mampsis" posX="985.425" posY="741.24" culture="Culture.arab" text="{=Mampsis}A town in Palaestina.">
+	<Components>
+		<Village id="village_comp_ere_mampsis" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_ere_petra" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_j" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_tripolis" owner="Faction.clan_rashidun" name="{=rashidun_name_village_ere_tripolis}Tripoli" posX="991.663" posY="826.278" culture="Culture.arab" text="{=rashidun_desc_village_ere_tripolis}Tripoli of Phoenicia (Tripolis), a Levantine coastal settlement.">
+	<Components>
+		<Village id="village_comp_ere_tripolis" village_type="VillageType.salt_mine" hearth="1000" bound="Settlement.town_ere_bostra" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="empire_village_003" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="village_ere_tyrus" owner="Faction.clan_rashidun_sahm" name="{=rashidun_name_village_ere_tyrus}Tyre" posX="983.334" posY="799.945" culture="Culture.arab" text="{=rashidun_desc_village_ere_tyrus}Tyre (ancient Tyrus), the Levantine coastal city.">
+	<Components>
+		<Village id="village_comp_ere_tyrus" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_ere_bostra" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="empire_village_003" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement>
+
+<!-- User-requested 17 Rashidun-region settlements; names, types, and owners audited. -->
+<Settlement id="town_arab_taif" name="{=rashidun_name_town_arab_taif}Mecca" owner="Faction.clan_salihid_1" posX="1127.240" posY="585.120" culture="Culture.arab" gate_posX="1127.7910" gate_posY="582.2244" text="{=rashidun_desc_town_arab_taif}The sanctuary city of Mecca in the Hijaz.">
+	<Components>
+		<Town id="town_comp_rashidun_taif" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_e" scene_name_1="aserai_town_e" scene_name_2="aserai_town_e" scene_name_3="aserai_town_e"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="castle_arab_hajr_yamama" name="{=rashidun_name_castle_arab_hajr_yamama}Hajr al-Yamamah" owner="Faction.clan_rashidun" posX="1167.183" posY="618.314" culture="Culture.arab" gate_posX="1166.5020" gate_posY="620.4211">
+	<Components>
+		<Town id="castle_comp_rashidun_hajr_yamama" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_002" scene_name_2="aserai_castle_002" scene_name_3="aserai_castle_002"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="town_arab_najran" name="{=rashidun_name_town_arab_najran}Najran" owner="Faction.clan_rashidun_makhzum" posX="1180.490" posY="547.980" culture="Culture.arab" gate_posX="1181.0410" gate_posY="545.0844" text="{=rashidun_desc_town_arab_najran}The Najran oasis and caravan centre; the campaign marker is approximate.">
+	<Components>
+		<Town id="town_comp_rashidun_najran" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_e" scene_name_1="aserai_town_e" scene_name_2="aserai_town_e" scene_name_3="aserai_town_e"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="castle_arab_al_kharj" name="{=rashidun_name_castle_arab_al_kharj}Al-Kharj" owner="Faction.clan_rashidun" posX="1203.680" posY="581.760" culture="Culture.arab" gate_posX="1202.9990" gate_posY="583.8671">
+	<Components>
+		<Town id="castle_comp_rashidun_al_kharj" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_002" scene_name_2="aserai_castle_002" scene_name_3="aserai_castle_002"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="town_arab_tharmada" name="{=rashidun_name_town_arab_tharmada}Tharmada" owner="Faction.clan_rashidun" posX="1201.880" posY="626.340" culture="Culture.arab" gate_posX="1202.4310" gate_posY="623.4444" text="{=rashidun_desc_town_arab_tharmada}A settlement-name attested for the Yamamah region in medieval geographical accounts; exact placement is approximate.">
+	<Components>
+		<Town id="town_comp_rashidun_tharmada" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_e" scene_name_1="aserai_town_e" scene_name_2="aserai_town_e" scene_name_3="aserai_town_e"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="castle_arab_fayd" name="{=rashidun_name_castle_arab_fayd}Fayd" owner="Faction.clan_rashidun" posX="1194.073" posY="670.504" culture="Culture.arab" gate_posX="1193.3920" gate_posY="672.6111">
+	<Components>
+		<Town id="castle_comp_rashidun_fayd" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_002" scene_name_2="aserai_castle_002" scene_name_3="aserai_castle_002"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="town_arab_hajar_bahrayn" name="{=rashidun_name_town_arab_hajar_bahrayn}Hajar al-Bahrayn" owner="Faction.clan_rashidun" posX="1276.170" posY="665.290" culture="Culture.arab" gate_posX="1276.7210" gate_posY="662.3944" text="{=rashidun_desc_town_arab_hajar_bahrayn}Hajar, the principal oasis settlement of historical Bahrain in eastern Arabia.">
+	<Components>
+		<Town id="town_comp_rashidun_hajar_bahrayn" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_e" scene_name_1="aserai_town_e" scene_name_2="aserai_town_e" scene_name_3="aserai_town_e"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="castle_arab_qatif" name="{=rashidun_name_castle_arab_qatif}Qatif" owner="Faction.clan_rashidun_zuhra" posX="1280.253" posY="605.004" culture="Culture.arab" gate_posX="1279.5720" gate_posY="607.1111">
+	<Components>
+		<Town id="castle_comp_rashidun_qatif" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_002" scene_name_2="aserai_castle_002" scene_name_3="aserai_castle_002"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="town_arab_al_aflaj" name="{=rashidun_name_town_arab_al_aflaj}Al-Aflaj" owner="Faction.clan_rashidun" posX="1248.030" posY="532.980" culture="Culture.arab" gate_posX="1248.5810" gate_posY="530.0844" text="{=rashidun_desc_town_arab_al_aflaj}The al-Aflaj oasis district in central Arabia; the settlement marker represents the district rather than a surveyed urban footprint.">
+	<Components>
+		<Town id="town_comp_rashidun_al_aflaj" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_e" scene_name_1="aserai_town_e" scene_name_2="aserai_town_e" scene_name_3="aserai_town_e"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="castle_arab_tuwam" name="{=rashidun_name_castle_arab_tuwam}Tuwam" owner="Faction.clan_rashidun_makhzum" posX="1315.770" posY="561.550" culture="Culture.arab" gate_posX="1315.0890" gate_posY="563.6571">
+	<Components>
+		<Town id="castle_comp_rashidun_tuwam" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_002" scene_name_2="aserai_castle_002" scene_name_3="aserai_castle_002"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="town_arab_sohar" name="{=rashidun_name_town_arab_sohar}Sohar" owner="Faction.clan_rashidun_sahm" posX="1356.260" posY="635.660" culture="Culture.arab" gate_posX="1356.8110" gate_posY="632.7644" text="{=rashidun_desc_town_arab_sohar}Sohar, an important Omani coastal centre in the early Islamic period.">
+	<Components>
+		<Town id="town_comp_rashidun_sohar" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_e" scene_name_1="aserai_town_e" scene_name_2="aserai_town_e" scene_name_3="aserai_town_e"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="castle_arab_nizwa" name="{=rashidun_name_castle_arab_nizwa}Nizwa" owner="Faction.clan_lakhmid_2" posX="1396.230" posY="553.050" culture="Culture.arab" gate_posX="1395.5490" gate_posY="555.1571">
+	<Components>
+		<Town id="castle_comp_rashidun_nizwa" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_002" scene_name_2="aserai_castle_002" scene_name_3="aserai_castle_002"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="town_arab_al_shihr" name="{=rashidun_name_town_arab_al_shihr}Al-Shihr" owner="Faction.clan_rashidun_harith" posX="1390.190" posY="495.360" culture="Culture.arab" gate_posX="1390.7410" gate_posY="492.4644" text="{=rashidun_desc_town_arab_al_shihr}Al-Shihr, a Hadramawt coastal settlement name; the map marker is an approximate regional placement.">
+	<Components>
+		<Town id="town_comp_rashidun_al_shihr" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_e" scene_name_1="aserai_town_e" scene_name_2="aserai_town_e" scene_name_3="aserai_town_e"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="town_arab_dibba" name="{=rashidun_name_town_arab_dibba}Dibba" owner="Faction.clan_rashidun_aws" posX="1436.910" posY="617.140" culture="Culture.arab" gate_posX="1437.4610" gate_posY="614.2444" text="{=rashidun_desc_town_arab_dibba}Dibba, a pre-Islamic market and early-Islamic port associated with the Ridda-era conflict.">
+	<Components>
+		<Town id="town_comp_rashidun_dibba" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_e" scene_name_1="aserai_town_e" scene_name_2="aserai_town_e" scene_name_3="aserai_town_e"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="castle_arab_marib" name="{=rashidun_name_castle_arab_marib}Marib" owner="Faction.clan_rashidun" posX="1295.853" posY="486.054" culture="Culture.arab" gate_posX="1295.1720" gate_posY="488.1611">
+	<Components>
+		<Town id="castle_comp_rashidun_marib" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_002" scene_name_2="aserai_castle_002" scene_name_3="aserai_castle_002"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="town_arab_zafar" name="{=rashidun_name_town_arab_zafar}Zafar (Dhofar)" owner="Faction.clan_rashidun_khazraj" posX="1457.580" posY="540.870" culture="Culture.arab" gate_posX="1458.1310" gate_posY="537.9744" text="{=rashidun_desc_town_arab_zafar}The Dhofar/Zafar region of southern Oman; the game marker is a regional placement.">
+	<Components>
+		<Town id="town_comp_rashidun_zafar" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
+			<Buildings>
+				<Building id="building_settlement_fortifications" level="2"/>
+				<Building id="building_settlement_barracks" level="1"/>
+				<Building id="building_settlement_training_fields" level="1"/>
+				<Building id="building_settlement_guard_house" level="0"/>
+				<Building id="building_settlement_siege_workshop" level="1"/>
+				<Building id="building_settlement_tax_office" level="1"/>
+				<Building id="building_settlement_warehouse" level="1"/>
+				<Building id="building_settlement_marketplace" level="1"/>
+				<Building id="building_settlement_waterworks" level="2"/>
+				<Building id="building_settlement_mason" level="1"/>
+				<Building id="building_settlement_roads_and_paths" level="3"/>
+				<Building id="building_settlement_courthouse" level="0"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.town_complex">
+		<Location id="center" scene_name="aserai_town_e" scene_name_1="aserai_town_e" scene_name_2="aserai_town_e" scene_name_3="aserai_town_e"/>
+		<Location id="arena" scene_name="arena_aserai_a"/>
+		<Location id="tavern" scene_name="aserai_tavern_interior"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+		<Location id="house_1" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
+		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
+		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+	</CommonAreas>
+</Settlement>
+<Settlement id="castle_arab_julfar" name="{=rashidun_name_castle_arab_julfar}Julfar" owner="Faction.clan_rashidun_makhzum" posX="1401.943" posY="653.954" culture="Culture.arab" gate_posX="1401.2620" gate_posY="656.0611">
+	<Components>
+		<Town id="castle_comp_rashidun_julfar" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
+			<Buildings>
+				<Building id="building_castle_fortifications" level="1"/>
+				<Building id="building_castle_barracks" level="1"/>
+				<Building id="building_castle_training_fields" level="1"/>
+				<Building id="building_castle_guard_house" level="0"/>
+				<Building id="building_castle_siege_workshop" level="1"/>
+				<Building id="building_castle_castallans_office" level="1"/>
+				<Building id="building_castle_granary" level="1"/>
+				<Building id="building_castle_craftmans_quarters" level="1"/>
+				<Building id="building_castle_farmlands" level="1"/>
+				<Building id="building_castle_mason" level="1"/>
+				<Building id="building_castle_roads_and_paths" level="1"/>
+			</Buildings>
+		</Town>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.castle_complex">
+		<Location id="center" scene_name="aserai_castle_002" scene_name_1="aserai_castle_002" scene_name_2="aserai_castle_002" scene_name_3="aserai_castle_002"/>
+		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
+		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
+	</Locations>
+</Settlement>
+<Settlement id="village_rashidun_al_kharj_01" name="{=village_name_village_rashidun_al_kharj_01}Dilin" posX="1235.680" posY="581.760" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_al_kharj_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_al_kharj" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_al_kharj_02" name="{=village_name_village_rashidun_al_kharj_02}Yabrin" posX="1167.680" posY="581.760" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_al_kharj_02" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_arab_al_kharj" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_fayd_01" name="{=village_name_village_rashidun_fayd_01}Zubala" posX="1162.416" posY="678.047" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_fayd_01" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_arab_fayd" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_fayd_02" name="{=village_name_village_rashidun_fayd_02}Rabadhah" posX="1228.398" posY="666.412" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_fayd_02" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_arab_fayd" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_hajr_yamama_01" name="{=village_name_village_rashidun_hajr_yamama_01}Qaryat al-Faw" posX="1147.029" posY="641.634" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_hajr_yamama_01" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_arab_hajr_yamama" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_hajr_yamama_02" name="{=village_name_village_rashidun_hajr_yamama_02}Jaw al-Yamamah" posX="1184.249" posY="643.754" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_hajr_yamama_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_hajr_yamama" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_julfar_01" name="{=village_name_village_rashidun_julfar_01}Dhayah" posX="1429.151" posY="665.609" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_julfar_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_julfar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_julfar_02" name="{=village_name_village_rashidun_julfar_02}Shimal" posX="1414.109" posY="676.564" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_julfar_02" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_arab_julfar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_marib_01" name="{=village_name_village_rashidun_marib_01}Sirwah" posX="1324.499" posY="450.514" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_marib_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_arab_marib" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_marib_02" name="{=village_name_village_rashidun_marib_02}Harib" posX="1286.609" posY="531.304" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_marib_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_marib" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_nizwa_01" name="{=village_name_village_rashidun_nizwa_01}Bahla" posX="1383.279" posY="574.854" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_nizwa_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_nizwa" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_nizwa_02" name="{=village_name_village_rashidun_nizwa_02}Manah" posX="1419.370" posY="525.472" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_nizwa_02" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_arab_nizwa" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_qatif_01" name="{=village_name_village_rashidun_qatif_01}Tarut" posX="1305.769" posY="618.764" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_qatif_01" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_arab_qatif" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_qatif_02" name="{=village_name_village_rashidun_qatif_02}Safwa" posX="1255.989" posY="624.664" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_qatif_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_qatif" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_tuwam_01" name="{=village_name_village_rashidun_tuwam_01}Jimi" posX="1348.659" posY="538.384" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_tuwam_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_tuwam" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_tuwam_02" name="{=village_name_village_rashidun_tuwam_02}Hili" posX="1336.769" posY="585.344" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_tuwam_02" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_arab_tuwam" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_al_aflaj_01" name="{=village_name_village_rashidun_al_aflaj_01}Layla" posX="1229.660" posY="503.103" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_al_aflaj_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_al_aflaj" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_al_aflaj_02" name="{=village_name_village_rashidun_al_aflaj_02}Wadi al-Dawasir" posX="1261.769" posY="556.194" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_al_aflaj_02" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_arab_al_aflaj" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_al_shihr_01" name="{=village_name_village_rashidun_al_shihr_01}Sayhut" posX="1349.719" posY="504.534" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_al_shihr_01" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_arab_al_shihr" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_al_shihr_02" name="{=village_name_village_rashidun_al_shihr_02}Qana" posX="1393.709" posY="519.824" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_al_shihr_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_al_shihr" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_dibba_01" name="{=village_name_village_rashidun_dibba_01}Kalba" posX="1473.000" posY="618.740" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_dibba_01" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_arab_dibba" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_dibba_02" name="{=village_name_village_rashidun_dibba_02}Khor Fakkan" posX="1430.509" posY="589.234" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_dibba_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_dibba" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_hajar_bahrayn_01" name="{=village_name_village_rashidun_hajar_bahrayn_01}Awal" posX="1289.619" posY="688.394" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_hajar_bahrayn_01" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_arab_hajar_bahrayn" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_hajar_bahrayn_02" name="{=village_name_village_rashidun_hajar_bahrayn_02}Juwatha" posX="1263.949" posY="713.324" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_hajar_bahrayn_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_hajar_bahrayn" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_najran_01" name="{=village_name_village_rashidun_najran_01}Bir Hima" posX="1149.5" posY="507.94" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_najran_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_najran" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_najran_02" name="{=village_name_village_rashidun_najran_02}Al-Ukhdud" posX="1196.440" posY="520.807" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_najran_02" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_arab_najran" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_sohar_01" name="{=village_name_village_rashidun_sohar_01}Liwa" posX="1330.749" posY="657.664" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_sohar_01" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_arab_sohar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_sohar_02" name="{=village_name_village_rashidun_sohar_02}Barka" posX="1367.009" posY="607.114" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_sohar_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_sohar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_taif_01" name="{=village_name_village_rashidun_taif_01}Bakkah" posX="1105.132" posY="568.120" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_taif_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_taif" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_taif_02" name="{=village_name_village_rashidun_taif_02}Mina" posX="1138.267" posY="559.746" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_taif_02" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_arab_taif" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_tharmada_01" name="{=village_name_village_rashidun_tharmada_01}Ushaiger" posX="1224.899" posY="629.694" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_tharmada_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_arab_tharmada" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_tharmada_02" name="{=village_name_village_rashidun_tharmada_02}Marat" posX="1236.109" posY="613.724" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_tharmada_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_tharmada" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_zafar_01" name="{=village_name_village_rashidun_zafar_01}Sumhuram" posX="1447.049" posY="532.514" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_zafar_01" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_arab_zafar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement><Settlement id="village_rashidun_zafar_02" name="{=village_name_village_rashidun_zafar_02}Mirbat" posX="1465.369" posY="568.434" culture="Culture.arab" text="{=!}A village in the lands surrounding its bound settlement.">
+	<Components>
+		<Village id="village_comp_rashidun_zafar_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_zafar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
+	</Components>
+	<Locations complex_template="LocationComplexTemplate.village_complex">
+		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
+	</Locations>
+	<CommonAreas>
+		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
+		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+	</CommonAreas>
+</Settlement></Settlements>

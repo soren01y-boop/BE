@@ -1,0 +1,2427 @@
+<?xml version="1.0" encoding="utf-8"?>
+<partyTemplates>
+  <MBPartyTemplate id="bandit_alanian_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_alanian_trained_charger"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_alanian_steppe_cataphract"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_alanian_chieftain"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_alanian_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="60" troop="NPCCharacter.be_alanian_steppe_horseman"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_alanian_outrider"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_alanian_dismounted_warrior"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_bagaudae_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_bandit_bagauda_looter"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_bandit_bagauda_pillager"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_bandit_bagauda_boss"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_bagaudae_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="10" max_value="70" troop="NPCCharacter.be_bandit_bagauda"/>
+		<PartyTemplateStack min_value="5" max_value="50" troop="NPCCharacter.be_bandit_bagauda_looter"/>
+		<PartyTemplateStack min_value="3" max_value="30" troop="NPCCharacter.be_bandit_bagauda_pillager"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_bedouin_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_arabic_saniah_spearman"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_arabic_amlah_horseman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_arabic_chieftain"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_bedouin_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="60" troop="NPCCharacter.be_arabic_light_horseman"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_arabic_rahinah_spearman"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_arabic_camel_warrior"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_celtic_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_celtic_veteran_spearman"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_celtic_chosen_warrior"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_celtic_chieftain"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_celtic_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="60" troop="NPCCharacter.be_celtic_skirmisher"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_celtic_spearman"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_celtic_warrior"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_costobocian_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_mercenary_carpian_falxmaster"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_mercenary_carpian_tarabostus"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_mercenary_carpian_chieftain"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_costobocian_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="60" troop="NPCCharacter.be_mercenary_carpian_comatus"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_mercenary_carpian_pileatus"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_mercenary_carpian_falxman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_germanic_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_germanic_trained_spearman"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_germanic_degn"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_chieftain"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_germanic_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="60" troop="NPCCharacter.be_germanic_spearman"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_germanic_axeman"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_germanic_hunter"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_hunnic_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_hunnic_veteran_lancer"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_hunnic_baganin"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_hunnic_aniliki"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_hunnic_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="60" troop="NPCCharacter.be_hunnic_militia_spearman"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_hunnic_saban_archer"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_hunnic_saban_raider"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_isaurian_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_bandit_isaurian_ravager"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_bandit_isaurian_plunderer"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_bandit_isaurian_boss"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_isaurian_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="10" max_value="70" troop="NPCCharacter.be_bandit_isaurian_rebel"/>
+		<PartyTemplateStack min_value="5" max_value="50" troop="NPCCharacter.be_bandit_isaurian_raider"/>
+		<PartyTemplateStack min_value="3" max_value="30" troop="NPCCharacter.be_bandit_isaurian_plunderer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_iyad_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_arabic_saniah_warrior"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_arabic_amlah_horseman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_arabic_chieftain"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_iyad_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="60" troop="NPCCharacter.be_arabic_desert_slinger"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_arabic_rahinah_spearman"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_arabic_desert_horseman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_kofyar_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_bandit_kofyar_trained_warrior"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_bandit_kofyar_clan_warrior"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_bandit_kofyar_chief"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_kofyar_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="60" troop="NPCCharacter.be_bandit_kofyar_clansman"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_bandit_kofyar_clan_warrior"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_bandit_kofyar_trained_warrior"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_kurdish_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_mercenary_kurdish_veteran_archer"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_mercenary_kurdish_skilled_archer"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_kurdish_chieftain"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_kurdish_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="60" troop="NPCCharacter.be_mercenary_kurdish_archer"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_mercenary_kurdish_skilled_archer"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_mercenary_kurdish_veteran_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_sarmatian_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_sarmatian_veteran_spearman"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_sarmatian_scaled_lancer"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sarmatian_chieftain"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_sarmatian_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="60" troop="NPCCharacter.be_sarmatian_slave_levy"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_sarmatian_free_rider"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_mercenary_sarmatian_huntress"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_uar_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_mercenary_uar_mounted_veteran"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_mercenary_uar_mounted_archer"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_uar_chieftain"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_uar_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="60" troop="NPCCharacter.be_mercenary_uar_archer"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_mercenary_uar_mounted_archer"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_mercenary_uar_mounted_veteran"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_vidivarian_boss_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="10" troop="NPCCharacter.be_gothic_warrior"/>
+		<PartyTemplateStack min_value="2" max_value="5" troop="NPCCharacter.be_slavic_drugar"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_slavic_chieftain"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="bandit_vidivarian_party_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="60" troop="NPCCharacter.be_slavic_young_warrior"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_gothic_outrider"/>
+		<PartyTemplateStack min_value="10" max_value="40" troop="NPCCharacter.be_slavic_huntsman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="be_caravan_template_westroman">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_westroman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_westroman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_westroman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="be_elite_caravan_template_westroman">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="10" troop="NPCCharacter.armed_trader_westroman"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_westroman"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_westroman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_westroman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="be_kingdom_hero_party_westroman_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_recruit"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_infantry_2"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_infantry_3"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_infantry_4"/>
+		<PartyTemplateStack min_value="3" max_value="3" troop="NPCCharacter.be_wr_infantry_5"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_wr_infantry_6"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_spear_4"/>
+		<PartyTemplateStack min_value="3" max_value="3" troop="NPCCharacter.be_wr_spear_5"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_skirmisher_3"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_ranged_2"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_ranged_3"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_ranged_mounted_5"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_skirmisher_mounted_4"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_elite_infantry_2"/>
+		<PartyTemplateStack min_value="3" max_value="4" troop="NPCCharacter.be_wr_elite_cav_3"/>
+		<PartyTemplateStack min_value="3" max_value="4" troop="NPCCharacter.be_wr_elite_cav_4"/>
+		<PartyTemplateStack min_value="2" max_value="3" troop="NPCCharacter.be_wr_elite_cav_5"/>
+		<PartyTemplateStack min_value="1" max_value="2" troop="NPCCharacter.be_wr_elite_cav_6"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_wr_elite_draconarius"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="be_militia_westroman_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_wr_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_wr_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="be_rebels_westroman_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_wr_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="be_vassal_reward_troops_westroman">
+	<stacks>
+		<PartyTemplateStack min_value="3" max_value="3" troop="NPCCharacter.be_wr_ranged_4"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_infantry_3"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_wr_ranged_mounted_5"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_wr_elite_cav_4"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_alanian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_alanian"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_alanian"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_alanian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_alemannic">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_armenian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_armenian"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_armenian"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_armenian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_bosporan">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_bosporan"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_bosporan"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_bosporan"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_burgundian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_caledonian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_caledonian"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_caledonian"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_caledonian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_caucasian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_caucasian"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_caucasian"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_caucasian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_eastroman">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_eastroman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_eastroman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_eastroman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_frankish">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_gothic">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_gothic"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_gothic"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_gothic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_hibernian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_hibernian"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_hibernian"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_hibernian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_hunnic">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_hunnic"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_hunnic"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_hunnic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_kushan">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_kushan"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_kushan"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_kushan"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_lakhmid">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_sassanid"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_sassanid"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_sassanid"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_langobard">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_marcomannic">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_nordic">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_nordic"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_nordic"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_nordic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_quadian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_salihid">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_sassanid"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_sassanid"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_sassanid"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_sarmatian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_sarmatian"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_sarmatian"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_sarmatian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_sassanid">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_sassanid"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_sassanid"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_sassanid"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_saxon">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_nordic"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_nordic"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_nordic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_slavic">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_slavic"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_slavic"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_slavic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_tanukhid">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_sassanid"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_sassanid"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_sassanid"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_vandal">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="caravan_template_xionite">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_xionite"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.caravan_guard_xionite"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.veteran_caravan_guard_xionite"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_alanian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_alanian"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_alanian"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_alanian"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_alanian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_alemannic">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_caravan_master"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_armenian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_armenian"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_armenian"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_armenian"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_armenian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_bosporan">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_bosporan"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_bosporan"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_bosporan"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_bosporan"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_burgundian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_caravan_master"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_caledonian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_caledonian"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_caledonian"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_caledonian"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_caledonian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_caucasian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_caucasian"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_caucasian"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_caucasian"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_caucasian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_eastroman">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="10" troop="NPCCharacter.armed_trader_eastroman"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_eastroman"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_eastroman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_eastroman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_frankish">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_caravan_master"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_gothic">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_gothic"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_gothic"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_gothic"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_gothic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_hibernian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_hibernian"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_hibernian"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_hibernian"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_hibernian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_hunnic">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_hunnic"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_hunnic"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_hunnic"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_hunnic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_kushan">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_kushan"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_kushan"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_kushan"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_kushan"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_lakhmid">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_sassanid"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_sassanid"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_sassanid"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_sassanid"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_langobard">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_caravan_master"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_marcomannic">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_caravan_master"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_nordic">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_nordic"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_nordic"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_nordic"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_nordic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_quadian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_caravan_master"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_salihid">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_sassanid"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_sassanid"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_sassanid"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_sassanid"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_sarmatian">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_sarmatian"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_sarmatian"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_sarmatian"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_sarmatian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_sassanid">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_sassanid"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_sassanid"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_sassanid"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_sassanid"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_saxon">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_nordic"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_nordic"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_nordic"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_nordic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_slavic">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_slavic"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_slavic"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_slavic"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_slavic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_tanukhid">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_sassanid"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_sassanid"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_sassanid"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_sassanid"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_vandal">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_armed_trader"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.be_germanic_caravan_guard"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_veteran_caravan_guard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_germanic_caravan_master"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="elite_caravan_template_xionite">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.armed_trader_xionite"/>
+		<PartyTemplateStack min_value="7" max_value="7" troop="NPCCharacter.caravan_guard_xionite"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.veteran_caravan_guard_xionite"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.caravan_master_xionite"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_alanian_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_steppe_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_outrider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_horse_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_horse_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_veteran_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_veteran_horse_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_cataphract_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_steppe_charger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_dismounted_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_dismounted_guard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_karaves_guard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_trained_charger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_elite_charger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_young_noble"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_steppe_noble"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_steppe_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_heavy_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_royal_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_mercenary_sarmatian_huntress"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_mercenary_sarmatian_horsemaiden"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_mercenary_sarmatian_noblewoman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_alemannic_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_trained_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hurler"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_scout"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hunter"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alamannic_swordsman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alamannic_veteran_swordsman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alamannic_noble_swordsman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alamannic_oathsworn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alamannic_oathsworn_rider"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_armenian_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_recruit"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_trained_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_veteran_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_vanguard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_rider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_veteran_rider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_veteran_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_elite_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_hurler"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_heavy_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_veteran_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_azat_rider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_azat_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_azat_knight"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_nakharar"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_elite_nakharar"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_bosporan_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_militiaman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_javelinman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_heavy_javelinman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_cavalry_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_infantryman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_heavy_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_cavalryman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_cavalry_guard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_heavy_infantryman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporant_sergeant"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_mounted_retainer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_noble_retainer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_heavy_retainer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_elite_cataphract"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_bucellarii_template">
+	<stacks>
+		<PartyTemplateStack min_value="30" max_value="30" troop="NPCCharacter.be_mercenary_bucellarius"/>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_mercenary_bucellarius_guard"/>
+		<PartyTemplateStack min_value="10" max_value="10" troop="NPCCharacter.be_mercenary_bucellarius_elite_guard"/>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_mercenary_bucellarius_horseman"/>
+		<PartyTemplateStack min_value="10" max_value="10" troop="NPCCharacter.be_mercenary_bucellarius_elite_horseman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_burgundian_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_trained_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hurler"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_scout"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hunter"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_burgundian_retainer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_burgundian_noble_retainer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_burgundian_mounted_retainer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_burgundian_mounted_guard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_burgundian_hendinos_guard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_caledonian_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_light_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_trained_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_veteran_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_chosen_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_elite_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_chosen_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_mounted_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_veteran_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_master_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caledonian_highland_swordsman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caledonian_highland_veteran"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caledonian_highland_noble"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caledonian_chosen_blade"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caledonian_black_blade"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_carpian_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_mercenary_carpian_comatus"/>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_mercenary_carpian_pileatus"/>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_mercenary_carpian_falxman"/>
+		<PartyTemplateStack min_value="10" max_value="10" troop="NPCCharacter.be_mercenary_carpian_falxmaster"/>
+		<PartyTemplateStack min_value="10" max_value="10" troop="NPCCharacter.be_mercenary_carpian_tarabostus"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_caucasian_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_mountain_man"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_trained_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_heavy_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_axemaster"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_mounted_scout"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_mounted_veteran"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_mounted_companion"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_adept_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_expert_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_master_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_watchman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_sentinel"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_noble_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_heavy_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_chosen_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_aznauri"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_elite_aznauri"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_eastroman_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_recruit"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_infantry_2"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_infantry_3"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_infantry_4"/>
+		<PartyTemplateStack min_value="3" max_value="3" troop="NPCCharacter.be_er_infantry_5"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_er_infantry_6"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_spear_4"/>
+		<PartyTemplateStack min_value="3" max_value="3" troop="NPCCharacter.be_er_spear_5"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_skirmisher_3"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_ranged_2"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_ranged_3"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_ranged_mounted_5"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_skirmisher_mounted_4"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_elite_infantry_2"/>
+		<PartyTemplateStack min_value="3" max_value="4" troop="NPCCharacter.be_er_elite_cav_3"/>
+		<PartyTemplateStack min_value="3" max_value="4" troop="NPCCharacter.be_er_elite_cav_4"/>
+		<PartyTemplateStack min_value="2" max_value="3" troop="NPCCharacter.be_er_elite_cav_5"/>
+		<PartyTemplateStack min_value="1" max_value="2" troop="NPCCharacter.be_er_elite_cav_6"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_er_elite_draconarius"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_frankish_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_trained_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hurler"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_scout"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hunter"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_frankish_heerbann"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_frankish_heerbann_veteran"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_frankish_axe_veteran"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_frankish_axemaster"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_frankish_champion"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_gothic_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_stiuriligg_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_junda_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_waithja_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_waithja_marksman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_outrider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_drauht_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_scout"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_lancer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_andbaht_lancer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_gadrauht"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_spadigg"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_elite_spadigg"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_chosen_gadrauht"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_noble_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_noble_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_saio_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_garding"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_hibernian_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_light_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_trained_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_veteran_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_chosen_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_elite_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_chosen_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_mounted_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_veteran_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_master_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hibernian_noble_reaver"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hibernian_veteran_reaver"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hibernian_elite_reaver"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hibernian_retainer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hibernian_king's_guard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_hunnic_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_saban"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_saban_raider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_saban_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_horse_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_chosen_horse_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_buri_horse_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_urus_horse_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_lancer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_veteran_lancer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_kermek"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_bakhadir"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_baganin"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_shad_baganin"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_bagyl"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_tarkhan"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_elite_tarkhan"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_khorasmian_template">
+	<stacks>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_khorasmian_fighter"/>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_khorasmian_armed_fighter"/>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_khorasmian_veteran"/>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_khorasmian_camel_rider"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_kushan_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_hillman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_light_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_horse_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_master_horse_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_chosen_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_guard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_light_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_chosen_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_noble_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_noble_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_noble_companion"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_elite_companion"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_lakhmid_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_rahinah_recruit"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_rahinah_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_saniah_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_saniah_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_light_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_desert_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_amlah_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_camel_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_camel_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_desert_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_desert_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_veteran_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_desert_hunter"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_lakhmid_wadiah_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_lakhmid_wadiah_veteran"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_lakhmid_ashab_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_lakhmid_ashab_cavalryman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_lakhmid_ashab_cataphract"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_langobard_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_trained_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hurler"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_scout"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hunter"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_langobard_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_langobard_noble_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_langobard_wolf_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_langobard_wolf_veteran"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_langobard_wolf_champion"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_marcomannic_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_trained_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hurler"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_scout"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hunter"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_marcomannic_longspear_fighter"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_marcomannic_longspear_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_marcomannic_longspear_noble"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_marcomannic_guard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_marcomannic_elite_guard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_nordic_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_thrall_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_seasoned_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_hearthguard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_cavalryman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_berserker"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_armoured_berserker"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_thrall_huntsman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_javelinman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_heavy_javelinman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_veteran_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_hirdman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_veteran_hirdman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_noble_hirdman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_huscarl"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_elite_huscarl"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_quadian_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_trained_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hurler"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_scout"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hunter"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_quadian_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_quadian_armoured_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_quadian_noble_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_quadian_noble_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_quadian_royal_horseman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_sabir_template">
+	<stacks>
+		<PartyTemplateStack min_value="30" max_value="30" troop="NPCCharacter.be_mercenary_sabir_horseman"/>
+		<PartyTemplateStack min_value="25" max_value="25" troop="NPCCharacter.be_mercenary_sabir_reaver"/>
+		<PartyTemplateStack min_value="15" max_value="15" troop="NPCCharacter.be_mercenary_sabir_heavy_reaver"/>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_mercenary_sabir_horsewoman"/>
+		<PartyTemplateStack min_value="10" max_value="10" troop="NPCCharacter.be_mercenary_sabir_female_warrior"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_mercenary_sabir_female_veteran"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_salihid_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_rahinah_recruit"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_rahinah_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_saniah_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_saniah_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_light_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_desert_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_amlah_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_camel_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_camel_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_desert_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_desert_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_veteran_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_desert_hunter"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_salihid_guard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_salihid_mounted_guard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_salihid_mounted_radif"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_salihid_chosen_radif"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_salihid_elite_radif"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_sarmatian_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_slave_levy"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_free_rider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_lancer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_raider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_chosen_raider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_scaled_lancer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_armoured_lancer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_foot_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_marksman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_veteran_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_horse_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_noble_horse_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_horse_guard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_horsemaster"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_elite_horsemaster"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_mercenary_sarmatian_huntress"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_mercenary_sarmatian_horsemaiden"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_mercenary_sarmatian_noblewoman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_sassanid_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_paygan_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_paygan_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_neizagdar_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_neizagdar_guardsman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_pahlavan"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_scout"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_aswar_rider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_aswar_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_grivpan_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_hurler"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_aswar_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_aswar_cataphract_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_kamandar"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_royal_kamandar"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_azad_noble"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_immortal"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_immortal_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_pastigban_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_gyan_aspar"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_darig"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_naft_thrower"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_saxon_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_thrall_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_seasoned_footman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_hearthguard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_cavalryman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_berserker"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_armoured_berserker"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_thrall_huntsman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_javelinman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_heavy_javelinman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_veteran_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_saxon_geoguth"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_saxon_duguth"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_saxon_gedriht"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_saxon_gesith"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_saxon_royal_gesith"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_slavic_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_huntsman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_chosen_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_javelinman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_trained_javelinman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_mounted_javelinman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_ambusher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_young_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_axe_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_axe_veteran"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_sword_veteran"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_hero"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_shieldbearer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_veteran_shieldbearer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_seasoned_shieldbearer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_drugar"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_elite_drugar"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_symmakhoi_template">
+	<stacks>
+		<PartyTemplateStack min_value="30" max_value="30" troop="NPCCharacter.be_mercenary_symmakhos_mercenary"/>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_mercenary_symmakhos_mercenary_archer"/>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_mercenary_symmakhos_mercenary_rider"/>
+		<PartyTemplateStack min_value="10" max_value="10" troop="NPCCharacter.be_mercenary_symmakhos_elite_rider"/>
+		<PartyTemplateStack min_value="10" max_value="10" troop="NPCCharacter.be_mercenary_symmakhos_elite_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_tanukhid_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_rahinah_recruit"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_rahinah_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_saniah_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_saniah_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_light_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_desert_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_amlah_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_camel_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_camel_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_desert_skirmisher"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_desert_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_veteran_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_desert_hunter"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_bowman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_tanukhid_lancer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_tanukhid_noble_lancer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_tanukhid_dawsarah"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_tanukhid_elite_dawsarah"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_tanukhid_royal_dawsarah"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_tanukhid_fierce_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_tanukhid_savage_warrior"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_tanukhid_assassin"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_tanukhid_ambusher"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_unnigarde_template">
+	<stacks>
+		<PartyTemplateStack min_value="30" max_value="30" troop="NPCCharacter.be_mercenary_unnigarde"/>
+		<PartyTemplateStack min_value="20" max_value="20" troop="NPCCharacter.be_mercenary_unnigarde_outrider"/>
+		<PartyTemplateStack min_value="10" max_value="10" troop="NPCCharacter.be_mercenary_unnigarde_elite_rider"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_vandal_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_trained_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_axeman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_degn"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_veteran_horseman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hurler"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_slinger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_scout"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_hunter"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_vandal_noble_raider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_vandal_night_raider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_vandal_marauder"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_vandal_chosen_marauder"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_vandal_elite_marauder"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="kingdom_hero_party_xionite_template">
+	<stacks>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_tribesman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_outrider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_raider"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_marauder"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_reaver"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_vanguard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_heavy_vanguard"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_hunter"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_cavalry_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_trained_cavalry_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_elite_cavalry_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_charger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_noble_charger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_heavy_charger"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_cataphract"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_elite_cataphract"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_alanian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_alanian_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_alanian_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_alemannic_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_armenian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_armenian_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_armenian_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_bosporan_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_bosporan_militia_archer"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_bosporan_militia_spearman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_burgundian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_caledonian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_celtic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_celtic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_caucasian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_caucasian_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_caucasian_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_eastroman_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_er_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_er_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_frankish_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_gothic_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_gothic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_gothic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_hibernian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_celtic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_celtic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_hunnic_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_hunnic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_hunnic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_kushan_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_kushan_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_kushan_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_lakhmid_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_langobard_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_marcomannic_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_nordic_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_nordic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_nordic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_quadian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_salihid_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_sarmatian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.hunnic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.hunnic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_sassanid_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_saxon_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_slavic_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_slavic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_slavic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_tanukhid_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_vandal_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="militia_xionite_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_xionite_militia_spearman"/>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_xionite_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_alanian_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_alanian_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_alanian_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_alanian_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_tribesman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_alanian_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_alanian_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_alanian_tribesman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_alanian_young_noble"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_alemannic_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_alemannic_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_alemannic_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_alamannic_swordsman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_armenian_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_armenian_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_armenian_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_armenian_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_armenian_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_armenian_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_armenian_recruit"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_armenian_azat_rider"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_bosporan_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_bosporan_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_bosporan_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_bosporan_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_armed_citizen"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_bosporan_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_bosporan_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_bosporan_armed_citizen"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_bosporan_mounted_retainer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_burgundian_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_burgundian_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_burgundian_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_burgundian_retainer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_caledonian_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_celtic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_caledonian_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_celtic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_clansman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_caledonian_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_celtic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_clansman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_caledonian_highland_swordsman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_caucasian_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_caucasian_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_caucasian_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_caucasian_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_mountain_man"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_caucasian_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_caucasian_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_caucasian_mountain_man"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_caucasian_noble_spearman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_eastroman_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_wr_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_eastroman_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_wr_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_eastroman_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_wr_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_er_recruit"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_er_elite_infantry_2"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_frankish_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_frankish_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_frankish_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_frankish_heerbann"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_gothic_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_gothic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_gothic_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_gothic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_frijai_levy"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_gothic_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_gothic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_gothic_frijai_levy"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_gothic_warrior"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_hibernian_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_celtic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_hibernian_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_celtic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_clansman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_hibernian_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_celtic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_celtic_clansman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_hibernian_noble_reaver"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_hunnic_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_hunnic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_hunnic_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_hunnic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_saban"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_hunnic_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_hunnic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_hunnic_saban"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_hunnic_baganin"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_kushan_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_kushan_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_kushan_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_kushan_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_hillman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_kushan_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_kushan_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_kushan_hillman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_kushan_warrior"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_lakhmid_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_arabic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_lakhmid_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_arabic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_tribesman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_lakhmid_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_arabic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_tribesman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_lakhmid_wadiah_footman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_langobard_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_langobard_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_langobard_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_langobard_warrior"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_marcomannic_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_marcomannic_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_marcomannic_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_marcomannic_longspear_fighter"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_nordic_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_nordic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_nordic_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_nordic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_thrall"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_nordic_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_nordic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_thrall"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_nordic_hirdman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_quadian_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_quadian_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_quadian_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_quadian_footman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_salihid_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_arabic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_salihid_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_arabic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_tribesman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_salihid_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_arabic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_tribesman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_salihid_guard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_sarmatian_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_sarmatian_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_sarmatian_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_sarmatian_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_plainsman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_sarmatian_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_sarmatian_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sarmatian_plainsman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_sarmatian_horse_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_sassanid_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_sassanid_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_sassanid_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_sassanid_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_levy"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_sassanid_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_sassanid_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_sassanid_levy"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_sassanid_azad_noble"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_saxon_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_nordic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_saxon_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_nordic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_thrall"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_saxon_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_nordic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_nordic_thrall"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_saxon_geoguth"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_slavic_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_slavic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_slavic_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_slavic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_freeman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_slavic_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_slavic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_slavic_freeman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_slavic_shieldbearer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_tanukhid_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_arabic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_tanukhid_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_arabic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_tribesman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_tanukhid_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_arabic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_arabic_tribesman"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_tanukhid_lancer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_vandal_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_vandal_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_vandal_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_germanic_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_germanic_recruit"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_vandal_noble_raider"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_westroman_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_wr_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_militia_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_westroman_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_wr_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_westroman_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_wr_militia_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_wr_recruit"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_wr_elite_infantry_2"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_xionite_template_level_1">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_xionite_militia_spearman"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_xionite_militia_veteran_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_militia_veteran_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_xionite_template_level_2">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_xionite_militia_spearman"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_xionite_militia_veteran_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_militia_veteran_archer"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_xionite_vanguard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="patrol_party_xionite_template_level_3">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_xionite_militia_spearman"/>
+		<PartyTemplateStack min_value="8" max_value="8" troop="NPCCharacter.be_xionite_militia_veteran_spearman"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_militia_archer"/>
+		<PartyTemplateStack min_value="4" max_value="4" troop="NPCCharacter.be_xionite_militia_veteran_archer"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_xionite_vanguard"/>
+		<PartyTemplateStack min_value="2" max_value="2" troop="NPCCharacter.be_xionite_charger"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_alanian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_alanian_tribesman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_alemannic_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_armenian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_armenian_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_bosporan_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_bosporan_armed_citizen"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_burgundian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_caledonian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_celtic_clansman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_caucasian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_caucasian_mountain_man"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_eastroman_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_er_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_frankish_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_gothic_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_gothic_frijai_levy"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_hibernian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_celtic_clansman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_hunnic_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_hunnic_saban"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_kushan_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_kushan_hillman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_lakhmid_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_levy"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_langobard_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_marcomannic_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_nordic_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_nordic_thrall"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_quadian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_salihid_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_levy"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_sarmatian_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sarmatian_plainsman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_sassanid_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_levy"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_saxon_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_slavic_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_slavic_freeman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_tanukhid_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_levy"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_vandal_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_germanic_recruit"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="rebels_xionite_template">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_xionite_tribesman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_alanian">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_alanian_royal_cataphract"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_alanian_young_noble"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_alemannic">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_alamannic_oathsworn_rider"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_alamannic_swordsman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_armenian">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_armenian_elite_nakharar"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_armenian_azat_rider"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_bosporan">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_bosporan_elite_cataphract"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_bosporan_mounted_retainer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_burgundian">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_burgundian_hendinos_guard"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_burgundian_retainer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_caledonian">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_caledonian_highland_swordsman"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_caledonian_black_blade"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_caucasian">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_caucasian_elite_aznauri"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_caucasian_noble_spearman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_eastroman">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_er_elite_cav_6"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_er_elite_infantry_2"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_frankish">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_frankish_champion"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_frankish_heerbann"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_gothic">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_gothic_garding"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_gothic_warrior"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_hibernian">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_hibernian_king's_guard"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_hibernian_noble_reaver"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_hunnic">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_hunnic_elite_tarkhan"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_hunnic_baganin"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_kushan">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_kushan_elite_companion"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_kushan_warrior"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_lakhmid">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_gyan_aspar"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_sassanid_azad_noble"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_langobard">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_langobard_wolf_champion"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_langobard_warrior"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_marcomannic">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_marcomannic_elite_guard"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_marcomannic_longspear_fighter"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_nordic">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_nordic_elite_huscarl"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_nordic_hirdman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_quadian">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_quadian_royal_horseman"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_quadian_footman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_salihid">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_gyan_aspar"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_sassanid_azad_noble"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_sarmatian">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sarmatian_elite_horsemaster"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_sarmatian_horse_archer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_sassanid">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_gyan_aspar"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_sassanid_azad_noble"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_saxon">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_saxon_royal_gesith"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_saxon_geoguth"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_slavic">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_slavic_elite_drugar"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_slavic_shieldbearer"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_tanukhid">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_sassanid_gyan_aspar"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_sassanid_azad_noble"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_vandal">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_vandal_elite_marauder"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_vandal_noble_raider"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="vassal_reward_troops_xionite">
+	<stacks>
+		<PartyTemplateStack min_value="1" max_value="1" troop="NPCCharacter.be_xionite_elite_cataphract"/>
+		<PartyTemplateStack min_value="5" max_value="5" troop="NPCCharacter.be_xionite_charger"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_alanian_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_alanian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_alemannic_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_alemannic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_armenian_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_armenian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_bosporan_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_bosporan"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_burgundian_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_burgundian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_caledonian_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_caledonian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_caucasian_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_caucasian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_eastroman_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_eastroman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_frankish_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_frankish"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_gothic_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_gothic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_hibernian_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_hibernian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_hunnic_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_hunnic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_kushan_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_kushan"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_lakhmid_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_lakhmid"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_langobard_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_langobard"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_marcomannic_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_marcomannic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_nordic_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_nordic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_quadian_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_quadian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_salihid_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_salihid"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_sarmatian_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_sarmatian"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_sassanid_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_sassanid"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_saxon_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_saxon"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_slavic_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_slavic"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_tanukhid_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_tanukhid"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_vandal_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_vandal"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_westroman_template">
+	<stacks>
+		<PartyTemplateStack min_value="8" max_value="14" troop="NPCCharacter.villager_westroman"/>
+	</stacks>
+</MBPartyTemplate>
+  <MBPartyTemplate id="villager_xionite_template">
+	<stacks>
+		<PartyTemplateStack min_value="15" max_value="30" troop="NPCCharacter.villager_xionite"/>
+	</stacks>
+</MBPartyTemplate>
+</partyTemplates>

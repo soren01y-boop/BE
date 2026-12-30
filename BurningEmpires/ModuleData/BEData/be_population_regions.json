@@ -1,0 +1,382 @@
+{
+  "_documentation": {
+    "splitReason": "Split from settlement totals because regional culture weights are reusable geographic data maintained independently from individual settlements.",
+    "relatedFiles": [
+      "be_initial_population.json",
+      "be_demographic_profiles.json",
+      "be_initial_religions.json"
+    ]
+  },
+  "dataVersion": 3,
+  "cultures": [
+    { "cultureId": "arab", "profileId": "roman_frontier", "cultureFamilyId": "arab_christian", "religionShares": {
+     "Islam": 0.97,
+     "NiceneChristianity": 0.03
+    }, "source": "Rashidun Caliphate calibration (this module)", "confidence": "Medium" },
+    {
+      "cultureId": "alanian",
+      "profileId": "steppe_migratory",
+      "cultureFamilyId": "iranian_nomad",
+      "religionShares": {
+        "SarmatianShamanism": 0.85,
+        "Tengrism": 0.15
+      },
+      "source": "AD374 regional calibration: Alanic steppe communities",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "alemannic",
+      "profileId": "germanic_settled",
+      "cultureFamilyId": "germanic",
+      "religionShares": {
+        "GermanicPaganism": 0.9,
+        "ArianChristianity": 0.1
+      },
+      "source": "AD374 regional calibration: upper Rhine Germanic communities",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "armenian",
+      "profileId": "caucasian_frontier",
+      "cultureFamilyId": "caucasian_christian",
+      "religionShares": {
+        "NiceneChristianity": 0.85,
+        "GraecoRomanPaganism": 0.15
+      },
+      "source": "AD374 Armenian highland calibration",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "bosporan",
+      "profileId": "eastern_urban",
+      "cultureFamilyId": "black_sea_hellenic",
+      "religionShares": {
+        "GraecoRomanPaganism": 0.75,
+        "NiceneChristianity": 0.25
+      },
+      "source": "AD374 Bosporan urban calibration",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "burgundian",
+      "profileId": "germanic_settled",
+      "cultureFamilyId": "germanic",
+      "religionShares": {
+        "GermanicPaganism": 0.9,
+        "ArianChristianity": 0.1
+      },
+      "source": "AD374 Germanic regional calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "caledonian",
+      "profileId": "northern_tribal",
+      "cultureFamilyId": "celtic",
+      "religionShares": {
+        "CelticPaganism": 1.0
+      },
+      "source": "AD374 northern Britain calibration",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "caucasian",
+      "profileId": "caucasian_frontier",
+      "cultureFamilyId": "caucasian_christian",
+      "religionShares": {
+        "NiceneChristianity": 0.8,
+        "Zoroastrianism": 0.2
+      },
+      "source": "AD374 Caucasus regional calibration",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "eastroman",
+      "profileId": "roman_core",
+      "cultureFamilyId": "roman",
+      "religionShares": {
+        "NiceneChristianity": 0.65,
+        "GraecoRomanPaganism": 0.35
+      },
+      "source": "Late Roman eastern provincial calibration",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "frankish",
+      "profileId": "germanic_settled",
+      "cultureFamilyId": "germanic",
+      "religionShares": {
+        "GermanicPaganism": 0.9,
+        "ArianChristianity": 0.1
+      },
+      "source": "AD374 lower Rhine Germanic calibration",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "gothic",
+      "profileId": "germanic_settled",
+      "cultureFamilyId": "germanic",
+      "religionShares": {
+        "ArianChristianity": 0.7,
+        "GermanicPaganism": 0.3
+      },
+      "source": "Fourth-century Gothic religious calibration",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "hibernian",
+      "profileId": "northern_tribal",
+      "cultureFamilyId": "celtic",
+      "religionShares": {
+        "CelticPaganism": 1.0
+      },
+      "source": "AD374 Hibernian calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "hunnic",
+      "profileId": "steppe_migratory",
+      "cultureFamilyId": "steppe",
+      "religionShares": {
+        "Tengrism": 0.9,
+        "SarmatianShamanism": 0.1
+      },
+      "source": "AD374 Pontic steppe calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "kushan",
+      "profileId": "central_asian_urban",
+      "cultureFamilyId": "central_asian",
+      "religionShares": {
+        "Buddhism": 0.7,
+        "Zoroastrianism": 0.2,
+        "Tengrism": 0.1
+      },
+      "source": "Late antique Bactrian and Kushan regional calibration",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "lakhmid",
+      "profileId": "roman_frontier",
+      "cultureFamilyId": "arab_christian",
+      "religionShares": {
+        "NiceneChristianity": 0.7,
+        "GraecoRomanPaganism": 0.3
+      },
+      "source": "AD374 Arabian frontier calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "langobard",
+      "profileId": "germanic_settled",
+      "cultureFamilyId": "germanic",
+      "religionShares": {
+        "GermanicPaganism": 0.9,
+        "ArianChristianity": 0.1
+      },
+      "source": "AD374 Germanic regional calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "marcomannic",
+      "profileId": "germanic_settled",
+      "cultureFamilyId": "germanic",
+      "religionShares": {
+        "ArianChristianity": 0.65,
+        "GermanicPaganism": 0.35
+      },
+      "source": "AD374 middle Danube calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "nordic",
+      "profileId": "northern_tribal",
+      "cultureFamilyId": "germanic",
+      "religionShares": {
+        "GermanicPaganism": 1.0
+      },
+      "source": "AD374 Scandinavian calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "quadian",
+      "profileId": "germanic_settled",
+      "cultureFamilyId": "germanic",
+      "religionShares": {
+        "GermanicPaganism": 0.85,
+        "ArianChristianity": 0.15
+      },
+      "source": "AD374 middle Danube calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "salihid",
+      "profileId": "roman_frontier",
+      "cultureFamilyId": "arab_christian",
+      "religionShares": {
+        "NiceneChristianity": 0.75,
+        "GraecoRomanPaganism": 0.25
+      },
+      "source": "AD374 Arabian frontier calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "sarmatian",
+      "profileId": "steppe_migratory",
+      "cultureFamilyId": "iranian_nomad",
+      "religionShares": {
+        "SarmatianShamanism": 0.9,
+        "Tengrism": 0.1
+      },
+      "source": "AD374 Sarmatian steppe calibration",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "sassanid",
+      "profileId": "eastern_urban",
+      "cultureFamilyId": "iranian",
+      "religionShares": {
+        "Zoroastrianism": 0.85,
+        "NiceneChristianity": 0.15
+      },
+      "source": "Late Sasanian regional calibration",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "saxon",
+      "profileId": "germanic_settled",
+      "cultureFamilyId": "germanic",
+      "religionShares": {
+        "GermanicPaganism": 1.0
+      },
+      "source": "AD374 North Sea Germanic calibration",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "slavic",
+      "profileId": "northern_tribal",
+      "cultureFamilyId": "slavic",
+      "religionShares": {
+        "SlavicPaganism": 0.95,
+        "BalticPaganism": 0.05
+      },
+      "source": "AD374 eastern European calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "tanukhid",
+      "profileId": "roman_frontier",
+      "cultureFamilyId": "arab_christian",
+      "religionShares": {
+        "NiceneChristianity": 0.7,
+        "GraecoRomanPaganism": 0.3
+      },
+      "source": "AD374 Arabian frontier calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "vandal",
+      "profileId": "germanic_settled",
+      "cultureFamilyId": "germanic",
+      "religionShares": {
+        "GermanicPaganism": 0.85,
+        "ArianChristianity": 0.15
+      },
+      "source": "AD374 Germanic regional calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "westroman",
+      "profileId": "roman_provincial",
+      "cultureFamilyId": "roman",
+      "religionShares": {
+        "NiceneChristianity": 0.55,
+        "GraecoRomanPaganism": 0.45
+      },
+      "source": "Late Roman western provincial calibration",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "xionite",
+      "profileId": "steppe_migratory",
+      "cultureFamilyId": "steppe",
+      "religionShares": {
+        "Tengrism": 0.85,
+        "Buddhism": 0.15
+      },
+      "source": "Late antique Central Asian calibration",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "mongol",
+      "profileId": "steppe_migratory",
+      "cultureFamilyId": "steppe",
+      "religionShares": {
+        "Tengrism": 0.6,
+        "SteppeShamanism": 0.2,
+        "Buddhism": 0.2
+      },
+      "source": "Mongol regional profile: Tengrism majority with a large Steppe Shamanism minority",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "misri",
+      "profileId": "roman_provincial",
+      "cultureFamilyId": "eastern",
+      "religionShares": {
+        "NiceneChristianity": 0.78,
+        "DonatistChristianity": 0.12,
+        "GraecoRomanPaganism": 0.07,
+        "ArianChristianity": 0.03
+      },
+      "source": "Egypt in the age of the caliphate: a Chalcedonian majority with a stubborn Miaphysite/Donatist-flavoured dissent, surviving temple cults in the Fayyum and the Thebaid, and a small Arian garrison remnant at Alexandria",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "berber",
+      "profileId": "steppe_migratory",
+      "cultureFamilyId": "african",
+      "religionShares": {
+        "BerberPaganism": 0.55,
+        "DonatistChristianity": 0.25,
+        "NiceneChristianity": 0.15,
+        "GraecoRomanPaganism": 0.05
+      },
+      "source": "Afriqiya 7-clan / 50,000-person gameplay proposal; not an ancient demographic estimate",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "afriqi",
+      "profileId": "roman_provincial",
+      "cultureFamilyId": "african",
+      "religionShares": {
+        "DonatistChristianity": 0.62,
+        "NiceneChristianity": 0.22,
+        "BerberPaganism": 0.11,
+        "GraecoRomanPaganism": 0.05
+      },
+      "source": "Africa Proconsularis: Donatism was born in these hills and stayed. The coast held a Nicene minority under the Byzantine church; the interior kept the old gods in the highlands.",
+      "confidence": "Medium"
+    },
+    {
+      "cultureId": "mapungubwe",
+      "profileId": "roman_provincial",
+      "cultureFamilyId": "southern_african",
+      "religionShares": {
+        "ShasheLimpopoSacredTradition": 1.0
+      },
+      "source": "Alternate-history gameplay calibration; religion is an explicitly labeled interpretive design based on sacred leadership/rainmaking scholarship, not a proven uniform creed.",
+      "confidence": "Low"
+    },
+    {
+      "cultureId": "finnic",
+      "profileId": "northern_tribal",
+      "cultureFamilyId": "finnic",
+      "religionShares": {
+        "UgricPaganism": 1.0
+      },
+      "source": "Finnic design",
+      "confidence": "Low"
+    }
+  ]
+}

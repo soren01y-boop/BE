@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Quest id="quest_2_sword_of_mars" title="{=BEQuest2Text001}'The Sword of Mars'" rewardGold="500" durationDays="365">
+
+	<Giver characterId="quest_npc_oricos" settlementId="town_sarmatian_uspe" locationId="tavern" spawn="true" repeatable="false" />
+
+	<OfferDialog>
+		<NpcLine text="{=BEQuest2Text002}Greetings, Traveller! Are you one of those 'adventurers', searching for the Sword of Mars too?" />
+		<PlayerOptions>
+			<Option text="{=BEQuest2Text003}What's this about? What exactly is the Sword of Mars?" returnToMenu="true">
+				<NpcLine text="{=BEQuest2Text004}So you haven't heard? A few days ago, a group of men visited this tavern, apparently they have found a clue about the location of the legendary Sword of Mars! It's an ancient legend about a divine weapon wielded by the Scythian kings. It is said that whoever carried it, through the sword of Mars supremacy in all wars was assured to him!" />
+			</Option>
+			<Option text="{=BEQuest2Text005}Do you know where these 'adventurers' were heading?" returnToMenu="true">
+				<NpcLine text="{=BEQuest2Text006}They've learned that the relic was buried with the last of the Scythian Kings, Kanites. Few know that those large mounds you see throughout the steppe, are actually ancient burial sites, but nobody knows where exactly King Kanites was buried. The adventurers apparently visited some mounds, but found nothing, and as far as I know, they were planning to travel westward..." />
+				<Actions>
+				</Actions>
+			</Option>
+			<Option text="{=BEQuest2Text007}Aye, i'd like to search for the Sword too! What's it to you?">
+				<NpcLine text="{=BEQuest2Text008}Thats a grand undertaking, were I younger myself, I'd join on your adventure! But someone like you will not be able to utilize such a magical artifact. If you find it, bring it back to me and I'll reveal it's secrets!" />
+				<Actions>
+					<Action type="StartQuest" />
+				</Actions>
+			</Option>
+			<Option text="{=BEQuest2Text009}No, i'm not interested...">
+			</Option>
+		</PlayerOptions>
+	</OfferDialog>
+
+	<AfterCompletedDialog>
+		<NpcLine text="{=BEQuest2Text010}You carry the Sword of Mars, you're destined for greatness!" />
+	</AfterCompletedDialog>
+
+	<Objectives>
+		<Objective id="retrieve_sword_of_mars" type="RetrieveItem" startOnAccept="true" itemId="be_unique_sword_of_mars_rusty" amount="1"
+				   logTitle="{=BEQuest2Text011}'The Sword of Mars' Part 1: Legacy of Scythia"
+				   logText="{=BEQuest2Text012}According to the legend, the Sword of Mars must be buried with the last king of the Scythians. I must explore ancient burial sites on the steppes to find the ancient blade.">
+		</Objective>
+
+		<Objective id="retrieve_item_sword_of_mars_iron" type="RetrieveItem" startOnAccept="false" itemId="iron" amount="5"
+				   logTitle="{=BEQuest2Text013}'The Sword of Mars' Part 2: The Rusty Blade"
+				   logText="{=BEQuest2Text014}The old sword's golden scabbard and handle is remarkably well preserved, but the iron blade is completely corroded. Oricos offered to forge a new blade for the sword, but he requires 5 Iron Ore to begin the work.">
+		</Objective>
+		
+		<Objective id="defeat_bandits_sword_of_mars" type="DefeatBandits" startOnAccept="false" amount="1"
+				   logTitle="{=BEQuest2Text015}'The Sword of Mars' Part 3: Payment in Blood"
+				   logText="{=BEQuest2Text016}As payment for the repairs, Oricos asked me to track down and defeat a party of Itimarians, steppe nomads from the north of the Tanais River, who had been raiding his caravans.">
+			<Params>
+				<Param key="banditFactionId" value="bandit_itimarians" />
+			</Params>
+		</Objective>
+
+		<Objective id="clear_hideout_sword_of_mars" type="ClearHideouts" startOnAccept="false" amount="3"
+				   logTitle="{=BEQuest2Text017}'The Sword of Mars' Part 4: Thief in the Night"
+				   logText="{=BEQuest2Text018}While i was in the north fighting, somebody broke into Oricos' workshop and stole the Sword of Mars! They must have taken it to one of their nearby hideouts! I must search 3 of these Steppe Bandit hideouts and return to Oricos.">
+			<Params>
+				<Param key="hideoutCultureId" value="steppe_bandits" />
+			</Params>
+		</Objective>
+
+		<Objective id="capture_prisoners_sword_of_mars" type="CapturePrisoners" startOnAccept="false" amount="6"
+				   logTitle="{=BEQuest2Text019}'The Sword of Mars' Part 5: Prisoners of Woe"
+				   logText="{=BEQuest2Text020}After an unsuccessful search, Oricos suggested a different approach; I must take a few steppe reavers prisoner for interrogation. One of them ought to know the man who stole the sword!">
+			<Params>
+				<Param key="amount" value="6" />
+				<Param key="characterId" value="steppe_bandits_chief"/>
+			</Params>
+		</Objective>
+
+		<Objective id="duel_maester_sword_of_mars" type="Duel" startOnAccept="false" duelTarget="quest_npc_spakos" onHorse="false"
+				   logTitle="{=BEQuest2Text021}'The Sword of Mars' Part 6: The Duel"
+				   logText="{=BEQuest2Text022}Spakos...The man who dishonorably took the Sword of Mars from me. I must confront him in the arena and show everyone that I am worthy to claim it!">
+			<Params>
+				<Param key="settlementId" value="town_sarmatian_uspe" />
+			</Params>
+		</Objective>
+	</Objectives>
+
+	<Dialogs>
+		<Dialog id="chain_to_retrieve_item_sword_of_mars_iron">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_oricos" />
+				<Condition type="QuestCompleted" invert="true" />
+				<Condition type="ObjectiveCompleted" objectiveId="retrieve_sword_of_mars" />
+				<Condition type="ObjectiveStarted" objectiveId="retrieve_item_sword_of_mars_iron" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest2Text023}Is that...The Sword of Mars? It's unbelievable! Long centuries have passed since this blade last tasted blood, you'll need a blacksmith to restore the sword to it's original glory! Fortunately for you, I'm the best blacksmith around!" />
+			<PlayerOptions>
+				<Option text="{=BEQuest2Text024}Yes, but the blade is completely rusted... can you repair it?">
+					<NpcLine text="{=BEQuest2Text025}You can forget the blade, I'll have to make a new one... However my latest shipment of smithing supplies never arrived, you'll have to provide that yourself; 5 pieces of Iron Ore should be enough." />
+					<Actions>
+						<Action type="RemoveItems" objectiveId="retrieve_sword_of_mars" />
+						<Action type="StartObjective" objectiveId="retrieve_item_sword_of_mars_iron" />
+					</Actions>
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+		
+		<Dialog id="chain_to_defeat_bandits_sword_of_mars">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_oricos" />
+				<Condition type="QuestCompleted" invert="true" />
+				<Condition type="ObjectiveCompleted" objectiveId="retrieve_item_sword_of_mars_iron" />
+				<Condition type="ObjectiveStarted" objectiveId="defeat_bandits_sword_of_mars" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest2Text026}Hello again! Do you have that iron for me?" />
+			<PlayerOptions>
+				<Option text="{=BEQuest2Text027}Yes, here it is! Now tell me, how much would it cost me to forge the new blade?">
+					<NpcLine text="{=BEQuest2Text028}I have something better in mind: Itimarian raiders have been looting my shipments for months. Let's say, you defeat one of their warbands and I'll repair the sword for you! This way you have the opportunity to show you're a capable fighter, worthy of the blade!" />
+					<Actions>
+						<Action type="RemoveItems" objectiveId="retrieve_item_sword_of_mars_iron" />
+						<Action type="StartObjective" objectiveId="defeat_bandits_sword_of_mars" />
+					</Actions>
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+		
+		<Dialog id="chain_to_clear_hideout_sword_of_mars">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_oricos" />
+				<Condition type="QuestCompleted" invert="true" />
+				<Condition type="ObjectiveCompleted" objectiveId="defeat_bandits_sword_of_mars" />
+				<Condition type="ObjectiveStarted" objectiveId="clear_hideout_sword_of_mars" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest2Text029}I have terrible news! The Sword is gone! The night after i finished assembling the reforged weapon, somebody broke into my workshop and stole it!" />
+			<PlayerOptions>
+				<Option text="{=BEQuest2Text030}What!? How could that happen? Nobody knew that you had it...right?">
+					<NpcLine text="{=BEQuest2Text031}Well, i may have told some people...But who could keep something like this a secret? It's the finest work I've ever done! Anyway, I have a trusted source who says the thief was the local 'representative' of a bandit gang that roams these steppes, he must have taken it to one of their hideouts!" />
+					<Actions>
+						<Action type="StartObjective" objectiveId="clear_hideout_sword_of_mars" />
+					</Actions>
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+		
+		<Dialog id="chain_to_capture_prisoners_sword_of_mars">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_oricos" />
+				<Condition type="QuestCompleted" invert="true" />
+				<Condition type="ObjectiveCompleted" objectiveId="clear_hideout_sword_of_mars" />
+				<Condition type="ObjectiveStarted" objectiveId="capture_prisoners_sword_of_mars" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest2Text032}Welcome back! I take your search was unsuccessful?" />
+			<PlayerOptions>
+				<Option text="{=BEQuest2Text033}Sadly, yes. Do you have any ideas where to search next?">
+					<NpcLine text="{=BEQuest2Text034}No, but perhaps there is someone else who might... if you could capture a few of the steppe bandit leaders alive, they might reveal the identity of this mysterious thief! Half a dozen of them ought to have one with the information we need..." />
+					<Actions>
+						<Action type="StartObjective" objectiveId="capture_prisoners_sword_of_mars" />
+					</Actions>
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+
+		<Dialog id="chain_to_duel_maester_sword_of_mars">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_oricos" />
+				<Condition type="QuestCompleted" invert="true" />
+				<Condition type="ObjectiveCompleted" objectiveId="capture_prisoners_sword_of_mars" />
+				<Condition type="ObjectiveStarted" objectiveId="duel_maester_sword_of_mars" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest2Text035}You've returned with some prisoners! I heard one of them already spoke of a name...Spakos. I know that man, he is one of the local arena champions! Spakos is an experienced warrior, and if he possesses the Sword of Mars, there's no telling what he's capable of!" />
+			<PlayerOptions>
+				<Option text="{=BEQuest2Text036}No matter. I shall kill him and take back what's mine!">
+					<NpcLine text="{=BEQuest2Text037}Yes, but remember; The Sword of Mars is a weapon of spiritual power, you must win it back in a fair fight! If you do, people will see that you're truly worthy of it's power! You must confront Spakos in the arena, in front of everyone to see!" />
+					<Actions>
+						<Action type="StartObjective" objectiveId="duel_maester_sword_of_mars" />
+					</Actions>
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+
+		<Dialog id="mission_in_progress_sword_of_mars">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_oricos" />
+				<Condition type="QuestCompleted" invert="true" />
+				<Condition type="ObjectiveCompleted" objectiveId="duel_maester_sword_of_mars" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest2Text038}I'm sure you still have things to do..." />
+			<PlayerOptions>
+				<Option text="{=BEQuest2Text039}True, i better get going.">
+					<NpcLine text="{=BEQuest2Text040}We'll meet again!" />
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+
+		<Dialog id="turn_in_quest_sword_of_mars">
+			<Conditions>
+				<Condition type="TalkToNpc" npcId="quest_npc_oricos" />
+				<Condition type="ObjectiveCompleted" objectiveId="duel_maester_sword_of_mars" />
+				<Condition type="QuestCompleted" invert="true" />
+			</Conditions>
+			<NpcLine text="{=BEQuest2Text041}What a fight that was! You're a true spiritual successor of the ancient Scythian Kings!" />
+			<PlayerOptions>
+				<Option text="{=BEQuest2Text042}Thank you Oricos, with this blade, i'll bring glorious conquest to those who stand in my way!">
+					<NpcLine text="{=BEQuest2Text043}And I wish you good luck in the wars to come! Here, take the Sword of Mars and a small purse of gold for the trouble I've caused. Goodbye friend!" />
+					<Actions>
+						<Action type="GiveRewards" />
+						<Action type="CompleteQuestSuccess" />
+					</Actions>
+				</Option>
+				<Option text="{=BEQuest2Text044}Thank you Oricos, with this blade, i'll achieve peace through strength and bring justice to those like Spakos!">
+					<NpcLine text="{=BEQuest2Text045}And I wish you good luck in the wars to come! Here, take the Sword of Mars and a small purse of gold for the trouble I've caused. Goodbye friend!" />
+					<Actions>
+						<Action type="GiveRewards" />
+						<Action type="CompleteQuestSuccess" />
+					</Actions>
+				</Option>
+			</PlayerOptions>
+		</Dialog>
+	</Dialogs>
+
+	<Rewards>
+    <Gold amount="500"/>
+    <Item id="be_unique_sword_of_mars" amount="1"/>
+    <Renown amount="100"/>
+    <Influence amount="100"/>
+	</Rewards>
+
+</Quest>

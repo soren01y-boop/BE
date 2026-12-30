@@ -1,0 +1,1205 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<base type="string">
+  <tags>
+    <tag language="Farsi"/>
+  </tags>
+  <strings>
+    <string id="AfricanHeroHeritageBoth" text="فرزند {FATHER} و {MOTHER} از یک خاندان میان مردم {CULTURE} است و {?GENDER}او{?}او{\?} با خدمت به خاندان و قلمرو برای خودش نامی دست‌وپا کرد."/>
+    <string id="AfricanHeroHeritageFather" text="فرزند {FATHER} از همان خاندان میان مردم {CULTURE} است و {?GENDER}او{?}او{\?} با خدمت به خاندان و قلمرو برای خودش نامی دست‌وپا کرد."/>
+    <string id="AfricanHeroHeritageMother" text="فرزند {MOTHER} از همان خاندان میان مردم {CULTURE} است و {?GENDER}او{?}او{\?} با خدمت به خاندان و قلمرو برای خودش نامی دست‌وپا کرد."/>
+    <string id="AfricanHeroHeritageNone" text="میان مردم {CULTURE} بزرگ شد و {?GENDER}او{?}او{\?} با خدمت به خاندان و قلمرو برای خودش نامی دست‌وپا کرد."/>
+    <string id="MongolClanStandingMinor" text="خاندانی که تازه به قدرت رسیده"/>
+    <string id="MongolClanStandingNoble" text="خاندانی از اشراف قدیمی"/>
+    <string id="MongolClanStandingNomad" text="خاندانی از اردوگاه‌های نمدی"/>
+    <string id="MongolCultureTermFallback" text="مغول"/>
+    <string id="MongolHeritageBoth" text="فرزند {FATHER} و {MOTHER} از یک خاندان است؛ {?GENDER}او{?}او{\?} کمانداری را بر زین اسب و شمارش گله را کنار آتش اردو آموخت."/>
+    <string id="MongolHeritageFather" text="فرزند {FATHER} از همان خاندان است؛ {?GENDER}او{?}او{\?} کمانداری را بر زین اسب و شمارش گله را کنار آتش اردو آموخت."/>
+    <string id="MongolHeritageMother" text="فرزند {MOTHER} از همان خاندان است؛ {?GENDER}او{?}او{\?} کمانداری را بر زین اسب و شمارش گله را کنار آتش اردو آموخت."/>
+    <string id="MongolHeritageNone" text="تیراندازی از روی زین و شمردن گله رو کنار آتیش اردوگاه یاد گرفت."/>
+    <string id="MongolHeroIntroJoin" text="{INTRO}{HERITAGE}"/>
+    <string id="MongolHeroIntroLeader" text="{NAME} سرپرست خاندان {CLAN_NAME} است؛ {CLAN_STANDING} از {FACTION_NAME}. "/>
+    <string id="MongolHeroIntroMember" text="{NAME} عضوی از خاندان {CLAN_NAME} است؛ {CLAN_STANDING} از {FACTION_NAME}. "/>
+    <string id="Settlements.Settlement.name.castle_east_kapisa" text="قلعه کاپیسا"/>
+    <string id="Settlements.Settlement.name.castle_east_makran" text="قلعه مکران"/>
+    <string id="Settlements.Settlement.name.castle_east_persepolis" text="قلعه پرسپولیس"/>
+    <string id="Settlements.Settlement.name.castle_ere_didyme" text="دیدیمه"/>
+    <string id="Settlements.Settlement.name.castle_ere_philoteras" text="قلعه فیلوترَس"/>
+    <string id="Settlements.Settlement.name.castle_ere_syene" text="قلعه سیِنه"/>
+    <string id="Settlements.Settlement.name.town_east_bastam" text="بسطام"/>
+    <string id="Settlements.Settlement.name.town_east_jahrom" text="جهرم"/>
+    <string id="Settlements.Settlement.name.town_east_sistan" text="سیستان"/>
+    <string id="Settlements.Settlement.name.town_ere_antinoopolis" text="آنتینوئوپولیس"/>
+    <string id="Settlements.Settlement.name.village_east_bastam_01" text="بسطام شمال غربی"/>
+    <string id="Settlements.Settlement.name.village_east_bastam_02" text="بسطام شمال شرقی"/>
+    <string id="Settlements.Settlement.name.village_east_jahrom_01" text="جهرم شمال غربی"/>
+    <string id="Settlements.Settlement.name.village_east_jahrom_02" text="جهرم شمال شرقی"/>
+    <string id="Settlements.Settlement.name.village_east_kapisa_01" text="کاپیسا شمال غربی"/>
+    <string id="Settlements.Settlement.name.village_east_kapisa_02" text="کاپیسا شمال شرقی"/>
+    <string id="Settlements.Settlement.name.village_east_makran_01" text="مکران شمال غربی"/>
+    <string id="Settlements.Settlement.name.village_east_makran_02" text="مکران شمال شرقی"/>
+    <string id="Settlements.Settlement.name.village_east_persepolis_01" text="پرسپولیس جنوبی"/>
+    <string id="Settlements.Settlement.name.village_east_persepolis_02" text="پرسپولیس شرقی"/>
+    <string id="Settlements.Settlement.name.village_east_sistan_01" text="سیستان غربی"/>
+    <string id="Settlements.Settlement.name.village_east_sistan_02" text="سیستان شمال غربی"/>
+    <string id="Settlements.Settlement.name.village_egy_abydos" text="آبیدوس"/>
+    <string id="Settlements.Settlement.name.village_egy_aphroditopolis" text="آفرودیتوپولیس"/>
+    <string id="Settlements.Settlement.name.village_egy_apollonopolis" text="آپولونوپولیس"/>
+    <string id="Settlements.Settlement.name.village_egy_bubastis" text="بوباستیس"/>
+    <string id="Settlements.Settlement.name.village_egy_herakleopolis" text="هراکلوپولیس"/>
+    <string id="Settlements.Settlement.name.village_egy_hermonthis" text="هرمونتیس"/>
+    <string id="Settlements.Settlement.name.village_egy_latopolis" text="لاتوپولیس"/>
+    <string id="Settlements.Settlement.name.village_egy_naukratis" text="نائوکراتیس"/>
+    <string id="Settlements.Settlement.name.village_egy_nechesia" text="نِکِسیا"/>
+    <string id="Settlements.Settlement.name.village_egy_ombos" text="اومبوس"/>
+    <string id="Settlements.Settlement.name.village_egy_philae" text="فیله"/>
+    <string id="Settlements.Settlement.name.village_egy_sais" text="سائیس"/>
+    <string id="Settlements.Settlement.name.village_egy_tanis" text="تانیس"/>
+    <string id="Settlements.Settlement.name.village_egy_trimithis" text="تریمیتیس"/>
+    <string id="Settlements.Settlement.name.village_egy_zawty" text="زاوتی"/>
+    <string id="Settlements.Settlement.name.village_mongol_almaliq_01" text="آلمالیق غربی"/>
+    <string id="Settlements.Settlement.name.village_mongol_almaliq_02" text="آلمالیق جنوب غربی"/>
+    <string id="Settlements.Settlement.name.village_mongol_almaliq_03" text="آلمالیق جنوب شرقی"/>
+    <string id="Settlements.Settlement.name.village_mongol_jand_01" text="جند شمال غربی"/>
+    <string id="Settlements.Settlement.name.village_mongol_jand_02" text="جند جنوب غربی"/>
+    <string id="Settlements.Settlement.name.village_mongol_jand_03" text="جند جنوبی"/>
+    <string id="Settlements.Settlement.name.village_mongol_karakorum_01" text="قراقوروم جنوبی"/>
+    <string id="Settlements.Settlement.name.village_mongol_karakorum_02" text="قراقوروم جنوب شرقی"/>
+    <string id="Settlements.Settlement.name.village_mongol_karakorum_03" text="قراقوروم شمال شرقی"/>
+    <string id="Settlements.Settlement.name.village_mongol_samarkand_01" text="سمرقند جنوبی"/>
+    <string id="Settlements.Settlement.name.village_mongol_samarkand_02" text="سمرقند جنوب شرقی"/>
+    <string id="Settlements.Settlement.name.village_mongol_samarkand_03" text="سمرقند شمال شرقی"/>
+    <string id="Village.description.village_east_bastam_01" text="آبادی کوچکی نزدیک بسطام که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_east_bastam_02" text="آبادی کوچکی نزدیک بسطام که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_east_jahrom_01" text="آبادی کوچکی نزدیک جهرم که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_east_jahrom_02" text="آبادی کوچکی نزدیک جهرم که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_east_kapisa_01" text="آبادی کوچکی نزدیک کاپیسا که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_east_kapisa_02" text="آبادی کوچکی نزدیک کاپیسا که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_east_makran_01" text="آبادی کوچکی نزدیک مکران که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_east_makran_02" text="آبادی کوچکی نزدیک مکران که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_east_persepolis_01" text="آبادی کوچکی نزدیک پرسپولیس که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_east_persepolis_02" text="آبادی کوچکی نزدیک پرسپولیس که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_east_sistan_01" text="آبادی کوچکی نزدیک سیستان که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_east_sistan_02" text="آبادی کوچکی نزدیک سیستان که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_mongol_almaliq_01" text="آبادی کوچکی نزدیک آلمالیق که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_mongol_almaliq_02" text="آبادی کوچکی نزدیک آلمالیق که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_mongol_almaliq_03" text="آبادی کوچکی نزدیک آلمالیق که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_mongol_jand_01" text="آبادی کوچکی نزدیک جند که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_mongol_jand_02" text="آبادی کوچکی نزدیک جند که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_mongol_jand_03" text="آبادی کوچکی نزدیک جند که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_mongol_karakorum_01" text="آبادی کوچکی نزدیک قراقوروم که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_mongol_karakorum_02" text="آبادی کوچکی نزدیک قراقوروم که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_mongol_karakorum_03" text="آبادی کوچکی نزدیک قراقوروم که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_mongol_samarkand_01" text="آبادی کوچکی نزدیک سمرقند که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_mongol_samarkand_02" text="آبادی کوچکی نزدیک سمرقند که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="Village.description.village_mongol_samarkand_03" text="آبادی کوچکی نزدیک سمرقند که به نواحی روستایی پیرامون خدمات می‌رساند."/>
+    <string id="afriqiya_kingdom_desc" text="قلمرویی قابل‌بازی که در این کارزار تاریخ جایگزین افریقیه، نومیدیا و تریپولیتانیا رو متحد می‌کنه؛ مرزها و ائتلاف سیاسیش طراحی بازی هستن، نه ادعای وجود دولتی تاریخی با همین مشخصات."/>
+    <string id="afriqiya_kingdom_name" text="پادشاهی آفریقا"/>
+    <string id="afriqiya_kingdom_short" text="پادشاهی آفریقا"/>
+    <string id="afriqiya_kingdom_title" text="پادشاهی آفریقا"/>
+    <string id="afriqiya_leader_austuriani_bio" text="شخصیت خیالی کارزار که برای خاندان ائتلاف آستوریانی ساخته شده؛ ادعا نمی‌شه این شخص از نظر تاریخی مستند باشه."/>
+    <string id="afriqiya_leader_austuriani_name" text="کابائون"/>
+    <string id="afriqiya_leader_cinithi_bio" text="شخصیت خیالی کارزار که برای خاندان کینیتی ساخته شده؛ ادعا نمی‌شه این شخص از نظر تاریخی مستند باشه."/>
+    <string id="afriqiya_leader_cinithi_name" text="یولیوس کینیتیوس"/>
+    <string id="afriqiya_leader_gaetuli_bio" text="شخصیت خیالی کارزار که برای خاندان گایتولی ساخته شده؛ ادعا نمی‌شه این شخص از نظر تاریخی مستند باشه."/>
+    <string id="afriqiya_leader_gaetuli_name" text="آفر یوگور"/>
+    <string id="afriqiya_leader_macae_bio" text="شخصیت خیالی کارزار که برای خاندان ماکایِ کینیپس ساخته شده؛ ادعا نمی‌شه این شخص از نظر تاریخی مستند باشه."/>
+    <string id="afriqiya_leader_macae_name" text="هانو ماکای"/>
+    <string id="afriqiya_leader_mauri_bio" text="شخصیت خیالی کارزار که برای خاندان مائوری ساخته شده؛ ادعا نمی‌شه این شخص از نظر تاریخی مستند باشه."/>
+    <string id="afriqiya_leader_mauri_name" text="ماستیس نوبل"/>
+    <string id="afriqiya_leader_numidae_bio" text="شخصیت خیالی کارزار که برای خاندان نومیدای ساخته شده؛ ادعا نمی‌شه این شخص از نظر تاریخی مستند باشه."/>
+    <string id="afriqiya_leader_numidae_name" text="یادر ماستانس"/>
+    <string id="afriqiya_site_desc_castle_afriqiya_bulla_regia" text="آبادی‌ای در افریقیه در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_castle_afriqiya_lambaesis" text="آبادی‌ای در نومیدیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_castle_afriqiya_oea" text="آبادی‌ای در تریپولیتانیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_castle_afriqiya_theveste" text="آبادی‌ای در نومیدیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_castle_afriqiya_zama" text="آبادی‌ای در افریقیه در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_town_afriqiya_cirta" text="آبادی‌ای در نومیدیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_town_afriqiya_hippo_regius" text="آبادی‌ای در نومیدیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_town_afriqiya_leptis_magna" text="آبادی‌ای در تریپولیتانیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_town_afriqiya_utica" text="آبادی‌ای در افریقیه در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_ammaedara" text="آبادی‌ای در نومیدیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_ghirza" text="آبادی‌ای در تریپولیتانیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_gholaia" text="آبادی‌ای در تریپولیتانیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_gigthis" text="آبادی‌ای در تریپولیتانیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_hadrumetum" text="آبادی‌ای در افریقیه در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_madauros" text="آبادی‌ای در نومیدیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_sabratha" text="آبادی‌ای در تریپولیتانیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_sufetula" text="آبادی‌ای در افریقیه در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_tacape" text="آبادی‌ای در تریپولیتانیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_thagaste" text="آبادی‌ای در نومیدیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_thamugadi" text="آبادی‌ای در نومیدیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_thuburbo_maius" text="آبادی‌ای در افریقیه در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_thugga" text="آبادی‌ای در افریقیه در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_thysdrus" text="آبادی‌ای در افریقیه در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="afriqiya_site_desc_village_afriqiya_tiddis" text="آبادی‌ای در نومیدیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
+    <string id="backstory_a.lord_companion_mongol_1" text="{=mongol_backstory_a_lord_companion_mongol_1}توی اردوگاهی از گله‌دارها به دنیا اومدم که دنبال علفزار کوچ می‌کرد. وقتی علف تموم شد، اردوگاه هم از هم پاشید."/>
+    <string id="backstory_a.lord_companion_mongol_2" text="{=mongol_backstory_a_lord_companion_mongol_2}پدرم دیده‌بان اردو بود و یادم داد زمین رو همون‌طور بخونم که بقیه آدما هوا رو می‌خونن."/>
+    <string id="backstory_a.spc_wanderer_mongol_0" text="{=mongol_backstory_a_spc_wanderer_mongol_0}کنار رود اونون توی یه چادر نمدی به دنیا اومدم. پدرم از اسب‌های خانی نگهداری می‌کرد که هم گله‌ش هزاران رأس داشت، هم سربازهاش هزاران نفر بودن. هنوز درست راه رفتن بلد نبودم که سوار اسب شدم."/>
+    <string id="backstory_a.spc_wanderer_mongol_1" text="{=mongol_backstory_a_spc_wanderer_mongol_1}مردم ما سالی دو بار کوچ می‌کردن و من دختری بودم که بعد از بوران هم می‌تونست راه‌های قدیمی رو پیدا کنه. یه کدخدا منو از عموم خرید تا برای گله‌دارهاش رد بزنم."/>
+    <string id="backstory_a.spc_wanderer_mongol_2" text="{=mongol_backstory_a_spc_wanderer_mongol_2}پدرم آهنگر بود و با یه گاری زغال و یه چکش دنبال اردو راه می‌افتاد. می‌تونست اسپاتا رو اون‌قدر تیز کنه که موی دستت رو بتراشه."/>
+    <string id="backstory_a.spc_wanderer_mongol_3" text="{=mongol_backstory_a_spc_wanderer_mongol_3}بین گله‌دارها بزرگ شدم و از سر نیاز تیراندازی یاد گرفتم، نه برای تفریح. یه گرگ زمستونی برادر کوچیکم رو گرفت و من قبل از اینکه از حرکت بایسته، سه تا تیر توی تنش نشوندم."/>
+    <string id="backstory_a.spc_wanderer_mongol_4" text="{=mongol_backstory_a_spc_wanderer_mongol_4}توی علفزارهای شمالی برای خاندانی اسب می‌چروندم که بیشتر از نیازش مرتع داشت. زندگی خوبی بود و من هم توی کارم مهارت داشتم."/>
+    <string id="backstory_b.lord_companion_mongol_1" text="{=mongol_backstory_b_lord_companion_mongol_1}رفتم خدمت خانی که دستمزد رو با اسب می‌داد. موقع گذشتن از رودخونه مرد و اسب‌هاش به پسرش رسید."/>
+    <string id="backstory_b.lord_companion_mongol_2" text="{=mongol_backstory_b_lord_companion_mongol_2}شش زمستون توی استپ باز رد غارتگرها رو گرفتم و فهمیدم صبر بیشتر از شجاعت آدم می‌کشه."/>
+    <string id="backstory_b.spc_wanderer_mongol_0" text="{=mongol_backstory_b_spc_wanderer_mongol_0}وقتی جنگ شروع شد، خاندان ما هم با اردو راه افتاد. ولی دشمن آدم همیشه روبه‌روش نیست. یه پاییز پدرم رو به قوریلتای فراخوندن و دیگه برنگشت؛ هنوز یخبندون محکم نشده بود که گله‌ش رو به مرد دیگه‌ای دادن."/>
+    <string id="backstory_b.spc_wanderer_mongol_1" text="{=mongol_backstory_b_spc_wanderer_mongol_1}گلهٔ دزدیده‌شده‌ش رو همراه با خود دزدها براش پیدا کردم. در عوض دستور داد کتکم بزنن، چون جلوی مهمون‌هاش دهن باز کرده بودم؛ می‌گفت ردیاب رو باید دید، نه شنید."/>
+    <string id="backstory_b.spc_wanderer_mongol_2" text="{=mongol_backstory_b_spc_wanderer_mongol_2}وقتی پدرم مرد، گاری رو بابت بدهی‌ای بردن که نمی‌دونستم داریم. هفده‌سالم بود و فقط حرفهٔ اونو بلد بودم، پس رفتم برای طلبکار کار کردم. سلاح‌هاش رو خیلی خوب می‌ساختم و از تک‌تکشون متنفر بودم."/>
+    <string id="backstory_b.spc_wanderer_mongol_3" text="{=mongol_backstory_b_spc_wanderer_mongol_3}بعد از اون خاندان هر جا جنگ بود منو می‌فرستاد. فهمیدم دستم آرومه و دلم هم آرومه؛ این دوتا کنار هم از تیرها باارزش‌ترن."/>
+    <string id="backstory_b.spc_wanderer_mongol_4" text="{=mongol_backstory_b_spc_wanderer_mongol_4}بعدش خانی از جنوب برای تصاحب علفزار اومد. خاندانم نصف ما رو فروخت تا نصف دیگه رو نگه داره و من هم جزو فروخته‌شده‌ها بودم. دو سال اسب‌های مردم دیگه رو می‌روندم."/>
+    <string id="backstory_c.lord_companion_mongol_1" text="{=mongol_backstory_c_lord_companion_mongol_1}با نه دستهٔ جنگی سوار شدم و از هر کدوم آدم‌هایی رو به خاک سپردم. خودم هنوز زنده‌م و این هم یه جور خوش‌شانسیه."/>
+    <string id="backstory_c.lord_companion_mongol_2" text="{=mongol_backstory_c_lord_companion_mongol_2}وقتی اردو به جون خودش افتاد، ترکش کردم. برام مهم نبود کدوم پسرعمو حق اون لقب رو داشت."/>
+    <string id="backstory_c.spc_wanderer_mongol_0" text="{=mongol_backstory_c_spc_wanderer_mongol_0}مردی که گله رو گرفت از برادرهای خود خاندانمون بود. من هم اینو بلند گفتم؛ وقتی اسمت هیچ ارزشی نداره، چنین کاری حماقته. از اون موقع برای سرم جایزه گذاشتن و مدام در حال فرارم."/>
+    <string id="backstory_c.spc_wanderer_mongol_1" text="{=mongol_backstory_c_spc_wanderer_mongol_1}برای همین شبانه با اسبی رفتم که راستش مال خودش بود. از اون موقع دارم یاد می‌گیرم قبل از اینکه کسی متوجه بشه، اسب چقدر می‌تونه منو دور کنه."/>
+    <string id="backstory_c.spc_wanderer_mongol_2" text="{=mongol_backstory_c_spc_wanderer_mongol_2}بعد دستهٔ جنگی اون مرد شکست خورد و من از اون خرابه بیرون اومدم؛ فقط چکش پدرم رو داشتم و چیز دیگه‌ای نبود که ارزش بردن داشته باشه."/>
+    <string id="backstory_c.spc_wanderer_mongol_3" text="{=mongol_backstory_c_spc_wanderer_mongol_3}اردو رو ترک کردم چون دیگه مهم نبود برای چی می‌جنگیم. تیری که بی‌دلیل رها بشه، بالاخره به خطا می‌ره."/>
+    <string id="backstory_c.spc_wanderer_mongol_4" text="{=mongol_backstory_c_spc_wanderer_mongol_4}وقتی اون معامله به هم خورد، وسط جنگی گیر افتادم که خودم انتخابش نکرده بودم. باید تصمیم می‌گرفتم با گله‌دارها فرار کنم یا بمونم و راه دیگه‌ای انتخاب کنم."/>
+    <string id="backstory_d.lord_companion_mongol_1" text="{=mongol_backstory_d_lord_companion_mongol_1}حالا دنبال لردی می‌گردم که سر قولش بمونه. چنین آدمی از اسب خوب هم کمیاب‌تر و باارزش‌تره."/>
+    <string id="backstory_d.lord_companion_mongol_2" text="{=mongol_backstory_d_lord_companion_mongol_2}جنگی می‌خوام که معنایی داشته باشه؛ یا دست‌کم لردی که دربارهٔ دلیل جنگیدن بهمون دروغ نگه."/>
+    <string id="backstory_d.spc_wanderer_mongol_0" text="{=mongol_backstory_d_spc_wanderer_mongol_0}کمونم رو آماده نگه می‌دارم و با دقت نشونه می‌گیرم؛ در خدمت لردی درمیام که براش مهم نباشه توی کدوم خاندان به دنیا اومدم. چند سوار زیر دستم بده تا نونم رو دربیارم."/>
+    <string id="backstory_d.spc_wanderer_mongol_1" text="{=mongol_backstory_d_spc_wanderer_mongol_1}زمین رو بهتر از اون می‌خونم که بیشتر مردها آسمون رو می‌خونن. اگه گروهت دیده‌بانی می‌خواد که هیچ‌وقت رد رو گم نمی‌کنه، پیداش کردی؛ البته به شرط اینکه دستمزد منصفانه باشه."/>
+    <string id="backstory_d.spc_wanderer_mongol_2" text="{=mongol_backstory_d_spc_wanderer_mongol_2}یه گروه با مردهایی بهم بده که تیغه‌های تیز می‌خوان؛ من هم تیز نگهشون می‌دارم. وقتی لازم باشه توی صف بایستم، از پس اون هم برمیام."/>
+    <string id="backstory_d.spc_wanderer_mongol_3" text="{=mongol_backstory_d_spc_wanderer_mongol_3}تیرم رو همون‌جا می‌زنم که نشون بدی و وقتی باد مناسب نباشه، رک بهت می‌گم. ارزش من همینه."/>
+    <string id="backstory_d.spc_wanderer_mongol_4" text="{=mongol_backstory_d_spc_wanderer_mongol_4}اسب‌ها رو بهتر از اون می‌شناسم که بیشتر مردها برادرهاشون رو می‌شناسن. یه گروه و یه اسب یدک بهم بده تا وقتی بقیه پیاده شدن، ستون تو هنوز حرکت کنه."/>
+    <string id="be_rashidun_medina" text="مدینه"/>
+    <string id="be_rashidun_umar_name" text="عمر بن خطاب"/>
+    <string id="be_village_rashidun_badr" text="بدر"/>
+    <string id="be_village_rashidun_quba" text="قبا"/>
+    <string id="castle_afriqiya_bulla_regia" text="قلعه بولا رجیا"/>
+    <string id="castle_afriqiya_lambaesis" text="قلعه لامبِسیس"/>
+    <string id="castle_afriqiya_oea" text="قلعه اوئا / طرابلس"/>
+    <string id="castle_afriqiya_theveste" text="قلعه تِوِسته"/>
+    <string id="castle_afriqiya_zama" text="قلعه زاما"/>
+    <string id="castle_mongol_almaliq" text="قلعه آلمالیق"/>
+    <string id="castle_mongol_beshbalik" text="قلعه بش‌بالغ"/>
+    <string id="castle_mongol_onon" text="قلعه اونون واچ"/>
+    <string id="castle_mongol_taraz" text="قلعه طراز"/>
+    <string id="clan_austuriani_desc" text="خاندانی قابل‌بازی و خیالی از ائتلاف آستوریانی در کارزار تاریخ جایگزین؛ این توضیح ادعایی دربارهٔ دودمان یا واحد سیاسی مستند نداره."/>
+    <string id="clan_austuriani_name" text="ائتلاف آستوریانی"/>
+    <string id="clan_cinithi_desc" text="خاندانی قابل‌بازی و خیالی از کینیتی در کارزار تاریخ جایگزین؛ این توضیح ادعایی دربارهٔ دودمان یا واحد سیاسی مستند نداره."/>
+    <string id="clan_cinithi_name" text="کینیتی"/>
+    <string id="clan_gaetuli_desc" text="خاندانی قابل‌بازی و خیالی از گایتولی در کارزار تاریخ جایگزین؛ این توضیح ادعایی دربارهٔ دودمان یا واحد سیاسی مستند نداره."/>
+    <string id="clan_gaetuli_name" text="گایتولی"/>
+    <string id="clan_macae_desc" text="خاندانی قابل‌بازی و خیالی از ماکایِ کینیپس در کارزار تاریخ جایگزین؛ این توضیح ادعایی دربارهٔ دودمان یا واحد سیاسی مستند نداره."/>
+    <string id="clan_macae_name" text="ماکایِ کینیپس"/>
+    <string id="clan_mauri_desc" text="خاندانی قابل‌بازی و خیالی از مائوری در کارزار تاریخ جایگزین؛ این توضیح ادعایی دربارهٔ دودمان یا واحد سیاسی مستند نداره."/>
+    <string id="clan_mauri_name" text="مائوری"/>
+    <string id="clan_mongol_malek_desc" text="خونگیراد: خاندانی که همسر خان، اولین متحدش و نیمی از افسرهاش رو به او داد. سرزمینش تا راه کاروانی سیردریا به اترار امتداد داره و همین اون رو از نظر اسب، خراج و ثروتی که می‌شه سرش چانه زد ثروتمندترین خاندان اولوس می‌کنه. در چادر خان زانو می‌زنه، اما داخل اردوگاه‌های خودش فقط به خودش پاسخ می‌ده."/>
+    <string id="clan_mongol_malek_name" text="خونگیراد"/>
+    <string id="clan_mongol_padeshah_desc" text="خاندان ارشد اولوس مغول؛ خاندان تموچین، خاقان. چراگاه‌های قدیمی اونون و کرولن، چهار دروازهٔ قراقوروم و حق سخن گفتن از طرف خان‌های درگذشته رو در اختیار داره. هر خاندان دیگهٔ اولوس جایگاهش رو با بورجیگین می‌سنجه و هر ازدواجی در اولوس در اصل بحثیه دربارهٔ نزدیکی به همین خاندان."/>
+    <string id="clan_mongol_padeshah_name" text="بورجیگین"/>
+    <string id="clan_numidae_desc" text="خاندانی قابل‌بازی و خیالی از نومیدای در کارزار تاریخ جایگزین؛ این توضیح ادعایی دربارهٔ دودمان یا واحد سیاسی مستند نداره."/>
+    <string id="clan_numidae_name" text="نومیدای"/>
+    <string id="egy_desc_town_egy_bahariya" text="شهر بازاری در واحهٔ بحریه که واحه‌های شمالی رو به درهٔ نیل پیوند می‌ده."/>
+    <string id="egy_desc_town_egy_marmarica" text="شهر بازاری در مسیرهای بیابان غربی، میان مصر و مرز مارماریکا."/>
+    <string id="egy_name_castle_egy_farafra" text="قلعه فرافرا"/>
+    <string id="egy_name_castle_egy_kysis" text="قلعه کیسیس"/>
+    <string id="egy_name_castle_egy_trimithis" text="قلعه تریمیتیس"/>
+    <string id="egy_name_town_egy_bahariya" text="پسوبتیس"/>
+    <string id="egy_name_town_egy_marmarica" text="مارماریکا"/>
+    <string id="egy_name_village_egy_abushaar" text="ابوشعار"/>
+    <string id="egy_name_village_egy_ain_dalla" text="عین داله"/>
+    <string id="egy_name_village_egy_antipyrgon" text="آنتی‌پیرگون"/>
+    <string id="egy_name_village_egy_aphrodites_oros" text="آفرودیتس اوروس"/>
+    <string id="egy_name_village_egy_apollonos_hydreuma" text="آپولونوس هیدرئوما"/>
+    <string id="egy_name_village_egy_bawiti" text="باویطی"/>
+    <string id="egy_name_village_egy_ghuweita" text="قصر الغویطه"/>
+    <string id="egy_name_village_egy_kainopolis" text="کاینوپولیس"/>
+    <string id="egy_name_village_egy_kalalat" text="کلالات"/>
+    <string id="egy_name_village_egy_kellis" text="کلیس"/>
+    <string id="egy_name_village_egy_leukos_limen" text="لئوکوْس لیمن"/>
+    <string id="egy_name_village_egy_manawir" text="عین مناور"/>
+    <string id="egy_name_village_egy_miqisba" text="قصر المقیصبه"/>
+    <string id="egy_name_village_egy_mut_dakhla" text="موط"/>
+    <string id="egy_name_village_egy_premnis" text="پِرِمنیس"/>
+    <string id="egy_name_village_egy_pselkis" text="پسِلکیس"/>
+    <string id="egy_name_village_egy_qasr_farafra" text="قصر فرافرا"/>
+    <string id="egy_name_village_egy_sikait" text="سیکایت"/>
+    <string id="egy_name_village_egy_talmis" text="تالمیس"/>
+    <string id="egy_name_village_egy_wadi_gemal" text="وادی جمال"/>
+    <string id="egy_name_village_egy_zygra" text="زیگرا"/>
+    <string id="finnic_clan_names_1" text="ناروان"/>
+    <string id="finnic_clan_names_2" text="لاوکیان"/>
+    <string id="finnic_clan_names_3" text="یاروان"/>
+    <string id="finnic_culture_name" text="فینیک"/>
+    <string id="finnic_female_names_1" text="ایلما"/>
+    <string id="finnic_female_names_2" text="آینا"/>
+    <string id="finnic_female_names_3" text="لمپی"/>
+    <string id="finnic_female_names_4" text="سینی"/>
+    <string id="finnic_female_names_5" text="کاینو"/>
+    <string id="finnic_female_names_6" text="آیلی"/>
+    <string id="finnic_female_names_7" text="هلمی"/>
+    <string id="finnic_female_names_8" text="ویِنو"/>
+    <string id="finnic_male_names_1" text="والتو"/>
+    <string id="finnic_male_names_2" text="آهتی"/>
+    <string id="finnic_male_names_3" text="کاوکو"/>
+    <string id="finnic_male_names_4" text="اونتو"/>
+    <string id="finnic_male_names_5" text="ایلاری"/>
+    <string id="finnic_male_names_6" text="ولی"/>
+    <string id="finnic_male_names_7" text="آیمو"/>
+    <string id="finnic_male_names_8" text="میلو"/>
+    <string id="geat_name_castle_geat_eikaborg" text="قلعه ایکابورگ"/>
+    <string id="geat_name_castle_geat_skjoldborg" text="قلعه شیلدبورگ"/>
+    <string id="geat_name_town_geat_bjornvik" text="بیورن‌ویک"/>
+    <string id="geat_name_town_geat_hrafnsholt" text="هرافنشولت"/>
+    <string id="geat_name_village_geat_bjornvik_01" text="اولوگردی"/>
+    <string id="geat_name_village_geat_bjornvik_02" text="واردال"/>
+    <string id="geat_name_village_geat_eikaborg_01" text="هرینگتون"/>
+    <string id="geat_name_village_geat_eikaborg_02" text="کلدبی"/>
+    <string id="geat_name_village_geat_hrafnsholt_01" text="کولد‌ویک"/>
+    <string id="geat_name_village_geat_hrafnsholt_02" text="هاوکادال"/>
+    <string id="geat_name_village_geat_skjoldborg_01" text="لیندولت"/>
+    <string id="geat_name_village_geat_skjoldborg_02" text="سوناولیر"/>
+    <string id="generic_backstory.lord_companion_mongol_1" text="{=mongol_generic_backstory_lord_companion_mongol_1}سواری از استپ که فعلاً به دستهٔ جنگی‌ای وابسته نیست و دنبال پرچمی شایسته می‌گرده."/>
+    <string id="generic_backstory.lord_companion_mongol_2" text="{=mongol_generic_backstory_lord_companion_mongol_2}کمانداری از استپ که فعلاً به دستهٔ جنگی‌ای وابسته نیست و دنبال لردی می‌گرده که ارزش پیروی داشته باشه."/>
+    <string id="generic_backstory.spc_wanderer_mongol_0" text="{=mongol_generic_backstory_spc_wanderer_mongol_0}کماندار سواره‌ای از استپم و دنبال لردی می‌گردم که سر قولش بمونه. چیز دیگه‌ای برای عرضه ندارم و قول دیگه‌ای هم نمی‌دم."/>
+    <string id="generic_backstory.spc_wanderer_mongol_1" text="{=mongol_generic_backstory_spc_wanderer_mongol_1}دیده‌بان مرغزارهای شرق هستم. ردها رو دنبال می‌کنم و دربارهٔ چیزی که می‌بینم دروغ نمی‌گم."/>
+    <string id="generic_backstory.spc_wanderer_mongol_2" text="{=mongol_generic_backstory_spc_wanderer_mongol_2}آهنگر اردوگاه‌های استپ هستم. اسب‌هات رو نعل می‌کنم و شمشیرهات رو تیز نگه می‌دارم."/>
+    <string id="generic_backstory.spc_wanderer_mongol_3" text="{=mongol_generic_backstory_spc_wanderer_mongol_3}شکارچی استپم. تیرم خطا نمی‌ره و دربارهٔ باد حقیقت رو بهت می‌گم."/>
+    <string id="generic_backstory.spc_wanderer_mongol_4" text="{=mongol_generic_backstory_spc_wanderer_mongol_4}اسب‌چران بودم. تنها چیزی که یاد گرفتم بهش اعتماد کنم، یه اسب خوب بود."/>
+    <string id="mapungubwe_castle_mapungubwe_limpopo" text="قلعه ریور گیت"/>
+    <string id="mapungubwe_castle_mapungubwe_mapela" text="قلعه ماپلا ریج"/>
+    <string id="mapungubwe_castle_mapungubwe_shashe" text="قلعه شاشه فورد"/>
+    <string id="mapungubwe_culture_desc" text="فرهنگی در تاریخ جایگزین که از جوامع حوضهٔ شاشه–لیمپوپو الهام گرفته: کشاورزی، گاوداری، آهنگری و مبادلهٔ دوردست. مپونگوبوه نامی مربوط به دوره‌ای باستان‌شناختیه که اینجا به‌عنوان عنوان کارزار به کار رفته؛ این فرهنگ در تاریخ سدهٔ چهارم مود به‌عنوان ملتی قرون‌وسطایی و بدون تغییر معرفی نمی‌شه."/>
+    <string id="mapungubwe_culture_name" text="مپونگوبوه"/>
+    <string id="mapungubwe_desc_castle_mapungubwe_limpopo" text="قلعهٔ دروازهٔ رود که راه‌های منتهی به گذرگاه‌های لیمپوپو رو در نقشهٔ کارزار امن می‌کنه."/>
+    <string id="mapungubwe_desc_castle_mapungubwe_mapela" text="دژ بالای تپه مشرف به راه‌های ورودی ماپلا در نقشهٔ کارزار."/>
+    <string id="mapungubwe_desc_castle_mapungubwe_shashe" text="قلعه‌ای در کارزار که از گذرگاه شاشه نگهبانی می‌کنه؛ مکان و استحکاماتش انتخاب‌های طراحی بازی هستن."/>
+    <string id="mapungubwe_desc_town_mapungubwe_east_market" text="شهری تجاری در شرق که به کاروان‌های گذری و آبادی‌های امتداد رود خدمات می‌رساند."/>
+    <string id="mapungubwe_desc_town_mapungubwe_hill" text="پایتخت سلطنتی بالای تپه در این چیدمان تاریخ جایگزین، با اقتدار آیینی، دسترسی به دربار و چشم‌انداز اصلی بر حوضهٔ رود."/>
+    <string id="mapungubwe_desc_town_mapungubwe_k2" text="مرکز بزرگ کشاورزی و مبادله که در کارزار نمایندهٔ سنت سکونت کی‌دو است."/>
+    <string id="mapungubwe_desc_town_mapungubwe_limpopo" text="بازار بزرگ کنار رود که محل تلاقی گله‌ها، غلات، کالاهای آهنی و تجارت دوردسته."/>
+    <string id="mapungubwe_desc_town_mapungubwe_mapela" text="بازار مستحکم بالای تپه که در این چیدمان تاریخ جایگزین تکیه‌گاه مسیر شمالیه."/>
+    <string id="mapungubwe_desc_town_mapungubwe_schroda" text="مرکز غربی تجارت و صنایع‌دستی که در کارزار به شبکه‌های سکونت قدیمی‌تر و مسیرهای رودخانه‌ای پیوند داره."/>
+    <string id="mapungubwe_desc_town_mapungubwe_shashe" text="شهر بازاری که گذرگاه شاشه و مسیرهای حمل‌ونقل فصلی اون رو کنترل می‌کنه."/>
+    <string id="mapungubwe_desc_village_mapungubwe_01" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_02" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_03" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_04" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_05" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_06" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_07" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_08" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_09" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_10" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_11" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_12" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_13" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_14" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_15" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_16" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_17" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_18" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_19" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_20" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_21" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_22" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_23" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_24" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_25" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_26" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_27" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_28" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_29" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_desc_village_mapungubwe_30" text="آبادی کوچکی برای گله‌داری و چرای فصلی که نیازهای بازار نزدیک را تأمین می‌کند؛ این توصیف، ساده‌سازی‌ای برای کارزار بازی است."/>
+    <string id="mapungubwe_lady_1_1_bio" text="نیادانی، شریک سیاسی فرمانروای خاندان ۱ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lady_1_1_name" text="نیادانی"/>
+    <string id="mapungubwe_lady_1_2_bio" text="تاریرو، دختر بالغ و عضو خاندان حاکم ۱ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lady_1_2_name" text="تاریرو"/>
+    <string id="mapungubwe_lady_2_1_bio" text="ووهوسی، شریک سیاسی فرمانروای خاندان ۲ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lady_2_1_name" text="ووهوسی"/>
+    <string id="mapungubwe_lady_2_2_bio" text="نیامیتی، دختر بالغ و عضو خاندان حاکم ۲ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lady_2_2_name" text="نیامیتی"/>
+    <string id="mapungubwe_lady_3_1_bio" text="نیاشا، شریک سیاسی فرمانروای خاندان ۳ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lady_3_1_name" text="نیاشا"/>
+    <string id="mapungubwe_lady_3_2_bio" text="نِکا، دختر بالغ و عضو خاندان حاکم ۳ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lady_3_2_name" text="نِکا"/>
+    <string id="mapungubwe_lady_4_1_bio" text="ندی‌وو، شریک سیاسی فرمانروای خاندان ۴ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lady_4_1_name" text="ندی‌وو"/>
+    <string id="mapungubwe_lady_4_2_bio" text="سفورا، دختر بالغ و عضو خاندان حاکم ۴ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lady_4_2_name" text="سفورا"/>
+    <string id="mapungubwe_lady_5_1_bio" text="تشیفیوا، شریک سیاسی فرمانروای خاندان ۵ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lady_5_1_name" text="تشیفیوا"/>
+    <string id="mapungubwe_lady_5_2_bio" text="ووکونی، دختر بالغ و عضو خاندان حاکم ۵ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lady_5_2_name" text="ووکونی"/>
+    <string id="mapungubwe_lady_6_1_bio" text="مونیای، شریک سیاسی فرمانروای خاندان ۶ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lady_6_1_name" text="مونیای"/>
+    <string id="mapungubwe_lady_6_2_bio" text="تشی‌لیدزی، دختر بالغ و عضو خاندان حاکم ۶ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lady_6_2_name" text="تشی‌لیدزی"/>
+    <string id="mapungubwe_lord_1_2_bio" text="موتوسی، وارث بالغ و عضو خاندان حاکم ۱ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lord_1_2_name" text="موتوسی"/>
+    <string id="mapungubwe_lord_2_2_bio" text="ماخوبله، وارث بالغ و عضو خاندان حاکم ۲ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lord_2_2_name" text="ماخوبله"/>
+    <string id="mapungubwe_lord_3_2_bio" text="نیالوبه، وارث بالغ و عضو خاندان حاکم ۳ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lord_3_2_name" text="نیالوبه"/>
+    <string id="mapungubwe_lord_4_2_bio" text="لوشاکا، وارث بالغ و عضو خاندان حاکم ۴ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lord_4_2_name" text="لوشاکا"/>
+    <string id="mapungubwe_lord_5_2_bio" text="تشیواسه، وارث بالغ و عضو خاندان حاکم ۵ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lord_5_2_name" text="تشیواسه"/>
+    <string id="mapungubwe_lord_6_2_bio" text="دووانی، وارث بالغ و عضو خاندان حاکم ۶ در کارزار خیالی تاریخ جایگزین مپونگوبوه."/>
+    <string id="mapungubwe_lord_6_2_name" text="دووانی"/>
+    <string id="mapungubwe_town_mapungubwe_east_market" text="ایسترن ریور مارکت"/>
+    <string id="mapungubwe_town_mapungubwe_hill" text="مپونگوبوه هیل"/>
+    <string id="mapungubwe_town_mapungubwe_k2" text="بامباندیانالو (کی‌دو)"/>
+    <string id="mapungubwe_town_mapungubwe_limpopo" text="گریت لیمپوپو مارکت"/>
+    <string id="mapungubwe_town_mapungubwe_mapela" text="ماپلا هیل مارکت"/>
+    <string id="mapungubwe_town_mapungubwe_schroda" text="شرودا"/>
+    <string id="mapungubwe_town_mapungubwe_shashe" text="شاشه فورد"/>
+    <string id="mapungubwe_village_mapungubwe_01" text="هیل‌فوت"/>
+    <string id="mapungubwe_village_mapungubwe_02" text="کلی‌بنک"/>
+    <string id="mapungubwe_village_mapungubwe_03" text="آپِر کَتِل گراوند"/>
+    <string id="mapungubwe_village_mapungubwe_04" text="کی‌دو گرین‌فیلد"/>
+    <string id="mapungubwe_village_mapungubwe_05" text="هِردکمپ"/>
+    <string id="mapungubwe_village_mapungubwe_06" text="نورت کی‌دو گاردنز"/>
+    <string id="mapungubwe_village_mapungubwe_07" text="شرودا ریدبنک"/>
+    <string id="mapungubwe_village_mapungubwe_08" text="اولد فورد"/>
+    <string id="mapungubwe_village_mapungubwe_09" text="میلت تِرِس"/>
+    <string id="mapungubwe_village_mapungubwe_10" text="ایست تِرِس"/>
+    <string id="mapungubwe_village_mapungubwe_11" text="آیرون‌ورکرز هملت"/>
+    <string id="mapungubwe_village_mapungubwe_12" text="ریج گاردنز"/>
+    <string id="mapungubwe_village_mapungubwe_13" text="آپِر شاشه فورد"/>
+    <string id="mapungubwe_village_mapungubwe_14" text="میلت ریج"/>
+    <string id="mapungubwe_village_mapungubwe_15" text="ریوربند"/>
+    <string id="mapungubwe_village_mapungubwe_16" text="لیمپوپو ایست بنک"/>
+    <string id="mapungubwe_village_mapungubwe_17" text="فری کمپ"/>
+    <string id="mapungubwe_village_mapungubwe_18" text="فلادپلین فارمز"/>
+    <string id="mapungubwe_village_mapungubwe_19" text="ایسترن مارکت گروو"/>
+    <string id="mapungubwe_village_mapungubwe_20" text="سالت تریل"/>
+    <string id="mapungubwe_village_mapungubwe_21" text="بوردر گاردنز"/>
+    <string id="mapungubwe_village_mapungubwe_22" text="شاشه نورث‌واچ"/>
+    <string id="mapungubwe_village_mapungubwe_23" text="فورد گرانری"/>
+    <string id="mapungubwe_village_mapungubwe_24" text="ریوربنک هِردز"/>
+    <string id="mapungubwe_village_mapungubwe_25" text="ماپلا ساوت اسلوپ"/>
+    <string id="mapungubwe_village_mapungubwe_26" text="استون ریج هملت"/>
+    <string id="mapungubwe_village_mapungubwe_27" text="آپِر اورچارد"/>
+    <string id="mapungubwe_village_mapungubwe_28" text="ریور گیت گاردن"/>
+    <string id="mapungubwe_village_mapungubwe_29" text="کینگز رود کمپ"/>
+    <string id="mapungubwe_village_mapungubwe_30" text="ایسترن گیت فیلدز"/>
+    <string id="mongol_ancestor_malek_father" text="چیلدو"/>
+    <string id="mongol_ancestor_malek_father_name" text="چیلدو"/>
+    <string id="mongol_ancestor_malek_mother" text="اغول"/>
+    <string id="mongol_ancestor_malek_mother_name" text="اغول"/>
+    <string id="mongol_ancestor_padeshah_father" text="بورته‌ای"/>
+    <string id="mongol_ancestor_padeshah_father_name" text="یسوگای"/>
+    <string id="mongol_ancestor_padeshah_mother" text="آلون"/>
+    <string id="mongol_ancestor_padeshah_mother_name" text="هوئلون"/>
+    <string id="mongol_backstory_a_lord_companion_mongol_1" text="توی اردوگاهی از گله‌دارها به دنیا اومدم که دنبال علفزار کوچ می‌کرد. وقتی علف تموم شد، اردوگاه هم از هم پاشید."/>
+    <string id="mongol_backstory_a_lord_companion_mongol_2" text="پدرم دیده‌بان اردو بود و یادم داد زمین رو همون‌طور بخونم که بقیه آدما هوا رو می‌خونن."/>
+    <string id="mongol_backstory_a_spc_wanderer_mongol_0" text="کنار رود اونون توی یه چادر نمدی به دنیا اومدم. پدرم از اسب‌های خانی نگهداری می‌کرد که هم گله‌ش هزاران رأس داشت، هم سربازهاش هزاران نفر بودن. هنوز درست راه رفتن بلد نبودم که سوار اسب شدم."/>
+    <string id="mongol_backstory_a_spc_wanderer_mongol_1" text="مردم ما سالی دو بار کوچ می‌کردن و من دختری بودم که بعد از بوران هم می‌تونست راه‌های قدیمی رو پیدا کنه. یه کدخدا منو از عموم خرید تا برای گله‌دارهاش رد بزنم."/>
+    <string id="mongol_backstory_a_spc_wanderer_mongol_2" text="پدرم آهنگر بود و با یه گاری زغال و یه چکش دنبال اردو راه می‌افتاد. می‌تونست اسپاتا رو اون‌قدر تیز کنه که موی دستت رو بتراشه."/>
+    <string id="mongol_backstory_a_spc_wanderer_mongol_3" text="بین گله‌دارها بزرگ شدم و از سر نیاز تیراندازی یاد گرفتم، نه برای تفریح. یه گرگ زمستونی برادر کوچیکم رو گرفت و من قبل از اینکه از حرکت بایسته، سه تا تیر توی تنش نشوندم."/>
+    <string id="mongol_backstory_a_spc_wanderer_mongol_4" text="توی علفزارهای شمالی برای خاندانی اسب می‌چروندم که بیشتر از نیازش مرتع داشت. زندگی خوبی بود و من هم توی کارم مهارت داشتم."/>
+    <string id="mongol_backstory_b_lord_companion_mongol_1" text="رفتم خدمت خانی که دستمزد رو با اسب می‌داد. موقع گذشتن از رودخونه مرد و اسب‌هاش به پسرش رسید."/>
+    <string id="mongol_backstory_b_lord_companion_mongol_2" text="شش زمستون توی استپ باز رد غارتگرها رو گرفتم و فهمیدم صبر بیشتر از شجاعت آدم می‌کشه."/>
+    <string id="mongol_backstory_b_spc_wanderer_mongol_0" text="وقتی جنگ شروع شد، خاندان ما هم با اردو راه افتاد. ولی دشمن آدم همیشه روبه‌روش نیست. یه پاییز پدرم رو به قوریلتای فراخوندن و دیگه برنگشت؛ هنوز یخبندون محکم نشده بود که گله‌ش رو به مرد دیگه‌ای دادن."/>
+    <string id="mongol_backstory_b_spc_wanderer_mongol_1" text="گلهٔ دزدیده‌شده‌ش رو همراه با خود دزدها براش پیدا کردم. در عوض دستور داد کتکم بزنن، چون جلوی مهمون‌هاش دهن باز کرده بودم؛ می‌گفت ردیاب رو باید دید، نه شنید."/>
+    <string id="mongol_backstory_b_spc_wanderer_mongol_2" text="وقتی پدرم مرد، گاری رو بابت بدهی‌ای بردن که نمی‌دونستم داریم. هفده‌سالم بود و فقط حرفهٔ اونو بلد بودم، پس رفتم برای طلبکار کار کردم. سلاح‌هاش رو خیلی خوب می‌ساختم و از تک‌تکشون متنفر بودم."/>
+    <string id="mongol_backstory_b_spc_wanderer_mongol_3" text="بعد از اون خاندان هر جا جنگ بود منو می‌فرستاد. فهمیدم دستم آرومه و دلم هم آرومه؛ این دوتا کنار هم از تیرها باارزش‌ترن."/>
+    <string id="mongol_backstory_b_spc_wanderer_mongol_4" text="بعدش خانی از جنوب برای تصاحب علفزار اومد. خاندانم نصف ما رو فروخت تا نصف دیگه رو نگه داره و من هم جزو فروخته‌شده‌ها بودم. دو سال اسب‌های مردم دیگه رو می‌روندم."/>
+    <string id="mongol_backstory_c_lord_companion_mongol_1" text="با نه دستهٔ جنگی سوار شدم و از هر کدوم آدم‌هایی رو به خاک سپردم. خودم هنوز زنده‌م و این هم یه جور خوش‌شانسیه."/>
+    <string id="mongol_backstory_c_lord_companion_mongol_2" text="وقتی اردو به جون خودش افتاد، ترکش کردم. برام مهم نبود کدوم پسرعمو حق اون لقب رو داشت."/>
+    <string id="mongol_backstory_c_spc_wanderer_mongol_0" text="مردی که گله رو گرفت از برادرهای خود خاندانمون بود. من هم اینو بلند گفتم؛ وقتی اسمت هیچ ارزشی نداره، چنین کاری حماقته. از اون موقع برای سرم جایزه گذاشتن و مدام در حال فرارم."/>
+    <string id="mongol_backstory_c_spc_wanderer_mongol_1" text="برای همین شبانه با اسبی رفتم که راستش مال خودش بود. از اون موقع دارم یاد می‌گیرم قبل از اینکه کسی متوجه بشه، اسب چقدر می‌تونه منو دور کنه."/>
+    <string id="mongol_backstory_c_spc_wanderer_mongol_2" text="بعد دستهٔ جنگی اون مرد شکست خورد و من از اون خرابه بیرون اومدم؛ فقط چکش پدرم رو داشتم و چیز دیگه‌ای نبود که ارزش بردن داشته باشه."/>
+    <string id="mongol_backstory_c_spc_wanderer_mongol_3" text="اردو رو ترک کردم چون دیگه مهم نبود برای چی می‌جنگیم. تیری که بی‌دلیل رها بشه، بالاخره به خطا می‌ره."/>
+    <string id="mongol_backstory_c_spc_wanderer_mongol_4" text="وقتی اون معامله به هم خورد، وسط جنگی گیر افتادم که خودم انتخابش نکرده بودم. باید تصمیم می‌گرفتم با گله‌دارها فرار کنم یا بمونم و راه دیگه‌ای انتخاب کنم."/>
+    <string id="mongol_backstory_d_lord_companion_mongol_1" text="حالا دنبال لردی می‌گردم که سر قولش بمونه. چنین آدمی از اسب خوب هم کمیاب‌تر و باارزش‌تره."/>
+    <string id="mongol_backstory_d_lord_companion_mongol_2" text="جنگی می‌خوام که معنایی داشته باشه؛ یا دست‌کم لردی که دربارهٔ دلیل جنگیدن بهمون دروغ نگه."/>
+    <string id="mongol_backstory_d_spc_wanderer_mongol_0" text="کمونم رو آماده نگه می‌دارم و با دقت نشونه می‌گیرم؛ در خدمت لردی درمیام که براش مهم نباشه توی کدوم خاندان به دنیا اومدم. چند سوار زیر دستم بده تا نونم رو دربیارم."/>
+    <string id="mongol_backstory_d_spc_wanderer_mongol_1" text="زمین رو بهتر از اون می‌خونم که بیشتر مردها آسمون رو می‌خونن. اگه گروهت دیده‌بانی می‌خواد که هیچ‌وقت رد رو گم نمی‌کنه، پیداش کردی؛ البته به شرط اینکه دستمزد منصفانه باشه."/>
+    <string id="mongol_backstory_d_spc_wanderer_mongol_2" text="یه گروه با مردهایی بهم بده که تیغه‌های تیز می‌خوان؛ من هم تیز نگهشون می‌دارم. وقتی لازم باشه توی صف بایستم، از پس اون هم برمیام."/>
+    <string id="mongol_backstory_d_spc_wanderer_mongol_3" text="تیرم رو همون‌جا می‌زنم که نشون بدی و وقتی باد مناسب نباشه، رک بهت می‌گم. ارزش من همینه."/>
+    <string id="mongol_backstory_d_spc_wanderer_mongol_4" text="اسب‌ها رو بهتر از اون می‌شناسم که بیشتر مردها برادرهاشون رو می‌شناسن. یه گروه و یه اسب یدک بهم بده تا وقتی بقیه پیاده شدن، ستون تو هنوز حرکت کنه."/>
+    <string id="mongol_chagatai" text="چغتای"/>
+    <string id="mongol_chagatai_description" text="اردوگاهی از گله‌دارها زیر کوه‌ها، جایی که چراگاه خوبه اما زمستونش نه. چادرهای نمدی، محل بستن اسب‌ها و چاهی که تعیین می‌کنه مرتع مال کیه."/>
+    <string id="mongol_culture_description" text="خاندان‌های مغول از استپ شرقی سوار می‌شن: کمانداران سواره‌ای که از روی زین می‌جنگن، گله‌دارهایی که ثروتشون رو با اسب و گوسفند می‌شمرن و اردویی که از یک خان فرمان می‌بره. ارزش هر مرد به قول و کمانش و اسب‌هاییه که می‌تونه پرورش بده؛ ارزش هر خاندان به پیمان‌هاییه که نگه می‌داره. زمستون رو در اردوگاه نمدی و تابستون رو در مرتع بلند می‌گذرونن و بین این دو فصل به شهرهای لبهٔ علفزار حمله می‌کنن، تجارت می‌کنن و خراج می‌گیرن."/>
+    <string id="mongol_culture_name" text="مغول"/>
+    <string id="mongol_elite_archer" text="کماندار زبدهٔ مغول"/>
+    <string id="mongol_elite_guardsman" text="نگهبان زبدهٔ مغول"/>
+    <string id="mongol_elite_spearman" text="نیزه‌دار زبدهٔ مغول"/>
+    <string id="mongol_empire_description" text="اولوس مغول‌ها، مردم چادرهای نمدی. قبیله‌ها از دره‌های اونون و کرولن پشت سر تموچین سوار شدن؛ او کرائیت، نایمان و مرکیت رو شکست داد و در سال ببر روی نمد سفید به‌عنوان خان همهٔ چادرنشین‌ها بالا برده شد. اسب و کمان ثروتشه، خاندان قانونشه و اردوگاه لشکر پایتختشه: مردمی که با فصل‌ها کوچ می‌کنن و از سرزمین‌های یکجانشینی که ازشون می‌گذرن خراج می‌گیرن. بالای سرشون آسمان آبی جاودانه‌ست و زیر پاشون دریای علف."/>
+    <string id="mongol_empire_name" text="اولوس مغول"/>
+    <string id="mongol_empire_short" text="اردوی مغول"/>
+    <string id="mongol_empire_title" text="اولوس مغول"/>
+    <string id="mongol_encyclopedia_mongol_ancestor_malek_father" text="نیای گرگ آبی از مرکیت‌ها که نخستین اسب‌های خاندان از اون گرفته شد."/>
+    <string id="mongol_encyclopedia_mongol_ancestor_malek_mother" text="نیای گرگ آبی و مادر دودمان خاندان."/>
+    <string id="mongol_encyclopedia_mongol_ancestor_padeshah_father" text="نیای بورجیگین که از گرگ آبی و آهوی زرد زاده شد."/>
+    <string id="mongol_encyclopedia_mongol_ancestor_padeshah_mother" text="نیای بورجیگین؛ بیوه‌ای که می‌گن پسرهاش رو از پرتویی از نور باردار شد."/>
+    <string id="mongol_encyclopedia_mongol_malek" text="نویانِ گرگ آبی و رئیس خاندانی که به حفظ صلح خان سوگند خورده."/>
+    <string id="mongol_encyclopedia_mongol_malek_brother" text="نویانِ گرگ آبی و فرماندهٔ جنگی سوارهای خاندان."/>
+    <string id="mongol_encyclopedia_mongol_malek_sister" text="بیکی گرگ آبی."/>
+    <string id="mongol_encyclopedia_mongol_malek_son" text="بیکی و وارث گرگ آبی که با اسب‌سواری و کمانداری بزرگ شده."/>
+    <string id="mongol_encyclopedia_mongol_malek_spouse" text="خاتونِ گرگ آبی که از گله‌های خاندان و پیوندهای زناشویی اون نگهداری می‌کنه."/>
+    <string id="mongol_encyclopedia_mongol_padeshah" text="خان مغول‌ها و لرد دریای علف از اونون تا اورخون."/>
+    <string id="mongol_encyclopedia_mongol_padeshah_brother" text="نویان، برادر خان و نیرومندترین کماندار بورجیگین."/>
+    <string id="mongol_encyclopedia_mongol_padeshah_daughter" text="بیکی خاندان تموچین که برای پیوند دادن مردمی شکست‌خورده به اردو، به ازدواج داده شد."/>
+    <string id="mongol_encyclopedia_mongol_padeshah_sister" text="بیکی بورجیگین و خواهر خان."/>
+    <string id="mongol_encyclopedia_mongol_padeshah_spouse" text="خاتون مغول‌ها از خاندان خونگیراد و همسر تموچین از سال حملهٔ مرکیت‌ها."/>
+    <string id="mongol_foot_archer" text="کماندار پیادهٔ مغول"/>
+    <string id="mongol_generic_backstory_lord_companion_mongol_1" text="سواری از استپ که فعلاً به دستهٔ جنگی‌ای وابسته نیست و دنبال پرچمی شایسته می‌گرده."/>
+    <string id="mongol_generic_backstory_lord_companion_mongol_2" text="کمانداری از استپ که فعلاً به دستهٔ جنگی‌ای وابسته نیست و دنبال لردی می‌گرده که ارزش پیروی داشته باشه."/>
+    <string id="mongol_generic_backstory_spc_wanderer_mongol_0" text="کماندار سواره‌ای از استپم و دنبال لردی می‌گردم که سر قولش بمونه. چیز دیگه‌ای برای عرضه ندارم و قول دیگه‌ای هم نمی‌دم."/>
+    <string id="mongol_generic_backstory_spc_wanderer_mongol_1" text="دیده‌بان مرغزارهای شرق هستم. ردها رو دنبال می‌کنم و دربارهٔ چیزی که می‌بینم دروغ نمی‌گم."/>
+    <string id="mongol_generic_backstory_spc_wanderer_mongol_2" text="آهنگر اردوگاه‌های استپ هستم. اسب‌هات رو نعل می‌کنم و شمشیرهات رو تیز نگه می‌دارم."/>
+    <string id="mongol_generic_backstory_spc_wanderer_mongol_3" text="شکارچی استپم. تیرم خطا نمی‌ره و دربارهٔ باد حقیقت رو بهت می‌گم."/>
+    <string id="mongol_generic_backstory_spc_wanderer_mongol_4" text="اسب‌چران بودم. تنها چیزی که یاد گرفتم بهش اعتماد کنم، یه اسب خوب بود."/>
+    <string id="mongol_guard_spearman" text="نیزه‌دار گارد مغول"/>
+    <string id="mongol_hara" text="هارا"/>
+    <string id="mongol_hara_description" text="چند چادر و آغلی سنگی در پای پشته‌ای کوتاه. علف کم و اسب‌ها مقاومن و مردهاش پیش از هر چیز به سوارکاری شناخته می‌شن."/>
+    <string id="mongol_heavy_archer" text="کماندار سنگین مغول"/>
+    <string id="mongol_heavy_lancer" text="نیزه‌سوار سنگین مغول"/>
+    <string id="mongol_heavy_spearman" text="نیزه‌دار سنگین مغول"/>
+    <string id="mongol_karakorum" text="قراقوروم"/>
+    <string id="mongol_karakorum_description" text="اردوگاهی که به شهر تبدیل شد. قراقوروم جاییه که اورخون از خانگای بیرون می‌آد و هر بهار اردو با نمد و اسب و خراج به اونجا سرازیر می‌شه. دیواری نداره؛ چهار دروازه رو به چهار سوی دنیا داره و پشتشون دربار خود خان، آهنگرها، کاروان‌سراها و نیایشگاهی برای هر دینیه که بازرگان‌ها می‌آرن."/>
+    <string id="mongol_khara" text="خارا"/>
+    <string id="mongol_khara_description" text="خاک سیاه و آب سیاه: اردوگاه گله‌دارها در لبهٔ شوره‌زار. خانواده‌هاش سالی دو بار کوچ می‌کنن و تقریباً چیزی از خودشون به جا نمی‌ذارن."/>
+    <string id="mongol_kucha" text="قلعه کوچا"/>
+    <string id="mongol_kucha_description" text="کوچا در لبهٔ شمالی تکله‌مکان قرار داره؛ واحه‌ای از باغ‌ها و کانال‌های آبیاری در جادهٔ ابریشم. مردمش کشاورز و کاروان‌دارن و قلعه‌اش گذرگاه‌های حوضهٔ تاریم رو زیر نظر داره. هر که کوچا رو داشته باشه، جادهٔ شرق رو در اختیار داره."/>
+    <string id="mongol_lord_companion_mongol_1_name" text="بوخاس"/>
+    <string id="mongol_lord_companion_mongol_2_name" text="سوار"/>
+    <string id="mongol_malek_brother" text="طغرل"/>
+    <string id="mongol_malek_brother_name" text="طغرل"/>
+    <string id="mongol_malek_name" text="دی سچن"/>
+    <string id="mongol_malek_sister" text="خوغاغچین"/>
+    <string id="mongol_malek_sister_name" text="خوغاغچین"/>
+    <string id="mongol_malek_son_name" text="آنچن"/>
+    <string id="mongol_malek_spouse_name" text="چوتان"/>
+    <string id="mongol_marksman" text="تیرانداز ماهر مغول"/>
+    <string id="mongol_militia_archer" text="کماندار شبه‌نظامی مغول"/>
+    <string id="mongol_militia_spearman" text="نیزه‌دار شبه‌نظامی مغول"/>
+    <string id="mongol_mongol_malek" text="ملک"/>
+    <string id="mongol_mongol_malek_son" text="تیمور"/>
+    <string id="mongol_mongol_malek_spouse" text="تونگالاق"/>
+    <string id="mongol_mongol_padeshah" text="پادشاه"/>
+    <string id="mongol_mongol_padeshah_daughter" text="اویون"/>
+    <string id="mongol_mongol_padeshah_spouse" text="ساران"/>
+    <string id="mongol_name_clan_000" text="بورجیگین"/>
+    <string id="mongol_name_clan_001" text="خونگیراد"/>
+    <string id="mongol_name_clan_002" text="اونگیرات"/>
+    <string id="mongol_name_clan_003" text="کرائیت"/>
+    <string id="mongol_name_clan_004" text="نایمان"/>
+    <string id="mongol_name_clan_005" text="مرکیت"/>
+    <string id="mongol_name_clan_006" text="تاتار"/>
+    <string id="mongol_name_clan_007" text="جلایر"/>
+    <string id="mongol_name_clan_008" text="قونقوتان"/>
+    <string id="mongol_name_clan_009" text="بایائوت"/>
+    <string id="mongol_name_clan_010" text="بسود"/>
+    <string id="mongol_name_clan_011" text="سولدوس"/>
+    <string id="mongol_name_clan_012" text="قیات"/>
+    <string id="mongol_name_clan_013" text="جاداران"/>
+    <string id="mongol_name_clan_014" text="برلاس"/>
+    <string id="mongol_name_clan_015" text="ارولات"/>
+    <string id="mongol_name_clan_016" text="خوشین"/>
+    <string id="mongol_name_clan_017" text="سالجیئوت"/>
+    <string id="mongol_name_clan_018" text="اوروأوت"/>
+    <string id="mongol_name_clan_019" text="مانغوت"/>
+    <string id="mongol_name_clan_020" text="دوغلات"/>
+    <string id="mongol_name_clan_021" text="تایچیئوت"/>
+    <string id="mongol_name_clan_022" text="اولخونوت"/>
+    <string id="mongol_name_clan_023" text="ایدرکین"/>
+    <string id="mongol_name_clan_024" text="بایید"/>
+    <string id="mongol_name_clan_025" text="اویراط"/>
+    <string id="mongol_name_clan_026" text="بارگوت"/>
+    <string id="mongol_name_clan_027" text="کورولاس"/>
+    <string id="mongol_name_clan_028" text="ساخائوت"/>
+    <string id="mongol_name_clan_029" text="قاتاگین"/>
+    <string id="mongol_name_clan_030" text="دوربن"/>
+    <string id="mongol_name_clan_031" text="خوین"/>
+    <string id="mongol_name_clan_032" text="الجیگین"/>
+    <string id="mongol_name_clan_033" text="گورلوس"/>
+    <string id="mongol_name_clan_034" text="خونگیتان"/>
+    <string id="mongol_name_clan_035" text="نوکوز"/>
+    <string id="mongol_name_clan_036" text="اویغور"/>
+    <string id="mongol_name_clan_037" text="اونگود"/>
+    <string id="mongol_name_clan_038" text="قبچاق"/>
+    <string id="mongol_name_clan_039" text="قانقلی"/>
+    <string id="mongol_name_female_000" text="بورته"/>
+    <string id="mongol_name_female_001" text="خوجین"/>
+    <string id="mongol_name_female_002" text="کولگن"/>
+    <string id="mongol_name_female_003" text="تولون"/>
+    <string id="mongol_name_female_004" text="تمولون"/>
+    <string id="mongol_name_female_005" text="سرغقتانی"/>
+    <string id="mongol_name_female_006" text="تورگنه"/>
+    <string id="mongol_name_female_007" text="اغول قایمیش"/>
+    <string id="mongol_name_female_008" text="دوقوز خاتون"/>
+    <string id="mongol_name_female_009" text="اورقینا"/>
+    <string id="mongol_name_female_010" text="سویوک"/>
+    <string id="mongol_name_female_011" text="ایلاک"/>
+    <string id="mongol_name_female_012" text="آلاقا"/>
+    <string id="mongol_name_female_013" text="قتلغ"/>
+    <string id="mongol_name_female_014" text="اوربای"/>
+    <string id="mongol_name_female_015" text="طغوس"/>
+    <string id="mongol_name_female_016" text="آل آلتون"/>
+    <string id="mongol_name_female_017" text="بویان"/>
+    <string id="mongol_name_female_018" text="چچئیگن"/>
+    <string id="mongol_name_female_019" text="آلان قوا"/>
+    <string id="mongol_name_female_020" text="خوغاغچین"/>
+    <string id="mongol_name_female_021" text="قواقچین"/>
+    <string id="mongol_name_female_022" text="ایباقا"/>
+    <string id="mongol_name_female_023" text="خولان"/>
+    <string id="mongol_name_female_024" text="یسوی"/>
+    <string id="mongol_name_female_025" text="یسوگن"/>
+    <string id="mongol_name_female_026" text="ساران"/>
+    <string id="mongol_name_female_027" text="بوراقچین"/>
+    <string id="mongol_name_female_028" text="نامبوی"/>
+    <string id="mongol_name_female_029" text="چابی"/>
+    <string id="mongol_name_female_030" text="نانچاب"/>
+    <string id="mongol_name_female_031" text="تگولن"/>
+    <string id="mongol_name_female_032" text="بایالون"/>
+    <string id="mongol_name_female_033" text="توقوقان"/>
+    <string id="mongol_name_female_034" text="ساتی"/>
+    <string id="mongol_name_female_035" text="بوزان"/>
+    <string id="mongol_name_female_036" text="اویون"/>
+    <string id="mongol_name_female_037" text="تورومتای"/>
+    <string id="mongol_name_female_038" text="بولوقان"/>
+    <string id="mongol_name_female_039" text="قولون"/>
+    <string id="mongol_name_female_040" text="بکی"/>
+    <string id="mongol_name_female_041" text="آلتانی"/>
+    <string id="mongol_name_female_042" text="شیراخان"/>
+    <string id="mongol_name_female_043" text="ابوسکون"/>
+    <string id="mongol_name_female_044" text="خوتولون"/>
+    <string id="mongol_name_female_045" text="اورغانا"/>
+    <string id="mongol_name_female_046" text="ژیگار"/>
+    <string id="mongol_name_female_047" text="قتلغ نگار"/>
+    <string id="mongol_name_female_048" text="اغول توقمیش"/>
+    <string id="mongol_name_female_049" text="قتلغ سلطان"/>
+    <string id="mongol_name_female_050" text="بوداشیری"/>
+    <string id="mongol_name_female_051" text="داگی"/>
+    <string id="mongol_name_female_052" text="رادناشیری"/>
+    <string id="mongol_name_female_053" text="بابوچین"/>
+    <string id="mongol_name_female_054" text="سوگشیلی"/>
+    <string id="mongol_name_female_055" text="موناخا"/>
+    <string id="mongol_name_female_056" text="شیرین"/>
+    <string id="mongol_name_female_057" text="مایلایتی"/>
+    <string id="mongol_name_female_058" text="ژنگه"/>
+    <string id="mongol_name_female_059" text="بایبولات"/>
+    <string id="mongol_name_female_060" text="سورن"/>
+    <string id="mongol_name_female_061" text="نوموغان"/>
+    <string id="mongol_name_female_062" text="ایسن"/>
+    <string id="mongol_name_female_063" text="ترخان"/>
+    <string id="mongol_name_female_064" text="آلامتای"/>
+    <string id="mongol_name_female_065" text="چوبوی"/>
+    <string id="mongol_name_female_066" text="یوراک"/>
+    <string id="mongol_name_female_067" text="قوتوغان"/>
+    <string id="mongol_name_female_068" text="توگان"/>
+    <string id="mongol_name_female_069" text="ساربان"/>
+    <string id="mongol_name_female_070" text="بارقوجین"/>
+    <string id="mongol_name_female_071" text="چوتان"/>
+    <string id="mongol_name_female_072" text="داییر"/>
+    <string id="mongol_name_female_073" text="ابگِی"/>
+    <string id="mongol_name_female_074" text="گوربلجین"/>
+    <string id="mongol_name_female_075" text="اولگاث"/>
+    <string id="mongol_name_female_076" text="قتلغ"/>
+    <string id="mongol_name_female_077" text="ساتی بیگ"/>
+    <string id="mongol_name_female_078" text="دوندی"/>
+    <string id="mongol_name_female_079" text="ایل قتلغ"/>
+    <string id="mongol_name_female_080" text="تاگا"/>
+    <string id="mongol_name_female_081" text="سارو"/>
+    <string id="mongol_name_female_082" text="ارپا"/>
+    <string id="mongol_name_female_083" text="ملیکا"/>
+    <string id="mongol_name_female_084" text="خانزاده"/>
+    <string id="mongol_name_female_085" text="سوینچ"/>
+    <string id="mongol_name_female_086" text="قطب"/>
+    <string id="mongol_name_female_087" text="نیگورا"/>
+    <string id="mongol_name_female_088" text="تومان"/>
+    <string id="mongol_name_female_089" text="آق سوتون"/>
+    <string id="mongol_name_female_090" text="خان سلطان"/>
+    <string id="mongol_name_female_091" text="توغان سلطان"/>
+    <string id="mongol_name_female_092" text="ایلچی"/>
+    <string id="mongol_name_female_093" text="جورچین"/>
+    <string id="mongol_name_female_094" text="خاداگان"/>
+    <string id="mongol_name_female_095" text="اغول"/>
+    <string id="mongol_name_female_096" text="قاداگان"/>
+    <string id="mongol_name_female_097" text="سرخاغانی"/>
+    <string id="mongol_name_female_098" text="نومولون"/>
+    <string id="mongol_name_female_099" text="چچگن"/>
+    <string id="mongol_name_female_100" text="تارخوتای"/>
+    <string id="mongol_name_female_101" text="اوجین"/>
+    <string id="mongol_name_female_102" text="یسوی خاتون"/>
+    <string id="mongol_name_female_103" text="بورتای"/>
+    <string id="mongol_name_female_104" text="خوجین بکی"/>
+    <string id="mongol_name_female_105" text="تمولن"/>
+    <string id="mongol_name_female_106" text="آلاخای"/>
+    <string id="mongol_name_female_107" text="بخی"/>
+    <string id="mongol_name_female_108" text="چلچک"/>
+    <string id="mongol_name_female_109" text="دوقوز"/>
+    <string id="mongol_name_female_110" text="ارگنه"/>
+    <string id="mongol_name_female_111" text="گوربسو"/>
+    <string id="mongol_name_female_112" text="ایباکا"/>
+    <string id="mongol_name_female_113" text="خوتوغ"/>
+    <string id="mongol_name_female_114" text="موگه"/>
+    <string id="mongol_name_female_115" text="اغول‌بک"/>
+    <string id="mongol_name_female_116" text="قوتوق"/>
+    <string id="mongol_name_female_117" text="اولان"/>
+    <string id="mongol_name_female_118" text="یسوی بکی"/>
+    <string id="mongol_name_female_119" text="زولا"/>
+    <string id="mongol_name_female_120" text="بارس‌بیکا"/>
+    <string id="mongol_name_female_121" text="چچک"/>
+    <string id="mongol_name_female_122" text="خانیم"/>
+    <string id="mongol_name_female_123" text="توتار"/>
+    <string id="mongol_name_female_124" text="تنگا"/>
+    <string id="mongol_name_female_125" text="گوهرشاد"/>
+    <string id="mongol_name_female_126" text="سرای ملک"/>
+    <string id="mongol_name_female_127" text="تومان آغا"/>
+    <string id="mongol_name_female_128" text="بی‌بی خانم"/>
+    <string id="mongol_name_female_129" text="شاد ملک"/>
+    <string id="mongol_name_female_130" text="توکال"/>
+    <string id="mongol_name_female_131" text="سوین بیگ"/>
+    <string id="mongol_name_female_132" text="ملیکات"/>
+    <string id="mongol_name_female_133" text="بکی سلطان"/>
+    <string id="mongol_name_female_134" text="خانزاده بیگم"/>
+    <string id="mongol_name_female_135" text="اغول تگین"/>
+    <string id="mongol_name_female_136" text="تغلق"/>
+    <string id="mongol_name_female_137" text="اولجای"/>
+    <string id="mongol_name_female_138" text="سلطان خاتون"/>
+    <string id="mongol_name_female_139" text="آلتین"/>
+    <string id="mongol_name_female_140" text="قتلغ بگی"/>
+    <string id="mongol_name_female_141" text="ارگنه خاتون"/>
+    <string id="mongol_name_female_142" text="بکی تگین"/>
+    <string id="mongol_name_female_143" text="آلاقای بکی"/>
+    <string id="mongol_name_female_144" text="تومان خاتون"/>
+    <string id="mongol_name_female_145" text="سوینچ خاتون"/>
+    <string id="mongol_name_female_146" text="اولجای خاتون"/>
+    <string id="mongol_name_female_147" text="قتلغ سلطان خانم"/>
+    <string id="mongol_name_female_148" text="تغلق سلطان"/>
+    <string id="mongol_name_female_149" text="خانزاده خاتون"/>
+    <string id="mongol_name_male_000" text="تموچین"/>
+    <string id="mongol_name_male_001" text="جوچی"/>
+    <string id="mongol_name_male_002" text="چغتای"/>
+    <string id="mongol_name_male_003" text="اوگتای"/>
+    <string id="mongol_name_male_004" text="تولوی"/>
+    <string id="mongol_name_male_005" text="گیوک"/>
+    <string id="mongol_name_male_006" text="قوبیلای"/>
+    <string id="mongol_name_male_007" text="منگو"/>
+    <string id="mongol_name_male_008" text="اریق بوکه"/>
+    <string id="mongol_name_male_009" text="باتو"/>
+    <string id="mongol_name_male_010" text="برکه"/>
+    <string id="mongol_name_male_011" text="سرتاق"/>
+    <string id="mongol_name_male_012" text="اوردا"/>
+    <string id="mongol_name_male_013" text="شیبان"/>
+    <string id="mongol_name_male_014" text="توقتوا"/>
+    <string id="mongol_name_male_015" text="بویروق"/>
+    <string id="mongol_name_male_016" text="کوتن"/>
+    <string id="mongol_name_male_017" text="اولاغچی"/>
+    <string id="mongol_name_male_018" text="تودا منگو"/>
+    <string id="mongol_name_male_019" text="توله بوقا"/>
+    <string id="mongol_name_male_020" text="غازان"/>
+    <string id="mongol_name_male_021" text="اولجایتو"/>
+    <string id="mongol_name_male_022" text="ابوسعید"/>
+    <string id="mongol_name_male_023" text="ارپا کئون"/>
+    <string id="mongol_name_male_024" text="تیمور"/>
+    <string id="mongol_name_male_025" text="پیرمحمد"/>
+    <string id="mongol_name_male_026" text="شاهرخ"/>
+    <string id="mongol_name_male_027" text="الغ‌بیگ"/>
+    <string id="mongol_name_male_028" text="بایسنقر"/>
+    <string id="mongol_name_male_029" text="ابراهیم سلطان"/>
+    <string id="mongol_name_male_030" text="علاءالدوله"/>
+    <string id="mongol_name_male_031" text="سلیمان"/>
+    <string id="mongol_name_male_032" text="انوشیروان"/>
+    <string id="mongol_name_male_033" text="نوگای"/>
+    <string id="mongol_name_male_034" text="توقتا"/>
+    <string id="mongol_name_male_035" text="اوزبگ"/>
+    <string id="mongol_name_male_036" text="جانی‌بیگ"/>
+    <string id="mongol_name_male_037" text="بردی‌بیگ"/>
+    <string id="mongol_name_male_038" text="مامای"/>
+    <string id="mongol_name_male_039" text="ادیگو"/>
+    <string id="mongol_name_male_040" text="بودونچار"/>
+    <string id="mongol_name_male_041" text="خابول"/>
+    <string id="mongol_name_male_042" text="بارتان"/>
+    <string id="mongol_name_male_043" text="خوتولا"/>
+    <string id="mongol_name_male_044" text="قوتولا"/>
+    <string id="mongol_name_male_045" text="امباغای"/>
+    <string id="mongol_name_male_046" text="قوتوغو"/>
+    <string id="mongol_name_male_047" text="یلوی"/>
+    <string id="mongol_name_male_048" text="دوبون مرگن"/>
+    <string id="mongol_name_male_049" text="بای شینقور"/>
+    <string id="mongol_name_male_050" text="تومبینای"/>
+    <string id="mongol_name_male_051" text="خادو"/>
+    <string id="mongol_name_male_052" text="قیدو"/>
+    <string id="mongol_name_male_053" text="قادان"/>
+    <string id="mongol_name_male_054" text="اوقونا"/>
+    <string id="mongol_name_male_055" text="ستسِی"/>
+    <string id="mongol_name_male_056" text="شیبان"/>
+    <string id="mongol_name_male_057" text="چیمبای"/>
+    <string id="mongol_name_male_058" text="سوبوتای"/>
+    <string id="mongol_name_male_059" text="جبه"/>
+    <string id="mongol_name_male_060" text="موقالی"/>
+    <string id="mongol_name_male_061" text="بوروقول"/>
+    <string id="mongol_name_male_062" text="چیلاون"/>
+    <string id="mongol_name_male_063" text="بوروغول"/>
+    <string id="mongol_name_male_064" text="سرخاغ"/>
+    <string id="mongol_name_male_065" text="جلمه"/>
+    <string id="mongol_name_male_066" text="قوبیلای"/>
+    <string id="mongol_name_male_067" text="نایاآ"/>
+    <string id="mongol_name_male_068" text="توغاچار"/>
+    <string id="mongol_name_male_069" text="چورماغان"/>
+    <string id="mongol_name_male_070" text="بایجو"/>
+    <string id="mongol_name_male_071" text="الجیگیدای"/>
+    <string id="mongol_name_male_072" text="جبار"/>
+    <string id="mongol_name_male_073" text="کیت‌بوقا"/>
+    <string id="mongol_name_male_074" text="نیکودار"/>
+    <string id="mongol_name_male_075" text="قتلغ"/>
+    <string id="mongol_name_male_076" text="ارغون"/>
+    <string id="mongol_name_male_077" text="تگودار"/>
+    <string id="mongol_name_male_078" text="طغا"/>
+    <string id="mongol_name_male_079" text="جاموقا"/>
+    <string id="mongol_name_male_080" text="طغرل"/>
+    <string id="mongol_name_male_081" text="سنگگوم"/>
+    <string id="mongol_name_male_082" text="ایلقا"/>
+    <string id="mongol_name_male_083" text="خوییلدار"/>
+    <string id="mongol_name_male_084" text="قادا"/>
+    <string id="mongol_name_male_085" text="دایدوک"/>
+    <string id="mongol_name_male_086" text="یکه چلتی"/>
+    <string id="mongol_name_male_087" text="دی سچن"/>
+    <string id="mongol_name_male_088" text="شیگی قوتوقو"/>
+    <string id="mongol_name_male_089" text="دای‌دالیخو"/>
+    <string id="mongol_name_male_090" text="یلو چوچای"/>
+    <string id="mongol_name_male_091" text="ایدگِی"/>
+    <string id="mongol_name_male_092" text="بالا"/>
+    <string id="mongol_name_male_093" text="چینقای"/>
+    <string id="mongol_name_male_094" text="محمود یلاواچ"/>
+    <string id="mongol_name_male_095" text="مسعود بیگ"/>
+    <string id="mongol_name_male_096" text="کورگوز"/>
+    <string id="mongol_name_male_097" text="قتلغ تیمور"/>
+    <string id="mongol_name_male_098" text="بوجیر"/>
+    <string id="mongol_name_male_099" text="بولاد"/>
+    <string id="mongol_name_male_100" text="پولاد"/>
+    <string id="mongol_name_male_101" text="اسماعیل"/>
+    <string id="mongol_name_male_102" text="بایان"/>
+    <string id="mongol_name_male_103" text="آجو"/>
+    <string id="mongol_name_male_104" text="یسوگای"/>
+    <string id="mongol_name_male_105" text="چیلدو"/>
+    <string id="mongol_name_male_106" text="قَسار"/>
+    <string id="mongol_name_male_107" text="بلگوتای"/>
+    <string id="mongol_name_male_108" text="تموگه"/>
+    <string id="mongol_name_male_109" text="اوچگین"/>
+    <string id="mongol_name_male_110" text="آلتان"/>
+    <string id="mongol_name_male_111" text="خوچار"/>
+    <string id="mongol_name_male_112" text="ساچا بکی"/>
+    <string id="mongol_name_male_113" text="تارقودای"/>
+    <string id="mongol_name_male_114" text="مونگگتو"/>
+    <string id="mongol_name_male_115" text="بوگونوتای"/>
+    <string id="mongol_name_male_116" text="چیلگر"/>
+    <string id="mongol_name_male_117" text="بکتور"/>
+    <string id="mongol_name_male_118" text="قواقچین"/>
+    <string id="mongol_name_male_119" text="خورچی"/>
+    <string id="mongol_name_male_120" text="اوسون"/>
+    <string id="mongol_name_male_121" text="قوبیلای خوجه"/>
+    <string id="mongol_name_male_122" text="جورچیدای"/>
+    <string id="mongol_name_male_123" text="آلچی"/>
+    <string id="mongol_name_male_124" text="توغان"/>
+    <string id="mongol_name_male_125" text="چغان"/>
+    <string id="mongol_name_male_126" text="آرقای"/>
+    <string id="mongol_name_male_127" text="بالا چارلو"/>
+    <string id="mongol_name_male_128" text="چارلو"/>
+    <string id="mongol_name_male_129" text="دوربِی"/>
+    <string id="mongol_name_male_130" text="اریق خایا"/>
+    <string id="mongol_name_male_131" text="نوموقان"/>
+    <string id="mongol_name_male_132" text="کامالا"/>
+    <string id="mongol_name_male_133" text="تیمور بوقا"/>
+    <string id="mongol_name_male_134" text="سنگگا"/>
+    <string id="mongol_name_male_135" text="ایل تیمور"/>
+    <string id="mongol_name_male_136" text="توقتوآ"/>
+    <string id="mongol_name_male_137" text="بایان مرکید"/>
+    <string id="mongol_name_male_138" text="کوکه تیمور"/>
+    <string id="mongol_name_male_139" text="چغان تیمور"/>
+    <string id="mongol_name_male_140" text="ایسن تیمور"/>
+    <string id="mongol_name_male_141" text="ناغاچو"/>
+    <string id="mongol_name_male_142" text="کوسالا"/>
+    <string id="mongol_name_male_143" text="طغ تیمور"/>
+    <string id="mongol_name_male_144" text="ایرینجینبال"/>
+    <string id="mongol_name_male_145" text="شوندی"/>
+    <string id="mongol_name_male_146" text="آیوشیریدرا"/>
+    <string id="mongol_name_male_147" text="بیلیگتو"/>
+    <string id="mongol_name_male_148" text="ماندول"/>
+    <string id="mongol_name_male_149" text="آگبارجین"/>
+    <string id="mongol_npc_armed_trader" text="بازرگان مسلح"/>
+    <string id="mongol_npc_caravan_master" text="کاروان‌سالار"/>
+    <string id="mongol_npc_caravan_rider" text="سوار کاروان"/>
+    <string id="mongol_npc_herder" text="گله‌دار"/>
+    <string id="mongol_npc_herder_woman" text="گله‌دار زن"/>
+    <string id="mongol_npc_townswoman" text="شهروند زن"/>
+    <string id="mongol_npc_veteran_caravan_rider" text="سوار کارکشتهٔ کاروان"/>
+    <string id="mongol_otrar" text="اترار"/>
+    <string id="mongol_otrar_description" text="اترار از جایی در کنار سیردریا نگهبانی می‌کنه که راه کاروانی خوارزم به استپ می‌رسه. دیوارهاش گلیه و ثروتش از عوارض ابریشم، نقره و کاروان‌های میان جنوب یکجانشین و علفزاره. شهری در دست خاندانی که وفاداریش رو با مالیاتی که می‌فرسته می‌سنجن."/>
+    <string id="mongol_padeshah_brother" text="قَسار"/>
+    <string id="mongol_padeshah_brother_name" text="قَسار"/>
+    <string id="mongol_padeshah_daughter_name" text="آلاخای"/>
+    <string id="mongol_padeshah_name" text="تموچین"/>
+    <string id="mongol_padeshah_sister" text="تمولون"/>
+    <string id="mongol_padeshah_sister_name" text="تمولون"/>
+    <string id="mongol_padeshah_spouse_name" text="بورته"/>
+    <string id="mongol_padeshah_title" text="خان"/>
+    <string id="mongol_prebackstory_lord_companion_mongol_1" text="سواری با زینی شکسته از تپه‌های شمالی پایین اومد؛ دیگه خاندانی هم نداشت که ازش اسم ببره."/>
+    <string id="mongol_prebackstory_lord_companion_mongol_2" text="چوب این کمونی که دستمه رو از درختی بریدن که دیگه سر پا نیست."/>
+    <string id="mongol_prebackstory_spc_wanderer_mongol_0" text="برات می‌گم. داستان کوتاهیه، ولی آسون نیست."/>
+    <string id="mongol_prebackstory_spc_wanderer_mongol_1" text="بشین. شراب اینجا بده، ولی داستان من از اون بدتره."/>
+    <string id="mongol_prebackstory_spc_wanderer_mongol_2" text="می‌خوای داستانم رو بشنوی؟ اول یه جام پر برام بخر."/>
+    <string id="mongol_prebackstory_spc_wanderer_mongol_3" text="خیلی کم درباره‌ش حرف می‌زنم. فقط همین یه بار می‌گم."/>
+    <string id="mongol_prebackstory_spc_wanderer_mongol_4" text="آره. داستان مردیه که اسب‌هاش زیادی بودن."/>
+    <string id="mongol_response_1_lord_companion_mongol_1" text="اگه منو بپذیری، همراهت میام."/>
+    <string id="mongol_response_1_lord_companion_mongol_2" text="پرچمت به کارم میاد. زیر اون می‌جنگم."/>
+    <string id="mongol_response_1_spc_wanderer_mongol_0" text="از دست دادن خانواده به این شکل خیلی سخته."/>
+    <string id="mongol_response_1_spc_wanderer_mongol_1" text="راه خودت رو انتخاب کردی. این که خجالت نداره."/>
+    <string id="mongol_response_1_spc_wanderer_mongol_2" text="فولاد از دستی پیروی می‌کنه که کارش رو بلده. چیز درستی رو نگه داشتی."/>
+    <string id="mongol_response_1_spc_wanderer_mongol_3" text="وجدان آسوده از ترکش پر باارزش‌تره."/>
+    <string id="mongol_response_1_spc_wanderer_mongol_4" text="تو انتخابت رو کردی. بیشتر آدما فقط حرفش رو می‌زنن."/>
+    <string id="mongol_response_2_lord_companion_mongol_1" text="فقط بگو تا زیر پرچمت راه بیفتم."/>
+    <string id="mongol_response_2_lord_companion_mongol_2" text="فعلاً در خدمتم."/>
+    <string id="mongol_response_2_spc_wanderer_mongol_0" text="کسی که توی قوریلتای نظرش رو بی‌پرده می‌گه، نباید از دست دادن سرش تعجب کنه."/>
+    <string id="mongol_response_2_spc_wanderer_mongol_1" text="اسب دزدی بالاخره اسب دزدیه."/>
+    <string id="mongol_response_2_spc_wanderer_mongol_2" text="آهنگر بی‌کوره فقط مردیه که چکش دستشه."/>
+    <string id="mongol_response_2_spc_wanderer_mongol_3" text="کمون نمی‌پرسه دعوا سر چیه."/>
+    <string id="mongol_response_2_spc_wanderer_mongol_4" text="فروخته شدن افتخاری نداره؛ افتخار توی کاریه که بعدش می‌کنی."/>
+    <string id="mongol_ruler_title" text="خان"/>
+    <string id="mongol_salkhit" text="سالخیت"/>
+    <string id="mongol_salkhit_description" text="روستایی بادخورده در علفزار باز. مردمش گوسفند و چند اسب نگه می‌دارن و خراج لردشون رو با پشم و جوان‌هایی می‌دن که هر بهار همراه اردوش سوار می‌شن."/>
+    <string id="mongol_sassanian_culture_name" text="ایرانی"/>
+    <string id="mongol_sharpshooter" text="تیرانداز ماهر مغول"/>
+    <string id="mongol_spearman" text="نیزه‌دار مغول"/>
+    <string id="mongol_temple_door" text="در"/>
+    <string id="mongol_temple_name" text="نیایشگاه"/>
+    <string id="mongol_temple_priest" text="خام"/>
+    <string id="mongol_town_militia" text="شبه‌نظامی شهر مغول"/>
+    <string id="mongol_troop_mongol_cataphract" text="کاتافراکت مغول"/>
+    <string id="mongol_troop_mongol_elite_cataphract" text="کاتافراکت نخبهٔ مغول"/>
+    <string id="mongol_troop_mongol_elite_horse_archer" text="کماندار سوارهٔ نخبهٔ مغول"/>
+    <string id="mongol_troop_mongol_heavy_vanguard" text="پیشتاز سنگین مغول"/>
+    <string id="mongol_troop_mongol_horse_archer" text="کماندار سوارهٔ مغول"/>
+    <string id="mongol_troop_mongol_hunter" text="شکارچی مغول"/>
+    <string id="mongol_troop_mongol_lancer" text="نیزه‌سوار مغول"/>
+    <string id="mongol_troop_mongol_raider" text="غارتگر مغول"/>
+    <string id="mongol_troop_mongol_tribesman" text="قبیله‌نشین مغول"/>
+    <string id="mongol_troop_mongol_vanguard" text="پیشتاز مغول"/>
+    <string id="mongol_troop_mongol_veteran_horse_archer" text="کماندار سوارهٔ کارکشتهٔ مغول"/>
+    <string id="mongol_veteran_archer" text="کماندار کارکشتهٔ مغول"/>
+    <string id="mongol_veteran_spearman" text="نیزه‌دار کارکشتهٔ مغول"/>
+    <string id="mongol_wanderer_0" text="{FIRSTNAME} از استپ"/>
+    <string id="mongol_wanderer_1" text="{FIRSTNAME} سوار دوررو"/>
+    <string id="mongol_wanderer_2" text="{FIRSTNAME} از اردوی کهن"/>
+    <string id="mongol_wanderer_3" text="{FIRSTNAME} کمان خاموش"/>
+    <string id="mongol_wanderer_4" text="{FIRSTNAME} از گلهٔ سفید"/>
+    <string id="mongol_zamiin" text="زامین"/>
+    <string id="mongol_zamiin_description" text="روستایی کنار راه، جایی که مسیر کاروانی جنوب از رودخانه‌ای کم‌عمق می‌گذره. گذرگاهی از رود، آهنگری و بازاری داره که سالی دو هفته شلوغه و بقیهٔ سال خالی می‌مونه."/>
+    <string id="norge_city_desc" text="شهری نوردیک در نورگه."/>
+    <string id="norge_clan_norge_hrafnsson_desc" text="خاندان هرافنسون پرچم کلاغ رو حمل می‌کنه و از مرزهای غربی نورگه نگهبانی می‌کنه."/>
+    <string id="norge_clan_norge_hrafnsson_name" text="هرافنسون"/>
+    <string id="norge_clan_norge_yngling_desc" text="خاندان اینگلینگ، دودمان سلطنتی نورگه، مدعی تباری کهن از خدایان شمالیه."/>
+    <string id="norge_clan_norge_yngling_name" text="اینگلینگ"/>
+    <string id="norge_hero_norge_harald_fairhair_name" text="هارالد فیرهیر"/>
+    <string id="norge_hero_norge_harald_fairhair_text" text="شاه نورگه و لرد خاندان اینگلینگ."/>
+    <string id="norge_hero_norge_ulf_hrafnsson_name" text="اولف هرافنسون"/>
+    <string id="norge_hero_norge_ulf_hrafnsson_text" text="لرد خاندان هرافنسون."/>
+    <string id="norge_kingdom_desc" text="پادشاهی شمالی آبدره‌ها، دریانوردان و سنت‌های کهن پاگانی."/>
+    <string id="norge_kingdom_name" text="نورگه"/>
+    <string id="norge_kingdom_short" text="نورگه"/>
+    <string id="norge_kingdom_title" text="پادشاهی نورگه"/>
+    <string id="norge_ruler_title" text="شاه"/>
+    <string id="norge_settlement_castle_norge_hrafnheim" text="قلعه هرافنهیم"/>
+    <string id="norge_settlement_castle_norge_skallaborg" text="قلعه اسکالابورگ"/>
+    <string id="norge_settlement_town_norge_bergen" text="برگن"/>
+    <string id="norge_settlement_town_norge_nidaros" text="نیداروس"/>
+    <string id="norge_settlement_village_norge_fiskevik" text="فیسکه‌ویک"/>
+    <string id="norge_settlement_village_norge_hestgard" text="هستگارد"/>
+    <string id="norge_settlement_village_norge_kornvik" text="کورن‌ویک"/>
+    <string id="norge_settlement_village_norge_skogheim" text="اسکوگهیم"/>
+    <string id="norge_village_desc" text="روستایی نوردیک در نورگه."/>
+    <string id="prebackstory.lord_companion_mongol_1" text="{=mongol_prebackstory_lord_companion_mongol_1}سواری با زینی شکسته از تپه‌های شمالی پایین اومد؛ دیگه خاندانی هم نداشت که ازش اسم ببره."/>
+    <string id="prebackstory.lord_companion_mongol_2" text="{=mongol_prebackstory_lord_companion_mongol_2}چوب این کمونی که دستمه رو از درختی بریدن که دیگه سر پا نیست."/>
+    <string id="prebackstory.spc_wanderer_mongol_0" text="{=mongol_prebackstory_spc_wanderer_mongol_0}برات می‌گم. داستان کوتاهیه، ولی آسون نیست."/>
+    <string id="prebackstory.spc_wanderer_mongol_1" text="{=mongol_prebackstory_spc_wanderer_mongol_1}بشین. شراب اینجا بده، ولی داستان من از اون بدتره."/>
+    <string id="prebackstory.spc_wanderer_mongol_2" text="{=mongol_prebackstory_spc_wanderer_mongol_2}می‌خوای داستانم رو بشنوی؟ اول یه جام پر برام بخر."/>
+    <string id="prebackstory.spc_wanderer_mongol_3" text="{=mongol_prebackstory_spc_wanderer_mongol_3}خیلی کم درباره‌ش حرف می‌زنم. فقط همین یه بار می‌گم."/>
+    <string id="prebackstory.spc_wanderer_mongol_4" text="{=mongol_prebackstory_spc_wanderer_mongol_4}آره. داستان مردیه که اسب‌هاش زیادی بودن."/>
+    <string id="rashidun_clan_aws_desc" text="خاندان انصاری از اوس، با نمایندگی اسید بن حضیر؛ لیدی دیگر اشراف‌زاده‌ای ساختهٔ بازیه. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
+    <string id="rashidun_clan_aws_name" text="اوس"/>
+    <string id="rashidun_clan_banu_adi_desc" text="خاندان عدی از قریش به رهبری خلیفه عمر. سعید بن زید و همسرش فاطمه بنت خطاب با این خاندان پیوند دارن. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
+    <string id="rashidun_clan_banu_adi_name" text="بنی عدی"/>
+    <string id="rashidun_clan_banu_asad_desc" text="بنی اسد، با نمایندگی زبیر؛ اسماء بنت ابوبکر از راه ازدواج به این خاندان پیونده. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
+    <string id="rashidun_clan_banu_asad_name" text="بنی اسد"/>
+    <string id="rashidun_clan_banu_harith_fihr_desc" text="بنی حارث بن فهر، با نمایندگی ابوعبیده بن جراح؛ اشراف اضافه ساختهٔ بازی هستن. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
+    <string id="rashidun_clan_banu_harith_fihr_name" text="بنی حارث بن فهر"/>
+    <string id="rashidun_clan_banu_hashim_desc" text="بنی هاشم، با نمایندگی علی بن ابی‌طالب و عباس بن عبدالمطلب؛ لبابه ام‌الفضل از راه ازدواج به خاندان پیونده. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
+    <string id="rashidun_clan_banu_hashim_name" text="بنی هاشم"/>
+    <string id="rashidun_clan_banu_makhzum_desc" text="بنی مخزوم، با نمایندگی خالد بن ولید و ام‌سلمه، هند بنت ابی‌امیه. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
+    <string id="rashidun_clan_banu_makhzum_name" text="بنی مخزوم"/>
+    <string id="rashidun_clan_banu_sahm_desc" text="بنی سهم، با نمایندگی عمرو بن عاص و زینب سهمیه، اشراف‌زاده‌ای ساختهٔ بازی. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
+    <string id="rashidun_clan_banu_sahm_name" text="بنی سهم"/>
+    <string id="rashidun_clan_banu_taym_desc" text="بنی تیم، با نمایندگی طلحه. ابوبکر فقط به‌عنوان پیوند تاریخی درگذشته حفظ شده و عایشه و ام‌رومان با خانواده‌اش پیوند دارن. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
+    <string id="rashidun_clan_banu_taym_name" text="بنی تیم"/>
+    <string id="rashidun_clan_banu_umayya_desc" text="بنی امیه، با نمایندگی عثمان و شاخهٔ شامی ابوسفیان و معاویه. یزید پیوند دودمانی متأخره، نه لرد فعال دورهٔ عمر. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
+    <string id="rashidun_clan_banu_umayya_name" text="بنی امیه"/>
+    <string id="rashidun_clan_banu_zuhra_desc" text="بنی زهره، با نمایندگی سعد بن ابی‌وقاص و عبدالرحمن بن عوف؛ بقیهٔ اشراف ساختهٔ بازی معرفی شدن. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
+    <string id="rashidun_clan_banu_zuhra_name" text="بنی زهره"/>
+    <string id="rashidun_clan_khazraj_desc" text="خاندان انصاری از خزرج، با نمایندگی سعد بن عباده و اسماء بنت یزید؛ بقیهٔ اشراف ساختهٔ بازی هستن. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
+    <string id="rashidun_clan_khazraj_name" text="خزرج"/>
+    <string id="rashidun_desc_castle_arab_al_kharj" text="واحه یا منزلگاهی در یمامه که به‌صورت آبادی مستحکم در بازی نمایش داده می‌شه."/>
+    <string id="rashidun_desc_castle_arab_balsara" text="بصره، آبادی پادگانی اولیه که در دورهٔ خلیفه عمر بنیاد شد. این مدخل قدیمی از نوع قلعه به‌عنوان دژ بازی حفظ شده و شناسهٔ داخلیش دست‌نخورده مونده."/>
+    <string id="rashidun_desc_castle_arab_fayd" text="مسیر یا منزلگاهی در شمال نجد که به‌صورت آبادی مستحکم در بازی نمایش داده می‌شه."/>
+    <string id="rashidun_desc_castle_arab_hajr_yamama" text="هجر، آبادی اصلی یمامه؛ دسته‌بندی قلعه برای ایجاد دژ در بازیه و ادعایی دربارهٔ قلعه‌ای برجای‌مونده نیست."/>
+    <string id="rashidun_desc_castle_arab_julfar" text="جلفار، محل توقف یا بندری در خلیج فارس در اوایل دورهٔ اسلامی؛ دسته‌بندی قلعه برای ایجاد دژ در بازیه."/>
+    <string id="rashidun_desc_castle_arab_marib" text="مأرب و منطقهٔ آبادی‌های پیرامونش؛ این دسته‌بندی بازی نمایندهٔ یک مرکز مستحکم منطقه‌ایه، نه سد باستانی یا قلعه‌ای برجای‌مونده."/>
+    <string id="rashidun_desc_castle_arab_nizwa" text="نزوی، مرکزی در داخل عمان؛ دسته‌بندی قلعه برای ایجاد دژ در بازیه، نه ادعای وجود قلعهٔ متأخر در این دوره."/>
+    <string id="rashidun_desc_castle_arab_qatif" text="قطیف، واحه و بندری در شرق عربستان؛ دسته‌بندی قلعه برای بازیه، نه یک ادعای باستان‌شناختی."/>
+    <string id="rashidun_desc_castle_arab_tuwam" text="توام، منطقهٔ واحه‌ای تاریخی پیرامون العین و بریمی که به‌صورت آبادی مستحکم در بازی نمایش داده می‌شه."/>
+    <string id="rashidun_desc_town_arab_al_aflaj" text="منطقهٔ واحه‌ای الافلاج در مرکز عربستان؛ نشانگر آبادی نمایندهٔ منطقه‌ست، نه محدودهٔ شهری نقشه‌برداری‌شده."/>
+    <string id="rashidun_desc_town_arab_al_shihr" text="الشحر، نام آبادی ساحلی حضرموت؛ نشانگر نقشه موقعیت تقریبی منطقه رو نشون می‌ده."/>
+    <string id="rashidun_desc_town_arab_dibba" text="دبا، بازار پیش از اسلام و بندر اوایل دورهٔ اسلامی که با درگیری دورهٔ رده ارتباط داره."/>
+    <string id="rashidun_desc_town_arab_dumatha" text="دومةالجندل، واحه و آبادی مستحکم جوف. نشانگر کارزار نمایندهٔ واحهٔ تاریخیه و موقعیت دقیق اون در بازی تقریبیاست."/>
+    <string id="rashidun_desc_town_arab_hajar_bahrayn" text="هجر، آبادی واحه‌ای اصلی بحرین تاریخی در شرق عربستان."/>
+    <string id="rashidun_desc_town_arab_najran" text="واحه و مرکز کاروانی نجران؛ نشانگر کارزار موقعیت تقریبی داره."/>
+    <string id="rashidun_desc_town_arab_sohar" text="صحار، مرکز ساحلی مهم عمان در اوایل دورهٔ اسلامی."/>
+    <string id="rashidun_desc_town_arab_taif" text="شهر زیارتی مکه در حجاز."/>
+    <string id="rashidun_desc_town_arab_tharmada" text="نام آبادی‌ای که در گزارش‌های جغرافیایی قرون وسطی برای منطقهٔ یمامه ثبت شده؛ محل دقیقش تقریبیاست."/>
+    <string id="rashidun_desc_town_arab_zafar" text="منطقهٔ ظفار در جنوب عمان؛ نشانگر بازی موقعیت منطقه‌ای رو نمایش می‌ده."/>
+    <string id="rashidun_desc_village_ere_aelana" text="ایله، بندر دریای سرخ در رأس خلیج عقبه."/>
+    <string id="rashidun_desc_village_ere_aelia" text="اورشلیم یا ایلیا / قدس، شهری که در سال ۶۳۷ میلادی به خلیفه عمر تسلیم شد."/>
+    <string id="rashidun_desc_village_ere_tripolis" text="طرابلس فینیقیه، آبادی ساحلی شام که تریپولیس هم نامیده می‌شد."/>
+    <string id="rashidun_desc_village_ere_tyrus" text="صور باستان، شهر ساحلی شام."/>
+    <string id="rashidun_hero_abbas_name" text="عباس بن عبدالمطلب"/>
+    <string id="rashidun_hero_abd_al_rahman_name" text="عبدالرحمن بن عوف"/>
+    <string id="rashidun_hero_abu_bakr_name" text="ابوبکر صدیق"/>
+    <string id="rashidun_hero_abu_ubayda_name" text="ابوعبیده بن جراح"/>
+    <string id="rashidun_hero_ali_name" text="علی بن ابی‌طالب"/>
+    <string id="rashidun_hero_amr_name" text="عمرو بن عاص"/>
+    <string id="rashidun_hero_aws_chief_name" text="رئیس اوس"/>
+    <string id="rashidun_hero_khalid_name" text="خالد بن ولید"/>
+    <string id="rashidun_hero_khazraj_chief_name" text="رئیس خزرج"/>
+    <string id="rashidun_hero_lakhmid_lady_1_1_desc" text="زادهٔ بنی تیم؛ دختر ابوبکر و بیوه در آغاز کارزار دورهٔ عمر."/>
+    <string id="rashidun_hero_lakhmid_lady_1_1_name" text="عایشه بنت ابوبکر"/>
+    <string id="rashidun_hero_lakhmid_lady_1_2_desc" text="پیوند خانوادگی بنی تیم؛ همسر ابوبکر و مادر عایشه. پیش از آغاز دورهٔ عمر درگذشته."/>
+    <string id="rashidun_hero_lakhmid_lady_1_2_name" text="ام‌رومان بنت عامر"/>
+    <string id="rashidun_hero_lakhmid_lady_1_3_desc" text="از خانوادهٔ بنی اسد به‌واسطهٔ ازدواج؛ همسر زبیر و دختر ابوبکر."/>
+    <string id="rashidun_hero_lakhmid_lady_1_3_name" text="اسماء بنت ابوبکر"/>
+    <string id="rashidun_hero_lakhmid_lady_1_4_desc" text="اشراف‌زادهٔ اوس ساختهٔ بازی؛ ادعای هویت تاریخی مشخصی وجود نداره."/>
+    <string id="rashidun_hero_lakhmid_lady_1_4_name" text="مریم اوسیه"/>
+    <string id="rashidun_hero_lakhmid_lady_1_5_desc" text="اشراف‌زادهٔ بنی زهره ساختهٔ بازی؛ ادعای هویت تاریخی مشخصی وجود نداره."/>
+    <string id="rashidun_hero_lakhmid_lady_1_5_name" text="لیلی زهریه"/>
+    <string id="rashidun_hero_lakhmid_lady_2_1_desc" text="زنی از بنی مخزوم و بیوه در آغاز دورهٔ عمر."/>
+    <string id="rashidun_hero_lakhmid_lady_2_1_name" text="ام‌سلمه (هند بنت ابی‌امیه)"/>
+    <string id="rashidun_hero_lakhmid_lady_2_2_desc" text="اشراف‌زادهٔ بنی حارث بن فهر ساختهٔ بازی؛ ادعای هویت تاریخی مشخصی وجود نداره."/>
+    <string id="rashidun_hero_lakhmid_lady_2_2_name" text="نویره فهریه"/>
+    <string id="rashidun_hero_lakhmid_lady_2_3_desc" text="زن انصاری مرتبط با خزرج؛ هویت تاریخی داره و سنش برای بازی به‌طور تقریبی تعیین شده."/>
+    <string id="rashidun_hero_lakhmid_lady_2_3_name" text="اسماء بنت یزید"/>
+    <string id="rashidun_hero_lakhmid_landless_lord_desc" text="شیخ لخمیِ بی‌زمین، مهمان و تحت حمایت دربار خلافت؛ وابستگی خاندانی او بر پایهٔ حمایت سیاسیه، نه ادعای تبار بنی عدی."/>
+    <string id="rashidun_hero_lakhmid_landless_lord_name" text="امرؤ القیس، شیخ لخم"/>
+    <string id="rashidun_hero_lakhmid_lord_1_1_desc" text="رهبر انصار از اوس و از اصحاب. دارای هویت تاریخی."/>
+    <string id="rashidun_hero_lakhmid_lord_1_1_name" text="اسید بن حضیر"/>
+    <string id="rashidun_hero_lakhmid_lord_1_2_desc" text="رهبر انصار از خزرج. دارای هویت تاریخی."/>
+    <string id="rashidun_hero_lakhmid_lord_1_2_name" text="سعد بن عباده"/>
+    <string id="rashidun_hero_lakhmid_lord_1_3_desc" text="بزرگ بنی هاشم و عموی محمد؛ همسر لبابه ام‌الفضل."/>
+    <string id="rashidun_hero_lakhmid_lord_1_3_name" text="عباس بن عبدالمطلب"/>
+    <string id="rashidun_hero_lakhmid_lord_1_4_desc" text="عضو بنی امیه مرتبط با شاخهٔ شام؛ پسر ابوسفیان و هند بنت عتبه."/>
+    <string id="rashidun_hero_lakhmid_lord_1_4_name" text="معاویه بن ابی‌سفیان"/>
+    <string id="rashidun_hero_lakhmid_lord_2_1_desc" text="از اصحاب محمد مرتبط با بنی زهره."/>
+    <string id="rashidun_hero_lakhmid_lord_2_1_name" text="عبدالرحمن بن عوف"/>
+    <string id="rashidun_hero_lakhmid_lord_2_2_desc" text="از بزرگان بنی امیه، پدر معاویه و رمله و شوهر هند بنت عتبه."/>
+    <string id="rashidun_hero_lakhmid_lord_2_2_name" text="ابوسفیان بن حرب"/>
+    <string id="rashidun_hero_muawiya_name" text="معاویه بن ابی‌سفیان"/>
+    <string id="rashidun_hero_rashidun_abu_bakr_desc" text="خلیفهٔ پیشین و چهره‌ای از بنی تیم؛ صراحتاً مدخلی درگذشته در دودمان تاریخی است، نه لردی فعال."/>
+    <string id="rashidun_hero_rashidun_abu_bakr_name" text="ابوبکر صدیق"/>
+    <string id="rashidun_hero_rashidun_umar_desc" text="خلیفه و رهبر بنی عدی؛ فرمانروای پادشاهی. دارای هویت تاریخی."/>
+    <string id="rashidun_hero_rashidun_yazid_desc" text="پیوند دودمانی متأخر بنی امیه و پسر معاویه؛ بعد از مرگ عمر به دنیا اومده و بنابراین در آغاز این کارزار لرد فعال نیست."/>
+    <string id="rashidun_hero_rashidun_yazid_name" text="یزید بن معاویه"/>
+    <string id="rashidun_hero_sad_name" text="سعد بن ابی‌وقاص"/>
+    <string id="rashidun_hero_said_name" text="سعید بن زید"/>
+    <string id="rashidun_hero_salihid_lady_1_1_desc" text="زنی از بنی عدی، خواهر عمر و همسر سعید بن زید."/>
+    <string id="rashidun_hero_salihid_lady_1_1_name" text="فاطمه بنت خطاب"/>
+    <string id="rashidun_hero_salihid_lady_1_2_desc" text="از خانوادهٔ بنی هاشم به‌واسطهٔ ازدواج؛ همسر عباس بن عبدالمطلب."/>
+    <string id="rashidun_hero_salihid_lady_1_2_name" text="لبابه بنت حارث (ام‌الفضل)"/>
+    <string id="rashidun_hero_salihid_lady_1_3_desc" text="اشراف‌زادهٔ بنی سهم ساختهٔ بازی؛ ادعای هویت تاریخی مشخصی وجود نداره."/>
+    <string id="rashidun_hero_salihid_lady_1_3_name" text="زینب سهمیه"/>
+    <string id="rashidun_hero_salihid_lady_2_1_desc" text="زنی از بنی امیه؛ همسر ابوسفیان و مادر معاویه."/>
+    <string id="rashidun_hero_salihid_lady_2_1_name" text="هند بنت عتبه"/>
+    <string id="rashidun_hero_salihid_lady_2_2_desc" text="زادهٔ بنی امیه؛ دختر ابوسفیان و بیوه در آغاز دورهٔ عمر."/>
+    <string id="rashidun_hero_salihid_lady_2_2_name" text="رمله بنت ابی‌سفیان (ام‌حبیبه)"/>
+    <string id="rashidun_hero_salihid_lord_1_1_desc" text="رهبر بنی هاشم و پسرعمو و داماد محمد. دارای هویت تاریخی."/>
+    <string id="rashidun_hero_salihid_lord_1_1_name" text="علی بن ابی‌طالب"/>
+    <string id="rashidun_hero_salihid_lord_1_2_desc" text="رهبر بنی امیه و سومین خلیفهٔ راشد. دارای هویت تاریخی."/>
+    <string id="rashidun_hero_salihid_lord_1_2_name" text="عثمان بن عفان"/>
+    <string id="rashidun_hero_salihid_lord_1_3_desc" text="رهبر بنی تیم و از اصحاب محمد. دارای هویت تاریخی."/>
+    <string id="rashidun_hero_salihid_lord_1_3_name" text="طلحه بن عبیدالله"/>
+    <string id="rashidun_hero_salihid_lord_1_4_desc" text="رهبر بنی اسد و از اصحاب محمد. دارای هویت تاریخی."/>
+    <string id="rashidun_hero_salihid_lord_1_4_name" text="زبیر بن عوام"/>
+    <string id="rashidun_hero_salihid_lord_1_5_desc" text="رهبر بنی زهره و فرماندهٔ مسلمان صدر اسلام. دارای هویت تاریخی."/>
+    <string id="rashidun_hero_salihid_lord_1_5_name" text="سعد بن ابی‌وقاص"/>
+    <string id="rashidun_hero_salihid_lord_1_6_desc" text="رهبر بنی مخزوم و فرماندهٔ برجستهٔ خلافت اولیه. دارای هویت تاریخی."/>
+    <string id="rashidun_hero_salihid_lord_1_6_name" text="خالد بن ولید"/>
+    <string id="rashidun_hero_salihid_lord_1_7_desc" text="رهبر بنی سهم و فرماندهٔ خلافت اولیه. دارای هویت تاریخی."/>
+    <string id="rashidun_hero_salihid_lord_1_7_name" text="عمرو بن عاص"/>
+    <string id="rashidun_hero_salihid_lord_2_1_desc" text="رهبر بنی حارث بن فهر و از اصحاب. دارای هویت تاریخی؛ بازی مرگ بعدی او رو شبیه‌سازی نمی‌کنه."/>
+    <string id="rashidun_hero_salihid_lord_2_1_name" text="ابوعبیده بن جراح"/>
+    <string id="rashidun_hero_salihid_lord_2_2_desc" text="از اصحاب بنی عدی؛ شوهر فاطمه بنت خطاب و همراه عمر."/>
+    <string id="rashidun_hero_salihid_lord_2_2_name" text="سعید بن زید"/>
+    <string id="rashidun_hero_talha_name" text="طلحه بن عبیدالله"/>
+    <string id="rashidun_hero_uthman_name" text="عثمان بن عفان"/>
+    <string id="rashidun_hero_zubayr_name" text="زبیر بن عوام"/>
+    <string id="rashidun_name_castle_arab_al_kharj" text="قلعه الخرج"/>
+    <string id="rashidun_name_castle_arab_balsara" text="قلعه بصره"/>
+    <string id="rashidun_name_castle_arab_fayd" text="قلعه فید"/>
+    <string id="rashidun_name_castle_arab_hajr_yamama" text="قلعه حجر الیمامه"/>
+    <string id="rashidun_name_castle_arab_julfar" text="قلعه جلفار"/>
+    <string id="rashidun_name_castle_arab_marib" text="قلعه مأرب"/>
+    <string id="rashidun_name_castle_arab_nizwa" text="قلعه نزوی"/>
+    <string id="rashidun_name_castle_arab_qatif" text="قلعه قطیف"/>
+    <string id="rashidun_name_castle_arab_tuwam" text="قلعه توام"/>
+    <string id="rashidun_name_town_arab_al_aflaj" text="الافلاج"/>
+    <string id="rashidun_name_town_arab_al_shihr" text="الشحر"/>
+    <string id="rashidun_name_town_arab_dibba" text="دبا"/>
+    <string id="rashidun_name_town_arab_dumatha" text="دومةالجندل"/>
+    <string id="rashidun_name_town_arab_hajar_bahrayn" text="هجر بحرین"/>
+    <string id="rashidun_name_town_arab_najran" text="نجران"/>
+    <string id="rashidun_name_town_arab_sohar" text="صحار"/>
+    <string id="rashidun_name_town_arab_taif" text="مکه"/>
+    <string id="rashidun_name_town_arab_tharmada" text="ثرمدا"/>
+    <string id="rashidun_name_town_arab_zafar" text="ظفار"/>
+    <string id="rashidun_name_village_ere_aelana" text="ایله"/>
+    <string id="rashidun_name_village_ere_aelia" text="اورشلیم"/>
+    <string id="rashidun_name_village_ere_tripolis" text="طرابلس"/>
+    <string id="rashidun_name_village_ere_tyrus" text="صور"/>
+    <string id="response_1.lord_companion_mongol_1" text="{=mongol_response_1_lord_companion_mongol_1}اگه منو بپذیری، همراهت میام."/>
+    <string id="response_1.lord_companion_mongol_2" text="{=mongol_response_1_lord_companion_mongol_2}پرچمت به کارم میاد. زیر اون می‌جنگم."/>
+    <string id="response_1.spc_wanderer_mongol_0" text="{=mongol_response_1_spc_wanderer_mongol_0}از دست دادن خانواده به این شکل خیلی سخته."/>
+    <string id="response_1.spc_wanderer_mongol_1" text="{=mongol_response_1_spc_wanderer_mongol_1}راه خودت رو انتخاب کردی. این که خجالت نداره."/>
+    <string id="response_1.spc_wanderer_mongol_2" text="{=mongol_response_1_spc_wanderer_mongol_2}فولاد از دستی پیروی می‌کنه که کارش رو بلده. چیز درستی رو نگه داشتی."/>
+    <string id="response_1.spc_wanderer_mongol_3" text="{=mongol_response_1_spc_wanderer_mongol_3}وجدان آسوده از ترکش پر باارزش‌تره."/>
+    <string id="response_1.spc_wanderer_mongol_4" text="{=mongol_response_1_spc_wanderer_mongol_4}تو انتخابت رو کردی. بیشتر آدما فقط حرفش رو می‌زنن."/>
+    <string id="response_2.lord_companion_mongol_1" text="{=mongol_response_2_lord_companion_mongol_1}فقط بگو تا زیر پرچمت راه بیفتم."/>
+    <string id="response_2.lord_companion_mongol_2" text="{=mongol_response_2_lord_companion_mongol_2}فعلاً در خدمتم."/>
+    <string id="response_2.spc_wanderer_mongol_0" text="{=mongol_response_2_spc_wanderer_mongol_0}کسی که توی قوریلتای نظرش رو بی‌پرده می‌گه، نباید از دست دادن سرش تعجب کنه."/>
+    <string id="response_2.spc_wanderer_mongol_1" text="{=mongol_response_2_spc_wanderer_mongol_1}اسب دزدی بالاخره اسب دزدیه."/>
+    <string id="response_2.spc_wanderer_mongol_2" text="{=mongol_response_2_spc_wanderer_mongol_2}آهنگر بی‌کوره فقط مردیه که چکش دستشه."/>
+    <string id="response_2.spc_wanderer_mongol_3" text="{=mongol_response_2_spc_wanderer_mongol_3}کمون نمی‌پرسه دعوا سر چیه."/>
+    <string id="response_2.spc_wanderer_mongol_4" text="{=mongol_response_2_spc_wanderer_mongol_4}فروخته شدن افتخاری نداره؛ افتخار توی کاریه که بعدش می‌کنی."/>
+    <string id="spc_mongol_artisan_1" text="{FIRSTNAME} پیشه‌ور"/>
+    <string id="spc_mongol_artisan_2" text="{FIRSTNAME} پیشه‌ور"/>
+    <string id="spc_mongol_artisan_3" text="{FIRSTNAME} پیشه‌ور"/>
+    <string id="spc_mongol_gangleader_1" text="{FIRSTNAME} سردستهٔ راهزنان"/>
+    <string id="spc_mongol_gangleader_2" text="{FIRSTNAME} سردستهٔ راهزنان"/>
+    <string id="spc_mongol_gangleader_3" text="{FIRSTNAME} سردستهٔ راهزنان"/>
+    <string id="spc_mongol_headman_1" text="{FIRSTNAME} کدخدا"/>
+    <string id="spc_mongol_headman_2" text="{FIRSTNAME} کدخدا"/>
+    <string id="spc_mongol_headman_3" text="{FIRSTNAME} کدخدا"/>
+    <string id="spc_mongol_mongol_4" text="{FIRSTNAME} سردستهٔ راهزنان"/>
+    <string id="spc_mongol_rural_notable_1" text="{FIRSTNAME} گله‌دار"/>
+    <string id="spc_mongol_rural_notable_2" text="{FIRSTNAME} گله‌دار"/>
+    <string id="spc_notable_mongol_0b" text="{FIRSTNAME} بازرگان"/>
+    <string id="spc_notable_mongol_1" text="{FIRSTNAME} بازرگان"/>
+    <string id="spc_notable_mongol_1b" text="{FIRSTNAME} بازرگان"/>
+    <string id="spc_notable_mongol_1c" text="{FIRSTNAME} بازرگان"/>
+    <string id="spc_notable_mongol_2" text="{FIRSTNAME} پیشه‌ور"/>
+    <string id="spc_notable_mongol_2b" text="{FIRSTNAME} پیشه‌ور"/>
+    <string id="spc_notable_mongol_3" text="{FIRSTNAME} خام"/>
+    <string id="spc_notable_mongol_merchant_1" text="{FIRSTNAME} بازرگان"/>
+    <string id="str_adjective_for_culture.mongol" text="مغول"/>
+    <string id="str_adjective_for_faction.mongol_kingdom" text="مغول"/>
+    <string id="str_culture_description.mongol" text="خاندان‌های مغول از استپ شرقی سوار می‌شن: کمانداران سواره‌ای که از روی زین می‌جنگن، گله‌دارهایی که ثروتشون رو با اسب و گوسفند می‌شمرن و اردویی که از یک خان فرمان می‌بره. ارزش هر مرد به قول و کمانش و اسب‌هاییه که می‌تونه پرورش بده؛ ارزش هر خاندان به پیمان‌هاییه که نگه می‌داره. زمستون رو در اردوگاه نمدی و تابستون رو در مرتع بلند می‌گذرونن و بین این دو فصل به شهرهای لبهٔ علفزار حمله می‌کنن، تجارت می‌کنن و خراج می‌گیرن."/>
+    <string id="str_culture_rich_name.sassanid" text="ایرانی"/>
+    <string id="str_faction_formal_name_for_culture.mongol" text="اولوس مغول"/>
+    <string id="str_faction_informal_name_for_culture.mongol" text="اردوی مغول"/>
+    <string id="str_faction_noble_name_with_title.mongol" text="نویان {RULER.NAME}"/>
+    <string id="str_faction_official.mongol" text="خان"/>
+    <string id="str_faction_official_f.mongol" text="خاتون"/>
+    <string id="str_faction_ruler.mongol" text="خان"/>
+    <string id="str_faction_ruler_f.mongol" text="خاتون"/>
+    <string id="str_faction_ruler_name_with_title.mongol" text="فرمانروا {RULER.NAME}"/>
+    <string id="str_faction_ruler_name_with_title_f.mongol" text="خاتونِ {FACTION}"/>
+    <string id="str_faction_ruler_term_in_speech.mongol" text="خان، {RULER.NAME}"/>
+    <string id="str_faction_ruler_term_in_speech_f.mongol" text="خاتون، {RULER.NAME}"/>
+    <string id="str_kingdom_formal_name.clan_mongol_malek" text="خونگیراد"/>
+    <string id="str_kingdom_formal_name.clan_mongol_padeshah" text="بورجیگین"/>
+    <string id="str_kingdom_formal_name.mongol_kingdom" text="اولوس مغول"/>
+    <string id="str_liege_title.mongol" text="خاقان"/>
+    <string id="str_liege_title_female.mongol" text="خاتون"/>
+    <string id="str_neutral_term_for_culture.afriqi" text="افریقی"/>
+    <string id="str_neutral_term_for_culture.berber" text="بربر"/>
+    <string id="str_neutral_term_for_culture.mapungubwe" text="مپونگوبوه"/>
+    <string id="str_neutral_term_for_culture.misri" text="مصری"/>
+    <string id="str_neutral_term_for_culture.mongol" text="مغول"/>
+    <string id="str_neutral_term_for_culture.sassanid" text="ساسانیان"/>
+    <string id="str_religion_description.ShasheLimpopoSacredTradition" text="نامی تفسیری برای سنت رهبری مقدسی که در پژوهش‌های باستان‌شناسی به منطقهٔ شاشه–لیمپوپو نسبت داده می‌شه: اقتدار پادشاهی، زمین، نیاکان و باران‌آوری به هم پیوند دارن. باستان‌شناسی وجود یک آیین رسمی واحد یا باور یکسان برای همهٔ ساکنان رو اثبات نمی‌کنه؛ این تصویری محتاطانه در بازیِ تاریخ جایگزینه، نه یک عنوان مستقیم تاریخی."/>
+    <string id="str_religion_description.SteppeShamanism" text="شمنیسم استپ آیین کهن علفزارهای بازه. شمن‌هاش برای آسمون نیایشگاه نمی‌سازن؛ با طبل‌ها، پیکره‌های نمدی و استخوان‌های نیاکانشون بین اردوگاه‌ها سفر می‌کنن و از طرف روح‌هایی حرف می‌زنن که در رودها، کوه‌ها و باد زندگی می‌کنن. تنگری‌باوری به آسمان جاودانهٔ بالا احترام می‌ذاره؛ شمنیسم با هرچه زیر اونه معامله می‌کنه."/>
+    <string id="str_religion_name.ShasheLimpopoSacredTradition" text="سنت مقدس شاشه–لیمپوپو"/>
+    <string id="str_religion_name.SteppeShamanism" text="شمنیسم استپ"/>
+    <string id="town_africa_carthago" text="کارتاژ"/>
+    <string id="town_afriqiya_cirta" text="سیرتا"/>
+    <string id="town_afriqiya_hippo_regius" text="هیپو رگیوس"/>
+    <string id="town_afriqiya_leptis_magna" text="لپتیس ماگنا"/>
+    <string id="town_afriqiya_utica" text="اوتیکا"/>
+    <string id="town_egy_berenike_pan" text="برنیکه پانکریسوس"/>
+    <string id="town_mongol_avarga" text="آوارگا"/>
+    <string id="town_mongol_jand" text="جند"/>
+    <string id="town_mongol_samarkand" text="سمرقند"/>
+    <string id="town_mongol_sighnaq" text="سیغناق"/>
+    <string id="town_mongol_yarkand" text="یارکند"/>
+    <string id="town_myos_hormos" text="میوس هورموس"/>
+    <string id="village_afriqiya_ammaedara" text="آمائدارا"/>
+    <string id="village_afriqiya_ghirza" text="گیرزا"/>
+    <string id="village_afriqiya_gholaia" text="گولایا (بونجم)"/>
+    <string id="village_afriqiya_gigthis" text="گیگتیس"/>
+    <string id="village_afriqiya_hadrumetum" text="هادرومتوم"/>
+    <string id="village_afriqiya_madauros" text="ماداوروس"/>
+    <string id="village_afriqiya_sabratha" text="صبراته"/>
+    <string id="village_afriqiya_sufetula" text="سوفِتولا"/>
+    <string id="village_afriqiya_tacape" text="تاکاپه"/>
+    <string id="village_afriqiya_thagaste" text="تاگاسته"/>
+    <string id="village_afriqiya_thamugadi" text="تاموگادی"/>
+    <string id="village_afriqiya_thuburbo_maius" text="توبوربو مایوس"/>
+    <string id="village_afriqiya_thugga" text="توگا (دوگا)"/>
+    <string id="village_afriqiya_thysdrus" text="تیسدروس"/>
+    <string id="village_afriqiya_tiddis" text="تیدیس"/>
+    <string id="village_mongol_ili" text="مراتع ایلی"/>
+    <string id="village_mongol_kherlen" text="مراتع خرلن"/>
+    <string id="village_mongol_khotan" text="جادهٔ ختن"/>
+    <string id="village_mongol_ongon" text="مرتع اونگون"/>
+    <string id="village_mongol_talas" text="طلاس"/>
+    <string id="village_name_village_afriqiya_bulla_regia_01" text="سیمیتوس"/>
+    <string id="village_name_village_afriqiya_bulla_regia_02" text="شمتو"/>
+    <string id="village_name_village_afriqiya_utica_01" text="توبوربو مینوس"/>
+    <string id="village_name_village_afriqiya_utica_02" text="تونِس"/>
+    <string id="village_name_village_afriqiya_zama_01" text="مکتار"/>
+    <string id="village_name_village_afriqiya_zama_02" text="سیکا ونریا"/>
+    <string id="village_name_village_barqa_ammonium_01" text="اغورمی"/>
+    <string id="village_name_village_barqa_ammonium_02" text="ام‌العبید"/>
+    <string id="village_name_village_barqa_paraetonium_01" text="ام‌الرخم"/>
+    <string id="village_name_village_barqa_paraetonium_02" text="بقبق"/>
+    <string id="village_name_village_barqa_ptolemais_01" text="بالاگرا"/>
+    <string id="village_name_village_barqa_ptolemais_02" text="برنیسه"/>
+    <string id="village_name_village_egy_antinoopolis_01" text="دیر البرشا"/>
+    <string id="village_name_village_egy_antinoopolis_02" text="تحنا"/>
+    <string id="village_name_village_rashidun_al_aflaj_01" text="لیلی"/>
+    <string id="village_name_village_rashidun_al_aflaj_02" text="وادی الدواسر"/>
+    <string id="village_name_village_rashidun_al_kharj_01" text="دیلین"/>
+    <string id="village_name_village_rashidun_al_kharj_02" text="یبرین"/>
+    <string id="village_name_village_rashidun_al_shihr_01" text="سیحوت"/>
+    <string id="village_name_village_rashidun_al_shihr_02" text="قنا"/>
+    <string id="village_name_village_rashidun_dibba_01" text="کلبا"/>
+    <string id="village_name_village_rashidun_dibba_02" text="خورفکان"/>
+    <string id="village_name_village_rashidun_fayd_01" text="زباله"/>
+    <string id="village_name_village_rashidun_fayd_02" text="ربذه"/>
+    <string id="village_name_village_rashidun_hajar_bahrayn_01" text="اوال"/>
+    <string id="village_name_village_rashidun_hajar_bahrayn_02" text="جواثا"/>
+    <string id="village_name_village_rashidun_hajr_yamama_01" text="قریةالفاو"/>
+    <string id="village_name_village_rashidun_hajr_yamama_02" text="جو الیمامه"/>
+    <string id="village_name_village_rashidun_julfar_01" text="ضایه"/>
+    <string id="village_name_village_rashidun_julfar_02" text="شمال"/>
+    <string id="village_name_village_rashidun_marib_01" text="صرواح"/>
+    <string id="village_name_village_rashidun_marib_02" text="حریب"/>
+    <string id="village_name_village_rashidun_najran_01" text="بئر حما"/>
+    <string id="village_name_village_rashidun_najran_02" text="الاخدود"/>
+    <string id="village_name_village_rashidun_nizwa_01" text="بهلا"/>
+    <string id="village_name_village_rashidun_nizwa_02" text="منح"/>
+    <string id="village_name_village_rashidun_qatif_01" text="تاروت"/>
+    <string id="village_name_village_rashidun_qatif_02" text="صفوی"/>
+    <string id="village_name_village_rashidun_sohar_01" text="لوى"/>
+    <string id="village_name_village_rashidun_sohar_02" text="برکا"/>
+    <string id="village_name_village_rashidun_taif_01" text="بکه"/>
+    <string id="village_name_village_rashidun_taif_02" text="منا"/>
+    <string id="village_name_village_rashidun_tharmada_01" text="اشیقر"/>
+    <string id="village_name_village_rashidun_tharmada_02" text="مرات"/>
+    <string id="village_name_village_rashidun_tuwam_01" text="جیمی"/>
+    <string id="village_name_village_rashidun_tuwam_02" text="هیلی"/>
+    <string id="village_name_village_rashidun_zafar_01" text="سمهرم"/>
+    <string id="village_name_village_rashidun_zafar_02" text="مرباط"/>
+  </strings>
+</base>

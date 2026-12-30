@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="solution">
+  <outputDirectory>../MBModule/MBModule/</outputDirectory>
+  <XMLDirectory>../WOTS/Modules/BurningEmpires/</XMLDirectory>
+  <ModuleAssemblyDirectory>../WOTS/bin/</ModuleAssemblyDirectory>
+  <file id="soln_item_usage_sets" name="ModuleData/item_usage_sets.xml" type="item_usage_set" />
+  <file id="soln_item_holsters" name="ModuleData/item_holsters_mod.xml" type="item_holster" />
+  <file id="soln_skins" name="ModuleData/be_skins.xml" type="skin" />
+  <file id="soln_monsters" name="ModuleData/be_monsters.xml" type="Monster" />
+  <file id="soln_soundtrack" name="Music/soundtrack.xml" type="soundtrack" />
+  <file id="soln_combat_system" name="ModuleData/er_combat_parameters.xml" type="animation_combat_parameters" />
+  <file id="soln_managed_core_paramaters" name="ModuleData/er_managed_core_paramaters.xml" type="managed_core_parameters" />
+</base>

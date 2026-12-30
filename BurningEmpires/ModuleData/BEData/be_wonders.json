@@ -1,0 +1,1393 @@
+{
+  "dataVersion": 3,
+  "wonders": [
+    {
+      "wonderId": "be_wonder_altars_of_alexander",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_altars_of_alexander",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_altars_of_alexander",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderAltarsLandmarkBrokenPillar"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderAltarsLandmarkSmallGrave"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderAltarsLandmarkShepherdStash"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "grain",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "be_arrows_1",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "be_composite_bow_1",
+            "modifierId": "",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_cimbrian_dolmen",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_cimbrian_dolmen",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_cimbrian_dolmen",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderCimbrianDolmenLandmarkBurialMound"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderCimbrianDolmenLandmarkDolmen"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderCimbrianDolmenLandmarkSeaside"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "salt",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "be_german_angon_1",
+            "modifierId": "bent_spear_dart_throwing",
+            "amount": 1
+          },
+          {
+            "itemId": "fish",
+            "modifierId": "",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_colossus",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_colossus",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_colossus",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 16,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderColossusLandmarkFeetoftheColossus"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderColossusLandmarkRemainsoftheColossus"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderColossusLandmarkBeach"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "be_roman_helm_iatrus_iatrus_simple",
+            "modifierId": "rusty_plate",
+            "amount": 1
+          },
+          {
+            "itemId": "salt",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "wine",
+            "modifierId": "",
+            "amount": 5
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_devils_dykes",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_devils_dykes",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_devils_dykes",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderDevilsDykesLandmarkSheperdsHut"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderDevilsDykesLandmarkDevilsDykes"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderDevilsDykesLandmarkGuardTower"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "wool",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "be_composite_bow_2",
+            "modifierId": "cracked_bow",
+            "amount": 1
+          },
+          {
+            "itemId": "butter",
+            "modifierId": "",
+            "amount": 5
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_donars_oak",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_donars_oak",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_donars_oak",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderDonarsOakLandmarkEntrancePillars"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderDonarsOakLandmarkDonarsOak"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderDonarsOakLandmarkCamp"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "cheese",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "beer",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "leather",
+            "modifierId": "",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_etna",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_etna",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_etna",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderEtnaLandmarkRuins"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderEtnaLandmarkVulcansShrine"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderEtnaLandmarkMountAetna"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "silver",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "be_elitecav_simple",
+            "modifierId": "rusty_plate",
+            "amount": 1
+          },
+          {
+            "itemId": "charcoal",
+            "modifierId": "",
+            "amount": 10
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_grove_of_alcis",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_grove_of_alcis",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_grove_of_alcis",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderGroveOfAlcisLandmarkBridge"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderGroveOfAlcisLandmarkStatuesofAlcis"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderGroveOfAlcisLandmarkHuntersCamp"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "grape",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "jewelry",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "butter",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "grain",
+            "modifierId": "",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_grove_of_baduhena",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_grove_of_baduhena",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_grove_of_baduhena",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderGroveofBaduhenaLandmarkGroveofBaduhenna"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderGroveofBaduhenaLandmarkAncientBattlefield"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderGroveofBaduhenaLandmarkSeaside"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "be_unique_torc_felices",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "iron",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "silver",
+            "modifierId": "",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_grove_of_semnon",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_grove_of_semnon",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_grove_of_semnon",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderGroveofSemnonLandmarkGroveofSemnon"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderGroveofSemnonLandmarkStatue"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderGroveofSemnonLandmarkBridge"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "linen",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "be_unique_sword_blutgang",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "grain",
+            "modifierId": "",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_hadrians_wall",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_hadrians_wall",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_hadrians_wall",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderHadriansWallLandmarkRuinsofMithraeum"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderHadriansWallLandmarkRuinsofCoventinasWell"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderHadriansWallLandmarkHadriansWall"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "jewelry",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "silver",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "wine",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "be_unique_sword_caliburnus",
+            "modifierId": "",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_hanging_gardens",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_hanging_gardens",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_hanging_gardens",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 16,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderHangingGardensLandmarkIshtarGate"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderHangingGardensLandmarkHangingGardens"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderHangingGardensLandmarkEternalFlame"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "oil",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "date_fruit",
+            "modifierId": "",
+            "amount": 4
+          },
+          {
+            "itemId": "be_sas_spangenhelm_1",
+            "modifierId": "",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_irminsul",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_irminsul",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_irminsul",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderIrminsulLandmarkGreatPillar"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderIrminsulLandmarkFarm"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderIrminsulLandmarkBridge"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "linen",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "butter",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "be_jarak",
+            "modifierId": "rusty_plate",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_kurgan_elnapa",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_kurgan_elnapa",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_kurgan_elnapa",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderElnapaKurganLandmarkGrove"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderElnapaKurganLandmarkMound"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderElnapaKurganLandmarkBurialChamber"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "jewelry",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "be_bracelet_bronze",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "pottery",
+            "modifierId": "",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_kurgan_pasyris",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_kurgan_pasyris",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_kurgan_pasyris",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderPasyrisKurganLandmarkHerdersCamp"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderPasyrisKurganLandmarkBankoftheBorysthenes"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderPasyrisKurganLandmarkRoyalTomb"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "oil",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "be_unique_sword_of_mars_rusty",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "be_bracelet_silver",
+            "modifierId": "rusty_plate",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_kurgan_sarbacum",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_kurgan_sarbacum",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_kurgan_sarbacum",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderSarbacumKurganLandmarkCamp"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderSarbacumKurganLandmarkExcavation"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderSarbacumKurganLandmarkBurialChamber"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "pottery",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "be_bracelet_silver",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "jewelry",
+            "modifierId": "",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_mausoleum_halicarnassus",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_mausoleum_halicarnassus",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_mausoleum_halicarnassus",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 16,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderMausoleumHalicarnassusLandmarkGardens"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderMausoleumHalicarnassusLandmarkTemple"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderMausoleumHalicarnassusLandmarkMausoleum"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "velvet",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "olives",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "oil",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "be_romecoptic_3",
+            "modifierId": "tailored_cloth",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_nemrut",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_nemrut",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_nemrut",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderMountNemrutLandmarkEastTerrace"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderMountNemrutLandmarkSteppedAltar"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderMountNemrutLandmarkWestTerrace"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "be_unique_spear_ascalon",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "wine",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "clay",
+            "modifierId": "",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_newgrange",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_newgrange",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_newgrange",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderNewgrangeLandmarkAncientMound"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderNewgrangeLandmarkPassageTomb"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderNewgrangeLandmarkRitualCircle"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "be_unique_sword_caladbolg",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "beer",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "butter",
+            "modifierId": "",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_pharos_lighthouse",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_pharos_lighthouse",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_pharos_lighthouse",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 16,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderLighthouseAlexandriaLandmarkSignalFire"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderLighthouseAlexandriaLandmarkPharosLighthouse"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderLighthouseAlexandriaLandmarkHeptastadium"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "be_garrett_parma_leather_1",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "be_roman_cloak_blue",
+            "modifierId": "fine_cloth",
+            "amount": 1
+          },
+          {
+            "itemId": "oil",
+            "modifierId": "",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_pyramids",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_pyramids",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_pyramids",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 16,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderPyramidsLandmarkGreatPyramid"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderPyramidsLandmarkPyramidsofQueens"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderPyramidsLandmarkSphynx"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "be_bracelet_gold",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "linen",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "jewelry",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "silver",
+            "modifierId": "",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_rostam",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_rostam",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_rostam",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderRostamLandmarkCubeofZarathustra"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderRostamLandmarkTombofDariustheGreat"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderRostamLandmarkTombofXerxes"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "be_unique_sword_shamshir",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "wine",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "be_sas_horse_scale_cataphract_chest_bronze_simple",
+            "modifierId": "rusty_plate",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_standing_stone",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_standing_stone",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_standing_stone",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderStandingStonesLandmarkHut"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderStandingStonesLandmarkWatchTower"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderStandingStonesLandmarkStandingStones"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "grain",
+            "modifierId": "",
+            "amount": 4
+          },
+          {
+            "itemId": "be_throwing_club",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "charcoal",
+            "modifierId": "",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_statue_zeus",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_statue_zeus",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_statue_zeus",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 16,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderStatueZeusLandmarkStatueofZeus"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderStatueZeusLandmarkTempleofHera"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderStatueZeusLandmarkNymphaeum"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "grape",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "olives",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "pottery",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "be_romantorc_gold",
+            "modifierId": "rusty_plate",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_stone_fields",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_stone_fields",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_stone_fields",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderStoneFieldsLandmarkDolmen"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderStoneFieldsLandmarkWesternAlignment"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderStoneFieldsLandmarkEasternAlignment"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "hardwood",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "charcoal",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "leather",
+            "modifierId": "",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_stonehenge",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_stonehenge",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_stonehenge",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderStonehengeLandmarkStonehenge"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderStonehengeLandmarkTheCursus"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderStonehengeLandmarkBarrows"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "grain",
+            "modifierId": "",
+            "amount": 5
+          },
+          {
+            "itemId": "beer",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "be_celtic_axe_3",
+            "modifierId": "rusty_axe",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_temple_artemis",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_temple_artemis",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_temple_artemis",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 16,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderTempleArtemisLandmarkAltar"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderTempleArtemisLandmarkArtemision"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderTempleArtemisLandmarkBalcony"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "empire_crown_north",
+            "modifierId": "lordly_plate",
+            "amount": 1
+          },
+          {
+            "itemId": "velvet",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "spice",
+            "modifierId": "",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_tower_of_hercules",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_tower_of_hercules",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_tower_of_hercules",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderTowerHerculesLandmarkBay"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderTowerHerculesLandmarkCamp"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderTowerHerculesLandmarkTowerofHercules"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "be_unique_spear_olyndicus",
+            "modifierId": "",
+            "amount": 1
+          },
+          {
+            "itemId": "silver",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "oil",
+            "modifierId": "",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_trajans_bridge",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_trajans_bridge",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_trajans_bridge",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderTrajansBridgeLandmarkBankoftheDanubius"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderTrajansBridgeLandmarkPontesFort"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderTrajansBridgeLandmarkBridgeofTraianus"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "be_segmentata_armor",
+            "modifierId": "rusty_plate",
+            "amount": 1
+          },
+          {
+            "itemId": "be_rome_helm_niederbieber_iron",
+            "modifierId": "rusty_plate",
+            "amount": 1
+          },
+          {
+            "itemId": "salt",
+            "modifierId": "",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "wonderId": "be_wonder_tropaea_drusi",
+      "hostType": "standalone",
+      "settlementId": "be_wonder_tropaea_drusi",
+      "locationId": "wonder_center",
+      "sceneName": "be_wonder_tropaea_drusi",
+      "animalPolicy": "sceneSpawnPoints",
+      "ambientResidentCount": 6,
+      "landmarks": [
+        {
+          "tag": "be_wonder_landmark_01",
+          "nameTextId": "BEWonderTropaeaDrusiLandmarkCamp"
+        },
+        {
+          "tag": "be_wonder_landmark_02",
+          "nameTextId": "BEWonderTropaeaDrusiLandmarkMonumentofDrusus"
+        },
+        {
+          "tag": "be_wonder_landmark_03",
+          "nameTextId": "BEWonderTropaeaDrusiLandmarkBankoftheVisurgis"
+        }
+      ],
+      "stash": {
+        "stashId": "main",
+        "sceneTag": "be_stash_main",
+        "interactionEventId": "be_open_settlement_stash",
+        "initializeOnce": true,
+        "allowRespawn": false,
+        "items": [
+          {
+            "itemId": "fur",
+            "modifierId": "",
+            "amount": 3
+          },
+          {
+            "itemId": "beer",
+            "modifierId": "",
+            "amount": 2
+          },
+          {
+            "itemId": "be_safran_cloak_a_yellow",
+            "modifierId": "worn_cloth",
+            "amount": 1
+          }
+        ]
+      }
+    }
+  ]
+}

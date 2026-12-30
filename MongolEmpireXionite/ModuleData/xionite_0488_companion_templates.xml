@@ -1,0 +1,1440 @@
+<?xml version='1.0' encoding='utf-8'?>
+<NPCCharacters><NPCCharacter id="xionite_0488_retainer_afriqi" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.afriqi" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_afriqi_local"/></face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments><EquipmentSet id="afriqi_cavalry_veteran"/><EquipmentSet id="afriqi_lord_civ" equipmentType="Civilian"/></Equipments></NPCCharacter>
+<NPCCharacter id="xionite_0488_retainer_alanian" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.alanian" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_alanian_veteran"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="300"/>
+		<skill id="OneHanded" value="240"/>
+		<skill id="TwoHanded" value="240"/>
+		<skill id="Polearm" value="240"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_sarmatian_lance_2"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_spatha_3"/>
+			<equipment slot="Head" id="Item.be_alan_helm2"/>
+			<equipment slot="Body" id="Item.be_cjiaba_sarmatian_armor2_bronze"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_half_bronze"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+			<equipment slot="Horse" id="Item.be_sarmatian_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_horse_armor_b"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_sarmatian_lance_2"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_spatha_3"/>
+			<equipment slot="Head" id="Item.be_alan_helm2"/>
+			<equipment slot="Body" id="Item.be_cjiaba_sarmatian_armor2_bronze"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_half_bronze"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+			<equipment slot="Horse" id="Item.be_sarmatian_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_horse_armor_b"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_sarmatian_lance_2"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_spatha_3"/>
+			<equipment slot="Head" id="Item.be_alan_helm2"/>
+			<equipment slot="Body" id="Item.be_cjiaba_sarmatian_armor2_bronze"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_half_bronze"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+			<equipment slot="Horse" id="Item.be_sarmatian_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_horse_armor_b"/>
+		</EquipmentRoster>
+		<EquipmentSet id="alanian_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_alemannic" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.alemannic" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_alemannic"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield"/>
+			<equipment slot="Head" id="Item.be_christies_bronze"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_orange"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_german_thick_dyed_cape"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_german_horse_harness_heavy"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield_colored"/>
+			<equipment slot="Head" id="Item.be_christies_bronze"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_3_dyed"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_german_thick_dyed_cape"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_german_horse_harness_heavy"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield_colored2"/>
+			<equipment slot="Head" id="Item.be_christies_bronze"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_orange"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_german_thick_dyed_cape"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_german_horse_harness_heavy"/>
+		</EquipmentRoster>
+		<EquipmentSet id="alemannic_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_arab" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.arab" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_lance_1"/>
+			<equipment slot="Item1" id="Item.be_shield_leather_boss"/>
+			<equipment slot="Item2" id="Item.be_eastern_mace_1"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_2_mask2"/>
+			<equipment slot="Body" id="Item.be_palmyra_linothorax_armor_b"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_steel"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2_dyed"/>
+			<equipment slot="Horse" id="Item.t2_aserai_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_lance_1"/>
+			<equipment slot="Item1" id="Item.be_shield_leather_boss"/>
+			<equipment slot="Item2" id="Item.be_eastern_mace_1"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_2_mask2"/>
+			<equipment slot="Body" id="Item.be_palmyra_linothorax_armor_b"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_steel"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_1_dyed"/>
+			<equipment slot="Horse" id="Item.t2_aserai_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_lance_1"/>
+			<equipment slot="Item1" id="Item.be_shield_leather_boss"/>
+			<equipment slot="Item2" id="Item.be_eastern_mace_1"/>
+			<equipment slot="Head" id="Item.be_sas_spangenhelm_2_mask2"/>
+			<equipment slot="Body" id="Item.be_palmyra_linothorax_armor_b"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_steel"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2_dyed"/>
+			<equipment slot="Horse" id="Item.t2_aserai_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract"/>
+		</EquipmentRoster>
+		<EquipmentSet id="arab_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+<NPCCharacter id="xionite_0488_retainer_armenian" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.armenian" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_armenian_veteran"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_lance_1"/>
+			<equipment slot="Item1" id="Item.be_shield_leather_boss"/>
+			<equipment slot="Item2" id="Item.be_eastern_mace_2"/>
+			<equipment slot="Head" id="Item.be_caucasian_spangenhelm"/>
+			<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_steel"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+			<equipment slot="Horse" id="Item.be_eastern_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_lance_1"/>
+			<equipment slot="Item1" id="Item.be_shield_leather_boss"/>
+			<equipment slot="Item2" id="Item.be_eastern_mace_2"/>
+			<equipment slot="Head" id="Item.be_caucasian_spangenhelm"/>
+			<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_steel"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_dyed2"/>
+			<equipment slot="Horse" id="Item.be_eastern_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_lance_1"/>
+			<equipment slot="Item1" id="Item.be_shield_leather_boss"/>
+			<equipment slot="Item2" id="Item.be_eastern_mace_2"/>
+			<equipment slot="Head" id="Item.be_caucasian_spangenhelm"/>
+			<equipment slot="Body" id="Item.be_caucasian_scale_armour_decor"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_steel"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+			<equipment slot="Horse" id="Item.be_eastern_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract"/>
+		</EquipmentRoster>
+		<EquipmentSet id="armenian_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_berber" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.berber" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local"/></face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_2"/>
+				<equipment slot="Item1" id="Item.be_eastern_curved_blade"/>
+				<equipment slot="Item2" id="Item.be_eastern_javelin_1"/>
+				<equipment slot="Item3" id="Item.be_caucasian_shield_iron"/>
+				<equipment slot="Head" id="Item.be_sas_spangenhelm_1_mail"/>
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b"/>
+				<equipment slot="Gloves" id="Item.be_sas_manica_steel"/>
+				<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel"/>
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+				<equipment slot="Horse" id="Item.be_eastern_horse_t3"/>
+				<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze"/>
+			</EquipmentRoster>
+		<EquipmentSet id="berber_lord_civ" equipmentType="Civilian"/></Equipments>
+	</NPCCharacter>
+<NPCCharacter id="xionite_0488_retainer_bosporan" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.bosporan" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_bosporan_veteran"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_sarmatian_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_lance_2"/>
+			<equipment slot="Item2" id="Item.be_roman_shield_small"/>
+			<equipment slot="Head" id="Item.be_kishpek_scaled"/>
+			<equipment slot="Body" id="Item.be_cjiaba_sarmatian_armor2"/>
+			<equipment slot="Leg" id="Item.be_roman_blackshoe_manica_silver"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_half_iron"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+			<equipment slot="Horse" id="Item.t2_khuzait_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_roman_horse_harness"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_sarmatian_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_lance_2"/>
+			<equipment slot="Item2" id="Item.be_roman_shield_small"/>
+			<equipment slot="Head" id="Item.be_sarmatian_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_cjiaba_sarmatian_armor2"/>
+			<equipment slot="Leg" id="Item.be_roman_blackshoe_manica_gold"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_half_iron"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+			<equipment slot="Horse" id="Item.t2_khuzait_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_roman_horse_harness"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_sarmatian_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_sarmatian_lance_2"/>
+			<equipment slot="Item2" id="Item.be_roman_shield_small"/>
+			<equipment slot="Head" id="Item.be_kishpek_scaled"/>
+			<equipment slot="Body" id="Item.be_cjiaba_sarmatian_armor2_bronze"/>
+			<equipment slot="Leg" id="Item.be_roman_blackshoe_manica_silver"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_half_iron"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+			<equipment slot="Horse" id="Item.t2_khuzait_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_roman_horse_harness_bronze"/>
+		</EquipmentRoster>
+		<EquipmentSet id="bosporan_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_burgundian" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.burgundian" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_burgundian_veteran"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_axe_3"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield"/>
+			<equipment slot="Item2" id="Item.be_german_lance_1"/>
+			<equipment slot="Head" id="Item.be_berkasovo_2_helmet"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_orange"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_german_thick_dyed_cape"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_german_horse_harness_heavy"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_axe_3"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield_colored"/>
+			<equipment slot="Item2" id="Item.be_german_lance_1"/>
+			<equipment slot="Head" id="Item.be_berkasovo_2_helmet"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_3_dyed"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_german_thick_dyed_cape"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_german_horse_harness_heavy"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_axe_3"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield_colored2"/>
+			<equipment slot="Item2" id="Item.be_german_lance_1"/>
+			<equipment slot="Head" id="Item.be_berkasovo_2_helmet"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_orange"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_german_thick_dyed_cape"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_german_horse_harness_heavy"/>
+		</EquipmentRoster>
+		<EquipmentSet id="burgundian_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_caledonian" default_group="Infantry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.caledonian" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_caledonian_veteran"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="240"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="240"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="240"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_celtic_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_celtic_pictish_shield_a"/>
+			<equipment slot="Item2" id="Item.be_celtic_throwing_axe"/>
+			<equipment slot="Head" id="Item.be_tim_2023_heavy_ridge_helm3"/>
+			<equipment slot="Body" id="Item.be_chainmail_short_slevs_a"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_cape_celtic_dyed1"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_celtic_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_celtic_pictish_shield_a"/>
+			<equipment slot="Item2" id="Item.be_celtic_throwing_axe"/>
+			<equipment slot="Head" id="Item.be_tim_2023_heavy_ridge_helm3"/>
+			<equipment slot="Body" id="Item.be_chainmail_short_slevs_a"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_cape_celtic_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_celtic_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_celtic_pictish_shield_a"/>
+			<equipment slot="Item2" id="Item.be_celtic_throwing_axe"/>
+			<equipment slot="Head" id="Item.be_tim_2023_heavy_ridge_helm3"/>
+			<equipment slot="Body" id="Item.be_chainmail_short_slevs_a"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_cape_celtic_dyed1"/>
+		</EquipmentRoster>
+		<EquipmentSet id="caledonian_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_caucasian" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.caucasian" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_caucasian"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_sarmatian_lance_1"/>
+			<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small"/>
+			<equipment slot="Item2" id="Item.be_eastern_spatha_3"/>
+			<equipment slot="Head" id="Item.be_caucasian_spangenhelm"/>
+			<equipment slot="Body" id="Item.be_caucasian_scale_armour_bronze"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2_dyed"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_bronze"/>
+			<equipment slot="Horse" id="Item.be_eastern_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_sarmatian_lance_1"/>
+			<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small"/>
+			<equipment slot="Item2" id="Item.be_eastern_spatha_3"/>
+			<equipment slot="Head" id="Item.be_caucasian_spangenhelm"/>
+			<equipment slot="Body" id="Item.be_caucasian_scale_armour_bronze"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_1_dyed"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_bronze"/>
+			<equipment slot="Horse" id="Item.be_eastern_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_sarmatian_lance_1"/>
+			<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small"/>
+			<equipment slot="Item2" id="Item.be_eastern_spatha_3"/>
+			<equipment slot="Head" id="Item.be_caucasian_spangenhelm"/>
+			<equipment slot="Body" id="Item.be_caucasian_scale_armour_bronze"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2_dyed"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_bronze"/>
+			<equipment slot="Horse" id="Item.be_eastern_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze"/>
+		</EquipmentRoster>
+		<EquipmentSet id="caucasian_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_eastroman" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.eastroman" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_eastroman"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_roman_lance_2"/>
+			<equipment slot="Item1" id="Item.be_garrett_parma_leather_3"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_3"/>
+			<equipment slot="Head" id="Item.be_rome_helm_intercisa_cj_masked_brass_crest"/>
+			<equipment slot="Body" id="Item.be_rome_muscles_blue"/>
+			<equipment slot="Leg" id="Item.be_roman_blackshoe_royalgreaves"/>
+			<equipment slot="Gloves" id="Item.be_roman_manica_gold"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_royal_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_roman_lance_2"/>
+			<equipment slot="Item1" id="Item.be_garrett_parma_leather_3"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_3"/>
+			<equipment slot="Head" id="Item.be_rome_helm_intercisa_cj_masked_brass"/>
+			<equipment slot="Body" id="Item.be_rome_muscles"/>
+			<equipment slot="Leg" id="Item.be_roman_blackshoe_greaves_gold"/>
+			<equipment slot="Gloves" id="Item.be_roman_manica_gold"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_royal_dyed"/>
+		</EquipmentRoster>
+		<equipment slot="Horse" id="Item.t2_empire_horse"/>
+		<equipment slot="HorseHarness" id="Item.be_roman_horse_harness_bronze"/>
+	<EquipmentSet id="eastroman_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_finnic" default_group="Infantry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.finnic" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_slavic"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_slav_spear_3"/>
+			<equipment slot="Item1" id="Item.be_slavic_shield_square"/>
+			<equipment slot="Item2" id="Item.be_slav_axe_3"/>
+			<equipment slot="Head" id="Item.be_suvorov_helmet"/>
+			<equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves_b"/>
+			<equipment slot="Leg" id="Item.be_german_campagi_orange"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_slav_spear_3"/>
+			<equipment slot="Item1" id="Item.be_slavic_shield_square_a"/>
+			<equipment slot="Item2" id="Item.be_slav_axe_3"/>
+			<equipment slot="Head" id="Item.be_suvorov_helmet"/>
+			<equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves_b"/>
+			<equipment slot="Leg" id="Item.be_german_campagi_orange"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_slav_spear_3"/>
+			<equipment slot="Item1" id="Item.be_slavic_shield_square1"/>
+			<equipment slot="Item2" id="Item.be_slav_axe_3"/>
+			<equipment slot="Head" id="Item.be_tarasovsky_782_helmet"/>
+			<equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves_b"/>
+			<equipment slot="Leg" id="Item.be_german_campagi_orange"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_dyed"/>
+		</EquipmentRoster>
+		<EquipmentSet id="slavic_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_frankish" default_group="Infantry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.frankish" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_frankish_veteran"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_axe_3"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield_colored"/>
+			<equipment slot="Item2" id="Item.be_german_throwing_axe_2"/>
+			<equipment slot="Head" id="Item.be_deurne_helmet_feather_a"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_3_dyed"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_safran_cloak_a_blue"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_axe_3"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield_colored2"/>
+			<equipment slot="Item2" id="Item.be_german_throwing_axe_2"/>
+			<equipment slot="Head" id="Item.be_deurne_helmet_feather_b"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_blue"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_safran_cloak_a_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_axe_3"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield"/>
+			<equipment slot="Item2" id="Item.be_german_throwing_axe_2"/>
+			<equipment slot="Head" id="Item.be_deurne_helmet_feather_a"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_3_dyed"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_safran_cloak_a_blue"/>
+		</EquipmentRoster>
+		<EquipmentSet id="frankish_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_gothic" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.gothic" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_gothic"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_gothic_shield_trapez_a1"/>
+			<equipment slot="Item2" id="Item.be_german_spear_3"/>
+			<equipment slot="Head" id="Item.be_concesti_b_feathers"/>
+			<equipment slot="Body" id="Item.be_germ_body_mail_long_noble"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_goth_cape_levente_a2"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_horse_armor_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_gothic_shield_trapez_b"/>
+			<equipment slot="Item2" id="Item.be_german_spear_3"/>
+			<equipment slot="Head" id="Item.be_concesti_b_feathers"/>
+			<equipment slot="Body" id="Item.be_germ_body_mail_long_noble"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_goth_cape_levente_a2"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_horse_armor_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_gothic_shield_trapez_a"/>
+			<equipment slot="Item2" id="Item.be_german_spear_3"/>
+			<equipment slot="Head" id="Item.be_roman_helm_ridge"/>
+			<equipment slot="Body" id="Item.be_germ_body_mail_long_noble"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_goth_cape_levente_a2"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_horse_armor_a"/>
+		</EquipmentRoster>
+		<EquipmentSet id="gothic_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_hibernian" default_group="Infantry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.hibernian" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_hibernian_veteran"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="240"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="240"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="240"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_celtic_axe_3"/>
+			<equipment slot="Item1" id="Item.be_celtic_shield_a"/>
+			<equipment slot="Item2" id="Item.be_celtic_spear_3"/>
+			<equipment slot="Head" id="Item.be_tim_2023_heavy_ridge_helm3"/>
+			<equipment slot="Body" id="Item.be_chainmail_short_slevs_a"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_celtic_sash_lose_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_celtic_axe_3"/>
+			<equipment slot="Item1" id="Item.be_celtic_shield_a"/>
+			<equipment slot="Item2" id="Item.be_celtic_spear_3"/>
+			<equipment slot="Head" id="Item.be_tim_2023_heavy_ridge_helm3"/>
+			<equipment slot="Body" id="Item.be_chainmail_short_slevs_a"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_celtic_sash_lose_a_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_celtic_axe_3"/>
+			<equipment slot="Item1" id="Item.be_celtic_shield_a"/>
+			<equipment slot="Item2" id="Item.be_celtic_spear_3"/>
+			<equipment slot="Head" id="Item.be_tim_2023_heavy_ridge_helm3"/>
+			<equipment slot="Body" id="Item.be_chainmail_short_slevs_a"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_celtic_sash_lose_a_dyed"/>
+		</EquipmentRoster>
+		<EquipmentSet id="hibernian_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_hunnic" default_group="HorseArcher" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.hunnic" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.be_hunnic_man"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="350"/>
+		<skill id="OneHanded" value="240"/>
+		<skill id="TwoHanded" value="240"/>
+		<skill id="Polearm" value="240"/>
+		<skill id="Bow" value="240"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_hun_bow_4"/>
+			<equipment slot="Item2" id="Item.be_arrows_4"/>
+			<equipment slot="Item3" id="Item.be_hunic_shield_large_a1"/>
+			<equipment slot="Head" id="Item.be_khalkini_dark"/>
+			<equipment slot="Body" id="Item.be_lamellar_scorilo_b"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2_dark"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_hun_bow_4"/>
+			<equipment slot="Item2" id="Item.be_arrows_4"/>
+			<equipment slot="Item3" id="Item.be_hunic_shield_large_b"/>
+			<equipment slot="Head" id="Item.be_khalkini_dark"/>
+			<equipment slot="Body" id="Item.be_lamellar_scorilo_a"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_hun_bow_4"/>
+			<equipment slot="Item2" id="Item.be_arrows_4"/>
+			<equipment slot="Item3" id="Item.be_hunic_shield_large_b1"/>
+			<equipment slot="Head" id="Item.be_khalkini"/>
+			<equipment slot="Body" id="Item.be_lamellar_scorilo_b"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2_dark"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun"/>
+		</EquipmentRoster>
+		<EquipmentSet id="hunnic_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_kushan" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.kushan" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_kushan"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_3"/>
+			<equipment slot="Item1" id="Item.curved_round_shield"/>
+			<equipment slot="Head" id="Item.be_sogdian_charsadda_helmet"/>
+			<equipment slot="Body" id="Item.be_sas_muscle_armour_lamellar"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_steel"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2_dyed"/>
+			<equipment slot="Horse" id="Item.be_eastern_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_3"/>
+			<equipment slot="Item1" id="Item.curved_round_shield"/>
+			<equipment slot="Head" id="Item.be_sogdian_charsadda_helmet"/>
+			<equipment slot="Body" id="Item.be_sas_muscle_armour_lamellar"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_steel"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_steel"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_1_dyed"/>
+			<equipment slot="Horse" id="Item.be_eastern_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_3"/>
+			<equipment slot="Item1" id="Item.curved_round_shield"/>
+			<equipment slot="Head" id="Item.be_sogdian_charsadda_helmet"/>
+			<equipment slot="Body" id="Item.be_sas_muscle_armour_lamellar"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_steel"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_iron"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2_dyed"/>
+			<equipment slot="Horse" id="Item.be_eastern_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_chest_bronze"/>
+		</EquipmentRoster>
+		<EquipmentSet id="kushan_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_langobard" default_group="Infantry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.langobard" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_langobard_veteran"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_axe_3"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield"/>
+			<equipment slot="Head" id="Item.be_augsburg_1_helmet_iron_masked"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_3_dyed"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_helm_cape_wolf_black"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_axe_3"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield"/>
+			<equipment slot="Head" id="Item.be_augsburg_1_helmet_iron_masked"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_orange"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_helm_cape_wolf_gray"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_axe_3"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield"/>
+			<equipment slot="Head" id="Item.be_augsburg_1_helmet_iron_masked"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_3_dyed"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_helm_cape_wolf_black"/>
+		</EquipmentRoster>
+		<EquipmentSet id="langobard_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_mapungubwe" default_group="Infantry" level="26" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.mapungubwe" is_template="true" is_hero="false" age="30">
+		<face>
+			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local"/>
+		</face>
+		<skills>
+			<skill id="Athletics" value="80"/>
+			<skill id="Riding" value="80"/>
+			<skill id="OneHanded" value="80"/>
+			<skill id="TwoHanded" value="80"/>
+			<skill id="Polearm" value="80"/>
+			<skill id="Bow" value="80"/>
+			<skill id="Crossbow" value="80"/>
+			<skill id="Throwing" value="80"/>
+		</skills>
+		<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_3"/>
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron_small"/>
+				<equipment slot="Head" id="Item.be_desert_cap"/>
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic"/>
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes"/>
+			</EquipmentRoster>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_spear_2"/>
+				<equipment slot="Item1" id="Item.be_caucasian_shield_iron"/>
+				<equipment slot="Head" id="Item.be_desert_cap"/>
+				<equipment slot="Body" id="Item.be_caucasian_scale_armour_tunic"/>
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+				<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark"/>
+			</EquipmentRoster>
+		<EquipmentSet id="mapungubwe_lord_civ" equipmentType="Civilian"/></Equipments>
+	</NPCCharacter>
+	<NPCCharacter id="xionite_0488_retainer_marcomannic" default_group="Infantry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.marcomannic" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_marcomannic_veteran"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_pike_1"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield_colored"/>
+			<equipment slot="Item2" id="Item.be_roman_mace"/>
+			<equipment slot="Head" id="Item.be_christies_bronze"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_orange"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_pike_1"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield_colored2"/>
+			<equipment slot="Item2" id="Item.be_roman_mace"/>
+			<equipment slot="Head" id="Item.be_christies_bronze"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_3_dyed"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_pike_1"/>
+			<equipment slot="Item1" id="Item.be_cjiaba_gommern_shield"/>
+			<equipment slot="Item2" id="Item.be_roman_mace"/>
+			<equipment slot="Head" id="Item.be_christies_bronze"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_orange"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_dyed"/>
+		</EquipmentRoster>
+		<EquipmentSet id="marcomannic_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_misri" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.misri" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local"/></face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+			<EquipmentRoster>
+				<equipment slot="Item0" id="Item.be_eastern_lance_1"/>
+				<equipment slot="Item1" id="Item.be_eastern_spatha_3"/>
+				<equipment slot="Item2" id="Item.be_caucasian_shield_iron"/>
+				<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail"/>
+				<equipment slot="Body" id="Item.be_aserai_scale_armor_b"/>
+				<equipment slot="Leg" id="Item.be_sas_persian_boots2"/>
+				<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+				
+				<equipment slot="Horse" id="Item.be_eastern_camel_black"/>
+				<equipment slot="HorseHarness" id="Item.be_camel_scale_armor_iron"/>
+			</EquipmentRoster>
+		<EquipmentSet id="misri_lord_civ" equipmentType="Civilian"/></Equipments>
+	</NPCCharacter>
+<NPCCharacter id="xionite_0488_retainer_mongol" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.mongol" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_sun"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_sun"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_sun"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+<NPCCharacter id="xionite_0488_retainer_nordic" default_group="Infantry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.nordic" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_nordic"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_throwing_axe_1"/>
+			<equipment slot="Item1" id="Item.be_dac_nord_shield_f"/>
+			<equipment slot="Item2" id="Item.be_german_axe_3"/>
+			<equipment slot="Head" id="Item.be_german_face_mask_iron"/>
+			<equipment slot="Body" id="Item.be_germ_body_mail_long_noble"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_helm_cape_wolf_white"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_throwing_axe_1"/>
+			<equipment slot="Item1" id="Item.be_dac_nord_shield_f"/>
+			<equipment slot="Item2" id="Item.be_german_axe_3"/>
+			<equipment slot="Head" id="Item.be_german_face_mask_iron"/>
+			<equipment slot="Body" id="Item.be_germ_body_mail_long_noble"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_helm_cape_wolf_brown"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_throwing_axe_1"/>
+			<equipment slot="Item1" id="Item.be_dac_nord_shield_f"/>
+			<equipment slot="Item2" id="Item.be_german_axe_3"/>
+			<equipment slot="Head" id="Item.be_german_face_mask_iron"/>
+			<equipment slot="Body" id="Item.be_germ_body_mail_long_noble"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_helm_cape_wolf_gray"/>
+		</EquipmentRoster>
+		<EquipmentSet id="nordic_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_quadian" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.quadian" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_quadian"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_thorsberg_shield_germanic_11"/>
+			<equipment slot="Item2" id="Item.be_german_spear_3"/>
+			<equipment slot="Head" id="Item.be_german_fernpass_iron_tail"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_3_dyed"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_safran_cloak_a"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_german_horse_harness_heavy"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_thorsberg_shield_germanic_16"/>
+			<equipment slot="Item2" id="Item.be_german_spear_3"/>
+			<equipment slot="Head" id="Item.be_german_fernpass_bronze_tail"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_green"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_safran_cloak_a_brown"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_german_horse_harness_heavy"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_thorsberg_shield_colored"/>
+			<equipment slot="Item2" id="Item.be_german_spear_3"/>
+			<equipment slot="Head" id="Item.be_germ_fern_e"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_3_dyed"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_safran_cloak_a_dyed"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_german_horse_harness_heavy"/>
+		</EquipmentRoster>
+		<EquipmentSet id="quadian_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_sarmatian" default_group="HorseArcher" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.sarmatian" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_sarmatian"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="300"/>
+		<skill id="OneHanded" value="240"/>
+		<skill id="TwoHanded" value="240"/>
+		<skill id="Polearm" value="240"/>
+		<skill id="Bow" value="240"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_composite_bow_3"/>
+			<equipment slot="Item1" id="Item.be_arrows_1"/>
+			<equipment slot="Item2" id="Item.be_arrows_1"/>
+			<equipment slot="Item3" id="Item.be_generic_club_5"/>
+			<equipment slot="Head" id="Item.be_breda_closed"/>
+			<equipment slot="Body" id="Item.be_cjiaba_sarmatian_armor"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_sarmatian_boots"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+			<equipment slot="Horse" id="Item.be_sarmatian_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_horse_armor_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_composite_bow_3"/>
+			<equipment slot="Item1" id="Item.be_arrows_1"/>
+			<equipment slot="Item2" id="Item.be_arrows_1"/>
+			<equipment slot="Item3" id="Item.be_generic_club_5"/>
+			<equipment slot="Head" id="Item.be_breda_iron_closed"/>
+			<equipment slot="Body" id="Item.be_cjiaba_sarmatian_armor_bronze"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_sarmatian_boots"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_dyed2"/>
+			<equipment slot="Horse" id="Item.be_sarmatian_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_horse_armor_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_composite_bow_3"/>
+			<equipment slot="Item1" id="Item.be_arrows_1"/>
+			<equipment slot="Item2" id="Item.be_arrows_1"/>
+			<equipment slot="Item3" id="Item.be_generic_club_5"/>
+			<equipment slot="Head" id="Item.be_breda_closed"/>
+			<equipment slot="Body" id="Item.be_cjiaba_sarmatian_armor"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_sarmatian_boots"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_dyed"/>
+			<equipment slot="Horse" id="Item.be_sarmatian_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_horse_armor_a"/>
+		</EquipmentRoster>
+		<EquipmentSet id="sarmatian_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_sassanid" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.sassanid" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_sassanid"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="200"/>
+		<skill id="Riding" value="200"/>
+		<skill id="OneHanded" value="200"/>
+		<skill id="TwoHanded" value="200"/>
+		<skill id="Polearm" value="200"/>
+		<skill id="Bow" value="200"/>
+		<skill id="Crossbow" value="200"/>
+		<skill id="Throwing" value="200"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_lance_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_twohander_1"/>
+			<equipment slot="Item2" id="Item.be_eastern_mace_1"/>
+			<equipment slot="Head" id="Item.be_sassanid_mask_face"/>
+			<equipment slot="Body" id="Item.be_sas_muscle_armour_lamellar"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_bronze"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2"/>
+			<equipment slot="Horse" id="Item.t2_aserai_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_lance_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_twohander_1"/>
+			<equipment slot="Item2" id="Item.be_eastern_mace_1"/>
+			<equipment slot="Head" id="Item.be_sassanid_mask_face"/>
+			<equipment slot="Body" id="Item.be_sas_muscle_armour_lamellar"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_bronze"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2"/>
+			<equipment slot="Horse" id="Item.t2_aserai_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_lance_2"/>
+			<equipment slot="Item1" id="Item.be_eastern_twohander_1"/>
+			<equipment slot="Item2" id="Item.be_eastern_mace_1"/>
+			<equipment slot="Head" id="Item.be_sassanid_mask_face"/>
+			<equipment slot="Body" id="Item.be_sas_muscle_armour_lamellar"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_bronze"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_sas_cloak_2"/>
+			<equipment slot="Horse" id="Item.t2_aserai_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_sas_horse_scale_cataphract_bronze"/>
+		</EquipmentRoster>
+		<EquipmentSet id="sassanid_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_saxon" default_group="Infantry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.saxon" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_saxon_veteran"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_angon_1"/>
+			<equipment slot="Item1" id="Item.be_dac_nord_shield_e"/>
+			<equipment slot="Item2" id="Item.be_german_spatha_3"/>
+			<equipment slot="Head" id="Item.be_german_face_mask_iron"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_orange"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_angon_1"/>
+			<equipment slot="Item1" id="Item.be_dac_nord_shield_e"/>
+			<equipment slot="Item2" id="Item.be_german_spatha_3"/>
+			<equipment slot="Head" id="Item.be_german_face_mask_iron"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_3_dyed"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_angon_1"/>
+			<equipment slot="Item1" id="Item.be_dac_nord_shield_e"/>
+			<equipment slot="Item2" id="Item.be_german_spatha_3"/>
+			<equipment slot="Head" id="Item.be_german_face_mask_iron"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_orange"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_dyed"/>
+		</EquipmentRoster>
+		<EquipmentSet id="saxon_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_slavic" default_group="Infantry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.slavic" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_slavic"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_slav_spear_3"/>
+			<equipment slot="Item1" id="Item.be_slavic_shield_square"/>
+			<equipment slot="Item2" id="Item.be_slav_axe_3"/>
+			<equipment slot="Head" id="Item.be_suvorov_helmet"/>
+			<equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves_b"/>
+			<equipment slot="Leg" id="Item.be_german_campagi_orange"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_slav_spear_3"/>
+			<equipment slot="Item1" id="Item.be_slavic_shield_square_a"/>
+			<equipment slot="Item2" id="Item.be_slav_axe_3"/>
+			<equipment slot="Head" id="Item.be_suvorov_helmet"/>
+			<equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves_b"/>
+			<equipment slot="Leg" id="Item.be_german_campagi_orange"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_slav_spear_3"/>
+			<equipment slot="Item1" id="Item.be_slavic_shield_square1"/>
+			<equipment slot="Item2" id="Item.be_slav_axe_3"/>
+			<equipment slot="Head" id="Item.be_tarasovsky_782_helmet"/>
+			<equipment slot="Body" id="Item.be_slavic_chainmail_long_sleeves_b"/>
+			<equipment slot="Leg" id="Item.be_german_campagi_orange"/>
+			<equipment slot="Cape" id="Item.be_pelerina_dac_dyed"/>
+		</EquipmentRoster>
+		<EquipmentSet id="slavic_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_tanukhid" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.tanukhid" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_tanukhid_veteran"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="260"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_shield_leather_boss"/>
+			<equipment slot="Item2" id="Item.be_eastern_lance_2"/>
+			<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail"/>
+			<equipment slot="Body" id="Item.be_palmyra_linothorax_armor_a"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_half_bronze"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_white"/>
+			<equipment slot="Horse" id="Item.be_eastern_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_roman_horse_harness_heavy_gold"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_shield_leather_boss"/>
+			<equipment slot="Item2" id="Item.be_eastern_lance_2"/>
+			<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail"/>
+			<equipment slot="Body" id="Item.be_palmyra_linothorax_armor_a"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_half_bronze"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_white"/>
+			<equipment slot="Horse" id="Item.be_eastern_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_roman_horse_harness_heavy_gold"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_eastern_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_shield_leather_boss"/>
+			<equipment slot="Item2" id="Item.be_eastern_lance_2"/>
+			<equipment slot="Head" id="Item.be_sas_dura_ridge_helmet_mail"/>
+			<equipment slot="Body" id="Item.be_palmyra_linothorax_armor_a"/>
+			<equipment slot="Gloves" id="Item.be_sas_manica_half_bronze"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_white"/>
+			<equipment slot="Horse" id="Item.be_eastern_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_roman_horse_harness_heavy_gold"/>
+		</EquipmentRoster>
+		<EquipmentSet id="tanukhid_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_vandal" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.vandal" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_vandal"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_generic_club_6"/>
+			<equipment slot="Item1" id="Item.be_gothic_shield_trapez_b1"/>
+			<equipment slot="Item2" id="Item.be_german_throwing_axe_1"/>
+			<equipment slot="Head" id="Item.be_berkasovo_2_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_3_dyed"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_cape_bear"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_german_horse_harness_heavy"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_generic_club_6"/>
+			<equipment slot="Item1" id="Item.be_gothic_shield_trapez_b1"/>
+			<equipment slot="Item2" id="Item.be_german_throwing_axe_1"/>
+			<equipment slot="Head" id="Item.be_berkasovo_2_helmet"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_3_dyed"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_cape_bear"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_german_horse_harness_heavy"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_axe_3"/>
+			<equipment slot="Item1" id="Item.be_gothic_shield_trapez_b1"/>
+			<equipment slot="Item2" id="Item.be_german_throwing_axe_1"/>
+			<equipment slot="Head" id="Item.be_berkasovo_2_helmet_iron"/>
+			<equipment slot="Body" id="Item.be_german_maille_long_orange"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_cape_bear"/>
+			<equipment slot="Horse" id="Item.t2_sturgia_horse"/>
+			<equipment slot="HorseHarness" id="Item.be_german_horse_harness_heavy"/>
+		</EquipmentRoster>
+		<EquipmentSet id="vandal_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_westroman" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.westroman" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_westroman"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="160"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="160"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="160"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_roman_lance_2"/>
+			<equipment slot="Item1" id="Item.be_garrett_parma_leather_3"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_3"/>
+			<equipment slot="Head" id="Item.be_rome_helm_intercisa_cj_masked_brass_crest"/>
+			<equipment slot="Body" id="Item.be_rome_muscles_red"/>
+			<equipment slot="Leg" id="Item.be_roman_blackshoe_royalgreaves"/>
+			<equipment slot="Gloves" id="Item.be_roman_manica_gold"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_royal_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_roman_lance_2"/>
+			<equipment slot="Item1" id="Item.be_garrett_parma_leather_3"/>
+			<equipment slot="Item2" id="Item.be_roman_spatha_3"/>
+			<equipment slot="Head" id="Item.be_rome_helm_intercisa_cj_masked_brass"/>
+			<equipment slot="Body" id="Item.be_rome_muscles_yellow"/>
+			<equipment slot="Leg" id="Item.be_roman_blackshoe_greaves_gold"/>
+			<equipment slot="Gloves" id="Item.be_roman_manica_gold"/>
+			<equipment slot="Cape" id="Item.be_roman_cloak_royal_dyed"/>
+		</EquipmentRoster>
+		<equipment slot="Horse" id="Item.t2_empire_horse"/>
+		<equipment slot="HorseHarness" id="Item.be_roman_horse_harness_bronze"/>
+	<EquipmentSet id="westroman_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  <NPCCharacter id="xionite_0488_retainer_xionite" default_group="Cavalry" level="31" name="{=!}{FIRSTNAME}" occupation="Wanderer" culture="Culture.xionite" is_template="true" is_hero="false" age="30">
+	<face>
+		<face_key_template value="BodyProperty.fighter_xionite"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="160"/>
+		<skill id="Riding" value="350"/>
+		<skill id="OneHanded" value="240"/>
+		<skill id="TwoHanded" value="240"/>
+		<skill id="Polearm" value="240"/>
+		<skill id="Bow" value="240"/>
+		<skill id="Crossbow" value="160"/>
+		<skill id="Throwing" value="160"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_sun"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_sun"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_brown"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_crest_sun"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentSet id="xionite_lord_civ" equipmentType="Civilian"/></Equipments>
+</NPCCharacter>
+  </NPCCharacters>

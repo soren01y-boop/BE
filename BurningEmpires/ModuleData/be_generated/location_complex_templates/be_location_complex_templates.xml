@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LocationComplexTemplates>
+  <LocationComplexTemplate id="wonder_complex">
+	<Location id="wonder_center" name="{=BEWonderLocationName}Wonder" scene_name="" indoor="false" max_prosperity="100" ai_can_enter="CanNever" ai_can_exit="CanNever" player_can_enter="CanAlways" player_can_see="CanAlways"/>
+	<Passages/>
+</LocationComplexTemplate>
+</LocationComplexTemplates>

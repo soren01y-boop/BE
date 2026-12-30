@@ -1,0 +1,421 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Module xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/BUTR/Bannerlord.XmlSchemas/master/SubModule.xsd">
+	<Id value="MongolEmpireXionite"/>
+	<Name value="Mongol Empire — Ulus of the Khan"/>
+	<Version value="v0.49.16"/>
+	<DefaultModule value="false"/>
+	<ModuleCategory value="Singleplayer"/>
+	<ModuleType value="Community"/>
+	<DependedModules>
+		<DependedModule Id="BurningEmpires"/>
+		<DependedModule Id="Bannerlord.Harmony"/>
+	<DependedModule Id="BurningEmpires_Elephants"/></DependedModules>
+	<SubModules>
+		<SubModule>
+			<Name value="MongolCultureProbe"/>
+			<DLLName value="MongolCultureProbe.dll"/>
+			<SubModuleClassType value="MongolEmpireXionite.Diagnostics.MongolCultureProbeSubModule"/>
+			<Tags/>
+		</SubModule>
+		<SubModule>
+			<Name value="MongolEmpireSetup"/>
+			<DLLName value="MongolEmpireSetup.dll"/>
+			<SubModuleClassType value="MongolEmpireXionite.Setup.MongolSetupSubModule"/>
+			<Tags/>
+		</SubModule>
+		<SubModule>
+			<Name value="MongolPopulationGuard"/>
+			<DLLName value="MongolPopulationGuard.dll"/>
+			<SubModuleClassType value="MongolEmpireXionite.PopulationGuard.MongolPopulationGuardSubModule"/>
+			<Tags/>
+		</SubModule>
+	<SubModule><Name value="FinnicBridge"/><DLLName value="FinnicBridge.dll"/><SubModuleClassType value="MongolEmpireXionite.Finnic.FinnicBridgeSubModule"/><Tags/></SubModule><SubModule><Name value="ClanCompanionsBridge"/><DLLName value="ClanCompanionsBridge.dll"/><SubModuleClassType value="ClanCompanions.SubModule"/><Tags/></SubModule><SubModule><Name value="XioniteFaceDiversity"/><DLLName value="XioniteFaceDiversity.dll"/><SubModuleClassType value="XioniteFaceDiversity.SubModule"/><Tags/></SubModule><SubModule><Name value="TempleVisualBridge"/><DLLName value="TempleVisualBridge.dll"/><SubModuleClassType value="TempleVisualBridge.SubModule"/><Tags/></SubModule>
+</SubModules>
+	<Xmls>
+		<XmlNode><XmlName id="SPCultures" path="xionite_04913_current_names"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="SPCultures" path="xionite_04914_modern_names_partial"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="SPCultures" path="xionite_04915_kingdom_names_partial"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="SPCultures" path="xionite_04916_sassanid_names"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode>
+			<XmlName id="SPCultures" path="mongol_sp_cultures"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="SPCultures" path="mongol_sassanian_culture"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="SPCultures" path="mongol_arab_culture"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="SPCultures" path="mongol_africa_culture_misri"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="SPCultures" path="mongol_africa_culture_berber"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="SPCultures" path="mongol_africa_culture_afriqi"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Settlements" path="mongol_settlements"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Settlements" path="be_settlements_arab"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Settlements" path="be_settlements_africa"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="EquipmentRosters" path="mongol_equipment_rosters"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="EquipmentRosters" path="mongol_arab_equipment_rosters"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="EquipmentRosters" path="mongol_africa_equipment_rosters"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="EquipmentRosters" path="mongol_africa_hero_rosters"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="BodyProperties" path="mongol_body_properties"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="GameText" path="mongol_global_strings"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="GameText" path="mongol_item_names"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="GameText" path="mongol_africa_strings"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="mongol_npc_characters"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="mongol_troops"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="mongol_arab_troops"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="mongol_arab_npc_characters"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="be_heroes_arab"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="mongol_africa_npc_characters"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="mongol_africa_troops"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="mongol_africa_cavalry"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="mongol_africa_heroes"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="partyTemplates" path="mongol_party_templates"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="partyTemplates" path="mongol_arab_party_templates"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="partyTemplates" path="mongol_africa_party_templates"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode><XmlName id="NPCCharacters" path="xionite_genealogy_0485_npcs"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="Heroes" path="xionite_genealogy_0485_patch"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="Heroes" path="xionite_genealogy_0485_heroes"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode>
+			<XmlName id="Heroes" path="mongol_heroes"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Heroes" path="mongol_africa_heroes_registry"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Factions" path="mongol_factions"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Factions" path="be_factions_arab"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Factions" path="mongol_africa_factions"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Kingdoms" path="mongol_kingdoms"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Kingdoms" path="norge_kingdom"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Kingdoms" path="be_kingdoms"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Kingdoms" path="mongol_africa_kingdom_misr"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Kingdoms" path="mongol_africa_kingdom_barqa"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Kingdoms" path="mongol_africa_kingdom_afriqiya"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="SPCultures" path="mapungubwe_culture"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Settlements" path="mapungubwe_settlements"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="mapungubwe_npc_characters"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Factions" path="mapungubwe_factions"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Kingdoms" path="mapungubwe_kingdom"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Heroes" path="mapungubwe_heroes"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="partyTemplates" path="mapungubwe_party_templates"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Settlements" path="be_settlements_sassanian"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="mongol_sassanian_npc_characters"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Heroes" path="be_heroes_sassanian"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Factions" path="be_factions_sassanian"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="Kingdoms" path="be_kingdoms_sassanian"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode>
+			<XmlName id="GameText" path="mongol_sassanian_strings"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+		<XmlNode><XmlName id="SPCultures" path="finnic_culture"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="Settlements" path="finnic_settlements"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode>
+		<XmlNode><XmlName id="Settlements" path="xionite_new_hideouts"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="NPCCharacters" path="finnic_npc_characters"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="Heroes" path="finnic_heroes"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="Factions" path="finnic_factions"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="Kingdoms" path="finnic_kingdom"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode>
+    <XmlNode><XmlName id="EquipmentRosters" path="finnic_equipment_rosters"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode>
+
+    <XmlNode><XmlName id="BodyProperties" path="xionite_culture_body_properties"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode>
+    <XmlNode><XmlName id="NPCCharacters" path="xionite_sassanid_body_redirect"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode>
+<XmlNode><XmlName id="NPCCharacters" path="xionite_genealogy_0486_npcs"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="Heroes" path="xionite_genealogy_0486_heroes"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="NPCCharacters" path="xionite_genealogy_0487_npcs"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="Heroes" path="xionite_genealogy_0487_heroes"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode><XmlNode><XmlName id="NPCCharacters" path="xionite_0488_companion_templates"/><IncludedGameTypes><GameType value="Campaign"/><GameType value="CampaignStoryMode"/></IncludedGameTypes></XmlNode>
+		<XmlNode>
+			<XmlName id="GameText" path="xionite_dialogue_audit_0495"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+			</IncludedGameTypes>
+		</XmlNode>
+	</Xmls>
+</Module>

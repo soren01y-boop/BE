@@ -1,0 +1,1290 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "maxProjects": 128,
+  "workdayStartHour": 9,
+  "workdayEndHour": 20,
+  "xpPerThreeProductiveHours": 3,
+  "modifierGroupsByMaterial": {
+    "Cloth": "cloth",
+    "Leather": "leather",
+    "Chainmail": "chain",
+    "Plate": "plate"
+  },
+  "categories": [
+    {
+      "id": "helmet",
+      "workDaysByTier": [
+        3,
+        3,
+        5,
+        8,
+        12,
+        18,
+        25
+      ],
+      "materialsByTier": [
+        {
+          "tier": 0,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 1,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 2,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 5,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 3,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 7,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 4,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 9,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 5,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 11,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 6,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 13,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 4,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 4,
+              "scalesWithInvestment": false
+            }
+          ]
+        }
+      ],
+      "familyTypes": []
+    },
+    {
+      "id": "body_armor",
+      "workDaysByTier": [
+        7,
+        7,
+        12,
+        20,
+        30,
+        45,
+        60
+      ],
+      "materialsByTier": [
+        {
+          "tier": 0,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 1,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 2,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 5,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 3,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 7,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 4,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 9,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 5,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 11,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 6,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 13,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 4,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 4,
+              "scalesWithInvestment": false
+            }
+          ]
+        }
+      ],
+      "familyTypes": []
+    },
+    {
+      "id": "hand_armor",
+      "workDaysByTier": [
+        2,
+        2,
+        3,
+        5,
+        7,
+        10,
+        14
+      ],
+      "materialsByTier": [
+        {
+          "tier": 0,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 1,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 2,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 5,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 3,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 7,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 4,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 9,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 5,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 11,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 6,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 13,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 4,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 4,
+              "scalesWithInvestment": false
+            }
+          ]
+        }
+      ],
+      "familyTypes": []
+    },
+    {
+      "id": "leg_armor",
+      "workDaysByTier": [
+        3,
+        3,
+        5,
+        8,
+        12,
+        18,
+        25
+      ],
+      "materialsByTier": [
+        {
+          "tier": 0,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 1,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 2,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 5,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 3,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 7,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 4,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 9,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 5,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 11,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 6,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 13,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 4,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 4,
+              "scalesWithInvestment": false
+            }
+          ]
+        }
+      ],
+      "familyTypes": []
+    },
+    {
+      "id": "shoulder_armor",
+      "workDaysByTier": [
+        2,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12
+      ],
+      "materialsByTier": [
+        {
+          "tier": 0,
+          "materials": [
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 1,
+          "materials": [
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 2,
+          "materials": [
+            {
+              "itemId": "linen",
+              "amount": 4,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 3,
+          "materials": [
+            {
+              "itemId": "linen",
+              "amount": 5,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 4,
+          "materials": [
+            {
+              "itemId": "linen",
+              "amount": 6,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 5,
+          "materials": [
+            {
+              "itemId": "linen",
+              "amount": 7,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 6,
+          "materials": [
+            {
+              "itemId": "linen",
+              "amount": 8,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 4,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 4,
+              "scalesWithInvestment": false
+            }
+          ]
+        }
+      ],
+      "familyTypes": []
+    },
+    {
+      "id": "horse_armor",
+      "workDaysByTier": [
+        4,
+        4,
+        7,
+        12,
+        18,
+        27,
+        38
+      ],
+      "materialsByTier": [
+        {
+          "tier": 0,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 1,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 2,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 5,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 3,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 7,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 4,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 9,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 5,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 11,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 6,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 13,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 4,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 4,
+              "scalesWithInvestment": false
+            }
+          ]
+        }
+      ],
+      "familyTypes": [
+        1
+      ]
+    },
+    {
+      "id": "camel_armor",
+      "workDaysByTier": [
+        5,
+        5,
+        8,
+        14,
+        21,
+        31,
+        44
+      ],
+      "materialsByTier": [
+        {
+          "tier": 0,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 1,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 2,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 5,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 3,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 7,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 4,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 9,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 5,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 11,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 6,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 13,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 4,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 4,
+              "scalesWithInvestment": false
+            }
+          ]
+        }
+      ],
+      "familyTypes": [
+        2
+      ]
+    },
+    {
+      "id": "elephant_armor",
+      "workDaysByTier": [
+        12,
+        12,
+        20,
+        32,
+        48,
+        70,
+        96
+      ],
+      "materialsByTier": [
+        {
+          "tier": 0,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 1,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 1,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 1,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 2,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 5,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 3,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 7,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 2,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 2,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 4,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 9,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 5,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 11,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 3,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 3,
+              "scalesWithInvestment": false
+            }
+          ]
+        },
+        {
+          "tier": 6,
+          "materials": [
+            {
+              "itemId": "iron",
+              "amount": 13,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "leather",
+              "amount": 4,
+              "scalesWithInvestment": true
+            },
+            {
+              "itemId": "linen",
+              "amount": 4,
+              "scalesWithInvestment": false
+            }
+          ]
+        }
+      ],
+      "familyTypes": []
+    }
+  ],
+  "itemOverrides": [
+    {
+      "itemId": "be_bracelet_iron",
+      "enabled": false,
+      "category": "hand_armor",
+      "cultureId": "",
+      "modifierGroupId": ""
+    },
+    {
+      "itemId": "be_bracelet_bronze",
+      "enabled": false,
+      "category": "hand_armor",
+      "cultureId": "",
+      "modifierGroupId": ""
+    },
+    {
+      "itemId": "be_bracelet_silver",
+      "enabled": false,
+      "category": "hand_armor",
+      "cultureId": "",
+      "modifierGroupId": ""
+    },
+    {
+      "itemId": "be_bracelet_gold",
+      "enabled": false,
+      "category": "hand_armor",
+      "cultureId": "",
+      "modifierGroupId": ""
+    }
+  ]
+}

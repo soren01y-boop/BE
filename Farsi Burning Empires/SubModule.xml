@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+
+  <Id value="Farsi.BurningEmpires" />
+  <Name value="Farsi Burning Empires" />
+  <Version value="v2.0.2" />
+  <DefaultModule value="false" />
+  <ModuleCategory value="Singleplayer" />
+  <ModuleType value="Community" />
+  <Official value="false" />
+
+  <DependedModules>
+    <DependedModule Id="BurningEmpires" />
+    <DependedModule Id="PersianLanguage" />
+  </DependedModules>
+
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="BurningEmpires" order="LoadBeforeThis" />
+    <DependedModuleMetadata id="PersianLanguage" order="LoadBeforeThis" />
+  </DependedModuleMetadatas>
+
+  <Xmls>
+
+    <XmlNode>
+      <XmlName id="NPCCharacters" path="be_generated/npc_characters"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/><GameType value="CampaignStoryMode"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="GameText" path="be_generated/game_text"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/><GameType value="CampaignStoryMode"/><GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="SPCultures" path="be_generated/sp_cultures"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/><GameType value="CampaignStoryMode"/><GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="Factions" path="be_generated/factions"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/><GameType value="CampaignStoryMode"/><GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="Kingdoms" path="be_generated/kingdoms"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/><GameType value="CampaignStoryMode"/><GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+  </Xmls>
+</Module>

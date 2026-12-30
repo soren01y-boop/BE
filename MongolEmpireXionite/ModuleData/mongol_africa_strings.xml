@@ -1,0 +1,336 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- v0.39.0 PHASE 1 - every localization string the Egyptian and Berber content references.
+
+     These are registered rather than written inline because that is what the existing Arab content does:
+     mongol_global_strings.xml already carries be_arab, be_arab_desc and the three be_arab_special_* rows,
+     and a culture whose name string is missing shows up in game as "!be_misri!" or as a blank line in the
+     encyclopedia. One file, all thirty-eight ids, no orphans.
+
+     The names are the real thing where a real name fits. Iaudas, Antalas, Carcasan and Masties are recorded
+     Berber leaders from this exact century; Theodoros, Sarapion and Horion are ordinary Greek names from the
+     Egyptian papyri of the same period. Nobody here is called by a name that did not exist yet.
+--><strings>
+	<string id="mongol_misri_desc" text="The Egyptians of the Nile, whose land fed the great cities of the eastern sea. Alexandria is the western gate, Memphis the old granary, and the Thebaid road reaches deep into the south. River farms, desert roads and the Red Sea ports make Egypt a realm whose wealth and strength begin with the Nile."/>
+	<string id="be_misri" text="Misri"/>
+	<string id="be_misri_desc" text="The Copts of the Nile - the people of Aegyptus, whose land fed Constantinople for three centuries. Alexandria is their gate and Memphis their granary; the desert of the Thebaid their refuge. They kept a faith of their own against the emperor, and when the armies of the Caliphate came up the Delta in the year 18 they had little reason to love the men who taxed them."/>
+	<string id="be_berber" text="Berber"/>
+	<string id="be_berber_desc" text="The free men of the Maghreb - the Mauri, Gaetuli and Garamantes of the mountains and the great desert. Rome held their coast but never their highlands. They fight from the saddle with javelin and short spear, they know every water-hole between the Atlas and the Tripolitanian shore, and they answer to clan and not to emperor. Some kept the old gods, some took the Donatist cross; all of them kept their own law."/>
+	<string id="misr_kingdom_name" text="Misr"/>
+	<string id="misr_kingdom_short" text="Misr"/>
+	<string id="misr_kingdom_title" text="Misr"/>
+	<string id="misr_ruler_title" text="Komes"/>
+	<string id="misr_kingdom_desc" text="Egypt - the gift of the river, the granary of the world. For three centuries the corn of the Nile fed Constantinople, and for three centuries the men who grew it were taxed by an emperor whose creed they had rejected. Alexandria still has the loudest mob in the Mediterranean; the Thebaid still hides its monks in the desert; and the fellah in the field still pays, to whoever holds the dykes. When the army of the Caliphate came up the Delta, the bishop and the landlord found they had less to lose than they had feared."/>
+	<string id="barqa_kingdom_name" text="Barqa"/>
+	<string id="barqa_kingdom_short" text="Barqa"/>
+	<string id="barqa_kingdom_title" text="Barqa"/>
+	<string id="barqa_ruler_title" text="Sheikh"/>
+	<string id="barqa_kingdom_desc" text="The Cyrenaican shore and the desert behind it - the land the Romans called Libya Superior, and never held past the coast road. Ptolemais is a Greek town with a Berber hinterland; the Ammonium oasis answers to no emperor in living memory. The hill clans ride out on horses that cost little and outlast anything bred in a stable. Whoever would rule Barqa must first be invited by the Lawata, and the Lawata have invited few."/>
+	<string id="clan_misr_1_name" text="House of the Delta"/>
+	<string id="clan_misr_1_desc" text="The landed houses of the Delta kept Egypt's granaries and river offices running through changing rulers. Their wealth is wheat, their power is the Nile, and they know every tax-collector who has come upriver."/>
+	<string id="clan_misr_2_name" text="House of the Upper Nile"/>
+	<string id="clan_misr_2_desc" text="The houses of Upper Egypt hold lands from the first cataract to the Fayyum. They control the desert-road trade and the river towns of the Thebaid."/>
+	<string id="clan_barqa_1_name" text="Banu Lawata"/>
+	<string id="clan_barqa_1_desc" text="The Lawata - the great Berber tribe of the Cyrenaican shore, masters of the hill country between the sea and the desert. They were old when Rome was young, they have buried every army that tried to hold the highlands, and they reckon their law by the tribe and not by any book."/>
+	<string id="clan_barqa_2_name" text="Banu Hawwara"/>
+	<string id="clan_barqa_2_desc" text="The Hawwara of the inner desert - herders, raiders and guides, who know every water-hole between the Gulf of Sidra and the oases of the south. A horseman of the Hawwara will outrun anything on two legs or four, and he will not stay to be caught."/>
+	<string id="misr_lord_1_1_name" text="Olympiodoros"/>
+	<string id="misr_lady_1_1_name" text="Tsenpetnefer"/>
+	<string id="misr_lord_1_2_name" text="Patermoute"/>
+	<string id="misr_lord_1_3_name" text="Paphnouti"/>
+	<string id="misr_lady_1_2_name" text="Martha"/>
+	<string id="misr_lord_2_1_name" text="Pachomios"/>
+	<string id="misr_lady_2_1_name" text="Tamouthe"/>
+	<string id="misr_lord_2_2_name" text="Shenoute"/>
+	<string id="barqa_lord_1_1_name" text="Iaudas of the Lawata"/>
+	<string id="barqa_lady_1_1_name" text="Tala"/>
+	<string id="barqa_lord_1_2_name" text="Antalas"/>
+	<string id="barqa_lord_1_3_name" text="Carcasan"/>
+	<string id="barqa_lady_1_2_name" text="Tiziri"/>
+	<string id="barqa_lord_2_1_name" text="Masties of the Hawwara"/>
+	<string id="barqa_lady_2_1_name" text="Dihya"/>
+	<string id="barqa_lord_2_2_name" text="Ierna"/>
+
+	<!-- troop names -->
+	<string id="misri_fellah" text="Misri Fellah"/>
+	<string id="misri_nile_spearman" text="Nile Spearman"/>
+	<string id="misri_archer" text="Misri Archer"/>
+	<string id="misri_archer_veteran" text="Veteran Nile Archer"/>
+	<string id="misri_palace_guard" text="Palace Guard"/>
+	<string id="misri_militia_spearman" text="Misri Militia Spearman"/>
+	<string id="misri_militia_archer" text="Misri Militia Archer"/>
+	<string id="misri_militia_veteran_spearman" text="Veteran Misri Militia Spearman"/>
+	<string id="misri_militia_veteran_archer" text="Veteran Misri Militia Archer"/>
+	<string id="berber_tribesman" text="Berber Tribesman"/>
+	<string id="berber_javelineer" text="Berber Javelineer"/>
+	<string id="berber_horseman" text="Berber Horseman"/>
+	<string id="berber_noble_horseman" text="Berber Noble Horseman"/>
+	<string id="berber_champion" text="Berber Champion"/>
+	<string id="berber_militia_spearman" text="Berber Militia Spearman"/>
+	<string id="berber_militia_javelineer" text="Berber Militia Javelineer"/>
+	<string id="berber_militia_veteran_spearman" text="Veteran Berber Militia Spearman"/>
+	<string id="berber_militia_veteran_javelineer" text="Veteran Berber Militia Javelineer"/>
+	<string id="be_afriqi" text="{=be_afriqi}Ifriqiya"/>
+	<string id="be_afriqi_desc" text="{=be_afriqi_desc}Africa Proconsularis - Carthage and the Medjerda valley"/>
+	<string id="afriqiya_kingdom_name" text="Kingdom of Africa"/>
+	<string id="afriqiya_kingdom_short" text="Africa"/>
+	<string id="afriqiya_kingdom_title" text="Kingdom of Africa"/>
+	<string id="afriqiya_ruler_title" text="{=afriqiya_ruler_title}Rex"/>
+	<string id="afriqiya_kingdom_desc" text="A single playable realm uniting Ifriqiya, Numidia and Tripolitania in this alternate-history campaign; its borders and political coalition are a gameplay design, not a claim of an exact historical state."/>
+	<string id="clan_ifriqiya_1_name" text="{=clan_ifriqiya_1_name}Aurelii"/>
+	<string id="clan_ifriqiya_1_desc" text="{=clan_ifriqiya_1_desc}The old senatorial families of Carthage"/>
+	<string id="clan_ifriqiya_2_name" text="{=clan_ifriqiya_2_name}Cresconii"/>
+	<string id="clan_ifriqiya_2_desc" text="{=clan_ifriqiya_2_desc}The Donatist house of the Numidian hills"/>
+	<string id="town_africa_carthago" text="{=town_africa_carthago}Carthage"/>
+	<string id="town_africa_carthago_desc" text="{=town_africa_carthago_desc}Greatest city of the Latin West after Rome"/>
+	<string id="castle_africa_carthago" text="{=castle_africa_carthago}Carthage Bursa"/>
+	<string id="castle_africa_carthago_desc" text="{=castle_africa_carthago_desc}The fortress above the double harbour"/>
+	<string id="afr_lord_1_1_name" text="{=afr_lord_1_1_name}Lucius Aurelius Fortunatus"/>
+	<string id="afr_lord_1_2_name" text="{=afr_lord_1_2_name}Cresconius"/>
+	<string id="afr_lord_1_3_name" text="{=afr_lord_1_3_name}Saturninus Felix"/>
+	<string id="afr_lady_1_1_name" text="{=afr_lady_1_1_name}Fortunata"/>
+	<string id="afr_lady_1_2_name" text="{=afr_lady_1_2_name}Cypriana"/>
+	<string id="afr_lord_2_1_name" text="{=afr_lord_2_1_name}Quodvultdeus Cresconius"/>
+	<string id="afr_lord_2_2_name" text="{=afr_lord_2_2_name}Donatus"/>
+	<string id="afr_lady_2_1_name" text="{=afr_lady_2_1_name}Adeodata"/>
+	<string id="misr_kingdom.name" text="Aegyptus"/>
+	<string id="misr_kingdom.short_name" text="Aegyptus"/>
+	<string id="misr_kingdom.title" text="Prefecture of Aegyptus"/>
+	<string id="misr_kingdom.ruler_title" text="Augustal Prefect"/>
+	<string id="misr_kingdom.text" text="The Nile does not rise for a foreign emperor any longer. When the last Roman garrison sailed for Constantinople the great landowners of the valley simply stopped sending the grain fleet, and discovered that no one could make them send it. Now the Prefecture of Aegyptus answers to its own prefect, courts its own bishops, and sells its wheat to whoever pays in gold rather than in promises. The deserts on either side keep it safe; the river keeps it rich."/>
+	<string id="clan_misr_magna_name" text="House of Mareotis"/>
+	<string id="clan_misr_magna_desc" text="The old Egyptian houses of Alexandria hold the Delta estates, the grain fleet and the Great Harbour. Their warehouses, river offices and wheat contracts give them influence from the coast to the Nile towns."/>
+	<string id="clan_misr_heb_name" text="House of the Thebaid"/>
+	<string id="clan_misr_heb_desc" text="The houses of Upper Egypt hold estates from the Fayyum to the first cataract. Their wealth comes from flax, papyrus and river tolls, and they know every village and road along the Nile."/>
+	<string id="clan_misr_syene_name" text="House of Syene"/>
+	<string id="clan_misr_syene_desc" text="The lords of the first cataract, who hold the last mile of the Nile before the desert swallows it. Half their kin are Nubian, their marriages run upriver past any emperor's reach, and their toll on the granite road is the oldest tax in Egypt."/>
+	<string id="clan_misr_red_name" text="House of Myos Hormos"/>
+	<string id="clan_misr_red_desc" text="The caravan-lords of the Red Sea shore. They do not farm; they move. Frankincense from the south, porphyry from the mountains, Indian cloth through Myos Hormos - none of it reaches the Nile without their leave, and their leave has a price."/>
+	<string id="clan_misr_theb_name" text="House of Hermonthis"/>
+	<string id="clan_misr_theb_desc" text="The lords of the middle Nile and the desert roads behind it. Their castles command the Fayyum approach and the caravan track to the oases; their men are as likely to be desert scouts as river boatmen, and they change sides with the season."/>
+	<string id="AegHeroBio_misr_lord_1_1" text="Augustal Prefect of Aegyptus. He has held the Delta against three imperial envoys and one rival magnate, and he keeps the grain fleet in harbour until the price is right."/>
+	<string id="AegHeroBio_misr_lady_1_1" text="Mistress of the Alexandrian household. She owns half the warehouses on the Great Harbour and knows the weight of every ship that leaves it."/>
+	<string id="AegHeroBio_misr_lord_1_2" text="Commander of the Delta garrisons. He learned war on the Thebaid frontier and has never trusted a man who fights from a horse."/>
+	<string id="AegHeroBio_misr_lord_1_3" text="The prefect’s youngest son, trained for administration but drawn to the docks, where he is more at home among sailors and merchants."/>
+	<string id="misr_lord_1_4_name" text="Pishoy"/>
+	<string id="AegHeroBio_misr_lord_1_4" text="A nephew of the great house and a competent sailor."/>
+	<string id="AegHeroBio_misr_lord_2_1" text="Lord of the Thebaid. He holds estates from the Fayyum to the cataract and knows every river crossing, village and storehouse along the route."/>
+	<string id="AegHeroBio_misr_lady_2_1" text="Mistress of Ptolemais Hermiou. Her flax contracts clothe half of Constantinople and she has never once lowered a price."/>
+	<string id="AegHeroBio_misr_lord_2_2" text="The Thebaid's envoy and tax-farmer. He knows which villages can pay, which can only promise, and which must be shown a soldier."/>
+	<string id="misr_lord_2_3_name" text="Bishop Theophilos"/>
+	<string id="AegHeroBio_misr_lord_2_3" text="A senior official of the Upper Nile. He helped install the prefect and has reminded him of the debt at every feast since."/>
+	<string id="misr_lord_2_4_name" text="Horos"/>
+	<string id="AegHeroBio_misr_lord_2_4" text="A young Egyptian notable with a taste for desert horses and caravan debts."/>
+	<string id="misr_lord_3_1_name" text="Silko"/>
+	<string id="AegHeroBio_misr_lord_3_1" text="Lord of Syene. He bargains with tax collectors, river captains and southern traders, and keeps his plans from every rival."/>
+	<string id="misr_lady_3_1_name" text="Nasalsa"/>
+	<string id="AegHeroBio_misr_lady_3_1" text="Mistress of the cataract. Her marriage ties run upriver past Aswan, into a kingdom no emperor has ever held."/>
+	<string id="misr_lord_3_2_name" text="Pakhom"/>
+	<string id="AegHeroBio_misr_lord_3_2" text="Commander of the granite road. He takes a toll on every boat and every oxcart and can name the weight of a granite block by the sound it makes."/>
+	<string id="misr_lord_3_3_name" text="Charamobis"/>
+	<string id="AegHeroBio_misr_lord_3_3" text="A kinsman of the cataract lords, posted to the southern watch."/>
+	<string id="misr_lord_4_1_name" text="Sarabammon"/>
+	<string id="AegHeroBio_misr_lord_4_1" text="Lord of Philoteras. He has crossed the Eastern Desert eleven times and lost two brothers to it; he knows every well from the Nile to the sea by the taste of its water."/>
+	<string id="misr_lady_4_1_name" text="Berenike"/>
+	<string id="AegHeroBio_misr_lady_4_1" text="Mistress of the Red Sea shore. She keeps the caravan ledgers and has buried three guides who tried to cheat her."/>
+	<string id="misr_lord_4_2_name" text="Noumenios"/>
+	<string id="AegHeroBio_misr_lord_4_2" text="Master of the desert tracks. He owns the wells at Didyme and sells water at four times the price of wheat."/>
+	<string id="misr_lord_4_3_name" text="Abgar"/>
+	<string id="AegHeroBio_misr_lord_4_3" text="A caravan captain of the Red Sea road, half merchant and half raider."/>
+	<string id="misr_lord_5_1_name" text="Aurelius Nemesianus"/>
+	<string id="AegHeroBio_misr_lord_5_1" text="Lord of Oxyrhynchus. He holds the Fayyum approach and the desert roads beyond it, and his loyalty has been for sale exactly once - to the highest bidder."/>
+	<string id="misr_lady_5_1_name" text="Serapias"/>
+	<string id="AegHeroBio_misr_lady_5_1" text="Mistress of the middle Nile. She manages the family's papyrus works and the quiet business of buying desert silence."/>
+	<string id="misr_lord_5_2_name" text="Besas"/>
+	<string id="AegHeroBio_misr_lord_5_2" text="A desert scout who rose to lordship by knowing where the wells are."/>
+	<string id="misr_lord_5_3_name" text="Panine"/>
+	<string id="AegHeroBio_misr_lord_5_3" text="A younger son given the thankless watch over the caravan track."/>
+	<string id="Settlements.Settlement.name.town_ere_alexandria" text="Alexandria"/>
+	<string id="Settlements.Settlement.name.town_ere_ptolemais_hermiou" text="Ptolemais Hermiou"/>
+	<string id="Settlements.Settlement.name.castle_ere_pelusium" text="Pelusium"/>
+	<string id="Settlements.Settlement.name.castle_ere_oxyrhynchus" text="Oxyrhynchus"/>
+	<string id="Settlements.Settlement.name.castle_ere_mothis" text="Mothis"/>
+	<string id="Settlements.Settlement.name.castle_ere_syene" text="Syene"/>
+	<string id="Settlements.Settlement.name.castle_ere_didyme" text="Didyme"/>
+	<string id="Settlements.Settlement.name.castle_ere_philoteras" text="Philoteras"/>
+	<string id="Settlements.Settlement.name.town_ere_antinoopolis" text="Antinoopolis"/>
+	<string id="Settlements.Settlement.name.village_ere_raphia" text="Raphia"/>
+	<string id="Raphia" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_ere_parva" text="Parva"/>
+	<string id="Parva" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_ere_hibis" text="Hibis"/>
+	<string id="Hibis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_ere_coptos" text="Coptos"/>
+	<string id="Coptos" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_ere_hermopolis" text="Hermopolis"/>
+	<string id="Hermopolis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_ere_lyconpolis" text="Lyconpolis"/>
+	<string id="Lyconpolis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_ere_thebae" text="Thebae"/>
+	<string id="Thebae" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_ere_memphis" text="Memphis"/>
+	<string id="Memphis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_ere_leontopolis" text="Leontopolis"/>
+	<string id="Leontopolis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_ere_nilopolis" text="Nilopolis"/>
+	<string id="Nilopolis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_ere_antiphrae" text="Antiphrae"/>
+	<string id="Antiphrae" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_naukratis" text="Naukratis"/>
+	<string id="Naukratis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_sais" text="Sais"/>
+	<string id="Sais" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_bubastis" text="Bubastis"/>
+	<string id="Bubastis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_tanis" text="Tanis"/>
+	<string id="Tanis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_herakleopolis" text="Herakleopolis"/>
+	<string id="Herakleopolis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_aphroditopolis" text="Aphroditopolis"/>
+	<string id="Aphroditopolis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_zawty" text="Zawty"/>
+	<string id="Zawty" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_trimithis" text="Trimithis"/>
+	<string id="Trimithis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_hermonthis" text="Hermonthis"/>
+	<string id="Hermonthis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_abydos" text="Abydos"/>
+	<string id="Abydos" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_latopolis" text="Latopolis"/>
+	<string id="Latopolis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_apollonopolis" text="Apollonopolis"/>
+	<string id="Apollonopolis" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_ombos" text="Ombos"/>
+	<string id="Ombos" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_philae" text="Philae"/>
+	<string id="Philae" text="A town in Aegyptus."/>
+	<string id="Settlements.Settlement.name.village_egy_nechesia" text="Nechesia"/>
+	<string id="Nechesia" text="A town in Aegyptus."/>
+  <string id="AegHeroBio_barqa_lord_1_1" text="the tale of Iaudas of the Lawata"/>
+  <string id="AegHeroBio_barqa_lady_1_1" text="the tale of Tala"/>
+  <string id="AegHeroBio_barqa_lord_1_2" text="the tale of Antalas"/>
+  <string id="AegHeroBio_barqa_lord_1_3" text="the tale of Carcasan"/>
+  <string id="AegHeroBio_barqa_lady_1_2" text="the tale of Tiziri"/>
+  <string id="AegHeroBio_barqa_lord_2_1" text="the tale of Masties of the Hawwara"/>
+  <string id="AegHeroBio_barqa_lady_2_1" text="the tale of Dihya"/>
+  <string id="AegHeroBio_barqa_lord_2_2" text="the tale of Ierna"/>
+  <string id="AegHeroBio_afr_lord_1_1" text="the tale of Lucius Aurelius Fortunatus"/>
+  <string id="AegHeroBio_afr_lord_1_2" text="the tale of Cresconius"/>
+  <string id="AegHeroBio_afr_lord_1_3" text="the tale of Saturninus Felix"/>
+  <string id="AegHeroBio_afr_lady_1_1" text="the tale of Fortunata"/>
+  <string id="AegHeroBio_afr_lady_1_2" text="the tale of Cypriana"/>
+  <string id="AegHeroBio_afr_lord_2_1" text="the tale of Quodvultdeus Cresconius"/>
+  <string id="AegHeroBio_afr_lord_2_2" text="the tale of Donatus"/>
+  <string id="AegHeroBio_afr_lady_2_1" text="the tale of Adeodata"/>
+
+
+	<!-- ═══ v0.42.0 — EGYPTIAN MOUNTED ARM ═══
+	     Seven names for the camel / horse / elephant line. Without these rows the game shows the
+	     raw key ("misri_camel_guard") instead of "Camel Guard of the Incense Road", which is the
+	     silent failure this project already hit once with language_data.xml. -->
+	<string id="misri_camel_rider" text="Desert Camel Rider"/>
+	<string id="misri_camel_lancer" text="Desert Camel Lancer"/>
+	<string id="misri_camel_archer" text="Desert Camel Archer"/>
+	<string id="misri_camel_guard" text="Camel Guard of the Incense Road"/>
+	<string id="misri_delta_horseman" text="Delta Horseman"/>
+	<string id="misri_cataphract" text="Alexandrian Cataphract"/>
+	<string id="misri_war_elephant" text="Ptolemaic War Elephant"/>
+
+	<!-- v0.42.0 — the new desert town and its lord -->
+	<string id="town_egy_berenike_pan" text="Berenike Panchrysos"/>
+	<string id="town_egy_berenike_pan_desc" text="A mining town in the Eastern Desert, four days from the Nile and two from the sea. The Greeks called her Berenike-of-the-All-Gold because the quartz veins in the hills behind her carry gold, and the desert tribes who work them are the only people who know which wadi leads where. She lives on the road between Coptos and Myos Hormos: the caravans stop here for water, and the water is the whole reason she exists."/>
+	<string id="misr_lord_6_1_name" text="Pahor"/>
+	<string id="AegHeroBio_misr_lord_6_1" text="They gave him the gold road because no one else would take it. Four days of quartz and wadis between the Nile and the sea, and the Blemmyes coming down out of the hills whenever the wells ran low. He has held it eleven years, which is longer than the last three men who tried."/>
+	<string id="town_myos_hormos" text="{=town_myos_hormos}Myos Hormos"/>
+	<string id="town_myos_hormos_desc" text="{=town_myos_hormos_desc}The Mouse Harbour — the Red Sea port where the caravan road from Coptos reaches the water."/>
+	<string id="afriqi_colonus" text="{=afriqi_colonus}Afriqi Settler"/>
+	<string id="afriqi_legionary" text="{=afriqi_legionary}Afriqi Legionary"/>
+	<string id="afriqi_sagittarius" text="{=afriqi_sagittarius}Afriqi Sagittarius"/>
+	<string id="afriqi_legionary_veteran" text="{=afriqi_legionary_veteran}Afriqi Veteran"/>
+	<string id="afriqi_palace_guard" text="{=afriqi_palace_guard}Afriqi Palace Guard"/>
+	<string id="afriqi_militia_spearman" text="{=afriqi_militia_spearman}Afriqi Militia Spear"/>
+	<string id="afriqi_militia_archer" text="{=afriqi_militia_archer}Afriqi Militia Bow"/>
+	<string id="afriqi_militia_veteran_spearman" text="{=afriqi_militia_veteran_spearman}Afriqi Militia Veteran"/>
+	<string id="afriqi_militia_veteran_archer" text="{=afriqi_militia_veteran_archer}Afriqi Militia Marksman"/>
+	<string id="town_arab_hira_desc" text="{=town_arab_hira_desc}Al-Hira, seat of the Lakhmid kings and their Nestorian bishops, a day from the Euphrates and a world away from Constantinople."/>
+	<string id="Settlements.Settlement.name.castle_ere_paraetonium" text="{=Settlements.Settlement.name.castle_ere_paraetonium}Paraetonium"/>
+	<string id="Settlements.Settlement.name.town_ere_ptolemais" text="{=Settlements.Settlement.name.town_ere_ptolemais}Ptolemais"/>
+	<string id="Settlements.Settlement.name.castle_africa_ammonium" text="{=Settlements.Settlement.name.castle_africa_ammonium}Ammonium"/>
+
+	<!-- v0.45.5 candidate: Ifriqiya/Numidia/Tripolitania settlement and Clan text. -->
+	<string id="clan_cinithi_name" text="Cinithi"/>
+	<string id="clan_cinithi_desc" text="A fictional playable house of Cinithi in an alternate-history campaign; this description does not claim a documented lineage or political unit."/>
+	<string id="afriqiya_leader_cinithi_name" text="Iulius Chinitius"/>
+	<string id="afriqiya_leader_cinithi_bio" text="A fictional campaign character created for the Cinithi clan. This is not a claim that the person is historically documented."/>
+	<string id="clan_numidae_name" text="Numidae"/>
+	<string id="clan_numidae_desc" text="A fictional playable house of Numidae in an alternate-history campaign; this description does not claim a documented lineage or political unit."/>
+	<string id="afriqiya_leader_numidae_name" text="Iader Mastanes"/>
+	<string id="afriqiya_leader_numidae_bio" text="A fictional campaign character created for the Numidae clan. This is not a claim that the person is historically documented."/>
+	<string id="clan_mauri_name" text="Mauri"/>
+	<string id="clan_mauri_desc" text="A fictional playable house of Mauri in an alternate-history campaign; this description does not claim a documented lineage or political unit."/>
+	<string id="afriqiya_leader_mauri_name" text="Masties Nubel"/>
+	<string id="afriqiya_leader_mauri_bio" text="A fictional campaign character created for the Mauri clan. This is not a claim that the person is historically documented."/>
+	<string id="clan_gaetuli_name" text="Gaetuli"/>
+	<string id="clan_gaetuli_desc" text="A fictional playable house of Gaetuli in an alternate-history campaign; this description does not claim a documented lineage or political unit."/>
+	<string id="afriqiya_leader_gaetuli_name" text="Afer Iugur"/>
+	<string id="afriqiya_leader_gaetuli_bio" text="A fictional campaign character created for the Gaetuli clan. This is not a claim that the person is historically documented."/>
+	<string id="clan_austuriani_name" text="Austuriani Coalition"/>
+	<string id="clan_austuriani_desc" text="A fictional playable house of Austuriani Coalition in an alternate-history campaign; this description does not claim a documented lineage or political unit."/>
+	<string id="afriqiya_leader_austuriani_name" text="Cabaon"/>
+	<string id="afriqiya_leader_austuriani_bio" text="A fictional campaign character created for the Austuriani Coalition clan. This is not a claim that the person is historically documented."/>
+	<string id="clan_macae_name" text="Macae of the Cinyps"/>
+	<string id="clan_macae_desc" text="A fictional playable house of Macae of the Cinyps in an alternate-history campaign; this description does not claim a documented lineage or political unit."/>
+	<string id="afriqiya_leader_macae_name" text="Hanno Macae"/>
+	<string id="afriqiya_leader_macae_bio" text="A fictional campaign character created for the Macae of the Cinyps clan. This is not a claim that the person is historically documented."/>
+	<string id="afriqiya_site_desc_town_afriqiya_utica" text="A settlement of Ifriqiya in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_town_afriqiya_leptis_magna" text="A settlement of Tripolitania in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_castle_afriqiya_bulla_regia" text="A settlement of Ifriqiya in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_castle_afriqiya_zama" text="A settlement of Ifriqiya in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_town_afriqiya_hippo_regius" text="A settlement of Numidia in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_town_afriqiya_cirta" text="A settlement of Numidia in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_castle_afriqiya_theveste" text="A settlement of Numidia in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_castle_afriqiya_lambaesis" text="A settlement of Numidia in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_castle_afriqiya_oea" text="A settlement of Tripolitania in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_thugga" text="A settlement of Ifriqiya in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_thuburbo_maius" text="A settlement of Ifriqiya in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_hadrumetum" text="A settlement of Ifriqiya in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_thysdrus" text="A settlement of Ifriqiya in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_sufetula" text="A settlement of Ifriqiya in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_tiddis" text="A settlement of Numidia in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_ammaedara" text="A settlement of Numidia in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_thagaste" text="A settlement of Numidia in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_madauros" text="A settlement of Numidia in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_thamugadi" text="A settlement of Numidia in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_sabratha" text="A settlement of Tripolitania in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_gholaia" text="A settlement of Tripolitania in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_ghirza" text="A settlement of Tripolitania in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_tacape" text="A settlement of Tripolitania in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+	<string id="afriqiya_site_desc_village_afriqiya_gigthis" text="A settlement of Tripolitania in this campaign. Its placement and gameplay role are fictional and do not claim exact historical geography."/>
+<string id="egy_name_town_egy_bahariya" text="Psobthis"/>
+	<string id="egy_name_town_egy_marmarica" text="Marmarica"/>
+	<string id="egy_name_castle_egy_farafra" text="Farafra"/>
+	<string id="egy_name_castle_egy_trimithis" text="Trimithis"/>
+	<string id="egy_name_castle_egy_kysis" text="Kysis"/>
+	<string id="egy_name_village_egy_pselkis" text="Pselkis"/>
+	<string id="egy_name_village_egy_talmis" text="Talmis"/>
+	<string id="egy_name_village_egy_premnis" text="Premnis"/>
+	<string id="egy_name_village_egy_sikait" text="Sikait"/>
+	<string id="egy_name_village_egy_wadi_gemal" text="Wadi Gemal"/>
+	<string id="egy_name_village_egy_kalalat" text="Kalalat"/>
+	<string id="egy_name_village_egy_leukos_limen" text="Leukos Limen"/>
+	<string id="egy_name_village_egy_kainopolis" text="Kainopolis"/>
+	<string id="egy_name_village_egy_aphrodites_oros" text="Aphrodites Orous"/>
+	<string id="egy_name_village_egy_abushaar" text="Abu Sha’ar"/>
+	<string id="egy_name_village_egy_apollonos_hydreuma" text="Apollonos Hydreuma"/>
+	<string id="egy_name_village_egy_bawiti" text="Bawiti"/>
+	<string id="egy_name_village_egy_miqisba" text="Qasr el-Miqisba"/>
+	<string id="egy_name_village_egy_antipyrgon" text="Antipyrgon"/>
+	<string id="egy_name_village_egy_zygra" text="Zygra"/>
+	<string id="egy_name_village_egy_ain_dalla" text="Ayn Dalla"/>
+	<string id="egy_name_village_egy_qasr_farafra" text="Qasr Farafra"/>
+	<string id="egy_name_village_egy_kellis" text="Kellis"/>
+	<string id="egy_name_village_egy_mut_dakhla" text="Mut"/>
+	<string id="egy_name_village_egy_ghuweita" text="Qasr el-Ghuweita"/>
+	<string id="egy_name_village_egy_manawir" text="Ayn Manawir"/>
+	<string id="egy_desc_town_egy_bahariya" text="A market town at the Bahariya Oasis, linking the northern oases with the Nile valley."/>
+	<string id="egy_desc_town_egy_marmarica" text="A market town on the western desert routes, between Egypt and the Marmarican frontier."/>
+	</strings>

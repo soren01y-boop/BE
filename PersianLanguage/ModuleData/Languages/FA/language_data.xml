@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData id="Farsi" name="فارسی" subtitle_extension="fa-IR" supported_iso="fa,fa-ir,farsi,persian" text_processor="TaleWorlds.Localization.TextProcessor.LanguageProcessors.FarsiTextProcessor" under_development="false">
+ 
+<LanguageFile xml_path="FA/NavalDLC/std_clans_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_common_strings_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_heroes_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_items_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_kingdoms_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_module_strings_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_naval_characters_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_naval_crafting_pieces_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_naval_dialog_strings_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_naval_lords_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_naval_weapons_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_NavalDLC.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_NavalDLC_CustomBattle.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_NavalDLC_GauntletUI.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_NavalDLC_SandBoxCore_SPCultures_xslt.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_NavalDLC_View.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_NavalDLC_ViewModelCollection.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_settlements_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_ship_hulls_xml.xml" />
+<LanguageFile xml_path="FA/NavalDLC/std_ship_upgrade_pieces_xml.xml" />
+
+
+ <LanguageFile xml_path="FA/Native/fa_functions.xml" />
+  <LanguageFile xml_path="FA/Native/std_crafting_pieces_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_global_strings_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_common_strings_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_item_modifiers_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_native_strings_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_module_strings_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_siegeengines_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_TaleWorlds_Core.xml" />
+  <LanguageFile xml_path="FA/Native/std_TaleWorlds_MountAndBlade.xml" />
+  <LanguageFile xml_path="FA/Native/std_TaleWorlds_MountAndBlade_GauntletUI.xml" />
+  <LanguageFile xml_path="FA/Native/std_TaleWorlds_MountAndBlade_View.xml" />
+  <LanguageFile xml_path="FA/Native/std_TaleWorlds_MountAndBlade_ViewModelCollection.xml" />
+  <LanguageFile xml_path="FA/Native/std_mpbadges_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_mpcharacters_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_mpclassdivisions_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_mpitems_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_multiplayer_strings_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_photo_mode_strings_xml.xml" />
+  <LanguageFile xml_path="FA/Native/std_TaleWorlds_Diamond_AccessProvider_GDK.xml" />
+  <LanguageFile xml_path="FA/Native/std_TaleWorlds_Diamond_AccessProvider_GOG.xml" />
+  <LanguageFile xml_path="FA/Native/std_TaleWorlds_Diamond_AccessProvider_PS.xml" />
+  <LanguageFile xml_path="FA/Native/std_TaleWorlds_Diamond_AccessProvider_Steam.xml" />
+  <LanguageFile xml_path="FA/Native/std_TaleWorlds_PlatformService_Epic.xml" />
+  <LanguageFile xml_path="FA/Native/std_TaleWorlds_PlatformService_GDK.xml" />
+  <LanguageFile xml_path="FA/Native/std_TaleWorlds_PlatformService_PS.xml" />
+  <LanguageFile xml_path="FA/Native/std_photo_mode_strings_xml.xml" />
+
+  <LanguageFile xml_path="FA/CustomBattle/std_custom_battle_scenes_xml.xml" />
+  <LanguageFile xml_path="FA/CustomBattle/std_custombattlecharacters_xml.xml" />
+<LanguageFile xml_path="FA/CustomBattle/std_TaleWorlds_MountAndBlade_CustomBattle.xml" />
+
+  <LanguageFile xml_path="FA/DedicatedCustomServerHelper/std_TaleWorlds_MountAndBlade_DedicatedCustomServer_ClientHelper.xml" />
+
+  <LanguageFile xml_path="FA/SandBox/std_action_strings_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_common_strings_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_bandits_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_caravans_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_comment_on_action_strings_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_comment_strings_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_SandBox.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_companion_strings_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_concept_strings_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_heroes_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_location_complex_templates_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_lords_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_module_strings_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_SandBox_GauntletUI.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_SandBox_View.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_SandBox_ViewModelCollection.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_settlements_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_spclans_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_spkingdoms_xml.xml " />
+  <LanguageFile xml_path="FA/SandBox/std_spprojects_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_spspecialcharacters_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_spworkshops_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_TaleWorlds_CampaignSystem.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_TaleWorlds_CampaignSystem_ViewModelCollection.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_trait_strings_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_voice_strings_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_wanderer_strings_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/std_world_lore_strings_xml.xml" />
+  <LanguageFile xml_path="FA/SandBox/Videos/CampaignIntro/campaign_intro_ar.srt" />
+  <LanguageFile xml_path="FA/SandBox/Videos/CampaignOutro/imperial_outro_ar.srt" />
+  <LanguageFile xml_path="FA/SandBox/Videos/CampaignOutro/anti_imperial_outro_ar.srt" />
+
+  <LanguageFile xml_path="FA/SandBoxCore/std_SandBox.xml" />
+  <LanguageFile xml_path="FA/SandBoxCore/std_spcultures_xml.xml" />
+  <LanguageFile xml_path="FA/SandBoxCore/std_spitems_xml.xml" />
+  <LanguageFile xml_path="FA/SandBoxCore/std_spnpccharacters_xml.xml" />
+  <LanguageFile xml_path="FA/SandBoxCore/std_spnpccharactertemplates_xml.xml" />
+
+  <LanguageFile xml_path="FA/StoryMode/std_module_strings_xml.xml" />
+  <LanguageFile xml_path="FA/StoryMode/std_story_mode_characters_xml.xml" />
+  <LanguageFile xml_path="FA/StoryMode/std_story_mode_items_xml.xml" />
+  <LanguageFile xml_path="FA/StoryMode/std_story_mode_location_complex_templates_xml.xml" />
+  <LanguageFile xml_path="FA/StoryMode/std_story_mode_settlements_xml.xml" />
+  <LanguageFile xml_path="FA/StoryMode/std_StoryMode.xml" />
+  <LanguageFile xml_path="FA/StoryMode/std_StoryMode_GauntletUI.xml" />
+  <LanguageFile xml_path="FA/StoryMode/std_StoryMode_View.xml" />
+  <LanguageFile xml_path="FA/StoryMode/std_StoryMode_ViewModelCollection.xml" />
+
+  <LanguageFile xml_path="FA/Multiplayer/std_common_strings_xml.xml" />
+  <LanguageFile xml_path="FA/Multiplayer/std_TaleWorlds_MountAndBlade_DedicatedCustomServer_ClientHelper.xml" />
+  <LanguageFile xml_path="FA/Multiplayer/std_TaleWorlds_MountAndBlade_Diamond.xml" />
+  <LanguageFile xml_path="FA/Multiplayer/std_TaleWorlds_MountAndBlade_Diamond_Server.xml" />
+  <LanguageFile xml_path="FA/Multiplayer/std_TaleWorlds_MountAndBlade_Multiplayer.xml" />
+  <LanguageFile xml_path="FA/Multiplayer/std_TaleWorlds_MountAndBlade_Multiplayer_GauntletUI.xml" />
+  <LanguageFile xml_path="FA/Multiplayer/std_TaleWorlds_MountAndBlade_Multiplayer_GDK.xml" />
+  <LanguageFile xml_path="FA/Multiplayer/std_TaleWorlds_MountAndBlade_Multiplayer_ViewModelCollection.xml" />
+  <LanguageFile xml_path="FA/FarsiSupport/std_setting.xml" />
+</LanguageData>

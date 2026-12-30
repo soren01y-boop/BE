@@ -1,0 +1,2054 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="string">
+    <tags>
+        <tag language="Farsi" />
+    </tags>
+    <strings>
+<string id="alanian_bat_template_lady" text="ست نبرد آلانی برای بانو غیررزمی" />
+  <string id="alanian_bat_template_medium" text="ست‌های نبرد متوسط آلانی" />
+  <string id="alemannic_bat_template_lady" text="ست نبرد آلمانی برای بانو غیررزمی" />
+  <string id="alemannic_bat_template_medium" text="ست‌های نبرد متوسط آلمانی" />
+  <string id="alemannic_duel_preset" text="پیش‌تنظیم آلمانی" />
+  <string id="armenian_bat_template_lady" text="ست نبرد ارمنی برای بانو غیررزمی" />
+  <string id="armenian_bat_template_medium" text="ست‌های نبرد متوسط ارمنی" />
+  <string id="armenian_lord_1_6" text="اسحاق بزرگ" />
+  <string id="arran_lord_1_1" text="واچاگان دوم" />
+  <string id="be_alanian_steppe_horseman" text="سوارکار استپ آلانی" />
+  <string id="be_bandit_isaurian_boss" text="رهبر ایزوریایی" />
+  <string id="be_bosporan_bowman" text="کماندار بسفری" />
+  <string id="be_celtic_chieftain" text="سردار سلتی" />
+  <string id="be_germanic_archer" text="کماندار ژرمنی" />
+  <string id="be_germanic_axeman" text="تبرزن ژرمنی" />
+  <string id="be_germanic_chieftain" text="سردار ژرمنی" />
+  <string id="be_germanic_degn" text="دگن ژرمنی" />
+  <string id="be_germanic_horseman" text="سوارکار ژرمنی" />
+  <string id="be_germanic_hunter" text="شکارچی ژرمنی" />
+  <string id="be_germanic_hurler" text="پرتاب‌کننده ژرمنی" />
+  <string id="be_germanic_longspear_footman" text="پیاده‌نظام نیزه‌بلند ژرمنی" />
+  <string id="be_germanic_recruit" text="سرباز تازه‌کار ژرمنی" />
+  <string id="be_germanic_scout" text="پیشاهنگ ژرمنی" />
+  <string id="be_germanic_slinger" text="فلاخن‌انداز ژرمنی" />
+  <string id="be_germanic_spearman" text="نیزه‌دار ژرمنی" />
+  <string id="be_germanic_trained_spearman" text="نیزه‌دار آموزش‌دیده ژرمنی" />
+  <string id="be_germanic_veteran_degn" text="دگن کهنه‌کار ژرمنی" />
+  <string id="be_germanic_veteran_horseman" text="سوارکار کهنه‌کار ژرمنی" />
+  <string id="be_nordic_bowman" text="کماندار نوردیک" />
+  <string id="be_nordic_cavalryman" text="سواره‌نظام نوردیک" />
+  <string id="be_nordic_footman" text="پیاده‌نظام نوردیک" />
+  <string id="be_nordic_hearthguard" text="نگهبان آتشگاه نوردیک" />
+  <string id="be_nordic_heavy_javelinman" text="زوبین‌انداز سنگین نوردیک" />
+  <string id="be_nordic_javelinman" text="زوبین‌انداز نوردیک" />
+  <string id="be_nordic_seasoned_footman" text="پیاده‌نظام کارکشته نوردیک" />
+  <string id="be_nordic_slinger" text="فلاخن‌انداز نوردیک" />
+  <string id="be_nordic_thrall" text="برده نوردیک" />
+  <string id="be_nordic_thrall_footman" text="پیاده‌نظام برده نوردیک" />
+  <string id="be_nordic_thrall_huntsman" text="شکارچی برده نوردیک" />
+  <string id="be_nordic_veteran_slinger" text="فلاخن‌انداز کهنه‌کار نوردیک" />
+  <string id="be_slavic_chieftain" text="سردار اسلاو" />
+  <string id="bosporan_bat_template_lady" text="ست نبرد بسفری برای بانو غیررزمی" />
+  <string id="bosporan_bat_template_medium" text="ست‌های نبرد متوسط بسفری" />
+  <string id="burgundian_bat_template_lady" text="ست نبرد بورگوندی برای بانو غیررزمی" />
+  <string id="burgundian_bat_template_medium" text="ست‌های نبرد متوسط بورگوندی" />
+  <string id="caledonian_bat_template_lady" text="ست نبرد کالدونیایی برای بانو غیررزمی" />
+  <string id="caledonian_bat_template_medium" text="ست‌های نبرد متوسط کالدونیایی" />
+  <string id="caledonian_duel_preset" text="پیش‌تنظیم کالدونیایی" />
+  <string id="caucasian_bat_template_lady" text="ست نبرد قفقازی برای بانو غیررزمی" />
+  <string id="caucasian_bat_template_medium" text="ست‌های نبرد متوسط قفقازی" />
+  <string id="eastroman_bat_template_lady" text="ست نبرد روم شرقی برای بانو غیررزمی" />
+  <string id="eastroman_bat_template_medium" text="ست‌های نبرد متوسط روم شرقی" />
+  <string id="eastroman_lord" text="ست‌های نبرد متوسط روم شرقی" />
+  <string id="ere_lady_1_1" text="آئلیا فلاکیلیا" />
+  <string id="ere_lady_1_2" text="آلبيا دومنيکا" />
+  <string id="ere_lord_15_1" text="فلاویوس آنتمیوس" />
+  <string id="ere_lord_15_2" text="فلاویوس فیلیپوس" />
+  <string id="fighter_alanian" text="جنگاور آلانی" />
+  <string id="fighter_alemannic" text="جنگاور آلمانی" />
+  <string id="fighter_armenian" text="جنگاور ارمنی" />
+  <string id="fighter_bosporan" text="جنگاور بسفری" />
+  <string id="fighter_burgundian" text="جنگاور بورگوندی" />
+  <string id="fighter_caledonian" text="جنگاور کالدونیایی" />
+  <string id="fighter_caucasian" text="جنگاور قفقازی" />
+  <string id="fighter_eastroman" text="جنگاور روم شرقی" />
+  <string id="fighter_frankish" text="جنگاور فرانکی" />
+  <string id="fighter_gothic" text="جنگاور گوتی" />
+  <string id="fighter_hibernian" text="جنگاور هیبرنیایی" />
+  <string id="fighter_hunnic" text="جنگاور هونی" />
+  <string id="fighter_kushan" text="جنگاور کوشانی" />
+  <string id="fighter_lakhmid" text="جنگاور لخمی" />
+  <string id="fighter_langobard" text="جنگاور لانگوباردی" />
+  <string id="fighter_marcomannic" text="جنگاور مارکومانی" />
+  <string id="fighter_nordic" text="جنگاور نوردیک" />
+  <string id="fighter_quadian" text="جنگاور کوادی" />
+  <string id="fighter_salihid" text="جنگاور صالحی" />
+  <string id="fighter_sarmatian" text="جنگاور سرمتی" />
+  <string id="fighter_sassanid" text="جنگاور ساسانی" />
+  <string id="fighter_saxon" text="جنگاور ساکسونی" />
+  <string id="fighter_slavic" text="جنگاور اسلاوی" />
+  <string id="fighter_tanukhid" text="جنگاور تنوخی" />
+  <string id="fighter_vandal" text="جنگاور وندالی" />
+  <string id="fighter_westroman" text="جنگاور روم غربی" />
+  <string id="fighter_xionite" text="جنگاور خیونی" />
+  <string id="frankish_bat_template_lady" text="ست نبرد فرانکی برای بانو غیررزمی" />
+  <string id="frankish_bat_template_medium" text="ست‌های نبرد متوسط فرانکی" />
+  <string id="gear_dummy_alanian" text="آدمک تجهیزات آلانی" />
+  <string id="gear_dummy_alemannic" text="آدمک تجهیزات آلمانی" />
+  <string id="gear_dummy_armenian" text="آدمک تجهیزات ارمنی" />
+  <string id="gear_dummy_bosporan" text="آدمک تجهیزات بسفری" />
+  <string id="gear_dummy_burgundian" text="آدمک تجهیزات بورگوندی" />
+  <string id="gear_dummy_caledonian" text="آدمک تجهیزات کالدونیایی" />
+  <string id="gear_dummy_caucasian" text="آدمک تجهیزات قفقازی" />
+  <string id="gear_dummy_eastroman" text="آدمک تجهیزات روم شرقی" />
+  <string id="gear_dummy_frankish" text="آدمک تجهیزات فرانکی" />
+  <string id="gear_dummy_gothic" text="آدمک تجهیزات گوتی" />
+  <string id="gear_dummy_hibernian" text="آدمک تجهیزات هیبرنیایی" />
+  <string id="gear_dummy_hunnic" text="آدمک تجهیزات هونی" />
+  <string id="gear_dummy_kushan" text="آدمک تجهیزات کوشانی" />
+  <string id="gear_dummy_lakhmid" text="آدمک تجهیزات لخمی" />
+  <string id="gear_dummy_langobard" text="آدمک تجهیزات لانگوباردی" />
+  <string id="gear_dummy_marcomannic" text="آدمک تجهیزات مارکومانی" />
+  <string id="gear_dummy_nordic" text="آدمک تجهیزات نوردیک" />
+  <string id="gear_dummy_quadian" text="آدمک تجهیزات کوادی" />
+  <string id="gear_dummy_salihid" text="آدمک تجهیزات صالحی" />
+  <string id="gear_dummy_sarmatian" text="آدمک تجهیزات سرمتی" />
+  <string id="gear_dummy_sassanid" text="آدمک تجهیزات ساسانی" />
+  <string id="gear_dummy_saxon" text="آدمک تجهیزات ساکسونی" />
+  <string id="gear_dummy_slavic" text="آدمک تجهیزات اسلاوی" />
+  <string id="gear_dummy_tanukhid" text="آدمک تجهیزات تنوخی" />
+  <string id="gear_dummy_vandal" text="آدمک تجهیزات وندالی" />
+  <string id="gear_dummy_westroman" text="آدمک تجهیزات رومی" />
+  <string id="gear_dummy_xionite" text="آدمک تجهیزات خیونی" />
+  <string id="gear_practice_dummy_alanian" text="آدمک تجهیزات آلانی" />
+  <string id="gear_practice_dummy_alemannic" text="آدمک تجهیزات آلمانی" />
+  <string id="gear_practice_dummy_armenian" text="آدمک تجهیزات ارمنی" />
+  <string id="gear_practice_dummy_bosporan" text="آدمک تجهیزات بسفری" />
+  <string id="gear_practice_dummy_burgundian" text="آدمک تجهیزات بورگوندی" />
+  <string id="gear_practice_dummy_caledonian" text="آدمک تجهیزات کالدونیایی" />
+  <string id="gear_practice_dummy_caucasian" text="آدمک تجهیزات قفقازی" />
+  <string id="gear_practice_dummy_eastroman" text="آدمک تجهیزات روم شرقی" />
+  <string id="gear_practice_dummy_frankish" text="آدمک تجهیزات فرانکی" />
+  <string id="gear_practice_dummy_gothic" text="آدمک تجهیزات گوتی" />
+  <string id="gear_practice_dummy_hibernian" text="آدمک تجهیزات هیبرنیایی" />
+  <string id="gear_practice_dummy_hunnic" text="آدمک تجهیزات هونی" />
+  <string id="gear_practice_dummy_kushan" text="آدمک تجهیزات کوشانی" />
+  <string id="gear_practice_dummy_lakhmid" text="آدمک تجهیزات لخمی" />
+  <string id="gear_practice_dummy_langobard" text="آدمک تجهیزات لانگوباردی" />
+  <string id="gear_practice_dummy_marcomannic" text="آدمک تجهیزات مارکومانی" />
+  <string id="gear_practice_dummy_nordic" text="آدمک تجهیزات نوردیک" />
+  <string id="gear_practice_dummy_quadian" text="آدمک تجهیزات کوادی" />
+  <string id="gear_practice_dummy_salihid" text="آدمک تجهیزات صالحی" />
+  <string id="gear_practice_dummy_sarmatian" text="آدمک تجهیزات سرمتی" />
+  <string id="gear_practice_dummy_sassanid" text="آدمک تجهیزات ساسانی" />
+  <string id="gear_practice_dummy_saxon" text="آدمک تجهیزات ساکسونی" />
+  <string id="gear_practice_dummy_slavic" text="آدمک تجهیزات اسلاوی" />
+  <string id="gear_practice_dummy_tanukhid" text="آدمک تجهیزات تنوخی" />
+  <string id="gear_practice_dummy_vandal" text="آدمک تجهیزات وندالی" />
+  <string id="gear_practice_dummy_westroman" text="آدمک تجهیزات روم غربی" />
+  <string id="gear_practice_dummy_xionite" text="آدمک تجهیزات خیونی" />
+  <string id="gothic_bat_template_lady" text="ست نبرد گوتی برای بانو غیررزمی" />
+  <string id="gothic_bat_template_medium" text="ست‌های نبرد متوسط گوتی" />
+  <string id="hibernian_bat_template_lady" text="ست نبرد هیبرنیایی برای بانو غیررزمی" />
+  <string id="hibernian_bat_template_medium" text="ست‌های نبرد متوسط هیبرنیایی" />
+  <string id="hibernian_duel_preset" text="پیش‌تنظیم هیبرنیایی" />
+  <string id="hunnic_bat_template_lady" text="ست نبرد هونی برای بانو غیررزمی" />
+  <string id="hunnic_bat_template_medium" text="ست‌های نبرد متوسط هونی" />
+  <string id="hunnic_duel_preset" text="پیش‌تنظیم هونی" />
+  <string id="hunnic_lord" text="ست‌های نبرد متوسط هونی" />
+  <string id="kartli_lord_1_5" text="مهرتاد چهارم" />
+  <string id="kartli_lord_1_7" text="ساورماگ دوم" />
+  <string id="kartli_lord_dead" text="رِو دوم" />
+  <string id="kushan_bat_template_lady" text="ست نبرد کوشانی برای بانو غیررزمی" />
+  <string id="kushan_bat_template_medium" text="ست‌های نبرد متوسط کوشانی" />
+  <string id="lakhmid_bat_template_lady" text="ست نبرد لخمی برای بانو غیررزمی" />
+  <string id="lakhmid_bat_template_medium" text="ست‌های نبرد متوسط لخمی" />
+  <string id="lakhmid_lord_1_1" text="امروالقیس دوم" />
+  <string id="lakhmid_lord_1_2" text="النعمان" />
+  <string id="langobard_bat_template_lady" text="ست نبرد لانگوباردی برای بانو غیررزمی" />
+  <string id="langobard_bat_template_medium" text="ست‌های نبرد متوسط لانگوباردی" />
+  <string id="lord_companion_alanian_1" text="پاگوس" />
+  <string id="lord_companion_alemannic_1" text="پانتاردوس" />
+  <string id="lord_companion_angle_1" text="آلدرِد" />
+  <string id="lord_companion_antean_1" text="ووک" />
+  <string id="lord_companion_armenian_1" text="سوریگ" />
+  <string id="lord_companion_armenian_2" text="دزادور" />
+  <string id="lord_companion_arran_1" text="زارمیگ" />
+  <string id="lord_companion_burgundian_1" text="توندولفوس" />
+  <string id="lord_companion_danish_1" text="تونهِره" />
+  <string id="lord_companion_ere_1" text="لیمنیوس" />
+  <string id="lord_companion_ere_10" text="موکو" />
+  <string id="lord_companion_ere_2" text="ملتیوس" />
+  <string id="lord_companion_ere_3" text="فلابیوس" />
+  <string id="lord_companion_ere_4" text="گائوروس" />
+  <string id="lord_companion_ere_5" text="ایتالاس" />
+  <string id="lord_companion_ere_6" text="فرونتوس" />
+  <string id="lord_companion_ere_7" text="آدامانتیوس" />
+  <string id="lord_companion_ere_8" text="کیلو" />
+  <string id="lord_companion_ere_9" text="استفانوس" />
+  <string id="lord_companion_frankish_1" text="ساگولفوس" />
+  <string id="lord_companion_geatish_1" text="ایدریک" />
+  <string id="lord_companion_greuthungian_1" text="توتيلا" />
+  <string id="lord_companion_hibernian_1" text="دایمین" />
+  <string id="Zolbak" text="زولباک" />
+  <string id="lord_companion_hunnic_2" text="تولديلا" />
+  <string id="lord_companion_hunnic_3" text="نوکرات" />
+  <string id="lord_companion_hunnic_4" text="تاسپار" />
+  <string id="lord_companion_hunnic_5" text="موگل" />
+  <string id="lord_companion_hunnic_6" text="کورکام" />
+  <string id="lord_companion_hunnic_7" text="آرانگور" />
+  <string id="lord_companion_jazyg_1" text="پاگوس" />
+  <string id="lord_companion_kartli_1" text="واراک" />
+  <string id="lord_companion_kushan_1" text="جمشید" />
+  <string id="lord_companion_lakhmid_1" text="عمران" />
+  <string id="lord_companion_langobard_1" text="لودماروس" />
+  <string id="lord_companion_lazica_1" text="سوغومون" />
+  <string id="lord_companion_marcomannic_1" text="رودوِرتوس" />
+  <string id="lord_companion_pictish_1" text="اودهران" />
+  <string id="lord_companion_quadian_1" text="انارِدوس" />
+  <string id="lord_companion_sabir_1" text="دجوراش" />
+  <string id="lord_companion_sabir_2" text="موناک" />
+  <string id="lord_companion_salihid_1" text="سلامه" />
+  <string id="lord_companion_sarmatian_1" text="پاگوس" />
+  <string id="lord_companion_sassanid_1" text="خوراد" />
+  <string id="lord_companion_sassanid_10" text="سامر" />
+  <string id="lord_companion_sassanid_2" text="مهرپرویز" />
+  <string id="lord_companion_sassanid_3" text="بورزمهر" />
+  <string id="lord_companion_sassanid_4" text="اندمیان" />
+  <string id="lord_companion_sassanid_5" text="گستهم" />
+  <string id="lord_companion_sassanid_6" text="بیورد" />
+  <string id="lord_companion_sassanid_7" text="شهریوراسپ" />
+  <string id="lord_companion_sassanid_8" text="بهرام" />
+  <string id="lord_companion_sassanid_9" text="سنگان" />
+  <string id="lord_companion_saxon_1" text="سوفرِد" />
+  <string id="lord_companion_sclavenian_1" text="ووک" />
+  <string id="lord_companion_tanukhid_1" text="تمّان" />
+  <string id="lord_companion_thervingian_1" text="گیزلریک" />
+  <string id="lord_companion_vandal_1" text="ویزیلا" />
+  <string id="lord_companion_venedian_1" text="ووک" />
+  <string id="lord_companion_vesian_1" text="آدالریک" />
+  <string id="lord_companion_votadinian_1" text="مارکاس" />
+  <string id="lord_companion_wre_1" text="کونکوردیوس" />
+  <string id="lord_companion_wre_10" text="تریگتیوس" />
+  <string id="lord_companion_wre_2" text="مموریوس" />
+  <string id="lord_companion_wre_3" text="مارتینیانوس" />
+  <string id="lord_companion_wre_4" text="فاندیگلدوس" />
+  <string id="lord_companion_wre_5" text="هاریولفوس" />
+  <string id="lord_companion_wre_6" text="گابسو" />
+  <string id="lord_companion_wre_7" text="ماساوکیو" />
+  <string id="lord_companion_wre_8" text="آلاتانکوس" />
+  <string id="lord_companion_wre_9" text="هاتنا" />
+  <string id="lord_companion_xionite_1" text="بوخاس" />
+  <string id="lord_companion_xionite_2" text="سووار" />
+  <string id="marcomannic_bat_template_lady" text="ست نبرد مارکومانی برای بانو غیررزمی" />
+  <string id="marcomannic_bat_template_medium" text="ست‌های نبرد متوسط مارکومانی" />
+  <string id="nordic_bat_template_lady" text="ست نبرد نوردیک برای بانو غیررزمی" />
+  <string id="nordic_bat_template_medium" text="ست‌های نبرد متوسط نوردیک" />
+  <string id="nordic_duel_preset" text="پیش‌تنظیم نوردیک" />
+  <string id="player_char_creation_alanian" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_armenian" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_bosporan" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_burgundian" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_caledonian" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_caucasian" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_eastroman" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_frankish" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_gothic" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_hibernian" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_hunnic" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_kushan" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_lakhmid" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_langobard" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_marcomannic" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_nordic" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_quadian" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_salihid" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_sarmatian" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_sassanid" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_saxon" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_slavic" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_tanukhid" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_vandal" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_westroman" text="با شمشیرهای دو دستی" />
+  <string id="player_char_creation_xionite" text="با شمشیرهای دو دستی" />
+  <string id="quadian_bat_template_lady" text="ست نبرد کوادی برای بانو غیررزمی" />
+  <string id="quadian_bat_template_medium" text="ست‌های نبرد متوسط کوادی" />
+  <string id="salihid_bat_template_lady" text="ست نبرد صالحی برای بانو غیررزمی" />
+  <string id="salihid_bat_template_medium" text="ست‌های نبرد متوسط صالحی" />
+  <string id="salihid_lord_1_1" text="زوکوموس توانمند" />
+  <string id="sarmatian_bat_template_lady" text="ست نبرد سرمتی برای بانو غیررزمی" />
+  <string id="sarmatian_bat_template_medium" text="ست‌های نبرد متوسط سرمتی" />
+  <string id="sassanid_bat_template_lady" text="ست نبرد ساسانی برای بانو غیررزمی" />
+  <string id="sassanid_bat_template_medium" text="ست‌های نبرد متوسط ساسانی" />
+  <string id="sassanid_lord_1_1" text="شاپور دوم" />
+  <string id="sassanid_lord_1_5" text="شاپور سکانشاه" />
+  <string id="sassanid_lord_1_6" text="شاپور سوم" />
+  <string id="sassanid_lord_dead" text="هرمز دوم" />
+  <string id="saxon_bat_template_lady" text="ست نبرد ساکسونی برای بانو غیررزمی" />
+  <string id="saxon_bat_template_medium" text="ست‌های نبرد متوسط ساکسونی" />
+  <string id="slavic_bat_template_lady" text="ست نبرد اسلاوی برای بانو غیررزمی" />
+  <string id="slavic_bat_template_medium" text="ست‌های نبرد متوسط اسلاوی" />
+  <string id="slavic_duel_preset" text="پیش‌تنظیم اسلاوی" />
+  <string id="spc_alanian_artisan_1" text="صنعتگر شورشی آلانی" />
+  <string id="spc_alanian_artisan_2" text="صنعتگر محافظه‌کار آلانی" />
+  <string id="spc_alanian_artisan_3" text="صنعتگر حیله‌گر آلانی" />
+  <string id="spc_alanian_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_alanian_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_alanian_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_alanian_headman_1" text="کدخدای شورشی آلانی" />
+  <string id="spc_alanian_headman_2" text="کدخدای محافظه‌کار آلانی" />
+  <string id="spc_alanian_headman_3" text="کدخدای حیله‌گر آلانی" />
+  <string id="spc_alanian_rural_notable_1" text="معتمد روستایی صنعتگر آلانی" />
+  <string id="spc_alanian_rural_notable_2" text="معتمد روستایی مغرور آلانی" />
+  <string id="spc_alemannic_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_alemannic_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_alemannic_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_alemannic_headman_1" text="کدخدای شورشی آلمانی" />
+  <string id="spc_alemannic_headman_2" text="کدخدای محافظه‌کار آلمانی" />
+  <string id="spc_alemannic_headman_3" text="کدخدای حیله‌گر آلمانی" />
+  <string id="spc_armenian_artisan_1" text="صنعتگر شورشی ارمنی" />
+  <string id="spc_armenian_artisan_2" text="صنعتگر محافظه‌کار ارمنی" />
+  <string id="spc_armenian_artisan_3" text="صنعتگر حیله‌گر ارمنی" />
+  <string id="spc_armenian_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_armenian_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_armenian_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_armenian_headman_1" text="کدخدای شورشی ارمنی" />
+  <string id="spc_armenian_headman_2" text="کدخدای محافظه‌کار ارمنی" />
+  <string id="spc_armenian_headman_3" text="کدخدای حیله‌گر ارمنی" />
+  <string id="spc_armenian_rural_notable_1" text="معتمد روستایی صنعتگر ارمنی" />
+  <string id="spc_armenian_rural_notable_2" text="معتمد روستایی مغرور ارمنی" />
+  <string id="spc_bosporan_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_bosporan_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_bosporan_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_bosporan_headman_1" text="کدخدای شورشی بسفری" />
+  <string id="spc_bosporan_headman_2" text="کدخدای محافظه‌کار بسفری" />
+  <string id="spc_bosporan_headman_3" text="کدخدای حیله‌گر بسفری" />
+  <string id="spc_burgundian_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_burgundian_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_burgundian_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_burgundian_headman_1" text="کدخدای شورشی بورگوندی" />
+  <string id="spc_burgundian_headman_2" text="کدخدای محافظه‌کار بورگوندی" />
+  <string id="spc_burgundian_headman_3" text="کدخدای حیله‌گر بورگوندی" />
+  <string id="spc_caledonian_artisan_1" text="صنعتگر شورشی کالدونیایی" />
+  <string id="spc_caledonian_artisan_2" text="صنعتگر محافظه‌کار کالدونیایی" />
+  <string id="spc_caledonian_artisan_3" text="صنعتگر حیله‌گر کالدونیایی" />
+  <string id="spc_caledonian_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_caledonian_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_caledonian_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_caledonian_headman_1" text="کدخدای شورشی کالدونیایی" />
+  <string id="spc_caledonian_headman_2" text="کدخدای محافظه‌کار کالدونیایی" />
+  <string id="spc_caledonian_headman_3" text="کدخدای حیله‌گر کالدونیایی" />
+  <string id="spc_caledonian_notable_rural_notable_1" text="معتمد روستایی کالدونیایی فرگوس" />
+  <string id="spc_caledonian_rural_notable_2" text="معتمد روستایی مغرور کالدونیایی" />
+  <string id="spc_caucasian_artisan_1" text="صنعتگر شورشی آلانی" />
+  <string id="spc_caucasian_artisan_2" text="صنعتگر محافظه‌کار آلانی" />
+  <string id="spc_caucasian_artisan_3" text="صنعتگر حیله‌گر آلانی" />
+  <string id="spc_caucasian_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_caucasian_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_caucasian_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_caucasian_headman_1" text="کدخدای شورشی قفقازی" />
+  <string id="spc_caucasian_headman_2" text="کدخدای محافظه‌کار قفقازی" />
+  <string id="spc_caucasian_headman_3" text="کدخدای حیله‌گر قفقازی" />
+  <string id="spc_caucasian_rural_notable_1" text="معتمد روستایی صنعتگر قفقازی" />
+  <string id="spc_caucasian_rural_notable_2" text="معتمد روستایی مغرور قفقازی" />
+  <string id="spc_company_of_the_boar_leader_0" text="شورشی اسلاو ۱" />
+  <string id="spc_company_of_the_boar_leader_1" text="شورشی اسلاو ۲" />
+  <string id="spc_eastroman_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_eastroman_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_eastroman_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_eastroman_headman_1" text="کدخدای شورشی روم شرقی" />
+  <string id="spc_eastroman_headman_2" text="کدخدای محافظه‌کار روم شرقی" />
+  <string id="spc_eastroman_headman_3" text="کدخدای حیله‌گر روم شرقی" />
+  <string id="spc_frankish_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_frankish_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_frankish_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_frankish_headman_1" text="کدخدای شورشی فرانکی" />
+  <string id="spc_frankish_headman_2" text="کدخدای محافظه‌کار فرانکی" />
+  <string id="spc_frankish_headman_3" text="کدخدای حیله‌گر فرانکی" />
+  <string id="spc_gothic_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_gothic_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_gothic_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_gothic_headman_1" text="کدخدای شورشی گوتی" />
+  <string id="spc_gothic_headman_2" text="کدخدای محافظه‌کار گوتی" />
+  <string id="spc_gothic_headman_3" text="کدخدای حیله‌گر گوتی" />
+  <string id="spc_hibernian_artisan_1" text="صنعتگر شورشی هیبرنیایی" />
+  <string id="spc_hibernian_artisan_2" text="صنعتگر محافظه‌کار هیبرنیایی" />
+  <string id="spc_hibernian_artisan_3" text="صنعتگر حیله‌گر هیبرنیایی" />
+  <string id="spc_hibernian_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_hibernian_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_hibernian_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_hibernian_headman_1" text="کدخدای شورشی هیبرنیایی" />
+  <string id="spc_hibernian_headman_2" text="کدخدای محافظه‌کار هیبرنیایی" />
+  <string id="spc_hibernian_headman_3" text="کدخدای حیله‌گر هیبرنیایی" />
+  <string id="spc_hibernian_notable_rural_notable_1" text="معتمد روستایی هیبرنیایی فرگوس" />
+  <string id="spc_hibernian_rural_notable_2" text="معتمد روستایی مغرور هیبرنیایی" />
+  <string id="spc_hunnic_artisan_1" text="صنعتگر شورشی هونی" />
+  <string id="spc_hunnic_artisan_2" text="صنعتگر محافظه‌کار هونی" />
+  <string id="spc_hunnic_artisan_3" text="صنعتگر حیله‌گر هونی" />
+  <string id="spc_hunnic_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_hunnic_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_hunnic_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_hunnic_headman_1" text="کدخدای شورشی هونی" />
+  <string id="spc_hunnic_headman_2" text="کدخدای محافظه‌کار هونی" />
+  <string id="spc_hunnic_headman_3" text="کدخدای حیله‌گر هونی" />
+  <string id="spc_hunnic_rural_notable_1" text="معتمد روستایی صنعتگر هونی" />
+  <string id="spc_hunnic_rural_notable_2" text="معتمد روستایی مغرور هونی" />
+  <string id="spc_kushan_artisan_1" text="صنعتگر شورشی کوشانی" />
+  <string id="spc_kushan_artisan_2" text="صنعتگر محافظه‌کار کوشانی" />
+  <string id="spc_kushan_artisan_3" text="صنعتگر حیله‌گر کوشانی" />
+  <string id="spc_kushan_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_kushan_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_kushan_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_kushan_headman_1" text="کدخدای شورشی کوشانی" />
+  <string id="spc_kushan_headman_2" text="کدخدای محافظه‌کار کوشانی" />
+  <string id="spc_kushan_headman_3" text="کدخدای حیله‌گر کوشانی" />
+  <string id="spc_kushan_rural_notable_1" text="معتمد روستایی صنعتگر کوشانی" />
+  <string id="spc_kushan_rural_notable_2" text="معتمد روستایی مغرور کوشانی" />
+  <string id="spc_lakhmid_artisan_1" text="صنعتگر شورشی لخمی" />
+  <string id="spc_lakhmid_artisan_2" text="صنعتگر محافظه‌کار لخمی" />
+  <string id="spc_lakhmid_artisan_3" text="صنعتگر حیله‌گر لخمی" />
+  <string id="spc_lakhmid_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_lakhmid_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_lakhmid_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_lakhmid_headman_1" text="کدخدای شورشی لخمی" />
+  <string id="spc_lakhmid_headman_2" text="کدخدای محافظه‌کار لخمی" />
+  <string id="spc_lakhmid_headman_3" text="کدخدای حیله‌گر لخمی" />
+  <string id="spc_lakhmid_rural_notable_1" text="معتمد روستایی صنعتگر لخمی" />
+  <string id="spc_lakhmid_rural_notable_2" text="معتمد روستایی مغرور لخمی" />
+  <string id="spc_langobard_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_langobard_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_langobard_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_langobard_headman_1" text="کدخدای شورشی لانگوباردی" />
+  <string id="spc_langobard_headman_2" text="کدخدای محافظه‌کار لانگوباردی" />
+  <string id="spc_langobard_headman_3" text="کدخدای حیله‌گر لانگوباردی" />
+  <string id="spc_marcomannic_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_marcomannic_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_marcomannic_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_marcomannic_headman_1" text="کدخدای شورشی مارکومانی" />
+  <string id="spc_marcomannic_headman_2" text="کدخدای محافظه‌کار مارکومانی" />
+  <string id="spc_marcomannic_headman_3" text="کدخدای حیله‌گر مارکومانی" />
+  <string id="spc_nordic_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_nordic_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_nordic_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_nordic_headman_1" text="کدخدای شورشی نوردیک" />
+  <string id="spc_nordic_headman_2" text="کدخدای محافظه‌کار نوردیک" />
+  <string id="spc_nordic_headman_3" text="کدخدای حیله‌گر نوردیک" />
+  <string id="spc_notable_alanian_0b" text="{FIRSTNAME} دلال" />
+  <string id="spc_notable_alanian_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_alanian_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_alanian_1c" text="{FIRSTNAME} شراب‌فروش" />
+  <string id="spc_notable_alanian_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_alanian_2b" text="{FIRSTNAME} ابریشم‌فروش" />
+  <string id="spc_notable_alanian_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_alanian_4" text="واعظ زن" />
+  <string id="spc_notable_alanian_artisan_1" text="صنعتگر آلانی ۱" />
+  <string id="spc_notable_alanian_artisan_2" text="صنعتگر آلانی ۲" />
+  <string id="spc_notable_alanian_merch1" text="بازرگان کنایه‌زن آلانی" />
+  <string id="spc_notable_alanian_merch2" text="بازرگان تندخو آلانی" />
+  <string id="spc_notable_alanian_merch3" text="بازرگان بی‌باک آلانی" />
+  <string id="spc_notable_alanian_merch4" text="بازرگان کم‌حرف آلانی" />
+  <string id="spc_notable_alanian_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_alanian_merchant_1" text="بازرگان محتاط آلانی" />
+  <string id="spc_notable_alanian_rural_1" text="کشاورز آلانی" />
+  <string id="spc_notable_alanian_rural_2" text="کشاورز آلانی" />
+  <string id="spc_notable_alemannic_0" text="بازرگان محتاط آلمانی" />
+  <string id="spc_notable_alemannic_0b" text="بازرگان گزنده آلمانی" />
+  <string id="spc_notable_alemannic_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_alemannic_10" text="معتمد روستایی یاورانه سردار زمین آلمانی" />
+  <string id="spc_notable_alemannic_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_alemannic_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_alemannic_2b" text="بازرگان صادق آلمانی" />
+  <string id="spc_notable_alemannic_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_alemannic_3b" text="بازرگان زن آبرومند آلمانی" />
+  <string id="spc_notable_alemannic_3c" text="بازرگان زن حیله‌گر آلمانی" />
+  <string id="spc_notable_alemannic_4" text="پیشگوی آلمانی" />
+  <string id="spc_notable_alemannic_5" text="عارف زن آلمانی" />
+  <string id="spc_notable_alemannic_6" text="رئیس باند آلمانی" />
+  <string id="spc_notable_alemannic_7" text="رئیس باند زن آلمانی" />
+  <string id="spc_notable_alemannic_8" text="صنعتگر آلمانی" />
+  <string id="spc_notable_alemannic_9" text="معتمد روستایی بداخلاق سردار زمین آلمانی" />
+  <string id="spc_notable_alemannic_artisan_1" text="صنعتگر آلمانی ۱" />
+  <string id="spc_notable_alemannic_artisan_2" text="صنعتگر آلمانی ۲" />
+  <string id="spc_notable_alemannic_merch1" text="بازرگان کنایه‌زن آلمانی" />
+  <string id="spc_notable_alemannic_merch2" text="بازرگان تندخو آلمانی" />
+  <string id="spc_notable_alemannic_merch3" text="بازرگان بی‌باک آلمانی" />
+  <string id="spc_notable_alemannic_merch4" text="بازرگان کم‌حرف آلمانی" />
+  <string id="spc_notable_alemannic_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_alemannic_rural_1" text="کشاورز آلمانی" />
+  <string id="spc_notable_alemannic_rural_2" text="کشاورز آلمانی" />
+  <string id="spc_notable_armenian_0b" text="{FIRSTNAME} دلال" />
+  <string id="spc_notable_armenian_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_armenian_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_armenian_1c" text="{FIRSTNAME} شراب‌فروش" />
+  <string id="spc_notable_armenian_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_armenian_2b" text="{FIRSTNAME} ابریشم‌فروش" />
+  <string id="spc_notable_armenian_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_armenian_4" text="واعظ زن" />
+  <string id="spc_notable_armenian_artisan_1" text="صنعتگر ارمنی ۱" />
+  <string id="spc_notable_armenian_artisan_2" text="صنعتگر ارمنی ۲" />
+  <string id="spc_notable_armenian_merch1" text="بازرگان کنایه‌زن ارمنی" />
+  <string id="spc_notable_armenian_merch2" text="بازرگان تندخو ارمنی" />
+  <string id="spc_notable_armenian_merch3" text="بازرگان بی‌باک ارمنی" />
+  <string id="spc_notable_armenian_merch4" text="بازرگان کم‌حرف ارمنی" />
+  <string id="spc_notable_armenian_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_armenian_merchant_1" text="بازرگان محتاط ارمنی" />
+  <string id="spc_notable_armenian_rural_1" text="کشاورز ارمنی" />
+  <string id="spc_notable_armenian_rural_2" text="کشاورز ارمنی" />
+  <string id="spc_notable_bosporan_0" text="بازرگان محتاط بسفری" />
+  <string id="spc_notable_bosporan_0b" text="{FIRSTNAME} شراب‌ساز" />
+  <string id="spc_notable_bosporan_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_bosporan_10" text="رئیس باند کنایه‌زن بسفری" />
+  <string id="spc_notable_bosporan_11" text="رئیس باند مرد ترسناک بسفری" />
+  <string id="spc_notable_bosporan_12" text="رئیس باند زن بسفری" />
+  <string id="spc_notable_bosporan_13" text="رئیس باند زن تهدیدآمیز بسفری" />
+  <string id="spc_notable_bosporan_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_bosporan_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_bosporan_21" text="معتمد روستایی بداخلاق بسفری" />
+  <string id="spc_notable_bosporan_22" text="معتمد روستایی خوش‌برخورد بسفری" />
+  <string id="spc_notable_bosporan_2b" text="بازرگان بسفری ۶، محتاط" />
+  <string id="spc_notable_bosporan_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_bosporan_3b" text="بازرگان بسفری ۸، شوخ‌طبع" />
+  <string id="spc_notable_bosporan_4" text="بازرگان بسفری ۹، وارث" />
+  <string id="spc_notable_bosporan_4b" text="بازرگان بسفری ۱۰، حیله‌گر" />
+  <string id="spc_notable_bosporan_5" text="واعظ مسیحایی بسفری" />
+  <string id="spc_notable_bosporan_6" text="واعظ پاکدین بسفری" />
+  <string id="spc_notable_bosporan_7" text="عارف زن بسفری" />
+  <string id="spc_notable_bosporan_8" text="رهبر کارگری بداخلاق بسفری" />
+  <string id="spc_notable_bosporan_9" text="رهبر کارگری برون‌گرا بسفری" />
+  <string id="spc_notable_bosporan_artisan_1" text="صنعتگر بسفری ۱" />
+  <string id="spc_notable_bosporan_artisan_2" text="صنعتگر بسفری ۲" />
+  <string id="spc_notable_bosporan_gl1" text="رئیس باند مرد محافظ بسفری" />
+  <string id="spc_notable_bosporan_gl4" text="رئیس باند مرد جانوری بسفری" />
+  <string id="spc_notable_bosporan_merch1" text="بازرگان کنایه‌زن بسفری" />
+  <string id="spc_notable_bosporan_merch2" text="بازرگان تندخو بسفری" />
+  <string id="spc_notable_bosporan_merch3" text="بازرگان بی‌باک بسفری" />
+  <string id="spc_notable_bosporan_merch4" text="بازرگان کم‌حرف بسفری" />
+  <string id="spc_notable_bosporan_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_bosporan_rural_1" text="کشاورز بسفری" />
+  <string id="spc_notable_bosporan_rural_2" text="کشاورز بسفری" />
+  <string id="spc_notable_burgundian_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_burgundian_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_burgundian_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_burgundian_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_burgundian_artisan_1" text="صنعتگر بورگوندی ۱" />
+  <string id="spc_notable_burgundian_artisan_2" text="صنعتگر بورگوندی ۲" />
+  <string id="spc_notable_burgundian_merch1" text="بازرگان کنایه‌زن بورگوندی" />
+  <string id="spc_notable_burgundian_merch2" text="بازرگان تندخو بورگوندی" />
+  <string id="spc_notable_burgundian_merch3" text="بازرگان بی‌باک بورگوندی" />
+  <string id="spc_notable_burgundian_merch4" text="بازرگان کم‌حرف بورگوندی" />
+  <string id="spc_notable_burgundian_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_burgundian_rural_1" text="کشاورز بورگوندی" />
+  <string id="spc_notable_burgundian_rural_2" text="کشاورز بورگوندی" />
+  <string id="spc_notable_caledonian_0b" text="{FIRSTNAME} اندازه‌گیر" />
+  <string id="spc_notable_caledonian_0c" text="{FIRSTNAME} تندسخن" />
+  <string id="spc_notable_caledonian_0d" text="{FIRSTNAME} پشم‌فروش" />
+  <string id="spc_notable_caledonian_0e" text="{FIRSTNAME} ارزیاب" />
+  <string id="spc_notable_caledonian_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_caledonian_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_caledonian_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_caledonian_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_caledonian_4" text="رئیس باند مرد استاندارد" />
+  <string id="spc_notable_caledonian_5" text="رئیس باند زن" />
+  <string id="spc_notable_caledonian_artisan_1" text="صنعتگر کالدونیایی ۱" />
+  <string id="spc_notable_caledonian_artisan_2" text="صنعتگر کالدونیایی ۲" />
+  <string id="spc_notable_caledonian_merch1" text="بازرگان کنایه‌زن کالدونیایی" />
+  <string id="spc_notable_caledonian_merch2" text="بازرگان تندخو کالدونیایی" />
+  <string id="spc_notable_caledonian_merch3" text="بازرگان بی‌باک کالدونیایی" />
+  <string id="spc_notable_caledonian_merch4" text="بازرگان کم‌حرف کالدونیایی" />
+  <string id="spc_notable_caledonian_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_caledonian_merchant_1" text="بازرگان محتاط باتانیا" />
+  <string id="spc_notable_caledonian_rural_1" text="کشاورز کالدونیایی" />
+  <string id="spc_notable_caledonian_rural_2" text="کشاورز کالدونیایی" />
+  <string id="spc_notable_caucasian_0b" text="{FIRSTNAME} دلال" />
+  <string id="spc_notable_caucasian_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_caucasian_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_caucasian_1c" text="{FIRSTNAME} شراب‌فروش" />
+  <string id="spc_notable_caucasian_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_caucasian_2b" text="{FIRSTNAME} ابریشم‌فروش" />
+  <string id="spc_notable_caucasian_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_caucasian_4" text="واعظ زن" />
+  <string id="spc_notable_caucasian_artisan_1" text="صنعتگر قفقازی ۱" />
+  <string id="spc_notable_caucasian_artisan_2" text="صنعتگر قفقازی ۲" />
+  <string id="spc_notable_caucasian_merch1" text="بازرگان کنایه‌زن قفقازی" />
+  <string id="spc_notable_caucasian_merch2" text="بازرگان تندخو قفقازی" />
+  <string id="spc_notable_caucasian_merch3" text="بازرگان بی‌باک قفقازی" />
+  <string id="spc_notable_caucasian_merch4" text="بازرگان کم‌حرف قفقازی" />
+  <string id="spc_notable_caucasian_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_caucasian_merchant_1" text="بازرگان محتاط قفقازی" />
+  <string id="spc_notable_caucasian_rural_1" text="کشاورز قفقازی" />
+  <string id="spc_notable_caucasian_rural_2" text="کشاورز قفقازی" />
+  <string id="spc_notable_eastroman_0" text="بازرگان محتاط روم شرقی" />
+  <string id="spc_notable_eastroman_0b" text="{FIRSTNAME} شراب‌ساز" />
+  <string id="spc_notable_eastroman_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_eastroman_10" text="رئیس باند کنایه‌زن روم شرقی" />
+  <string id="spc_notable_eastroman_11" text="رئیس باند مرد ترسناک روم شرقی" />
+  <string id="spc_notable_eastroman_12" text="رئیس باند زن روم شرقی" />
+  <string id="spc_notable_eastroman_13" text="رئیس باند زن تهدیدآمیز روم شرقی" />
+  <string id="spc_notable_eastroman_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_eastroman_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_eastroman_21" text="معتمد روستایی بداخلاق روم شرقی" />
+  <string id="spc_notable_eastroman_22" text="معتمد روستایی خوش‌برخورد روم شرقی" />
+  <string id="spc_notable_eastroman_2b" text="بازرگان روم شرقی ۶، محتاط" />
+  <string id="spc_notable_eastroman_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_eastroman_3b" text="بازرگان روم شرقی ۸، شوخ‌طبع" />
+  <string id="spc_notable_eastroman_4" text="بازرگان روم شرقی ۹، وارث" />
+  <string id="spc_notable_eastroman_4b" text="بازرگان روم شرقی ۱۰، حیله‌گر" />
+  <string id="spc_notable_eastroman_5" text="واعظ مسیحایی روم شرقی" />
+  <string id="spc_notable_eastroman_6" text="واعظ پاکدین روم شرقی" />
+  <string id="spc_notable_eastroman_7" text="عارف زن روم شرقی" />
+  <string id="spc_notable_eastroman_8" text="رهبر کارگری بداخلاق روم شرقی" />
+  <string id="spc_notable_eastroman_9" text="رهبر کارگری برون‌گرا روم شرقی" />
+  <string id="spc_notable_eastroman_artisan_1" text="صنعتگر روم شرقی ۱" />
+  <string id="spc_notable_eastroman_artisan_2" text="صنعتگر روم شرقی ۲" />
+  <string id="spc_notable_eastroman_gl1" text="رئیس باند مرد محافظ روم شرقی" />
+  <string id="spc_notable_eastroman_gl4" text="رئیس باند مرد جانوری روم شرقی" />
+  <string id="spc_notable_eastroman_merch1" text="بازرگان کنایه‌زن روم شرقی" />
+  <string id="spc_notable_eastroman_merch2" text="بازرگان تندخو روم شرقی" />
+  <string id="spc_notable_eastroman_merch3" text="بازرگان بی‌باک روم شرقی" />
+  <string id="spc_notable_eastroman_merch4" text="بازرگان کم‌حرف روم شرقی" />
+  <string id="spc_notable_eastroman_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_eastroman_rural_1" text="کشاورز روم شرقی" />
+  <string id="spc_notable_eastroman_rural_2" text="کشاورز روم شرقی" />
+  <string id="spc_notable_frankish_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_frankish_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_frankish_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_frankish_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_frankish_artisan_1" text="صنعتگر فرانکی ۱" />
+  <string id="spc_notable_frankish_artisan_2" text="صنعتگر فرانکی ۲" />
+  <string id="spc_notable_frankish_merch1" text="بازرگان کنایه‌زن فرانکی" />
+  <string id="spc_notable_frankish_merch2" text="بازرگان تندخو فرانکی" />
+  <string id="spc_notable_frankish_merch3" text="بازرگان بی‌باک فرانکی" />
+  <string id="spc_notable_frankish_merch4" text="بازرگان کم‌حرف فرانکی" />
+  <string id="spc_notable_frankish_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_frankish_rural_1" text="کشاورز فرانکی" />
+  <string id="spc_notable_frankish_rural_2" text="کشاورز فرانکی" />
+  <string id="spc_notable_gothic_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_gothic_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_gothic_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_gothic_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_gothic_artisan_1" text="صنعتگر گوتی ۱" />
+  <string id="spc_notable_gothic_artisan_2" text="صنعتگر گوتی ۲" />
+  <string id="spc_notable_gothic_merch1" text="بازرگان کنایه‌زن گوتی" />
+  <string id="spc_notable_gothic_merch2" text="بازرگان تندخو گوتی" />
+  <string id="spc_notable_gothic_merch3" text="بازرگان بی‌باک گوتی" />
+  <string id="spc_notable_gothic_merch4" text="بازرگان کم‌حرف گوتی" />
+  <string id="spc_notable_gothic_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_gothic_rural_1" text="کشاورز گوتی" />
+  <string id="spc_notable_gothic_rural_2" text="کشاورز گوتی" />
+  <string id="spc_notable_hibernian_0b" text="{FIRSTNAME} اندازه‌گیر" />
+  <string id="spc_notable_hibernian_0c" text="{FIRSTNAME} تندسخن" />
+  <string id="spc_notable_hibernian_0d" text="{FIRSTNAME} پشم‌فروش" />
+  <string id="spc_notable_hibernian_0e" text="{FIRSTNAME} ارزیاب" />
+  <string id="spc_notable_hibernian_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_hibernian_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_hibernian_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_hibernian_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_hibernian_4" text="رئیس باند مرد استاندارد" />
+  <string id="spc_notable_hibernian_5" text="رئیس باند زن" />
+  <string id="spc_notable_hibernian_artisan_1" text="صنعتگر هیبرنیایی ۱" />
+  <string id="spc_notable_hibernian_artisan_2" text="صنعتگر هیبرنیایی ۲" />
+  <string id="spc_notable_hibernian_merch1" text="بازرگان کنایه‌زن هیبرنیایی" />
+  <string id="spc_notable_hibernian_merch2" text="بازرگان تندخو هیبرنیایی" />
+  <string id="spc_notable_hibernian_merch3" text="بازرگان بی‌باک هیبرنیایی" />
+  <string id="spc_notable_hibernian_merch4" text="بازرگان کم‌حرف هیبرنیایی" />
+  <string id="spc_notable_hibernian_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_hibernian_merchant_1" text="بازرگان محتاط باتانیا" />
+  <string id="spc_notable_hibernian_rural_1" text="کشاورز هیبرنیایی" />
+  <string id="spc_notable_hibernian_rural_2" text="کشاورز هیبرنیایی" />
+  <string id="spc_notable_hunnic_0b" text="{FIRSTNAME} دلال" />
+  <string id="spc_notable_hunnic_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_hunnic_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_hunnic_1c" text="{FIRSTNAME} شراب‌فروش" />
+  <string id="spc_notable_hunnic_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_hunnic_2b" text="{FIRSTNAME} ابریشم‌فروش" />
+  <string id="spc_notable_hunnic_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_hunnic_4" text="واعظ زن" />
+  <string id="spc_notable_hunnic_artisan_1" text="صنعتگر هونی ۱" />
+  <string id="spc_notable_hunnic_artisan_2" text="صنعتگر هونی ۲" />
+  <string id="spc_notable_hunnic_merch1" text="بازرگان کنایه‌زن هونی" />
+  <string id="spc_notable_hunnic_merch2" text="بازرگان تندخو هونی" />
+  <string id="spc_notable_hunnic_merch3" text="بازرگان بی‌باک هونی" />
+  <string id="spc_notable_hunnic_merch4" text="بازرگان کم‌حرف هونی" />
+  <string id="spc_notable_hunnic_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_hunnic_merchant_1" text="بازرگان محتاط هونی" />
+  <string id="spc_notable_hunnic_rural_1" text="کشاورز هونی" />
+  <string id="spc_notable_hunnic_rural_2" text="کشاورز هونی" />
+  <string id="spc_notable_kushan_0b" text="{FIRSTNAME} دلال" />
+  <string id="spc_notable_kushan_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_kushan_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_kushan_1c" text="{FIRSTNAME} شراب‌فروش" />
+  <string id="spc_notable_kushan_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_kushan_2b" text="{FIRSTNAME} ابریشم‌فروش" />
+  <string id="spc_notable_kushan_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_kushan_4" text="واعظ زن" />
+  <string id="spc_notable_kushan_artisan_1" text="صنعتگر کوشانی ۱" />
+  <string id="spc_notable_kushan_artisan_2" text="صنعتگر کوشانی ۲" />
+  <string id="spc_notable_kushan_merch1" text="بازرگان کنایه‌زن کوشانی" />
+  <string id="spc_notable_kushan_merch2" text="بازرگان تندخو کوشانی" />
+  <string id="spc_notable_kushan_merch3" text="بازرگان بی‌باک کوشانی" />
+  <string id="spc_notable_kushan_merch4" text="بازرگان کم‌حرف کوشانی" />
+  <string id="spc_notable_kushan_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_kushan_merchant_1" text="بازرگان محتاط کوشانی" />
+  <string id="spc_notable_kushan_rural_1" text="کشاورز کوشانی" />
+  <string id="spc_notable_kushan_rural_2" text="کشاورز کوشانی" />
+  <string id="spc_notable_lakhmid_0b" text="{FIRSTNAME} دلال" />
+  <string id="spc_notable_lakhmid_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_lakhmid_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_lakhmid_1c" text="{FIRSTNAME} شراب‌فروش" />
+  <string id="spc_notable_lakhmid_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_lakhmid_2b" text="{FIRSTNAME} ابریشم‌فروش" />
+  <string id="spc_notable_lakhmid_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_lakhmid_4" text="واعظ زن" />
+  <string id="spc_notable_lakhmid_artisan_1" text="صنعتگر لخمی ۱" />
+  <string id="spc_notable_lakhmid_artisan_2" text="صنعتگر لخمی ۲" />
+  <string id="spc_notable_lakhmid_merch1" text="بازرگان کنایه‌زن لخمی" />
+  <string id="spc_notable_lakhmid_merch2" text="بازرگان تندخو لخمی" />
+  <string id="spc_notable_lakhmid_merch3" text="بازرگان بی‌باک لخمی" />
+  <string id="spc_notable_lakhmid_merch4" text="بازرگان کم‌حرف لخمی" />
+  <string id="spc_notable_lakhmid_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_lakhmid_merchant_1" text="بازرگان محتاط لخمی" />
+  <string id="spc_notable_lakhmid_rural_1" text="کشاورز لخمی" />
+  <string id="spc_notable_lakhmid_rural_2" text="کشاورز لخمی" />
+  <string id="spc_notable_langobard_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_langobard_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_langobard_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_langobard_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_langobard_artisan_1" text="صنعتگر لانگوباردی ۱" />
+  <string id="spc_notable_langobard_artisan_2" text="صنعتگر لانگوباردی ۲" />
+  <string id="spc_notable_langobard_merch1" text="بازرگان کنایه‌زن لانگوباردی" />
+  <string id="spc_notable_langobard_merch2" text="بازرگان تندخو لانگوباردی" />
+  <string id="spc_notable_langobard_merch3" text="بازرگان بی‌باک لانگوباردی" />
+  <string id="spc_notable_langobard_merch4" text="بازرگان کم‌حرف لانگوباردی" />
+  <string id="spc_notable_langobard_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_langobard_rural_1" text="کشاورز لانگوباردی" />
+  <string id="spc_notable_langobard_rural_2" text="کشاورز لانگوباردی" />
+  <string id="spc_notable_marcomannic_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_marcomannic_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_marcomannic_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_marcomannic_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_marcomannic_artisan_1" text="صنعتگر مارکومانی ۱" />
+  <string id="spc_notable_marcomannic_artisan_2" text="صنعتگر مارکومانی ۲" />
+  <string id="spc_notable_marcomannic_merch1" text="بازرگان کنایه‌زن مارکومانی" />
+  <string id="spc_notable_marcomannic_merch2" text="بازرگان تندخو مارکومانی" />
+  <string id="spc_notable_marcomannic_merch3" text="بازرگان بی‌باک مارکومانی" />
+  <string id="spc_notable_marcomannic_merch4" text="بازرگان کم‌حرف مارکومانی" />
+  <string id="spc_notable_marcomannic_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_marcomannic_rural_1" text="کشاورز مارکومانی" />
+  <string id="spc_notable_marcomannic_rural_2" text="کشاورز مارکومانی" />
+  <string id="spc_notable_nordic_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_nordic_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_nordic_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_nordic_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_nordic_artisan_1" text="صنعتگر نوردیک ۱" />
+  <string id="spc_notable_nordic_artisan_2" text="صنعتگر نوردیک ۲" />
+  <string id="spc_notable_nordic_merch1" text="بازرگان کنایه‌زن نوردیک" />
+  <string id="spc_notable_nordic_merch2" text="بازرگان تندخو نوردیک" />
+  <string id="spc_notable_nordic_merch3" text="بازرگان بی‌باک نوردیک" />
+  <string id="spc_notable_nordic_merch4" text="بازرگان کم‌حرف نوردیک" />
+  <string id="spc_notable_nordic_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_nordic_rural_1" text="کشاورز نوردیک" />
+  <string id="spc_notable_nordic_rural_2" text="کشاورز نوردیک" />
+  <string id="spc_notable_quadian_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_quadian_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_quadian_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_quadian_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_quadian_artisan_1" text="صنعتگر کوادی ۱" />
+  <string id="spc_notable_quadian_artisan_2" text="صنعتگر کوادی ۲" />
+  <string id="spc_notable_quadian_merch1" text="بازرگان کنایه‌زن کوادی" />
+  <string id="spc_notable_quadian_merch2" text="بازرگان تندخو کوادی" />
+  <string id="spc_notable_quadian_merch3" text="بازرگان بی‌باک کوادی" />
+  <string id="spc_notable_quadian_merch4" text="بازرگان کم‌حرف کوادی" />
+  <string id="spc_notable_quadian_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_quadian_rural_1" text="کشاورز کوادی" />
+  <string id="spc_notable_quadian_rural_2" text="کشاورز کوادی" />
+  <string id="spc_notable_salihid_0b" text="{FIRSTNAME} دلال" />
+  <string id="spc_notable_salihid_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_salihid_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_salihid_1c" text="{FIRSTNAME} شراب‌فروش" />
+  <string id="spc_notable_salihid_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_salihid_2b" text="{FIRSTNAME} ابریشم‌فروش" />
+  <string id="spc_notable_salihid_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_salihid_4" text="واعظ زن" />
+  <string id="spc_notable_salihid_artisan_1" text="صنعتگر صالحی ۱" />
+  <string id="spc_notable_salihid_artisan_2" text="صنعتگر صالحی ۲" />
+  <string id="spc_notable_salihid_merch1" text="بازرگان کنایه‌زن صالحی" />
+  <string id="spc_notable_salihid_merch2" text="بازرگان تندخو صالحی" />
+  <string id="spc_notable_salihid_merch3" text="بازرگان بی‌باک صالحی" />
+  <string id="spc_notable_salihid_merch4" text="بازرگان کم‌حرف صالحی" />
+  <string id="spc_notable_salihid_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_salihid_merchant_1" text="بازرگان محتاط صالحی" />
+  <string id="spc_notable_salihid_rural_1" text="کشاورز صالحی" />
+  <string id="spc_notable_salihid_rural_2" text="کشاورز صالحی" />
+  <string id="spc_notable_sarmatian_0b" text="{FIRSTNAME} دلال" />
+  <string id="spc_notable_sarmatian_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_sarmatian_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_sarmatian_1c" text="{FIRSTNAME} شراب‌فروش" />
+  <string id="spc_notable_sarmatian_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_sarmatian_2b" text="{FIRSTNAME} ابریشم‌فروش" />
+  <string id="spc_notable_sarmatian_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_sarmatian_4" text="واعظ زن" />
+  <string id="spc_notable_sarmatian_artisan_1" text="صنعتگر سرمتی ۱" />
+  <string id="spc_notable_sarmatian_artisan_2" text="صنعتگر سرمتی ۲" />
+  <string id="spc_notable_sarmatian_merch1" text="بازرگان کنایه‌زن سرمتی" />
+  <string id="spc_notable_sarmatian_merch2" text="بازرگان تندخو سرمتی" />
+  <string id="spc_notable_sarmatian_merch3" text="بازرگان بی‌باک سرمتی" />
+  <string id="spc_notable_sarmatian_merch4" text="بازرگان کم‌حرف سرمتی" />
+  <string id="spc_notable_sarmatian_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_sarmatian_merchant_1" text="بازرگان محتاط سرمتی" />
+  <string id="spc_notable_sarmatian_rural_1" text="کشاورز سرمتی" />
+  <string id="spc_notable_sarmatian_rural_2" text="کشاورز سرمتی" />
+  <string id="spc_notable_sassanid_0b" text="{FIRSTNAME} دلال" />
+  <string id="spc_notable_sassanid_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_sassanid_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_sassanid_1c" text="{FIRSTNAME} شراب‌فروش" />
+  <string id="spc_notable_sassanid_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_sassanid_2b" text="{FIRSTNAME} ابریشم‌فروش" />
+  <string id="spc_notable_sassanid_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_sassanid_4" text="واعظ زن" />
+  <string id="spc_notable_sassanid_artisan_1" text="صنعتگر ساسانی ۱" />
+  <string id="spc_notable_sassanid_artisan_2" text="صنعتگر ساسانی ۲" />
+  <string id="spc_notable_sassanid_merch1" text="بازرگان کنایه‌زن ساسانی" />
+  <string id="spc_notable_sassanid_merch2" text="بازرگان تندخو ساسانی" />
+  <string id="spc_notable_sassanid_merch3" text="بازرگان بی‌باک ساسانی" />
+  <string id="spc_notable_sassanid_merch4" text="بازرگان کم‌حرف ساسانی" />
+  <string id="spc_notable_sassanid_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_sassanid_merchant_1" text="بازرگان محتاط ساسانی" />
+  <string id="spc_notable_sassanid_rural_1" text="کشاورز ساسانی" />
+  <string id="spc_notable_sassanid_rural_2" text="کشاورز ساسانی" />
+  <string id="spc_notable_saxon_0" text="بازرگان محتاط ساکسونی" />
+  <string id="spc_notable_saxon_0b" text="بازرگان گزنده ساکسونی" />
+  <string id="spc_notable_saxon_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_saxon_10" text="معتمد روستایی یاورانه سردار زمین ساکسونی" />
+  <string id="spc_notable_saxon_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_saxon_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_saxon_2b" text="بازرگان صادق ساکسونی" />
+  <string id="spc_notable_saxon_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_saxon_3b" text="بازرگان خوش‌برخورد ساکسونی" />
+  <string id="spc_notable_saxon_4" text="پیشگوی ساکسونی" />
+  <string id="spc_notable_saxon_5" text="عارف زن ساکسونی" />
+  <string id="spc_notable_saxon_6" text="رئیس باند ساکسونی" />
+  <string id="spc_notable_saxon_7" text="رئیس باند زن ساکسونی" />
+  <string id="spc_notable_saxon_8" text="صنعتگر ساکسونی" />
+  <string id="spc_notable_saxon_9" text="معتمد روستایی بداخلاق سردار زمین ساکسونی" />
+  <string id="spc_notable_saxon_artisan_1" text="صنعتگر ساکسونی ۱" />
+  <string id="spc_notable_saxon_artisan_2" text="صنعتگر ساکسونی ۲" />
+  <string id="spc_notable_saxon_merch1" text="بازرگان کنایه‌زن ساکسونی" />
+  <string id="spc_notable_saxon_merch2" text="بازرگان تندخو ساکسونی" />
+  <string id="spc_notable_saxon_merch3" text="بازرگان بی‌باک ساکسونی" />
+  <string id="spc_notable_saxon_merch4" text="بازرگان کم‌حرف ساکسونی" />
+  <string id="spc_notable_saxon_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_saxon_rural_1" text="کشاورز ساکسونی" />
+  <string id="spc_notable_saxon_rural_2" text="کشاورز ساکسونی" />
+  <string id="spc_notable_slavic_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_slavic_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_slavic_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_slavic_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_slavic_artisan_1" text="صنعتگر اسلاوی ۱" />
+  <string id="spc_notable_slavic_artisan_2" text="صنعتگر اسلاوی ۲" />
+  <string id="spc_notable_slavic_merch1" text="بازرگان کنایه‌زن اسلاوی" />
+  <string id="spc_notable_slavic_merch2" text="بازرگان تندخو اسلاوی" />
+  <string id="spc_notable_slavic_merch3" text="بازرگان بی‌باک اسلاوی" />
+  <string id="spc_notable_slavic_merch4" text="بازرگان کم‌حرف اسلاوی" />
+  <string id="spc_notable_slavic_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_slavic_rural_1" text="کشاورز اسلاوی" />
+  <string id="spc_notable_slavic_rural_2" text="کشاورز اسلاوی" />
+  <string id="spc_notable_tanukhid_0b" text="{FIRSTNAME} دلال" />
+  <string id="spc_notable_tanukhid_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_tanukhid_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_tanukhid_1c" text="{FIRSTNAME} شراب‌فروش" />
+  <string id="spc_notable_tanukhid_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_tanukhid_2b" text="{FIRSTNAME} ابریشم‌فروش" />
+  <string id="spc_notable_tanukhid_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_tanukhid_4" text="واعظ زن" />
+  <string id="spc_notable_tanukhid_artisan_1" text="صنعتگر تنوخی ۱" />
+  <string id="spc_notable_tanukhid_artisan_2" text="صنعتگر تنوخی ۲" />
+  <string id="spc_notable_tanukhid_merch1" text="بازرگان کنایه‌زن تنوخی" />
+  <string id="spc_notable_tanukhid_merch2" text="بازرگان تندخو تنوخی" />
+  <string id="spc_notable_tanukhid_merch3" text="بازرگان بی‌باک تنوخی" />
+  <string id="spc_notable_tanukhid_merch4" text="بازرگان کم‌حرف تنوخی" />
+  <string id="spc_notable_tanukhid_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_tanukhid_merchant_1" text="بازرگان محتاط تنوخی" />
+  <string id="spc_notable_tanukhid_rural_1" text="کشاورز تنوخی" />
+  <string id="spc_notable_tanukhid_rural_2" text="کشاورز تنوخی" />
+  <string id="spc_notable_vandal_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_vandal_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_vandal_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_vandal_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_vandal_artisan_1" text="صنعتگر وندالی ۱" />
+  <string id="spc_notable_vandal_artisan_2" text="صنعتگر وندالی ۲" />
+  <string id="spc_notable_vandal_merch1" text="بازرگان کنایه‌زن وندالی" />
+  <string id="spc_notable_vandal_merch2" text="بازرگان تندخو وندالی" />
+  <string id="spc_notable_vandal_merch3" text="بازرگان بی‌باک وندالی" />
+  <string id="spc_notable_vandal_merch4" text="بازرگان کم‌حرف وندالی" />
+  <string id="spc_notable_vandal_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_vandal_rural_1" text="کشاورز وندالی" />
+  <string id="spc_notable_vandal_rural_2" text="کشاورز وندالی" />
+  <string id="spc_notable_westroman_0" text="بازرگان محتاط روم غربی" />
+  <string id="spc_notable_westroman_0b" text="{FIRSTNAME} شراب‌ساز" />
+  <string id="spc_notable_westroman_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_westroman_10" text="رئیس باند کنایه‌زن رومی" />
+  <string id="spc_notable_westroman_11" text="رئیس باند مرد ترسناک رومی" />
+  <string id="spc_notable_westroman_12" text="رئیس باند زن رومی" />
+  <string id="spc_notable_westroman_13" text="رئیس باند زن تهدیدآمیز رومی" />
+  <string id="spc_notable_westroman_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_westroman_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_westroman_21" text="معتمد روستایی بداخلاق رومی" />
+  <string id="spc_notable_westroman_22" text="معتمد روستایی خوش‌برخورد رومی" />
+  <string id="spc_notable_westroman_2b" text="بازرگان رومی ۶، محتاط" />
+  <string id="spc_notable_westroman_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_westroman_3b" text="بازرگان رومی ۸، شوخ‌طبع" />
+  <string id="spc_notable_westroman_4" text="بازرگان رومی ۹، وارث" />
+  <string id="spc_notable_westroman_4b" text="بازرگان رومی ۱۰، حیله‌گر" />
+  <string id="spc_notable_westroman_5" text="واعظ مسیحایی رومی" />
+  <string id="spc_notable_westroman_6" text="واعظ پاکدین رومی" />
+  <string id="spc_notable_westroman_7" text="عارف زن رومی" />
+  <string id="spc_notable_westroman_8" text="رهبر کارگری بداخلاق رومی" />
+  <string id="spc_notable_westroman_9" text="رهبر کارگری برون‌گرا رومی" />
+  <string id="spc_notable_westroman_artisan_1" text="صنعتگر روم غربی ۱" />
+  <string id="spc_notable_westroman_artisan_2" text="صنعتگر روم غربی ۲" />
+  <string id="spc_notable_westroman_gl1" text="رئیس باند مرد محافظ رومی" />
+  <string id="spc_notable_westroman_gl4" text="رئیس باند مرد جانوری رومی" />
+  <string id="spc_notable_westroman_merch1" text="بازرگان کنایه‌زن روم غربی" />
+  <string id="spc_notable_westroman_merch2" text="بازرگان تندخو روم غربی" />
+  <string id="spc_notable_westroman_merch3" text="بازرگان بی‌باک روم غربی" />
+  <string id="spc_notable_westroman_merch4" text="بازرگان کم‌حرف روم غربی" />
+  <string id="spc_notable_westroman_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_westroman_rural_1" text="کشاورز روم غربی" />
+  <string id="spc_notable_westroman_rural_2" text="کشاورز روم غربی" />
+  <string id="spc_notable_xionite_0b" text="{FIRSTNAME} دلال" />
+  <string id="spc_notable_xionite_1" text="{FIRSTNAME} انباردار" />
+  <string id="spc_notable_xionite_1b" text="{FIRSTNAME} وارث" />
+  <string id="spc_notable_xionite_1c" text="{FIRSTNAME} شراب‌فروش" />
+  <string id="spc_notable_xionite_2" text="واعظ مرد پاکدین" />
+  <string id="spc_notable_xionite_2b" text="{FIRSTNAME} ابریشم‌فروش" />
+  <string id="spc_notable_xionite_3" text="واعظ زن شورشی" />
+  <string id="spc_notable_xionite_4" text="واعظ زن" />
+  <string id="spc_notable_xionite_artisan_1" text="صنعتگر خیونی ۱" />
+  <string id="spc_notable_xionite_artisan_2" text="صنعتگر خیونی ۲" />
+  <string id="spc_notable_xionite_merch1" text="بازرگان کنایه‌زن خیونی" />
+  <string id="spc_notable_xionite_merch2" text="بازرگان تندخو خیونی" />
+  <string id="spc_notable_xionite_merch3" text="بازرگان بی‌باک خیونی" />
+  <string id="spc_notable_xionite_merch4" text="بازرگان کم‌حرف خیونی" />
+  <string id="spc_notable_xionite_merch5" text="{FIRSTNAME} آذوقه‌دار" />
+  <string id="spc_notable_xionite_merchant_1" text="بازرگان محتاط خیونی" />
+  <string id="spc_notable_xionite_rural_1" text="کشاورز خیونی" />
+  <string id="spc_notable_xionite_rural_2" text="کشاورز خیونی" />
+  <string id="spc_quadian_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_quadian_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_quadian_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_quadian_headman_1" text="کدخدای شورشی کوادی" />
+  <string id="spc_quadian_headman_2" text="کدخدای محافظه‌کار کوادی" />
+  <string id="spc_quadian_headman_3" text="کدخدای حیله‌گر کوادی" />
+  <string id="spc_rebel_lord_burgundian_1" text="شورشی بورگوندی ۱" />
+  <string id="spc_rebel_lord_burgundian_2" text="شورشی بورگوندی ۲" />
+  <string id="spc_rebel_lord_frankish_1" text="شورشی فرانکی ۱" />
+  <string id="spc_rebel_lord_frankish_2" text="شورشی فرانکی ۲" />
+  <string id="spc_rebel_lord_gothic_1" text="شورشی گوتی ۱" />
+  <string id="spc_rebel_lord_gothic_2" text="شورشی گوتی ۲" />
+  <string id="spc_rebel_lord_langobard_1" text="شورشی لانگوباردی ۱" />
+  <string id="spc_rebel_lord_langobard_2" text="شورشی لانگوباردی ۲" />
+  <string id="spc_rebel_lord_marcomannic_1" text="شورشی مارکومانی ۱" />
+  <string id="spc_rebel_lord_marcomannic_2" text="شورشی مارکومانی ۲" />
+  <string id="spc_rebel_lord_nordic_1" text="شورشی نوردیک ۱" />
+  <string id="spc_rebel_lord_nordic_2" text="شورشی نوردیک ۲" />
+  <string id="spc_rebel_lord_quadian_1" text="شورشی کوادی ۱" />
+  <string id="spc_rebel_lord_quadian_2" text="شورشی کوادی ۲" />
+  <string id="spc_rebel_lord_vandal_1" text="شورشی وندالی ۱" />
+  <string id="spc_rebel_lord_vandal_2" text="شورشی وندالی ۲" />
+  <string id="spc_salihid_artisan_1" text="صنعتگر شورشی صالحی" />
+  <string id="spc_salihid_artisan_2" text="صنعتگر محافظه‌کار صالحی" />
+  <string id="spc_salihid_artisan_3" text="صنعتگر حیله‌گر صالحی" />
+  <string id="spc_salihid_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_salihid_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_salihid_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_salihid_headman_1" text="کدخدای شورشی صالحی" />
+  <string id="spc_salihid_headman_2" text="کدخدای محافظه‌کار صالحی" />
+  <string id="spc_salihid_headman_3" text="کدخدای حیله‌گر صالحی" />
+  <string id="spc_salihid_rural_notable_1" text="معتمد روستایی صنعتگر صالحی" />
+  <string id="spc_salihid_rural_notable_2" text="معتمد روستایی مغرور صالحی" />
+  <string id="spc_sarmatian_artisan_1" text="صنعتگر شورشی سرمتی" />
+  <string id="spc_sarmatian_artisan_2" text="صنعتگر محافظه‌کار سرمتی" />
+  <string id="spc_sarmatian_artisan_3" text="صنعتگر حیله‌گر سرمتی" />
+  <string id="spc_sarmatian_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_sarmatian_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_sarmatian_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_sarmatian_headman_1" text="کدخدای شورشی سرمتی" />
+  <string id="spc_sarmatian_headman_2" text="کدخدای محافظه‌کار سرمتی" />
+  <string id="spc_sarmatian_headman_3" text="کدخدای حیله‌گر سرمتی" />
+  <string id="spc_sarmatian_rural_notable_1" text="معتمد روستایی صنعتگر سرمتی" />
+  <string id="spc_sarmatian_rural_notable_2" text="معتمد روستایی مغرور سرمتی" />
+  <string id="spc_sassanid_artisan_1" text="صنعتگر شورشی ساسانی" />
+  <string id="spc_sassanid_artisan_2" text="صنعتگر محافظه‌کار ساسانی" />
+  <string id="spc_sassanid_artisan_3" text="صنعتگر حیله‌گر ساسانی" />
+  <string id="spc_sassanid_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_sassanid_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_sassanid_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_sassanid_headman_1" text="کدخدای شورشی ساسانی" />
+  <string id="spc_sassanid_headman_2" text="کدخدای محافظه‌کار ساسانی" />
+  <string id="spc_sassanid_headman_3" text="کدخدای حیله‌گر ساسانی" />
+  <string id="spc_sassanid_rural_notable_1" text="معتمد روستایی صنعتگر ساسانی" />
+  <string id="spc_sassanid_rural_notable_2" text="معتمد روستایی مغرور ساسانی" />
+  <string id="spc_saxon_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_saxon_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_saxon_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_saxon_headman_1" text="کدخدای شورشی ساکسونی" />
+  <string id="spc_saxon_headman_2" text="کدخدای محافظه‌کار ساکسونی" />
+  <string id="spc_saxon_headman_3" text="کدخدای حیله‌گر ساکسونی" />
+  <string id="spc_saxon_leader_0" text="شورشی ساکسونی ۱" />
+  <string id="spc_saxon_leader_1" text="شورشی ساکسونی ۲" />
+  <string id="spc_skolderbrotva_leader_0" text="شورشی آلمانی ۱" />
+  <string id="spc_skolderbrotva_leader_1" text="شورشی آلمانی ۲" />
+  <string id="spc_slavic_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_slavic_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_slavic_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_slavic_headman_1" text="کدخدای شورشی اسلاوی" />
+  <string id="spc_slavic_headman_2" text="کدخدای محافظه‌کار اسلاوی" />
+  <string id="spc_slavic_headman_3" text="کدخدای حیله‌گر اسلاوی" />
+  <string id="spc_tanukhid_artisan_1" text="صنعتگر شورشی تنوخی" />
+  <string id="spc_tanukhid_artisan_2" text="صنعتگر محافظه‌کار تنوخی" />
+  <string id="spc_tanukhid_artisan_3" text="صنعتگر حیله‌گر تنوخی" />
+  <string id="spc_tanukhid_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_tanukhid_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_tanukhid_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_tanukhid_headman_1" text="کدخدای شورشی تنوخی" />
+  <string id="spc_tanukhid_headman_2" text="کدخدای محافظه‌کار تنوخی" />
+  <string id="spc_tanukhid_headman_3" text="کدخدای حیله‌گر تنوخی" />
+  <string id="spc_tanukhid_rural_notable_1" text="معتمد روستایی صنعتگر تنوخی" />
+  <string id="spc_tanukhid_rural_notable_2" text="معتمد روستایی مغرور تنوخی" />
+  <string id="spc_vandal_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_vandal_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_vandal_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_vandal_headman_1" text="کدخدای شورشی وندالی" />
+  <string id="spc_vandal_headman_2" text="کدخدای محافظه‌کار وندالی" />
+  <string id="spc_vandal_headman_3" text="کدخدای حیله‌گر وندالی" />
+  <string id="spc_westroman_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_westroman_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_westroman_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_westroman_headman_1" text="کدخدای شورشی روم غربی" />
+  <string id="spc_westroman_headman_2" text="کدخدای محافظه‌کار روم غربی" />
+  <string id="spc_westroman_headman_3" text="کدخدای حیله‌گر روم غربی" />
+  <string id="spc_xionite_artisan_1" text="صنعتگر شورشی خیونی" />
+  <string id="spc_xionite_artisan_2" text="صنعتگر محافظه‌کار خیونی" />
+  <string id="spc_xionite_artisan_3" text="صنعتگر حیله‌گر خیونی" />
+  <string id="spc_xionite_gangleader_1" text="رئیس باند مرد استاندارد" />
+  <string id="spc_xionite_gangleader_2" text="رئیس باند زن" />
+  <string id="spc_xionite_gangleader_3" text="رئیس باند مرد" />
+  <string id="spc_xionite_headman_1" text="کدخدای شورشی خیونی" />
+  <string id="spc_xionite_headman_2" text="کدخدای محافظه‌کار خیونی" />
+  <string id="spc_xionite_headman_3" text="کدخدای حیله‌گر خیونی" />
+  <string id="spc_xionite_rural_notable_1" text="معتمد روستایی صنعتگر خیونی" />
+  <string id="spc_xionite_rural_notable_2" text="معتمد روستایی مغرور خیونی" />
+  <string id="tanukhid_bat_template_lady" text="ست نبرد تنوخی برای بانو غیررزمی" />
+  <string id="tanukhid_bat_template_medium" text="ست‌های نبرد متوسط تنوخی" />
+  <string id="tanukhid_lord_2_2" text="ثعلبه" />
+  <string id="tanukhid_lord_5_1" text="موسی ساراسن" />
+  <string id="vandal_bat_template_lady" text="ست نبرد وندالی برای بانو غیررزمی" />
+  <string id="vandal_bat_template_medium" text="ست‌های نبرد متوسط وندالی" />
+  <string id="weapon_practice_stage_1_alanian" text="آدمک سلاح آلانی" />
+  <string id="weapon_practice_stage_1_alemannic" text="آدمک سلاح آلمانی" />
+  <string id="weapon_practice_stage_1_armenian" text="آدمک سلاح ارمنی" />
+  <string id="weapon_practice_stage_1_bosporan" text="آدمک سلاح بسفری" />
+  <string id="weapon_practice_stage_1_burgundian" text="آدمک سلاح بورگوندی" />
+  <string id="weapon_practice_stage_1_caledonian" text="آدمک سلاح کالدونیایی" />
+  <string id="weapon_practice_stage_1_caucasian" text="آدمک سلاح قفقازی" />
+  <string id="weapon_practice_stage_1_eastroman" text="آدمک سلاح روم شرقی" />
+  <string id="weapon_practice_stage_1_frankish" text="آدمک سلاح فرانکی" />
+  <string id="weapon_practice_stage_1_gothic" text="آدمک سلاح گوتی" />
+  <string id="weapon_practice_stage_1_hibernian" text="آدمک سلاح هیبرنیایی" />
+  <string id="weapon_practice_stage_1_hunnic" text="آدمک سلاح هونی" />
+  <string id="weapon_practice_stage_1_kushan" text="آدمک سلاح کوشانی" />
+  <string id="weapon_practice_stage_1_lakhmid" text="آدمک سلاح لخمی" />
+  <string id="weapon_practice_stage_1_langobard" text="آدمک سلاح لانگوباردی" />
+  <string id="weapon_practice_stage_1_marcomannic" text="آدمک سلاح مارکومانی" />
+  <string id="weapon_practice_stage_1_nordic" text="آدمک سلاح نوردیک" />
+  <string id="weapon_practice_stage_1_quadian" text="آدمک سلاح کوادی" />
+  <string id="weapon_practice_stage_1_salihid" text="آدمک سلاح صالحی" />
+  <string id="weapon_practice_stage_1_sarmatian" text="آدمک سلاح سرمتی" />
+  <string id="weapon_practice_stage_1_sassanid" text="آدمک سلاح ساسانی" />
+  <string id="weapon_practice_stage_1_saxon" text="آدمک سلاح ساکسونی" />
+  <string id="weapon_practice_stage_1_slavic" text="آدمک سلاح اسلاوی" />
+  <string id="weapon_practice_stage_1_tanukhid" text="آدمک سلاح تنوخی" />
+  <string id="weapon_practice_stage_1_vandal" text="آدمک سلاح وندالی" />
+  <string id="weapon_practice_stage_1_westroman" text="آدمک سلاح روم غربی" />
+  <string id="weapon_practice_stage_1_xionite" text="آدمک سلاح خیونی" />
+  <string id="weapon_practice_stage_2_alanian" text="آدمک سلاح آلانی" />
+  <string id="weapon_practice_stage_2_alemannic" text="آدمک سلاح آلمانی" />
+  <string id="weapon_practice_stage_2_armenian" text="آدمک سلاح ارمنی" />
+  <string id="weapon_practice_stage_2_bosporan" text="آدمک سلاح بسفری" />
+  <string id="weapon_practice_stage_2_burgundian" text="آدمک سلاح بورگوندی" />
+  <string id="weapon_practice_stage_2_caledonian" text="آدمک سلاح کالدونیایی" />
+  <string id="weapon_practice_stage_2_caucasian" text="آدمک سلاح قفقازی" />
+  <string id="weapon_practice_stage_2_eastroman" text="آدمک سلاح روم شرقی" />
+  <string id="weapon_practice_stage_2_frankish" text="آدمک سلاح فرانکی" />
+  <string id="weapon_practice_stage_2_gothic" text="آدمک سلاح گوتی" />
+  <string id="weapon_practice_stage_2_hibernian" text="آدمک سلاح هیبرنیایی" />
+  <string id="weapon_practice_stage_2_hunnic" text="آدمک سلاح هونی" />
+  <string id="weapon_practice_stage_2_kushan" text="آدمک سلاح کوشانی" />
+  <string id="weapon_practice_stage_2_lakhmid" text="آدمک سلاح لخمی" />
+  <string id="weapon_practice_stage_2_langobard" text="آدمک سلاح لانگوباردی" />
+  <string id="weapon_practice_stage_2_marcomannic" text="آدمک سلاح مارکومانی" />
+  <string id="weapon_practice_stage_2_nordic" text="آدمک سلاح نوردیک" />
+  <string id="weapon_practice_stage_2_quadian" text="آدمک سلاح کوادی" />
+  <string id="weapon_practice_stage_2_salihid" text="آدمک سلاح صالحی" />
+  <string id="weapon_practice_stage_2_sarmatian" text="آدمک سلاح سرمتی" />
+  <string id="weapon_practice_stage_2_sassanid" text="آدمک سلاح ساسانی" />
+  <string id="weapon_practice_stage_2_saxon" text="آدمک سلاح ساکسونی" />
+  <string id="weapon_practice_stage_2_slavic" text="آدمک سلاح اسلاوی" />
+  <string id="weapon_practice_stage_2_tanukhid" text="آدمک سلاح تنوخی" />
+  <string id="weapon_practice_stage_2_vandal" text="آدمک سلاح وندالی" />
+  <string id="weapon_practice_stage_2_westroman" text="آدمک سلاح روم غربی" />
+  <string id="weapon_practice_stage_2_xionite" text="آدمک سلاح خیونی" />
+  <string id="weapon_practice_stage_3_alanian" text="آدمک سلاح آلانی" />
+  <string id="weapon_practice_stage_3_alemannic" text="آدمک سلاح آلمانی" />
+  <string id="weapon_practice_stage_3_armenian" text="آدمک سلاح ارمنی" />
+  <string id="weapon_practice_stage_3_bosporan" text="آدمک سلاح بسفری" />
+  <string id="weapon_practice_stage_3_burgundian" text="آدمک سلاح بورگوندی" />
+  <string id="weapon_practice_stage_3_caledonian" text="آدمک سلاح کالدونیایی" />
+  <string id="weapon_practice_stage_3_caucasian" text="آدمک سلاح قفقازی" />
+  <string id="weapon_practice_stage_3_eastroman" text="آدمک سلاح روم شرقی" />
+  <string id="weapon_practice_stage_3_frankish" text="آدمک سلاح فرانکی" />
+  <string id="weapon_practice_stage_3_gothic" text="آدمک سلاح گوتی" />
+  <string id="weapon_practice_stage_3_hibernian" text="آدمک سلاح هیبرنیایی" />
+  <string id="weapon_practice_stage_3_hunnic" text="آدمک سلاح هونی" />
+  <string id="weapon_practice_stage_3_kushan" text="آدمک سلاح کوشانی" />
+  <string id="weapon_practice_stage_3_lakhmid" text="آدمک سلاح لخمی" />
+  <string id="weapon_practice_stage_3_langobard" text="آدمک سلاح لانگوباردی" />
+  <string id="weapon_practice_stage_3_marcomannic" text="آدمک سلاح مارکومانی" />
+  <string id="weapon_practice_stage_3_nordic" text="آدمک سلاح نوردیک" />
+  <string id="weapon_practice_stage_3_quadian" text="آدمک سلاح کوادی" />
+  <string id="weapon_practice_stage_3_salihid" text="آدمک سلاح صالحی" />
+  <string id="weapon_practice_stage_3_sarmatian" text="آدمک سلاح سرمتی" />
+  <string id="weapon_practice_stage_3_sassanid" text="آدمک سلاح ساسانی" />
+  <string id="weapon_practice_stage_3_saxon" text="آدمک سلاح ساکسونی" />
+  <string id="weapon_practice_stage_3_slavic" text="آدمک سلاح اسلاوی" />
+  <string id="weapon_practice_stage_3_tanukhid" text="آدمک سلاح تنوخی" />
+  <string id="weapon_practice_stage_3_vandal" text="آدمک سلاح وندالی" />
+  <string id="weapon_practice_stage_3_westroman" text="آدمک سلاح روم غربی" />
+  <string id="weapon_practice_stage_3_xionite" text="آدمک سلاح خیونی" />
+  <string id="westroman_bat_template_lady" text="ست نبرد روم غربی برای بانو غیررزمی" />
+  <string id="westroman_bat_template_medium" text="ست‌های نبرد متوسط روم غربی" />
+  <string id="wre_lord_13_1" text="فلاویوس استیلیکو" />
+  <string id="wre_lord_2_1_name" text="مالوباودس" />
+  <string id="wre_lord_2_2_name" text="مروباودس" />
+  <string id="wre_lord_3_1_name" text="بائوتو" />
+  <string id="wre_lord_3_2_name" text="آربوگاستس" />
+  <string id="wre_lord_3_3_name" text="ریکومرس" />
+  <string id="wre_lord_dead" text="گراتیانوس فوناریوس" />
+  <string id="xionite_bat_template_lady" text="ست نبرد خیونی برای بانو غیررزمی" />
+  <string id="xionite_bat_template_medium" text="ست‌های نبرد متوسط خیونی" />
+  <string id="xionite_lord_3_3" text="بیواسار دوم" />
+
+
+
+        <string id="0Ikzzm71" text="رئیس غارتگران دریا" />
+        <string id="0qDNS83n" text="راهزن بیابان" />
+        <string id="275LD0Gh" text="کارگر مغازه" />
+        <string id="6CAbkgS4" text="{FIRSTNAME} چرخ‌ساز" />
+        <string id="79ElOr2x" text="اسب‌فروش" />
+        <string id="7apnGFz7" text="{FIRSTNAME} سیاه" />
+        <string id="7hrmlfxh" text="" />
+        <string id="7lg12a57" text="{FIRSTNAME} دلیر" />
+        <string id="8o5SDCCJ" text="{FIRSTNAME} کوسه" />
+        <string id="9laVlEH9" text="کوه‌نشین" />
+        <string id="AlmaRAib" text="سردفتر سرشناس روستایی" />
+        <string id="Altysh" text="آلتیش" />
+        <string id="aniel" text="آنیل" />
+        <string id="Antoninus" text="آنتونینوس" />
+        <string id="armed_trader_alanian" text="تاجر مسلح آلانی" />
+        <string id="armed_trader_alemannic" text="تاجر مسلح آلامانی" />
+        <string id="armed_trader_armenian" text="تاجر مسلح ارمنی" />
+        <string id="armed_trader_bosporan" text="تاجر مسلح بسپوری" />
+        <string id="armed_trader_burgundian" text="تاجر مسلح بورگوندی" />
+        <string id="armed_trader_caledonian" text="تاجر مسلح کالدونیایی" />
+        <string id="armed_trader_caucasian" text="تاجر مسلح قفقازی" />
+        <string id="armed_trader_eastroman" text="تاجر مسلح روم شرقی" />
+        <string id="armed_trader_frankish" text="تاجر مسلح فرانکی" />
+        <string id="armed_trader_gothic" text="تاجر مسلح گوتی" />
+        <string id="armed_trader_hibernian" text="تاجر مسلح هiberنیایی" />
+        <string id="armed_trader_hunnic" text="تاجر مسلح هونی" />
+        <string id="armed_trader_kushan" text="تاجر مسلح کوشانی" />
+        <string id="armed_trader_lakhmid" text="تاجر مسلح لخمی" />
+        <string id="armed_trader_langobard" text="تاجر مسلح لانگوباردی" />
+        <string id="armed_trader_marcomannic" text="تاجر مسلح مارکومانی" />
+        <string id="armed_trader_nordic" text="تاجر مسلح نوردی" />
+        <string id="armed_trader_quadian" text="تاجر مسلح کوادی" />
+        <string id="armed_trader_salihid" text="تاجر مسلح صالحی" />
+        <string id="armed_trader_sarmatian" text="تاجر مسلح سارماتی" />
+        <string id="armed_trader_sassanid" text="تاجر مسلح ساسانی" />
+        <string id="armed_trader_saxon" text="تاجر مسلح ساکسونی" />
+        <string id="armed_trader_slavic" text="تاجر مسلح اسلاوی" />
+        <string id="armed_trader_tanukhid" text="تاجر مسلح تنوخی" />
+        <string id="armed_trader_vandal" text="تاجر مسلح وندالی" />
+        <string id="armed_trader_westroman" text="تاجر مسلح رومی" />
+        <string id="armed_trader_xionite" text="تاجر مسلح خیونی" />
+        <string id="Artashen" text="آرتاشن" />
+        <string id="Awc23bFS" text="راهزن استپ" />
+        <string id="baAQDdE5" text="زن شهرنشین آلانی" />
+        <string id="Bathanarius" text="باتاناریوس" />
+        <string id="be_alamannic_noble_swordsman" text="شمشیرزن نجیب‌زاده آلامانی" />
+        <string id="be_alamannic_oathsworn" text="سوگندخورده آلامانی" />
+        <string id="be_alamannic_oathsworn_rider" text="سوار سوگندخورده آلامانی" />
+        <string id="be_alamannic_swordsman" text="شمشیرزن آلامانی" />
+        <string id="be_alamannic_veteran_swordsman" text="شمشیرزن کهنه‌کار آلامانی" />
+        <string id="be_alanian_cataphract_archer" text="کماندار کاتافراکت آلانی" />
+        <string id="be_alanian_chieftain" text="سردار آلانی" />
+        <string id="be_alanian_dismounted_guard" text="گارد پیاده آلانی" />
+        <string id="be_alanian_dismounted_warrior" text="جنگجوی پیاده آلانی" />
+        <string id="be_alanian_elite_charger" text="سوارکار تکاور نخبه آلانی" />
+        <string id="be_alanian_heavy_cataphract" text="کاتافراکت سنگین آلانی" />
+        <string id="be_alanian_horse_archer" text="کماندار سواره آلانی" />
+        <string id="be_alanian_horse_skirmisher" text="تکاور سواره آلانی" />
+        <string id="be_alanian_karaves_guard" text="گارد کاراروس آلانی" />
+        <string id="be_alanian_militia_archer" text="کماندار شبه‌نظامی آلانی" />
+        <string id="be_alanian_militia_spearman" text="نیزه‌دار شبه‌نظامی آلانی" />
+        <string id="be_alanian_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی آلانی" />
+        <string id="be_alanian_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی آلانی" />
+        <string id="be_alanian_outrider" text="سوار پیشرو آلانی" />
+        <string id="be_alanian_royal_cataphract" text="کاتافراکت سلطنتی آلانی" />
+        <string id="be_alanian_steppe_cataphract" text="کاتافراکت استپ آلانی" />
+        <string id="be_alanian_steppe_charger" text="سوارکار تکاور استپ آلانی" />
+        <string id="be_alanian_steppe_noble" text="نجیب‌زاده استپ آلانی" />
+        <string id="be_alanian_trained_charger" text="سوارکار تکاور آموزش‌دیده آلانی" />
+        <string id="be_alanian_tribesman" text="قبیله‌نشین آلانی" />
+        <string id="be_alanian_veteran_horse_archer" text="کماندار سواره کهنه‌کار آلانی" />
+        <string id="be_alanian_veteran_skirmisher" text="تکاور کهنه‌کار آلانی" />
+        <string id="be_alanian_young_noble" text="نجیب‌زاده جوان آلانی" />
+        <string id="be_arabic_amlah_horseman" text="سوارکار امله عربی" />
+        <string id="be_arabic_bowman" text="کماندار عربی" />
+        <string id="be_arabic_camel_cataphract" text="کاتافراکت شترسوار عربی" />
+        <string id="be_arabic_camel_warrior" text="جنگجوی شترسوار عربی" />
+        <string id="be_arabic_chieftain" text="سردار عربی" />
+        <string id="be_arabic_desert_horseman" text="سوارکار بیابان عربی" />
+        <string id="be_arabic_desert_hunter" text="شکارچی بیابان عربی" />
+        <string id="be_arabic_desert_skirmisher" text="تکاور بیابان عربی" />
+        <string id="be_arabic_desert_slinger" text="فلاخن‌انداز بیابان عربی" />
+        <string id="be_arabic_light_horseman" text="سوارکار سبک عربی" />
+        <string id="be_arabic_militia_archer" text="کماندار شبه‌نظامی عربی" />
+        <string id="be_arabic_militia_spearman" text="نیزه‌دار شبه‌نظامی عربی" />
+        <string id="be_arabic_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی عربی" />
+        <string id="be_arabic_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی عربی" />
+        <string id="be_arabic_rahinah_recruit" text="سرباز تازه‌کار راحینه عربی" />
+        <string id="be_arabic_rahinah_spearman" text="نیزه‌دار راحینه عربی" />
+        <string id="be_arabic_saniah_spearman" text="نیزه‌دار سانیه عربی" />
+        <string id="be_arabic_saniah_warrior" text="جنگجوی سانیه عربی" />
+        <string id="be_arabic_tribesman" text="قبیله‌نشین عربی" />
+        <string id="be_arabic_veteran_slinger" text="فلاخن‌انداز کهنه‌کار عربی" />
+        <string id="be_armenian_azat_horseman" text="سوارکار آزات ارمنی" />
+        <string id="be_armenian_azat_knight" text="شوالیه آزات ارمنی" />
+        <string id="be_armenian_azat_rider" text="سوار آزات ارمنی" />
+        <string id="be_armenian_bowman" text="کماندار ارمنی" />
+        <string id="be_armenian_elite_nakharar" text="نخارار نخبه ارمنی" />
+        <string id="be_armenian_elite_spearman" text="نیزه‌دار نخبه ارمنی" />
+        <string id="be_armenian_footman" text="پیاده‌نظام ارمنی" />
+        <string id="be_armenian_heavy_slinger" text="فلاخن‌انداز سنگین ارمنی" />
+        <string id="be_armenian_hurler" text="پرتاب‌کننده ارمنی" />
+        <string id="be_armenian_militia_archer" text="کماندار شبه‌نظامی ارمنی" />
+        <string id="be_armenian_militia_spearman" text="نیزه‌دار شبه‌نظامی ارمنی" />
+        <string id="be_armenian_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی ارمنی" />
+        <string id="be_armenian_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی ارمنی" />
+        <string id="be_armenian_nakharar" text="نخارار ارمنی" />
+        <string id="be_armenian_recruit" text="سرباز تازه‌کار ارمنی" />
+        <string id="be_armenian_rider" text="سوار ارمنی" />
+        <string id="be_armenian_slinger" text="فلاخن‌انداز ارمنی" />
+        <string id="be_armenian_spearman" text="نیزه‌دار ارمنی" />
+        <string id="be_armenian_trained_footman" text="گرزدار ارمنی" />
+        <string id="be_armenian_vanguard" text="پیشقراول ارمنی" />
+        <string id="be_armenian_veteran_bowman" text="کماندار کهنه‌کار ارمنی" />
+        <string id="be_armenian_veteran_footman" text="گرزدار کهنه‌کار ارمنی" />
+        <string id="be_armenian_veteran_rider" text="سوار کهنه‌کار ارمنی" />
+        <string id="be_armenian_veteran_spearman" text="نیزه‌دار کهنه‌کار ارمنی" />
+        <string id="be_bandit_bagauda" text="باگاودا" />
+        <string id="be_bandit_bagauda_boss" text="رهبر باگاودا" />
+        <string id="be_bandit_bagauda_looter" text="غارتگر باگاودا" />
+        <string id="be_bandit_bagauda_pillager" text="تاراجگر باگاودا" />
+        <string id="be_bandit_isaurian_plunderer" text="غارتگر ایزوریایی" />
+        <string id="be_bandit_isaurian_raider" text="مهاجم ایزوریایی" />
+        <string id="be_bandit_isaurian_ravager" text="ویرانگر ایزوریایی" />
+        <string id="be_bandit_isaurian_rebel" text="شورشی ایزوریایی" />
+        <string id="be_bandit_kofyar_chief" text="رئیس کوفیار" />
+        <string id="be_bandit_kofyar_clan_warrior" text="جنگجوی کلان کوفیار" />
+        <string id="be_bandit_kofyar_clansman" text="عضو کلان کوفیار" />
+        <string id="be_bandit_kofyar_trained_warrior" text="جنگجوی آموزش‌دیده کوفیار" />
+        <string id="be_bosporan_archer" text="کماندار بسپوری" />
+        <string id="be_bosporan_armed_citizen" text="شهروند مسلح بسپوری" />
+        <string id="be_bosporan_cataphract" text="کاتافراکت بسپوری" />
+        <string id="be_bosporan_cavalry_archer" text="کماندار سواره بسپوری" />
+        <string id="be_bosporan_cavalry_guard" text="گارد سواره بسپوری" />
+        <string id="be_bosporan_cavalryman" text="سوارکار بسپوری" />
+        <string id="be_bosporan_elite_cataphract" text="کاتافراکت نخبه بسپوری" />
+        <string id="be_bosporan_heavy_infantryman" text="پیاده‌نظام سنگین بسپوری" />
+        <string id="be_bosporan_heavy_javelinman" text="زوبین‌انداز سنگین بسپوری" />
+        <string id="be_bosporan_heavy_retainer" text="ملازم سنگین بسپوری" />
+        <string id="be_bosporan_heavy_spearman" text="نیزه‌دار سنگین بسپوری" />
+        <string id="be_bosporan_infantryman" text="پیاده‌نظام بسپوری" />
+        <string id="be_bosporan_javelinman" text="زوبین‌انداز بسپوری" />
+        <string id="be_bosporan_militia_archer" text="کماندار شبه‌نظامی بسپوری" />
+        <string id="be_bosporan_militia_spearman" text="نیزه‌دار شبه‌نظامی بسپوری" />
+        <string id="be_bosporan_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی بسپوری" />
+        <string id="be_bosporan_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی بسپوری" />
+        <string id="be_bosporan_militiaman" text="شبه‌نظامی بسپوری" />
+        <string id="be_bosporan_mounted_retainer" text="ملازم سواره بسپوری" />
+        <string id="be_bosporan_noble_retainer" text="ملازم نجیب‌زاده بسپوری" />
+        <string id="be_bosporan_spearman" text="نیزه‌دار بسپوری" />
+        <string id="be_bosporant_sergeant" text="گروهبان بسپوری" />
+        <string id="be_burgundian_hendinos_guard" text="گارد هندینوس بورگوندی" />
+        <string id="be_burgundian_mounted_guard" text="گارد سواره بورگوندی" />
+        <string id="be_burgundian_mounted_retainer" text="ملازم سواره بورگوندی" />
+        <string id="be_burgundian_noble_retainer" text="ملازم نجیب‌زاده بورگوندی" />
+        <string id="be_burgundian_retainer" text="ملازم بورگوندی" />
+        <string id="be_caucasian_adept_slinger" text="فلاخن‌انداز ماهر قفقازی" />
+        <string id="be_caucasian_axeman" text="تبرزن قفقازی" />
+        <string id="be_caucasian_axemaster" text="استاد تبرزن قفقازی" />
+        <string id="be_caucasian_aznauri" text="آزناوری قفقازی" />
+        <string id="be_caucasian_chosen_spearman" text="نیزه‌دار برگزیده قفقازی" />
+        <string id="be_caucasian_elite_aznauri" text="آزناوری نخبه قفقازی" />
+        <string id="be_caucasian_expert_slinger" text="فلاخن‌انداز خبره قفقازی" />
+        <string id="be_caucasian_heavy_axeman" text="تبرزن سنگین قفقازی" />
+        <string id="be_caucasian_heavy_spearman" text="نیزه‌دار سنگین قفقازی" />
+        <string id="be_caucasian_master_slinger" text="استاد فلاخن‌انداز قفقازی" />
+        <string id="be_caucasian_militia_archer" text="کماندار شبه‌نظامی قفقازی" />
+        <string id="be_caucasian_militia_spearman" text="نیزه‌دار شبه‌نظامی قفقازی" />
+        <string id="be_caucasian_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی قفقازی" />
+        <string id="be_caucasian_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی قفقازی" />
+        <string id="be_caucasian_mountain_man" text="کوه‌نشین قفقازی" />
+        <string id="be_caucasian_mounted_companion" text="همراه سواره قفقازی" />
+        <string id="be_caucasian_mounted_scout" text="پیشاهنگ سواره قفقازی" />
+        <string id="be_caucasian_mounted_veteran" text="سوار کهنه‌کار قفقازی" />
+        <string id="be_caucasian_noble_spearman" text="نیزه‌دار نجیب‌زاده قفقازی" />
+        <string id="be_caucasian_sentinel" text="نگهبان قفقازی" />
+        <string id="be_caucasian_slinger" text="فلاخن‌انداز قفقازی" />
+        <string id="be_caucasian_trained_axeman" text="تبرزن آموزش‌دیده قفقازی" />
+        <string id="be_caucasian_watchman" text="دیده‌بان قفقازی" />
+        <string id="be_celtic_bowman" text="کماندار سلتی" />
+        <string id="be_celtic_chosen_skirmisher" text="تکاور برگزیده سلتی" />
+        <string id="be_celtic_chosen_warrior" text="جنگجوی برگزیده سلتی" />
+        <string id="be_celtic_clansman" text="عضو کلان سلتی" />
+        <string id="be_celtic_elite_skirmisher" text="تکاور نخبه سلتی" />
+        <string id="be_celtic_light_spearman" text="نیزه‌دار سبک سلتی" />
+        <string id="be_celtic_master_spearman" text="استاد نیزه‌دار سلتی" />
+        <string id="be_celtic_militia_archer" text="کماندار شبه‌نظامی سلتی" />
+        <string id="be_celtic_militia_spearman" text="نیزه‌دار شبه‌نظامی سلتی" />
+        <string id="be_celtic_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی سلتی" />
+        <string id="be_celtic_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی سلتی" />
+        <string id="be_celtic_mounted_warrior" text="جنگجوی سواره سلتی" />
+        <string id="be_celtic_skirmisher" text="تکاور سلتی" />
+        <string id="be_celtic_spearman" text="نیزه‌دار سلتی" />
+        <string id="be_celtic_trained_skirmisher" text="تکاور آموزش‌دیده سلتی" />
+        <string id="be_celtic_veteran_bowman" text="کماندار کهنه‌کار سلتی" />
+        <string id="be_celtic_veteran_spearman" text="نیزه‌دار کهنه‌کار سلتی" />
+        <string id="be_celtic_warrior" text="جنگجوی سلتی" />
+        <string id="be_daylamite_armoured_warrior" text="جنگجوی زره‌پوش دیلمی" />
+        <string id="be_daylamite_elite_warrior" text="جنگجوی نخبه دیلمی" />
+        <string id="be_daylamite_warrior" text="جنگجوی دیلمی" />
+        <string id="be_er_elite_candidatus" text="کاندیداتوس روم شرقی" />
+        <string id="be_er_elite_cav_3" text="اکوئس اسکوتاریوس روم شرقی" />
+        <string id="be_er_elite_cav_4" text="اکوئس پروموتوس روم شرقی" />
+        <string id="be_er_elite_cav_5" text="اکوئس کاتافراکتاریوس روم شرقی" />
+        <string id="be_er_elite_cav_6" text="اکوئس اسکولاریوس روم شرقی" />
+        <string id="be_er_elite_infantry_2" text="پدس اسکوتاریوس روم شرقی" />
+        <string id="be_er_elite_vexillarius" text="وکسیلاریوس روم شرقی" />
+        <string id="be_er_infantry_2" text="پدس روم شرقی" />
+        <string id="be_er_infantry_3" text="پسودوکومیتاتنسیس روم شرقی" />
+        <string id="be_er_infantry_4" text="میلس کومیتاتنسیس روم شرقی" />
+        <string id="be_er_infantry_5" text="میلس پالاتینوس روم شرقی" />
+        <string id="be_er_infantry_6" text="پروتکتور دومستیکوس روم شرقی" />
+        <string id="be_er_militia_archer" text="لیمیتانئوس وناتور روم شرقی" />
+        <string id="be_er_militia_spearman" text="میلس لیمیتانئوس روم شرقی" />
+        <string id="be_er_militia_veteran_archer" text="لیمیتانئوس ساگیتاریوس روم شرقی" />
+        <string id="be_er_militia_veteran_spearman" text="میلس لیمیتانئوس وترانوس روم شرقی" />
+        <string id="be_er_ranged_2" text="فوندیتور روم شرقی" />
+        <string id="be_er_ranged_3" text="وناتور روم شرقی" />
+        <string id="be_er_ranged_4" text="ساگیتاریوس روم شرقی" />
+        <string id="be_er_ranged_5" text="ساگیتاریوس پالاتینوس روم شرقی" />
+        <string id="be_er_ranged_mounted_5" text="اکوئس ساگیتاریوس روم شرقی" />
+        <string id="be_er_recruit" text="تیرو روم شرقی" />
+        <string id="be_er_skirmisher_3" text="اکسپلوراتور روم شرقی" />
+        <string id="be_er_skirmisher_4" text="اکسکولکاتور روم شرقی" />
+        <string id="be_er_skirmisher_mounted_3" text="اکوئس روم شرقی" />
+        <string id="be_er_skirmisher_mounted_4" text="اکوئس آلاریس روم شرقی" />
+        <string id="be_er_skirmisher_mounted_5" text="اکوئس آرمیگر روم شرقی" />
+        <string id="be_er_spear_4" text="کونتاریوس کومیتاتنسیس روم شرقی" />
+        <string id="be_er_spear_5" text="کونتاریوس پالاتینوس روم شرقی" />
+        <string id="be_frankish_axe_veteran" text="تبرزن کهنه‌کار فرانکی" />
+        <string id="be_frankish_axemaster" text="استاد تبرزن فرانکی" />
+        <string id="be_frankish_champion" text="پهلوان فرانکی" />
+        <string id="be_frankish_heerbann" text="هیربان فرانکی" />
+        <string id="be_frankish_heerbann_veteran" text="هیربان کهنه‌کار فرانکی" />
+        <string id="be_germanic_armed_trader" text="تاجر مسلح ژرمنی" />
+        <string id="be_germanic_caravan_guard" text="گارد کاروان ژرمنی" />
+        <string id="be_germanic_caravan_master" text="سرکرده کاروان ژرمنی" />
+        <string id="be_germanic_militia_archer" text="کماندار شبه‌نظامی ژرمنی" />
+        <string id="be_germanic_militia_spearman" text="نیزه‌دار شبه‌نظامی ژرمنی" />
+        <string id="be_germanic_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی ژرمنی" />
+        <string id="be_germanic_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی ژرمنی" />
+        <string id="be_germanic_veteran_caravan_guard" text="گارد کهنه‌کار کاروان ژرمنی" />
+        <string id="be_gothic_andbaht_lancer" text="نیزه‌دار آندباخت گوتی" />
+        <string id="be_gothic_chosen_gadrauht" text="گادراوت برگزیده گوتی" />
+        <string id="be_gothic_drauht_footman" text="پیاده‌نظام دراوت گوتی" />
+        <string id="be_gothic_elite_spadigg" text="اسپادیگ نخبه گوتی" />
+        <string id="be_gothic_frijai_levy" text="سرباز اجباری فریایی گوتی" />
+        <string id="be_gothic_gadrauht" text="گادراوت گوتی" />
+        <string id="be_gothic_garding" text="گاردینگ گوتی" />
+        <string id="be_gothic_junda_slinger" text="فلاخن‌انداز جوندای گوتی" />
+        <string id="be_gothic_lancer" text="نیزه‌دار سواره گوتی" />
+        <string id="be_gothic_militia_archer" text="کماندار شبه‌نظامی گوتی" />
+        <string id="be_gothic_militia_spearman" text="نیزه‌دار شبه‌نظامی گوتی" />
+        <string id="be_gothic_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی گوتی" />
+        <string id="be_gothic_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی گوتی" />
+        <string id="be_gothic_noble_horseman" text="سوارکار نجیب‌زاده گوتی" />
+        <string id="be_gothic_noble_warrior" text="جنگجوی نجیب‌زاده گوتی" />
+        <string id="be_gothic_outrider" text="سوار پیشرو گوتی" />
+        <string id="be_gothic_saio_horseman" text="سوارکار سایو گوتی" />
+        <string id="be_gothic_scout" text="پیشاهنگ گوتی" />
+        <string id="be_gothic_skirmisher" text="تکاور گوتی" />
+        <string id="be_gothic_spadigg" text="اسپادیگ گوتی" />
+        <string id="be_gothic_stiuriligg_footman" text="پیاده‌نظام استیوریلیگ گوتی" />
+        <string id="be_gothic_waithja_archer" text="کماندار وایثیا گوتی" />
+        <string id="be_gothic_waithja_marksman" text="تیرانداز ماهر وایثیا گوتی" />
+        <string id="be_gothic_warrior" text="جنگجوی گوتی" />
+        <string id="be_hibernian_elite_reaver" text="غارتگر نخبه هiberنیایی" />
+        <string id="be_hibernian_noble_reaver" text="غارتگر نجیب‌زاده هiberنیایی" />
+        <string id="be_hibernian_retainer" text="ملازم هiberنیایی" />
+        <string id="be_hibernian_veteran_reaver" text="غارتگر کهنه‌کار هiberنیایی" />
+        <string id="be_hindu_khanda_swordsman" text="شمشیرزن خنده هندی" />
+        <string id="be_hindu_khanda_warrior" text="جنگجوی خنده هندی" />
+        <string id="be_hindu_longbowman" text="کماندار بلند هندی" />
+        <string id="be_hindu_mercenary_swordsman" text="شمشیرزن مزدور هندی" />
+        <string id="be_hunnic_aniliki" text="آنیلیک هونی" />
+        <string id="be_hunnic_baganin" text="باگانین هونی" />
+        <string id="be_hunnic_bagyl" text="باگیل هونی" />
+        <string id="be_hunnic_bakhadir" text="باخادیر هونی" />
+        <string id="be_hunnic_buri_horse_archer" text="کماندار سواره بوری هونی" />
+        <string id="be_hunnic_chosen_horse_archer" text="کماندار سواره برگزیده هونی" />
+        <string id="be_hunnic_elite_tarkhan" text="تارخان نخبه هونی" />
+        <string id="be_hunnic_horse_archer" text="کماندار سواره هونی" />
+        <string id="be_hunnic_kermek" text="کرمک هونی" />
+        <string id="be_hunnic_lancer" text="نیزه‌دار سواره هونی" />
+        <string id="be_hunnic_militia_archer" text="کماندار هونی" />
+        <string id="be_hunnic_militia_spearman" text="نیزه‌دار هونی" />
+        <string id="be_hunnic_militia_veteran_archer" text="کماندار کهنه‌کار هونی" />
+        <string id="be_hunnic_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار هونی" />
+        <string id="be_hunnic_saban" text="سابان هونی" />
+        <string id="be_hunnic_saban_archer" text="کماندار سابان هونی" />
+        <string id="be_hunnic_saban_raider" text="مهاجم سابان هونی" />
+        <string id="be_hunnic_shad_baganin" text="شاد باگانین هونی" />
+        <string id="be_hunnic_tarkhan" text="تارخان هونی" />
+        <string id="be_hunnic_urus_horse_archer" text="کماندار سواره اوروس هونی" />
+        <string id="be_hunnic_veteran_lancer" text="نیزه‌دار سواره کهنه‌کار هونی" />
+        <string id="be_khorasmian_armed_fighter" text="جنگجوی مسلح خوارزمی" />
+        <string id="be_khorasmian_camel_rider" text="شترسوار خوارزمی" />
+        <string id="be_khorasmian_fighter" text="جنگجوی خوارزمی" />
+        <string id="be_khorasmian_veteran" text="کهنه‌کار خوارزمی" />
+        <string id="be_kurdish_chieftain" text="سردار کرد" />
+        <string id="be_kushan_archer" text="کماندار کوشانی" />
+        <string id="be_kushan_axeman" text="تبرزن کوشانی" />
+        <string id="be_kushan_chosen_axeman" text="تبرزن برگزیده کوشانی" />
+        <string id="be_kushan_chosen_horseman" text="سوارکار برگزیده کوشانی" />
+        <string id="be_kushan_elite_companion" text="همراه نخبه کوشانی" />
+        <string id="be_kushan_guard" text="گارد کوشانی" />
+        <string id="be_kushan_hillman" text="کوه‌نشین کوشانی" />
+        <string id="be_kushan_horse_archer" text="کماندار سواره کوشانی" />
+        <string id="be_kushan_horseman" text="سوارکار کوشانی" />
+        <string id="be_kushan_light_axeman" text="تبرزن سبک کوشانی" />
+        <string id="be_kushan_light_horseman" text="سوارکار سبک کوشانی" />
+        <string id="be_kushan_master_horse_archer" text="استاد کماندار سواره کوشانی" />
+        <string id="be_kushan_militia_archer" text="کماندار شبه‌نظامی کوشانی" />
+        <string id="be_kushan_militia_spearman" text="نیزه‌دار شبه‌نظامی کوشانی" />
+        <string id="be_kushan_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی کوشانی" />
+        <string id="be_kushan_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی کوشانی" />
+        <string id="be_kushan_noble_companion" text="همراه نجیب‌زاده کوشانی" />
+        <string id="be_kushan_noble_horseman" text="سوارکار نجیب‌زاده کوشانی" />
+        <string id="be_kushan_noble_warrior" text="جنگجوی نجیب‌زاده کوشانی" />
+        <string id="be_kushan_warrior" text="جنگجوی کوشانی" />
+        <string id="be_lakhmid_ashab_cataphract" text="کاتافراکت اصحاب لخمی" />
+        <string id="be_lakhmid_ashab_cavalryman" text="سوارکار اصحاب لخمی" />
+        <string id="be_lakhmid_ashab_horseman" text="سوارکار اصحاب لخمی" />
+        <string id="be_lakhmid_wadiah_footman" text="پیاده‌نظام وادیه لخمی" />
+        <string id="be_lakhmid_wadiah_veteran" text="کهنه‌کار وادیه لخمی" />
+        <string id="be_langobard_noble_warrior" text="جنگجوی نجیب‌زاده لانگوباردی" />
+        <string id="be_langobard_warrior" text="جنگجوی لانگوباردی" />
+        <string id="be_langobard_wolf_champion" text="پهلوان گرگ لانگوباردی" />
+        <string id="be_langobard_wolf_veteran" text="کهنه‌کار گرگ لانگوباردی" />
+        <string id="be_langobard_wolf_warrior" text="جنگجوی گرگ لانگوباردی" />
+        <string id="be_marcomannic_elite_guard" text="گارد نخبه مارکومانی" />
+        <string id="be_marcomannic_guard" text="گارد مارکومانی" />
+        <string id="be_marcomannic_longspear_fighter" text="جنگجوی نیزه‌بلند مارکومانی" />
+        <string id="be_marcomannic_longspear_noble" text="نجیب‌زاده نیزه‌بلند مارکومانی" />
+        <string id="be_marcomannic_longspear_warrior" text="جنگجوی نیزه‌بلند مارکومانی" />
+        <string id="be_mercenary_arcuballistarius" text="آرکوبالیستاریوس" />
+        <string id="be_mercenary_bucellarius" text="بوکلاریوس" />
+        <string id="be_mercenary_bucellarius_elite_guard" text="گارد نخبه بوکلاریوس" />
+        <string id="be_mercenary_bucellarius_elite_horseman" text="سوارکار نخبه بوکلاریوس" />
+        <string id="be_mercenary_bucellarius_guard" text="گارد بوکلاریوس" />
+        <string id="be_mercenary_bucellarius_horseman" text="سوارکار بوکلاریوس" />
+        <string id="be_mercenary_carpian_chieftain" text="سردار کارپی" />
+        <string id="be_mercenary_carpian_comatus" text="کوماتوس کارپی" />
+        <string id="be_mercenary_carpian_falxman" text="فالکس‌زن کارپی" />
+        <string id="be_mercenary_carpian_falxmaster" text="استاد فالکس‌زن کارپی" />
+        <string id="be_mercenary_carpian_pileatus" text="پیله‌آتوس کارپی" />
+        <string id="be_mercenary_carpian_tarabostus" text="تارابوستوس کارپی" />
+        <string id="be_mercenary_dromedarius" text="درومداریوس" />
+        <string id="be_mercenary_fennid" text="فنید" />
+        <string id="be_mercenary_fennid_champion" text="پهلوان فنید" />
+        <string id="be_mercenary_fennid_veteran" text="کهنه‌کار فنید" />
+        <string id="be_mercenary_foederatus" text="فودراتوس" />
+        <string id="be_mercenary_foederatus_footman" text="پیاده‌نظام فودراتوس" />
+        <string id="be_mercenary_foederatus_veteran" text="کهنه‌کار فودراتوس" />
+        <string id="be_mercenary_horse_butcher" text="قصاب اسب ژرمنی" />
+        <string id="be_mercenary_horse_cutter" text="برنده اسب ژرمنی" />
+        <string id="be_mercenary_horse_slayer" text="کشنده اسب ژرمنی" />
+        <string id="be_mercenary_kurdish_archer" text="کماندار کرد" />
+        <string id="be_mercenary_kurdish_skilled_archer" text="کماندار ماهر کرد" />
+        <string id="be_mercenary_kurdish_veteran_archer" text="کماندار کهنه‌کار کرد" />
+        <string id="be_mercenary_sabir_female_veteran" text="کهنه‌کار زن سابیر" />
+        <string id="be_mercenary_sabir_female_warrior" text="جنگجوی زن سابیر" />
+        <string id="be_mercenary_sabir_heavy_reaver" text="غارتگر سنگین سابیر" />
+        <string id="be_mercenary_sabir_horseman" text="سوارکار سابیر" />
+        <string id="be_mercenary_sabir_horsewoman" text="سوارکار زن سابیر" />
+        <string id="be_mercenary_sabir_reaver" text="غارتگر سابیر" />
+        <string id="be_mercenary_sarmatian_horsemaiden" text="دختر سوارکار سارماتی" />
+        <string id="be_mercenary_sarmatian_huntress" text="شکارچی زن سارماتی" />
+        <string id="be_mercenary_sarmatian_noblewoman" text="نجیب‌زاده زن سارماتی" />
+        <string id="be_mercenary_symmakhos_elite_archer" text="کماندار نخبه سیماخوس" />
+        <string id="be_mercenary_symmakhos_elite_rider" text="سوار نخبه سیماخوس" />
+        <string id="be_mercenary_symmakhos_mercenary" text="مزدور سیماخوس" />
+        <string id="be_mercenary_symmakhos_mercenary_archer" text="کماندار مزدور سیماخوس" />
+        <string id="be_mercenary_symmakhos_mercenary_rider" text="سوار مزدور سیماخوس" />
+        <string id="be_mercenary_uar_archer" text="کماندار اوآر" />
+        <string id="be_mercenary_uar_mounted_archer" text="کماندار سواره اوآر" />
+        <string id="be_mercenary_uar_mounted_veteran" text="سوار کهنه‌کار اوآر" />
+        <string id="be_mercenary_unnigarde" text="اونیگارد" />
+        <string id="be_mercenary_unnigarde_elite_rider" text="سوار نخبه اونیگارد" />
+        <string id="be_mercenary_unnigarde_outrider" text="سوار پیشرو اونیگارد" />
+        <string id="be_nordic_armoured_berserker" text="برزرکر زره‌پوش نوردی" />
+        <string id="be_nordic_berserker" text="برزرکر نوردی" />
+        <string id="be_nordic_elite_huscarl" text="هوسکارل نخبه نوردی" />
+        <string id="be_nordic_hirdman" text="هیردمن نوردی" />
+        <string id="be_nordic_huscarl" text="هوسکارل نوردی" />
+        <string id="be_nordic_militia_archer" text="کماندار شبه‌نظامی نوردی" />
+        <string id="be_nordic_militia_spearman" text="نیزه‌دار شبه‌نظامی نوردی" />
+        <string id="be_nordic_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی نوردی" />
+        <string id="be_nordic_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی نوردی" />
+        <string id="be_nordic_noble_hirdman" text="هیردمن نجیب‌زاده نوردی" />
+        <string id="be_nordic_veteran_hirdman" text="هیردمن کهنه‌کار نوردی" />
+        <string id="be_pictish_black_blade" text="تیغه سیاه کالدونیایی" />
+        <string id="be_pictish_chosen_blade" text="تیغه برگزیده کالدونیایی" />
+        <string id="be_pictish_highland_noble" text="نجیب‌زاده کوهستان کالدونیایی" />
+        <string id="be_pictish_highland_swordsman" text="شمشیرزن کوهستان کالدونیایی" />
+        <string id="be_pictish_highland_veteran" text="کهنه‌کار کوهستان کالدونیایی" />
+        <string id="be_quadian_armoured_footman" text="پیاده‌نظام زره‌پوش کوادی" />
+        <string id="be_quadian_footman" text="پیاده‌نظام کوادی" />
+        <string id="be_quadian_noble_footman" text="پیاده‌نظام نجیب‌زاده کوادی" />
+        <string id="be_quadian_noble_horseman" text="سوارکار نجیب‌زاده کوادی" />
+        <string id="be_quadian_royal_horseman" text="سوارکار سلطنتی کوادی" />
+        <string id="be_salihid_chosen_radif" text="ردیف برگزیده صالحی" />
+        <string id="be_salihid_elite_radif" text="ردیف نخبه صالحی" />
+        <string id="be_salihid_guard" text="گارد صالحی" />
+        <string id="be_salihid_mounted_guard" text="گارد سواره صالحی" />
+        <string id="be_salihid_mounted_radif" text="ردیف سواره صالحی" />
+        <string id="be_sarmatian_armoured_lancer" text="نیزه‌دار سواره زره‌پوش سارماتی" />
+        <string id="be_sarmatian_cataphract" text="کاتافراکت سارماتی" />
+        <string id="be_sarmatian_chieftain" text="سردار سارماتی" />
+        <string id="be_sarmatian_chosen_raider" text="مهاجم برگزیده سارماتی" />
+        <string id="be_sarmatian_elite_horsemaster" text="استاد سوار نخبه سارماتی" />
+        <string id="be_sarmatian_foot_archer" text="کماندار پیاده سارماتی" />
+        <string id="be_sarmatian_free_rider" text="سوار آزاد سارماتی" />
+        <string id="be_sarmatian_horse_archer" text="کماندار سواره سارماتی" />
+        <string id="be_sarmatian_horse_guard" text="گارد سواره سارماتی" />
+        <string id="be_sarmatian_horsemaster" text="استاد سوار سارماتی" />
+        <string id="be_sarmatian_lancer" text="نیزه‌دار سواره سارماتی" />
+        <string id="be_sarmatian_marksman" text="تیرانداز ماهر سارماتی" />
+        <string id="be_sarmatian_militia_archer" text="کماندار شبه‌نظامی سارماتی" />
+        <string id="be_sarmatian_militia_spearman" text="نیزه‌دار شبه‌نظامی سارماتی" />
+        <string id="be_sarmatian_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی سارماتی" />
+        <string id="be_sarmatian_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی سارماتی" />
+        <string id="be_sarmatian_noble_horse_archer" text="کماندار سواره نجیب‌زاده سارماتی" />
+        <string id="be_sarmatian_plainsman" text="دشت‌نشین سارماتی" />
+        <string id="be_sarmatian_raider" text="مهاجم سارماتی" />
+        <string id="be_sarmatian_scaled_lancer" text="نیزه‌دار سواره پولک‌پوش سارماتی" />
+        <string id="be_sarmatian_slave_levy" text="سرباز اجباری برده سارماتی" />
+        <string id="be_sarmatian_spearman" text="نیزه‌دار سارماتی" />
+        <string id="be_sarmatian_veteran_spearman" text="نیزه‌دار کهنه‌کار سارماتی" />
+        <string id="be_sassanid_archer" text="کماندار ساسانی" />
+        <string id="be_sassanid_aswar_archer" text="کماندار اسوار ساسانی" />
+        <string id="be_sassanid_aswar_cataphract" text="کاتافراکت اسوار ساسانی" />
+        <string id="be_sassanid_aswar_cataphract_archer" text="کماندار کاتافراکت اسوار ساسانی" />
+        <string id="be_sassanid_aswar_rider" text="سوار اسوار ساسانی" />
+        <string id="be_sassanid_azad_noble" text="نجیب‌زاده آزاد ساسانی" />
+        <string id="be_sassanid_darig" text="داریگ ساسانی" />
+        <string id="be_sassanid_grivpan_cataphract" text="کاتافراکت گریوپان ساسانی" />
+        <string id="be_sassanid_gyan_aspar" text="گیان-اسپار ساسانی" />
+        <string id="be_sassanid_hurler" text="پرتاب‌کننده ساسانی" />
+        <string id="be_sassanid_immortal" text="جاویدان ساسانی" />
+        <string id="be_sassanid_immortal_cataphract" text="کاتافراکت جاویدان ساسانی" />
+        <string id="be_sassanid_kamandar" text="کماندار ساسانی" />
+        <string id="be_sassanid_levy" text="سرباز اجباری ساسانی" />
+        <string id="be_sassanid_militia_archer" text="کماندار شبه‌نظامی ساسانی" />
+        <string id="be_sassanid_militia_spearman" text="نیزه‌دار شبه‌نظامی ساسانی" />
+        <string id="be_sassanid_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی ساسانی" />
+        <string id="be_sassanid_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی ساسانی" />
+        <string id="be_sassanid_naft_thrower" text="نفت‌انداز ساسانی" />
+        <string id="be_sassanid_neizagdar_footman" text="پیاده‌نظام نیزه‌دار ساسانی" />
+        <string id="be_sassanid_neizagdar_guardsman" text="نگهبان نیزه‌دار ساسانی" />
+        <string id="be_sassanid_pahlavan" text="پهلوان ساسانی" />
+        <string id="be_sassanid_pastigban_cataphract" text="کاتافراکت پاستیگبان ساسانی" />
+        <string id="be_sassanid_paygan_footman" text="پیاده‌نظام پیگاد ساسانی" />
+        <string id="be_sassanid_paygan_spearman" text="نیزه‌دار پیگاد ساسانی" />
+        <string id="be_sassanid_royal_kamandar" text="کماندار سلطنتی ساسانی" />
+        <string id="be_sassanid_scout" text="پیشاهنگ ساسانی" />
+        <string id="be_saxon_duguth" text="دوگوث ساکسونی" />
+        <string id="be_saxon_gedriht" text="گدریهت ساکسونی" />
+        <string id="be_saxon_geoguth" text="گئوگوث ساکسونی" />
+        <string id="be_saxon_gesith" text="گسیث ساکسونی" />
+        <string id="be_saxon_royal_gesith" text="گسیث سلطنتی ساکسونی" />
+        <string id="be_slavic_ambusher" text="کمین‌کننده اسلاوی" />
+        <string id="be_slavic_axe_veteran" text="تبرزن کهنه‌کار اسلاوی" />
+        <string id="be_slavic_axe_warrior" text="جنگجوی تبرزن اسلاوی" />
+        <string id="be_slavic_bowman" text="کماندار اسلاوی" />
+        <string id="be_slavic_chosen_bowman" text="کماندار برگزیده اسلاوی" />
+        <string id="be_slavic_drugar" text="دروگار اسلاوی" />
+        <string id="be_slavic_elite_drugar" text="دروگار نخبه اسلاوی" />
+        <string id="be_slavic_freeman" text="آزادگان اسلاوی" />
+        <string id="be_slavic_hero" text="پهلوان اسلاوی" />
+        <string id="be_slavic_huntsman" text="شکارچی اسلاوی" />
+        <string id="be_slavic_javelinman" text="زوبین‌انداز اسلاوی" />
+        <string id="be_slavic_militia_archer" text="کماندار شبه‌نظامی اسلاوی" />
+        <string id="be_slavic_militia_spearman" text="نیزه‌دار شبه‌نظامی اسلاوی" />
+        <string id="be_slavic_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی اسلاوی" />
+        <string id="be_slavic_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی اسلاوی" />
+        <string id="be_slavic_mounted_javelinman" text="زوبین‌انداز سواره اسلاوی" />
+        <string id="be_slavic_seasoned_shieldbearer" text="سپرور باتجربه اسلاوی" />
+        <string id="be_slavic_shieldbearer" text="سپرور اسلاوی" />
+        <string id="be_slavic_sword_veteran" text="شمشیرزن کهنه‌کار اسلاوی" />
+        <string id="be_slavic_trained_javelinman" text="زوبین‌انداز آموزش‌دیده اسلاوی" />
+        <string id="be_slavic_veteran_shieldbearer" text="سپرور کهنه‌کار اسلاوی" />
+        <string id="be_slavic_young_warrior" text="جنگجوی جوان اسلاوی" />
+        <string id="be_sogdian_camel_warrior" text="جنگجوی شترسوار سغدی" />
+        <string id="be_sogdian_mounted_noble" text="نجیب‌زاده سواره سغدی" />
+        <string id="be_sogdian_mounted_warrior" text="جنگجوی سواره سغدی" />
+        <string id="be_sogdian_warrior" text="جنگجوی سغدی" />
+        <string id="be_suebian_champion" text="پهلوان سوئبی" />
+        <string id="be_suebian_chosen_warrior" text="جنگجوی برگزیده سوئبی" />
+        <string id="be_suebian_elite_champion" text="پهلوان نخبه سوئبی" />
+        <string id="be_suebian_skilled_warrior" text="جنگجوی ماهر سوئبی" />
+        <string id="be_suebian_young_warrior" text="جنگجوی جوان سوئبی" />
+        <string id="be_tanukhid_ambusher" text="کمین‌کننده تنوخی" />
+        <string id="be_tanukhid_assassin" text="حشاش تنوخی" />
+        <string id="be_tanukhid_dawsarah" text="دوسره تنوخی" />
+        <string id="be_tanukhid_elite_dawsarah" text="دوسره نخبه تنوخی" />
+        <string id="be_tanukhid_fierce_warrior" text="جنگجوی سهمگین تنوخی" />
+        <string id="be_tanukhid_lancer" text="نیزه‌دار سواره تنوخی" />
+        <string id="be_tanukhid_noble_lancer" text="نیزه‌دار سواره نجیب‌زاده تنوخی" />
+        <string id="be_tanukhid_royal_dawsarah" text="دوسره سلطنتی تنوخی" />
+        <string id="be_tanukhid_savage_warrior" text="جنگجوی وحشی تنوخی" />
+        <string id="be_uar_chieftain" text="سردار اوآر" />
+        <string id="be_vandal_chosen_marauder" text="تاراجگر برگزیده وندالی" />
+        <string id="be_vandal_elite_marauder" text="تاراجگر نخبه وندالی" />
+        <string id="be_vandal_marauder" text="تاراجگر وندالی" />
+        <string id="be_vandal_night_raider" text="مهاجم شبانه وندالی" />
+        <string id="be_vandal_noble_raider" text="مهاجم نجیب‌زاده وندالی" />
+        <string id="be_wanderer_arab_safiyya" text="صفیه" />
+        <string id="be_wanderer_arab_senemar" text="سنمار" />
+        <string id="be_wanderer_armenian_mashtots" text="ماشتوتس" />
+        <string id="be_wanderer_armenian_pavstos" text="پاوستوس" />
+        <string id="be_wanderer_armenian_vardan" text="واردان" />
+        <string id="be_wanderer_caucasian_svimeon" text="سویمئون" />
+        <string id="be_wanderer_celt_cathbad" text="کاثباد" />
+        <string id="be_wanderer_celt_cinhil" text="کین‌هیل" />
+        <string id="be_wanderer_celt_modron" text="مادرون" />
+        <string id="be_wanderer_celt_myrddin" text="میردین" />
+        <string id="be_wanderer_celt_setana" text="ستانا" />
+        <string id="be_wanderer_celt_torna" text="تورنا فرزانه" />
+        <string id="be_wanderer_celt_uthyr" text="اوثیر" />
+        <string id="be_wanderer_celt_vortigern" text="ورتیگرن" />
+        <string id="be_wanderer_ere_amarantus" text="آمارانتوس" />
+        <string id="be_wanderer_ere_ammianus" text="آمیانوس مارسلینوس" />
+        <string id="be_wanderer_ere_apollonius" text="آپولونیوس" />
+        <string id="be_wanderer_ere_conon" text="کونون" />
+        <string id="be_wanderer_ere_horus" text="هوروس" />
+        <string id="be_wanderer_ere_nemota" text="نموتا" />
+        <string id="be_wanderer_ere_oribasius" text="اوریباسیوس" />
+        <string id="be_wanderer_ere_philo" text="فیلو" />
+        <string id="be_wanderer_ere_victoria" text="ویکتوریا" />
+        <string id="be_wanderer_ere_zosimus" text="زوسیموس کیمیاگر" />
+        <string id="be_wanderer_german_aigil" text="آگیل" />
+        <string id="be_wanderer_german_alruna" text="آلرونا" />
+        <string id="be_wanderer_german_arngrim" text="آرنگریم" />
+        <string id="be_wanderer_german_charietto" text="کاریتو سربر" />
+        <string id="be_wanderer_german_eric" text="اریک" />
+        <string id="be_wanderer_german_fraomar" text="فرائومار" />
+        <string id="be_wanderer_german_gomoar" text="گوموار" />
+        <string id="be_wanderer_german_masila" text="ماسیلا" />
+        <string id="be_wanderer_german_natuspardo" text="ناتوسپاردو" />
+        <string id="be_wanderer_german_sela" text="سلا" />
+        <string id="be_wanderer_german_sigurd" text="سیگورد" />
+        <string id="be_wanderer_gothic_andela" text="آندلا" />
+        <string id="be_wanderer_gothic_belleridus" text="بلریدوس" />
+        <string id="be_wanderer_gothic_gainas" text="گاییناس" />
+        <string id="be_wanderer_gothic_sigesarius" text="سیگساریوس" />
+        <string id="be_wanderer_gothic_ulfilas" text="اولفیلاس" />
+        <string id="be_wanderer_hunnic_alpabay" text="آلپابای" />
+        <string id="be_wanderer_hunnic_belar" text="بلار" />
+        <string id="be_wanderer_hunnic_eskam" text="اسکام" />
+        <string id="be_wanderer_hunnic_honagur" text="هوناگور" />
+        <string id="be_wanderer_hunnic_sandeces" text="ساندسس" />
+        <string id="be_wanderer_kushan_visvadeva" text="ویشوادیوا" />
+        <string id="be_wanderer_sarmatian_ardabur" text="آردابور" />
+        <string id="be_wanderer_sarmatian_dula" text="دولا" />
+        <string id="be_wanderer_sarmatian_modares" text="مودارس" />
+        <string id="be_wanderer_sarmatian_saul" text="سائولوس" />
+        <string id="be_wanderer_sassanid_andeman" text="اندمان" />
+        <string id="be_wanderer_sassanid_arash" text="آرش" />
+        <string id="be_wanderer_sassanid_ardazanes" text="آردازانس" />
+        <string id="be_wanderer_sassanid_barsumas" text="بارسوماس" />
+        <string id="be_wanderer_sassanid_bineses" text="بینسس" />
+        <string id="be_wanderer_sassanid_borzmehr" text="برزمهر" />
+        <string id="be_wanderer_sassanid_eleazar" text="الازار" />
+        <string id="be_wanderer_sassanid_isdegerdes" text="ایزدگرد" />
+        <string id="be_wanderer_sassanid_maruta" text="ماروتای میفرقات" />
+        <string id="be_wanderer_sassanid_mirshabur" text="میرشابور" />
+        <string id="be_wanderer_slavic_mikula" text="میکولا" />
+        <string id="be_wanderer_slavic_sadko" text="سادکو" />
+        <string id="be_wanderer_slavic_volkh" text="وولخ" />
+        <string id="be_wanderer_wre_abundatius" text="آبونداتیوس" />
+        <string id="be_wanderer_wre_aurelius" text="اورلیوس ویکتور" />
+        <string id="be_wanderer_wre_caelius" text="کائلیوس اورلیانوس" />
+        <string id="be_wanderer_wre_egeria" text="اگریا" />
+        <string id="be_wanderer_wre_leoparda" text="لئوپاردا" />
+        <string id="be_wanderer_wre_phanes" text="فانس" />
+        <string id="be_wanderer_wre_scatha" text="اسکاتا" />
+        <string id="be_wanderer_wre_vegetius" text="وگتیوس" />
+        <string id="be_wanderer_xionite_mavak" text="ماواک" />
+        <string id="be_wr_elite_candidatus" text="کاندیداتوس رومی" />
+        <string id="be_wr_elite_cav_3" text="اکوئس اسکوتاریوس رومی" />
+        <string id="be_wr_elite_cav_4" text="اکوئس پروموتوس رومی" />
+        <string id="be_wr_elite_cav_5" text="اکوئس کاتافراکتاریوس رومی" />
+        <string id="be_wr_elite_cav_6" text="اکوئس اسکولاریوس رومی" />
+        <string id="be_wr_elite_draconarius" text="دراکوناریوس روم شرقی" />
+        <string id="be_wr_elite_infantry_2" text="پدس اسکوتاریوس رومی" />
+        <string id="be_wr_elite_vexillarius" text="وکسیلاریوس رومی" />
+        <string id="be_wr_infantry_2" text="پدس رومی" />
+        <string id="be_wr_infantry_3" text="پسودوکومیتاتنسیس رومی" />
+        <string id="be_wr_infantry_4" text="میلس کومیتاتنسیس رومی" />
+        <string id="be_wr_infantry_5" text="میلس پالاتینوس رومی" />
+        <string id="be_wr_infantry_6" text="پروتکتور دومستیکوس رومی" />
+        <string id="be_wr_militia_archer" text="لیمیتانئوس وناتور رومی" />
+        <string id="be_wr_militia_spearman" text="میلس لیمیتانئوس رومی" />
+        <string id="be_wr_militia_veteran_archer" text="لیمیتانئوس ساگیتاریوس رومی" />
+        <string id="be_wr_militia_veteran_spearman" text="میلس لیمیتانئوس وترانوس رومی" />
+        <string id="be_wr_ranged_2" text="فوندیتور رومی" />
+        <string id="be_wr_ranged_3" text="وناتور رومی" />
+        <string id="be_wr_ranged_4" text="ساگیتاریوس رومی" />
+        <string id="be_wr_ranged_5" text="ساگیتاریوس پالاتینوس رومی" />
+        <string id="be_wr_ranged_mounted_5" text="اکوئس ساگیتاریوس رومی" />
+        <string id="be_wr_recruit" text="تیرو رومی" />
+        <string id="be_wr_skirmisher_3" text="اکسپلوراتور رومی" />
+        <string id="be_wr_skirmisher_4" text="اکسکولکاتور رومی" />
+        <string id="be_wr_skirmisher_mounted_3" text="اکوئس رومی" />
+        <string id="be_wr_skirmisher_mounted_4" text="اکوئس آلاریس رومی" />
+        <string id="be_wr_skirmisher_mounted_5" text="اکوئس آرمیگر رومی" />
+        <string id="be_wr_spear_4" text="کونتاریوس کومیتاتنسیس رومی" />
+        <string id="be_wr_spear_5" text="کونتاریوس پالاتینوس رومی" />
+        <string id="be_xionite_cataphract" text="کاتافراکت خیونی" />
+        <string id="be_xionite_cavalry_archer" text="کماندار سواره خیونی" />
+        <string id="be_xionite_charger" text="سوارکار تکاور خیونی" />
+        <string id="be_xionite_elite_cataphract" text="کاتافراکت نخبه خیونی" />
+        <string id="be_xionite_elite_cavalry_archer" text="کماندار سواره نخبه خیونی" />
+        <string id="be_xionite_heavy_charger" text="سوارکار تکاور سنگین خیونی" />
+        <string id="be_xionite_heavy_vanguard" text="پیشقراول سنگین خیونی" />
+        <string id="be_xionite_hunter" text="شکارچی خیونی" />
+        <string id="be_xionite_marauder" text="تاراجگر خیونی" />
+        <string id="be_xionite_militia_archer" text="کماندار شبه‌نظامی خیونی" />
+        <string id="be_xionite_militia_spearman" text="نیزه‌دار شبه‌نظامی خیونی" />
+        <string id="be_xionite_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی خیونی" />
+        <string id="be_xionite_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی خیونی" />
+        <string id="be_xionite_noble_charger" text="سوارکار تکاور نجیب‌زاده خیونی" />
+        <string id="be_xionite_outrider" text="سوار پیشرو خیونی" />
+        <string id="be_xionite_raider" text="مهاجم خیونی" />
+        <string id="be_xionite_reaver" text="غارتگر خیونی" />
+        <string id="be_xionite_trained_cavalry_archer" text="کماندار سواره آموزش‌دیده خیونی" />
+        <string id="be_xionite_tribesman" text="قبیله‌نشین خیونی" />
+        <string id="be_xionite_vanguard" text="پیشقراول خیونی" />
+        <string id="BETemplePriestName" text="کشیش" />
+        <string id="Bg63YFnh" text="رئیس راهزنان استپ" />
+        <string id="bLMGbLF8" text="سردفتر واعظ" />
+        <string id="bNnQt4jN" text="آهنگر" />
+        <string id="C1Fkzdvu" text="رئیس غارتگران دریا" />
+        <string id="C8DE6L73" text="فراری" />
+        <string id="C8hwcOdF" text="تاراجگر سواره" />
+        <string id="Canatulachma" text="کاناتولاکما" />
+        <string id="caravan_guard_alanian" text="گارد کاروان آلانی" />
+        <string id="caravan_guard_armenian" text="گارد کاروان ارمنی" />
+        <string id="caravan_guard_bosporan" text="گارد کاروان بسپوری" />
+        <string id="caravan_guard_burgundian" text="گارد کاروان بورگوندی" />
+        <string id="caravan_guard_caledonian" text="گارد کاروان کالدونیایی" />
+        <string id="caravan_guard_caucasian" text="گارد کاروان قفقازی" />
+        <string id="caravan_guard_eastroman" text="گارد کاروان روم شرقی" />
+        <string id="caravan_guard_frankish" text="گارد کاروان فرانکی" />
+        <string id="caravan_guard_gothic" text="گارد کاروان گوتی" />
+        <string id="caravan_guard_hibernian" text="گارد کاروان هiberنیایی" />
+        <string id="caravan_guard_hunnic" text="گارد کاروان هونی" />
+        <string id="caravan_guard_kushan" text="گارد کاروان کوشانی" />
+        <string id="caravan_guard_lakhmid" text="گارد کاروان لخمی" />
+        <string id="caravan_guard_langobard" text="گارد کاروان لانگوباردی" />
+        <string id="caravan_guard_marcomannic" text="گارد کاروان مارکومانی" />
+        <string id="caravan_guard_nordic" text="گارد کاروان نوردی" />
+        <string id="caravan_guard_quadian" text="گارد کاروان کوادی" />
+        <string id="caravan_guard_salihid" text="گارد کاروان صالحی" />
+        <string id="caravan_guard_sarmatian" text="گارد کاروان سارماتی" />
+        <string id="caravan_guard_sassanid" text="گارد کاروان ساسانی" />
+        <string id="caravan_guard_saxon" text="گارد کاروان ساکسونی" />
+        <string id="caravan_guard_slavic" text="گارد کاروان اسلاوی" />
+        <string id="caravan_guard_tanukhid" text="گارد کاروان تنوخی" />
+        <string id="caravan_guard_vandal" text="گارد کاروان وندالی" />
+        <string id="caravan_guard_westroman" text="گارد کاروان رومی" />
+        <string id="caravan_guard_xionite" text="گارد کاروان خیونی" />
+        <string id="caravan_master_alanian" text="سرکرده کاروان آلانی" />
+        <string id="caravan_master_armenian" text="سرکرده کاروان ارمنی" />
+        <string id="caravan_master_bosporan" text="سرکرده کاروان بسپوری" />
+        <string id="caravan_master_burgundian" text="سرکرده کاروان بورگوندی" />
+        <string id="caravan_master_caledonian" text="سرکرده کاروان کالدونیایی" />
+        <string id="caravan_master_caucasian" text="سرکرده کاروان قفقازی" />
+        <string id="caravan_master_eastroman" text="سرکرده کاروان روم شرقی" />
+        <string id="caravan_master_frankish" text="سرکرده کاروان فرانکی" />
+        <string id="caravan_master_gothic" text="سرکرده کاروان گوتی" />
+        <string id="caravan_master_hibernian" text="سرکرده کاروان هiberنیایی" />
+        <string id="caravan_master_hunnic" text="سرکرده کاروان هونی" />
+        <string id="caravan_master_kushan" text="سرکرده کاروان کوشانی" />
+        <string id="caravan_master_lakhmid" text="سرکرده کاروان لخمی" />
+        <string id="caravan_master_langobard" text="سرکرده کاروان لانگوباردی" />
+        <string id="caravan_master_marcomannic" text="سرکرده کاروان مارکومانی" />
+        <string id="caravan_master_nordic" text="سرکرده کاروان نوردی" />
+        <string id="caravan_master_quadian" text="سرکرده کاروان کوادی" />
+        <string id="caravan_master_salihid" text="سرکرده کاروان صالحی" />
+        <string id="caravan_master_sarmatian" text="سرکرده کاروان سارماتی" />
+        <string id="caravan_master_sassanid" text="سرکرده کاروان ساسانی" />
+        <string id="caravan_master_saxon" text="سرکرده کاروان ساکسونی" />
+        <string id="caravan_master_slavic" text="سرکرده کاروان اسلاوی" />
+        <string id="caravan_master_tanukhid" text="سرکرده کاروان تنوخی" />
+        <string id="caravan_master_vandal" text="سرکرده کاروان وندالی" />
+        <string id="caravan_master_westroman" text="سرکرده کاروان رومی" />
+        <string id="caravan_master_xionite" text="سرکرده کاروان خیونی" />
+        <string id="cbnvgVhH" text="غارتگر استپ" />
+        <string id="cdbSCr6G" text="تاراجگر بیابان" />
+        <string id="CePmep0z" text="شکارچی غیرقانونی" />
+        <string id="CKoq1wQa" text="کماندار شبه‌نظامی خوزایتی" />
+        <string id="Claudius_antonius" text="کلودیوس آنتونیوس" />
+        <string id="CsjtWt1g" text="میزبان میخانه" />
+        <string id="dc2qxanZ" text="رئیس راهزنان جنگل" />
+        <string id="dq2cP8h0" text="غارتگر دریا" />
+        <string id="Dulo" text="دولو" />
+        <string id="eastroman_duel_preset_name" text="مرد قبیله‌ای روم شرقی" />
+        <string id="ECM_alemannicpeasantwoman" text="دهقان آلامانی" />
+        <string id="ECM_caravan_guard_alemannic" text="گارد کاروان آلامانی" />
+        <string id="ECM_caravan_master_alemannic" text="سرکرده کاروان آلامانی" />
+        <string id="ECM_veteran_caravan_guard_alemannic" text="گارد کهنه‌کار کاروان آلامانی" />
+        <string id="ECxiXTbF" text="سردفتر صنعتگر" />
+        <string id="equitius" text="اکویتیوس" />
+        <string id="femalebeggar" text="گدا" />
+        <string id="femalechild" text="کودک" />
+        <string id="femaleinfant" text="نوزاد" />
+        <string id="femaleteenager" text="نوجوان" />
+        <string id="flavius_victor" text="فلاویوس ویکتور" />
+        <string id="freebootertroop" text="راهزن جنگل" />
+        <string id="frigeridus" text="فریگریدوس" />
+        <string id="galla" text="گالا" />
+        <string id="gartnait" text="گارتنت" />
+        <string id="grata" text="گراتا" />
+        <string id="gratianus" text="گراتیانوس" />
+        <string id="guardnoun" text="نگهبان" />
+        <string id="HadsURl8" text="شکارچی غیرقانونی جنگل" />
+        <string id="honorius" text="هونوریوس" />
+        <string id="hrMatilh" text="{FIRSTNAME} آهنگر" />
+        <string id="Humli" text="هوملی" />
+        <string id="IHKXNP9H" text="استاد مسابقات" />
+        <string id="Ilchibika" text="ایلچیبیکا" />
+        <string id="J6Yksji5" text="تاراجگر سواره" />
+        <string id="justa" text="یوستا" />
+        <string id="justina" text="یوستینا" />
+        <string id="jx8ohENz" text="زره‌ساز" />
+        <string id="Khasidat" text="خاسیدات" />
+        <string id="KkStFl12" text="از پوست‌گرگ‌ها" />
+        <string id="LNNXiPyV" text="محافظ شخصی رهبر باند" />
+        <string id="macedonius" text="مقدونیوس" />
+        <string id="magnus_maximus" text="ماگنوس ماکسیموس" />
+        <string id="malebeggar" text="گدا" />
+        <string id="malechild" text="کودک" />
+        <string id="maleinfant" text="نوزاد" />
+        <string id="maleteenager" text="نوجوان" />
+        <string id="Marcomer" text="مارکومر" />
+        <string id="MDIuyBHP" text="نیزه‌دار شبه‌نظامی خوزایتی" />
+        <string id="Miekislas" text="میکیسلاو" />
+        <string id="Moreen" text="مورین" />
+        <string id="muu5cofb" text="شهرنشین" />
+        <string id="N4taBJyx" text="{FIRSTNAME} ردگیر" />
+        <string id="nannienus" text="نانیئنوس" />
+        <string id="nDtjEazo" text="{FIRSTNAME} دم‌دمی" />
+        <string id="Nr8NkHXU" text="جنگجوی غارتگر دریا" />
+        <string id="ntkipfCV" text="{FIRSTNAME} پرصدا" />
+        <string id="OArAImbM" text="{FIRSTNAME} اهل تپه‌ها" />
+        <string id="ovinius" text="اوینیوس" />
+        <string id="P6Md9DpR" text="راهزن بزرگ‌راه" />
+        <string id="Pap" text="پاپ" />
+        <string id="Priarius" text="پریاریوس" />
+        <string id="promotus" text="پروموتوس" />
+        <string id="Q2V4uQrr" text="رئیس راهزنان بیابان" />
+        <string id="reoVAtrE" text="سردفتر بازرگان" />
+        <string id="Sauromates_V" text="سائوروماتس پنجم" />
+        <string id="sFgODQ1q" text="رئیس راهزنان جنگل" />
+        <string id="silvanus" text="سیلوانوس" />
+        <string id="sk64gxdw" text="مدعی محترم" />
+        <string id="spc_alanian_leader_0_name" text="از آلان‌ها" />
+        <string id="spc_alanian_leader_1_name" text="از آلان‌ها" />
+        <string id="spc_armenian_leader_0_name" text="از ارمنیان" />
+        <string id="spc_armenian_leader_1_name" text="از ارمنیان" />
+        <string id="spc_bosporan_rebel_lord_0_name" text="از بسپورانیان" />
+        <string id="spc_bosporan_rebel_lord_1_name" text="از بسپورانیان" />
+        <string id="spc_bosporan_rebel_lord_2_name" text="از بسپورانیان" />
+        <string id="spc_bosporan_rebel_lord_3_name" text="از بسپورانیان" />
+        <string id="spc_bucellarii_leader_0_name" text="از بوکلاری" />
+        <string id="spc_bucellarii_leader_1_name" text="از بوکلاری" />
+        <string id="spc_bucellarii_leader_2_name" text="از بوکلاری" />
+        <string id="spc_bucellarii_leader_3_name" text="از بوکلاری" />
+        <string id="spc_caucasian_leader_0_name" text="از قفقازیان" />
+        <string id="spc_caucasian_leader_1_name" text="از قفقازیان" />
+        <string id="spc_ghilman_leader_0_name" text="از رومیان شرقی" />
+        <string id="spc_ghilman_leader_1_name" text="از رومیان شرقی" />
+        <string id="spc_ghilman_leader_2_name" text="از رومیان شرقی" />
+        <string id="spc_ghilman_leader_3_name" text="از رومیان شرقی" />
+        <string id="spc_karahunnics_leader_0_name" text="از هون‌ها" />
+        <string id="spc_karahunnics_leader_1_name" text="از هون‌ها" />
+        <string id="spc_karahunnics_leader_2_name" text="از هون‌ها" />
+        <string id="spc_karahunnics_leader_3_name" text="از هون‌ها" />
+        <string id="spc_kushan_leader_0_name" text="از کوشانیان" />
+        <string id="spc_kushan_leader_1_name" text="از کوشانیان" />
+        <string id="spc_lakhmid_leader_0_name" text="از لخمیان" />
+        <string id="spc_lakhmid_leader_1_name" text="از لخمیان" />
+        <string id="spc_salihid_leader_0_name" text="از صالحیان" />
+        <string id="spc_salihid_leader_1_name" text="از صالحیان" />
+        <string id="spc_sarmatian_leader_0_name" text="از سرمتیان" />
+        <string id="spc_sarmatian_leader_1_name" text="از سرمتیان" />
+        <string id="spc_sassanid_leader_0_name" text="از ساسانیان" />
+        <string id="spc_sassanid_leader_1_name" text="از ساسانیان" />
+        <string id="spc_symmakhoi_leader_0_name" text="از سیماخوی" />
+        <string id="spc_symmakhoi_leader_1_name" text="از سیماخوی" />
+        <string id="spc_symmakhoi_leader_2_name" text="از سیماخوی" />
+        <string id="spc_symmakhoi_leader_3_name" text="از سیماخوی" />
+        <string id="spc_tanukhid_leader_0_name" text="از تنوخیان" />
+        <string id="spc_tanukhid_leader_1_name" text="از تنوخیان" />
+        <string id="spc_unnigarde_leader_0_name" text="از اونیگارد" />
+        <string id="spc_unnigarde_leader_1_name" text="از اونیگارد" />
+        <string id="spc_unnigarde_leader_2_name" text="از اونیگارد" />
+        <string id="spc_unnigarde_leader_3_name" text="از اونیگارد" />
+        <string id="thbcgVVO" text="تاجر" />
+        <string id="theodosius" text="تئودوسیوس" />
+        <string id="theodosius_the_elder" text="تئودوسیوس بزرگ" />
+        <string id="twCIejxn" text="میزبان بازی" />
+        <string id="UaN2lfwi" text="سلاح‌ساز" />
+        <string id="uOAnHN47" text="آواره بیابان" />
+        <string id="Urnayr" text="اورنایر" />
+        <string id="urUwa4bf" text="لاترو" />
+        <string id="valens" text="والنس" />
+        <string id="valentinianus" text="والنتینیانوس اول" />
+        <string id="veteran_caravan_guard_alanian" text="گارد کهنه‌کار کاروان آلانی" />
+        <string id="veteran_caravan_guard_armenian" text="گارد کهنه‌کار کاروان ارمنی" />
+        <string id="veteran_caravan_guard_bosporan" text="گارد کهنه‌کار کاروان بسپوری" />
+        <string id="veteran_caravan_guard_burgundian" text="گارد کهنه‌کار کاروان بورگوندی" />
+        <string id="veteran_caravan_guard_caledonian" text="گارد کهنه‌کار کاروان کالدونیایی" />
+        <string id="veteran_caravan_guard_caucasian" text="گارد کهنه‌کار کاروان قفقازی" />
+        <string id="veteran_caravan_guard_eastroman" text="گارد کهنه‌کار کاروان روم شرقی" />
+        <string id="veteran_caravan_guard_frankish" text="گارد کهنه‌کار کاروان فرانکی" />
+        <string id="veteran_caravan_guard_gothic" text="گارد کهنه‌کار کاروان گوتی" />
+        <string id="veteran_caravan_guard_hibernian" text="گارد کهنه‌کار کاروان هiberنیایی" />
+        <string id="veteran_caravan_guard_hunnic" text="گارد کهنه‌کار کاروان هونی" />
+        <string id="veteran_caravan_guard_kushan" text="گارد کهنه‌کار کاروان کوشانی" />
+        <string id="veteran_caravan_guard_lakhmid" text="گارد کهنه‌کار کاروان لخمی" />
+        <string id="veteran_caravan_guard_langobard" text="گارد کهنه‌کار کاروان لانگوباردی" />
+        <string id="veteran_caravan_guard_marcomannic" text="گارد کهنه‌کار کاروان مارکومانی" />
+        <string id="veteran_caravan_guard_nordic" text="گارد کهنه‌کار کاروان نوردی" />
+        <string id="veteran_caravan_guard_quadian" text="گارد کهنه‌کار کاروان کوادی" />
+        <string id="veteran_caravan_guard_salihid" text="گارد کهنه‌کار کاروان صالحی" />
+        <string id="veteran_caravan_guard_sarmatian" text="گارد کهنه‌کار کاروان سارماتی" />
+        <string id="veteran_caravan_guard_sassanid" text="گارد کهنه‌کار کاروان ساسانی" />
+        <string id="veteran_caravan_guard_saxon" text="گارد کهنه‌کار کاروان ساکسونی" />
+        <string id="veteran_caravan_guard_slavic" text="گارد کهنه‌کار کاروان اسلاوی" />
+        <string id="veteran_caravan_guard_tanukhid" text="گارد کهنه‌کار کاروان تنوخی" />
+        <string id="veteran_caravan_guard_vandal" text="گارد کهنه‌کار کاروان وندالی" />
+        <string id="veteran_caravan_guard_westroman" text="گارد کهنه‌کار کاروان رومی" />
+        <string id="veteran_caravan_guard_xionite" text="گارد کهنه‌کار کاروان خیونی" />
+        <string id="victorianus" text="ویکتوریانوس" />
+        <string id="village_woman_alanian.name" text="دهقان آلانی" />
+        <string id="village_woman_armenian.name" text="دهقان ارمنی" />
+        <string id="village_woman_bosporan.name" text="دهقان بسپوری" />
+        <string id="village_woman_burgundian.name" text="دهقان بورگوندی" />
+        <string id="village_woman_caledonian.name" text="دهقان کالدونیایی" />
+        <string id="village_woman_caucasian.name" text="دهقان قفقازی" />
+        <string id="village_woman_eastroman.name" text="دهقان روم شرقی" />
+        <string id="village_woman_frankish.name" text="دهقان فرانکی" />
+        <string id="village_woman_gothic.name" text="دهقان گوتی" />
+        <string id="village_woman_hibernian.name" text="دهقان هiberنیایی" />
+        <string id="village_woman_hunnic.name" text="دهقان هونی" />
+        <string id="village_woman_kushan.name" text="دهقان کوشانی" />
+        <string id="village_woman_lakhmid.name" text="دهقان لخمی" />
+        <string id="village_woman_langobard.name" text="دهقان لانگوباردی" />
+        <string id="village_woman_marcomannic.name" text="دهقان مارکومانی" />
+        <string id="village_woman_nordic.name" text="دهقان نوردی" />
+        <string id="village_woman_quadian.name" text="دهقان کوادی" />
+        <string id="village_woman_salihid.name" text="دهقان صالحی" />
+        <string id="village_woman_sarmatian.name" text="دهقان سارماتی" />
+        <string id="village_woman_sassanid.name" text="دهقان ساسانی" />
+        <string id="village_woman_saxon.name" text="دهقان ساکسونی" />
+        <string id="village_woman_slavic.name" text="دهقان اسلاوی" />
+        <string id="village_woman_tanukhid.name" text="دهقان تنوخی" />
+        <string id="village_woman_vandal.name" text="دهقان وندالی" />
+        <string id="village_woman_westroman.name" text="دهقان رومی" />
+        <string id="village_woman_xionite.name" text="دهقان خیونی" />
+        <string id="villager_alanian.name" text="دهقان آلانی" />
+        <string id="villager_alemannic.name" text="دهقان آلامانی" />
+        <string id="villager_armenian.name" text="دهقان ارمنی" />
+        <string id="villager_bosporan.name" text="دهقان بسپوری" />
+        <string id="villager_burgundian.name" text="دهقان بورگوندی" />
+        <string id="villager_caledonian.name" text="دهقان کالدونیایی" />
+        <string id="villager_caucasian.name" text="دهقان قفقازی" />
+        <string id="villager_eastroman.name" text="دهقان روم شرقی" />
+        <string id="villager_frankish.name" text="دهقان فرانکی" />
+        <string id="villager_gothic.name" text="دهقان گوتی" />
+        <string id="villager_hibernian.name" text="دهقان هiberنیایی" />
+        <string id="villager_hunnic.name" text="دهقان هونی" />
+        <string id="villager_kushan.name" text="دهقان کوشانی" />
+        <string id="villager_lakhmid.name" text="دهقان لخمی" />
+        <string id="villager_langobard.name" text="دهقان لانگوباردی" />
+        <string id="villager_marcomannic.name" text="دهقان مارکومانی" />
+        <string id="villager_nordic.name" text="دهقان نوردی" />
+        <string id="villager_quadian.name" text="دهقان کوادی" />
+        <string id="villager_salihid.name" text="دهقان صالحی" />
+        <string id="villager_sarmatian.name" text="دهقان سارماتی" />
+        <string id="villager_sassanid.name" text="دهقان ساسانی" />
+        <string id="villager_saxon.name" text="دهقان ساکسونی" />
+        <string id="villager_slavic.name" text="دهقان اسلاوی" />
+        <string id="villager_tanukhid.name" text="دهقان تنوخی" />
+        <string id="villager_vandal.name" text="دهقان وندالی" />
+        <string id="villager_westroman.name" text="دهقان رومی" />
+        <string id="villager_xionite.name" text="دهقان خیونی" />
+        <string id="vipoig" text="ویپویگ" />
+        <string id="vitalinus" text="ویتالینوس" />
+        <string id="vlentinianusII" text="والنتینیانوس دوم" />
+        <string id="vuradech" text="وورادخ" />
+        <string id="W2WXkiAh" text="دلال آزادی اسیران" />
+        <string id="westroman_duel_preset_name" text="مرد قبیله‌ای روم" />
+        <string id="WH7EGGIg" text="آرایشگر" />
+        <string id="Mallobaudes" text="مالوباودس" />
+        <string id="Merobaudes" text="مروباودس" />
+        <string id="Bauto" text="باوتو" />
+        <string id="Arbogastes" text="آربوگاستس" />
+        <string id="Richomeres" text="ریخومرس" />
+        <string id="WvwWX4me" text="{FIRSTNAME} سینه‌بشکه‌ای" />
+        <string id="X3KYysuv" text="رقصنده" />
+        <string id="XgjXfmM1" text="زندانبان" />
+        <string id="XuxARPTM" text="{FIRSTNAME} نوشابه تلخ" />
+        <string id="z6RMWTaA" text="خدمتکار میخانه" />
+        <string id="ZA4bgJ5V" text="راهزن استپ" />
+        <string id="ZCc3VFat" text="{FIRSTNAME} خاکستری" />
+        <string id="zfCoeglY" text="نوازنده" />
+        <string id="ziOBJSzR" text="رئیس راهزنان کوهستان" />
+        <string id="ZKdiaaFo" text="راهزن" />
+        <string id="zoaTZMm7" text="{FIRSTNAME} شکارچی" />
+    </strings>
+</base>

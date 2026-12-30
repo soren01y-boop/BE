@@ -1,0 +1,3312 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<NPCCharacters><NPCCharacter id="mongol_padeshah" name="{=mongol_padeshah_name}Temujin" age="39" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_king"/>
+		<EquipmentSet id="mongol_king_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="mongol_padeshah_spouse" name="{=mongol_padeshah_spouse_name}Borte" age="42" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0023BC0FD114300D02AD820574C438A4BBE97B7B5466F91F997A9F96824EA58A008B8603087855680000000000000000000000004AFC4086000000002F0C1084"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/>
+		<EquipmentSet id="mongol_lady_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="mongol_padeshah_daughter" name="{=mongol_padeshah_daughter_name}Alakhai" age="17" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0013B0041100000F94719799B7554A86857236757754477C897446453AAC4867009AA603096682370000000000000000000000004AFC4086000000003B2410C3"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Honor" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lady"/>
+		<EquipmentSet id="mongol_lady_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="mongol_malek" name="{=mongol_malek_name}Dei Sechen" age="68" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EE80FCB2C00021E967B99BDDA67CAC37A02AEB199E63BDBEAA17A8FB6A3B400C626030C69D73D0000000000000000000000004AFC4086000000002B8C7086"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/>
+		<EquipmentSet id="mongol_lord_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="mongol_malek_spouse" name="{=mongol_malek_spouse_name}Chotan" age="64" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0013980B9214000F3B78CCEE7B2757A4B767BED3B7649FB5EF3BCFD9865A78E7008F6603082BECF3000000000000000000000000000000000000000012FC1043"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lady"/>
+		<EquipmentSet id="mongol_lady_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="mongol_malek_son" name="{=mongol_malek_son_name}Anchen" age="42" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0013880FC02C25D4F87E38AB7B8CE15987667FA985ADE309BDAAAF6F9696A53D0094660309939B573444400000000000000000000000190D0000000063349140"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/>
+		<EquipmentSet id="mongol_lord_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_ancestor_padeshah_father" name="{=mongol_ancestor_padeshah_father_name}Yesugei" age="47" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EAC0E59B40150475878D78CE8E6796424486799AFD5C7768628B52B485589037FC8350766CA580E000000000000000000000050F870820000000048F82042"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord_battle_0"/>
+		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_ancestor_padeshah_mother" name="{=mongol_ancestor_padeshah_mother_name}Hoelun" age="64" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0026F80FD2B4300D970BAB9A9A9F71DDB7F5DA7D4B3ED935D67BC128A06E4648008FE603088AFAFC0000000000000000000000000000000000000000291C4043"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lady_battle_0"/>
+		<EquipmentSet id="mongol_lady_civilian" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_padeshah_brother" name="{=mongol_padeshah_brother_name}Qasar" age="40" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+	<face>
+		<BodyProperties version="4" key="001EAF28DE3C5A467137A8F05A0F22780603287896A82814A3AB9B0378A51E2800AF28030A2AFE8400000A000000000000000000000000000000000015542084"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord_battle_0"/>
+		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_padeshah_sister" name="{=mongol_padeshah_sister_name}Temulun" age="31" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+	<face>
+		<BodyProperties version="4" key="001BAF28D43C5A464784D9915A8F2A780603287896A8280A068C702378481E2800AF28030AA9FB6500000A0000000000000000000000000000000000234420C3"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lady_battle_0"/>
+		<EquipmentSet id="mongol_lady_civilian" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="be_temple_priest_mongol" default_group="Infantry" name="{=mongol_temple_priest}Kham" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_2_page_0_branch_0_mongol" name="{=!}child_education_templates_stage_2_page_0_branch_0_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Head" id="Item.be_cjiaba_hunn_helm1"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_leather"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_8_page_0_branch_0_mongol" name="{=!}child_education_templates_stage_8_page_0_branch_0_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Head" id="Item.be_cjiaba_hunn_helm1"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_leather"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_2_page_0_branch_1_mongol" name="{=!}child_education_templates_stage_2_page_0_branch_1_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_8_page_0_branch_1_mongol" name="{=!}child_education_templates_stage_8_page_0_branch_1_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_2_page_0_branch_2_mongol" name="{=!}child_education_templates_stage_2_page_0_branch_2_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_8_page_0_branch_2_mongol" name="{=!}child_education_templates_stage_8_page_0_branch_2_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_2_page_0_branch_3_mongol" name="{=!}child_education_templates_stage_2_page_0_branch_3_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.monk_robe"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_8_page_0_branch_3_mongol" name="{=!}child_education_templates_stage_8_page_0_branch_3_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.monk_robe"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_2_page_0_branch_4_mongol" name="{=!}child_education_templates_stage_2_page_0_branch_4_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_8_page_0_branch_4_mongol" name="{=!}child_education_templates_stage_8_page_0_branch_4_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_2_page_0_branch_5_mongol" name="{=!}child_education_templates_stage_2_page_0_branch_5_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="child_education_templates_stage_8_page_0_branch_5_mongol" name="{=!}child_education_templates_stage_8_page_0_branch_5_mongol" age="45" default_group="Infantry" is_hero="false" occupation="Lord" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="armed_trader_mongol" default_group="Ranged" level="16" name="{=mongol_npc_armed_trader}Armed Trader" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mongol" is_basic_troop="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="80"/>
+		<skill id="Riding" value="10"/>
+		<skill id="OneHanded" value="60"/>
+		<skill id="TwoHanded" value="40"/>
+		<skill id="Polearm" value="40"/>
+		<skill id="Bow" value="30"/>
+		<skill id="Crossbow" value="70"/>
+		<skill id="Throwing" value="30"/>
+	</skills>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="armorer_mongol" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.mongol" name="{=jx8ohENz}Armorer" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="artisan_notary_mongol" default_group="Infantry" name="{=ECxiXTbF}Artisan Notary" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="barber_mongol" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mongol" name="{=WH7EGGIg}Barber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_dignified_contender_easy_mongol" default_group="Infantry" is_hero="false" is_female="false" age="40" culture="Culture.mongol" name="{=sk64gxdw}Dignified Contender" banner_symbol_mesh_name="test_symbol_a" occupation="Soldier" banner_symbol_color="FF000000" level="16" is_hidden_encyclopedia="true" skill_template="SkillSet.spy_among_us_quest_easy_template_skills">
+	<face>
+		<BodyProperties version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
+		<BodyPropertiesMax version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
+		<hair_tags>
+			<hair_tag name="mongol"/>
+		</hair_tags>
+		<beard_tags>
+			<beard_tag name="mongol"/>
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag name="Cleanface"/>
+		</tattoo_tags>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="HopliteFightingSkills" value="5"/>
+		<Trait id="Commander" value="7"/>
+		<Trait id="Politician" value="5"/>
+		<Trait id="Manager" value="8"/>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Item2" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_leather"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_leather"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_dignified_contender_hard_mongol" default_group="Infantry" is_hero="false" is_female="false" age="40" culture="Culture.mongol" name="{=sk64gxdw}Dignified Contender" banner_symbol_mesh_name="test_symbol_a" occupation="Soldier" banner_symbol_color="FF000000" level="16" is_hidden_encyclopedia="true" skill_template="SkillSet.spy_among_us_quest_hard_template_skills">
+	<face>
+		<BodyProperties version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
+		<BodyPropertiesMax version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
+		<hair_tags>
+			<hair_tag name="mongol"/>
+		</hair_tags>
+		<beard_tags>
+			<beard_tag name="mongol"/>
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag name="Cleanface"/>
+		</tattoo_tags>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="HopliteFightingSkills" value="5"/>
+		<Trait id="Commander" value="7"/>
+		<Trait id="Politician" value="5"/>
+		<Trait id="Manager" value="8"/>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Item2" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Body" id="Item.be_hunic_chainmail_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_hunic_chainmail_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_dignified_contender_normal_mongol" default_group="Infantry" is_hero="false" is_female="false" age="40" culture="Culture.mongol" name="{=sk64gxdw}Dignified Contender" banner_symbol_mesh_name="test_symbol_a" occupation="Soldier" banner_symbol_color="FF000000" level="16" is_hidden_encyclopedia="true" skill_template="SkillSet.spy_among_us_quest_normal_template_skills">
+	<face>
+		<BodyProperties version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
+		<BodyPropertiesMax version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
+		<hair_tags>
+			<hair_tag name="mongol"/>
+		</hair_tags>
+		<beard_tags>
+			<beard_tag name="mongol"/>
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag name="Cleanface"/>
+		</tattoo_tags>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="HopliteFightingSkills" value="5"/>
+		<Trait id="Commander" value="7"/>
+		<Trait id="Politician" value="5"/>
+		<Trait id="Manager" value="8"/>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Item2" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_leather"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_leather"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_dignified_contender_very_hard_mongol" default_group="Infantry" is_hero="false" is_female="false" age="40" culture="Culture.mongol" name="{=sk64gxdw}Dignified Contender" banner_symbol_mesh_name="test_symbol_a" occupation="Soldier" banner_symbol_color="FF000000" level="16" is_hidden_encyclopedia="true" skill_template="SkillSet.spy_among_us_quest_very_hard_template_skills">
+	<face>
+		<BodyProperties version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
+		<BodyPropertiesMax version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
+		<hair_tags>
+			<hair_tag name="mongol"/>
+		</hair_tags>
+		<beard_tags>
+			<beard_tag name="mongol"/>
+		</beard_tags>
+		<tattoo_tags>
+			<tattoo_tag name="Cleanface"/>
+		</tattoo_tags>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="HopliteFightingSkills" value="5"/>
+		<Trait id="Commander" value="7"/>
+		<Trait id="Politician" value="5"/>
+		<Trait id="Manager" value="8"/>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Item2" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="be_poacher_mongol" default_group="Ranged" level="11" name="{=CePmep0z}Poacher" occupation="Bandit" culture="Culture.mongol" skill_template="SkillSet.ranged_skirmisher_level11_template_skills" is_hidden_encyclopedia="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_arrows_2"/>
+			<equipment slot="Item3" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.hunting_bow"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_arrows_2"/>
+			<equipment slot="Item3" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item1" id="Item.be_arrows_2"/>
+			<equipment slot="Item2" id="Item.be_arrows_2"/>
+			<equipment slot="Item3" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="beggar_mongol" default_group="Infantry" name="{=malebeggar}Beggar" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.beggar_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.torn_bandit_clothes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.torn_bandit_clothes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.bandit_envelope_dress_v1"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="blacksmith_mongol" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.mongol" name="{=bNnQt4jN}Blacksmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="caravan_guard_mongol" default_group="Cavalry" level="21" name="{=mongol_npc_caravan_rider}Caravan Guard" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="40"/>
+		<skill id="Riding" value="100"/>
+		<skill id="OneHanded" value="110"/>
+		<skill id="TwoHanded" value="15"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="40"/>
+		<skill id="Crossbow" value="60"/>
+		<skill id="Throwing" value="15"/>
+	</skills>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_gold"/>
+			<equipment slot="Body" id="Item.be_hunic_chainmail_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hunn_helm1"/>
+			<equipment slot="Body" id="Item.be_hunic_chainmail_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hunn_helm1"/>
+			<equipment slot="Body" id="Item.be_hunic_chainmail_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="caravan_master_mongol" default_group="Infantry" level="26" name="{=mongol_npc_caravan_master}Caravan Master" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="130"/>
+		<skill id="Riding" value="130"/>
+		<skill id="OneHanded" value="160"/>
+		<skill id="TwoHanded" value="80"/>
+		<skill id="Polearm" value="60"/>
+		<skill id="Bow" value="80"/>
+		<skill id="Crossbow" value="20"/>
+		<skill id="Throwing" value="50"/>
+	</skills>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_hunic_chainmail_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hunn_helm1"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_gold"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_hunic_chainmail_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="female_beggar_mongol" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}Beggar" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.female_beggar_mongol"/>
+	</face>
+	<skills/>
+	
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.torn_bandit_clothes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.plain_dress"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.aserai_villager_female_headdress"/>
+			<equipment slot="Body" id="Item.bandit_envelope_dress_v1"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="female_dancer_mongol" default_group="Infantry" name="{=X3KYysuv}Dancer" is_female="true" is_hero="false" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress_with_pouch"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="fighter_mongol" default_group="Infantry" level="1" name="{=!}Silent Duelist" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentSet id="mongol_lord_battle_0"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="gangleader_bodyguard_mongol" default_group="Infantry" name="{=LNNXiPyV}Gang Leader Bodyguard" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.pilgrim_hood"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.pilgrim_hood"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="gear_dummy_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}Practice Post" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_obsolete="true">
+	<face>
+		<face_key_template value="BodyProperty.guard"/>
+	</face>
+	<skills/>
+	<Traits/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.nomad_helmet"/>
+			<equipment slot="Body" id="Item.steppe_armor"/>
+			<equipment slot="Leg" id="Item.leather_boots"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="gear_practice_dummy_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}Practice Post" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.guard"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="guard_mongol" default_group="Infantry" level="4" occupation="Soldier" culture="Culture.mongol" name="{=guardnoun}Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills>
+		<skill id="OneHanded" value="50"/>
+		<skill id="TwoHanded" value="50"/>
+		<skill id="Polearm" value="50"/>
+		<skill id="Crossbow" value="50"/>
+		<skill id="Bow" value="50"/>
+		<skill id="Throwing" value="50"/>
+	</skills>
+	<Traits/>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_gold"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_gold"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="horseMerchant_mongol" default_group="Infantry" is_hero="false" occupation="HorseTrader" culture="Culture.mongol" name="{=79ElOr2x}Horse Trader" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="merchant_notary_mongol" default_group="Infantry" name="{=reoVAtrE}Merchant Notary" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="merchant_mongol" default_group="Infantry" is_hero="false" occupation="GoodsTrader" culture="Culture.mongol" name="{=thbcgVVO}Trader" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.half_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.half_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="musician_mongol" default_group="Infantry" is_hero="false" name="{=zfCoeglY}Musician" occupation="Musician" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="preacher_notary_mongol" default_group="Infantry" name="{=bLMGbLF8}Preacher Notary" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="prison_guard_mongol" default_group="Infantry" level="4" culture="Culture.mongol" occupation="PrisonGuard" name="{=XgjXfmM1}Prison Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills>
+		
+		<skill id="OneHanded" value="50"/>
+		<skill id="TwoHanded" value="50"/>
+		<skill id="Polearm" value="50"/>
+		<skill id="Crossbow" value="50"/>
+		<skill id="Bow" value="50"/>
+		<skill id="Throwing" value="50"/>
+	</skills>
+	
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item1" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_gold"/>
+			<equipment slot="Body" id="Item.be_hunic_chainmail_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item1" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_gold"/>
+			<equipment slot="Body" id="Item.be_hunic_chainmail_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="ransom_broker_mongol" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}Ransom Broker" occupation="RansomBroker" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="rural_notable_notary_mongol" default_group="Infantry" name="{=AlmaRAib}Rural Notable Notary" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="shop_worker_mongol" default_group="Infantry" name="{=275LD0Gh}Shop Worker" occupation="ShopWorker" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.half_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.half_apron"/>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="tavern_wench_mongol" default_group="Infantry" name="{=z6RMWTaA}Tavern Maid" is_female="true" is_hero="false" occupation="TavernWench" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress"/>
+			<equipment slot="Head" id="Item.head_wrapped"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress_with_pouch"/>
+			<equipment slot="Head" id="Item.head_wrapped"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress_with_pouch"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cut_dress_with_pouch"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="taverngamehost_mongol" default_group="Infantry" is_hero="false" name="{=twCIejxn}Game Host" occupation="TavernGameHost" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="tavernkeeper_mongol" default_group="Infantry" is_hero="false" name="{=CsjtWt1g}Tavern Keeper" occupation="Tavernkeeper" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.half_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="tournament_master_mongol" default_group="Infantry" is_hero="false" occupation="ArenaMaster" culture="Culture.mongol" name="{=IHKXNP9H}Tournament Master" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townsman_child_mongol" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_battle_0"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townsman_infant_mongol" name="{=maleinfant}Infant" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_battle_0"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townsman_teenager_mongol" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_battle_0"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townsman_mongol" default_group="Infantry" name="{=muu5cofb}Townsman" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townsman_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.tunic_with_rolled_cloth"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townswoman_child_mongol" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress_b"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_battle_0"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townswoman_infant_mongol" name="{=femaleinfant}Infant" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_battle_0"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townswoman_teenager_mongol" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_battle_0"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="townswoman_mongol" default_group="Infantry" is_female="true" level="1" name="{=mongol_npc_townswoman}Townswoman" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress_b"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress_b"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress_b"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress_b"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_khuzait_dress_b"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="veteran_caravan_guard_mongol" default_group="Cavalry" level="26" name="{=mongol_npc_veteran_caravan_rider}Veteran Caravan Guard" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mongol">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills>
+		<skill id="Athletics" value="80"/>
+		<skill id="Riding" value="130"/>
+		<skill id="OneHanded" value="130"/>
+		<skill id="TwoHanded" value="80"/>
+		<skill id="Polearm" value="160"/>
+		<skill id="Bow" value="50"/>
+		<skill id="Crossbow" value="60"/>
+		<skill id="Throwing" value="20"/>
+	</skills>
+	<upgrade_targets/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet_gold"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t2"/>
+			<equipment slot="HorseHarness" id="Item.be_hun_horse_harness_leather"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hunn_helm1"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_kizil_lamellar_helmet"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Item2" id="Item.be_hunic_shield_simple_a"/>
+			<equipment slot="Head" id="Item.be_cjiaba_hunn_helm1"/>
+			<equipment slot="Body" id="Item.be_hunic_lamelar_a"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="village_woman_child_mongol" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="village_woman_infant_mongol" name="{=femaleinfant}Infant" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="village_woman_teenager_mongol" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress_b"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress_b"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="village_woman_mongol" default_group="Infantry" is_female="true" level="1" name="{=mongol_npc_herder_woman}Herder Woman" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress_b"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.leather_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress_b"/>
+			<equipment slot="Leg" id="Item.leather_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Leg" id="Item.leather_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.plain_dress"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress_b"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.leather_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress_b"/>
+			<equipment slot="Cape" id="Item.female_scarf"/>
+			<equipment slot="Leg" id="Item.leather_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_khuzait_dress"/>
+			<equipment slot="Leg" id="Item.leather_shoes"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Body" id="Item.be_khuzait_dress"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="villager_child_mongol" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_battle_0"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="villager_infant_mongol" name="{=maleinfant}Infant" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_battle_0"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="villager_teenager_mongol" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.ladys_shoe"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.cloth_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_battle_0"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="villager_mongol" default_group="Infantry" level="1" name="{=mongol_npc_herder}Herder" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<upgrade_targets>
+		<upgrade_target id="NPCCharacter.mongol_tribesman"/>
+	</upgrade_targets>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.peasant_sickle_1_t1"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_polearm_1_t1"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_polearm_1_t1"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_polearm_1_t1"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian1"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_polearm_1_t1"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_2haxe_1_t1"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_2haxe_1_t1"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_2haxe_1_t1"/>
+			<equipment slot="Body" id="Item.be_mongol_kaftan_a2"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.throwing_stone"/>
+			<equipment slot="Item1" id="Item.peasant_2haxe_1_t1"/>
+			<equipment slot="Head" id="Item.be_hunic_cap_frigian"/>
+			<equipment slot="Cape" id="Item.wrapped_scarf"/>
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="weapon_practice_stage_1_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}Training Post" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.guard"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item2" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="weapon_practice_stage_2_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}Training Post" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.guard"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="weapon_practice_stage_3_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}Training Post" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.guard"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_axe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_simple_a"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Item2" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_axe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_axe_2"/>
+			<equipment slot="Item2" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="weaponsmith_mongol" default_group="Infantry" is_hero="false" occupation="Weaponsmith" culture="Culture.mongol" name="{=UaN2lfwi}Weaponsmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills/>
+	<Equipments>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Head" id="Item.be_mongolian_fur_hat3"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_2"/>
+			<equipment slot="Body" id="Item.leather_apron"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+		<EquipmentSet id="mongol_lord_civilian"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="lord_companion_mongol_1" name="{=lord_companion_mongol_1_name}Keshig Companion" voice="ironic" age="25" is_template="true" default_group="Cavalry" is_hero="false" culture="Culture.mongol" is_hidden_encyclopedia="true" occupation="Wanderer">
+	<face>
+		<BodyProperties version="4" key="001BB00D8E58180AA48795919384F0FCAF67599CDB65DC6C786828766D989C170398963509CCBBCC000000000000000000000000000000000000000031246082"/></face>
+	<skills>
+		<skill id="OneHanded" value="400"/>
+		<skill id="TwoHanded" value="400"/>
+		<skill id="Polearm" value="400"/>
+		<skill id="Bow" value="400"/>
+		<skill id="Crossbow" value="400"/>
+		<skill id="Throwing" value="400"/>
+		<skill id="Riding" value="400"/>
+		<skill id="Athletics" value="100"/>
+	</skills>
+	<Traits/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_large_b1"/>
+			<equipment slot="Item2" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item3" id="Item.be_arrows_4"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_6"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2_dark"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_hun_horse_harness_noble"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="lord_companion_mongol_2" name="{=lord_companion_mongol_2_name}Steppe Scout" voice="curt" age="21" is_template="true" default_group="Cavalry" is_hero="false" culture="Culture.mongol" is_hidden_encyclopedia="true" occupation="Wanderer">
+	<face>
+		<BodyProperties version="4" key="0023BC0FCE0022C3FE7A58AFBAB3789062F87B4A85769000987E78C77F5CF2DB0090360209CB039300000000000000000000000000000000000000005B349142"/></face>
+	<skills>
+		<skill id="OneHanded" value="400"/>
+		<skill id="TwoHanded" value="400"/>
+		<skill id="Polearm" value="400"/>
+		<skill id="Bow" value="400"/>
+		<skill id="Crossbow" value="400"/>
+		<skill id="Throwing" value="400"/>
+		<skill id="Riding" value="400"/>
+		<skill id="Athletics" value="100"/>
+	</skills>
+	<Traits/>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Item1" id="Item.be_hunic_shield_large_b1"/>
+			<equipment slot="Item2" id="Item.be_hunnic_lance_3"/>
+			<equipment slot="Item3" id="Item.be_arrows_4"/>
+			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
+			<equipment slot="Body" id="Item.be_kizil_armour_neck_full"/>
+			<equipment slot="Leg" id="Item.be_sas_leg_armour_plate_bronze"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_lamellar_harness_hun_bronze"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_hunnic_spatha_3"/>
+			<equipment slot="Body" id="Item.be_turk_coat_model_6"/>
+			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
+			<equipment slot="Leg" id="Item.be_cjiaba_hun_boots2_dark"/>
+			<equipment slot="Horse" id="Item.be_hun_horse_t3"/>
+			<equipment slot="HorseHarness" id="Item.be_hun_horse_harness_noble"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="player_char_creation_mongol" name="{=!}player_char_creation_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<skills>
+		<skill id="OneHanded" value="10"/>
+		<skill id="TwoHanded" value="20"/>
+		<skill id="Polearm" value="20"/>
+		<skill id="Bow" value="0"/>
+		<skill id="Crossbow" value="10"/>
+		<skill id="Throwing" value="5"/>
+		<skill id="Riding" value="15"/>
+		<skill id="Athletics" value="10"/>
+		<skill id="Trade" value="5"/>
+		<skill id="Scouting" value="5"/>
+	</skills>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_hunnic_lance_1"/>
+			<equipment slot="Item2" id="Item.be_hun_bow_2"/>
+			<equipment slot="Item3" id="Item.be_arrows_2"/>
+			<equipment slot="Body" id="Item.be_hunic_leather_tunic"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+			<equipment slot="Horse" id="Item.sumpter_horse"/>
+			<equipment slot="HorseHarness" id="Item.light_harness"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Body" id="Item.be_steppe_armor"/>
+			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="npc_wanderer_equipment_template_mongol" default_group="Infantry" is_template="true" is_hero="false" level="16" occupation="NotAssigned" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" name="{=!}wanderer_equipment">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentSet id="npc_wanderer_equipment_template_mongol"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="npc_armed_wanderer_equipment_template_mongol" default_group="Infantry" is_template="true" is_hero="false" level="16" occupation="NotAssigned" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" name="{=!}wanderer_equipment">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="npc_companion_equipment_template_mongol" default_group="Infantry" is_template="true" is_hero="false" level="16" occupation="NotAssigned" culture="Culture.mongol" skill_template="SkillSet.spc_caravan_leader_skills" name="{=!}companion_equipment">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentSet id="npc_companion_equipment_template_mongol"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="npc_wanderer_equipment_mongol" default_group="Infantry" is_template="true" is_hero="false" level="16" occupation="NotAssigned" culture="Culture.mongol" skill_template="SkillSet.spc_caravan_leader_skills" name="{=!}wanderer_equipment">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentSet id="npc_wanderer_equipment_mongol"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="npc_gentry_equipment_mongol" default_group="Infantry" is_template="true" is_hero="false" level="16" occupation="NotAssigned" culture="Culture.mongol" skill_template="SkillSet.spc_caravan_leader_skills" name="{=!}gentry_equipment">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentSet id="npc_gentry_equipment_mongol"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="npc_merchant_equipment_mongol" default_group="Infantry" is_template="true" is_hero="false" level="16" occupation="NotAssigned" culture="Culture.mongol" skill_template="SkillSet.spc_caravan_leader_skills" name="{=!}merchant_equipment">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentSet id="npc_merchant_equipment_mongol"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="npc_artisan_equipment_mongol" default_group="Infantry" is_template="true" is_hero="false" level="16" occupation="NotAssigned" culture="Culture.mongol" skill_template="SkillSet.spc_caravan_leader_skills" name="{=!}artisan_equipment">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentSet id="npc_artisan_equipment_mongol"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="npc_preacher_equipment_mongol" default_group="Infantry" is_template="true" is_hero="false" level="16" occupation="NotAssigned" culture="Culture.mongol" skill_template="SkillSet.spc_caravan_leader_skills" name="{=!}preacher_equipment">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentSet id="npc_preacher_equipment_mongol"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="npc_female_notable_civilian_template_mongol" default_group="Infantry" is_template="true" is_hero="false" level="16" is_female="true" occupation="NotAssigned" culture="Culture.mongol" skill_template="SkillSet.spc_caravan_leader_skills" name="{=!}notable_civilian">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/>
+	</face>
+	<Equipments>
+		<EquipmentSet id="npc_female_notable_civilian_template_mongol"/>
+	</Equipments>
+</NPCCharacter><NPCCharacter id="spc_notable_mongol_merchant_1" name="{=!}{FIRSTNAME} the Merchant" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
+	<face>
+		<face_key_template value="BodyProperty.be_persian_fighter"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_merchant_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_notable_mongol_0b" name="{=!}{FIRSTNAME} the Merchant" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
+	<face>
+		<face_key_template value="BodyProperty.be_roman_fighter"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_merchant_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_notable_mongol_1" name="{=!}{FIRSTNAME} the Merchant" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
+	<face>
+		<face_key_template value="BodyProperty.townswoman_mongol"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_female_notable_civilian_template_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_notable_mongol_1b" name="{=!}{FIRSTNAME} the Merchant" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
+	<face>
+		<face_key_template value="BodyProperty.be_mongol_woman"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_female_notable_civilian_template_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_notable_mongol_1c" name="{=!}{FIRSTNAME} the Merchant" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
+	<face>
+		<face_key_template value="BodyProperty.female_beggar_mongol"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_female_notable_civilian_template_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_notable_mongol_2" name="{=!}{FIRSTNAME} the Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
+	<face>
+		<face_key_template value="BodyProperty.villager_mongol"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_artisan_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_notable_mongol_2b" name="{=!}{FIRSTNAME} the Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
+	<face>
+		<face_key_template value="BodyProperty.townsman_mongol"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_artisan_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_notable_mongol_3" name="{=!}{FIRSTNAME} the Kham" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Preacher">
+	<face>
+		<face_key_template value="BodyProperty.beggar_mongol"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_preacher_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_mongol_4" name="{=!}{FIRSTNAME} the Brigand Chief" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="GangLeader">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_gangleader_1" name="{=!}{FIRSTNAME} the Brigand Chief" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="GangLeader">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol_veteran"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_gangleader_2" name="{=!}{FIRSTNAME} the Brigand Chief" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="GangLeader">
+	<face>
+		<face_key_template value="BodyProperty.fighter_mongol_noble"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_gangleader_3" name="{=!}{FIRSTNAME} the Brigand Chief" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="GangLeader">
+	<face>
+		<face_key_template value="BodyProperty.be_mongol_man"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_artisan_1" name="{=!}{FIRSTNAME} the Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
+	<face>
+		<face_key_template value="BodyProperty.fighter_salihid"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_artisan_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_artisan_2" name="{=!}{FIRSTNAME} the Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
+	<face>
+		<face_key_template value="BodyProperty.fighter_lakhmid_veteran"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_artisan_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_artisan_3" name="{=!}{FIRSTNAME} the Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
+	<face>
+		<face_key_template value="BodyProperty.be_arabic_fighter"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_artisan_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_rural_notable_1" name="{=!}{FIRSTNAME} the Herdsman" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="RuralNotable">
+	<face>
+		<face_key_template value="BodyProperty.be_persian_fighter"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_gentry_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_rural_notable_2" name="{=!}{FIRSTNAME} the Herdsman" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="RuralNotable">
+	<face>
+		<face_key_template value="BodyProperty.be_roman_fighter"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_gentry_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_headman_1" name="{=!}{FIRSTNAME} the Headman" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Headman">
+	<face>
+		<face_key_template value="BodyProperty.villager_mongol"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_headman_2" name="{=!}{FIRSTNAME} the Headman" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Headman">
+	<face>
+		<face_key_template value="BodyProperty.townsman_mongol"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_headman_3" name="{=!}{FIRSTNAME} the Headman" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Headman">
+	<face>
+		<face_key_template value="BodyProperty.beggar_mongol"/></face>
+	<Traits>
+		<Trait id="Valor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="npc_armed_wanderer_equipment_template_mongol"/>
+		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_rebel_lord_0" name="{=!}" voice="earnest" is_template="true" default_group="Cavalry" is_hero="false" culture="Culture.mongol" occupation="Lord">
+	<face>
+		<BodyProperties version="4" key="00139C0F0F14204A0A7CDB4D66B95B5887888B7DF37BE90FB7974F1B86695AA60099C6030954DD7B0000000000000000000000004AFC40860000000013344002"/></face>
+	<Traits>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Commander" value="12"/>
+		<Trait id="BalancedFightingSkills" value="4"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/>
+		<EquipmentSet id="mongol_lord_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_rebel_lord_1" name="{=!}" voice="earnest" is_template="true" default_group="Cavalry" is_hero="false" culture="Culture.mongol" occupation="Lord">
+	<face>
+		<BodyProperties version="4" key="00106C0558B40014E87BCE50D8E3529C67A8748AA57A8811AD6B5E6DAC5BD86600CD36030C9ABCDC0000000000000000000000004AFC4086000000005BA44104"/></face>
+	<Traits>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Commander" value="12"/>
+		<Trait id="BalancedFightingSkills" value="4"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/>
+		<EquipmentSet id="mongol_lord_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_rebel_lord_2" name="{=!}" voice="earnest" is_template="true" default_group="Cavalry" is_hero="false" culture="Culture.mongol" occupation="Lord">
+	<face>
+		<BodyProperties version="4" key="0020D80FC0141A5407EBABE0AA9A31CCECF58ACD4640AF5FD4ACDE5880BBFAF600AFF6030A0EFFEF000000000000000000000000000000000000000001649084"/></face>
+	<Traits>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Commander" value="12"/>
+		<Trait id="BalancedFightingSkills" value="4"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/>
+		<EquipmentSet id="mongol_lord_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+<NPCCharacter id="spc_mongol_rebel_lord_3" name="{=!}" voice="earnest" is_template="true" default_group="Cavalry" is_hero="false" culture="Culture.mongol" occupation="Lord">
+	<face>
+		<BodyProperties version="4" key="000A880417CC318A7D8D9CD2858039527CC69C56AAB5568686D6A9598546766900CB56030CECFC1B00000000000000000000000044FC1002000000002F8420C5"/></face>
+	<Traits>
+		<Trait id="Valor" value="1"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Commander" value="12"/>
+		<Trait id="BalancedFightingSkills" value="4"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/>
+		<EquipmentSet id="mongol_lord_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+
+	<NPCCharacter id="rashidun_umar" name="{=be_rashidun_umar_name}Umar ibn al-Khattab" age="47" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.arab" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord">
+		<face>
+		<BodyProperties version="4" key="0015B80D8F14140C29739E296933E399B84974775C37456B898A9AA7829493C2007A560307B135470000000000000000000000004AFC40860000000042E43102"/></face>
+		<skills/>
+		<Traits>
+			<Trait id="BalancedFightingSkills" value="12"/>
+			<Trait id="Commander" value="15"/>
+			<Trait id="Politician" value="16"/>
+			<Trait id="Manager" value="15"/>
+			<Trait id="Mercy" value="1"/>
+			<Trait id="Honor" value="2"/>
+			<Trait id="Calculating" value="1"/>
+			<Trait id="Generosity" value="0"/>
+			<Trait id="Authoritarian" value="2"/>
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="arab_king"/>
+			<EquipmentSet id="arab_king_civ" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="rashidun_abu_bakr" name="{=rashidun_hero_rashidun_abu_bakr_name}Abu Bakr al-Siddiq" age="61" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.arab" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord">
+		<face>
+		<BodyProperties version="4" key="0015B80D8F14140C29739E296933E399B84974775C37456B898A9AA7829493C2007A560307B135470000000000000000000000004AFC40860000000042E43102"/></face>
+		<skills/>
+		<Traits>
+			<Trait id="BalancedFightingSkills" value="12"/>
+			<Trait id="Commander" value="15"/>
+			<Trait id="Politician" value="16"/>
+			<Trait id="Manager" value="15"/>
+			<Trait id="Mercy" value="1"/>
+			<Trait id="Honor" value="2"/>
+			<Trait id="Calculating" value="1"/>
+			<Trait id="Generosity" value="0"/>
+			<Trait id="Authoritarian" value="2"/>
+		</Traits>
+		<Equipments>
+			<EquipmentSet id="arab_king"/>
+			<EquipmentSet id="arab_king_civ" civilian="true"/>
+		</Equipments>
+	</NPCCharacter>
+<NPCCharacter id="mongol_padeshah_hachiun" name="{=mongol_padeshah_hachiun_name}Hachiun" age="36" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EAF28DE3C5A467137A8F05A0F22780603287896A82814A3AB9B0378A51E2800AF28030A2AFE8400000A000000000000000000000000000000000015542084"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_padeshah_temuge" name="{=mongol_padeshah_temuge_name}Temuge" age="34" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_padeshah_sochigel" name="{=mongol_padeshah_sochigel_name}Sochigel" age="61" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0023BC0FD114300D02AD820574C438A4BBE97B7B5466F91F997A9F96824EA58A008B8603087855680000000000000000000000004AFC4086000000002F0C1084"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lady"/><EquipmentSet id="mongol_lady_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_padeshah_belgutei" name="{=mongol_padeshah_belgutei_name}Belgutei" age="37" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EAF28DE3C5A467137A8F05A0F22780603287896A82814A3AB9B0378A51E2800AF28030A2AFE8400000A000000000000000000000000000000000015542084"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_padeshah_jochi" name="{=mongol_padeshah_jochi_name}Jochi" age="24" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_padeshah_chagatai" name="{=mongol_padeshah_chagatai_name}Chagatai" age="23" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EAF28DE3C5A467137A8F05A0F22780603287896A82814A3AB9B0378A51E2800AF28030A2AFE8400000A000000000000000000000000000000000015542084"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_padeshah_ogedei" name="{=mongol_padeshah_ogedei_name}Ögedei" age="20" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_padeshah_tolui" name="{=mongol_padeshah_tolui_name}Tolui" age="14" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_companion_jelme" name="{=mongol_companion_jelme_name}Jelme" age="50" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EAF28DE3C5A467137A8F05A0F22780603287896A82814A3AB9B0378A51E2800AF28030A2AFE8400000A000000000000000000000000000000000015542084"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_companion_boroqul" name="{=mongol_companion_boroqul_name}Boroqul" age="38" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_companion_qubilai" name="{=mongol_companion_qubilai_name}Qubilai Noyan" age="42" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EE80FCB2C00021E967B99BDDA67CAC37A02AEB199E63BDBEAA17A8FB6A3B400C626030C69D73D0000000000000000000000004AFC4086000000002B8C7086"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_companion_subutai" name="{=mongol_companion_subutai_name}Subutai" age="30" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_jalair_guun_ua" name="{=mongol_jalair_guun_ua_name}Gü’ün U’a" age="66" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EE80FCB2C00021E967B99BDDA67CAC37A02AEB199E63BDBEAA17A8FB6A3B400C626030C69D73D0000000000000000000000004AFC4086000000002B8C7086"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_jalair_buqa" name="{=mongol_jalair_buqa_name}Buqa" age="39" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EAF28DE3C5A467137A8F05A0F22780603287896A82814A3AB9B0378A51E2800AF28030A2AFE8400000A000000000000000000000000000000000015542084"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_jalair_bool" name="{=mongol_jalair_bool_name}Bo’ol" age="11" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_arulad_naqu_bayan" name="{=mongol_arulad_naqu_bayan_name}Naqu Bayan" age="68" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EE80FCB2C00021E967B99BDDA67CAC37A02AEB199E63BDBEAA17A8FB6A3B400C626030C69D73D0000000000000000000000004AFC4086000000002B8C7086"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_suldus_sorqan_shira" name="{=mongol_suldus_sorqan_shira_name}Sorqan Shira" age="67" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EE80FCB2C00021E967B99BDDA67CAC37A02AEB199E63BDBEAA17A8FB6A3B400C626030C69D73D0000000000000000000000004AFC4086000000002B8C7086"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_suldus_chimbay" name="{=mongol_suldus_chimbay_name}Chimbay" age="40" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EAF28DE3C5A467137A8F05A0F22780603287896A82814A3AB9B0378A51E2800AF28030A2AFE8400000A000000000000000000000000000000000015542084"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_suldus_qadaan" name="{=mongol_suldus_qadaan_name}Qa’daan" age="36" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0023BC0FD114300D02AD820574C438A4BBE97B7B5466F91F997A9F96824EA58A008B8603087855680000000000000000000000004AFC4086000000002F0C1084"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lady"/><EquipmentSet id="mongol_lady_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_jalair_muqali" name="{=mongol_jalair_muqali_name}Muqali" age="36" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_arulad_boorchu" name="{=mongol_arulad_boorchu_name}Bo’orchu" age="45" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="-1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="mongol_suldus_chilaun" name="{=mongol_suldus_chilaun_name}Chilaun" age="38" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EAF28DE3C5A467137A8F05A0F22780603287896A82814A3AB9B0378A51E2800AF28030A2AFE8400000A000000000000000000000000000000000015542084"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter>
+<NPCCharacter id="mongol_besud_jebe" name="{=mongol_besud_jebe_name}Jebe (Jirqoadai)" age="33" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="001EE80FCB2C00021E967B99BDDA67CAC37A02AEB199E63BDBEAA17A8FB6A3B400C626030C69D73D0000000000000000000000004AFC4086000000002B8C7086"/></face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
+</NPCCharacter><NPCCharacter id="norge_harald_fairhair" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=norge_hero_norge_harald_fairhair_name}Harald Fairhair" age="43" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0000040812B404CAF818CDADB5DA868C59ACAD4589D0FF002A7CA5674996A7CB00FEF6030FBDFBCE000000000000000000000000000000000000000033F49004"/>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="1"/>
+		<Trait id="Calculating" value="-1"/>
+		<Trait id="Generosity" value="-1"/>
+		<Trait id="Authoritarian" value="1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentRoster>
+			<equipment slot="Item0" id="Item.be_german_2h_axe_1"/>
+			<equipment slot="Item1" id="Item.be_german_throwing_axe_2"/>
+			<equipment slot="Item2" id="Item.be_german_throwing_axe_2"/>
+			<equipment slot="Head" id="Item.be_german_face_mask"/>
+			<equipment slot="Body" id="Item.be_germ_body_mail_long_noble"/>
+			<equipment slot="Leg" id="Item.be_campagimanica_1"/>
+			<equipment slot="Cape" id="Item.be_cape_bear"/>
+		</EquipmentRoster>
+		<EquipmentRoster civilian="true">
+			<equipment slot="Item0" id="Item.be_german_axe_3"/>
+			<equipment slot="Body" id="Item.be_thorsberg_safran_a"/>
+			<equipment slot="Leg" id="Item.be_german_campagi_orange"/>
+			<equipment slot="Cape" id="Item.be_cape_bear"/>
+		</EquipmentRoster>
+	</Equipments>
+</NPCCharacter>
+  <NPCCharacter id="norge_ulf_hrafnsson" skill_template="SkillSet.spc_tactician_skills" name="{=norge_hero_norge_ulf_hrafnsson_name}Ulf Hrafnsson" age="39" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord" face_mesh_cache="true">
+	<face>
+		<BodyProperties version="4" key="0008C002800014C1578692635887345FF1AF54649A5C47476686D6677276DEE800CAA6030C998799000000000000000000000000000000000000000057846082"/>
+	</face>
+	<skills/>
+	<Traits>
+		<Trait id="BalancedFightingSkills" value="12"/>
+		<Trait id="Commander" value="15"/>
+		<Trait id="Politician" value="14"/>
+		<Trait id="Manager" value="13"/>
+		<Trait id="Mercy" value="1"/>
+		<Trait id="Honor" value="-1"/>
+		<Trait id="Calculating" value="1"/>
+		<Trait id="Generosity" value="1"/>
+		<Trait id="Authoritarian" value="-1"/>
+	</Traits>
+	<Equipments>
+		<EquipmentSet id="nordic_lord"/>
+		<EquipmentSet id="nordic_lord_civ" civilian="true"/>
+	</Equipments>
+</NPCCharacter>
+  </NPCCharacters>

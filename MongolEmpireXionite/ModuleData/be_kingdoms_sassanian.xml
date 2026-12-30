@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Kingdoms>
+  <Kingdom id="sassanid_kingdom" owner="Hero.sassanid_lord_9_1" banner_key="11.71.71.4345.4345.764.764.1.0.0.502.9.9.550.550.764.764.1.1.0.506.9.9.105.170.671.671.1.1.45.513.9.9.85.210.653.653.1.1.45.506.9.9.105.170.857.857.1.1.225.513.9.9.85.210.875.875.1.1.225.506.9.9.105.170.858.672.1.1.-46.513.9.9.85.210.876.654.1.1.-46.506.9.9.105.170.669.856.1.1.134.513.9.9.85.210.651.874.1.1.134.503.9.9.50.50.764.764.1.1.134.500.9.9.85.85.764.764.1.1.0.500.9.9.92.92.764.764.1.1.0.500.9.9.100.100.764.764.1.1.0.503.9.9.50.50.864.764.1.1.134.503.9.9.50.50.664.764.1.1.134.503.9.9.50.50.762.663.1.1.224.503.9.9.50.50.765.863.1.1.224" primary_banner_color="0xff591645" secondary_banner_color="0xffe9a74d" color="FF591645" color2="FFe9a74d" culture="Culture.sassanid" settlement_banner_mesh="encounter_flag_a" flag_mesh="info_screen_flags_b" name="{=*}Sassanid Empire" short_name="{=*}Sassanids" title="{=*}Sassanid Empire" ruler_title="{=hwnp9abW}Shahanshah" text="{=*}Sasanian Empire officially Eranshahr 'Empire of the Iranians', was an Iranian empire that was founded and ruled by the House of Sasan from 224 to 651." initial_home_settlement="Settlement.town_east_ctesiphon">
+	<relationships>
+		<relationship kingdom="Kingdom.kushan_kingdom" value="-1" isAtWar="true"/>
+		<relationship kingdom="Kingdom.xionite_kingdom" value="-1" isAtWar="true"/>
+		<relationship kingdom="Kingdom.arran_kingdom" value="1" isAtWar="false"/>
+		<relationship kingdom="Kingdom.lakhmid_kingdom" value="1" isAtWar="false"/>
+	</relationships>
+	<policies>
+		<policy id="policy_noble_retinues"/>
+		<policy id="policy_castle_charters"/>
+		<policy id="policy_kings_mercenaries"/>
+		<policy id="policy_royal_guard"/>
+	</policies>
+</Kingdom>
+</Kingdoms>

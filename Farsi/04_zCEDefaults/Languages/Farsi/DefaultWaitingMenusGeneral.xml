@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="string">
+  <tags>
+    <tag language="Farsi"/>
+  </tags>
+  <strings>
+    <string id="DefaultWaitingMenusGeneral1" text="{?DAYS}{NUMBER_OF_DAYS} {?PLURAL}روز{?}روز{\?} است که {?ISCARAVAN}در {PARTY_NAME}{?}در اسارت {PARTY_NAME}{\?} هستی.{?}تو {?ISCARAVAN}در {PARTY_NAME}{?}در اسارت {PARTY_NAME}{\?} هستی.{\?}"/>
+    <string id="DefaultWaitingMenusGeneral2" text="{?DAYS}{NUMBER_OF_DAYS} {?PLURAL}روز{?}روز{\?} است که در {SETTLEMENT_NAME} زندانی هستی.{?}تو در {SETTLEMENT_NAME} زندانی هستی.{\?}&#13;&#10;&#13;&#10;در اسارت منتظری..."/>
+  </strings>
+</base>
