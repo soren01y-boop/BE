@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base type="string">
+  <tags>
+    <tag language="Farsi" />
+  </tags>
+  <strings>
+    <string id="AIInfluence_Settings" text="تنظیمات AI Influence"/>
+    <string id="AIInfluence_Group_Community" text="انجمن و پشتیبانی"/>
+    <string id="AIInfluence_JoinDiscord" text="دیسکورد؛ پشتیبانی و انجمن"/>
+    <string id="AIInfluence_JoinDiscord_Button" text="باز کردن دیسکورد"/>
+    <string id="AIInfluence_JoinDiscord_Content" text="پیوستن به دیسکورد"/>
+    <string id="AIInfluence_JoinDiscord_Hint" text="برای دریافت پشتیبانی، خبرهای تازه و گفت‌وگو با اعضای انجمن، به سرور دیسکورد ما بپیوندید."/>
+    <string id="AIInfluence_OpenBoosty" text="حمایت مالی در بوستی"/>
+    <string id="AIInfluence_OpenBoosty_Button" text="باز کردن بوستی"/>
+    <string id="AIInfluence_OpenBoosty_Content" text="رفتن به صفحهٔ بوستی"/>
+    <string id="AIInfluence_OpenBoosty_Hint" text="باز کردن صفحهٔ حمایت مالی مود AI Influence در بوستی، داخل مرورگر."/>
+    <string id="AIInfluence_OpenAfdian" text="حمایت مالی در افدیان"/>
+    <string id="AIInfluence_OpenAfdian_Button" text="باز کردن افدیان"/>
+    <string id="AIInfluence_OpenAfdian_Content" text="رفتن به صفحهٔ افدیان"/>
+    <string id="AIInfluence_OpenAfdian_Hint" text="باز کردن صفحهٔ حمایت مالی مود AI Influence در افدیان، داخل مرورگر."/>
+    <string id="AIInfluence_Group_General" text="تنظیمات عمومی"/>
+    <string id="AIInfluence_EnableModification" text="فعال‌سازی مود"/>
+    <string id="AIInfluence_EnableModification_Hint" text="قابلیت‌های مود AI Influence را روشن یا خاموش می‌کند."/>
+    <string id="AIInfluence_EnableNearbyNPCInitialization" text="راه‌اندازی خودکار شخصیت‌های غیرقابل‌بازیِ نزدیک بازیکن"/>
+    <string id="AIInfluence_EnableNearbyNPCInitialization_Hint" text="هر دو ساعت، شخصیت‌های غیرقابل‌بازیِ اطراف بازیکن را به‌طور خودکار راه‌اندازی می‌کند."/>
+    <string id="AIInfluence_EnableDebugLogging" text="فعال‌کردن ثبت گزارش خطایابی"/>
+    <string id="AIInfluence_EnableDebugLogging_Hint" text="پیام‌های مربوط به خطایابی را در یک فایل ذخیره می‌کند."/>
+    <string id="AIInfluence_ShowFpsDebugOverlay" text="نمایش اطلاعات خطایابی نرخ فریم"/>
+    <string id="AIInfluence_ShowFpsDebugOverlay_Hint" text="نمایش نرخ فریم، میزان بارِ وصله‌های هارمونی و زمان‌بندی تیک/به‌روزرسانی."/>
+    <string id="AIInfluence_ResetFpsPeaks" text="پاک‌کردن بیشترین مقادیر ثبت‌شدهٔ نرخ فریم"/>
+    <string id="AIInfluence_ResetFpsPeaks_Hint" text="بیشترین مقادیر ثبت‌شدهٔ فشار پردازشی در پنجرهٔ خطایابی نرخ فریم را پاک می‌کند."/>
+    <string id="AIInfluence_ContentEditorPort" text="درگاه ویرایشگر محتوا"/>
+    <string id="AIInfluence_ContentEditorPort_Hint" text="درگاهی که ویرایشگر محتوای داخل بازی از آن استفاده می‌کند."/>
+    <string id="AIInfluence_ContentEditor_MenuItem" text="تنظیمات AI Influence"/>
+    <string id="AIInfluence_ContentEditor_Title" text="تنظیمات AI Influence"/>
+    <string id="AIInfluence_ContentEditor_Description" text="ویرایشگر محتوا روی نشانی محلی اجرا شده و باید داخل همین پنجرهٔ بازی نمایش داده شود."/>
+    <string id="AIInfluence_ContentEditor_BrowserPlaceholder" text="در حال راه‌اندازی WebView2 داخلی..."/>
+    <string id="AIInfluence_ContentEditor_ServerRunning" text="سرور محلی فعال است"/>
+    <string id="AIInfluence_ContentEditor_ServerStopped" text="سرور محلی فعال نیست"/>
+    <string id="AIInfluence_ContentEditor_DisabledMod" text="ابتدا AI Influence را از بخش MCM فعال کنید."/>
+    <string id="AIInfluence_ContentEditor_DisabledNoCampaign" text="ویرایشگر محتوا فقط هنگام فعال‌بودن یک کارزار در دسترس است."/>
+    <string id="AIInfluence_ContentEditor_DisabledConversation" text="ویرایشگر محتوا هنگام گفت‌وگو روی نقشه در دسترس نیست."/>
+    <string id="AIInfluence_WebUi_ExclusiveFullscreenBlocked" text="رابط وب فقط در حالت پنجره‌ای یا تمام‌صفحهٔ بدون حاشیه در دسترس است. حالت نمایش را از تنظیمات تصویر تغییر دهید و دوباره امتحان کنید."/>
+    <string id="AIInfluence_WebUi_RuntimeMissing" text="Microsoft Edge WebView2 برای این پنجره لازم است، اما روی رایانهٔ شما نصب نیست."/>
+    <string id="AIInfluence_WebUi_LoaderMissing" text="فایل WebView2Loader.dll مود پیدا نشد (bin\Win64_Shipping_Client\runtimes\win-x64\native). AI Influence را همراه با همهٔ پوشه‌هایش دوباره نصب کنید."/>
+    <string id="AIInfluence_WebUi_RuntimeTitle" text="Microsoft Edge WebView2 لازم است"/>
+    <string id="AIInfluence_WebUi_RuntimeBody" text="پنجره‌های مود (دفتر خاطرات، گزارش رویدادهای جهان و ویرایشگر محتوا) با Microsoft Edge WebView2 نمایش داده می‌شوند، اما این مؤلفه روی رایانهٔ شما نصب نیست.&amp;#xA;&amp;#xA;می‌خواهید همین حالا نصبش کنید؟ مود نصب‌کنندهٔ رسمی مایکروسافت را اجرا می‌کند تا WebView2 را از اینترنت دریافت کند. ممکن است ویندوز اجازهٔ نصب بخواهد. پس از پایان نصب، پنجره را دوباره باز کنید؛ نیازی به اجرای دوبارهٔ بازی نیست."/>
+    <string id="AIInfluence_WebUi_RuntimeInstall" text="نصب"/>
+    <string id="AIInfluence_WebUi_RuntimeLater" text="فعلاً نه"/>
+    <string id="AIInfluence_WebUi_RuntimeDownloading" text="در حال اجرای نصب‌کنندهٔ Microsoft Edge WebView2..."/>
+    <string id="AIInfluence_WebUi_RuntimeInstalled" text="Microsoft Edge WebView2 نصب شد. پنجره را دوباره باز کنید."/>
+    <string id="AIInfluence_WebUi_RuntimeInstallFailed" text="نصب خودکار Microsoft Edge WebView2 انجام نشد. صفحهٔ دریافت آن در مرورگر باز می‌شود؛ Evergreen Bootstrapper را دانلود و نصب کنید، سپس پنجره را دوباره باز کنید."/>
+    <string id="AIInfluence_WebUi_OpenedInBrowser" text="پنجره در مرورگر شما باز شد. با کلیدهای Alt+Tab به آن بروید."/>
+    <string id="AIInfluence_WebUi_FallbackToBrowser" text="نمایش این پنجره روی بازی به‌دلیل خطای Microsoft Edge WebView2 ممکن نشد. از این پس پنجره‌های مود در مرورگر باز می‌شوند؛ با Alt+Tab به مرورگر بروید. برای بازگرداندن نمایش داخل بازی، فایل {FILE} را حذف کنید."/>
+    <string id="AIInfluence_WebUi_BrowserOpenFailed" text="بازکردن مرورگر ممکن نشد. این نشانی را خودتان در مرورگر باز کنید: {URL}"/>
+    <string id="AIInfluence_CampaignOverlay_NavigationBlocked" text="این صفحه در حال حاضر در دسترس نیست."/>
+  </strings>
+</base>
