@@ -2154,5 +2154,49 @@
     <string id="AIInfluence_Hosp_StateCourse" text="در حال درمان · {DAYS} روز دیگر"/>
     <string id="AIInfluence_Hosp_StateHeld" text="کنترل شده · {DAYS} روز دیگر"/>
     <string id="AIInfluence_Hosp_BlockedCourseEnd" text="دورهٔ درمان هنوز ادامه دارد؛ پس از پایان دوره و دوران نقاهت می‌توانید دورهٔ تازه‌ای بخرید."/>
+      <string id="AIInfluence_Hosp_HoldOnly" text="مراقبت اینجا فقط می‌تواند بیماری را مهار کند؛ برای درمان کامل به بیمارستان سطح {TIER} یا گیاه دارویی به‌اندازهٔ کافی قوی نیاز دارید."/>
+    <string id="AIInfluence_Hosp_HerbNoBetter" text="مراقبت اینجا به همان اندازه مؤثر و ارزان‌تر است."/>
+    <string id="AIInfluence_Bld_Hospital" text="بیمارستان"/>
+    <string id="AIInfluence_Bld_HospitalDesc" text="درمانگران، تخت‌های بستری و باغ گیاهان دارویی. سطح درمان شهر را تعیین می‌کند و هر روز گیاهان دارویی درمانی آماده می‌سازد."/>
+    <string id="AIInfluence_Bld_Infirmary" text="درمانگاه"/>
+    <string id="AIInfluence_Bld_InfirmaryDesc" text="درمانگرِ سلمانی و چند تخت بستری. سطح درمان قلعه را تعیین می‌کند و هر روز مقدار کمی گیاه دارویی درمانی آماده می‌سازد."/>
+    <string id="AIInfluence_Bld_HospitalLevel" text="سطح درمان {LEVEL}، درمانگر با مهارت پزشکی {DOCTOR}.{newline}گیاهان دارویی در روز: {HERBS}."/>
+    <string id="AIInfluence_Hosp_CareShort" text="گیاه دارویی معمولی موجود نیست: یک سطح پایین‌تر"/>
+    <string id="AIInfluence_Hosp_HerbStock" text="{NOTE} · موجودی: {COUNT}"/>
+    <string id="AIInfluence_Hosp_HerbLessThanBundle" text="کمتر از یک دسته: برای پیشگیری یک دستهٔ کامل لازم است"/>
+    <string id="AIInfluence_Hosp_HerbWaitTown" text="در انتظار رسیدن محموله ({TOWN})"/>
+    <string id="AIInfluence_Hosp_HerbOnlyTowns" text="در شهرها و قلعه‌ها فروخته می‌شوند"/>
+    <string id="AIInfluence_Hosp_HerbOut" text="تمام شده‌اند · حدود {DAYS} روز دیگر می‌رسند"/>
+    <string id="AIInfluence_Hosp_HerbCapital" text="فقط در پایتختی که بیمارستان سطح ۳ دارد"/>
+    <string id="AIInfluence_Hosp_HerbMadeBy" text="تولیدشده توسط بیمارستان سطح {LEVEL}"/>
+    <string id="AIInfluence_Hosp_HerbsRanOut" text="{HERB} تمام شده است؛ {COUNT} نفر بدون درمان مانده‌اند."/>
+    <string id="AIInfluence_Disease_Course" text="دورهٔ درمان"/>
+    <string id="AIInfluence_Disease_CourseHolds" text="دوره‌ای که فقط بیماری را مهار می‌کند"/>
+    <string id="AIInfluence_Hosp_Surgeon" text="درمانگر گروه: {NAME} · مهارت پزشکی {SKILL}"/>
+    <string id="AIInfluence_Hosp_TierValue" text="{NAME} · سطح {TIER} از ۴"/>
+    <string id="AIInfluence_Hosp_Tier" text="سطح {TIER}: {COUNT}"/>
+    <string id="AIInfluence_Hosp_Title" text="بیمارستان: {SETTLEMENT}"/>
+    <string id="AIInfluence_Hosp_TotalFor" text="مجموع هزینه برای {COUNT} نفر"/>
+    <string id="AIInfluence_Hosp_Total" text="مجموع"/>
+    <string id="AIInfluence_Hosp_TreatMarked" text="درمان افراد انتخاب‌شده"/>
+    <string id="AIInfluence_Hosp_Treat" text="درمان"/>
+    <string id="AIInfluence_Hosp_TroopsSick" text="{SICK} نفر بیمار از {TOTAL} نفر"/>
+    <string id="AIInfluence_Hosp_Troops" text="نیروها"/>
+    <string id="AIInfluence_Hosp_WhatToBuy" text="چه چیزی بخرید"/>
+    <string id="AIInfluence_Hosp_WhomToTreat" text="چه کسانی درمان شوند"/>
+    <string id="AIInfluence_Hosp_WorstChance" text="کمترین احتمال موفقیت روزانه: {PERCENT}٪"/>
+    <string id="AIInfluence_Hosp_Yes" text="بله"/>
+    <string id="AIInfluence_Hosp_YourParty" text="گروه شما"/>
+    <string id="AIInfluence_Hosp_You" text="شما"/>
+    <string id="AIInfluence_Hosp_SeasonValue" text="{SEASON} · خطر {RISK}"/>
+    <string id="AIInfluence_Hosp_NoCompanions" text="همراهی در نزدیکی نیست"/>
+    <string id="AIInfluence_Hosp_NoTroops" text="نیرویی وجود ندارد"/>
+    <string id="AIInfluence_Hosp_NoPrisoners" text="اسیری وجود ندارد"/>
+    <string id="AIInfluence_Hosp_PrevShort" text="+{BONUS}٪ به‌مدت {DAYS} روز"/>
+    <string id="AIInfluence_Hosp_SeasonLine" text="فصل: {SEASON} · خطر بیماری {RISK}"/>
+    <string id="AIInfluence_Item_Rose" text="گل سرخ"/>
+    <string id="AIInfluence_Item_Rose_Wilting" text="گل‌های سرخ"/>
+    <string id="AIInfluence_Item_Rose_Wilted" text="گل سرخ پژمرده"/>
+    <string id="AIInfluence_Item_RoseBouquet" text="گل‌های سرخ پژمرده"/>
   </strings>
 </base>
