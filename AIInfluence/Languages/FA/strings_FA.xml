@@ -834,5 +834,68 @@
     <string id="AIInfluence_DismissNPCMerc_NotOurMercenary" text="خاندان {NPC_NAME} در پادشاهی شما به‌عنوان مزدور خدمت نمی‌کند."/>
     <string id="AIInfluence_ReleaseNPCVassal_PlayerNotLeader" text="{NPC_NAME} می‌خواست از خدمت دست‌نشاندگی خارج شود، اما شما فرمانروای پادشاهی نیستید."/>
     <string id="AIInfluence_ReleaseNPCVassal_NotOurVassal" text="خاندان {NPC_NAME} دست‌نشاندهٔ شما نیست."/>
+      <string id="AIInfluence_SimpleDefendersArrived" text="مدافعان محلی برای کمک رسیدند!"/>
+    <string id="AIInfluence_MilitiaArrived" text="شبه‌نظامیان برای کمک رسیدند!"/>
+    <string id="AIInfluence_GuardsArrived" text="نگهبانان زبده برای دفاع از سکونتگاه رسیدند!"/>
+    <string id="AIInfluence_PlayerTroopsSummoned" text="«به نبرد! کنار من بایستید!»"/>
+    <string id="AIInfluence_PlayerAllTroopsSummoned" text="«جنگجویان، سلاح بردارید! پیروزی یا مرگ!»"/>
+    <string id="AIInfluence_PlayerAllTroopsSummonedWithReserve" text="«همهٔ نیروها، به‌سوی من! ({SPAWNED} نفر وارد نبرد شدند، {RESERVED} نفر در ذخیره‌اند)»"/>
+    <string id="AIInfluence_PlayerReserveReleasedWithRemaining" text="نیروهای کمکیِ ذخیره وارد نبرد شدند: {RELEASED} نفر. هنوز در ذخیره مانده‌اند: {RESERVED} نفر."/>
+    <string id="AIInfluence_PlayerReserveReleasedAll" text="نیروهای کمکیِ ذخیره وارد نبرد شدند: {RELEASED} نفر."/>
+    <string id="AIInfluence_PlayerReserveWaiting" text="فعلاً جایی برای ورود نیروی کمکی نیست. تعداد افراد منتظر در ذخیره: {RESERVED}."/>
+    <string id="AIInfluence_CannotLeaveDuringCombat" text="هنگام نبرد نمی‌توانید سکونتگاه را ترک کنید! برای فرار باید از مرز نقشه عبور کنید."/>
+    <string id="AIInfluence_CannotRetreatEnemyNear" text="تا وقتی دشمنان نزدیک شما هستند، نمی‌توانید عقب‌نشینی کنید!"/>
+    <string id="AIInfluence_CannotEnterLocationDuringCombat" text="هنگام نبرد نمی‌توانید وارد مکان‌های مختلف شوید!"/>
+    <string id="AIInfluence_EscapePenaltyTitle" text="عقب‌نشینی به بهای سنگین"/>
+    <string id="AIInfluence_EscapePenaltyLine1" text="توانستید از سکونتگاه خارج شوید، اما {LOST_TROOPS} نفر برای پوشش عقب‌نشینی شما ماندند و جان باختند."/>
+    <string id="AIInfluence_EscapePenaltyLine2" text="{NEARBY} نفر از مجموع {TOTAL} جنگجو ({RATIO}٪) همراه شما خارج شدند."/>
+    <string id="AIInfluence_SummonTroopsHint_1" text="می‌توانید نیروهای خود را فرا بخوانید:"/>
+    <string id="AIInfluence_SummonTroopsHint_2" text="CTRL + X — فراخواندن ۱۰ جنگجو به نزدیکی شما."/>
+    <string id="AIInfluence_SummonTroopsHint_3" text="CTRL + ALT + X — فراخواندن همهٔ نیروهایی که می‌توانند از حاشیهٔ سکونتگاه وارد شوند."/>
+    <string id="AIInfluence_SummonTroops_NoTroopsAvailable" text="هیچ نیرویی برای فراخواندن ندارید."/>
+    <string id="AIInfluence_SummonTroops_NoMoreTroops" text="نیروی دیگری برای فراخواندن باقی نمانده است."/>
+    <string id="AIInfluence_SummonTroops_FollowModeHint" text="راهنما: Backspace — منوی فرمان‌ها، مانند نبردها؛ ۱ تا ۸ — انتخاب گروه‌ها (۰ برای همه)، F1 تا F8 — صدور فرمان."/>
+    <string id="AIInfluence_SummonTroops_FormationsReady" text="آماده: {COUNT} آرایش نظامی آمادهٔ دریافت فرمان هستند."/>
+    <string id="AIInfluence_PlayerEvacuatedAfterKnockout" text="در جریان نبرد بیهوش شدید، اما افرادتان شما را از درگیری بیرون کشیدند و نجات دادند تا اسیر نشوید."/>
+    <string id="AIInfluence_PlayerEvacuated_Title" text="شما را از میدان نبرد بیرون کشیدند"/>
+    <string id="AIInfluence_PlayerCapturedAfterKnockout" text="هنگام حمله بیهوش شدید. در مدتی که بیهوش بودید، مدافعان {SETTLEMENT} شما را اسیر کردند و به {PRISON_SETTLEMENT} بردند."/>
+    <string id="AIInfluence_PlayerCaptured_Title" text="شما اسیر شدید"/>
+    <string id="AIInfluence_SettlementCombat_Retry" text="[AI Influence] تحلیل نبرد در سکونتگاه ناموفق بود (تلاش {current} از {max}). تلاش دوباره پس از {seconds} ثانیه."/>
+    <string id="AIInfluence_SettlementCombat_Failed" text="[AI Influence] تحلیل نبرد در سکونتگاه پس از همهٔ تلاش‌ها ناموفق ماند. دوباره نبرد را آغاز کنید."/>
+    <string id="AIInfluence_PlayerStanceTitle" text="موضع شما در این درگیری"/>
+    <string id="AIInfluence_PlayerStanceDesc" text="شما آغازگر این درگیری نبودید. طرف کدام گروه را می‌گیرید یا کنار می‌مانید؟ (مهاجمان: {aggressor}، مدافعان: {defender})"/>
+    <string id="AIInfluence_StanceUnknownAggressor" text="مهاجمان"/>
+    <string id="AIInfluence_StanceUnknownDefender" text="مدافعان"/>
+    <string id="AIInfluence_StanceNeutral" text="بی‌طرف ماندن"/>
+    <string id="AIInfluence_StanceNeutralHint" text="آشکارا وارد درگیری دیگران نمی‌شوید."/>
+    <string id="AIInfluence_StanceDefenders" text="طرف {NAME} را گرفتن"/>
+    <string id="AIInfluence_StanceDefendersHint" text="در کنار مدافع و متحدانش بجنگید."/>
+    <string id="AIInfluence_StanceAggressors" text="طرف {NAME} را گرفتن"/>
+    <string id="AIInfluence_StanceAggressorsHint" text="در کنار مهاجم و متحدانش بجنگید."/>
+    <string id="AIInfluence_StanceAppliedNeutral" text="بی‌طرف می‌مانید."/>
+    <string id="AIInfluence_StanceAppliedDefenders" text="برای {NAME} می‌جنگید."/>
+    <string id="AIInfluence_StanceAppliedAggressors" text="برای {NAME} می‌جنگید."/>
+    <string id="AIInfluence_DefendersGeneric" text="مدافعان"/>
+    <string id="AIInfluence_AggressorsGeneric" text="مهاجمان"/>
+    <string id="AIInfluence_KingdomAction_HireMercenary" text="{KINGDOM_LEADER} شما را به‌عنوان مزدور در {KINGDOM} استخدام کرد! روزانه {GOLD} طلا دریافت خواهید کرد. دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_OfferVassalage" text="{KINGDOM_LEADER} شما را دست‌نشاندهٔ {KINGDOM} کرد! از این پس می‌توانید در تصمیم‌های پادشاهی رأی بدهید و صاحب تیول شوید. دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_DismissMercenary" text="{KINGDOM_LEADER} شما را از خدمت مزدوری در {KINGDOM} آزاد کرد. از این پس آزاد هستید و به هیچ‌کس خدمت نمی‌کنید. دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_DismissVassal" text="{KINGDOM_LEADER} شما را از سوگند دست‌نشاندگی به {KINGDOM} آزاد کرد! دیگر دست‌نشانده نیستید. دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_JoinPlayerClan" text="{NPC_NAME} به خاندان شما پیوست! دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_JoinPlayerClan_Family" text="{NPC_NAME} قول داد به شما خدمت کند! دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_JoinPlayerKingdomMerc" text="خاندان {NPC_NAME} به‌عنوان مزدور به پادشاهی شما، {KINGDOM}، پیوست! دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_JoinPlayerKingdom" text="خاندان {NPC_NAME} به پادشاهی شما، {KINGDOM}، سوگند دست‌نشاندگی یاد کرد! دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_HireMercenaryClan" text="خاندان {NPC_NAME} به‌عنوان مزدور به پادشاهی شما، {KINGDOM}، پیوست! دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_KickFromClan" text="{LEADER}، {TARGET} را از خاندان شما اخراج کرد. دلیل: {REASON}"/>
+    <string id="AIInfluence_ReleasePrisoner" text="{CAPTOR}، {PRISONER} را آزاد کرد."/>
+    <string id="AIInfluence_ReleasePrisoner_You" text="شما {PRISONER} را آزاد کردید."/>
+    <string id="AIInfluence_KingdomAction_KickFromClan_Observer" text="{LEADER}، {TARGET} را از خاندان {CLAN} اخراج کرد. دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_DismissNPCMercenary" text="خاندان {NPC_NAME} خدمت مزدوری در پادشاهی شما را ترک کرد. دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_ReleaseNPCVassal" text="خاندان {NPC_NAME} از سوگند دست‌نشاندگی به {KINGDOM} آزاد شد. اکنون مستقل است. دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_TransferKingdom_NPCToPlayer" text="{OLD_RULER} فرمانروایی {KINGDOM} را به شما واگذار کرد! اکنون شما فرمانروا هستید. دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_TransferKingdom_PlayerToNPC" text="شما فرمانروایی {KINGDOM} را به {NEW_RULER} واگذار کردید! اکنون او فرمانرواست. دلیل: {REASON}"/>
+    <string id="AIInfluence_TransferKingdom_NoClan" text="{NPC_NAME} می‌خواست پادشاهی را به شما واگذار کند، اما شما خاندانی ندارید."/>
+    <string id="AIInfluence_TransferKingdom_NotInKingdom" text="{NPC_NAME} می‌خواست پادشاهی را به شما واگذار کند، اما عضو {KINGDOM} نیستید."/>
+    <string id="AIInfluence_TransferKingdom_LowTier" text="{NPC_NAME} می‌خواست پادشاهی را به شما واگذار کند، اما خاندان شما اعتبار کافی برای فرمانروایی ندارد. خاندان شما باید در میان اشراف به احترام و جایگاه بالاتری برسد."/>
   </strings>
 </base>
