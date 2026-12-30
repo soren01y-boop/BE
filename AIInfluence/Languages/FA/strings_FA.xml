@@ -1346,5 +1346,56 @@
     <string id="AIInfluence_str_died_of_disease" text="در روز {DAY_OF_YEAR} از سال {YEAR}، {NAME} بر اثر بیماری {DISEASE_NAME} {?NAME.GENDER}درگذشت{?}درگذشت{\?}."/>
     <string id="AIInfluence_HeroDiedFromDisease" text="{VICTIM.NAME} بر اثر {DISEASE_NAME} درگذشت. خانواده و دوستان {?VICTIM.GENDER}او{?}او{\?} را به یاد خواهند داشت."/>
     <string id="AIInfluence_HeroDiedFromDiseaseEnc" text="{VICTIM.LINK} بر اثر {DISEASE_NAME} درگذشت."/>
+      <string id="AIInfluence_DiseaseObituary" text="{?CHARACTER.GENDER}او{?}او{\?} در سال {YEAR}، در سن {CHARACTER.AGE} سالگی بر اثر {DISEASE_NAME} درگذشت. از {?CHARACTER.GENDER}او{?}او{\?} به‌عنوان {REPUTATION} یاد می‌شد."/>
+    <string id="AIInfluence_Disease_EventTitle" text=" {NAME}"/>
+    <string id="AIInfluence_Disease_NoData" text="اطلاعاتی دربارهٔ بیماری وجود ندارد"/>
+    <string id="AIInfluence_Disease_Severity" text="شدت بیماری"/>
+    <string id="AIInfluence_Disease_Progress" text="روند پیشرفت"/>
+    <string id="AIInfluence_Disease_RetreatmentRecommended" text="درمان دوباره توصیه می‌شود"/>
+    <string id="AIInfluence_Disease_Effects" text="تأثیرها"/>
+    <string id="AIInfluence_Disease_PhysicalSkills" text="مهارت‌های جسمی"/>
+    <string id="AIInfluence_Disease_CombatDamage" text="آسیب در نبرد"/>
+    <string id="AIInfluence_Disease_CombatSpeed" text="سرعت حمله/حرکت"/>
+    <string id="AIInfluence_Disease_Accuracy" text="نشانه‌گیری"/>
+    <string id="AIInfluence_Disease_Defense" text="دفاع"/>
+    <string id="AIInfluence_Disease_MapSpeed" text="سرعت گروه روی نقشه"/>
+    <string id="AIInfluence_Disease_Morale" text="روحیه"/>
+    <string id="AIInfluence_Disease_TroopInfection" text="سرایت بیماری به نیروها"/>
+    <string id="AIInfluence_Disease_InfectedCount" text="تعداد مبتلایان"/>
+    <string id="AIInfluence_Disease_AvgProgress" text="میانگین پیشرفت بیماری"/>
+    <string id="AIInfluence_Disease_ByTier" text="توزیع بر اساس رده"/>
+    <string id="AIInfluence_Disease_TierSoldiers" text="ردهٔ {TIER}: {COUNT} سرباز"/>
+    <string id="AIInfluence_DiseaseInfo" text="اطلاعات بیماری‌ها"/>
+    <string id="AIInfluence_TreatPlayer" text="درمان بازیکن"/>
+    <string id="AIInfluence_TreatCompanions" text="درمان همراهان ({COUNT})"/>
+    <string id="AIInfluence_TreatTroops" text="درمان نیروها ({INFECTED} از {TOTAL} نفر مبتلا)"/>
+    <string id="AIInfluence_Prevention" text="پیشگیری از بیماری"/>
+    <string id="AIInfluence_HospitalMenuTitle" text="بیمارستان — {SETTLEMENT_NAME}"/>
+    <string id="AIInfluence_HospitalLeave" text="بازگشت"/>
+    <string id="AIInfluence_TreatTroopsSimple" text="درمان نیروها"/>
+    <string id="AIInfluence_PlayerSick" text="بیمار ({COUNT} بیماری)"/>
+    <string id="AIInfluence_OverviewTroopStatus" text="نیروها: {INFECTED} از {TOTAL} نفر مبتلا"/>
+    <string id="AIInfluence_TreatmentQuality" text="کیفیت درمان"/>
+    <string id="AIInfluence_QualityExcellent" text="عالی"/>
+    <string id="AIInfluence_QualityGood" text="خوب"/>
+    <string id="AIInfluence_QualityAverage" text="متوسط"/>
+    <string id="AIInfluence_QualityLow" text="ضعیف"/>
+    <string id="AIInfluence_YourDiseases" text="بیماری‌های شما"/>
+    <string id="AIInfluence_YouAreHealthy" text="سالم هستید."/>
+    <string id="AIInfluence_YourTroopsHealthy" text="نیروهای شما سالم هستند."/>
+    <string id="AIInfluence_DiseaseInfoTitle" text="اطلاعات بیماری‌ها"/>
+    <string id="AIInfluence_Close" text="بستن"/>
+    <string id="AIInfluence_Treat" text="درمان"/>
+    <string id="AIInfluence_TreatmentStarted" text="درمان آغاز شد."/>
+    <string id="AIInfluence_YourGold" text="طلای شما: {GOLD}"/>
+    <string id="AIInfluence_Gold" text="طلا"/>
+    <string id="AIInfluence_UnderTreatment" text=" (در حال درمان)"/>
+    <string id="AIInfluence_SelectDiseaseToTreat" text="بیماری موردنظر برای درمان را انتخاب کنید:"/>
+    <string id="AIInfluence_SelectCompanionToTreat" text="همراه موردنظر برای درمان را انتخاب کنید:"/>
+    <string id="AIInfluence_NoSickCompanions" text="هیچ همراه بیماری وجود ندارد."/>
+    <string id="AIInfluence_CompanionTreatmentStarted" text="درمان {NAME} آغاز شد ({METHOD})."/>
+    <string id="AIInfluence_StandardTreatment" text="درمان استاندارد"/>
+    <string id="AIInfluence_TreatmentStartedGeneral" text="درمان آغاز شد ({METHOD})."/>
+    <string id="AIInfluence_TreatmentFailed" text="درمان ناموفق بود (شاید طلای کافی ندارید؟)"/>
   </strings>
 </base>
