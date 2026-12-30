@@ -624,5 +624,85 @@
     <string id="AIInfluence_KingdomAction_RejectPeace" text="{KINGDOM} پیشنهاد صلح را رد کرد! دلیل: {REASON}"/>
     <string id="AIInfluence_KingdomAction_ProposeAlliance" text="{KINGDOM} پیشنهاد اتحاد داد! دلیل: {REASON}"/>
     <string id="AIInfluence_KingdomAction_AcceptAlliance" text="{KINGDOM} پیشنهاد اتحاد با {PLAYER_KINGDOM} را پذیرفت!"/>
+      <string id="AIInfluence_KingdomAction_RejectAlliance" text="{KINGDOM} پیشنهاد اتحاد را رد کرد! دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_BreakAlliance" text="{KINGDOM} اتحاد خود را با {PLAYER_KINGDOM} برهم زد! دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_ClanWar" text="خاندان {CLAN} به خاندان {TARGET_CLAN} اعلان جنگ کرد! دلیل: {REASON}"/>
+    <string id="AIInfluence_KingdomAction_ClanPeace" text="خاندان {CLAN} و خاندان {TARGET_CLAN} صلح کردند. دلیل: {REASON}"/>
+    <string id="AIInfluence_Group_Debug" text="خطایابی"/>
+    <string id="AIInfluence_Debug_SaveData" text="ذخیرهٔ همهٔ داده‌ها"/>
+    <string id="AIInfluence_Debug_SaveData_Hint" text="همهٔ داده‌های دیپلماتیک را به‌اجبار در فایل‌ها ذخیره می‌کند."/>
+    <string id="AIInfluence_Debug_ClearData" text="پاک‌کردن داده‌های ذخیرهٔ فعلی"/>
+    <string id="AIInfluence_Debug_ClearData_Hint" text="همهٔ داده‌های دیپلماتیک را از فایل ذخیرهٔ فعلی پاک می‌کند. اگر اطلاعات ذخیره خراب شده‌اند، از این گزینه استفاده کنید."/>
+    <string id="AIInfluence_Debug_ShowSaveInfo" text="نمایش اطلاعات پوشهٔ ذخیره"/>
+    <string id="AIInfluence_Debug_ShowSaveInfo_Hint" text="مسیر پوشهٔ ذخیره و شناسهٔ منحصربه‌فرد بازی (UniqueGameId) را در گزارش‌ها نمایش می‌دهد."/>
+    <string id="AIInfluence_WorkshopBought" text="کارگاه {WORKSHOP_NAME} را از {NPC_NAME} به قیمت {PRICE} دینار خریدید."/>
+    <string id="AIInfluence_WorkshopInsufficientFunds" text="برای خرید {WORKSHOP_NAME} پول کافی ندارید! شما {PLAYER_GOLD} دینار دارید، اما {AGREED_PRICE} دینار لازم است."/>
+    <string id="AIInfluence_WorkshopTransactionFailed" text="معامله انجام نشد: {ERROR_MESSAGE}"/>
+    <string id="AIInfluence_Group_NPCInitiative" text="ابتکار عمل شخصیت‌ها"/>
+    <string id="AIInfluence_Group_Technical" text="تنظیمات فنی"/>
+    <string id="AIInfluence_EnableNPCInitiative" text="فعال‌کردن سیستم ابتکار عمل شخصیت‌ها"/>
+    <string id="AIInfluence_EnableNPCInitiative_Hint" text="کلید اصلی همهٔ قابلیت‌های این بخش است: نامه‌ها و درخواست‌های گفت‌وگو از سوی شخصیت‌ها، نزدیک‌شدن لردها به شما روی نقشه، آغاز گفت‌وگو از سوی لردهای دشمن و نامه‌هایی که شما برای شخصیت‌ها می‌فرستید (تا وقتی این گزینه خاموش است، پاسخ نامه‌ها در انتظار می‌ماند). نامه‌هایی که شخصیت‌ها پس از دیدار خارج از صحنه با شخصیت دیگری برای شما می‌نویسند، به این گزینه وابسته نیستند؛ آن‌ها را از «تبادل اطلاعات میان شخصیت‌ها» در بخش «خبرها و اطلاعات» فعال کنید."/>
+    <string id="AIInfluence_NPCInitiativeBaseChance" text="احتمال پایهٔ دریافت نامه (%)"/>
+    <string id="AIInfluence_NPCInitiativeBaseChance_Hint" text="هر سه روز، حداکثر یک شخصیت خودش با شما ارتباط می‌گیرد. هر شخصیت این احتمال را به‌علاوهٔ امتیازهای افزودهٔ زیر امتحان می‌کند تا یکی موفق شود. شخصیت‌های دور از شما نامه را با پیک می‌فرستند؛ همراهان یا لردهایی که در گروه یا ارتش شما هستند، به‌جای نامه درخواست گفت‌وگو می‌کنند. فقط شخصیت‌هایی در این بررسی شرکت می‌کنند که دست‌کم ۱۰ بار با آن‌ها صحبت کرده باشید؛ نامه را هم فقط کسانی می‌نویسند که پذیرفته‌اند برای شما نامه بفرستند. خود شخصیت در گفت‌وگو این تصمیم را می‌گیرد و در ویرایشگر محتوا گزینهٔ «برای بازیکن نامه می‌فرستد» دارد. نامه‌هایی که شخصیت‌ها پس از دیدار خارج از صحنه با دیگران می‌نویسند، به این احتمال وابسته نیستند؛ برای آن‌ها به «تبادل اطلاعات میان شخصیت‌ها» در بخش «خبرها و اطلاعات» مراجعه کنید. مقدار پیش‌فرض: ۳٪."/>
+    <string id="AIInfluence_NPCInitiativeFriendlyBonus" text="امتیاز اضافه برای رابطهٔ دوستانه (%)"/>
+    <string id="AIInfluence_NPCInitiativeFriendlyBonus_Hint" text="این مقدار به احتمال نامه‌فرستادن شخصیتی اضافه می‌شود که رابطه‌اش با شما بیشتر از ۲۰ باشد. مقدار پیش‌فرض: ۲٪."/>
+    <string id="AIInfluence_NPCInitiativeHostileBonus" text="امتیاز اضافه برای رابطهٔ خصمانه (%)"/>
+    <string id="AIInfluence_NPCInitiativeHostileBonus_Hint" text="این مقدار به احتمال نامه‌فرستادن شخصیتی اضافه می‌شود که رابطه‌اش با شما کمتر از ۲۰- باشد. مقدار پیش‌فرض: ۱٪."/>
+    <string id="AIInfluence_NPCInitiativeRomanceBonus" text="امتیاز اضافه برای علاقهٔ عاشقانه (%)"/>
+    <string id="AIInfluence_NPCInitiativeRomanceBonus_Hint" text="این مقدار به احتمال نامه‌فرستادن شخصیتی اضافه می‌شود که سطح علاقهٔ عاشقانه‌اش بیشتر از ۵۰ باشد. مقدار پیش‌فرض: ۲٪."/>
+    <string id="AIInfluence_NPCInitiativeFamiliarityBonus" text="امتیاز اضافه برای آشنایی (%)"/>
+    <string id="AIInfluence_NPCInitiativeFamiliarityBonus_Hint" text="این مقدار به احتمال نامه‌فرستادن شخصیتی اضافه می‌شود که بیش از ۱۰ بار با او صحبت کرده باشید؛ پیش از ۱۰ گفت‌وگو، شخصیت خودش سراغ شما نمی‌آید. مقدار پیش‌فرض: ۲٪."/>
+    <string id="AIInfluence_NPCInitiativePartyBonus" text="امتیاز اضافه برای عضویت در گروه (%)"/>
+    <string id="AIInfluence_NPCInitiativePartyBonus_Hint" text="این مقدار به احتمال اقدام همراه یا لردی که در گروه یا ارتش شماست اضافه می‌شود. آن‌ها نامه نمی‌فرستند و به‌جایش درخواست گفت‌وگو می‌کنند. مقدار پیش‌فرض: ۲٪."/>
+    <string id="AIInfluence_NPCInitiativeLongTimeSinceContactBonus" text="امتیاز اضافه برای مدت طولانی بدون تماس (%)"/>
+    <string id="AIInfluence_NPCInitiativeLongTimeSinceContactBonus_Hint" text="این مقدار به احتمال نامه‌فرستادن شخصیتی اضافه می‌شود که بیش از ۲۰ روز با او صحبت نکرده‌اید. مقدار پیش‌فرض: ۴٪."/>
+    <string id="AIInfluence_LetterMinResponseLength" text="حداقل طول نامه"/>
+    <string id="AIInfluence_LetterMinResponseLength_Hint" text="کوتاه‌ترین نامه‌ای که از هوش مصنوعی درخواست می‌شود؛ هم نامه‌ای که شخصیت برای شما می‌فرستد و هم پاسخ او به نامهٔ شما (۰ تا ۱۵۰۰ نویسه). مقدار پیش‌فرض: ۱۰."/>
+    <string id="AIInfluence_LetterMaxResponseLength" text="حداکثر طول نامه"/>
+    <string id="AIInfluence_LetterMaxResponseLength_Hint" text="بلندترین نامه‌ای که از هوش مصنوعی درخواست می‌شود؛ هم نامه‌ای که شخصیت برای شما می‌فرستد و هم پاسخ او به نامهٔ شما (۰ تا ۱۵۰۰ نویسه). اگر حداقل از حداکثر بیشتر باشد، مقدار حداکثر ملاک قرار می‌گیرد. مقدار پیش‌فرض: ۵۰۰."/>
+    <string id="AIInfluence_EnableBirthLetters" text="نامه‌های خویشاوندان دربارهٔ تولد فرزند"/>
+    <string id="AIInfluence_EnableBirthLetters_Hint" text="وقتی صاحب فرزند می‌شوید، خویشاوندان نزدیک به‌محض رسیدن خبر برایتان نامه می‌فرستند: والد دیگر کودک، اگر هنگام تولد کنار شما نبوده باشد؛ پدربزرگ‌ها و مادربزرگ‌های کودک؛ خواهر و برادرهای شما و فرزندان بزرگسالتان. برای هر تولد حداکثر ۴ نامه می‌رسد. این نامه‌ها حتی وقتی «ابتکار عمل شخصیت‌ها» خاموش است یا شخص معمولاً برای شما نامه نمی‌نویسد هم ارسال می‌شوند. مقدار پیش‌فرض: روشن."/>
+    <string id="AIInfluence_InitiativeTitle" text="{NPC_NAME} می‌خواهد با شما صحبت کند"/>
+    <string id="AIInfluence_InitiativeMessage" text="{NPC_NAME} به شما نزدیک می‌شود و می‌خواهد دربارهٔ موضوعی صحبت کند."/>
+    <string id="AIInfluence_AcceptTalk" text="صحبت‌کردن"/>
+    <string id="AIInfluence_DeclineTalk" text="فعلاً نه"/>
+    <string id="AIInfluence_NPCWillSendLetters" text="{NPC_NAME} از این پس برای شما نامه خواهد فرستاد."/>
+    <string id="AIInfluence_NPCWillNotSendLetters" text="{NPC_NAME} دیگر برای شما نامه نخواهد فرستاد."/>
+    <string id="AIInfluence_MessengerTitle" text="پیک از طرف {NPC_NAME}"/>
+    <string id="AIInfluence_MessengerTitleTo" text="پیک به مقصد {NPC_NAME}"/>
+    <string id="AIInfluence_MessengerMessage" text="پیکی با این پیام به شما رسیده است:\n\n{MESSAGE}"/>
+    <string id="AIInfluence_MessengerAcknowledge" text="بستن"/>
+    <string id="AIInfluence_MessengerArriving" text="پیکِ {NPC_NAME} با پیامی در راه است..."/>
+    <string id="AIInfluence_MessengerReadyToSend" text="پیک آماده است پیام شما را به {NPC_NAME} برساند."/>
+    <string id="AIInfluence_MessengerDeparted" text="پیک تعظیم می‌کند و راه بازگشت را در پیش می‌گیرد."/>
+    <string id="AIInfluence_InitiativeDeclined" text="{NPC_NAME} کمی ناامید به نظر می‌رسد، اما با درک شرایط سر تکان می‌دهد."/>
+    <string id="AIInfluence_SendMessengerSimple" text="فرستادن پیک"/>
+    <string id="AIInfluence_SendMessengerTo" text="فرستادن پیک به‌سوی {NPC_NAME}"/>
+    <string id="AIInfluence_TavernMessengerInfo" text="می‌خواهید پیکی را نزد {NPC_NAME} بفرستید.\n\nپیک نامهٔ شما را می‌رساند و اگر گیرنده تصمیم بگیرد پاسخ بدهد، جواب را هم برایتان می‌آورد.\n\nهزینه: {COST} دینار"/>
+    <string id="AIInfluence_MessengerHintEnough" text="پیک برای این سفر {COST} دینار از شما می‌گیرد."/>
+    <string id="AIInfluence_MessengerHintNotEnough" text="هزینهٔ سفر {COST} دینار است، اما طلای کافی ندارید."/>
+    <string id="AIInfluence_WriteMessage" text="نوشتن پیام برای {NPC_NAME}"/>
+    <string id="AIInfluence_MessageDialog_LastResponse" text="آخرین پیام از طرف {NPC_NAME}:"/>
+    <string id="AIInfluence_MessageDialog_LastInteraction" text="آخرین بار {DAYS} روز پیش با هم صحبت کردید."/>
+    <string id="AIInfluence_MessageDialog_LastInteraction_Never" text="آخرین گفت‌وگو: هرگز"/>
+    <string id="AIInfluence_SendLetter" text="ارسال"/>
+    <string id="AIInfluence_Cancel" text="لغو"/>
+    <string id="AIInfluence_EmptyMessage" text="باید چیزی در نامه بنویسید."/>
+    <string id="AIInfluence_NotEnoughGold" text="برای فرستادن پیک طلای کافی ندارید."/>
+    <string id="AIInfluence_MessengerSent" text="پیک شما برای رساندن پیام به {NPC_NAME} راه افتاد. زمان تقریبی رسیدن: {HOURS} ساعت."/>
+    <string id="AIInfluence_MessengerCancelled" text="تصمیم گرفتید پیام را نفرستید."/>
+    <string id="AIInfluence_MessengerCostPerDistance" text="هزینهٔ پیک به‌ازای هر واحد فاصله"/>
+    <string id="AIInfluence_MessengerCostPerDistance_Hint" text="برای فرستادن نامه به یک شخصیت غیرقابل‌بازی، از جمله پاسخ به نامهٔ او، به‌ازای هر ۱٫۰ واحد فاصله روی نقشه چند دینار می‌پردازید (حداقل ۵۰ دینار). شخصیت‌ها برای نامه‌هایی که به شما می‌فرستند پولی نمی‌پردازند. مقدار پیش‌فرض: ۱۵ دینار."/>
+    <string id="AIInfluence_MessengerDeliveryHoursPerDistance" text="زمان تحویل به‌ازای هر واحد فاصله"/>
+    <string id="AIInfluence_MessengerDeliveryHoursPerDistance_Hint" text="مدت‌زمانی که نامهٔ شما به شخصیت می‌رسد و پاسخ او برمی‌گردد: با مقدار ۱٫۰، پیک در هر ساعت ۱۰ واحد فاصله روی نقشه طی می‌کند؛ مقدار ۲٫۰ یعنی زمان سفر دو برابر می‌شود. مقدار پیش‌فرض: ۱٫۰."/>
+    <string id="AIInfluence_InitiativeFailed" text="{NPC_NAME} مردد به نظر می‌رسد و کمی کنار می‌رود..."/>
+    <string id="AIInfluence_NPCApproaching" text="{NPC_NAME} به شما نزدیک می‌شود... (پیام به هوش مصنوعی ارسال شد؛ پس از دریافت پاسخ، گفت‌وگو خودکار باز می‌شود)"/>
+    <string id="AIInfluence_ConversationStartFailed" text="شروع گفت‌وگو ممکن نشد"/>
+    <string id="AIInfluence_SendMessengerMenu" text="فرستادن پیک"/>
+    <string id="AIInfluence_SelectMessengerRecipient" text="انتخاب شخصیت برای فرستادن پیک"/>
+    <string id="AIInfluence_NoNPCsAvailable" text="هیچ شخصیت در دسترسی نیست که بیش از ۵ تعامل با او داشته باشید."/>
+    <string id="AIInfluence_SelectRecipientDone" text="انتخاب"/>
+    <string id="AIInfluence_Group_DebugTools" text="ابزارهای خطایابی"/>
+    <string id="AIInfluence_ExportPlayerAppearance" text="خروجی‌گرفتن از اطلاعات ظاهر بازیکن"/>
   </strings>
 </base>
