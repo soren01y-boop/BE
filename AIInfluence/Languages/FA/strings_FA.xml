@@ -1344,7 +1344,7 @@
     <string id="AIInfluence_Disease_TroopsRecovered" text="نیروهای شما کاملاً بهبود پیدا کردند."/>
     <string id="AIInfluence_LordDeathFromDisease" text="{HERO_NAME} بر اثر {DISEASE_NAME} درگذشت."/>
     <string id="AIInfluence_str_died_of_disease" text="در روز {DAY_OF_YEAR} از سال {YEAR}، {NAME} بر اثر بیماری {DISEASE_NAME} {?NAME.GENDER}درگذشت{?}درگذشت{\?}."/>
-    <string id="AIInfluence_HeroDiedFromDisease" text="{VICTIM.NAME} بر اثر {DISEASE_NAME} درگذشت. خانواده و دوستان {?VICTIM.GENDER}او{?}او{\?} را به یاد خواهند داشت."/>
+        <string id="AIInfluence_HeroDiedFromDisease" text="{VICTIM.NAME} بر اثر {DISEASE_NAME} درگذشت. {?VICTIM.GENDER}خانواده و دوستانش{?}خانواده و دوستانش{\?} یاد {?VICTIM.GENDER}او{?}او{\?} را زنده نگه خواهند داشت."/>
     <string id="AIInfluence_HeroDiedFromDiseaseEnc" text="{VICTIM.LINK} بر اثر {DISEASE_NAME} درگذشت."/>
       <string id="AIInfluence_DiseaseObituary" text="{?CHARACTER.GENDER}او{?}او{\?} در سال {YEAR}، در سن {CHARACTER.AGE} سالگی بر اثر {DISEASE_NAME} درگذشت. از {?CHARACTER.GENDER}او{?}او{\?} به‌عنوان {REPUTATION} یاد می‌شد."/>
     <string id="AIInfluence_Disease_EventTitle" text=" {NAME}"/>
@@ -2194,10 +2194,10 @@
     <string id="AIInfluence_Hosp_NoPrisoners" text="اسیری وجود ندارد"/>
     <string id="AIInfluence_Hosp_PrevShort" text="+{BONUS}٪ به‌مدت {DAYS} روز"/>
     <string id="AIInfluence_Hosp_SeasonLine" text="فصل: {SEASON} · خطر بیماری {RISK}"/>
-    <string id="AIInfluence_Item_Rose" text="گل سرخ"/>
-    <string id="AIInfluence_Item_Rose_Wilting" text="گل‌های سرخ"/>
-    <string id="AIInfluence_Item_Rose_Wilted" text="گل سرخ پژمرده"/>
-    <string id="AIInfluence_Item_RoseBouquet" text="گل‌های سرخ پژمرده"/>
+        <string id="AIInfluence_Item_Rose" text="گل سرخ{@Plural}گل‌های سرخ{\@}"/>
+        <string id="AIInfluence_Item_Rose_Wilting" text="گل سرخ پژمرده{@Plural}گل‌های سرخ پژمرده{\@}"/>
+        <string id="AIInfluence_Item_Rose_Wilted" text="گل سرخ خشک‌شده{@Plural}گل‌های سرخ خشک‌شده{\@}"/>
+        <string id="AIInfluence_Item_RoseBouquet" text="دسته‌گل سرخ{@Plural}دسته‌گل‌های سرخ{\@}"/>
       <string id="AIInfluence_Item_RoseBouquet_Wilting" text="دسته‌گل سرخ پژمرده{@Plural}دسته‌گل‌های سرخ پژمرده{\@}"/>
     <string id="AIInfluence_Item_RoseBouquet_Wilted" text="دسته‌گل سرخ خشک‌شده{@Plural}دسته‌گل‌های سرخ خشک‌شده{\@}"/>
     <string id="AIInfluence_Bouquet_Make" text="بستن دسته‌گل: {COUNT} شاخه → ۱ دسته‌گل (Shift برای ۵ دسته‌گل، Ctrl برای هر تعداد که می‌شود)"/>
