@@ -797,5 +797,42 @@
     <string id="AIInfluence_P2_DailyReset" text="روز تازه‌ای آغاز شد! آمار بازنشانی شد.\n\nموتور هوش مصنوعی به‌اجبار روی Player2 تنظیم شد.\n\nشرایط روزانه برای بازشدن قفل موتورهای دیگر:\n- ۲ ساعت بازی کنید\n- ۳۰ تعامل با هوش مصنوعی انجام دهید\n\nآمار هر روز در نیمه‌شب بازنشانی می‌شود."/>
     <string id="AIInfluence_P2_DailyResetTitle" text="بازنشانی روزانه"/>
     <string id="AIInfluence_P2_DailyResetAcknowledge" text="باشه"/>
+      <string id="AIInfluence_P2_UnlockMessage" text="تبریک! همهٔ شرایط Player2 را برآورده کردید!\n\nزمان بازی: {HOURS_PLAYED} ساعت (موردنیاز: ۲٫۰ ساعت)\nتعامل‌ها: {INTERACTIONS} (موردنیاز: ۳۰)\n\nحالا می‌توانید در تنظیمات مود، موتور هوش مصنوعی را به هر گزینهٔ دیگری تغییر دهید.\n\nتوجه: آمار هر روز در نیمه‌شب بازنشانی می‌شود و موتور هوش مصنوعی دوباره روی Player2 قفل خواهد شد."/>
+    <string id="AIInfluence_P2_UnlockTitle" text="قفل موتور هوش مصنوعی باز شد!"/>
+    <string id="AIInfluence_P2_UnlockAcknowledge" text="عالیه!"/>
+    <string id="AIInfluence_P2_DataSaveError" text="خطا در ذخیرهٔ داده‌های Player2: {ERROR}"/>
+    <string id="AIInfluence_AllianceSystemDisabled" text="سیستم اتحادها غیرفعال است. برای استفاده از اتحادها، دیپلماسی را در تنظیمات مود فعال کنید."/>
+    <string id="AIInfluence_MercenaryHire_ClanTierTooLow" text="{NPC_NAME} می‌خواست شما را به‌عنوان مزدور استخدام کند، اما ردهٔ خاندان شما خیلی پایین است (ردهٔ موردنیاز: {TIER})."/>
+    <string id="AIInfluence_MercenaryHire_AlreadyVassal" text="{NPC_NAME} می‌خواست شما را به‌عنوان مزدور استخدام کند، اما شما از قبل دست‌نشاندهٔ پادشاهی دیگری هستید."/>
+    <string id="AIInfluence_MercenaryJoinFailed" text="پیوستن به‌عنوان مزدور به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_VassalOffer_ClanTierTooLow" text="{NPC_NAME} می‌خواست شما را دست‌نشاندهٔ خود کند، اما ردهٔ خاندان شما خیلی پایین است (ردهٔ موردنیاز: {TIER})."/>
+    <string id="AIInfluence_VassalOffer_DefectProposal" text="{NPC_NAME} از شما می‌خواهد به پادشاهی خود خیانت کنید و دست‌نشاندهٔ {KINGDOM} شوید! این تصمیم مهمی است. دلیل: {REASON}"/>
+    <string id="AIInfluence_VassalJoinFailed" text="دست‌نشانده‌شدن به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_MercenaryDismiss_NotOurMercenary" text="{NPC_NAME} تلاش کرد خدمت مزدوری شما را پایان دهد، اما شما مزدور آن‌ها نیستید."/>
+    <string id="AIInfluence_MercenaryLeaveFailed" text="ترک خدمت مزدوری به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_VassalDismiss_NotOurVassal" text="{NPC_NAME} تلاش کرد شما را از سوگند دست‌نشاندگی آزاد کند، اما شما دست‌نشاندهٔ او نیستید."/>
+    <string id="AIInfluence_VassalLeaveFailed" text="پایان‌دادن به خدمت دست‌نشاندگی به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_JoinClan_NotEligible" text="{NPC_NAME} تلاش کرد به خاندان شما بپیوندد، اما شرایط لازم را ندارد (باید لرد باشد، نه مزدور)."/>
+    <string id="AIInfluence_JoinClanFailed" text="پیوستن به خاندان شما به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_JoinKingdom_PlayerNotLeader" text="{NPC_NAME} می‌خواست به پادشاهی شما بپیوندد، اما شما فرمانروای پادشاهی نیستید."/>
+    <string id="AIInfluence_JoinKingdom_NotClanLeader" text="{NPC_NAME} سرکردهٔ خاندان نیست و نمی‌تواند خاندان خود را به پادشاهی شما ملحق کند."/>
+    <string id="AIInfluence_JoinKingdom_IsKingdomLeader" text="{NPC_NAME} فرمانروای یک پادشاهی است و نمی‌تواند به‌عنوان دست‌نشانده به پادشاهی شما بپیوندد."/>
+    <string id="AIInfluence_JoinKingdomFailed" text="پیوستن به پادشاهی شما به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_HireMercClan_PlayerNotLeader" text="{NPC_NAME} می‌خواست پیشنهاد مزدوری شما را بپذیرد، اما شما فرمانروای پادشاهی نیستید."/>
+    <string id="AIInfluence_HireMercClan_NotClanLeader" text="{NPC_NAME} سرکردهٔ خاندان نیست و نمی‌توان او را به‌عنوان مزدور استخدام کرد."/>
+    <string id="AIInfluence_HireMercClan_IsKingdomLeader" text="{NPC_NAME} فرمانروای یک پادشاهی است و نمی‌توان او را به‌عنوان مزدور استخدام کرد."/>
+    <string id="AIInfluence_HireMercClan_NotMinorFaction" text="خاندان {NPC_NAME} خاندان مزدور نیست و باید یک جناح کوچک باشد."/>
+    <string id="AIInfluence_HireMercenariesFailed" text="استخدام مزدوران به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_KickFromClan_NotCompanion" text="{NPC_NAME} تلاش کرد خاندان شما را ترک کند، اما از همراهان شما نیست."/>
+    <string id="AIInfluence_LeaveClan_LeaderMustKick" text="سرکردهٔ خاندان نمی‌تواند از طریق فرمان leave_clan خاندان را ترک کند؛ برای اخراج یک همراه از فرمان kick_clan استفاده کنید."/>
+    <string id="AIInfluence_LeaveClanFailed" text="ترک خاندان به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_KickClan_NotClanLeader" text="فقط سرکردهٔ خاندان می‌تواند همراهان را از خاندان خود اخراج کند."/>
+    <string id="AIInfluence_KickClan_MissingTarget" text="اخراج انجام نشد: شناسهٔ target_hero برای همراهی که باید اخراج شود مشخص نشده است."/>
+    <string id="AIInfluence_KickClan_TargetNotCompanion" text="{LEADER} تلاش کرد {TARGET} را از خاندان {CLAN} اخراج کند، اما او همراه این خاندان نیست."/>
+    <string id="AIInfluence_KickClanFailed" text="اخراج از خاندان به‌دلیل یک خطای فنی انجام نشد."/>
+    <string id="AIInfluence_DismissNPCMerc_PlayerNotLeader" text="{NPC_NAME} می‌خواست خدمت مزدوری خود را ترک کند، اما شما فرمانروای پادشاهی نیستید."/>
+    <string id="AIInfluence_DismissNPCMerc_NotOurMercenary" text="خاندان {NPC_NAME} در پادشاهی شما به‌عنوان مزدور خدمت نمی‌کند."/>
+    <string id="AIInfluence_ReleaseNPCVassal_PlayerNotLeader" text="{NPC_NAME} می‌خواست از خدمت دست‌نشاندگی خارج شود، اما شما فرمانروای پادشاهی نیستید."/>
+    <string id="AIInfluence_ReleaseNPCVassal_NotOurVassal" text="خاندان {NPC_NAME} دست‌نشاندهٔ شما نیست."/>
   </strings>
 </base>
