@@ -1248,5 +1248,54 @@
     <string id="AIInfluence_EconomicEffect_IncomeMultiplier" text="درآمد: {VALUE}٪"/>
     <string id="AIInfluence_EconomicEffect_MarketPriceRose" text="قیمت {CATEGORY} به‌اندازهٔ {PERCENT}٪ افزایش یافت"/>
     <string id="AIInfluence_EconomicEffect_MarketPriceFell" text="قیمت {CATEGORY} به‌اندازهٔ {PERCENT}٪ کاهش یافت"/>
+      <string id="AIInfluence_EconomicEffect_AndMore" text="{SETTLEMENTS} و {COUNT} مورد دیگر"/>
+    <string id="AIInfluence_EconomicEffect_In" text="در {TARGET}"/>
+    <string id="AIInfluence_Group_Economic" text="تأثیرهای اقتصادی"/>
+    <string id="AIInfluence_ProsperityDeltaMin" text="حداقل تغییر رونق"/>
+    <string id="AIInfluence_ProsperityDeltaMin_Hint" text="حداقل میزان تغییری که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی برای رونق اعمال کند. مقدار پیش‌فرض: ۱۰۰-."/>
+    <string id="AIInfluence_ProsperityDeltaMax" text="حداکثر تغییر رونق"/>
+    <string id="AIInfluence_ProsperityDeltaMax_Hint" text="حداکثر میزان تغییری که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی برای رونق اعمال کند. مقدار پیش‌فرض: ۱۰۰."/>
+    <string id="AIInfluence_ProsperityDeltaPerDayMin" text="حداقل تغییر روزانهٔ رونق"/>
+    <string id="AIInfluence_ProsperityDeltaPerDayMin_Hint" text="حداقل میزان تغییر روزانهٔ رونق که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی اعمال کند. مقدار پیش‌فرض: ۱۰-."/>
+    <string id="AIInfluence_ProsperityDeltaPerDayMax" text="حداکثر تغییر روزانهٔ رونق"/>
+    <string id="AIInfluence_ProsperityDeltaPerDayMax_Hint" text="حداکثر میزان تغییر روزانهٔ رونق که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی اعمال کند. مقدار پیش‌فرض: ۱۰."/>
+    <string id="AIInfluence_FoodDeltaMin" text="حداقل تغییر آذوقه"/>
+    <string id="AIInfluence_FoodDeltaMin_Hint" text="حداقل میزان تغییری که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی برای آذوقه اعمال کند. مقدار پیش‌فرض: ۱۰۰-."/>
+    <string id="AIInfluence_FoodDeltaMax" text="حداکثر تغییر آذوقه"/>
+    <string id="AIInfluence_FoodDeltaMax_Hint" text="حداکثر میزان تغییری که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی برای آذوقه اعمال کند. مقدار پیش‌فرض: ۱۰۰."/>
+    <string id="AIInfluence_FoodDeltaPerDayMin" text="حداقل تغییر روزانهٔ آذوقه"/>
+    <string id="AIInfluence_FoodDeltaPerDayMin_Hint" text="حداقل میزان تغییر روزانهٔ آذوقه که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی اعمال کند. مقدار پیش‌فرض: ۱۰-."/>
+    <string id="AIInfluence_FoodDeltaPerDayMax" text="حداکثر تغییر روزانهٔ آذوقه"/>
+    <string id="AIInfluence_FoodDeltaPerDayMax_Hint" text="حداکثر میزان تغییر روزانهٔ آذوقه که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی اعمال کند. مقدار پیش‌فرض: ۱۰."/>
+    <string id="AIInfluence_SecurityDeltaMin" text="حداقل تغییر امنیت"/>
+    <string id="AIInfluence_SecurityDeltaMin_Hint" text="حداقل میزان تغییری که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی برای امنیت اعمال کند. مقدار پیش‌فرض: ۵-."/>
+    <string id="AIInfluence_SecurityDeltaMax" text="حداکثر تغییر امنیت"/>
+    <string id="AIInfluence_SecurityDeltaMax_Hint" text="حداکثر میزان تغییری که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی برای امنیت اعمال کند. مقدار پیش‌فرض: ۵."/>
+    <string id="AIInfluence_LoyaltyDeltaMin" text="حداقل تغییر وفاداری"/>
+    <string id="AIInfluence_LoyaltyDeltaMin_Hint" text="حداقل میزان تغییری که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی برای وفاداری اعمال کند. مقدار پیش‌فرض: ۵-."/>
+    <string id="AIInfluence_LoyaltyDeltaMax" text="حداکثر تغییر وفاداری"/>
+    <string id="AIInfluence_LoyaltyDeltaMax_Hint" text="حداکثر میزان تغییری که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی برای وفاداری اعمال کند. مقدار پیش‌فرض: ۵."/>
+    <string id="AIInfluence_SecurityDeltaPerDayMin" text="حداقل تغییر روزانهٔ امنیت"/>
+    <string id="AIInfluence_SecurityDeltaPerDayMin_Hint" text="حداقل میزان تغییر روزانهٔ امنیت که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی اعمال کند. چون امنیت بین ۰ تا ۱۰۰ است، مقدارها باید کوچک باشند (۰٫۲ یا ۰٫۵). مقدار پیش‌فرض: ۱-."/>
+    <string id="AIInfluence_SecurityDeltaPerDayMax" text="حداکثر تغییر روزانهٔ امنیت"/>
+    <string id="AIInfluence_SecurityDeltaPerDayMax_Hint" text="حداکثر میزان تغییر روزانهٔ امنیت که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی اعمال کند. چون امنیت بین ۰ تا ۱۰۰ است، مقدارها باید کوچک باشند (۰٫۲ یا ۰٫۵). مقدار پیش‌فرض: ۱."/>
+    <string id="AIInfluence_LoyaltyDeltaPerDayMin" text="حداقل تغییر روزانهٔ وفاداری"/>
+    <string id="AIInfluence_LoyaltyDeltaPerDayMin_Hint" text="حداقل میزان تغییر روزانهٔ وفاداری که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی اعمال کند. چون وفاداری بین ۰ تا ۱۰۰ است، مقدارها باید کوچک باشند (۰٫۲ یا ۰٫۵). مقدار پیش‌فرض: ۱-."/>
+    <string id="AIInfluence_LoyaltyDeltaPerDayMax" text="حداکثر تغییر روزانهٔ وفاداری"/>
+    <string id="AIInfluence_LoyaltyDeltaPerDayMax_Hint" text="حداکثر میزان تغییر روزانهٔ وفاداری که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی اعمال کند. چون وفاداری بین ۰ تا ۱۰۰ است، مقدارها باید کوچک باشند (۰٫۲ یا ۰٫۵). مقدار پیش‌فرض: ۱."/>
+    <string id="AIInfluence_MarketPriceChangePercentMin" text="حداقل تغییر قیمت کالاها (%)"/>
+    <string id="AIInfluence_MarketPriceChangePercentMin_Hint" text="حد پایین فیلد price_change_percent در market_price_modifiers؛ عدد منفی یعنی ارزان‌ترشدن. هنگام اعمال تأثیرها، مقدارها به این بازه محدود می‌شوند. مقدار پیش‌فرض: ۵۰-."/>
+    <string id="AIInfluence_MarketPriceChangePercentMax" text="حداکثر تغییر قیمت کالاها (%)"/>
+    <string id="AIInfluence_MarketPriceChangePercentMax_Hint" text="حد بالای فیلد price_change_percent در market_price_modifiers؛ عدد مثبت یعنی گران‌ترشدن. هنگام اعمال تأثیرها، مقدارها به این بازه محدود می‌شوند. مقدار پیش‌فرض: ۵۰."/>
+    <string id="AIInfluence_IncomeMultiplierMin" text="حداقل ضریب درآمد"/>
+    <string id="AIInfluence_IncomeMultiplierMin_Hint" text="حداقل ضریب درآمدی که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی استفاده کند. مقدار پیش‌فرض: ۰٫۵ (۵۰٪ درآمد)."/>
+    <string id="AIInfluence_IncomeMultiplierMax" text="حداکثر ضریب درآمد"/>
+    <string id="AIInfluence_IncomeMultiplierMax_Hint" text="حداکثر ضریب درآمدی که هوش مصنوعی می‌تواند در تأثیرهای اقتصادی استفاده کند. مقدار پیش‌فرض: ۱٫۵ (۱۵۰٪ درآمد)."/>
+    <string id="AIInfluence_DurationDaysMin" text="حداقل مدت (روز)"/>
+    <string id="AIInfluence_DurationDaysMin_Hint" text="حداقل مدت تأثیرهای اقتصادی بر حسب روز. مقدار پیش‌فرض: ۷ روز."/>
+    <string id="AIInfluence_DurationDaysMax" text="حداکثر مدت (روز)"/>
+    <string id="AIInfluence_DurationDaysMax_Hint" text="حداکثر مدت تأثیرهای اقتصادی بر حسب روز. مقدار پیش‌فرض: ۹۰ روز."/>
+    <string id="AIInfluence_TalkDisabled" text="گفت‌وگو توسط مود AI Influence غیرفعال شده است."/>
+    <string id="AIInfluence_NonCombatantWarning" text="{HERO_NAME} در میدان نبرد شرکت نمی‌کند، اما برای اجرای اقدام «{ACTION}» فرماندهی یک گروه را بر عهده دارد. پس از پایان مأموریت، ممکن است بازی اصلی این گروه را منحل کند یا فرمانده‌اش را تغییر دهد."/>
   </strings>
 </base>
