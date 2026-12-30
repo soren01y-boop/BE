@@ -414,22 +414,22 @@
         <string id="BEHistoricalYazdegerdGoal07" text="شاهنشاه شدن"/>
         <string id="BEHistoricalYazdegerdGoals" text="∙خدمت به امپراتوری ساسانی&#xA; ∙مقاومت در برابر تهاجمات خیونی و هونی&#xA; ∙تصرف بخش شرقی ارمنستان&#xA; ∙حفظ روابط صلح‌آمیز با روم&#xA; ∙ازدواج با شوشاندخت&#xA; ∙پرورش سه پسر: شاپور چهارم، بهرام گور و نرسی&#xA; ∙شاهنشاه شدن"/>
         <string id="BEOrdinalNumber80" text="هشتادم"/>
-        <string id="BEQuestCharacterCancelBody" text="Burning Empires یک مأموریت بومی آسیب‌دیده را قبل از آنکه بتواند شخصیت وظیفه نامعتبری ایجاد کند لغو کرد.&#xA;&#xA;مأموریت: {QUEST_TYPE} ({QUEST_ID})&#xA;سکونتگاه هدف: {SETTLEMENT_ID}&#xA;داده مرتبط: {RELATED_ID}&#xA;دلیل: {REASON}&#xA;&#xA;قالب‌های XML شخصیت-مأموریت BE را بررسی کنید و تأیید کنید که این DLL با Bannerlord 1.4.7 مطابقت دارد."/>
-        <string id="BEQuestCharacterCancelLog" text="این مأموریت لغو شد زیرا انتخاب شخصیت وظیفه فرهنگی Burning Empires آن نمی‌توانست به طور ایمن بارگذاری شود. دلیل: {REASON}"/>
+        <string id="BEQuestCharacterCancelBody" text="Burning Empires یک مأموریت اصلیِ بازی را لغو کرد تا از ساخته‌شدن شخصیتی با قالب نامعتبر جلوگیری کند.&#xA;&#xA;نوع مأموریت: {QUEST_TYPE} ({QUEST_ID})&#xA;سکونتگاه هدف: {SETTLEMENT_ID}&#xA;دادهٔ مرتبط: {RELATED_ID}&#xA;دلیل: {REASON}&#xA;&#xA;قالب‌های XML شخصیت‌های مأموریت در BE را بررسی کنید و مطمئن شوید این DLL با Bannerlord 1.4.7 سازگار است."/>
+        <string id="BEQuestCharacterCancelLog" text="این مأموریت لغو شد، چون انتخاب قالب فرهنگیِ شخصیت مأموریت در Burning Empires با اطمینان بارگذاری نشد. دلیل: {REASON}"/>
         <string id="BEQuestCharacterCancelTitle" text="مأموریت لغو شد: داده شخصیت نامعتبر"/>
-        <string id="BEQuestCharacterFallbackBody" text="Burning Empires نتوانست از قالب شخصیت وظیفه انتخاب‌شده از جمعیت استفاده کند، بنابراین این وظیفه جدید از یک جایگزین قالب BE ایمن استفاده کرد.&#xA;&#xA;مأموریت: {QUEST_TYPE} ({QUEST_ID})&#xA;سکونتگاه هدف: {SETTLEMENT_ID}&#xA;قالب درخواستی: {REQUESTED_TEMPLATE_ID}&#xA;قالب انتخاب‌شده: {SELECTED_TEMPLATE_ID}&#xA;دلیل: {REASON}&#xA;&#xA;داده جمعیت سکونتگاه و قالب‌های XML شخصیت-مأموریت be_* منطبق را بررسی کنید."/>
+        <string id="BEQuestCharacterFallbackBody" text="Burning Empires نتوانست از قالب شخصیت مأموریتی که بر اساس فرهنگ جمعیت انتخاب شده بود استفاده کند؛ بنابراین برای این مأموریت از یک قالب جایگزینِ امن در BE استفاده شد.&#xA;&#xA;نوع مأموریت: {QUEST_TYPE} ({QUEST_ID})&#xA;سکونتگاه هدف: {SETTLEMENT_ID}&#xA;قالب درخواستی: {REQUESTED_TEMPLATE_ID}&#xA;قالب انتخاب‌شده: {SELECTED_TEMPLATE_ID}&#xA;دلیل: {REASON}&#xA;&#xA;داده‌های جمعیت سکونتگاه و قالب‌های XML متناظرِ شخصیت مأموریت با پیشوند be_* را بررسی کنید."/>
         <string id="BEQuestCharacterFallbackTitle" text="جایگزین داده شخصیت مأموریت"/>
-        <string id="BEQuestCharacterReasonBehaviorUnavailable" text="رفتار کمپین شخصیت-مأموریت BE برای این کمپین ثبت نشده است."/>
-        <string id="BEQuestCharacterReasonMissingSavedSelection" text="مأموریت فعال هیچ انتخاب قالب BE ذخیره‌شده‌ای ندارد. مأموریت‌های فعال ایجادشده قبل از این ویژگی به طور عمدی منتقل نمی‌شوند."/>
-        <string id="BEQuestCharacterReasonNativeTemplateMissing" text="نه فرهنگ انتخاب‌شده از جمعیت و نه فرهنگ بومی سکونتگاه هدف، قالب شخصیت-مأموریت BE منطبقی ندارند."/>
-        <string id="BEQuestCharacterReasonPoacherRosterMigrationFailed" text="ورودی ثابت فهرست شکارچیان غیرقانونی بومی نمی‌توانست بدون از دست دادن وضعیت فهرست به قالب BE ذخیره‌شده منتقل شود."/>
+        <string id="BEQuestCharacterReasonBehaviorUnavailable" text="رفتار کمپینِ مربوط به شخصیت‌های مأموریت BE برای این کارزار ثبت نشده است."/>
+        <string id="BEQuestCharacterReasonMissingSavedSelection" text="برای این مأموریت فعال، هیچ انتخاب ذخیره‌شده‌ای برای قالب BE وجود ندارد. مأموریت‌هایی که پیش از اضافه‌شدن این قابلیت آغاز شده‌اند، عمداً به این سیستم منتقل نمی‌شوند."/>
+        <string id="BEQuestCharacterReasonNativeTemplateMissing" text="نه برای فرهنگ انتخاب‌شده از جمعیت و نه برای فرهنگ اصلیِ سکونتگاه هدف، قالب متناظری برای شخصیت مأموریت در BE پیدا نشد."/>
+        <string id="BEQuestCharacterReasonPoacherRosterMigrationFailed" text="ورودی ثابتِ فهرست شکارچیان غیرمجازِ بازی اصلی را نمی‌شد بدون از دست رفتن وضعیت فهرست، به قالب ذخیره‌شدهٔ BE منتقل کرد."/>
         <string id="BEQuestCharacterReasonPopulationUnavailable" text="سکونتگاه هدف هیچ سابقه جمعیت فرهنگی مثبت قابل استفاده‌ای ندارد."/>
-        <string id="BEQuestCharacterReasonSampledTemplateMissing" text="فرهنگ انتخاب‌شده از جمعیت سکونتگاه هدف هیچ قالب شخصیت-مأموریت BE منطبقی ندارد."/>
-        <string id="BEQuestCharacterReasonSpySelectedIdentityMismatch" text="هویت جاسوس محترم ذخیره‌شده با انتخاب قالب BE ذخیره‌شده این مأموریت مطابقت ندارد."/>
+        <string id="BEQuestCharacterReasonSampledTemplateMissing" text="برای فرهنگ انتخاب‌شده از جمعیتِ سکونتگاه هدف، هیچ قالب متناظری برای شخصیت مأموریت در BE وجود ندارد."/>
+        <string id="BEQuestCharacterReasonSpySelectedIdentityMismatch" text="هویت ذخیره‌شدهٔ جاسوس با قالب BE ذخیره‌شده برای این مأموریت مطابقت ندارد."/>
         <string id="BEQuestCharacterReasonSpySuspectReplacementFailed" text="فهرست مظنونان بومی دقیقا شامل یک ورودی شناخته‌شده مدعی محترم نبود."/>
-        <string id="BEQuestCharacterReasonStoredTemplateMissing" text="شناسه دقیق قالب BE ذخیره‌شده توسط این مأموریت دیگر وجود ندارد یا به دسته شخصیت-مأموریت اشتباهی تعلق دارد."/>
-        <string id="BEQuestCharacterReasonTemplateFamilyMissing" text="هیچ قالب BE برای این دسته شخصیت-مأموریت و سختی وجود ندارد."/>
-        <string id="BEQuestCharacterReasonVersionContractMismatch" text="روش مأموریت پشتیبانی‌شده Bannerlord 1.4.7 دیگر دقیقا شامل یک جستجوی قالب شخصیت شناخته‌شده نیست."/>
+        <string id="BEQuestCharacterReasonStoredTemplateMissing" text="شناسهٔ دقیق قالب BE که برای این مأموریت ذخیره شده، دیگر وجود ندارد یا به دستهٔ نادرستی از شخصیت‌های مأموریت تعلق دارد."/>
+        <string id="BEQuestCharacterReasonTemplateFamilyMissing" text="برای این دسته از شخصیت‌های مأموریت و این درجهٔ سختی، هیچ قالبی در BE وجود ندارد."/>
+        <string id="BEQuestCharacterReasonVersionContractMismatch" text="روش پشتیبانی‌شدهٔ ساخت مأموریت در Bannerlord 1.4.7 دیگر دقیقاً یک فراخوانیِ شناخته‌شده برای جست‌وجوی قالب شخصیت ندارد."/>
         <string id="BEWandererBackstoryD1_alanian" text="در هر صورت دشمن بر ما فرود آمد، و میزبان آلانی پراکنده شد. چندان مایل نیستم به چنین اوباشی بپیوندم، اما اگر سردار دیگری به قدری لطف داشته باشد که مرا بپذیرد، خوشحال می‌شوم شکوه خود را در خدمت او افزون کنم."/>
         <string id="BEWandererBackstoryD1_alemannic" text="در هر صورت دشمن بر ما فرود آمد، و میزبان آلامانی پراکنده شد. چندان مایل نیستم به چنین اوباشی بپیوندم، اما اگر سردار دیگری به قدری لطف داشته باشد که مرا بپذیرد، خوشحال می‌شوم شکوه خود را در خدمت او افزون کنم."/>
         <string id="BEWandererBackstoryD1_armenian" text="در هر صورت دشمن بر ما فرود آمد، و میزبان ارمنی پراکنده شد. چندان مایل نیستم به چنین اوباشی بپیوندم، اما اگر سردار دیگری به قدری لطف داشته باشد که مرا بپذیرد، خوشحال می‌شوم شکوه خود را در خدمت او افزون کنم."/>
