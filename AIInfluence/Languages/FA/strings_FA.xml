@@ -2055,5 +2055,46 @@
     <string id="AIInfluence_PlayerLesson_VerdictPreference" text="نتیجه: هوش مصنوعی دستورالعمل‌ها را نقض نکرده بود؛ ترجیح شما به‌عنوان یک درس ثبت شد."/>
     <string id="AIInfluence_PlayerLesson_Removed" text="درس‌هایی که جایگزین شدند (ادغام یا بازنویسی):"/>
     <string id="AIInfluence_PlayerLesson_Count" text="تعداد درس‌ها در فهرست: {COUNT} از {LIMIT}."/>
+      <string id="AIInfluence_EnableFemaleCycle" text="چرخهٔ قاعدگی"/>
+    <string id="AIInfluence_EnableFemaleCycle_Hint" text="چرخهٔ قاعدگی هر زن بر اساس ویژگی‌های شخصیتی خودش تعیین می‌شود. پیش از شروع و در طول این دوره، خلق‌وخوی او ممکن است بدتر شود؛ بعضی‌ها تقریباً متوجه آن نمی‌شوند و بعضی دیگر سخت‌تر آن را می‌گذرانند. روز چرخه بر احتمال بارداری اثر می‌گذارد؛ هم در ازدواج‌های پیش‌فرض بازی و هم در رابطه‌های صمیمانهٔ AI Influence. این گزینه به‌طور پیش‌فرض روشن است."/>
+    <string id="AIInfluence_FemaleCycleLengthDays" text="طول چرخه (روز)"/>
+    <string id="AIInfluence_FemaleCycleLengthDays_Hint" text="میانگین طول چرخه بر اساس روزهای داخل بازی؛ چرخهٔ هر زن حداکثر دو روز با این مقدار تفاوت دارد. سال بازی ۸۴ روز و هر فصل ۲۱ روز است. مقدار پیش‌فرض: ۲۱."/>
+    <string id="AIInfluence_MapTalkDeckKey" text="کلید میانبر استراحت و قدم‌زدن روی عرشه"/>
+    <string id="AIInfluence_MapTalkDeckKey_Hint" text="روی نقشهٔ جهان، این کلید منوی استراحت در خشکی یا قدم‌زدن روی عرشه در دریا (War Sails) را باز می‌کند. مقدار پیش‌فرض F10 است. برای غیرفعال‌کردن کلید، گزینهٔ Invalid را انتخاب کنید."/>
+    <string id="AIInfluence_MapTalk_DeckNeedsDlc" text="برای قدم‌زدن روی عرشه به بستهٔ الحاقی War Sails نیاز دارید."/>
+    <string id="AIInfluence_MapTalk_DeckAtSeaOnly" text="فقط در دریا و روی کشتی‌های خودتان می‌توانید روی عرشه قدم بزنید."/>
+    <string id="AIInfluence_MapTalk_FollowerDeciding" text="{NAME} تصمیم می‌گیرد وارد نبرد بشود یا نه..."/>
+    <string id="AIInfluence_MapTalk_FollowerSays" text="{NAME}: «{LINE}»"/>
+    <string id="AIInfluence_MapTalk_FollowerFights" text="{NAME} طرف شما را می‌گیرد."/>
+    <string id="AIInfluence_MapTalk_FollowerLeaves" text="{NAME} افرادش را از میدان نبرد بیرون می‌برد."/>
+    <string id="AIGroup_Fight_DuelFriendly" text="{ATTACKER_NAME} و {TARGET_NAME} یک دوئل دوستانه را آغاز می‌کنند!"/>
+    <string id="AIGroup_Fight_DuelHostile" text="{ATTACKER_NAME} و {TARGET_NAME} یک دوئل مرگبار را آغاز می‌کنند!"/>
+    <string id="AIGroup_Fight_DuelWon" text="دوئل به پایان رسید. برنده: {WINNER_NAME}؛ بازنده: {LOSER_NAME}."/>
+    <string id="AIInfluence_Action_ReceiveFief" text="{SOURCE} از {TARGETS} تیول دریافت می‌کند."/>
+    <string id="AIInfluence_KingdomAction_LeaveClan" text="{NPC_NAME} خاندان {CLAN} را ترک می‌کند. دلیل: {REASON}"/>
+    <string id="AIInfluence_MarriageError" text="{npcName} در حال حاضر نمی‌تواند ازدواج کند."/>
+    <string id="AIInfluence_JoinKingdom_AlreadyRuler" text="فرمانروا نمی‌تواند با این اقدام، پادشاهی خودش را به‌عنوان دست‌نشانده به پادشاهی دیگری واگذار کند."/>
+    <string id="AIInfluence_MercenaryLeave_NoAuthority" text="فقط سرکردهٔ خاندان مزدور یا فرمانروای استخدام‌کننده می‌تواند خدمت مزدوری را پایان دهد."/>
+    <string id="AIInfluence_ServiceAction_TargetNotClanLeader" text="فقط سرکردهٔ خاندان می‌تواند چنین تصمیمی را از طرف خاندان بپذیرد یا اجرا کند."/>
+    <string id="AIInfluence_VassalLeave_NoAuthority" text="فقط سرکردهٔ خاندان دست‌نشانده یا فرمانروای پادشاهی می‌تواند رابطهٔ دست‌نشاندگی را پایان دهد."/>
+    <string id="AIInfluence_VassalLeave_CannotRemoveRulingClan" text="فرمانروا نمی‌تواند با این اقدام، خاندان حاکم خودش را اخراج کند."/>
+    <string id="AIInfluence_Group_Music" text="موسیقی"/>
+    <string id="AIInfluence_DynamicResponse" text="{DYNAMIC_NPC_RESPONSE}"/>
+    <string id="AIInfluence_LockedPlaceholder" text="..."/>
+    <string id="AIInfluence_Hosp_Back" text="بازگشت"/>
+    <string id="AIInfluence_Hosp_BlockedPost" text="اثر دارو پس از پایان دورهٔ درمان هنوز باقی است."/>
+    <string id="AIInfluence_Hosp_BuyDrink" text="خرید و نوشیدن"/>
+    <string id="AIInfluence_Hosp_CareHealerNote" text="مراقبت درمانگر · ×{BONUS}"/>
+    <string id="AIInfluence_Hosp_CareHealer" text="جوشانده و مراقبت"/>
+    <string id="AIInfluence_Hosp_CareNote" text="سطح {TIER} · ×{BONUS} به سرعت بهبود"/>
+    <string id="AIInfluence_Hosp_Care" text="درمان بیمارستانی"/>
+    <string id="AIInfluence_Hosp_Chance" text="موفقیت {PERCENT}٪ در روز"/>
+    <string id="AIInfluence_Hosp_CompanionsHeader" text="همراهان — {SICK} نفر بیمار از {TOTAL} نفر"/>
+    <string id="AIInfluence_Hosp_CompanionsSick" text="{SICK} بیمار از {TOTAL} نفر"/>
+    <string id="AIInfluence_Hosp_Companions" text="همراهان"/>
+    <string id="AIInfluence_Hosp_DoneAll" text="درمان آغاز شد: {DONE}."/>
+    <string id="AIInfluence_Hosp_DoneNone" text="برای درمان پول کافی ندارید."/>
+    <string id="AIInfluence_Hosp_DoneSome" text="درمان آغاز شد: {DONE}؛ برای {POOR} هزینهٔ کافی وجود نداشت."/>
+    <string id="AIInfluence_Hosp_EffMorale" text="روحیه {VALUE}"/>
   </strings>
 </base>
