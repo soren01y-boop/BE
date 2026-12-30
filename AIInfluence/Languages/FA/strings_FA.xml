@@ -1397,5 +1397,59 @@
     <string id="AIInfluence_StandardTreatment" text="درمان استاندارد"/>
     <string id="AIInfluence_TreatmentStartedGeneral" text="درمان آغاز شد ({METHOD})."/>
     <string id="AIInfluence_TreatmentFailed" text="درمان ناموفق بود (شاید طلای کافی ندارید؟)"/>
+      <string id="AIInfluence_CompanionTreatmentTitle" text="درمان همراهان"/>
+    <string id="AIInfluence_TroopTreatmentTitle" text="درمان نیروها"/>
+    <string id="AIInfluence_TroopTreatmentCost" text="هزینهٔ درمان: {COST} طلا. موجودی طلای شما: {GOLD}"/>
+    <string id="AIInfluence_TreatAll" text="درمان همه"/>
+    <string id="AIInfluence_TroopTreatmentStarted" text="درمان نیروها آغاز شد."/>
+    <string id="AIInfluence_HerbsUnavailable" text="گیاهان دارویی در این سکونتگاه موجود نیستند."/>
+    <string id="AIInfluence_PreventionTitle" text="پیشگیری"/>
+    <string id="AIInfluence_PreventionDescription" text="گیاهان دارویی موردنظرتان برای خرید را انتخاب کنید:"/>
+    <string id="AIInfluence_Buy" text="خرید"/>
+    <string id="AIInfluence_HerbImmunityUsed" text="از {HERB_NAME} استفاده کردید. امتیاز افزایش ایمنی بدن: +{BONUS}٪"/>
+    <string id="AIInfluence_DiseasesCount" text=" ({COUNT} بیماری)"/>
+    <string id="AIInfluence_QuarantineRemove" text="لغو قرنطینه"/>
+    <string id="AIInfluence_QuarantineRemoveHint" text="بازکردن سکونتگاه برای بازدید"/>
+    <string id="AIInfluence_QuarantineSetButtonTown" text="قرنطینه‌کردن شهر"/>
+    <string id="AIInfluence_QuarantineSetButtonCastle" text="قرنطینه‌کردن قلعه"/>
+    <string id="AIInfluence_QuarantineSetButtonVillage" text="قرنطینه‌کردن روستا"/>
+    <string id="AIInfluence_QuarantineSetButtonHint" text="بستن سکونتگاه تا زمان لغو دستی قرنطینه"/>
+    <string id="AIInfluence_QuarantineSetManual" text="قرنطینه در {SETTLEMENT_NAME} برقرار شد. هر زمان لازم بود آن را لغو کنید."/>
+    <string id="AIInfluence_QuarantineTitle" text="مدیریت قرنطینه"/>
+    <string id="AIInfluence_QuarantineNoDisease" text="در این سکونتگاه بیماری فعالی وجود ندارد؛ نیازی به قرنطینه نیست."/>
+    <string id="AIInfluence_QuarantineSettlement" text="سکونتگاه: {NAME}"/>
+    <string id="AIInfluence_QuarantineActiveDiseases" text="بیماری‌های فعال"/>
+    <string id="AIInfluence_QuarantineOnSettlement" text=" (قرنطینه‌شده)"/>
+    <string id="AIInfluence_QuarantineDaysLeft" text="روزهای باقی‌مانده: {DAYS}"/>
+    <string id="AIInfluence_NoActiveDiseases" text="هیچ بیماری فعالی وجود ندارد."/>
+    <string id="AIInfluence_QuarantineEffects" text="تأثیرهای قرنطینه"/>
+    <string id="AIInfluence_QuarantineEffect1" text="از گسترش بیماری جلوگیری می‌کند"/>
+    <string id="AIInfluence_QuarantineEffect2" text="مانع آغاز همه‌گیری می‌شود"/>
+    <string id="AIInfluence_QuarantineEffect3" text="تجارت و رفت‌وآمد را محدود می‌کند"/>
+    <string id="AIInfluence_QuarantineRemoved" text="قرنطینه در {SETTLEMENT_NAME} لغو شد."/>
+    <string id="AIInfluence_QuarantineExitBlocked" text="این سکونتگاه قرنطینه شده است. نمی‌توانید از آن خارج شوید."/>
+    <string id="AIInfluence_QuarantineExitBlockedInfected" text="شما آلوده هستید و نمی‌توانید سکونتگاه قرنطینه‌شده را ترک کنید."/>
+    <string id="AIInfluence_QuarantineEntryBlocked" text="{SETTLEMENT} قرنطینه شده است. اجازهٔ ورود ندارید."/>
+    <string id="AIInfluence_QuarantineEntryBlockedGeneric" text="سکونتگاه قرنطینه شده است. اجازهٔ ورود ندارید."/>
+    <string id="AIInfluence_QuarantineEntryTitle" text="قرنطینه"/>
+    <string id="AIInfluence_QuarantineEntryOK" text="متوجه شدم"/>
+    <string id="AIInfluence_QuarantineLeave" text="رفتن"/>
+    <string id="AIInfluence_QuarantineRestricted" text="به‌دلیل قرنطینه بسته است."/>
+    <string id="AIInfluence_QuarantineVisitBlocked" text="سکونتگاه قرنطینه شده و نمی‌توانید از آن بازدید کنید."/>
+    <string id="AIInfluence_QuarantineCastleEntryDenied" text="گروهبان نگهبانان جلوی دروازه راهتان را می‌گیرد. «{?PLAYER.GENDER}بانوی من{?}سرورم{\?}، {SETTLEMENT_NAME} به دستور {LORD.LINK} قرنطینه شده است. تا زمان لغو قرنطینه هیچ‌کس اجازهٔ ورود یا خروج ندارد. لطفاً از اینجا دور شوید.»"/>
+    <string id="AIInfluence_QuarantineCastleEntryDeniedGeneric" text="نگهبانان راهتان را سد می‌کنند. قلعه قرنطینه شده و اجازهٔ ورود ندارید."/>
+    <string id="AIInfluence_QuarantineSetNoDiseaseHint" text="هیچ بیماری فعالی وجود ندارد؛ قرنطینه جریمه‌های اقتصادی سنگینی به همراه خواهد داشت."/>
+    <string id="AIInfluence_QuarantineNoDiseaseWarning" text="هشدار: هیچ بیماری فعالی وجود ندارد؛ جریمه‌های قرنطینه دو برابر شده‌اند!"/>
+    <string id="AIInfluence_QuarantinePenaltyReason" text="قرنطینه"/>
+    <string id="AIInfluence_DiseaseTooltipHeader" text="بیماری"/>
+    <string id="AIInfluence_DiseaseTooltipTroops" text="نیروها"/>
+    <string id="AIInfluence_DiseaseTooltipTroopsInfected" text="{RATE}٪ از نیروها آلوده‌اند"/>
+    <string id="AIInfluence_DiseaseTooltipPossibleInfection" text=" [ممکن است به چیزی آلوده شده باشد...]"/>
+    <string id="AIInfluence_DiseaseTooltipTroopDetail" text="{COUNT} نفر ({PROGRESS}٪)"/>
+    <string id="AIInfluence_DiseaseSeasonal_CommonCold" text="سرماخوردگی"/>
+    <string id="AIInfluence_DiseaseSeasonal_CommonColdDesc" text="تب خفیف، آبریزش بینی و ضعف عمومی. ناخوشی معمول یک مسافر."/>
+    <string id="AIInfluence_DiseaseSeasonal_HeadCold" text="گرفتگی بینی"/>
+    <string id="AIInfluence_DiseaseSeasonal_HeadColdDesc" text="آبریزش بینی، سردرد و خستگی. اغلب در هوای مرطوب یا بادخیز رخ می‌دهد."/>
+    <string id="AIInfluence_DiseaseSeasonal_SeasonalCough" text="سرفهٔ فصلی"/>
   </strings>
 </base>
