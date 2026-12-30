@@ -742,5 +742,60 @@
     <string id="AIInfluence_UIWorldEventsButtonLoaded" text="دکمهٔ UI WorldEventsButton بارگذاری شد"/>
     <string id="AIInfluence_WorldEventsWindowLayerCreated" text="لایهٔ پنجرهٔ رویدادهای جهان در حال ساخته‌شدن است"/>
     <string id="AIInfluence_WorldEventsWindowViewModelCreated" text="مدل نمای پنجرهٔ رویدادهای جهان ساخته شد"/>
+      <string id="AIAction_TemporaryPartyName" text="گروه {HERO_NAME} (گروه موقت)"/>
+    <string id="AIAction_FollowStarted" text="{HERO_NAME} اکنون شما را دنبال می‌کند."/>
+    <string id="AIAction_FollowStartedMap" text="گروه {HERO_NAME} اکنون روی نقشه شما را دنبال می‌کند."/>
+    <string id="AIAction_FollowStopped" text="{HERO_NAME} دیگر شما را دنبال نمی‌کند."/>
+    <string id="AIAction_FollowStoppedMap" text="گروه {HERO_NAME} دیگر شما را دنبال نمی‌کند."/>
+    <string id="AIAction_AttackIssued" text="{HERO_NAME} گروهش را به‌سوی {TARGET_NAME} می‌فرستد."/>
+    <string id="AIAction_SiegeCompleted" text="{HERO_NAME} محاصرهٔ {SETTLEMENT_NAME} را به پایان رساند."/>
+    <string id="AIAction_SiegeMarch" text="{HERO_NAME} نیروهایش را برای محاصرهٔ {SETTLEMENT_NAME} پیش می‌برد."/>
+    <string id="AIAction_SiegeStarted" text="{HERO_NAME} محاصرهٔ {SETTLEMENT_NAME} را آغاز کرد."/>
+    <string id="AIAction_GoToHeading" text="{HERO_NAME} به‌سوی {SETTLEMENT_NAME} حرکت می‌کند."/>
+    <string id="AIAction_GoToFailed" text="فرستادن {HERO_NAME} به سکونتگاه ممکن نشد."/>
+    <string id="AIAction_CreatePartyFailed" text="{HERO_NAME} نتوانست گروهی تشکیل دهد."/>
+    <string id="AIAction_CreatePartySuccess" text="{HERO_NAME} گروه «{PARTY_NAME}» را تشکیل داد و از این پس مستقل عمل می‌کند."/>
+    <string id="AIAction_PatrolIssued" text="{HERO_NAME} در اطراف {SETTLEMENT_NAME} گشت‌زنی می‌کند."/>
+    <string id="AIAction_WaitNearIssued" text="{HERO_NAME} نزدیک {SETTLEMENT_NAME} منتظر می‌ماند."/>
+    <string id="AIAction_RaidIssued" text="{HERO_NAME} برای غارت روستای {SETTLEMENT_NAME} حرکت می‌کند."/>
+    <string id="AIAction_RaidCompleted" text="{HERO_NAME} غارت روستای {SETTLEMENT_NAME} را به پایان رساند."/>
+    <string id="AIAction_FollowCannotStart" text="{HERO_NAME} نمی‌تواند شما را دنبال کند؛ شرایط لازم فراهم نیست."/>
+    <string id="AIAction_TemporaryShipGranted" text="{HERO_NAME} برای بازگشت به خانه یک کشتی موقت دریافت کرد."/>
+    <string id="AIAction_GoToNoTarget" text="{HERO_NAME} نمی‌تواند سفر کند؛ سکونتگاه مقصد مشخص نشده است."/>
+    <string id="AIAction_GoToNoParty" text="{HERO_NAME} نمی‌تواند سفر کند؛ ساخت گروه ممکن نشد."/>
+    <string id="AIAction_PatrolNoClan" text="{HERO_NAME} نمی‌تواند گشت‌زنی کند؛ فقط اعضای خاندان‌ها و لردها می‌توانند فرماندهٔ گشت باشند."/>
+    <string id="AIAction_PatrolSettlementNotFound" text="{HERO_NAME} نمی‌تواند گشت‌زنی کند؛ سکونتگاه «{SETTLEMENT_ID}» پیدا نشد."/>
+    <string id="AIAction_PatrolNoParty" text="{HERO_NAME} نمی‌تواند گشت‌زنی کند؛ ساخت گروه ممکن نشد."/>
+    <string id="AIAction_WaitNearNoTarget" text="{HERO_NAME} نمی‌تواند منتظر بماند؛ سکونتگاه مقصد مشخص نشده است."/>
+    <string id="AIAction_SiegeNoTarget" text="{HERO_NAME} نمی‌تواند محاصره کند؛ سکونتگاه مقصد پیدا نشد."/>
+    <string id="AIAction_SiegeNoParty" text="{HERO_NAME} نمی‌تواند محاصره کند؛ باید فرماندهٔ یک گروه مستقل باشد (ابتدا گروهی تشکیل دهید)."/>
+    <string id="AIAction_SiegeOwnSettlement" text="{HERO_NAME} نمی‌تواند {SETTLEMENT_NAME} را محاصره کند؛ این سکونتگاه متعلق به جناح خودش است."/>
+    <string id="AIAction_SiegeOwnSettlementStart" text="{HERO_NAME} نمی‌تواند {SETTLEMENT_NAME} را محاصره کند؛ این سکونتگاه متعلق به جناح خودش است."/>
+    <string id="AIAction_CreatePartyNotClan" text="{HERO_NAME} نمی‌تواند گروه تشکیل دهد؛ عضو خاندان شما نیست."/>
+    <string id="AIAction_CreatePartyAlreadyHas" text="{HERO_NAME} نمی‌تواند گروه تشکیل دهد؛ هم‌اکنون فرماندهی گروه خودش را بر عهده دارد."/>
+    <string id="AIAction_RaidNoParty" text="{HERO_NAME} نمی‌تواند غارت کند؛ باید فرماندهٔ یک گروه مستقل باشد (ابتدا گروهی تشکیل دهید)."/>
+    <string id="AIAction_RaidNoTarget" text="{HERO_NAME} نمی‌تواند غارت کند؛ روستای هدف مشخص نشده است."/>
+    <string id="AIAction_RaidNotVillage" text="{HERO_NAME} نمی‌تواند «{SETTLEMENT_ID}» را غارت کند؛ این مکان روستای معتبری نیست."/>
+    <string id="AIAction_RaidOwnVillage" text="{HERO_NAME} نمی‌تواند روستای {VILLAGE_NAME} را غارت کند؛ این روستا متعلق به جناح خودش است."/>
+    <string id="AIAction_RaidOwnVillageStart" text="{HERO_NAME} نمی‌تواند روستای {VILLAGE_NAME} را غارت کند؛ این روستا متعلق به جناح خودش است."/>
+    <string id="AIAction_AttackNoParty" text="{HERO_NAME} نمی‌تواند حمله کند؛ باید فرماندهٔ یک گروه مستقل باشد (ابتدا گروهی تشکیل دهید)."/>
+    <string id="AIAction_AttackNoTarget" text="{HERO_NAME} نمی‌تواند حمله کند؛ گروه هدف مشخص نشده است."/>
+    <string id="AIAction_AttackInPlayerParty" text="{HERO_NAME} نمی‌تواند حمله کند؛ ابتدا باید گروه شما را ترک کند."/>
+    <string id="AIAction_AttackTargetNotFound" text="{HERO_NAME} نمی‌تواند حمله کند؛ گروه هدف «{PARTY_ID}» پیدا نشد."/>
+    <string id="AIAction_ReturnFailed" text="{HERO_NAME} نمی‌تواند به شما بازگردد؛ آغاز سفر ممکن نشد."/>
+    <string id="AIInfluence_NPCInsufficientGold" text="{npcName} پول کافی ندارد (موجودی: {npcGold}؛ مبلغ درخواستی: {amount})."/>
+    <string id="AIInfluence_NPCGaveGold" text="{npcName} مبلغ {amount} دینار به شما داد."/>
+    <string id="AIInfluence_NPCGaveGoldToNPC" text="{FROM_NPC} مبلغ {AMOUNT} دینار به {TO_NPC} داد."/>
+    <string id="AIInfluence_PlayerInsufficientGold" text="پول کافی ندارید! شما {playerGold} دینار دارید، اما {npcName} مبلغ {amount} دینار می‌خواهد."/>
+    <string id="AIInfluence_PlayerGaveGold" text="شما مبلغ {amount} دینار به {npcName} دادید."/>
+    <string id="AIInfluence_P2_BackendCheckTimerStarted" text="[P2_TRACKER] زمان‌سنج بررسی موتور هوش مصنوعی به‌صورت سراسری آغاز شد."/>
+    <string id="AIInfluence_P2_BackendAutoReverted" text="موتور هوش مصنوعی به‌طور خودکار به Player2 بازگردانده شد (شرایط: {HOURS_PLAYED} از ۲ ساعت، {INTERACTIONS} از ۳۰ تعامل)."/>
+    <string id="AIInfluence_P2_BackendLocked" text="موتور Player2 برای تغییر قفل شده است!\n\nپیشرفت فعلی:\n- زمان بازی: {HOURS_PLAYED} از ۲٫۰ ساعت (باقی‌مانده: {HOURS_REMAINING} ساعت)\n- تعامل‌ها: {INTERACTIONS} از ۳۰ (باقی‌مانده: {INTERACTIONS_REMAINING})\n\nبرای بازشدن قفل و انتخاب موتورهای دیگر، باید هر دو شرط برآورده شوند.\n\nآمار هر روز در نیمه‌شب بازنشانی می‌شود."/>
+    <string id="AIInfluence_P2_BackendLockedTitle" text="موتور هوش مصنوعی قفل است"/>
+    <string id="AIInfluence_P2_BackendLockedAcknowledge" text="باشه"/>
+    <string id="AIInfluence_P2_RequirementsNotMet" text="موتور هوش مصنوعی روی Player2 تنظیم شد. شرایط لازم: {HOURS_PLAYED} از ۲ ساعت، {INTERACTIONS} از ۳۰ تعامل."/>
+    <string id="AIInfluence_P2_DailyReset" text="روز تازه‌ای آغاز شد! آمار بازنشانی شد.\n\nموتور هوش مصنوعی به‌اجبار روی Player2 تنظیم شد.\n\nشرایط روزانه برای بازشدن قفل موتورهای دیگر:\n- ۲ ساعت بازی کنید\n- ۳۰ تعامل با هوش مصنوعی انجام دهید\n\nآمار هر روز در نیمه‌شب بازنشانی می‌شود."/>
+    <string id="AIInfluence_P2_DailyResetTitle" text="بازنشانی روزانه"/>
+    <string id="AIInfluence_P2_DailyResetAcknowledge" text="باشه"/>
   </strings>
 </base>
