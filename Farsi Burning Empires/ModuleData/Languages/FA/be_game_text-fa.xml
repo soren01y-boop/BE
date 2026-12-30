@@ -4,6 +4,45 @@
         <tag language="Farsi" />
     </tags>
     <strings>
+        <string id="str_adjective_for_faction.alemannic" text="آلامانی" />
+        <string id="str_adjective_for_faction.caledonian" text="کالدونیایی" />
+        <string id="str_adjective_for_faction.hibernian" text="هیبرنیایی" />
+        <string id="str_adjective_for_faction.hunnic" text="هونی" />
+        <string id="str_adjective_for_faction.slavic" text="اسلاوی" />
+        <string id="str_culture_rich_name.eastroman" text="روم شرقی" />
+        <string id="str_faction_formal_name_for_culture.hibernian" text="قبایل هیبرنیایی" />
+        <string id="str_faction_informal_name_for_culture.hibernian" text="هیبرنیایی‌ها" />
+        <string id="str_faction_noble_name_with_title.alemannic" text="{?RULER.GENDER}بانوی قبیله{?}سرکرده قبیله{\?} {RULER.NAME}" />
+        <string id="str_faction_noble_name_with_title.hibernian" text="{?RULER.GENDER}بانوی قبیله{?}سرکرده قبیله{\?} {RULER.NAME}" />
+        <string id="str_faction_noble_name_with_title.hunnic" text="{?RULER.GENDER}بانوی قبیله{?}سرکرده قبیله{\?} {RULER.NAME}" />
+        <string id="str_faction_noble_name_with_title.slavic" text="{?RULER.GENDER}بانوی قبیله{?}سرکرده قبیله{\?} {RULER.NAME}" />
+        <string id="str_faction_official.alemannic" text="سرکرده قبیله" />
+        <string id="str_faction_official.alemannic_f" text="بانوی قبیله" />
+        <string id="str_faction_official.hibernian" text="سرکرده قبیله" />
+        <string id="str_faction_official.hibernian_f" text="بانوی قبیله" />
+        <string id="str_faction_official.hunnic" text="سرکرده قبیله" />
+        <string id="str_faction_official.hunnic_f" text="بانوی قبیله" />
+        <string id="str_faction_official.slavic" text="سرکرده قبیله" />
+        <string id="str_faction_official.slavic_f" text="بانوی قبیله" />
+        <string id="str_faction_ruler.alemannic" text="شاه" />
+        <string id="str_faction_ruler.alemannic_f" text="ملکه" />
+        <string id="str_faction_ruler.hibernian" text="شاه" />
+        <string id="str_faction_ruler.hibernian_f" text="ملکه" />
+        <string id="str_faction_ruler.hunnic" text="شاه" />
+        <string id="str_faction_ruler.hunnic_f" text="ملکه" />
+        <string id="str_faction_ruler.slavic" text="شاه" />
+        <string id="str_faction_ruler.slavic_f" text="ملکه" />
+        <string id="str_faction_ruler_name_with_title.alemannic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_name_with_title.hibernian" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_name_with_title.hunnic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_name_with_title.slavic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_term_in_speech.alemannic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_term_in_speech.hibernian" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_term_in_speech.hunnic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_term_in_speech.slavic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_neutral_term_for_culture.hibernian" text="هیبرنیایی‌ها" />
+        <string id="str_short_term_for_faction.hibernian" text="هیبرنیایی" />
+
         <string id="1Gr3wo1m" text="من آهنگر بودم. همانطور که می‌بینی مردی درشت‌هیکل و قوی هستم... در کارم خوب بودم. مغازه‌ای خوب در خیابان اصلی شهرم داشتم. کمی پول پس‌انداز کردم و به فکر یافتن دختری برای ازدواج افتادم." />
         <string id="1m492a26b" text="نودم" />
         <string id="1m492a6b" text="هفتادم" />
@@ -13,7 +52,7 @@
         <string id="2CAG22R1P" text="هشتاد و نهم" />
         <string id="2CAG2R11P" text="هفتاد و نهم" />
         <string id="2CAG2R1P" text="شصت و نهم" />
-        <string id="2VTD9b4L" text="اتفاقا همسایگانم باید برای levy پادشاه یک مرد مسلح تأمین می‌کردند. هیچ‌کدام نمی‌خواستند بروند، پس پیشنهاد دادم به‌جای آن‌ها بروم. برایم یک شمشیر، نیم‌تنه چرمی و اسب خریدند و بدین‌سان جنگجو شدم." />
+        <string id="2VTD9b4L" text="اتفاقا همسایگانم باید برای فراخوان سربازگیری پادشاه یک مرد مسلح تأمین می‌کردند. هیچ‌کدام نمی‌خواستند بروند، پس پیشنهاد دادم به‌جای آن‌ها بروم. برایم یک شمشیر، نیم‌تنه چرمی و اسب خریدند و بدین‌سان جنگجو شدم." />
         <string id="3AbNYbOo" text="شاید قبلا چنین بودند، اما عوض شده بودند. دزدی می‌کردند، مردم را مجبور به دادن غذا می‌کردند، کشاورزان فقیر را جاسوس می‌نامیدند و فقط برای ترساندن دیگران می‌کشتند. پس یک روز گفتم: شما همه یک مشت راهزن معمولی هستید. آمدند تا مرا بکشند، پسرعمویم از من دفاع کرد و او را با چاقو زدند." />
         <string id="3ArVOTld" text="نمی‌دانم چه فکری کرده بودم... یک نبرد پاک و تمیز؟ رهبران اعدام، بقیه آزاد؟ نه، هر ۲۰ نفر آن باند را بردند، از جمله بعضی که به‌سختی ریش درمی‌آوردند، و بیرون قلعه به دار آویختند تا بمیرند. آن بدن‌های پیچ‌وتاب‌خورده را می‌دیدم و فکر می‌کردم: این کار من است، و این چیزی بود که نمی‌خواستم بخشی از آن باشم." />
         <string id="3j6A22lVv" text="هشتاد و هشتم" />
@@ -61,7 +100,7 @@
         <string id="aOSiXn2O" text="خب، من با کار کم‌خطرتر مخالف نیستم، اگر خوب پول بدهد. حالا که چیزهای ظریف زندگی را کشف کرده‌ام، عقلم نمی‌رسد که خیلی زود به گور بروم. شراب شهری را دوست دارم، مخصوصا با کمی نان و سس ماهی." />
         <string id="armenian.father" text="واهگ" />
         <string id="armenian.mother" text="هرانتوهی" />
-        <string id="astXdbzl" text="فراخوان رهبانی supposed to inspire us to live pure lives. وقتی مردم آن را رها می‌کنند، خوب به نظر نمی‌رسد." />
+        <string id="astXdbzl" text="دعوت به زندگی رهبانی قرار است ما را به پاک‌زیستی ترغیب کند. وقتی مردم آن را رها می‌کنند، خوب به نظر نمی‌رسد." />
         <string id="ataDrzt7" text="در هر صورت، دنبال این هستم که ببینم کمپینی هست که بتوانم به آن بپیوندم." />
         <string id="aTGl3b1G" text="به‌هرحال، این تمام چیزی است که درباره شغلم می‌گویم - مگر اینکه، البته، مایل باشی پیش‌پرداختی برای خدماتم بدهی. آن وقت می‌توانیم بیشتر صحبت کنیم." />
         <string id="b0zmbTPQ" text="وقتی همه چیز تمام شد، حاضر بودم برای یک ساعت هم‌نشینی با آدم دیگری، یا یک جرعه شراب، یا یک نگاه به یک دختر، بکشم. پس من و خواهرم به دره‌ها آمدیم. او شوهر پیدا کرد. من می‌توانم به‌عنوان ردگیر کار خوبی پیدا کنم. و همین است." />
@@ -89,7 +128,7 @@
         <string id="backstory_a_be_wanderer_ere_apollonius_str" text="آپولونیوس. کنت مرز مصر. در تپه‌های تاروس، در ایسوریا، جایی که یک مرد ثروتمند دو بز دارد، به دنیا آمدم. با یک نیزه و لهجه‌ای بد از آن صخره‌ها پایین آمدم و بیست سال سربازی کردم تا اینکه یک رودخانه برای نگهبانی به من دادند." />
         <string id="backstory_a_be_wanderer_ere_conon_str" text="من کونون هستم، یک محافظ امپراتوری، در خدمت فرماندار مصر. ممکن است نامم را شنیده باشی، زیرا بسیاری از دستاوردهایم می‌گویند. اما حتی در میان همتایانم، نامم بیشتر به‌عنوان «کونون بربر» شناخته می‌شود، نامی که با کینه و نیت بد گفته می‌شود، زیرا مادرم از تبار رومی نبود." />
         <string id="backstory_a_be_wanderer_ere_horus_str" text="من در بازی‌های انطاکیه برنده شده‌ام و با برادرم فانوس در مصر به فرماندار کل خدمت کرده‌ام. من همچنین یک سخنور بزرگ هستم، یا حداقل خودم چنین فکر می‌کنم. کلبیون باستانی راهنمای من در اندیشه و نوشتن هستند." />
-        <string id="backstory_a_be_wanderer_ere_nemota_str" text="من به‌عنوان تریبون بر یک numerus از Auxilia Palatina در جنگ پارس خدمت کردم و سپس به‌عنوان گروگان دیپلماتیک به تیسفون رفتم." />
+        <string id="backstory_a_be_wanderer_ere_nemota_str" text="من به‌عنوان تریبون بر یک نومروس از آکسیلیا پالاتینا در جنگ پارس خدمت کردم و سپس به‌عنوان گروگان دیپلماتیک به تیسفون رفتم." />
         <string id="backstory_a_be_wanderer_ere_oribasius_str" text="من زیر نظر زنون قبرسی در مکتب اسکندریه تحصیل کردم، جایی که علوم پزشکی آموختم و سپس پزشک شخصی خود ژولیان الهی شدم." />
         <string id="backstory_a_be_wanderer_ere_philo_str" text="من فیلون هستم، از بیزانس، مردی دانشمند و نویسنده «درباره هفت شگفتی جهان»، رمانی که هدفش یگانه است؛ آوردن عظمت و زیبایی بزرگ‌ترین دستاوردهای معماری بشر برای همه کسانی که آن را می‌خوانند." />
         <string id="backstory_a_be_wanderer_ere_victoria_str" text="من یک پزشک هستم، آموزش‌دیده توسط استاد بسیار محترم، پریسیانوس!" />
@@ -154,10 +193,10 @@
         <string id="backstory_b_be_wanderer_celt_scatha_str" text="من یک دهه است که هنر جنگ را آموزش می‌دهم، بسیاری از جنگجویان محترم را آموزش داده‌ام، بیشترشان به لطف تکنیک‌های من هنوز زنده‌اند." />
         <string id="backstory_b_be_wanderer_celt_setana_str" text="وحش وحشی بود و بعد از اینکه مرا داخل حصار دید، با نیروی کشنده به من حمله کرد. تنها شانسی که داشتم این بود که سنگی از نزدیک برداشته و سرش را بشکنم. کولان پس از دیدن آنچه کرده بودم، از قدرت من تحت تأثیر قرار گرفت، اما از دست دادن سگش او را ویران کرد." />
         <string id="backstory_b_be_wanderer_celt_torna_str" text="خیلی وقت پیش وقتی جوان بودم، یک روز از جنگلی می‌گذشتم که گریه نوزادی کوچک را شنیدم، به‌سختی یک روزه. او را به خانه بردم و مثل فرزند خودم بزرگ کردم. فقط بعدا فهمیدم مادرش کیست، ملکه ایورنی!" />
-        <string id="backstory_b_be_wanderer_celt_uthyr_str" text="levy هر دو برادرم را وقتی پانزده ساله بودم گرفت. آن‌ها را آن‌طرف دریا فرستادند تا رودخانه‌ای را نگه دارند که هیچ‌کدام نمی‌توانستند نامش را ببرند. هیچ چیز برنگشت - نه خبری، نه استخوانی. و مالیات همان پاییز افتاد، به حساب آن دو نفر که گویی هنوز در خانه غذا می‌خورند. این روم است. جوان‌هایت و جویت را می‌گیرد و آن را محافظت می‌نامد." />
+        <string id="backstory_b_be_wanderer_celt_uthyr_str" text="سربازگیری اجباری هر دو برادرم را وقتی پانزده ساله بودم گرفت. آن‌ها را آن‌طرف دریا فرستادند تا رودخانه‌ای را نگه دارند که هیچ‌کدام نمی‌توانستند نامش را ببرند. هیچ چیز برنگشت - نه خبری، نه استخوانی. و مالیات همان پاییز افتاد، به حساب آن دو نفر که گویی هنوز در خانه غذا می‌خورند. این روم است. جوان‌هایت و جویت را می‌گیرد و آن را محافظت می‌نامد." />
         <string id="backstory_b_be_wanderer_celt_vortigern_str" text="هفت سال پیش تمام جزیره در یک فصل از هم پاشید. پیکت‌ها از ستون فقرات آن پایین آمدند، گائل‌ها از آب غرب، ساکسون‌ها در هر دهانه رود ساحل شرقی - همه یکباره، انگار که روی یک روز توافق کرده بودند. روم مجبور شد مردی را آن‌طرف دریا بفرستد تا استان خودمان را به ما برگرداند. من سیزده ساله بودم، در حیاطی سوخته ایستاده بودم، و چیزی را فهمیدم که ریش‌سفیدان آن سالن هنوز نمی‌خواهند: امپراتوری‌ای که باید برای نجات تو از آن‌طرف دریا آورده شود، قبلا رفته است. فقط هنوز ترک کردن را تمام نکرده." />
         <string id="backstory_b_be_wanderer_ere_amarantus_str" text="وقتی بادها شدیدترین می‌وزیدند و نفرین بر من، در شب شبات، می‌دانستم باید لطف خداوندگارمان را جلب کنم. بنابراین پاراشای مقدس را از جیبم بیرون آوردم و سکان را رها کردم. خشم مسافران وحشت‌زده به‌سرعت، جای تعجب نیست، رشد کرد. یک سرباز فحاش از تبار عرب شمشیرش را بیرون کشید و تهدید کرد سرم را از تنم جدا می‌کند! اما من به خواندنم ادامه دادم. فقط وقتی امواج رشد کردند تا صفرای همه ما را بشویند، دیدم که زندگی‌های ما قطعا از دست می‌رفت، اگر سکان را برنمی‌گرفتم." />
-        <string id="backstory_b_be_wanderer_ere_ammianus_str" text="من در protectores domestici خدمت کرده‌ام، از امپراتور، دربار و امپراتوری محافظت کرده‌ام. می‌توانم حمله هر مرد یا وحشی را متوقف کنم." />
+        <string id="backstory_b_be_wanderer_ere_ammianus_str" text="من در پروتکتورس دومستیکی خدمت کرده‌ام، از امپراتور، دربار و امپراتوری محافظت کرده‌ام. می‌توانم حمله هر مرد یا وحشی را متوقف کنم." />
         <string id="backstory_b_be_wanderer_ere_apollonius_str" text="آن نوزده سال پیش بود. بلمی‌ها می‌آیند، تعقیبشان می‌کنیم، می‌روند، یادداشت می‌کنم. من در حالی بزرگ شدم که به تندرر روی کوه خودم قسم می‌خوردم - حالا روی هر درگاه از دلتا تا سینه صلیبی هست، و نمی‌توانم بگویم در چه سالی تغییر کرد. این چیزی است که این خورشید می‌کند. سرت را بالا می‌بری و یک عمر رفته است." />
         <string id="backstory_b_be_wanderer_ere_conon_str" text="شاید به لطف این، من اغلب برای خطرناک‌ترین مأموریت‌ها انتخاب می‌شوم، گروه‌های یورش گرامانتی را ردگیری می‌کنم و تا آنجا که می‌توانم از پا درمی‌آورم. یک تیغه محکم و چند مرد خوب به من بده، و درد بزرگی بر دشمنان روم وارد خواهم کرد. همانطور که یکی از واحه‌های حیات‌بخش دور می‌شود، نیش تلخ شن‌های صحرا سخت‌ترین مردان را به جنون و تشنگی سیری‌ناپذیر می‌کشاند. اینجاست که بهترین کارم را می‌کنم. مأموریت‌های من همیشه مرا به عمق تپه‌های شنی و فراتر از مرزهای رومی می‌فرستد، جایی که دشمنان ما پناه می‌گیرند." />
         <string id="backstory_b_be_wanderer_ere_horus_str" text="طبیعتا ممکن است بیشتر به مهارت‌های من به‌عنوان قهرمان علاقه‌مند باشی. من بوکسور، کشتی‌گیر و استاد مکتب‌های پاله، پیکماخیا و پانکراتیون هستم. این مرا هم نمایشگری مشهور و هم عضوی ارزشمند از همراهان ماکسیموس کرده است." />
@@ -179,7 +218,7 @@
         <string id="backstory_b_be_wanderer_german_sigurd_str" text="خب، آن مرد من هستم. تحسین‌کنندگان و شاعران تمایل دارند مسائل را اغراق کنند و مرا مثل نوعی افسانه تصویر کنند. در حقیقت، بیشترش به یک رژیم تناسب اندام خوب و ذهنی تیز برمی‌گردد. من تمرین می‌کنم، مطالعه می‌کنم و برنده می‌شوم." />
         <string id="backstory_b_be_wanderer_gothic_andela_str" text="در حالی که کسانی هستند که می‌گویند من از تبار پایین‌تری در میان خویشانم هستم، خانواده من از اعتبار یا املاک کمبودی ندارند. کانتون من بزرگ است با جنگجویان زیاد، و من در نبردهای بسیاری علیه سواران موطلایی که به خانه‌های ما تجاوز می‌کنند جنگیده‌ام." />
         <string id="backstory_b_be_wanderer_gothic_belleridus_str" text="من معمولا به این شکل با مردم باز نمی‌شوم، اما به نظر می‌رسی کسی باشی که می‌تواند از خدمات من استفاده کند. می‌بینی، من در اطلاعات معامله می‌کنم. اربابان محلی، رؤسای جنایت، بازرگانان - همه مشتریان من هستند. می‌دانم در شهر چه می‌گذرد، بهترین معاملات بازار، و کی می‌آید و می‌رود." />
-        <string id="backstory_b_be_wanderer_gothic_gainas_str" text="من در استفاده از نیزه، شمشیر، زوبین و سپر مهارت دارم و آموزش پایه‌ای هم برای جنگیدن روی اسب دارم. با مهارت و آموزشم، همراه با شهرت رو به رشدم و ارتباطاتم با مردان محترم، امیدوارم به‌زودی فرماندهی numerus خودم را به دست آورم یا کانتونی به من اعطا شود." />
+        <string id="backstory_b_be_wanderer_gothic_gainas_str" text="من در استفاده از نیزه، شمشیر، زوبین و سپر مهارت دارم و آموزش پایه‌ای هم برای جنگیدن روی اسب دارم. با مهارت و آموزشم، همراه با شهرت رو به رشدم و ارتباطاتم با مردان محترم، امیدوارم به‌زودی فرماندهی نومروس خودم را به دست آورم یا کانتونی به من اعطا شود." />
         <string id="backstory_b_be_wanderer_gothic_sigesarius_str" text="مثل استادم، من طرفدار باور هومویایی درباره جوهر و ماهیت مسیح هستم و از ردپای استادش یوسبیوس پیروی می‌کنم. برخلاف آریوس، ما معتقدیم مسیح از هیچ آفریده نشد، بلکه از جوهر مشابه خدا از خداست." />
         <string id="backstory_b_be_wanderer_gothic_ulfilas_str" text="من دور و دور دست سفر کرده‌ام و تعالیم آریوس و یوسبیوس را در سراسر امپراتوری روم و بارباریکوم پخش کرده‌ام. اکنون من رهبر و اسقف روستایی گوت‌ها در نیکوپولیس هستم، به‌عنوان پناهنده آزار و اذیت توسط کنستانتیوس مرحوم پذیرفته شده و در میان مسیحیان امپراتوری محترم." />
         <string id="backstory_b_be_wanderer_hunnic_alpabay_str" text="ممکن است بپرسی، چرا در میخانه‌ای پناه گرفته‌ام، به‌جای دربار سلطنتی در آتیل؟ می‌بینی، رابطه مادرم با بالامبر دقیقا رسمی نبود، پس به‌اصطلاح «نجیب‌زادگان» مرا وارث نامشروع می‌نامند، با اینکه من پسر بزرگ پادشاه هستم." />
@@ -357,12 +396,12 @@
         <string id="backstory_d_be_wanderer_wre_egeria_str" text="این نخستین بار نیست که با سربازان سفر کرده‌ام. اردوگاه‌ها را از زمین‌های دشوار دنبال کرده‌ام، به اندازه کافی برای تغذیه یک لژیون غذا پخته‌ام و یاد گرفته‌ام با زوبین ماهر باشم وقتی مهاجمان تلاش می‌کردند به ما حمله کنند." />
         <string id="backstory_d_be_wanderer_wre_leoparda_str" text="به عنوان پزشک، می‌دانم کدام ترکیبات گیاهی با درد مقابله می‌کنند و می‌توانند استخوان‌ها را درمان کنند. علاوه بر این، عقل و دستان استوارم هنگام برداشتن تیرها مختل نخواهند شد." />
         <string id="backstory_d_be_wanderer_wre_phanes_str" text="خب، من قهرمان آرنا هستم، اما مشتاقم خودم را در نبرد واقعی بیازمایم، تا زمانی که بتوانم برای بازی‌های پیش رو تمرین و مشق کنم!" />
-        <string id="backstory_d_be_wanderer_wre_vegetius_str" text="درست است. در حال حاضر رساله نظامی جامعی به نام De re militari می‌نویسم، اما در کار مزدوری هم تجربه دارم." />
+        <string id="backstory_d_be_wanderer_wre_vegetius_str" text="درست است. در حال حاضر رساله نظامی جامعی به نام دِ رِ میلیتاری می‌نویسم، اما در کار مزدوری هم تجربه دارم." />
         <string id="backstory_d_be_wanderer_xionite_mavak_str" text="حق با توست، من هنوز جوانم، تمام زمانی که نیاز دارم را دارم." />
         <string id="bc02S4A" text="پنجاه و یکم" />
         <string id="bDidH1Pu" text="انجام این کار مردی پلید می‌خواهد، و بدتر از آن، کسی که به آن فخر بفروشد." />
         <string id="bE3LXxhw" text="بله... می‌توانم همه آن را برایت بگویم." />
-        <string id="BEHistoricalWandererRosterErrorBody" text="همراهان تاریخی مورد انتظار: {EXPECTED_COUNT}&amp;#xA;با موفقیت تولیدشده یا از قبل موجود: {GENERATED_COUNT}&amp;#xA;به دلیل خطاها رد‌شده: {FAILED_COUNT}&amp;#xA;&amp;#xA;{ISSUES}&amp;#xA;&amp;#xA;همراهان تاریخی معتبر به طور عادی ساخته شدند. قالب‌های رد‌شده به عنوان کامل علامت‌گذاری نشدند؛ داده‌های آنها را اصلاح کنید و ذخیره را دوباره بارگذاری کنید تا دوباره تلاش شود." />
+        <string id="BEHistoricalWandererRosterErrorBody" text="همراهان تاریخی مورد انتظار: {EXPECTED_COUNT}&#xA;با موفقیت تولیدشده یا از قبل موجود: {GENERATED_COUNT}&#xA;به دلیل خطاها رد‌شده: {FAILED_COUNT}&#xA;&#xA;{ISSUES}&#xA;&#xA;همراهان تاریخی معتبر به طور عادی ساخته شدند. قالب‌های رد‌شده به عنوان کامل علامت‌گذاری نشدند؛ داده‌های آنها را اصلاح کنید و ذخیره را دوباره بارگذاری کنید تا دوباره تلاش شود." />
         <string id="BEHistoricalWandererRosterErrorTitle" text="فهرست همراهان تاریخی نمی‌توانست کامل شود" />
         <string id="BEHistoricalYazdegerdBackstory" text="..." />
         <string id="BEHistoricalYazdegerdCompany" text="∙بهرام (برادر)" />
@@ -373,24 +412,24 @@
         <string id="BEHistoricalYazdegerdGoal05" text="ازدواج با شوشاندخت" />
         <string id="BEHistoricalYazdegerdGoal06" text="پرورش سه پسر: شاپور چهارم، بهرام گور و نرسی" />
         <string id="BEHistoricalYazdegerdGoal07" text="شاهنشاه شدن" />
-        <string id="BEHistoricalYazdegerdGoals" text="∙خدمت به امپراتوری ساسانی&amp;#xA; ∙مقاومت در برابر تهاجمات خیونی و هونی&amp;#xA; ∙تصرف بخش شرقی ارمنستان&amp;#xA; ∙حفظ روابط صلح‌آمیز با روم&amp;#xA; ∙ازدواج با شوشاندخت&amp;#xA; ∙پرورش سه پسر: شاپور چهارم، بهرام گور و نرسی&amp;#xA; ∙شاهنشاه شدن" />
+        <string id="BEHistoricalYazdegerdGoals" text="∙خدمت به امپراتوری ساسانی&#xA; ∙مقاومت در برابر تهاجمات خیونی و هونی&#xA; ∙تصرف بخش شرقی ارمنستان&#xA; ∙حفظ روابط صلح‌آمیز با روم&#xA; ∙ازدواج با شوشاندخت&#xA; ∙پرورش سه پسر: شاپور چهارم، بهرام گور و نرسی&#xA; ∙شاهنشاه شدن" />
         <string id="BEOrdinalNumber80" text="هشتادم" />
-        <string id="BEQuestCharacterCancelBody" text="Burning Empires یک مأموریت بومی آسیب‌دیده را قبل از آنکه بتواند شخصیت وظیفه نامعتبری ایجاد کند لغو کرد.&amp;#xA;&amp;#xA;مأموریت: {QUEST_TYPE} ({QUEST_ID})&amp;#xA;سکونتگاه هدف: {SETTLEMENT_ID}&amp;#xA;داده مرتبط: {RELATED_ID}&amp;#xA;دلیل: {REASON}&amp;#xA;&amp;#xA;قالب‌های XML شخصیت-مأموریت BE را بررسی کنید و تأیید کنید که این DLL با Bannerlord 1.4.7 مطابقت دارد." />
-        <string id="BEQuestCharacterCancelLog" text="این مأموریت لغو شد زیرا انتخاب شخصیت وظیفه فرهنگی Burning Empires آن نمی‌توانست به طور ایمن بارگذاری شود. دلیل: {REASON}" />
+        <string id="BEQuestCharacterCancelBody" text="Burning Empires یک مأموریت اصلیِ بازی را لغو کرد تا از ساخته‌شدن شخصیتی با قالب نامعتبر جلوگیری کند.&#xA;&#xA;نوع مأموریت: {QUEST_TYPE} ({QUEST_ID})&#xA;سکونتگاه هدف: {SETTLEMENT_ID}&#xA;دادهٔ مرتبط: {RELATED_ID}&#xA;دلیل: {REASON}&#xA;&#xA;قالب‌های XML شخصیت‌های مأموریت در BE را بررسی کنید و مطمئن شوید این DLL با Bannerlord 1.4.7 سازگار است." />
+        <string id="BEQuestCharacterCancelLog" text="این مأموریت لغو شد، چون انتخاب قالب فرهنگیِ شخصیت مأموریت در Burning Empires با اطمینان بارگذاری نشد. دلیل: {REASON}" />
         <string id="BEQuestCharacterCancelTitle" text="مأموریت لغو شد: داده شخصیت نامعتبر" />
-        <string id="BEQuestCharacterFallbackBody" text="Burning Empires نتوانست از قالب شخصیت وظیفه انتخاب‌شده از جمعیت استفاده کند، بنابراین این وظیفه جدید از یک جایگزین قالب BE ایمن استفاده کرد.&amp;#xA;&amp;#xA;مأموریت: {QUEST_TYPE} ({QUEST_ID})&amp;#xA;سکونتگاه هدف: {SETTLEMENT_ID}&amp;#xA;قالب درخواستی: {REQUESTED_TEMPLATE_ID}&amp;#xA;قالب انتخاب‌شده: {SELECTED_TEMPLATE_ID}&amp;#xA;دلیل: {REASON}&amp;#xA;&amp;#xA;داده جمعیت سکونتگاه و قالب‌های XML شخصیت-مأموریت be_* منطبق را بررسی کنید." />
+        <string id="BEQuestCharacterFallbackBody" text="Burning Empires نتوانست از قالب شخصیت مأموریتی که بر اساس فرهنگ جمعیت انتخاب شده بود استفاده کند؛ بنابراین برای این مأموریت از یک قالب جایگزینِ امن در BE استفاده شد.&#xA;&#xA;نوع مأموریت: {QUEST_TYPE} ({QUEST_ID})&#xA;سکونتگاه هدف: {SETTLEMENT_ID}&#xA;قالب درخواستی: {REQUESTED_TEMPLATE_ID}&#xA;قالب انتخاب‌شده: {SELECTED_TEMPLATE_ID}&#xA;دلیل: {REASON}&#xA;&#xA;داده‌های جمعیت سکونتگاه و قالب‌های XML متناظرِ شخصیت مأموریت با پیشوند be_* را بررسی کنید." />
         <string id="BEQuestCharacterFallbackTitle" text="جایگزین داده شخصیت مأموریت" />
-        <string id="BEQuestCharacterReasonBehaviorUnavailable" text="رفتار کمپین شخصیت-مأموریت BE برای این کمپین ثبت نشده است." />
-        <string id="BEQuestCharacterReasonMissingSavedSelection" text="مأموریت فعال هیچ انتخاب قالب BE ذخیره‌شده‌ای ندارد. مأموریت‌های فعال ایجادشده قبل از این ویژگی به طور عمدی منتقل نمی‌شوند." />
-        <string id="BEQuestCharacterReasonNativeTemplateMissing" text="نه فرهنگ انتخاب‌شده از جمعیت و نه فرهنگ بومی سکونتگاه هدف، قالب شخصیت-مأموریت BE منطبقی ندارند." />
-        <string id="BEQuestCharacterReasonPoacherRosterMigrationFailed" text="ورودی ثابت فهرست شکارچیان غیرقانونی بومی نمی‌توانست بدون از دست دادن وضعیت فهرست به قالب BE ذخیره‌شده منتقل شود." />
+        <string id="BEQuestCharacterReasonBehaviorUnavailable" text="رفتار کمپینِ مربوط به شخصیت‌های مأموریت BE برای این کارزار ثبت نشده است." />
+        <string id="BEQuestCharacterReasonMissingSavedSelection" text="برای این مأموریت فعال، هیچ انتخاب ذخیره‌شده‌ای برای قالب BE وجود ندارد. مأموریت‌هایی که پیش از اضافه‌شدن این قابلیت آغاز شده‌اند، عمداً به این سیستم منتقل نمی‌شوند." />
+        <string id="BEQuestCharacterReasonNativeTemplateMissing" text="نه برای فرهنگ انتخاب‌شده از جمعیت و نه برای فرهنگ اصلیِ سکونتگاه هدف، قالب متناظری برای شخصیت مأموریت در BE پیدا نشد." />
+        <string id="BEQuestCharacterReasonPoacherRosterMigrationFailed" text="ورودی ثابتِ فهرست شکارچیان غیرمجازِ بازی اصلی را نمی‌شد بدون از دست رفتن وضعیت فهرست، به قالب ذخیره‌شدهٔ BE منتقل کرد." />
         <string id="BEQuestCharacterReasonPopulationUnavailable" text="سکونتگاه هدف هیچ سابقه جمعیت فرهنگی مثبت قابل استفاده‌ای ندارد." />
-        <string id="BEQuestCharacterReasonSampledTemplateMissing" text="فرهنگ انتخاب‌شده از جمعیت سکونتگاه هدف هیچ قالب شخصیت-مأموریت BE منطبقی ندارد." />
-        <string id="BEQuestCharacterReasonSpySelectedIdentityMismatch" text="هویت جاسوس محترم ذخیره‌شده با انتخاب قالب BE ذخیره‌شده این مأموریت مطابقت ندارد." />
+        <string id="BEQuestCharacterReasonSampledTemplateMissing" text="برای فرهنگ انتخاب‌شده از جمعیتِ سکونتگاه هدف، هیچ قالب متناظری برای شخصیت مأموریت در BE وجود ندارد." />
+        <string id="BEQuestCharacterReasonSpySelectedIdentityMismatch" text="هویت ذخیره‌شدهٔ جاسوس با قالب BE ذخیره‌شده برای این مأموریت مطابقت ندارد." />
         <string id="BEQuestCharacterReasonSpySuspectReplacementFailed" text="فهرست مظنونان بومی دقیقا شامل یک ورودی شناخته‌شده مدعی محترم نبود." />
-        <string id="BEQuestCharacterReasonStoredTemplateMissing" text="شناسه دقیق قالب BE ذخیره‌شده توسط این مأموریت دیگر وجود ندارد یا به دسته شخصیت-مأموریت اشتباهی تعلق دارد." />
-        <string id="BEQuestCharacterReasonTemplateFamilyMissing" text="هیچ قالب BE برای این دسته شخصیت-مأموریت و سختی وجود ندارد." />
-        <string id="BEQuestCharacterReasonVersionContractMismatch" text="روش مأموریت پشتیبانی‌شده Bannerlord 1.4.7 دیگر دقیقا شامل یک جستجوی قالب شخصیت شناخته‌شده نیست." />
+        <string id="BEQuestCharacterReasonStoredTemplateMissing" text="شناسهٔ دقیق قالب BE که برای این مأموریت ذخیره شده، دیگر وجود ندارد یا به دستهٔ نادرستی از شخصیت‌های مأموریت تعلق دارد." />
+        <string id="BEQuestCharacterReasonTemplateFamilyMissing" text="برای این دسته از شخصیت‌های مأموریت و این درجهٔ سختی، هیچ قالبی در BE وجود ندارد." />
+        <string id="BEQuestCharacterReasonVersionContractMismatch" text="روش پشتیبانی‌شدهٔ ساخت مأموریت در Bannerlord 1.4.7 دیگر دقیقاً یک فراخوانیِ شناخته‌شده برای جست‌وجوی قالب شخصیت ندارد." />
         <string id="BEWandererBackstoryD1_alanian" text="در هر صورت دشمن بر ما فرود آمد، و میزبان آلانی پراکنده شد. چندان مایل نیستم به چنین اوباشی بپیوندم، اما اگر سردار دیگری به قدری لطف داشته باشد که مرا بپذیرد، خوشحال می‌شوم شکوه خود را در خدمت او افزون کنم." />
         <string id="BEWandererBackstoryD1_alemannic" text="در هر صورت دشمن بر ما فرود آمد، و میزبان آلامانی پراکنده شد. چندان مایل نیستم به چنین اوباشی بپیوندم، اما اگر سردار دیگری به قدری لطف داشته باشد که مرا بپذیرد، خوشحال می‌شوم شکوه خود را در خدمت او افزون کنم." />
         <string id="BEWandererBackstoryD1_armenian" text="در هر صورت دشمن بر ما فرود آمد، و میزبان ارمنی پراکنده شد. چندان مایل نیستم به چنین اوباشی بپیوندم، اما اگر سردار دیگری به قدری لطف داشته باشد که مرا بپذیرد، خوشحال می‌شوم شکوه خود را در خدمت او افزون کنم." />
@@ -401,7 +440,7 @@
         <string id="BEWandererBackstoryD1_eastroman" text="در هر صورت دشمن بر ما فرود آمد و لشکر روم شرقی پراکنده شد. تمایلی ندارم به چنین اراذلی بپیوندم، اما اگر فرمانده دیگری آنقدر بزرگوار باشد که مرا بپذیرد، خوشحال می‌شوم در خدمتش بر شکوه خود بیفزایم." />
         <string id="BEWandererBackstoryD1_frankish" text="در هر صورت دشمن بر ما فرود آمد و لشکر فرانکی پراکنده شد. تمایلی ندارم به چنین اراذلی بپیوندم، اما اگر فرمانده دیگری آنقدر بزرگوار باشد که مرا بپذیرد، خوشحال می‌شوم در خدمتش بر شکوه خود بیفزایم." />
         <string id="BEWandererBackstoryD1_gothic" text="در هر صورت دشمن بر ما فرود آمد و لشکر گوتی پراکنده شد. تمایلی ندارم به چنین اراذلی بپیوندم، اما اگر فرمانده دیگری آنقدر بزرگوار باشد که مرا بپذیرد، خوشحال می‌شوم در خدمتش بر شکوه خود بیفزایم." />
-        <string id="BEWandererBackstoryD1_hibernian" text="در هر صورت دشمن بر ما فرود آمد و لشکر هiberنیایی پراکنده شد. تمایلی ندارم به چنین اراذلی بپیوندم، اما اگر فرمانده دیگری آنقدر بزرگوار باشد که مرا بپذیرد، خوشحال می‌شوم در خدمتش بر شکوه خود بیفزایم." />
+        <string id="BEWandererBackstoryD1_hibernian" text="در هر صورت دشمن بر ما فرود آمد و لشکر هیبرنیایی پراکنده شد. تمایلی ندارم به چنین اراذلی بپیوندم، اما اگر فرمانده دیگری آنقدر بزرگوار باشد که مرا بپذیرد، خوشحال می‌شوم در خدمتش بر شکوه خود بیفزایم." />
         <string id="BEWandererBackstoryD1_hunnic" text="در هر صورت دشمن بر ما فرود آمد و لشکر هونی پراکنده شد. تمایلی ندارم به چنین اراذلی بپیوندم، اما اگر فرمانده دیگری آنقدر بزرگوار باشد که مرا بپذیرد، خوشحال می‌شوم در خدمتش بر شکوه خود بیفزایم." />
         <string id="BEWandererBackstoryD1_kushan" text="در هر صورت دشمن بر ما فرود آمد و لشکر کوشانی پراکنده شد. تمایلی ندارم به چنین اراذلی بپیوندم، اما اگر فرمانده دیگری آنقدر بزرگوار باشد که مرا بپذیرد، خوشحال می‌شوم در خدمتش بر شکوه خود بیفزایم." />
         <string id="BEWandererBackstoryD1_lakhmid" text="در هر صورت دشمن بر ما فرود آمد و لشکر لخمی پراکنده شد. تمایلی ندارم به چنین اراذلی بپیوندم، اما اگر فرمانده دیگری آنقدر بزرگوار باشد که مرا بپذیرد، خوشحال می‌شوم در خدمتش بر شکوه خود بیفزایم." />
@@ -489,7 +528,7 @@
         <string id="eBv2Pk6" text="پنجاه و ششم" />
         <string id="eHBv2Pk6" text="چهل و ششم" />
         <string id="eHBv2uPk6" text="سی و ششم" />
-        <string id="ELXn5Nv5" text="تبار من به همان اندازه که نجیب است، کهن است، پس طبیعتا وقتی پادشاه درترت فراخوان وassال‌ها را اعلام کرد، اسب و زره پدرم را برداشتم و سوار شدم تا به آن بپیوندم. می‌بینی، این در جنگ ما علیه امپراتوری بود." />
+        <string id="ELXn5Nv5" text="تبار من به همان اندازه که نجیب است، کهن است، پس طبیعتا وقتی پادشاه درترت فراخوان واسال‌ها را اعلام کرد، اسب و زره پدرم را برداشتم و سوار شدم تا به آن بپیوندم. می‌بینی، این در جنگ ما علیه امپراتوری بود." />
         <string id="f4kz9PyG" text="پاداشی شایسته برای مردی که دستوراتی را که بهشت برای خیر خودمان بر زمین نهاده بود، به چالش کشید." />
         <string id="faDAEda5" text="عشق تو به همنوعانت را می‌ستایم." />
         <string id="FbVJrA77" text="پس فرار کردم. کاراس را ترک کردم. ببین، من از کشتیرانی، محموله‌ها، انبارها می‌دانم. مرد خشن‌ی نیستم. اما یاد می‌گیرم بجنگم. و بعد برمی‌گردم. به آن‌ها نشان می‌دهم که برای کشتن برادرم بهایی باید پرداخت." />
@@ -514,8 +553,8 @@
         <string id="generic_backstory_be_wanderer_celt_torna_str" text="من شاعرم، اما بیشتر مردم مرا به‌عنوان پدرخوانده شاه نیل می‌شناسند." />
         <string id="generic_backstory_be_wanderer_celt_uthyr_str" text="اوتر دراگ گوخ - نام پدربزرگم، هنوز مال من نیست. روم برادرانم را گرفت و همچنان ما را به‌جای آن‌ها مالیات می‌بندد. یاد می‌گیرم که رهبری کنم، تا کسی بتواند." />
         <string id="generic_backstory_be_wanderer_celt_vortigern_str" text="ورتینگرن. پسر سوم رئیس تپه، یعنی اسبی دارم. چنگ روم بر این جزیره وامی است که سررسیدش نزدیک است و من می‌خواهم پاسخ آنچه پس از آن می‌آید باشم." />
-        <string id="generic_backstory_be_wanderer_ere_amarantus_str" text="من آمارانتوس هستم، دریانورد، بازرگان و فرزند وفادار یسرائیل. اگر صندوقت را به سمت من بریزی، تضمین می‌کنم که هر سفر دریایی که undertake کنی بی‌حادثه باشد و گذرت آرام." />
-        <string id="generic_backstory_be_wanderer_ere_ammianus_str" text="من یک کهنه‌سرباز نظامی هستم. در protectores domestici خدمت کرده‌ام، از امپراتور، دربار و امپراتوری محافظت کرده‌ام. می‌توانم حمله هر مرد یا وحشی را متوقف کنم." />
+        <string id="generic_backstory_be_wanderer_ere_amarantus_str" text="من آمارانتوس هستم، دریانورد، بازرگان و فرزند وفادار یسرائیل. اگر صندوقت را به سمت من بریزی، تضمین می‌کنم که هر سفر دریایی که انجام بدهی بی‌حادثه باشد و گذرت آرام." />
+        <string id="generic_backstory_be_wanderer_ere_ammianus_str" text="من یک کهنه‌سرباز نظامی هستم. در پروتکتورس دومستیکی خدمت کرده‌ام، از امپراتور، دربار و امپراتوری محافظت کرده‌ام. می‌توانم حمله هر مرد یا وحشی را متوقف کنم." />
         <string id="generic_backstory_be_wanderer_ere_apollonius_str" text="آپولونیوس. کنت مرز مصر، ایسوریایی‌تبار. نوزده سال زیر این آفتاب و چیزی برای نشان دادن جز یک کمربند. دارم می‌روم. بیشتر از این نپرس." />
         <string id="generic_backstory_be_wanderer_ere_conon_str" text="من کونون هستم، یا همانطور که کسانی که در کنارشان خدمت می‌کنم مرا صدا می‌زنند، کونون بربر. من شمشیر روم در این نواحی هستم، زیرا کارهایم هم در تعداد و هم در آوازه بزرگند. مرا استخدام کن، و سر دشمنانت به تعداد زیاد خواهد غلتید." />
         <string id="generic_backstory_be_wanderer_ere_horus_str" text="من قهرمان المپیک هستم، من و برادرم فانوس افتخارات زیادی در بازی‌ها برده‌ایم." />
@@ -913,11 +952,11 @@
         <string id="str_comment_noble_introduces_self_and_clan.gothic_boasting_cruel.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}، یکی از درخشان‌ترین خانواده‌ها در سالنامه‌های گوت‌ها. بربر‌هایی که کشته‌ایم، و شکوهی که به دست آورده‌ایم، بی‌همتاست." />
         <string id="str_comment_noble_introduces_self_and_clan.gothic_honor.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}. خانواده ما از نخستین روزهای گوت‌ها در مجلس اعیان ایستاده و وظایفش را شرافتمندانه انجام داده است." />
         <string id="str_comment_noble_introduces_self_and_clan.gothic_mercy.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}. اگرچه نباید به تبار خود زیادی فخر کرد، خوشحالم که بگویم ما همیشه وظیفه محافظت از مردم عادی گوت‌ها را جدی گرفته‌ایم." />
-        <string id="str_comment_noble_introduces_self_and_clan.hibernian.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}. خانواده ما نسل‌ها به هiberنیایی‌ها خدمت کرده است." />
-        <string id="str_comment_noble_introduces_self_and_clan.hibernian_boasting.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}، یکی از درخشان‌ترین خانواده‌ها در سالنامه‌های هiberنیایی‌ها." />
-        <string id="str_comment_noble_introduces_self_and_clan.hibernian_boasting_cruel.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}، یکی از درخشان‌ترین خانواده‌ها در سالنامه‌های هiberنیایی‌ها. بربر‌هایی که کشته‌ایم، و شکوهی که به دست آورده‌ایم، بی‌همتاست." />
-        <string id="str_comment_noble_introduces_self_and_clan.hibernian_honor.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}. خانواده ما از نخستین روزهای هiberنیایی‌ها در مجلس اعیان ایستاده و وظایفش را شرافتمندانه انجام داده است." />
-        <string id="str_comment_noble_introduces_self_and_clan.hibernian_mercy.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}. اگرچه نباید به تبار خود زیادی فخر کرد، خوشحالم که بگویم ما همیشه وظیفه محافظت از مردم عادی هiberنیایی‌ها را جدی گرفته‌ایم." />
+        <string id="str_comment_noble_introduces_self_and_clan.hibernian.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}. خانواده ما نسل‌ها به هیبرنیایی‌ها خدمت کرده است." />
+        <string id="str_comment_noble_introduces_self_and_clan.hibernian_boasting.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}، یکی از درخشان‌ترین خانواده‌ها در سالنامه‌های هیبرنیایی‌ها." />
+        <string id="str_comment_noble_introduces_self_and_clan.hibernian_boasting_cruel.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}، یکی از درخشان‌ترین خانواده‌ها در سالنامه‌های هیبرنیایی‌ها. بربر‌هایی که کشته‌ایم، و شکوهی که به دست آورده‌ایم، بی‌همتاست." />
+        <string id="str_comment_noble_introduces_self_and_clan.hibernian_honor.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}. خانواده ما از نخستین روزهای هیبرنیایی‌ها در مجلس اعیان ایستاده و وظایفش را شرافتمندانه انجام داده است." />
+        <string id="str_comment_noble_introduces_self_and_clan.hibernian_mercy.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}. اگرچه نباید به تبار خود زیادی فخر کرد، خوشحالم که بگویم ما همیشه وظیفه محافظت از مردم عادی هیبرنیایی‌ها را جدی گرفته‌ایم." />
         <string id="str_comment_noble_introduces_self_and_clan.hunnic.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}. خانواده ما نسل‌ها به هون‌ها خدمت کرده است." />
         <string id="str_comment_noble_introduces_self_and_clan.hunnic_boasting.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}، یکی از درخشان‌ترین خانواده‌ها در سالنامه‌های هون‌ها." />
         <string id="str_comment_noble_introduces_self_and_clan.hunnic_boasting_cruel.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}، یکی از درخشان‌ترین خانواده‌ها در سالنامه‌های هون‌ها. بربر‌هایی که کشته‌ایم، و شکوهی که به دست آورده‌ایم، بی‌همتاست." />
@@ -998,32 +1037,32 @@
         <string id="str_comment_noble_introduces_self_and_clan.xionite_boasting_cruel.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}، یکی از برجسته‌ترین خانواده‌ها در تاریخ خیونی‌ها. بربرهایی که کشته‌ایم و شکوهی که به دست آورده‌ایم، بی‌همتاست." />
         <string id="str_comment_noble_introduces_self_and_clan.xionite_honor.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}. خانواده ما از نخستین روزهای پادشاهی خیونی در مجلس اعیان ایستاده و وظایف خود را شرافتمندانه انجام داده است." />
         <string id="str_comment_noble_introduces_self_and_clan.xionite_mercy.text" text="من {CONVERSATION_CHARACTER.LINK} هستم، از خاندان {CLAN_NAME}. اگرچه نباید به تبار خود بیش از حد افتخار کرد، خوشحالم که بگویم ما همیشه وظیفه خود را برای محافظت از مردم عادی خیونی‌ها جدی گرفته‌ایم." />
-        <string id="str_comment_vassal_introduces_self.alanian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.alemannic.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.armenian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.bosporan.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.burgundian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.caledonian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.eastroman.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.frankish.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.gothic.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.hibernian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.hunnic.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.kushan.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.lakhmid.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.langobard.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.marcomannic.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.nordic.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.quadian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.salihid.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.sarmatian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.sassanid.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.saxon.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.slavic.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.tanukhid.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.vandal.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.westroman.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
-        <string id="str_comment_vassal_introduces_self.xionite.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}lady{?}lord{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.alanian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.alemannic.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.armenian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.bosporan.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.burgundian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.caledonian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.eastroman.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.frankish.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.gothic.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.hibernian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.hunnic.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.kushan.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.lakhmid.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.langobard.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.marcomannic.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.nordic.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.quadian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.salihid.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.sarmatian.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.sassanid.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.saxon.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.slavic.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.tanukhid.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.vandal.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.westroman.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
+        <string id="str_comment_vassal_introduces_self.xionite.text" text="من {CONVERSATION_CHARACTER.LINK} از خاندان {CLAN_NAME} هستم، {?PLAYER.GENDER}لیدی{?}لورد{\?} من، و افتخار خدمت به شما را دارم." />
         <string id="str_culture_description.alanian" text="پادشاهی‌ای با سازمان‌دهی سست که در پیچ‌وخم‌های رود دن و ولگا قرار دارد، آلان‌ها قرن‌ها پس از رانده شدن به غرب از استپ‌های قزاقستان توسط سغدیان، در این چراگاه‌ها ساکن شده‌اند. اکنون آلان‌ها بار دیگر با از دست دادن خانه خود روبرو هستند زیرا امپراتوری باستانی دیگری به آنان هجوم آورده است: مردمی که زمانی خود را شیونگنو می‌نامیدند. با فروپاشی پادشاهی‌شان، آلان‌ها آماده می‌شوند تا با متحدان تازه‌یافته خود در گروتونگیان، آخرین ایستادگی را در برابر این مهاجمان انجام دهند." />
         <string id="str_culture_description.alemannic" text="آلامان‌ها در قرن گذشته خود را در برابر رومیان اثبات کرده‌اند و اخیرا یک دهه پیش اقتدار آنان را به چالش کشیده‌اند. کنفدراسیون آنان به رهبری یوتونگی‌های قدرتمند، از استان قدیمی رومی آگری دکوماتس در کنار دانوب تا مرز خویشاوندانشان در مارکومان‌ها و کوادی‌ها کشیده شده است. مانند همسایگان شمالی‌شان، آلامان‌ها در آستانه اتحاد ایستاده‌اند و آماده‌اند تا پادشاهی خود را از بقایای رقبای رومی خود بتراشند." />
         <string id="str_culture_rich_name.alaman" text="آلمانی" />
@@ -1039,13 +1078,13 @@
         <string id="str_faction_informal_name_for_culture.celt" text="کالدونیایی‌ها" />
         <string id="str_faction_informal_name_for_culture.huns" text="هون‌ها" />
         <string id="str_faction_informal_name_for_culture.slavs" text="اسلاوها" />
-        <string id="str_faction_noble_name_with_title.pictish" text="{?RULER.GENDER}Chieftess{?}Chieftain{\?} {RULER.NAME}" />
+        <string id="str_faction_noble_name_with_title.pictish" text="{?RULER.GENDER}بانوی قبیله{?}سرکرده قبیله{\?} {RULER.NAME}" />
         <string id="str_faction_official.pictish" text="رئیس قبیله" />
         <string id="str_faction_official.pictish_f" text="رئیسه قبیله" />
         <string id="str_faction_ruler.pictish" text="پادشاه" />
         <string id="str_faction_ruler.pictish_f" text="ملکه" />
-        <string id="str_faction_ruler_name_with_title.pictish" text="{?RULER.GENDER}Queen{?}King{\?} {RULER.NAME}" />
-        <string id="str_faction_ruler_term_in_speech.pictish" text="{?RULER.GENDER}Queen{?}King{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_name_with_title.pictish" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_term_in_speech.pictish" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
         <string id="str_liege_title.alanian.text" text="پادشاه آلان‌ها" />
         <string id="str_liege_title.alemannic.text" text="پادشاه آلمان‌ها" />
         <string id="str_liege_title.armenian.text" text="پادشاه ارمنیان" />
@@ -1128,5 +1167,233 @@
         <string id="xSKbicft" text="فرض کن مردی هست. جان تو را نجات می‌دهد. به‌جای تو ضربه می‌خورد. و به آن افتخار نمی‌کند، به کسی نمی‌گوید - فقط به تو پوزخند می‌زند. چون می‌داند تو هم همین کار را برایش می‌کردی. او برادر توست. هر مردی که با او می‌جنگد برادر اوست." />
         <string id="YgZJYYds" text="کمتر رهبر جنگی حوصله پیروانی با کینه‌های خصوصی را دارد." />
         <string id="ZN3QD4Ks" text="به تو می‌گویم. به هر کسی که گوش دهد می‌گویم." />
+        <string id="BEWonderAltarsDescription" text="قربانگاه‌های سنگیِ فرسوده بر فراز این بلندیِ بادخیز قرار گرفته‌اند. جغرافی‌دانان باستان می‌گفتند این قربانگاه‌ها دورترین نقطهٔ فتوحات اسکندر را نشان می‌دهند؛ جایی که جهان شناخته‌شده به سرزمین‌های ناشناخته می‌رسید." />
+        <string id="BEWonderAltarsName" text="قربانگاه‌های اسکندر" />
+        <string id="BEWonderCimbrianDolmenDescription" text="دُلمِنی باستانی و گورپشته‌ای در نزدیکی ساحل سیمبری." />
+        <string id="BEWonderCimbrianDolmenName" text="دُلمِن سیمبری" />
+        <string id="BEWonderColossusDescription" text="تندیس شکستهٔ هلیوس، خدای خورشید، در بندر رودس؛ تندیسی که روزگاری یکی از شگفتی‌های بزرگ جهان بود..." />
+        <string id="BEWonderColossusName" text="تندیس عظیم رودس" />
+        <string id="BEWonderDevilsDykesDescription" text="سامانه‌ای عظیم از خاکریزها و خندق‌های دفاعی که از سرزمین یازیگ‌ها محافظت می‌کند." />
+        <string id="BEWonderDevilsDykesName" text="خاکریزهای شیطان" />
+        <string id="BEWonderDonarsOakDescription" text="بیشه‌ای مقدس با درخت بلوطی بزرگ که به دونار، خداوندگار آذرخش، تقدیم شده است. این مکان برای بسیاری از قبایل آن سوی رود راین، هم جای نیایش است و هم محل گردهمایی." />
+        <string id="BEWonderDonarsOakName" text="بلوط دونار" />
+        <string id="BEWonderElnapaKurganDescription" text="گورپشته‌ای بزرگ در استپ‌ها، نزدیک دامنه‌های رشته‌کوه قفقاز." />
+        <string id="BEWonderElnapaKurganName" text="کورگان نزدیک اِلناپا" />
+        <string id="BEWonderEtnaDescription" text="طبق باور رومیان، وولکان، خدای آهنگری، کارگاهش را زیر کوه اِتنا برپا کرده بود. می‌گویند هر بار که همسرش، ونوسِ الهه، به او خیانت می‌کند، وولکان خشمگین می‌شود و آن‌قدر محکم بر فلز گداخته می‌کوبد که جرقه و دود از قلهٔ کوه به هوا برمی‌خیزد..." />
+        <string id="BEWonderEtnaName" text="کوه اِتنا" />
+        <string id="BEWonderExplore" text="گشت‌وگذار" />
+        <string id="BEWonderGroveOfAlcisDescription" text="بیشه‌ای مقدس که به دو خدای دوقلوی گوزن‌سان، آلکیس، تقدیم شده است." />
+        <string id="BEWonderGroveOfAlcisName" text="بیشهٔ مقدس آلکیس" />
+        <string id="BEWonderGroveofBaduhenaDescription" text="بیشه‌ای مقدس که به بادوهِنا، الههٔ ژرمنی، تقدیم شده و در نزدیکی میدان نبردی باستانی قرار دارد؛ جایی که فریسی‌ها در سال ۲۸ میلادی یک لژیون رومی را شکست دادند." />
+        <string id="BEWonderGroveofBaduhenaName" text="بیشهٔ مقدس بادوهِنا" />
+        <string id="BEWonderGroveofSemnonDescription" text="بیشه‌ای مقدس متعلق به قوم ژرمنی سمنون‌ها، در نزدیکی رود ویادر." />
+        <string id="BEWonderGroveofSemnonName" text="بیشهٔ مقدس سمنون‌ها" />
+        <string id="BEWonderHadriansWallDescription" text="در برابر دیوار عظیم امپراتور هادریانوس ایستاده‌ای؛ دیواری که روزگاری از استان بریتانیا محافظت می‌کرد. استحکامات هنوز پابرجا و نیرومندند، اما سکونتگاه‌های غیرنظامی ویران و متروک شده‌اند..." />
+        <string id="BEWonderHadriansWallName" text="دیوار هادریانوس" />
+        <string id="BEWonderHangingGardensDescription" text="باغ‌های معلق افسانه‌ای بابل، یکی از هفت شگفتی جهان باستان. وقتی به دروازهٔ مشهور ایشتار نزدیک می‌شوی، تراس‌های باشکوه و پرنقش‌ونگار باغ‌ها را در دوردست می‌بینی." />
+        <string id="BEWonderHangingGardensName" text="باغ‌های معلق" />
+        <string id="BEWonderIrminsulDescription" text="ستونی بزرگ و چوبی با نقش‌ونگارهای کنده‌کاری‌شده که قبایل ژرمنی منطقه آن را برپا کرده‌اند و زیر آسمان باز به نیایشش می‌پردازند." />
+        <string id="BEWonderIrminsulName" text="ایرمینسول" />
+        <string id="BEWonderLeave" text="خروج" />
+        <string id="BEWonderLighthouseAlexandriaDescription" text="فانوس دریایی مشهور اسکندریه؛ شگفتی بی‌همتایی از جهان. باور بر این است که بلندترین برج ساخته‌شده به دست بشر است." />
+        <string id="BEWonderLighthouseAlexandriaName" text="فانوس دریایی فاروس" />
+        <string id="BEWonderMausoleumHalicarnassusDescription" text="آرامگاه باشکوهی که در شهر هالیکارناسوس برای آرام گرفتن ماسولوس، ساتراپ امپراتوری هخامنشی، و خواهر و همسرش آرتمیسیا دوم ساخته شده است. آرامگاه بر فراز ساختمان‌های اطراف سر برافراشته و با نقش‌برجسته‌ها و تندیس‌هایی آراسته شده است." />
+        <string id="BEWonderMausoleumHalicarnassusName" text="آرامگاه هالیکارناسوس" />
+        <string id="BEWonderMissionPrerequisitesMissing" text="این صحنهٔ شگفتی نتوانست همهٔ سامانه‌های لازم برای گشت‌وگذار را راه‌اندازی کند. مأموریت برای جلوگیری از بروز مشکل، با ایمنی بسته شد." />
+        <string id="BEWonderMountNemrutDescription" text="بر فراز کوه‌های توروس، آرامگاه-نیایشگاهی قرار دارد که دو سوی آن را تراس‌هایی با تندیس‌های عظیم فرا گرفته‌اند." />
+        <string id="BEWonderMountNemrutName" text="کوه نمرود" />
+        <string id="BEWonderNewgrangeDescription" text="گورپشته‌ای دایره‌ای و بسیار باشکوه با نمایی از سنگ‌ریزه‌های سفید و حلقه‌ای از سنگ‌های حاشیه‌ایِ حکاکی‌شده. باور بر این است که در روزگاران دور از آن برای خاک‌سپاری مردگان استفاده می‌شده است." />
+        <string id="BEWonderNewgrangeName" text="گورپشتهٔ باستانی" />
+        <string id="BEWonderPasyrisKurganDescription" text="گورپشته‌ای چشمگیر در کنار رود بوروس‌تنس. به گفتهٔ مردم محلی، اینجا آرامگاه شاهان سکاهاست." />
+        <string id="BEWonderPasyrisKurganName" text="کورگان نزدیک پاسیریس" />
+        <string id="BEWonderPlayerSpawnMissing" text="این صحنهٔ شگفتی هیچ نقطهٔ ورود معتبری برای بازیکن ندارد. مأموریت گشت‌وگذار برای جلوگیری از بروز مشکل، با ایمنی بسته شد." />
+        <string id="BEWonderPyramidsDescription" text="کهن‌ترینِ هفت شگفتی جهان؛ اهرام عظیم که همچنان پابرجا هستند و یادآور شکوه تمدن مصرند." />
+        <string id="BEWonderPyramidsName" text="اهرام بزرگ" />
+        <string id="BEWonderRostamDescription" text="گورستان شاهان ایران که در دل صخره‌های خشک و سنگی کنده شده و آرامگاه‌های سلطنتی متعددی از دورهٔ هخامنشی، در کنار نقش‌برجسته‌هایی از شاهان ساسانی، در خود جای داده است." />
+        <string id="BEWonderRostamName" text="گورستان نقش رستم" />
+        <string id="BEWonderSarbacumKurganDescription" text="گورپشته‌ای بزرگ که در میان دشت‌های هموار اطراف، از دور خودنمایی می‌کند." />
+        <string id="BEWonderSarbacumKurganName" text="کورگان نزدیک سارباکوم" />
+        <string id="BEWonderStandingStonesDescription" text="بر فراز کوه، چند سنگ افراشته جایگاه یک محوطهٔ آیینی باستانی را نشان می‌دهند." />
+        <string id="BEWonderStandingStonesName" text="سنگ‌های افراشته" />
+        <string id="BEWonderStatueZeusDescription" text="نیایشگاه المپیا مکانی مقدس در جهان هلنی است؛ جایی که هر چهار سال یک‌بار مسابقاتی ورزشی به افتخار زئوس، شاه خدایان، برگزار می‌شود. تندیس عظیم زئوس که از طلا و عاج ساخته شده، در مرکز نیایشگاه قرار دارد." />
+        <string id="BEWonderStatueZeusName" text="تندیس زئوس در المپیا" />
+        <string id="BEWonderStoneFieldsName" text="دشت سنگی" />
+        <string id="BEWonderStonehengeDescription" text="ردیفی دایره‌ای و اسرارآمیز از سنگ‌های افراشته که از روزگاران بسیار دور، بنایی شگفت‌انگیز پدید آورده است." />
+        <string id="BEWonderStonehengeName" text="استون‌هنج" />
+        <string id="BEWonderTempleArtemisDescription" text="معبد باستانی و عظیمی در نزدیکی شهر اِفِسوس که به آرتمیس، الهه‌ای که رومیان او را دیانا می‌نامند، تقدیم شده است." />
+        <string id="BEWonderTempleArtemisName" text="معبد آرتمیس" />
+        <string id="BEWonderTowerHerculesDescription" text="فانوسی دریایی باستانی که به فاروم بریگانتیوم شهرت دارد. طبق افسانه‌ها، هرکول پس از سه روز و سه شب نبرد، جِریون، فرمانروای ستمگر و غول‌پیکر را کشت. این فانوس بر فراز بنایی ساخته شده که جمجمه و استخوان‌های متقاطع، سرِ دشمن شکست‌خوردهٔ هرکول را به یاد می‌آورند." />
+        <string id="BEWonderTowerHerculesName" text="برج هرکول" />
+        <string id="BEWonderTrajansBridgeDescription" text="پل قدیمی‌ای که امپراتور ترایانوس قرن‌ها پیش ساخته است و باور بر این است که طولانی‌ترین پل جهان بوده. سازهٔ چوبی آن ویران شده، اما پایه‌های سنگی هنوز استوارند." />
+        <string id="BEWonderTrajansBridgeName" text="پل ترایانوس" />
+        <string id="BEWonderTropaeaDrusiDescription" text="یادمان پیروزیِ کهنه و پوشیده از گیاهان، که به افتخار سردار رومی، نرون کلودیوس دروسوس، و پیروزی‌هایش بر قبایل محلی ساخته شده است." />
+        <string id="BEWonderTropaeaDrusiName" text="یادمان پیروزی دروسوس" />
+        <string id="BEWonderAltarsLandmarkBrokenPillar" text="ستون شکسته" />
+        <string id="BEWonderAltarsLandmarkShepherdStash" text="مخفیگاه چوپان" />
+        <string id="BEWonderAltarsLandmarkSmallGrave" text="گور کوچک" />
+        <string id="BEWonderCimbrianDolmenLandmarkBurialMound" text="گورپشته" />
+        <string id="BEWonderCimbrianDolmenLandmarkDolmen" text="دُلمِن" />
+        <string id="BEWonderCimbrianDolmenLandmarkSeaside" text="ساحل" />
+        <string id="BEWonderColossusLandmarkBeach" text="ساحل" />
+        <string id="BEWonderColossusLandmarkFeetoftheColossus" text="پای تندیس عظیم" />
+        <string id="BEWonderColossusLandmarkRemainsoftheColossus" text="بازمانده‌های تندیس عظیم" />
+        <string id="BEWonderDevilsDykesLandmarkDevilsDykes" text="خاکریزهای شیطان" />
+        <string id="BEWonderDevilsDykesLandmarkGuardTower" text="برج نگهبانی" />
+        <string id="BEWonderDevilsDykesLandmarkSheperdsHut" text="کلبهٔ چوپان" />
+        <string id="BEWonderDonarsOakLandmarkCamp" text="اردوگاه" />
+        <string id="BEWonderDonarsOakLandmarkDonarsOak" text="بلوط دونار" />
+        <string id="BEWonderDonarsOakLandmarkEntrancePillars" text="ستون‌های ورودی" />
+        <string id="BEWonderElnapaKurganLandmarkBurialChamber" text="اتاقک تدفین" />
+        <string id="BEWonderElnapaKurganLandmarkGrove" text="بیشه" />
+        <string id="BEWonderElnapaKurganLandmarkMound" text="گورپشته" />
+        <string id="BEWonderEtnaLandmarkMountAetna" text="کوه اِتنا" />
+        <string id="BEWonderEtnaLandmarkRuins" text="ویرانه‌ها" />
+        <string id="BEWonderEtnaLandmarkVulcansShrine" text="نیایشگاه وولکان" />
+        <string id="BEWonderGroveOfAlcisLandmarkBridge" text="پل کوچک" />
+        <string id="BEWonderGroveOfAlcisLandmarkHuntersCamp" text="اردوگاه شکارچیان" />
+        <string id="BEWonderGroveOfAlcisLandmarkStatuesofAlcis" text="تندیس‌های آلکیس" />
+        <string id="BEWonderGroveofBaduhenaLandmarkAncientBattlefield" text="میدان نبرد باستانی" />
+        <string id="BEWonderGroveofBaduhenaLandmarkGroveofBaduhenna" text="بیشهٔ مقدس بادوهِنا" />
+        <string id="BEWonderGroveofBaduhenaLandmarkSeaside" text="ساحل" />
+        <string id="BEWonderGroveofSemnonLandmarkBridge" text="پل" />
+        <string id="BEWonderGroveofSemnonLandmarkGroveofSemnon" text="بیشهٔ مقدس سمنون‌ها" />
+        <string id="BEWonderGroveofSemnonLandmarkStatue" text="تندیس" />
+        <string id="BEWonderHadriansWallLandmarkHadriansWall" text="دیوار هادریانوس" />
+        <string id="BEWonderHadriansWallLandmarkRuinsofCoventinasWell" text="ویرانه‌های چشمهٔ کوونتینا" />
+        <string id="BEWonderHadriansWallLandmarkRuinsofMithraeum" text="ویرانه‌های نیایشگاه مهر" />
+        <string id="BEWonderHangingGardensLandmarkEternalFlame" text="شعلهٔ جاودان" />
+        <string id="BEWonderHangingGardensLandmarkHangingGardens" text="باغ‌های معلق" />
+        <string id="BEWonderHangingGardensLandmarkIshtarGate" text="دروازهٔ ایشتار" />
+        <string id="BEWonderIrminsulLandmarkBridge" text="پل" />
+        <string id="BEWonderIrminsulLandmarkFarm" text="مزرعه" />
+        <string id="BEWonderIrminsulLandmarkGreatPillar" text="ستون بزرگ" />
+        <string id="BEWonderLighthouseAlexandriaLandmarkHeptastadium" text="هپتاستادیون" />
+        <string id="BEWonderLighthouseAlexandriaLandmarkPharosLighthouse" text="فانوس دریایی فاروس" />
+        <string id="BEWonderLighthouseAlexandriaLandmarkSignalFire" text="آتشِ علامت‌دهی" />
+        <string id="BEWonderLocationName" text="شگفتی" />
+        <string id="BEWonderMausoleumHalicarnassusLandmarkGardens" text="باغ‌ها" />
+        <string id="BEWonderMausoleumHalicarnassusLandmarkMausoleum" text="آرامگاه" />
+        <string id="BEWonderMausoleumHalicarnassusLandmarkTemple" text="معبد" />
+        <string id="BEWonderMountNemrutLandmarkEastTerrace" text="تراس شرقی" />
+        <string id="BEWonderMountNemrutLandmarkSteppedAltar" text="قربانگاه پلکانی" />
+        <string id="BEWonderMountNemrutLandmarkWestTerrace" text="تراس غربی" />
+        <string id="BEWonderNewgrangeLandmarkAncientMound" text="گورپشتهٔ باستانی" />
+        <string id="BEWonderNewgrangeLandmarkPassageTomb" text="آرامگاه دالان‌دار" />
+        <string id="BEWonderNewgrangeLandmarkRitualCircle" text="محوطهٔ آیینی دایره‌ای" />
+        <string id="BEWonderOpenStashAction" text="باز کردن" />
+        <string id="BEWonderOpenStashDescription" text="مخفیگاه پنهان" />
+        <string id="BEWonderPasyrisKurganLandmarkBankoftheBorysthenes" text="کرانهٔ رود بوروس‌تنس" />
+        <string id="BEWonderPasyrisKurganLandmarkHerdersCamp" text="اردوگاه دامداران" />
+        <string id="BEWonderPasyrisKurganLandmarkRoyalTomb" text="آرامگاه سلطنتی" />
+        <string id="BEWonderPyramidsLandmarkGreatPyramid" text="هرم بزرگ" />
+        <string id="BEWonderPyramidsLandmarkPyramidsofQueens" text="اهرام ملکه‌ها" />
+        <string id="BEWonderPyramidsLandmarkSphynx" text="ابوالهول" />
+        <string id="BEWonderRostamLandmarkCubeofZarathustra" text="کعبهٔ زرتشت" />
+        <string id="BEWonderRostamLandmarkTombofDariustheGreat" text="آرامگاه داریوش بزرگ" />
+        <string id="BEWonderRostamLandmarkTombofXerxes" text="آرامگاه خشایارشا" />
+        <string id="BEWonderSarbacumKurganLandmarkBurialChamber" text="اتاقک تدفین" />
+        <string id="BEWonderSarbacumKurganLandmarkCamp" text="اردوگاه" />
+        <string id="BEWonderSarbacumKurganLandmarkExcavation" text="محوطهٔ کاوش" />
+        <string id="BEWonderSceneErrorTitle" text="صحنهٔ شگفتی در دسترس نیست" />
+        <string id="BEWonderStandingStonesLandmarkHut" text="کلبه" />
+        <string id="BEWonderStandingStonesLandmarkStandingStones" text="سنگ‌های افراشته" />
+        <string id="BEWonderStandingStonesLandmarkWatchTower" text="برج دیده‌بانی" />
+        <string id="BEWonderStatueZeusLandmarkNymphaeum" text="نیمفائوم" />
+        <string id="BEWonderStatueZeusLandmarkStatueofZeus" text="تندیس زئوس" />
+        <string id="BEWonderStatueZeusLandmarkTempleofHera" text="معبد هرا" />
+        <string id="BEWonderStoneFieldsDescription" text="ردیفی عظیم متشکل از هزاران سنگ افراشته. طبق افسانهٔ محلی، هر یک از این سنگ‌ها زمانی سربازی بت‌پرست بوده که پاپ کورنلیوس، بیش از صد سال پیش، او را به سنگ تبدیل کرده است." />
+        <string id="BEWonderStoneFieldsLandmarkDolmen" text="دُلمِن" />
+        <string id="BEWonderStoneFieldsLandmarkEasternAlignment" text="ردیف شرقی سنگ‌ها" />
+        <string id="BEWonderStoneFieldsLandmarkWesternAlignment" text="ردیف غربی سنگ‌ها" />
+        <string id="BEWonderStonehengeLandmarkBarrows" text="گورپشته‌ها" />
+        <string id="BEWonderStonehengeLandmarkStonehenge" text="استون‌هنج" />
+        <string id="BEWonderStonehengeLandmarkTheCursus" text="کورسوس" />
+        <string id="BEWonderTempleArtemisLandmarkAltar" text="قربانگاه" />
+        <string id="BEWonderTempleArtemisLandmarkArtemision" text="آرتمیسیون" />
+        <string id="BEWonderTempleArtemisLandmarkBalcony" text="بالکن" />
+        <string id="BEWonderTowerHerculesLandmarkBay" text="خلیج" />
+        <string id="BEWonderTowerHerculesLandmarkCamp" text="اردوگاه" />
+        <string id="BEWonderTowerHerculesLandmarkTowerofHercules" text="برج هرکول" />
+        <string id="BEWonderTrajansBridgeLandmarkBankoftheDanubius" text="کرانهٔ رود دانوبیوس" />
+        <string id="BEWonderTrajansBridgeLandmarkBridgeofTraianus" text="پل ترایانوس" />
+        <string id="BEWonderTrajansBridgeLandmarkPontesFort" text="دژ پونتس" />
+        <string id="BEWonderTropaeaDrusiLandmarkBankoftheVisurgis" text="کرانهٔ رود ویزورگیس" />
+        <string id="BEWonderTropaeaDrusiLandmarkCamp" text="اردوگاه" />
+        <string id="BEWonderTropaeaDrusiLandmarkMonumentofDrusus" text="یادمان دروسوس" />
+        <string id="BEArmorCraftingAbandon" text="رها کردن" />
+        <string id="BEArmorCraftingAbandonBody" text="با این کار، کالای نیمه‌کاره از بین می‌رود. فقط به اندازهٔ کفِ نسبتِ (مواد پیش‌پرداخت‌شده × کار باقی‌مانده ÷ کل کار) از مواد پس داده می‌شود." />
+        <string id="BEArmorCraftingAbandonConfirm" text="اگر {ITEM} را رها کنی، کار نیمه‌تمام آن از بین می‌رود و فقط بخشی از مواد، متناسب با مقدار کار باقی‌مانده، پس داده می‌شود. ادامه می‌دهی؟" />
+        <string id="BEArmorCraftingAbandonTitle" text="رها کردن {ITEM}؟" />
+        <string id="BEArmorCraftingArmorTab" text="زره" />
+        <string id="BEArmorCraftingBody" text="زره بالاتنه" />
+        <string id="BEArmorCraftingCamel" text="زره شتر" />
+        <string id="BEArmorCraftingCancel" text="لغو" />
+        <string id="BEArmorCraftingChooseCraftspeopleBody" text="{PRIMARY} ساخت {ITEM} را بر عهده می‌گیرد. می‌توانی استادکاران کمکی انتخاب کنی یا همه را خالی بگذاری تا {PRIMARY} به‌تنهایی آن را بسازد. با تأیید سفارش، مواد مصرف می‌شوند. کار فقط وقتی زمان در حال گذر است و در شهرها، از ساعت ۰۹:۰۰ تا ۲۰:۰۰ پیش می‌رود." />
+        <string id="BEArmorCraftingChooseProject" text="برای ادامه، واگذاری دوباره یا رها کردن، یکی از پروژه‌ها را انتخاب کن." />
+        <string id="BEArmorCraftingConfirmTeam" text="تأیید گروه" />
+        <string id="BEArmorCraftingContinue" text="ادامه" />
+        <string id="BEArmorCraftingElephant" text="زره فیل" />
+        <string id="BEArmorCraftingHand" text="دستکش و ساعدبند" />
+        <string id="BEArmorCraftingHelmet" text="کلاهخود" />
+        <string id="BEArmorCraftingHeroLeft" text="{HERO} دیگر نمی‌تواند روی {ITEM} کار کند و از این پروژهٔ زره‌سازی کنار کشیده است." />
+        <string id="BEArmorCraftingHorse" text="زره اسب" />
+        <string id="BEArmorCraftingInterruptedBody" text="هیچ جایگزینی انتخاب نشد. کار روی {ITEM} متوقف شده، اما مواد، میزان پیشرفت و کالای نیمه‌تمام همچنان ذخیره شده‌اند." />
+        <string id="BEArmorCraftingInterruptedTitle" text="ساخت زره متوقف شد" />
+        <string id="BEArmorCraftingInvestment" text="میزان سرمایه‌گذاری روی مواد" />
+        <string id="BEArmorCraftingInvestmentDescription" text="مقداری بین ۱۰۰ تا ۲۰۰ درصد انتخاب کن. مواد بیشتر، احتمال دریافت ویژگیِ بهتر را افزایش می‌دهند؛ اما نتیجه تضمین‌شده نیست." />
+        <string id="BEArmorCraftingLeg" text="چکمه و زره پا" />
+        <string id="BEArmorCraftingManage" text="مدیریت پروژه‌ها" />
+        <string id="BEArmorCraftingNoArtisans" text="هیچ استادکاری به پروژه اختصاص داده نشده است" />
+        <string id="BEArmorCraftingNoProjectsBody" text="هیچ پروژهٔ زره‌سازی‌ای برای مدیریت وجود ندارد." />
+        <string id="BEArmorCraftingNoProjectsTitle" text="بدون پروژهٔ زره‌سازی" />
+        <string id="BEArmorCraftingProjectActions" text="پروژه: {ITEM}" />
+        <string id="BEArmorCraftingProjectActionsBody" text="برای جایگزین‌کردن یک‌جای کل گروه، «ادامه / واگذاری دوباره» را انتخاب کن؛ یا با انتخاب «رها کردن»، کار نیمه‌تمام را از بین ببر و مواد را متناسب با کار باقی‌مانده پس بگیر." />
+        <string id="BEArmorCraftingReassign" text="ادامه / واگذاری دوباره" />
+        <string id="BEArmorCraftingReassignBody" text="گروه کامل را انتخاب کن. تا زمانی که تأیید با موفقیت انجام نشود، گروه فعلی بدون تغییر باقی می‌ماند." />
+        <string id="BEArmorCraftingRecipe" text="مهارت آهنگری لازم: {SKILL} | ساعت‌های مفید پایه: {HOURS}&#xA;مواد: {MATERIALS}" />
+        <string id="BEArmorCraftingReplacementBody" text="هیچ‌یک از افرادی که روی {ITEM} کار می‌کردند در دسترس نیستند. برای ادامه، یک یا چند قهرمانِ در دسترس انتخاب کن؛ یا برای متوقف‌کردن پروژه، لغو را بزن." />
+        <string id="BEArmorCraftingReplacementTitle" text="انتخاب استادکاران جایگزین" />
+        <string id="BEArmorCraftingSelect" text="انتخاب" />
+        <string id="BEArmorCraftingSelectedSmithUnavailable" text="آهنگر انتخاب‌شده دیگر برای این پروژهٔ زره‌سازی در دسترس نیست." />
+        <string id="BEArmorCraftingShoulder" text="شنل و ردا" />
+        <string id="BEArmorCraftingSkill" text="آهنگری {SKILL}" />
+        <string id="BEArmorCraftingSkip" text="فعلاً رد کن" />
+        <string id="BEArmorCraftingStarted" text="کار روی {ITEM} شروع شد." />
+        <string id="BEArmorCraftingTier" text="ردهٔ {TIER}" />
+        <string id="BEArmorCraftingTooltipArtisans" text="استادکاران" />
+        <string id="BEArmorCraftingTooltipProgress" text="میزان پیشرفت" />
+        <string id="BEArmorCraftingTooltipRemaining" text="ساعت‌های مفید باقی‌مانده" />
+        <string id="BEArmorCraftingTooltipState" text="وضعیت پروژه" />
+        <string id="BEArmorCraftingTooltipTown" text="محل شروع" />
+        <string id="BEArmorCraftingUnfinishedBody" text="چند پروژهٔ زره‌سازی نیمه‌تمام داری. می‌خواهی همین حالا آن‌ها را مدیریت کنی؟" />
+        <string id="BEArmorCraftingUnfinishedTitle" text="پروژه‌های زره‌سازی نیمه‌تمام" />
+        <string id="BEArmorCraftingUnknownHero" text="یک استادکار" />
+        <string id="BEArmorCraftingWipDetails" text="{ITEM}&#xA;پیشرفت: {PROGRESS}%&#xA;ساعت‌های مفید باقی‌مانده: {HOURS}&#xA;محل شروع: {TOWN}&#xA;استادکاران: {ARTISANS}" />
+        <string id="BEArmorCraftingWipProtected" text="این کالای نیمه‌تمام را نمی‌توان فروخت، دور انداخت، منتقل کرد، پوشید، اهدا کرد، ذبح کرد یا ذوب کرد." />
+        <string id="BEArmorCraftingWipProxy" text="زره نیمه‌تمام" />
+        <string id="BEArmorCraftingWorkStartedNotification" text="زره‌سازی: {ITEM} - {PROGRESS}% تکمیل شده است." />
+        <string id="BEHistoricalBackgroundUnavailable" text="تصویر پس‌زمینهٔ تاریخیِ تعیین‌شده در دسترس نیست." />
+        <string id="BEHistoricalBackstoryTitle" text="پیشینه" />
+        <string id="BEHistoricalCampaignGoalQuestTitle" text="هدف‌های کارزاری {HERO}" />
+        <string id="BEHistoricalCampaignMenuEntry" text="برنینگ امپایرز: کارزار تاریخی" />
+        <string id="BEHistoricalCampaignMenuHint" text="کارزار را در نقش یکی از شخصیت‌های تاریخیِ ازپیش‌تعریف‌شده آغاز کن." />
+        <string id="BEHistoricalCampaignTitle" text="کارزار تاریخی" />
+        <string id="BEHistoricalConfirm" text="آغاز کارزار" />
+        <string id="BEHistoricalErrorNoCandidates" text="هیچ شخصیتی برای کارزار تاریخی تعریف نشده است." />
+        <string id="BEHistoricalErrorTextMissing" text="متن ترجمه‌شدهٔ لازم برای این شخصیت پیدا نشد." />
+        <string id="BEHistoricalFeatsTitle" text="ویژگی‌های فرهنگی" />
+        <string id="BEHistoricalGoalsTitle" text="هدف‌ها" />
+        <string id="BEHistoricalPreviewConfigErrorBody" text="این خطا به پیکربندی تجهیزاتِ پیش‌نمایش هنگام انتخاب شخصیت در کارزار تاریخی مربوط است.&#xA;&#xA;معنی خطا:&#xA;بازی نتوانست یک یا چند آیتمِ پیش‌نمایش یا فهرست تجهیزاتِ تعریف‌شده برای {CHARACTER_NAME} ({HERO_ID}) را در فایل BE ModuleData Source Files/BEData/be_historical_campaign.json پیدا کند.&#xA;&#xA;علت احتمالی:&#xA;یک itemId یا equipmentRosterId وجود ندارد، اشتباه نوشته شده یا در ModuleData فعلی بارگذاری نشده است. این مشکل فقط مدل موقتیِ شخصیت را که در صفحهٔ انتخاب کارزار تاریخی نمایش داده می‌شود، تحت تأثیر قرار می‌دهد و سن، تجهیزات، خانواده یا داده‌های کارزارِ قهرمان واقعی را تغییر نمی‌دهد.&#xA;&#xA;کاری که برنامه انجام داد:&#xA;مقدار نامعتبر به‌شکل ایمن جایگزین شد. اگر جایگاه یک آیتم نامعتبر باشد، همان جایگاه از قالب تجهیزات فرهنگِ تعریف‌شده استفاده می‌شود. اگر فهرست تجهیزات نامعتبر باشد، تجهیزات فعلیِ نبردِ خود قهرمان جایگزین آن می‌شود. همچنان می‌توانی این شخصیت را انتخاب کنی و کارزار را آغاز کنی.&#xA;&#xA;جزئیات پیکربندی:&#xA;{ISSUES}&#xA;&#xA;روش رفع مشکل:&#xA;فایل BE ModuleData Source Files/BEData/be_historical_campaign.json را باز کن و فیلد، جایگاه یا شناسهٔ شیء ذکرشده را اصلاح کن. سپس این فرمان‌ها را به‌ترتیب اجرا کن: validate، dry-run و pack با ابزار BE ModuleData Builder/BEModuleDataBuilder.exe. دوباره وارد بخش کارزار تاریخی شو و پیش‌نمایش را بررسی کن." />
+        <string id="BEHistoricalPreviewConfigErrorTitle" text="پیکربندی تجهیزات پیش‌نمایش کارزار تاریخی نیاز به بررسی دارد" />
+        <string id="BEHistoricalPreviewConfigIssueLine" text="فیلد یا جایگاه: {FIELD}&#xA;شناسهٔ شیء تعریف‌شده: {OBJECT_ID}&#xA;جایگزین استفاده‌شده: {FALLBACK}" />
+        <string id="BEHistoricalPreviewUnavailable" text="پیش‌نمایش شخصیت در دسترس نیست:" />
+        <string id="BEHistoricalRetirementSettlementName" text="ویلای استانی" />
+        <string id="BESandboxCampaignMenuEntry" text="برنینگ امپایرز: حالت سندباکس" />
+        <string id="BETempleSceneConfigurationErrorBody" text="ورودی معبد غیرفعال شده است، چون Burning Empires نتوانست صحنهٔ معبدِ متناسب با فرهنگ و سطح نمایش مذهب را بارگذاری کند.&#xA;&#xA;چه اتفاقی افتاده؟&#xA;{REASON}&#xA;&#xA;تنظیمات مربوط:&#xA;سکونتگاه: {SETTLEMENT}&#xA;فرهنگ: {CULTURE}&#xA;مذهب: {RELIGION}&#xA;صحنه: {SCENE}&#xA;سطح درخواستی: {LEVEL}&#xA;سطح جایگزین: {FALLBACK}&#xA;&#xA;برنامه چه کاری انجام داده؟&#xA;گزینهٔ ورود به معبد پنهان شد تا بازیکن وارد صحنه‌ای خالی یا نامعتبر نشود. هیچ تغییری در داده‌های سکونتگاه، مذهب، جمعیت، فایل ذخیره یا صحنه ایجاد نشده است.&#xA;&#xA;روش رفع مشکل:&#xA;فایل BE ModuleData Source Files/BEData/be_temple_scenes.json را باز کن و نگاشت فرهنگ، مذهب، صحنه یا سطح ذکرشده را اصلاح کن. مطمئن شو فایل SceneObj/{SCENE}/scene.xscene سطح درخواستی را دارد؛ سپس با ابزار BE ModuleData Builder/BEModuleDataBuilder.exe فرمان‌های validate، dry-run و pack را به‌ترتیب اجرا کن. یک جلسهٔ آزمایشی تازه آغاز کن و دوباره ورودی معبد را بررسی کن." />
+        <string id="BETempleSceneConfigurationErrorTitle" text="خطا در پیکربندی صحنهٔ معبد" />
+        <string id="BE_MCM_HistoricalCampaignLog" text="گزارش کارزار تاریخی" />
+        <string id="BE_MCM_HistoricalCampaignLogHint" text="گزارش‌های فنیِ زمان اجرا را دربارهٔ داده‌های نامزد، پیش‌نمایش‌ها، اعتبارسنجی، ظاهرشدن ایمن شخصیت‌ها و انتقال هویت بازیکن ثبت کن." />
+        <string id="BE_MCM_WonderSystemLog" text="گزارش سامانهٔ شگفتی‌ها" />
+        <string id="BE_MCM_WonderSystemLogHint" text="گزارش‌های فنیِ زمان اجرا را دربارهٔ کشف شگفتی‌ها، صحنه‌ها، ساکنان، جانوران، مکان‌های دیدنی و مخفیگاه‌ها ثبت کن." />
     </strings>
 </base>

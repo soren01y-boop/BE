@@ -4,6 +4,441 @@
         <tag language="Farsi" />
     </tags>
     <strings>
+        <string id="Mu’ammar" text="معمّر" />
+        <string id="Mu’awiyah" text="معاویه" />
+
+        <string id="Katokas " text="کاتوکاس" />
+        <string id="Apsachis " text="آپساخیس" />
+        <string id="Argouanagis " text="آرگواناگیس" />
+        <string id="Iodesmagis " text="یودسمگیس" />
+        <string id="Lutgardis " text="لوتگاردیس" />
+        <string id="Mathilda " text="ماتیلدا" />
+        <string id="Accaricus " text="آکاریکوس" />
+        <string id="Adaulfus " text="آدالفوس" />
+        <string id="Adeqisio " text="آدکیزیو" />
+        <string id="Agila " text="آگیلا" />
+        <string id="Agrivulfum " text="آگریوولفوم" />
+        <string id="Aldroitus " text="آلدرُیتوس" />
+        <string id="Aliulfus " text="آلیولفوس" />
+        <string id="Ansemirus " text="آنسمیروس" />
+        <string id="Arosindus " text="آروسیندوس" />
+        <string id="Asculfo " text="آسکولفو" />
+        <string id="Asemondus " text="آسموندوس" />
+        <string id="Astromirus " text="آسترومیروس" />
+        <string id="Astulfus " text="آستولفوس" />
+        <string id="Atauldus " text="آتالدوس" />
+        <string id="Atericus " text="آتریکوس" />
+        <string id="Attila " text="آتیلا" />
+        <string id="Audibertus " text="آدیبرتوس" />
+        <string id="Audinus " text="آدینوس" />
+        <string id="Audofredo " text="آدوفردو" />
+        <string id="Ausarigus " text="آوساریگوس" />
+        <string id="Badosindus " text="بادوسیندوس" />
+        <string id="Bagino " text="باگینو" />
+        <string id="Balderico " text="بالدریکو" />
+        <string id="Baldoigius " text="بالدویگیوس" />
+        <string id="Baudesindus " text="بودسیندوس" />
+        <string id="Bazarius " text="بازاریوس" />
+        <string id="Becilla " text="بکیلا" />
+        <string id="Belesarius " text="بلیساریوس" />
+        <string id="Belestrio " text="بلستریو" />
+        <string id="Berinus " text="برینوس" />
+        <string id="Bertarius " text="برتاریوس" />
+        <string id="Berulfus " text="برولفوس" />
+        <string id="Betellus " text="بتلوس" />
+        <string id="Bonimiro " text="بونیمیرو" />
+        <string id="Brandericus " text="براندریکوس" />
+        <string id="Brandinus " text="براندینوس" />
+        <string id="Carito " text="کاریتو" />
+        <string id="Cartinus " text="کارتینوس" />
+        <string id="Caudemirus " text="کاودمیروس" />
+        <string id="Crescino " text="کرسینو" />
+        <string id="Dadinus " text="دادینوس" />
+        <string id="Daildus " text="دایلدوس" />
+        <string id="Damondus " text="داموندوس" />
+        <string id="Docemiro " text="دوسمیرو" />
+        <string id="Donagastro " text="دوناگاسترو" />
+        <string id="Egila " text="اگیلا" />
+        <string id="Egildus " text="اگیلدوس" />
+        <string id="Eldegeses " text="الدگسس" />
+        <string id="Eldemirus " text="الدیمیروس" />
+        <string id="Eldivertus " text="الدیورتوس" />
+        <string id="Eldoigius " text="الدویگیوس" />
+        <string id="Emila " text="امیلا" />
+        <string id="Engomirus " text="انگومیروس" />
+        <string id="Engorigus " text="انگوریگوس" />
+        <string id="Erigio " text="اریگیو" />
+        <string id="Ermelindus " text="ارملیندوس" />
+        <string id="Fafila " text="فافیلا" />
+        <string id="Fradila " text="فرادیلا" />
+        <string id="Francemirus " text="فرانسمیروس" />
+        <string id="Francolino " text="فرانکولینو" />
+        <string id="Fromaricus " text="فروماریکوس" />
+        <string id="Fronuldo " text="فرونولدو" />
+        <string id="Fulcaredus " text="فولکارِدوس" />
+        <string id="Gandila " text="گاندیلا" />
+        <string id="Gandulfo " text="گاندولفو" />
+        <string id="Gaudinas " text="گاودیناس" />
+        <string id="Gaulfus " text="گائولفوس" />
+        <string id="Geodesindus " text="گئودسیندوس" />
+        <string id="Geodevertus " text="گئودورتوس" />
+        <string id="Geserigus " text="گسریگوس" />
+        <string id="Gigulfo " text="گیگولفو" />
+        <string id="Gomulfus " text="گومولفوس" />
+        <string id="Gudenandus " text="گودنندوس" />
+        <string id="Guderigo " text="گودریگو" />
+        <string id="Gudila " text="گودیلا" />
+        <string id="Guiricus " text="گویریکوس" />
+        <string id="Gulderigus " text="گولدریگوس" />
+        <string id="Gunderigus " text="گوندریگوس" />
+        <string id="Gundila " text="گوندیلا" />
+        <string id="Gundivadus " text="گوندیوادوس" />
+        <string id="Guntato " text="گونتاتو" />
+        <string id="Ildebredus " text="ایلده‌برِدوس" />
+        <string id="Ildulfus " text="ایلدولفوس" />
+        <string id="Itaultus " text="ایتالتوس" />
+        <string id="Iustila " text="یوستیلا" />
+        <string id="Iuvitus " text="یوویتوس" />
+        <string id="Leodegisius " text="لئودگیسیوس" />
+        <string id="Leodemiro " text="لئودمیرو" />
+        <string id="Leodulfus " text="لئودولفوس" />
+        <string id="Leomirus " text="لئومیروس" />
+        <string id="Leoverigus " text="لئووریگوس" />
+        <string id="Leubegutus " text="لوبگوتوس" />
+        <string id="Magitus " text="ماگیتوس" />
+        <string id="Malaredus " text="مالارِدوس" />
+        <string id="Mandinus " text="ماندینوس" />
+        <string id="Mantila " text="مانتیلا" />
+        <string id="Matericus " text="ماتریکوس" />
+        <string id="Merila " text="مریلا" />
+        <string id="Mirualdo " text="میروالدو" />
+        <string id="Modildus " text="مودیلدوس" />
+        <string id="Mudila " text="مودیلا" />
+        <string id="Nantemiro " text="نانتیمیرو" />
+        <string id="Nitigisius " text="نیتیگیسیوس" />
+        <string id="Notarius " text="نوتاریوس" />
+        <string id="Nunnila " text="نونیلا" />
+        <string id="Odericus " text="اودریکوس" />
+        <string id="Odisclus " text="اودیسکلوس" />
+        <string id="Olcarius " text="اولکاریوس" />
+        <string id="Onegildo " text="اونگیلدو" />
+        <string id="Onemirus " text="اونمیروس" />
+        <string id="Osoarius " text="اوسواریوس" />
+        <string id="Pipinus " text="پیپینوس" />
+        <string id="Randuarius " text="راندواریوس" />
+        <string id="Ranisclus " text="رانیسکلوس" />
+        <string id="Rechiarius " text="رکیاریوس" />
+        <string id="Remegildus " text="رمگیلدوس" />
+        <string id="Retericus " text="رتریکوس" />
+        <string id="Rumario " text="روماریو" />
+        <string id="Sabaredus " text="سابارِدوس" />
+        <string id="Savaracus " text="ساواراکوس" />
+        <string id="Sesmiro " text="سسمیرو" />
+        <string id="Sigeredus " text="سیگرِدوس" />
+        <string id="Sigericus " text="سیگریکوس" />
+        <string id="Soniaricus " text="سوناریکوس" />
+        <string id="Spandaricus " text="اسپانداریکوس" />
+        <string id="Suniarius " text="سونیاریوس" />
+        <string id="Sunitus " text="سونیتوس" />
+        <string id="Tancila " text="تانکیلا" />
+        <string id="Tegila " text="تگیلا" />
+        <string id="Teodegildo " text="تئودگیلدو" />
+        <string id="Teodila " text="تئودیلا" />
+        <string id="Tructesindus " text="تروکتسیندوس" />
+        <string id="Tudeildus " text="تودیلدوس" />
+        <string id="Tundulfus " text="توندولفوس" />
+        <string id="Uegitus " text="اوگیتوس" />
+        <string id="Vertila " text="ورتیلا" />
+        <string id="Viamundus " text="ویاموندوس" />
+        <string id="Vidragildus " text="ویدراگیلدوس" />
+        <string id="Vidramirus " text="ویدرامیروس" />
+        <string id="Zanitus " text="زانیتوس" />
+        <string id="Adegundia " text="آدگوندیا" />
+        <string id="Adileova " text="آدیلیوا" />
+        <string id="Alatrudia " text="آلاترودیا" />
+        <string id="Aliverga " text="آلیورگا" />
+        <string id="Alobrida " text="آلوبریدا" />
+        <string id="Aragunti " text="آراگونتی" />
+        <string id="Astileuva " text="آستیليوا" />
+        <string id="Aurilli " text="آوریلی" />
+        <string id="Bagina " text="باگینا" />
+        <string id="Berina " text="برینا" />
+        <string id="Bitilo " text="بیتیلو" />
+        <string id="Dagadrudia " text="داگادرودیا" />
+        <string id="Ebrildi " text="ابر یلدی" />
+        <string id="Egilo " text="اگیلو" />
+        <string id="Emilo " text="امیلو" />
+        <string id="Eudisinda " text="اودسیندا" />
+        <string id="Frumildi " text="فرومیلدی" />
+        <string id="Frunilo " text="فرونیلو" />
+        <string id="Ganilli " text="گانیلی" />
+        <string id="Gaudilli " text="گاودیلی" />
+        <string id="Genobreda " text="گنوبردا" />
+        <string id="Gondella " text="گوندلا" />
+        <string id="Gudilo " text="گودیلو" />
+        <string id="Gundilo " text="گوندیلو" />
+        <string id="Gutilli " text="گوتیلی" />
+        <string id="Gutilo " text="گوتیلو" />
+        <string id="Gutina " text="گوتینا" />
+        <string id="Hildigardis  " text="هیلدیگاردیس" />
+        <string id="Hrodohaidis  " text="هرودوهایدیس" />
+        <string id="Linda  " text="لیندا" />
+        <string id="Lutgardis  " text="لوتگاردیس" />
+        <string id="Mansuara " text="مانسوارا" />
+        <string id="Mathilda  " text="ماتیلدا" />
+        <string id="Meroildi " text="مرویلدی" />
+        <string id="Onosinda " text="اونوسیندا" />
+        <string id="Qualavara " text="کوالاوارا" />
+        <string id="Ragna  " text="راگنا" />
+        <string id="Ranemira " text="رانمیرا" />
+        <string id="Recesenda " text="رکسندا" />
+        <string id="Recesuinda " text="رکسویندا" />
+        <string id="Rodosildi " text="رودوسیلدی" />
+        <string id="Rosmunda " text="روزموندا" />
+        <string id="Rothaid " text="روتید" />
+        <string id="Roza  " text="روزا" />
+        <string id="Senderiga " text="سندریگا" />
+        <string id="Sigesinda " text="سیگسیندا" />
+        <string id="Sigilind  " text="سیگیلیند" />
+        <string id="Siseguntia " text="سیسگونتیا" />
+        <string id="Tanina " text="تانینا" />
+        <string id="Vigilo " text="ویگیلو" />
+        <string id="Vilesinda " text="ویله‌سیندا" />
+        <string id="Viscaverga " text="ویسکاورگا" />
+        <string id="Vistivara " text="ویستیوارا" />
+        <string id="Caomh " text="کائوم" />
+        <string id="Neassa " text="نئاسا" />
+        <string id="Adarius " text="آداریوس" />
+        <string id="Adesindus " text="آدسیندوس" />
+        <string id="Adileobo " text="آدیلیبو" />
+        <string id="Alamiro " text="آلامیرو" />
+        <string id="Alderedus " text="آلدرِدوس" />
+        <string id="Algaster " text="آلگاستر" />
+        <string id="Aloindo " text="آلویندو" />
+        <string id="Alvaricus " text="آلواریکوس" />
+        <string id="Andericus " text="آندریکوس" />
+        <string id="Ansericus " text="آنسریکوس" />
+        <string id="Anulfo " text="آنولفو" />
+        <string id="Ardulfus " text="آردولفوس" />
+        <string id="Argevitus " text="آرگوویتوس" />
+        <string id="Arnaldus " text="آرنالدوس" />
+        <string id="Asiulfus " text="آسیولفوس" />
+        <string id="Astragis " text="آستراگیس" />
+        <string id="Astrulfus " text="آسترولفوس" />
+        <string id="Atalamondo " text="آتالاموندو" />
+        <string id="Audila " text="آدیلا" />
+        <string id="Badamundus " text="باداموندوس" />
+        <string id="Baldesindo " text="بالدسیندو" />
+        <string id="Baltino " text="بالتینو" />
+        <string id="Belfonsus " text="بلفونسوس" />
+        <string id="Berila " text="بریلا" />
+        <string id="Bertinus " text="برتینوس" />
+        <string id="Cendamiro " text="کندامیرو" />
+        <string id="Censerigus " text="کنسریگوس" />
+        <string id="Danila " text="دانیلا" />
+        <string id="Donegildus " text="دونگیلدوس" />
+        <string id="Eburicus " text="ابوریکوس" />
+        <string id="Eisindus " text="ایسیندوس" />
+        <string id="Eldegotus " text="الدگوتوس" />
+        <string id="Eldinus " text="الدینوس" />
+        <string id="Elleca " text="الکا" />
+        <string id="Elperico " text="الپریکو" />
+        <string id="Engladius " text="انگلادیوس" />
+        <string id="Ensaldus " text="انسالدوس" />
+        <string id="Ermegildus " text="ارمگیلدوس" />
+        <string id="Ermegis " text="ارمگیس" />
+        <string id="Ermemirus " text="ارممیروس" />
+        <string id="Ermericus " text="هرمریکوس" />
+        <string id="Ermiarius " text="ارمیاریوس" />
+        <string id="Eruulfus " text="اروولفوس" />
+        <string id="Estromirus " text="استرومیروس" />
+        <string id="Eugienadus " text="اوگینادوس" />
+        <string id="Evorido " text="اِووریدو" />
+        <string id="Evosindo " text="اِووسینو" />
+        <string id="Fafia " text="فافیا" />
+        <string id="Farino " text="فارینو" />
+        <string id="Fateredus " text="فاترِدوس" />
+        <string id="Felgirus " text="فلگیروس" />
+        <string id="Filivertus " text="فیلیورتوس" />
+        <string id="Fofino " text="فوفینو" />
+        <string id="Fonsinus " text="فونسینوس" />
+        <string id="Framila " text="فرامیلا" />
+        <string id="Framuldo " text="فرامولدو" />
+        <string id="Franomiro " text="فرانومیرو" />
+        <string id="Fredamundus " text="فرداموندوس" />
+        <string id="Fredario " text="فرداریو" />
+        <string id="Fredemiro " text="فردمیرو" />
+        <string id="Fregulfus " text="فرگولفوس" />
+        <string id="Froaringus " text="فروآرینگوس" />
+        <string id="Frogiulfo " text="فروگیولفو" />
+        <string id="Froiellus " text="فرویلوس" />
+        <string id="Fromildus " text="فرومیلدوس" />
+        <string id="Frugildus " text="فروگیلدوس" />
+        <string id="Frumellus " text="فروملوس" />
+        <string id="Gandinus " text="گاندینوس" />
+        <string id="Gauderigus " text="گاودریگوس" />
+        <string id="Gentino " text="گنتینو" />
+        <string id="Geodegildus " text="گئودگیلدوس" />
+        <string id="Gigelus " text="گیگلوس" />
+        <string id="Gisovredus " text="گیسوورِدوس" />
+        <string id="Godefredus " text="گودفرِدوس" />
+        <string id="Godemiro " text="گودمیرو" />
+        <string id="Godomundus " text="گودوموندوس" />
+        <string id="Goymundus " text="گویموندوس" />
+        <string id="Gresumarus " text="گرسوماروس" />
+        <string id="Gualamirus " text="گوالامیروس" />
+        <string id="Guanatus " text="گواناتوس" />
+        <string id="Gudegisus " text="گودگیسوس" />
+        <string id="Gudesindus " text="گودسیندوس" />
+        <string id="Gugivertus " text="گوگیورتوس" />
+        <string id="Guldarius " text="گولداریوس" />
+        <string id="Gundebredo " text="گونده‌بردو" />
+        <string id="Gundelinus " text="گوندلینوس" />
+        <string id="Guntiesclo " text="گونتیسکلو" />
+        <string id="Idiverto " text="ایدیورتو" />
+        <string id="Ildefonsus " text="ایلدفونسوس" />
+        <string id="Ionarico " text="ایوناریکو" />
+        <string id="Iudila " text="یودیلا" />
+        <string id="Iustiarius " text="یوستیاریوس" />
+        <string id="Karinus " text="کارینوس" />
+        <string id="Kenderedus " text="کندرِدوس" />
+        <string id="Kinquila " text="کینکیلا" />
+        <string id="Leodefredus " text="لئودفرِدوس" />
+        <string id="Leodemundo " text="لئودموندو" />
+        <string id="Leoderigus " text="لئودریگوس" />
+        <string id="Leoverto " text="لئوورتو" />
+        <string id="Magnarius " text="ماگناریوس" />
+        <string id="Malaricus " text="مالاریکوس" />
+        <string id="Mandulfo " text="ماندولفو" />
+        <string id="Mantellus " text="مانتلوس" />
+        <string id="Moderido " text="مودریدو" />
+        <string id="Mugila " text="موگیلا" />
+        <string id="Muginus " text="موگینوس" />
+        <string id="Munisclus " text="مونیسکلوس" />
+        <string id="Nandulfo " text="ناندولفو" />
+        <string id="Oduarius " text="اودواریوس" />
+        <string id="Osobredus " text="اوسوبرِدوس" />
+        <string id="Pegito " text="پگیتو" />
+        <string id="Quedulfus " text="کِدولفوس" />
+        <string id="Quintila " text="کوینتیلا" />
+        <string id="Ranemundus " text="رانموندوس" />
+        <string id="Recaredus " text="رکارِدوس" />
+        <string id="Recemundus " text="رکموندوس" />
+        <string id="Recinus " text="رسینوس" />
+        <string id="Refulfo " text="رفولفو" />
+        <string id="Regaulfus " text="رگائولفوس" />
+        <string id="Reginaldus " text="رجینالدوس" />
+        <string id="Reimondus " text="ریموندوس" />
+        <string id="Rodougus " text="رودوگوس" />
+        <string id="Romarigus " text="روماریگوس" />
+        <string id="Rouvredo " text="روورِدو" />
+        <string id="Rudericus " text="رودریکوس" />
+        <string id="Sagulfus " text="ساگولفوس" />
+        <string id="Scerinus " text="اسکرینوس" />
+        <string id="Segesindo " text="سگسیندو" />
+        <string id="Selvatus " text="سلواتوس" />
+        <string id="Sendamirus " text="سندامیروس" />
+        <string id="Sendericus " text="سندریکوس" />
+        <string id="Sendredus " text="سندرِدوس" />
+        <string id="Sendulfus " text="سندولفوس" />
+        <string id="Seniulfus " text="سنیولفوس" />
+        <string id="Senuldo " text="سنولدو" />
+        <string id="Seririgo " text="سریریگو" />
+        <string id="Servaldus " text="سروالدوس" />
+        <string id="Sindigis " text="سیندیگیس" />
+        <string id="Sisellus " text="سیسلوس" />
+        <string id="Sisualdo " text="سیسوالدو" />
+        <string id="Spanaricu " text="اسپاناریکو" />
+        <string id="Spanarius " text="اسپاناریوس" />
+        <string id="Suavarius " text="سواواریوس" />
+        <string id="Suffini " text="سوفینی" />
+        <string id="Suntarius " text="سونتاریوس" />
+        <string id="Teudecutus " text="تئودکوتوس" />
+        <string id="Trastemiro " text="تراستمیرو" />
+        <string id="Trasulfus " text="تراسولفوس" />
+        <string id="Trudulfus " text="ترودولفوس" />
+        <string id="Turisulfus " text="توریسولفوس" />
+        <string id="Vandino " text="واندینو" />
+        <string id="Venariufi " text="وناریوفی" />
+        <string id="Viaricus " text="ویاریکوس" />
+        <string id="Vidila " text="ویدیلا" />
+        <string id="Vistramundi " text="ویستراموندی" />
+        <string id="Vizamundus " text="ویزاموندوس" />
+        <string id="Ailo " text="آیلو" />
+        <string id="Amalasuintha  " text="آمالاسوینتا" />
+        <string id="Amalia  " text="آمالیا" />
+        <string id="Amelia  " text="آملیا" />
+        <string id="Argenilli " text="آرگنیلی" />
+        <string id="Athelflad  " text="آثلفلاد" />
+        <string id="Berengaria  " text="برنگاریا" />
+        <string id="Desteilli " text="دستیلی" />
+        <string id="Ebrailli " text="ابراییلی" />
+        <string id="Eileuva " text="ایلئووا" />
+        <string id="Ermesinda " text="ارمسیندا" />
+        <string id="Farella " text="فارلا" />
+        <string id="Frogildi " text="فروگیلدی" />
+        <string id="Geretrudis  " text="گرترودیس" />
+        <string id="Gerhild  " text="گرهیلد" />
+        <string id="Gertrud  " text="گرترود" />
+        <string id="Godenanda " text="گودنندا" />
+        <string id="Godesinda " text="گودسیندا" />
+        <string id="Godiva  " text="گودیوا" />
+        <string id="Guinilli " text="گوینیلی" />
+        <string id="Nunnilo " text="نونیلو" />
+        <string id="Obstrisinda " text="اوبستریسیندا" />
+        <string id="Odorica " text="اودوریکا" />
+        <string id="Onildi " text="اونیلدی" />
+        <string id="Qualatrudia " text="کوالاترودیا" />
+        <string id="Ranilo " text="رانیلو" />
+        <string id="Rezevera " text="رزوِرا" />
+        <string id="Sisiverta " text="سیسیورتا" />
+        <string id="Stodildi " text="استودیلدی" />
+        <string id="Teodesinda " text="تئودسیندا" />
+        <string id="Teodildi " text="تئودیلدی" />
+        <string id="Unilli " text="اونیلی" />
+        <string id="Villavaria " text="ویلاواریا" />
+        <string id="Balas " text="بالاس" />
+        <string id="Barak " text="باراک" />
+        <string id="Bardjil " text="بردجیل" />
+        <string id="Baryn " text="بارین" />
+        <string id="Busir " text="بوسیر" />
+        <string id="Chilian " text="کیلیان" />
+        <string id="Chilyar " text="کیلیار" />
+        <string id="Chorsomantis  " text="خورسومانتیس" />
+        <string id="Fumingdun " text="فومینگدون" />
+        <string id="Zabergan " text="زابرگان" />
+        <string id="Ziebel " text="زیبل" />
+        <string id="Bogharik " text="بوغاریک" />
+        <string id="Bolorerden " text="بولورردن" />
+        <string id="Derya " text="دریا" />
+        <string id="Ansuildi " text="آنسویلدی" />
+        <string id="Argeva " text="آرگوا" />
+        <string id="Asileva " text="آسیلوا" />
+        <string id="Mellilla " text="ملیلا" />
+        <string id="Gasuildi " text="گاسویلدی" />
+        <string id="Branislav	" text="برانیسلاو" />
+        <string id="Viligus " text="ویلیگوس" />
+        <string id="Ketemera " text="کتمرا" />
+        <string id="Leovesenda " text="لئووسندا" />
+        <string id="Penetrudia " text="پنترودیا" />
+        <string id="Recemera " text="رکمرا" />
+        <string id="Sigefrida " text="سیگفریدا" />
+        <string id="Sisileova " text="سیسیلئووا" />
+        <string id="Sisivigia " text="سیسیویگیا" />
+        <string id="Trasuildi " text="تراسویلدی" />
+        <string id="Tructesinda " text="تروکتسیندا" />
+        <string id="Tructilli " text="تروکتیلی" />
+        <string id="Vergilli " text="ورگیلی" />
+
+        <string id="Amaras" text="آماراس" />
+        <string id="Kubar" text="کوبار" />
+        <string id="kkUQObZn" text="راهزنان بیابان" />
+        <string id="sAbjtZbB" text="راهزنان جنگل" />
+        <string id="1sbJQR4H" text="راهزنان" />
+        <string id="mOa9CX13" text="راهزنان کوهستان" />
+        <string id="pBUc2pL8" text="راهزنان دریایی" />
+        <string id="e6csp4ha" text="راهزنان استپ" />
+
 <string id="Accaricus" text="آکاریکوس" />
   <string id="Adarius" text="آداریوس" />
   <string id="Adaulfus" text="آدالفوس" />
@@ -245,7 +680,7 @@
   <string id="Gugivertus" text="گوگیورتوس" />
   <string id="Guinilli" text="گوینیلی" />
   <string id="Guiricus" text="گویریکوس" />
-  <string id="Guldarius" text="گولדاریوس" />
+  <string id="Guldarius" text="گولداریوس" />
   <string id="Gulderigus" text="گولدریگوس" />
   <string id="Gundebredo" text="گونده‌بردو" />
   <string id="Gundelinus" text="گوندلینوس" />
@@ -315,7 +750,6 @@
   <string id="Munisclus" text="مونیسکلوس" />
   <string id="Muti’a" text="مطیع" />
   <string id="Mu’adh" text="معاذ" />
-  <string id="Mu’ammar&quot;/&gt;&#10;&#09;&#09;&lt;name name=&quot;{=Mu’awiyah&quot;/&gt;&#10;&#09;&#09;&lt;name name=&quot;{=Nafi" text="نافع" />
   <string id="Nandulfo" text="ناندولفو" />
   <string id="Nantemiro" text="نانتیمیرو" />
   <string id="Neassa" text="نئاسا" />
@@ -458,7 +892,7 @@
         <string id="0DgWpr8b" text="دنگول" />
         <string id="0OFMT7AO" text="روتارد" />
         <string id="0VZ5sROI" text="اوخون" />
-        <string id="0YAZ51bc" text="لورگند" />
+        <string id="0YAZ51bc" text="لورگاند" />
         <string id="0ZTMVxzw" text="لازیف" />
         <string id="0ZXMKL4M" text="چاویل" />
         <string id="17k0NVul" text="اینریک" />
@@ -484,7 +918,7 @@
         <string id="3mdyg3nF" text="داووبارد" />
         <string id="3NRUkzaV" text="یاسوگان" />
         <string id="3oeb8Bav" text="جاسید" />
-        <string id="3pgwKPsf" text="قریس" />
+        <string id="3pgwKPsf" text="قارایس" />
         <string id="3rXHA6fI" text="سامار" />
         <string id="4833ZS9c" text="متیبی" />
         <string id="4ABVdxKn" text="تیل" />
@@ -498,11 +932,11 @@
         <string id="4Su3mMpd" text="ایوارن" />
         <string id="4Vd1TXpN" text="آنوین" />
         <string id="4xnag9e8" text="ایتسول" />
-        <string id="4ZhqF8EB" text="ارشول" />
+        <string id="4ZhqF8EB" text="آرشول" />
         <string id="4zoraJq7" text="یاناگور" />
         <string id="528J5D3b" text="یاسمیلا" />
         <string id="5LY1iQWh" text="یاقوس" />
-        <string id="5ntTjanU" text="جنجد" />
+        <string id="5ntTjanU" text="جونجاد" />
         <string id="5o1bM9G0" text="واسینیا" />
         <string id="5O81vNIS" text="طهیا" />
         <string id="5oRDaemv" text="آیریک" />
@@ -524,8 +958,8 @@
         <string id="6pAsFGvw" text="آبیل" />
         <string id="75Wlqr3W" text="آلپان" />
         <string id="7Gt27Agy" text="مالب" />
-        <string id="7Jd3g0XP" text="ایزیل‌فلاد" />
-        <string id="7Lkbtnet" text="لوینا" />
+        <string id="7Jd3g0XP" text="ایزیل‌فلد" />
+        <string id="7Lkbtnet" text="لووینا" />
         <string id="7MpWM3y3" text="هیمیل" />
         <string id="7n7V9Va5" text="ایریا" />
         <string id="7No7syyO" text="پنک" />
@@ -597,7 +1031,7 @@
         <string id="Abrozeos" text="آبروزئوس" />
         <string id="Abtin" text="آبتین" />
         <string id="Abtum" text="آبتوم" />
-        <string id="Abzr6Dbv" text="داربرد" />
+        <string id="Abzr6Dbv" text="داربارد" />
         <string id="Acha" text="آچا" />
         <string id="Achae" text="آخه" />
         <string id="Achila" text="آچیلا" />
@@ -901,11 +1335,11 @@
         <string id="Aramazt" text="آرامازد" />
         <string id="Arameity" text="آرامیت" />
         <string id="Aran" text="آران" />
-        <string id="Aranak" text="آرانک" />
+        <string id="Aranak" text="آراناک" />
         <string id="Arancur" text="آرانچور" />
         <string id="Arang" text="آرنگ" />
-        <string id="Arangur" text="آرنگور" />
-        <string id="Aranjuq" text="آرنجوق" />
+        <string id="Arangur" text="آرانگور" />
+        <string id="Aranjuq" text="آرانجوق" />
         <string id="Arankam" text="آرانکام" />
         <string id="Arantser" text="آرانتسر" />
         <string id="Araouegos" text="آرائوگوس" />
@@ -1153,7 +1587,7 @@
         <string id="Atashband" text="آتشبند" />
         <string id="Ataulfus" text="آتاولفوس" />
         <string id="Atazur" text="آتازور" />
-        <string id="aTcSQ7MY" text="اتو" />
+        <string id="aTcSQ7MY" text="اوتو" />
         <string id="Atelic" text="آتلیک" />
         <string id="Athalagild" text="آثالاگیلد" />
         <string id="Athalareiks" text="آثالاریکس" />
@@ -1208,10 +1642,10 @@
         <string id="Aws" text="اوس" />
         <string id="Ayanghat" text="آیانغات" />
         <string id="Ayaz" text="ایاز" />
-        <string id="Ayb3bCJn" text="آرثوبالد" />
+        <string id="Ayb3bCJn" text="آرتوبالد" />
         <string id="Ayda" text="آیدا" />
         <string id="Aydin" text="آیدین" />
-        <string id="AYdwWae6" text="کاترا" />
+        <string id="AYdwWae6" text="سیاترا" />
         <string id="Ayesha" text="عایشه" />
         <string id="Aygul" text="آیگل" />
         <string id="aYiL7eDM" text="ایلمیر" />
@@ -1235,7 +1669,7 @@
         <string id="Azarmig" text="آذرمیگ" />
         <string id="Azarmindoxt" text="آذرمیندخت" />
         <string id="Azartash" text="آذرتش" />
-        <string id="Azarzushnes" text="آذrzوشنس" />
+        <string id="Azarzushnes" text="آذرزوشنس" />
         <string id="Aziagos" text="آزیاگوس" />
         <string id="Azilane" text="آزیلانه" />
         <string id="Azim" text="عظیم" />
@@ -1479,7 +1913,7 @@
         <string id="Bezan" text="بزان" />
         <string id="Bezmer" text="بزمر" />
         <string id="BfbZAB2K" text="کنیزات" />
-        <string id="bFCk1Jrn" text="انهالم" />
+        <string id="bFCk1Jrn" text="آنهالم" />
         <string id="BGHBvAK1" text="کولیات" />
         <string id="bHTdXTwC" text="آلاری" />
         <string id="Bidakes" text="بیداکس" />
@@ -1587,11 +2021,11 @@
         <string id="Brosh" text="بروش" />
         <string id="Brunildi" text="برونیلدی" />
         <string id="Bsag" text="بساگ" />
-        <string id="Bt4MdhYE" text="الگونا" />
+        <string id="Bt4MdhYE" text="اولگونا" />
         <string id="bU46gvya" text="وولفیر" />
         <string id="BUbf73N2" text="گونگکه" />
         <string id="Bulash" text="بولاش" />
-        <string id="Bulyarkyz" text="بول‌یارکیز" />
+        <string id="Bulyarkyz" text="بولیارکیز" />
         <string id="Bumin" text="بومین" />
         <string id="Bundar" text="بوندار" />
         <string id="Buran" text="بوران" />
@@ -1620,7 +2054,7 @@
         <string id="bzXmtoC6" text="کولگ" />
         <string id="C2yNuOKd" text="بسویندا" />
         <string id="C4akgRTN" text="میلیسا" />
-        <string id="C7aaPCCs" text="وانالند" />
+        <string id="C7aaPCCs" text="وانالیند" />
         <string id="Cadhla" text="کادلا" />
         <string id="Caedmon" text="کادمون" />
         <string id="Caelin" text="کایلین" />
@@ -1635,7 +2069,7 @@
         <string id="Caitie" text="کایتی" />
         <string id="Camilia" text="کامیلیا" />
         <string id="Camundus" text="کاموندوس" />
-        <string id="Canan" text="کانان" />
+        <string id="Canan" text="جانان" />
         <string id="Caoilainn" text="کویلین" />
         <string id="Caoilfhionn" text="کویلفیون" />
         <string id="Caoilinn" text="کویلین" />
@@ -1662,7 +2096,7 @@
         <string id="CgwHKuzD" text="بلترود" />
         <string id="Chalazar" text="چالازار" />
         <string id="Chanakes" text="چاناکس" />
-        <string id="Charaton" text="شاراتون" />
+        <string id="Charaton" text="خاراتون" />
         <string id="Chardeis" text="چاردیس" />
         <string id="Charents" text="چارنتس" />
         <string id="Chatzon" text="چاتزون" />
@@ -1742,7 +2176,7 @@
         <string id="Crescitu" text="کرسکیتو" />
         <string id="Crizila" text="کریزیلا" />
         <string id="Crodemirus" text="کرودمیروس" />
-        <string id="CSizDomP" text="اسپاک" />
+        <string id="CSizDomP" text="اوسپاک" />
         <string id="Cufarius" text="کوفاریوس" />
         <string id="Cuichelm" text="کویچلم" />
         <string id="Cuidightheach" text="کوییدیتاک" />
@@ -1750,7 +2184,7 @@
         <string id="Cutella" text="کوتلا" />
         <string id="cv1QgU1H" text="پاژل" />
         <string id="cxNCgqkI" text="لیتکا" />
-        <string id="CXpnTfdk" text="گولدریمند" />
+        <string id="CXpnTfdk" text="گولدریماند" />
         <string id="Cy8doiyv" text="لامارک" />
         <string id="Cyneburg" text="کینبورگ" />
         <string id="Cynefrid" text="کینفرید" />
@@ -1844,8 +2278,8 @@
         <string id="DiGVNCZ1" text="تورگود" />
         <string id="Dikran" text="دیکران" />
         <string id="Dikranuhi" text="دیکرانهی" />
-        <string id="Dilara" text="دیالارا" />
-        <string id="Dilek" text="دیله‌ک" />
+        <string id="Dilara" text="دیلارا" />
+        <string id="Dilek" text="دیلک" />
         <string id="Diradur" text="دیرادور" />
         <string id="Diran" text="دیران" />
         <string id="Dirar" text="ضرار" />
@@ -1992,7 +2426,7 @@
         <string id="Elminzur" text="المینزور" />
         <string id="eMcQ35QA" text="رادول" />
         <string id="Emer" text="امر" />
-        <string id="Emine" text="امین" />
+        <string id="Emine" text="امینه" />
         <string id="Emne" text="امنه" />
         <string id="Emnejuq" text="امنه‌جوق" />
         <string id="Emnekam" text="امنه‌کام" />
@@ -2050,7 +2484,7 @@
         <string id="Ermulfo" text="ارمولفو" />
         <string id="Ernak" text="ارناک" />
         <string id="Eroigius" text="ارویگیوس" />
-        <string id="Ertash" text="ارطاش" />
+        <string id="Ertash" text="ارتاش" />
         <string id="Ervig" text="ارویگ" />
         <string id="Esfandiyar" text="اسفندیار" />
         <string id="Eskam" text="اسکام" />
@@ -2158,7 +2592,7 @@
         <string id="Floresindus" text="فلورسینوس" />
         <string id="FLrdHzSf" text="آنات" />
         <string id="Fn064VUZ" text="ژوتیر" />
-        <string id="FNHFzVCU" text="ادوین" />
+        <string id="FNHFzVCU" text="ادواین" />
         <string id="Foroud" text="فرود" />
         <string id="Fortesindus" text="فورتسینوس" />
         <string id="Fradegundia" text="فراگوندیا" />
@@ -2218,7 +2652,7 @@
         <string id="FyVS24JZ" text="خوندال" />
         <string id="g7etVhSO" text="سومسوس" />
         <string id="G92bovut" text="مورنید" />
-        <string id="Ga3uaJY1" text="ترافلاید" />
+        <string id="Ga3uaJY1" text="ترافلد" />
         <string id="Gadar" text="گادار" />
         <string id="Gadarine" text="گادارین" />
         <string id="Gadas" text="گاداس" />
@@ -2262,12 +2696,12 @@
         <string id="Gavila" text="گاویلا" />
         <string id="Gavina" text="گاوینا" />
         <string id="Gavinus" text="گاوینوس" />
-        <string id="Gawhar" text="گوهar" />
+        <string id="Gawhar" text="گوهر" />
         <string id="Gaydzag" text="گایدزاگ" />
         <string id="Gaydzan" text="گایدزان" />
         <string id="gDMdWisO" text="حقر" />
         <string id="Gdrij" text="گدریج" />
-        <string id="Gebuldus" text="گبولדوس" />
+        <string id="Gebuldus" text="گبولدوس" />
         <string id="Gegitus" text="گگیتوس" />
         <string id="Geilamir" text="گیلامیر" />
         <string id="Geilar" text="گیلار" />
@@ -2317,7 +2751,7 @@
         <string id="Ghugas" text="غوگاس" />
         <string id="Gibamund" text="گیباموند" />
         <string id="Gidiberto" text="گیدیبرتو" />
-        <string id="Gildaricus" text="گیلדاریکوس" />
+        <string id="Gildaricus" text="گیلداریکوس" />
         <string id="Giligia" text="گیلیگیا" />
         <string id="Gilleasbaig" text="گیلاسبایگ" />
         <string id="Giragos" text="گیراگوس" />
@@ -2329,7 +2763,7 @@
         <string id="Gitarius" text="گیتاریوس" />
         <string id="Gitesindus" text="گیتسیندوس" />
         <string id="Giudimira" text="گیودیمیرا" />
-        <string id="GK18UxoX" text="حور" />
+        <string id="GK18UxoX" text="هور" />
         <string id="Gladila" text="گلادیلا" />
         <string id="Glom" text="گلوم" />
         <string id="Glones" text="گلونس" />
@@ -2423,7 +2857,7 @@
         <string id="Guimirus" text="گوییمیروس" />
         <string id="Guimundus" text="گوییموندوس" />
         <string id="Guisenda" text="گوییسندا" />
-        <string id="Guisindus" text="گوییسینדوس" />
+        <string id="Guisindus" text="گوییسیندوس" />
         <string id="Guldremirus" text="گولدرمیروس" />
         <string id="Gulfarius" text="گولفاریوس" />
         <string id="Gulfemirus" text="گولفمیروس" />
@@ -2471,7 +2905,7 @@
         <string id="Gv5vdqxI" text="بوروالد" />
         <string id="Gwfb6O5O" text="ایرا" />
         <string id="gzej3EbY" text="تولوو" />
-        <string id="GZXVCS5B" text="ملینד" />
+        <string id="GZXVCS5B" text="ملیند" />
         <string id="H1OFdfEe" text="ایسنا" />
         <string id="h6dabKXz" text="ریسن" />
         <string id="Hababah" text="هبابه" />
@@ -2574,12 +3008,12 @@
         <string id="Hermengild" text="هرمنگیلد" />
         <string id="Hermenigild" text="هرمنیگیلد" />
         <string id="Hermenigildo" text="هرمنیگیلدو" />
-        <string id="Hermesind" text="هرمسینד" />
+        <string id="Hermesind" text="هرمسیند" />
         <string id="Hermine" text="هرمین" />
         <string id="Hermundus" text="هرموندوس" />
         <string id="Heros" text="هروس" />
         <string id="Hetum" text="هتوم" />
-        <string id="hF3F3u8u" text="دووین" />
+        <string id="hF3F3u8u" text="دوواین" />
         <string id="Hilal" text="هلال" />
         <string id="Hilda" text="هیلدا" />
         <string id="Hildeburh" text="هیلدبور" />
@@ -2663,15 +3097,15 @@
         <string id="Ibilli" text="ایبیلی" />
         <string id="Idarizos" text="ایداریزوس" />
         <string id="Ide" text="ایده" />
-        <string id="IDeemU90" text="روزلینד" />
+        <string id="IDeemU90" text="روزلیند" />
         <string id="Idjim" text="ایجیم" />
         <string id="Idris" text="ادریس" />
         <string id="Iensericus" text="ینسریکوس" />
         <string id="Ierulfus" text="یرولفوس" />
-        <string id="ieube15m" text="زهرا" />
+        <string id="ieube15m" text="زهارا" />
         <string id="Iezdagos" text="یزداگوس" />
         <string id="Iezdrados" text="یزدرادوس" />
-        <string id="iFJbnbCQ" text="اگدیل" />
+        <string id="iFJbnbCQ" text="آگدیل" />
         <string id="Ijliyah" text="اجلیه" />
         <string id="Ikila" text="ایکیلا" />
         <string id="IkTCwsB8" text="کول" />
@@ -2704,8 +3138,8 @@
         <string id="Insazagis" text="اینسازاگیس" />
         <string id="Insazagos" text="اینسازاگوس" />
         <string id="Iodas" text="یوداس" />
-        <string id="Iodesmagis" text="یودسمagis" />
-        <string id="Iodesmagos" text="یودسمagos" />
+        <string id="Iodesmagis" text="یودسمگیس" />
+        <string id="Iodesmagos" text="یودسمگوس" />
         <string id="Ionilde" text="یونیلد" />
         <string id="Iovellinus" text="یوولینوس" />
         <string id="iOYRpw24" text="راتاگوست" />
@@ -2798,7 +3232,7 @@
         <string id="Jr84qoAW" text="اتنبولد" />
         <string id="Jumana" text="جمانه" />
         <string id="Juml" text="جمل" />
-        <string id="JUPUxuoe" text="چانبدر" />
+        <string id="JUPUxuoe" text="چانبادار" />
         <string id="Jutan" text="جوتان" />
         <string id="Juwayriyyah" text="جویریه" />
         <string id="jVPr0ZzB" text="آچیر" />
@@ -2816,7 +3250,7 @@
         <string id="Kagilda" text="کاگیلدا" />
         <string id="Kahinbanu" text="کاهین‌بانو" />
         <string id="Kahinboonu" text="کاهین‌بونو" />
-        <string id="Kahyl" text="کهیل" />
+        <string id="Kahyl" text="کاهیل" />
         <string id="Kaikhosru" text="کیکسرو" />
         <string id="Kainaxarthis" text="کایناخارتیس" />
         <string id="Kainaxarthos" text="کایناخارتوس" />
@@ -2840,7 +3274,7 @@
         <string id="Kamyar" text="کامیار" />
         <string id="Kanarangiyan" text="کانارنگیان" />
         <string id="Kanbika" text="کانبیکا" />
-        <string id="Kandik" text="کانדیک" />
+        <string id="Kandik" text="کاندیک" />
         <string id="Kangju" text="کانگجو" />
         <string id="Kanisha" text="کالیشا" />
         <string id="Kants" text="کانتس" />
@@ -2988,7 +3422,7 @@
         <string id="KsBoNHW5" text="کالاتیلد" />
         <string id="KSsRA8xm" text="مونیم" />
         <string id="Kuber" text="کوبر" />
-        <string id="Kughechen" text="کوغچن" />
+        <string id="Kughechen" text="کوگه‌چن" />
         <string id="Kulug" text="کولوگ" />
         <string id="Kumuk" text="کوموک" />
         <string id="Kunduz" text="کوندوز" />
@@ -3057,7 +3491,7 @@
         <string id="Leoveredus" text="لئووردوس" />
         <string id="Leoverona" text="لئوورونا" />
         <string id="Leovesenda" text="لئووسندا" />
-        <string id="Leovesindus" text="لئووسینדوس" />
+        <string id="Leovesindus" text="لئووسیندوس" />
         <string id="Leovigild" text="لئوویگیلد" />
         <string id="Leovigildo" text="لئوویگیلدو" />
         <string id="Leovilli" text="لئوویلی" />
@@ -3259,7 +3693,7 @@
         <string id="Meabh" text="مایو" />
         <string id="Meadhbh" text="مایو" />
         <string id="Meaghan" text="میگان" />
-        <string id="Mechthild" text="مختلד" />
+        <string id="Mechthild" text="مختیلد" />
         <string id="Mechtilde" text="مختلده" />
         <string id="Mectubrida" text="مکتوبریدا" />
         <string id="Medb" text="مدب" />
@@ -3302,7 +3736,7 @@
         <string id="Methakos" text="مثاکوس" />
         <string id="Meuakis" text="مئواکیس" />
         <string id="Meuakos" text="مئواکوس" />
-        <string id="mfu9UqLL" text="شه‌میر" />
+        <string id="mfu9UqLL" text="شمیر" />
         <string id="MgDUudOx" text="توری" />
         <string id="Mgrdich" text="مگردیچ" />
         <string id="Mher" text="مهر" />
@@ -3486,9 +3920,9 @@
         <string id="Nerthuz" text="نرتوز" />
         <string id="Neufila" text="نوفیلا" />
         <string id="NH6avjbc" text="فالسوور" />
-        <string id="nhwnbFJ0" text="غلاظه" />
+        <string id="nhwnbFJ0" text="غالازا" />
         <string id="Niamh" text="نیام" />
-        <string id="NIcee06W" text="وانگویاگ" />
+        <string id="NIcee06W" text="وانگوایاگ" />
         <string id="Nigoghos" text="نیوغوس" />
         <string id="Nigol" text="نیگول" />
         <string id="Nikrad" text="نیکراد" />
@@ -3513,7 +3947,7 @@
         <string id="Norvan" text="نوروان" />
         <string id="NqhPOiMQ" text="اولوسومای" />
         <string id="Nshan" text="نشان" />
-        <string id="nTYJWGAa" text="شاذه" />
+        <string id="nTYJWGAa" text="شذی" />
         <string id="Nuala" text="نوالا" />
         <string id="Nuallan" text="نوالان" />
         <string id="Nubar" text="نوبار" />
@@ -3642,12 +4076,12 @@
         <string id="Ownehir" text="اونیهیر" />
         <string id="Oxardozis" text="اوکساردوزیس" />
         <string id="Oyun" text="اویون" />
-        <string id="Oyunbileg" text="اویونبیلگ" />
+        <string id="Oyunbileg" text="اویون‌بیلگ" />
         <string id="oyxam3bN" text="بلاگ" />
         <string id="Ozge" text="اوزگه" />
         <string id="Ozgur" text="اوزگور" />
         <string id="Ozlem" text="اوزلم" />
-        <string id="p4BMhcsQ" text="یارا" />
+        <string id="p4BMhcsQ" text="ایارا" />
         <string id="Pabregildus" text="پابرگیلدوس" />
         <string id="Padagos" text="پاداگوس" />
         <string id="Padraig" text="پادریگ" />
@@ -3785,7 +4219,7 @@
         <string id="Pinnitus" text="پینیتوس" />
         <string id="Pipericus" text="پیپریکوس" />
         <string id="Piruz" text="پیروز" />
-        <string id="PisfwOUb" text="یاگوتای" />
+        <string id="PisfwOUb" text="جاگوتای" />
         <string id="Pitopharnakes" text="پیتوپارناکس" />
         <string id="Pitpharnakes" text="پیتفارناکس" />
         <string id="Piuragan" text="پیوراگان" />
@@ -3849,7 +4283,7 @@
         <string id="QCiqeUHm" text="سابیلا" />
         <string id="qDLWQjuC" text="هاساوا" />
         <string id="QEw6q3OR" text="ییلدریم" />
-        <string id="qhaBUQQx" text="فورن‌هارد" />
+        <string id="qhaBUQQx" text="فورنهارد" />
         <string id="qhanbPZ9" text="نال" />
         <string id="qJprzW1N" text="آگوریتای" />
         <string id="QJq4VAU7" text="مسوی" />
@@ -3872,7 +4306,7 @@
         <string id="Qutaybah" text="قتیبه" />
         <string id="qwab4ICX" text="دیما" />
         <string id="Qx7ZfdbV" text="قوث" />
-        <string id="r0dXXtoU" text="خرید" />
+        <string id="r0dXXtoU" text="خارید" />
         <string id="R1JECC9r" text="ژیرا" />
         <string id="r1RohnC6" text="فورکرد" />
         <string id="R1yWuIzd" text="ملیا" />
@@ -4757,7 +5191,7 @@
         <string id="roman_female_name_gens_734" text="ویبینیا" />
         <string id="roman_female_name_gens_735" text="ویبیا" />
         <string id="roman_female_name_gens_736" text="ویبیدیا" />
-        <string id="roman_female_name_gens_737" text="ویciria" />
+        <string id="roman_female_name_gens_737" text="ویکیریا" />
         <string id="roman_female_name_gens_738" text="ویکتوریا" />
         <string id="roman_female_name_gens_739" text="ویکتورینیا" />
         <string id="roman_female_name_gens_740" text="ویکتریکیا" />
@@ -5637,7 +6071,7 @@
         <string id="roman_male_name_cognomen_0812" text="لابریانوس" />
         <string id="roman_male_name_cognomen_0813" text="لاکتانتیوس" />
         <string id="roman_male_name_cognomen_0814" text="لاکتوکا" />
-        <string id="roman_male_name_cognomen_0815" text="Lacticinus" />
+        <string id="roman_male_name_cognomen_0815" text="لاتیکینوس" />
         <string id="roman_male_name_cognomen_0816" text="لائکا" />
         <string id="roman_male_name_cognomen_0817" text="لائلیانوس" />
         <string id="roman_male_name_cognomen_0818" text="لائناس" />
@@ -6160,7 +6594,7 @@
         <string id="roman_male_name_cognomen_1335" text="روفینیانوس" />
         <string id="roman_male_name_cognomen_1336" text="روفینیلوس" />
         <string id="roman_male_name_cognomen_1337" text="روفینوس" />
-        <string id="roman_male_name_cognomen_1338" text="روفرriانوس" />
+        <string id="roman_male_name_cognomen_1338" text="روفرری‌انوس" />
         <string id="roman_male_name_cognomen_1339" text="روفوس" />
         <string id="roman_male_name_cognomen_1340" text="روگا" />
         <string id="roman_male_name_cognomen_1341" text="رولیانوس" />
@@ -7250,7 +7684,7 @@
         <string id="roman_male_name_gens_715" text="ودیوس" />
         <string id="roman_male_name_gens_716" text="ولیوس" />
         <string id="roman_male_name_gens_717" text="ولئیوس" />
-        <string id="roman_male_name_gens_718" text="ونافraniوس" />
+        <string id="roman_male_name_gens_718" text="ونافرانیوس" />
         <string id="roman_male_name_gens_719" text="ونتیدیوس" />
         <string id="roman_male_name_gens_720" text="وکواسیوس" />
         <string id="roman_male_name_gens_721" text="ورانیوس" />
@@ -7269,7 +7703,7 @@
         <string id="roman_male_name_gens_734" text="ویبنیوس" />
         <string id="roman_male_name_gens_735" text="ویبیوس" />
         <string id="roman_male_name_gens_736" text="ویبیدیوس" />
-        <string id="roman_male_name_gens_737" text="ویcirius" />
+        <string id="roman_male_name_gens_737" text="ویکیریوس" />
         <string id="roman_male_name_gens_738" text="ویکتوریوس" />
         <string id="roman_male_name_gens_739" text="ویکتورینیوس" />
         <string id="roman_male_name_gens_740" text="ویکتریکیوس" />
@@ -7280,7 +7714,7 @@
         <string id="roman_male_name_gens_745" text="وینیسیوس" />
         <string id="roman_male_name_gens_746" text="ویپسانیوس" />
         <string id="roman_male_name_gens_747" text="ویپستانوس" />
-        <string id="roman_male_name_gens_748" text="ویرius" />
+        <string id="roman_male_name_gens_748" text="ویریوس" />
         <string id="roman_male_name_gens_749" text="ویریدیوس" />
         <string id="roman_male_name_gens_750" text="ویسیلیوس" />
         <string id="roman_male_name_gens_751" text="ویستیلیوس" />
@@ -7425,10 +7859,10 @@
         <string id="Sanar" text="سانار" />
         <string id="Sanasar" text="ساناسار" />
         <string id="Sandi" text="ساندی" />
-        <string id="Sandil" text="سانڈیل" />
-        <string id="Sandilchos" text="سانڈیلخوس" />
-        <string id="Sandilgir" text="سانڈیلگیر" />
-        <string id="Sandilkam" text="سانڈیلکام" />
+        <string id="Sandil" text="ساندیل" />
+        <string id="Sandilchos" text="ساندیلخوس" />
+        <string id="Sandilgir" text="ساندیلگیر" />
+        <string id="Sandilkam" text="ساندیلکام" />
         <string id="Sandinus" text="سانڈینوس" />
         <string id="Sangiban" text="سانگیبان" />
         <string id="Saniges" text="سانیگس" />
@@ -7456,7 +7890,7 @@
         <string id="Saro" text="سارو" />
         <string id="Sarosios" text="ساروسیوس" />
         <string id="Saruilli" text="سارویلی" />
-        <string id="Sarvar" text="سروar" />
+        <string id="Sarvar" text="سرور" />
         <string id="Sarvenaz" text="سرواناز" />
         <string id="Sarvin" text="سروین" />
         <string id="Sasan" text="ساسان" />
@@ -7472,7 +7906,7 @@
         <string id="Sauaiosis" text="سائوآیوسیس" />
         <string id="Sauaiosos" text="سائوآیوسوس" />
         <string id="Sauanon" text="سائوآنون" />
-        <string id="Saumak" text="سائوماک" />
+        <string id="Saumak" text="ساوماک" />
         <string id="Sauromates" text="سائوروماتس" />
         <string id="Savaricus" text="ساواریکوس" />
         <string id="Savegodus" text="ساوگودوس" />
@@ -7484,8 +7918,8 @@
         <string id="Sayf" text="سیف" />
         <string id="Scaptia" text="اسکاپتیا" />
         <string id="Scarcila" text="اسکارکیلا" />
-        <string id="scCmMFeI" text="اکadریا" />
-        <string id="Sdepan" text="سdepan" />
+        <string id="scCmMFeI" text="اکادریا" />
+        <string id="Sdepan" text="اسدپان" />
         <string id="SDSbjMSj" text="کورونتای" />
         <string id="Se" text="سه" />
         <string id="Se7U6BSK" text="اولوئن" />
@@ -7494,7 +7928,7 @@
         <string id="Seauagis" text="سائواگیس" />
         <string id="Seauagos" text="سائواگوس" />
         <string id="Sebbi" text="سبی" />
-        <string id="Sebnem" text="سبنم" />
+        <string id="Sebnem" text="شبنم" />
         <string id="Sebuh" text="سبوه" />
         <string id="Sedino" text="سدینو" />
         <string id="Segemundus" text="سگموندوس" />
@@ -7765,7 +8199,7 @@
         <string id="Sumayya" text="سمیه" />
         <string id="Sumnah" text="سمنه" />
         <string id="Sundemirus" text="سوندمیروس" />
-        <string id="Suniagisclus" text="سونیagisclus" />
+        <string id="Suniagisclus" text="سونی‌آگیسکلوس" />
         <string id="Suniefred" text="سونیفرد" />
         <string id="Suniemirus" text="سونیمیروس" />
         <string id="Sunikas" text="سونیکاس" />
@@ -7780,7 +8214,7 @@
         <string id="Sveta-Huna" text="سوتا-هونا" />
         <string id="Svetlana" text="سوتلانا" />
         <string id="Svinthila" text="سوینتیلا" />
-        <string id="SVruYnYb" text="سلگ" />
+        <string id="SVruYnYb" text="سلاگ" />
         <string id="SvyDUmw3" text="ویانیمیر" />
         <string id="Swarunas" text="سواروناس" />
         <string id="sWBxHVzp" text="مروویچ" />
@@ -7926,7 +8360,7 @@
         <string id="Tivtsazn" text="تیوتسازن" />
         <string id="TjvbLQRT" text="داچان" />
         <string id="tKUIAm7V21" text="رینکینس" />
-        <string id="TLZKQSb1" text="اگان" />
+        <string id="TLZKQSb1" text="ایگان" />
         <string id="TN5MjMJU" text="ریسا" />
         <string id="Todegogia" text="تودگوگیا" />
         <string id="Toduldo" text="تودولدو" />
@@ -8006,7 +8440,7 @@
         <string id="Tsoghig" text="تسوغیگ" />
         <string id="Tsolag" text="تسولاگ" />
         <string id="Tsoline" text="تسولین" />
-        <string id="tTmqewol" text="ایفرین" />
+        <string id="tTmqewol" text="ایفراین" />
         <string id="Tubdjaq" text="توبدژاق" />
         <string id="Tudiscaisum" text="تودیسکایسوم" />
         <string id="Tukal" text="توکال" />
@@ -8016,12 +8450,12 @@
         <string id="Tukhig" text="توخیگ" />
         <string id="Tulan" text="تولان" />
         <string id="Tulay" text="تولای" />
-        <string id="Tuldila" text="تولدلا" />
+        <string id="Tuldila" text="تولدیلا" />
         <string id="Tulga" text="تولگا" />
         <string id="Tumadr" text="تومادر" />
         <string id="Tumtuldo" text="تومتولدو" />
-        <string id="Tunizak" text="تونی زاک" />
-        <string id="Tunizur" text="تونی زور" />
+        <string id="Tunizak" text="تونیزاک" />
+        <string id="Tunizur" text="تونیزور" />
         <string id="Tuntila" text="تونتلا" />
         <string id="TUQlQWzb" text="اوریگاند" />
         <string id="Turandot" text="توراندوت" />
@@ -8039,12 +8473,12 @@
         <string id="Tzanni" text="تزانی" />
         <string id="u3ZpGN5e" text="یوها" />
         <string id="Uaduuara" text="وادووارا" />
-        <string id="UAHJ2jTp" text="ماحایل" />
+        <string id="UAHJ2jTp" text="ماهایل" />
         <string id="Uanagild" text="واناگیلد" />
         <string id="Uandalarius" text="واندالاریوس" />
         <string id="UaOynysV" text="آگنا" />
         <string id="uAS832LM" text="ایدوین" />
-        <string id="Ub0awU1n" text="اووین" />
+        <string id="Ub0awU1n" text="اوین" />
         <string id="Ubayd" text="عبید" />
         <string id="UcteBSP6" text="آسی" />
         <string id="Ud1AMybr" text="استورگی‌ها از جنگل‌های شمالی می‌آیند، درست در جنوب دریای یخی بیالیک. قرن‌ها در جنگل‌های تاریک زندگی منزوی داشتند و شمارشان را زمستان‌های کشنده مهار می‌کرد. اما چون امپراتوری گسترش یافت تا قاره کالرادیا را پر کند، بازرگانان برای یافتن عسل، آهن مردابی و بیش از همه خز به جنگل‌ها راه یافتند. شهرهای بزرگ بر شبکه خلیج‌ها و دریاچه‌هایی که سرزمین‌های استورگی را به جهان بیرون می‌پیوست، سر برآوردند و جویندگان ثروت را از ساحل، استپ و نوردلندها جذب کردند. شاهزادگان و بویارهای این سرزمین اکنون چشمان خود را به بیرون دوخته‌اند و برای رویکرد جنگجویانه‌شان به تجارت و رویکرد تجاری‌شان به جنگ، آوازه‌ای یافته‌اند." />
@@ -8270,14 +8704,14 @@
         <string id="Vuk" text="ووک" />
         <string id="Vuldretrada" text="وولدرترادا" />
         <string id="VVT3bMc2" text="رگبولد" />
-        <string id="VWSA8EVV" text="گونین" />
+        <string id="VWSA8EVV" text="گوینین" />
         <string id="vYQ2SMEv" text="سیبان" />
         <string id="VYWtQe8r" text="وارموند" />
         <string id="vz038vX7" text="آچیتا" />
         <string id="w1a9E7a9" text="فیاسین" />
         <string id="W1yur1cf" text="خاچین" />
         <string id="W4VYqLYc" text="وراغید" />
-        <string id="W6htECeI" text="تاوی" />
+        <string id="W6htECeI" text="تاوین" />
         <string id="W6UjOymF" text="لوسیبالدا" />
         <string id="w9fY8ab4" text="آریگون" />
         <string id="Wada" text="وادا" />
@@ -8341,7 +8775,7 @@
         <string id="Xo1ZwCmu" text="مور" />
         <string id="Xp0RHe1F" text="وادیکاند" />
         <string id="xp1wiXvW" text="گنالف" />
-        <string id="xqC8yfah" text="کیدر" />
+        <string id="xqC8yfah" text="سیدر" />
         <string id="XqcD0WEu" text="آستا" />
         <string id="xu0MkWUY" text="اولگورنوند" />
         <string id="xUSeJEd6" text="واهان" />
@@ -8364,7 +8798,7 @@
         <string id="ybDa8V4I" text="آدالیس" />
         <string id="yCfxqfdA" text="باخار" />
         <string id="yckGOfLB" text="ایسلنا" />
-        <string id="yd39Cman" text="روا" />
+        <string id="yd39Cman" text="رووا" />
         <string id="YdMwMdyf" text="دومات" />
         <string id="Yeghia" text="یغیا" />
         <string id="Yeghisapet" text="یغیساپت" />
@@ -8375,7 +8809,7 @@
         <string id="Yeprad" text="یپراد" />
         <string id="Yeprem" text="یپرم" />
         <string id="Yepruhi" text="یپروهی" />
-        <string id="YEqDIbir" text="وانا" />
+        <string id="YEqDIbir" text="اوانا" />
         <string id="YeQlI2Yj" text="میزام" />
         <string id="Yerado" text="یرادو" />
         <string id="Yeranig" text="یرانیگ" />
@@ -8396,7 +8830,7 @@
         <string id="Yeznig" text="یزنیگ" />
         <string id="Yezr" text="یزر" />
         <string id="Yffi" text="یفی" />
-        <string id="yhCgI9ph" text="مگنا" />
+        <string id="yhCgI9ph" text="ماگنا" />
         <string id="yhLbBk1D" text="سوروچ" />
         <string id="YIpKt79X" text="کوسر" />
         <string id="YiVqz8eW" text="چالریک" />
@@ -8523,7 +8957,7 @@
         <string id="Zorayr" text="زورایر" />
         <string id="Zorka" text="زورکا" />
         <string id="Zosines" text="زوسینس" />
-        <string id="ZP7ONkec" text="اگن" />
+        <string id="ZP7ONkec" text="ایگن" />
         <string id="ZSraCpCs" text="لاخم" />
         <string id="zTEnQULc" text="تارگای" />
         <string id="Zubaydah" text="زبیده" />
@@ -8537,5 +8971,31 @@
         <string id="Zvonko" text="زوونکو" />
         <string id="zYAl76GW" text="بوریتور" />
         <string id="zyoEpXek" text="هومالگارت" />
+            <string id="fa_be_culture_desc_alanian" text="آلان‌ها مردمانی ایرانی‌زبان و کوچ‌رو از جهان استپ‌های اوراسیا بودن که در منابع باستانی ازشون به‌عنوان شاخه‌ای از سنت‌های سکایی و سرمتی یاد شده. از سده‌های نخست میلادی تا اواخر دوران باستان، گروه‌های آلان در شمال دریای سیاه و پیرامون قفقاز حضور داشتن. بخشی از اون‌ها در جریان جابه‌جایی‌های بزرگ سده پنجم به غرب رفتن و در کنار رومی‌ها، وندال‌ها و دیگر اقوام جنگیدن؛ گروه‌هایی هم در قفقاز موندگار شدن." />
+        <string id="fa_be_culture_desc_alemannic" text="آلامان‌ها مجموعه‌ای از گروه‌های ژرمنی بودن که در نواحی راین علیا و دانوب، در محدوده جنوب‌غربی آلمان امروزی و بخش‌هایی از آلزاس و سوئیس، زندگی می‌کردن. اون‌ها یک پادشاهی یکپارچه و همیشگی نداشتن و معمولاً زیر فرمان چندین رهبر محلی یا شاهک اداره می‌شدن. رابطه‌شون با امپراتوری روم ترکیبی از جنگ، پیمان، تجارت و خدمت نظامی بود و در نهایت بخش بزرگی از سرزمین‌هاشون در قلمرو فرانک‌ها ادغام شد." />
+        <string id="fa_be_culture_desc_armenian" text="ارمنیان مردمانی با زبان ارمنی، از شاخهٔ مستقل زبان‌های هندواروپایی، بودن که در فلات ارمنستان و پیرامون قفقاز جنوبی زندگی می‌کردن. فرهنگ و تاریخشون از سنت‌های بومی منطقه و تأثیرهای ایرانی، یونانی و رومی شکل گرفت. پادشاهی ارمنستان در دوران باستان میان قدرت‌های روم و ایران جایگاهی راهبردی داشت و دودمان اشکانی ارمنستان نقش مهمی در تاریخش بازی کرد. پس از تقسیم قلمرو در اواخر سده چهارم، بخش‌های مختلف ارمنستان زیر نفوذ روم شرقی و ساسانیان قرار گرفتن، اما خاندان‌های محلی و کلیسای ارمنی همچنان هویت سیاسی و فرهنگی این مردم رو حفظ کردن." />
+        <string id="fa_be_culture_desc_bosporan" text="پادشاهی بسفُر در دو سوی تنگه کرچ، میان شبه‌جزیره کریمه و شبه‌جزیره تامان، شکل گرفته بود و از مراکز مهم پیوند دنیای یونانی با اقوام استپی به‌شمار می‌رفت. فرمانروایانش عنوان‌های یونانی و گاه لقب‌های پادشاهی محلی داشتن و قدرتشون بر شهرهای بندری، زمین‌های کشاورزی و شبکه‌های بازرگانی دریای سیاه تکیه می‌کرد. جمعیت این قلمرو ترکیبی از یونانیان، ایرانی‌زبانان و گروه‌های بومی منطقه بود و در دوره‌های پایانی با نفوذ گوت‌ها، آلان‌ها و هون‌ها روبه‌رو شد." />
+        <string id="fa_be_culture_desc_burgundian" text="بورگوندی‌ها مردمانی ژرمنی بودن که پس از جابه‌جایی از نواحی شمالی اروپا، به‌تدریج در پیرامون راین و سپس در سرزمین گل ساکن شدن. در اوایل سده پنجم، پادشاهی‌ای پیرامون ورمس تشکیل دادن و بعدها قلمروشون به بخش‌هایی از شرق و جنوب‌شرق گل گسترش پیدا کرد. بورگوندی‌ها هم با روم پیمان و پیوند نظامی داشتن و هم درگیر رقابت با همسایگان ژرمنی بودن؛ پادشاهی‌شون سرانجام در سده ششم به دست فرانک‌ها فتح شد." />
+        <string id="fa_be_culture_desc_caledonian" text="کالدونیایی‌ها نامی بود که نویسندگان رومی برای گروه‌هایی از مردم بومی شمال بریتانیا، به‌ویژه نواحی کوهستانی اسکاتلند امروزی، به کار می‌بردن. این جوامع از اتحادیه‌های محلی و خویشاوندی تشکیل می‌شدن و شناخت ما از ساختار سیاسی و زبانشون به‌خاطر کمبود منابع مستقیم محدوده. اون‌ها در برابر گسترش قدرت روم در بریتانیا مقاومت کردن و بعدها در روند شکل‌گیری مردمان پیکت و پادشاهی‌های شمال بریتانیا نقش داشتن." />
+        <string id="fa_be_culture_desc_caucasian" text="مردمان قفقاز مجموعه‌ای از گروه‌های گوناگون با زبان‌ها، سنت‌ها و ساختارهای سیاسی متفاوت بودن که در گذرگاه میان دریای سیاه و دریای خزر زندگی می‌کردن. سرزمین‌های کوهستانی قفقاز محل برخورد و رقابت قدرت‌هایی چون روم، ایران ساسانی و دولت‌های محلی ایبری، لازیکا و آلبانیای قفقاز بود. خاندان‌های بومی با تکیه بر دژها، گذرگاه‌های کوهستانی و پیوندهای خویشاوندی، گاهی استقلال خودشون رو حفظ می‌کردن و گاهی با یکی از قدرت‌های بزرگ هم‌پیمان می‌شدن." />
+        <string id="fa_be_culture_desc_eastroman" text="امپراتوری روم شرقی، که بعدها بیشتر با نام امپراتوری بیزانس شناخته شد، ادامه بخش شرقی جهان روم پس از تقسیم سیاسی امپراتوری بود. پایتختش قسطنطنیه بود و ساختار اداری، حقوقی و نظامی روم رو با زبان و فرهنگ یونانی و سنت مسیحی درآمیخت. این امپراتوری در سده‌های پنجم و ششم با تهدیدهای هون‌ها، گوت‌ها، ایرانیان ساسانی و دیگر همسایگان روبه‌رو شد، اما همچنان یکی از قدرتمندترین دولت‌های مدیترانه و خاور نزدیک باقی موند." />
+        <string id="fa_be_culture_desc_frankish" text="فرانک‌ها اتحادیه‌ای از گروه‌های ژرمنی بودن که در کرانه‌های پایین و میانی رود راین شکل گرفتن و به‌تدریج وارد سرزمین‌های امپراتوری روم شدن. بسیاری از جنگجویان فرانک در ارتش روم خدمت کردن، اما رهبرانشون هم‌زمان قلمروهای مستقلی در گل به دست آوردن. در اواخر سده پنجم، کلویس و دودمان مروونژی بخش بزرگی از گل رو زیر فرمان خودشون متحد کردن و پایه یکی از مهم‌ترین پادشاهی‌های پسارومی اروپای غربی رو گذاشتن." />
+        <string id="fa_be_culture_desc_gothic" text="گوت‌ها مردمانی ژرمنی بودن که در پیرامون دریای بالتیک و سپس شمال دریای سیاه و دانوب حضور داشتن. در سده چهارم به دو شاخه بزرگ ویزیگوت و استروگوت تقسیم شدن و مهاجرت‌ها و جنگ‌هاشون نقش مهمی در دگرگونی جهان روم غربی داشت. گروه‌هایی از گوت‌ها در ارتش روم خدمت کردن و گروه‌هایی دیگر پادشاهی‌هایی در ایتالیا، گل و اسپانیا ساختن. سنت‌های سیاسی و نظامی گوت‌ها در کنار فرهنگ رومی و مسیحیت، جوامع تازه‌ای در اروپای پسارومی پدید آورد." />
+        <string id="fa_be_culture_desc_hibernian" text="مردمان هِیبِرنیا یا ایرلند باستان از جوامع گِیلی تشکیل می‌شدن که سازمان سیاسی‌شون بر پایه خاندان‌ها، پادشاهی‌های کوچک و پیوندهای خویشاوندی بود. در این سرزمین، قدرت میان چندین فرمانروای محلی تقسیم می‌شد و اتحادها و رقابت‌های دودمانی پیوسته تغییر می‌کرد. تماس با بریتانیا و جهان روم از راه تجارت، مهاجرت و رفت‌وآمد مذهبی برقرار بود؛ مسیحیت از سده پنجم به بعد به‌تدریج در ساختار فرهنگی و سیاسی ایرلند جایگاه مهمی پیدا کرد." />
+        <string id="fa_be_culture_desc_hunnic" text="هون‌ها اتحادیه‌ای از مردمان کوچ‌رو و جنگاور استپ‌های اوراسیا بودن که در سده چهارم به اروپا رسیدن و توازن قدرت در مرزهای روم رو دگرگون کردن. قدرتشون بر سواره‌نظام چابک، کمانداران، شبکه‌های خراج‌گیری و اتحاد با گروه‌های گوناگون استپی تکیه داشت. در زمان آتیلا، هون‌ها به اوج نفوذ خودشون رسیدن و هم امپراتوری روم شرقی و هم روم غربی رو تحت فشار گذاشتن. پس از مرگ آتیلا، اتحاد هون‌ها از هم پاشید و گروه‌های وابسته مسیرهای جداگانه‌ای در پیش گرفتن." />
+        <string id="fa_be_culture_desc_kushan" text="کوشانیان دودمانی برخاسته از اتحادیه یوئه‌چی بودن که در سده‌های نخست میلادی در باختر و شمال هند امپراتوری نیرومندی ساختن. قلمرو اون‌ها مسیرهای مهم بازرگانی میان آسیای مرکزی، هند و ایران رو در اختیار داشت و از رونق جاده‌های تجاری سود می‌برد. فرهنگ کوشانی آمیزه‌ای از سنت‌های ایرانی، هندی، یونانی و آسیای مرکزی بود و حمایت برخی شاهانشون از بودیسم به گسترش این آیین در مسیرهای آسیایی کمک کرد. نفوذ سیاسی کوشانیان در سده‌های بعد زیر فشار ساسانیان و قدرت‌های محلی کاهش یافت." />
+        <string id="fa_be_culture_desc_lakhmid" text="لخمی‌ها یا آل‌مناذره اتحادیه‌ای عرب در حیره و جنوب بین‌النهرین بودن که پادشاهانشون معمولاً با شاهنشاهی ساسانی پیوند سیاسی و نظامی داشتن. حیره به‌خاطر موقعیتش میان عراق، بادیه و راه‌های بازرگانی، مرکز مهمی برای دیپلماسی و تجارت بود. شاهان لخمی گاه در جنگ‌های مرزی با روم شرقی نقش متحد ساسانیان رو ایفا می‌کردن و از قبایل عرب پیرامون حمایت یا از اون‌ها خراج می‌گرفتن. این پادشاهی در اوایل سده هفتم به فرمان ساسانیان برچیده شد." />
+        <string id="fa_be_culture_desc_langobard" text="لانگوباردها یا لومباردها مردمانی ژرمنی بودن که پس از دوره‌ای جابه‌جایی در اروپای مرکزی و حوزه دانوب، در سال ۵۶۸ میلادی به ایتالیا وارد شدن. اون‌ها بخش بزرگی از شمال و مرکز ایتالیا رو تصرف کردن و دوک‌نشین‌های نیمه‌مستقلی در کنار پادشاهی مرکزی پدید آوردن. جامعه لانگوبارد از سنت‌های جنگاوری و قانون عرفی خودش پیروی می‌کرد، اما به‌تدریج با جمعیت رومی و فرهنگ مسیحی ایتالیا درآمیخت. پادشاهی‌شون در سال ۷۷۴ به دست شارلمانی فتح شد." />
+        <string id="fa_be_culture_desc_marcomannic" text="مارکومان‌ها گروهی ژرمنی از شاخه سوئبی بودن که در دوره امپراتوری روم در نواحی بوهم و سرزمین‌های پیرامون دانوب زندگی می‌کردن. نام اون‌ها بیش از همه با جنگ‌های مارکومانی در سده دوم میلادی شناخته می‌شه؛ زمانی که اتحادهایی از قبایل دانوبی و ژرمنی به مرزهای روم فشار آوردن. مارکومان‌ها در دوره‌های مختلف هم با روم جنگیدن و هم پیمان بستن و بخشی از رهبرانشون در مناسبات نظامی و سیاسی مرزهای امپراتوری نقش داشتن." />
+        <string id="fa_be_culture_desc_nordic" text="آنگل‌ها مردمانی ژرمنی از نواحی شمالی اروپا بودن که همراه با ساکسون‌ها و جوت‌ها در سده پنجم و پس از اون به بریتانیا مهاجرت کردن. اون‌ها در بخش‌هایی از شرق و مرکز انگلستان امروزی سکونت گرفتن و چندین پادشاهی، از جمله قلمروهای آنگلی شرقی و نورثامبریا، پدید آوردن. زبان و سنت‌های آنگل‌ها در شکل‌گیری زبان انگلیسی کهن و فرهنگ آنگلوساکسون نقش اساسی داشت. این جوامع در آغاز بر خاندان‌ها و جنگاوران محلی تکیه داشتن و بعدها به مسیحیت گرویدن." />
+        <string id="fa_be_culture_desc_quadian" text="کوادی‌ها مردمانی ژرمنی از شاخه سوئبی بودن که در شمال دانوب، به‌ویژه در سرزمین اسلواکی امروزی و پیرامون آن، زندگی می‌کردن. اون‌ها همراه با مارکومان‌ها و دیگر گروه‌های مرزی در مناسبات نظامی و سیاسی با روم حضور داشتن. گاهی به سرزمین‌های امپراتوری یورش می‌بردن و گاهی در قالب پیمان و خدمت نظامی با رومی‌ها همکاری می‌کردن. فشار هون‌ها و جابه‌جایی‌های بزرگ سده چهارم و پنجم، ساختار سیاسی مستقل کوادی‌ها رو به‌تدریج از میان برد." />
+        <string id="fa_be_culture_desc_salihid" text="صالحی‌ها اتحادیه‌ای از قبایل عرب در بادیه شام بودن که در دوره‌ای از اواخر دوران باستان با روم شرقی رابطه نزدیک داشتن. رهبرانشون در مرزهای بیابانی شام نقش میانجی، متحد نظامی و نگهبان مسیرهای کاروانی رو ایفا می‌کردن و در برابر رقیبان و یورش‌های قبایل دیگر از منافع هم‌پیمانان خودشون دفاع می‌کردن. درباره جزئیات دودمان و ساختار سیاسی صالحی‌ها اطلاعات محدودی باقی مونده و نباید همه گروه‌های عرب مسیحی شام رو یک قوم یا پادشاهی واحد دونست." />
+        <string id="fa_be_culture_desc_sarmatian" text="سرمت‌ها مجموعه‌ای از مردمان کوچ‌رو ایرانی‌زبان بودن که در استپ‌های شمال دریای سیاه، دشت‌های میان دانوب و دون و بخش‌هایی از آسیای مرکزی زندگی می‌کردن. اون‌ها به سواره‌نظام سنگین، زره‌پوشان و مهارت در جنگ‌های سواره شهرت داشتن و گروه‌هایی ازشون با روم رابطه جنگی یا پیمانی برقرار کردن. آلان‌ها از مهم‌ترین گروه‌های وابسته به جهان سرمتی بودن. با گسترش هون‌ها و جابه‌جایی‌های سده‌های چهارم و پنجم، بسیاری از اتحادیه‌های سرمتی در جمعیت‌ها و دولت‌های تازه ادغام شدن." />
+        <string id="fa_be_culture_desc_sassanid" text="شاهنشاهی ساسانی از سال ۲۲۴ میلادی تا فتح ایران به دست مسلمانان در سده هفتم، یکی از دو قدرت بزرگ خاور نزدیک بود. این دولت با پایتخت‌هایی چون تیسفون، ساختار اداری منسجم، ارتش سازمان‌یافته و شبکه‌ای از خاندان‌های بزرگ اشرافی بر ایران و سرزمین‌های پیرامون فرمان می‌روند. زرتشتی‌گری جایگاه دینی مهمی در دستگاه شاهنشاهی داشت، هرچند مسیحیان، یهودیان و پیروان آیین‌های دیگر نیز در قلمروش زندگی می‌کردن. رقابت طولانی با روم و روم شرقی بخش مهمی از سیاست خارجی ساسانیان بود." />
+        <string id="fa_be_culture_desc_slavic" text="اسلاوها مجموعه‌ای از مردمان هم‌زبان و نزدیک از نظر فرهنگی بودن که در اروپای مرکزی و شرقی و سپس در بالکان گسترش پیدا کردن. منابع رومی و بیزانسی از گروه‌هایی چون اسکلاوین‌ها و آنت‌ها در سده‌های ششم و هفتم نام می‌برن. ساختار سیاسی اون‌ها بیشتر بر پایه جوامع محلی، خاندان‌ها و اتحادهای قبیله‌ای بود و با گسترش مهاجرت‌ها، کشاورزی و تجارت، نخستین واحدهای سیاسی اسلاوی شکل گرفتن. تماس با بیزانس، آوارها و دیگر همسایگان مسیرهای متفاوتی برای این جوامع ایجاد کرد." />
+        <string id="fa_be_culture_desc_tanukhid" text="تنوخی‌ها اتحادیه‌ای از قبایل عرب بودن که در بخش‌هایی از شمال عربستان، بادیه شام و پیرامون فرات حضور داشتن. نام تنوخ در منابع به گروه‌هایی اشاره می‌کنه که در دوره‌های مختلف با یکدیگر هم‌پیمان شدن و گاهی زیر حمایت قدرت‌های بزرگ منطقه قرار گرفتن. بخشی از قبایل تنوخی در مرزهای روم شرقی و ساسانیان نقش نظامی و سیاسی داشتن و برخی از رهبرانشون با مسیحیت پیوند پیدا کردن. هویت تنوخی بیشتر بر اتحادهای قبیله‌ای و روابط سیاسی استوار بود تا یک دولت متمرکز و ثابت." />
+        <string id="fa_be_culture_desc_vandal" text="وندال‌ها مردمانی ژرمنی بودن که همراه با آلان‌ها و سوئبی‌ها در اوایل سده پنجم از رود راین گذشتن و وارد قلمرو روم شدن. پس از عبور از گل و اسپانیا، گروهی از اون‌ها به شمال آفریقا رفتن و در سال ۴۳۹ کارتاژ رو تصرف کردن. پادشاهی وندال‌ها با ناوگان دریایی و کنترل بخش‌هایی از سواحل مدیترانه به قدرتی مهم تبدیل شد. این دولت در سال ۵۳۳ و ۵۳۴ طی لشکرکشی بیزانس به فرمان بلیساریوس سقوط کرد." />
+        <string id="fa_be_culture_desc_westroman" text="امپراتوری روم غربی بخش غربی جهان روم بود که در سده چهارم و پنجم مرکز سیاسی جداگانه‌ای داشت و در دوره‌های مختلف از میلان، راونا و شهرهای دیگر اداره می‌شد. این دولت با بحران‌های مالی، رقابت‌های درباری، فشار گروه‌های مهاجر و دشواری حفظ مرزهای طولانی روبه‌رو بود. ژنرال‌ها و فرماندهان فدراتی در سیاست امپراتوری نفوذ زیادی پیدا کردن و گروه‌هایی چون گوت‌ها، وندال‌ها و بورگوندی‌ها در قلمروش پادشاهی ساختن. در سال ۴۷۶، برکناری رومولوس آگوستولوس معمولاً پایان نمادین امپراتوری روم غربی شمرده می‌شه." />
+        <string id="fa_be_culture_desc_xionite" text="خیونیت‌ها یا کیداریان نام‌هایی هستن که در منابع تاریخی برای اتحادیه‌ها و دودمان‌های ایرانی‌ـ‌استپیِ فعال در آسیای مرکزی و باختر به کار رفته. این گروه‌ها در سده‌های چهارم و پنجم با شاهنشاهی ساسانی و دولت‌های آسیای مرکزی درگیر جنگ و دیپلماسی بودن و گاهی بر بخش‌هایی از باختر و شمال هند فرمان راندن. اصطلاح خیونیت در منابع یکدست نیست و نباید اون رو بی‌چون‌وچرا با همه هون‌های اروپا یکی دونست؛ پیوند دقیق این گروه‌ها با هون‌ها و کیداریان هنوز محل بحث پژوهشگرانه." />
     </strings>
 </base>

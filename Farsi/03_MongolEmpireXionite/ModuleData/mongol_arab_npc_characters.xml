@@ -1179,7 +1179,7 @@
 		<EquipmentSet id="arab_wanderer"/>
 		<EquipmentSet id="arab_wanderer" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_leader_0" name="{arab_notable_leader_of}of the Arabs" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_swordsman_skills_ruler" occupation="Lord">
+</NPCCharacter><NPCCharacter id="spc_salihid_leader_0" name="{arab_notable_leader_of}از عرب‌ها" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_swordsman_skills_ruler" occupation="Lord">
 	<face>
 		<BodyProperties version="4" key="0010980E4000300F4B38768C99630548C185D76A5D99869477A3C9567BD5836902CBC6240C8D97570000000000000000000000000000000000000000638C7004"/></face>
 	
@@ -1211,7 +1211,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_boots"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_leader_1" name="{arab_notable_leader_of}of the Arabs" voice="softspoken" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_swordsman_skills_ruler" occupation="Lord">
+</NPCCharacter><NPCCharacter id="spc_salihid_leader_1" name="{arab_notable_leader_of}از عرب‌ها" voice="softspoken" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_swordsman_skills_ruler" occupation="Lord">
 	<face>
 		<BodyProperties version="4" key="0020DC0FCFB41994C97BBD349415FF69D7883C8CE900E4899C7ACF968B7C548800A776030A7B9C4B0000000000000000000000004AFC4086000000005B4450C5"/></face>
 	

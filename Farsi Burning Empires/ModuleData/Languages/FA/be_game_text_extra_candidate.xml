@@ -1,0 +1,444 @@
+<?xml version='1.0' encoding='utf-8'?>
+<base type="string">
+  <tags>
+    <tag language="Farsi"/>
+  </tags>
+  <strings>
+    <string id="BEArmorCraftingAssignedHint" text="{HERO} در حال حاضر روی {ITEM} کار می‌کند."/>
+    <string id="BEArmorCraftingBack" text="بازگشت"/>
+    <string id="BEArmorCraftingBodyArmor" text="زره تن"/>
+    <string id="BEArmorCraftingCamelArmor" text="زره شتر"/>
+    <string id="BEArmorCraftingChooseCategory" text="انتخاب دسته"/>
+    <string id="BEArmorCraftingElephantArmor" text="زره فیل"/>
+    <string id="BEArmorCraftingHandArmor" text="دستکش‌ها &amp; بازوبندها"/>
+    <string id="BEArmorCraftingHorseArmor" text="زره اسب"/>
+    <string id="BEArmorCraftingLegArmor" text="چکمه‌ها &amp; زره پا"/>
+    <string id="BEArmorCraftingManageProjects" text="مدیریت پروژه‌ها"/>
+    <string id="BEArmorCraftingMissingIcon" text="یک آیکون اختیاری ساخت برنینگ امپایرز گم شده است؛ جایگزین متنی همچنان در دسترس است."/>
+    <string id="BEArmorCraftingShoulderArmor" text="شنل‌ها &amp; ردایی‌ها"/>
+    <string id="BEArmorCraftingSkipForNow" text="فعلاً رد کن"/>
+    <string id="BEArmorCraftingStart" text="شروع ساخت"/>
+    <string id="BEArmorCraftingTeam" text="تیم پروژه (هر قهرمان می‌تواند در یک پروژه زره خدمت کند)"/>
+    <string id="BEHeroReligionConversionCooldown" text="پس از آخرین گفتگوی شما، این شخصیت تا {DAYS} روز حاضر به بحث درباره تغییر ایمان نخواهد بود."/>
+    <string id="BEHeroReligionConversionPlayerNone" text="شما هنوز تصمیم نگرفته‌اید که واقعاً از چه ایمانی پیروی می‌کنید."/>
+    <string id="BEHistoricalAlaricBackstory" text="آلاریک در کرانه شمالی دانوب میان ترونگی‌ها زاده شد، در واپسین سال‌های جهانی که زمانش به پایان می‌رفت. مردم او هیچ شباهتی به وحشی‌های سخنرانی‌های رومی ندارند. آنان کشاورز و سوارکارند، با شاهان و قوانین - و نزاعی تلخ از خودشان، زیرا سرزمین‌های گوتیک میان خدایان کهن و ایمانی نو که به زبان گوتیک تبلیغ می‌شود تقسیم شده است، و آزار و شکنجه‌های سردار آتاناریک در حافظه زنده، خویشاوند را در برابر خویشاوند قرار داده است. &#10;  &#10;  آلاریک جوان است، اصیل‌زاده، و تا کنون غیرقابل‌توجه. آنچه او را شکل می‌دهد آموزش معمول یک نجیب‌زاده ترونگی است: اسب، نیزه، سوگند، و عادت دیرینه تماشای امپراتوری آن‌سوی رود با آمیزه‌ای برابر از آز و هیبت. از همان تماشا، تمام شکل زندگی او رشد خواهد کرد. او آن را صرف درخواست از روم خواهد کرد، نه برای نابودی‌اش بلکه برای جایی در درونش - عنوان سرداری، زمین برای مردمش، نشستنی بر میزی که امپراتوری‌ای که در ستایش آن بزرگ شد، جنگ‌هایش را در آن تصمیم می‌گیرد - و روم آنقدر او را رد خواهد کرد که تاریخ تنها هزینه ردها را به یاد خواهد آورد. در دور دست شرق، استپ به حرکت درآمده است، و در چند سال، تمام ملت او را به‌عنوان پناهنده به کرانه رود خواهد راند. پسری که عبور می‌کند، هر آنچه روم پس از آن انجام دهد را به یاد خواهد داشت."/>
+    <string id="BEHistoricalAlaricCompany" text="∙آتاولف، (خویشاوند)&#10;  ∙والیا (خویشاوند)"/>
+    <string id="BEHistoricalAlaricGoal01" text="در جنگ داخلی میان آتاناریک و فریتیگرن یک طرف را انتخاب کنید"/>
+    <string id="BEHistoricalAlaricGoal02" text="در 376 میلادی، به فریتیگرن در تسخیر تراکیه شمالی کمک کنید"/>
+    <string id="BEHistoricalAlaricGoal03" text="در 378 میلادی امپراتور والنس را شکست دهید و بکشید"/>
+    <string id="BEHistoricalAlaricGoal04" text="رهبر مردم خود شوید"/>
+    <string id="BEHistoricalAlaricGoal05" text="با یک لیدی ازدواج کن و پسری به نام تئودوریک بزرگ کن."/>
+    <string id="BEHistoricalAlaricGoal06" text="در 410 میلادی، روم، شهر جاودان را غارت کنید"/>
+    <string id="BEHistoricalAlaricGoals" text="∙در جنگ داخلی میان آتاناریک و فریتیگرن یک طرف را انتخاب کنید&#10;  ∙در 376 میلادی، به فریتیگرن در تسخیر تراکیه شمالی کمک کنید&#10;  ∙در 378 میلادی امپراتور والنس را شکست دهید و بکشید&#10;  ∙رهبر مردم خود شوید&#10;  ∙با یک لیدی ازدواج کن و پسری به نام تئودوریک بزرگ کن&#10;  ∙در 410 میلادی، روم، شهر جاودان را غارت کنید"/>
+    <string id="BEHistoricalAlatheusBackstory" text="آلاتئوس در میان گروتونگی‌ها، گوت‌های شرقی دشت‌های پونتیک، رهبری می‌کند و جایگاهی از آن نوع را دارد که تاریخ بدون پرسیدن اعطا می‌کند. قلمرو شاه کهن ارماناریک به‌صورت سست و پهناور در استپ شمال دریای سیاه گسترده است - کنفدراسیونی از گوت‌ها، آلان‌ها و مردمان تابع که با اعتبار، باج، و این واقعیت ساده که هنوز چیزی به‌قدر کافی نیرومند برای آزمودنش پدیدار نشده، کنار هم نگاه داشته می‌شود. اکنون گزارش‌هایی که از شرق می‌رسد، دیگر نمی‌تواند شایعه بماند. مردمانی کامل در گریز. کمانداران سواره‌ای که به گونه‌ای می‌جنگند که در حافظه گوتیک سابقه ندارد. متحدانی که دیگر پاسخ نمی‌دهند. &#10;  &#10;  آلاتئوس در رده دوم پادشاهی‌ای ایستاده که رده اولش پیر است، و می‌تواند بخواند که این به کجا می‌رود. او مردی نیست که در رؤیای تاج باشد. اگر لشکر بخواهد زنده بیرون بیاید - اگر کودک شاهی که به‌زودی تحت سرپرستی او خواهد بود بخواهد به مردانگی برسد با نام یک ملت، نه اینکه به‌عنوان غنیمتی در چادری هونی پایان یابد - این به خاطر آن خواهد بود که مردانی مانند او بار را بردند بی‌آنکه هرگز عنوانی بپوشند. هنگامی که ضربه فرود آید، و در طی دو سال فرود خواهد آمد، بر او خواهد افتاد که مردمی شکسته را در عقب‌نشینی کنار هم نگاه دارد و آنان را به سوی غرب، به سمت گذرگاهی از رود و میدان نبردی نزدیک شهری به نام آدریانوپل که هیچ گوتی هنوز نشنیده است، رهنمون شود. در 374 همه آن هنوز فرداست. امروز استپ هست، گزارش‌ها هستند، و سوءظن روبه‌افزایش که عصری که برایش پرورش یافت، هم‌اکنون به پایان رسیده است."/>
+    <string id="BEHistoricalAlatheusCompany" text="∙سافراکس (هم‌فرمانروا)&#10;  ∙ویتریک (پسرخوانده)"/>
+    <string id="BEHistoricalAlatheusGoal01" text="به پادشاهی گروتونگی در مقاومت برابر تهاجم هونی کمک کنید"/>
+    <string id="BEHistoricalAlatheusGoal02" text="به‌عنوان سرپرست وارث جوان، ویتریکوس، خدمت کنید"/>
+    <string id="BEHistoricalAlatheusGoal03" text="در 376 میلادی، به فریتیگرن در تسخیر تراکیه شمالی کمک کنید"/>
+    <string id="BEHistoricalAlatheusGoal04" text="در 378 میلادی امپراتور والنس را شکست دهید و بکشید"/>
+    <string id="BEHistoricalAlatheusGoal05" text="پادشاهی‌ای در پانونیا بنیان کنید"/>
+    <string id="BEHistoricalAlatheusGoals" text="∙به پادشاهی گروتونگی در مقاومت برابر تهاجم هونی کمک کنید&#10;  ∙به‌عنوان سرپرست وارث جوان، ویتریکوس، خدمت کنید&#10;  ∙در 376 میلادی، به فریتیگرن در تسخیر تراکیه شمالی کمک کنید&#10;  ∙در 378 میلادی امپراتور والنس را شکست دهید و بکشید&#10;  ∙پادشاهی‌ای در پانونیا بنیان کنید"/>
+    <string id="BEHistoricalAnthemiusBackstory" text="آنتمیوس در طبقه‌ای زاده شد که در جنگ‌های امپراتوری نمی‌جنگد بلکه تصمیم می‌گیرد کجا جنگیده شود. خانواده‌اش سناتوری و ریشه‌دار است، بخشی از بافت قسطنطنیه - شهری که هنوز پنجاه ساله نشده و هم‌اکنون به جاودانگی خود یقین دارد. &#10;  &#10;  نسل پدربزرگش به پسران کنستانتین خدمت کرد؛ نسل خودش زیر والنس به بلوغ می‌رسد، امپراتور نظامی‌ای با تخیل محدود که دربارش احتیاط را پاداش می‌دهد و درخشش را نابرابر مجازات می‌کند. برای جوانی از مقام او، مسیر از دفاتر مدنی می‌گذرد: قانون، دبیرخانه، شاگردی طولانی نگارش فرمان‌های دیگران تا روزی که فرمان خود را بنویسد. کار بی‌زرق‌وبرق است، و امپراتوری در واقع این‌گونه زنده می‌ماند - ناوگان‌های غله شمرده، دیوارها تأمین مالی‌شده، پیمان‌ها چنان با دقت نوشته که جنگی در یک بند فرعی می‌میرد. هر آنچه او خواهد ساخت همین شکل را دارد: نه پیروزی‌ای پیوست، نه مجسمه‌ای در پایان. شرقی که شکسته نمی‌شود - تغذیه، حصار، و چنان محکم اداره‌شده که از یک امپراتور بد، ارتشی از دست رفته، مرزی در آتش، جان به سلامت برد، اگر لازم باشد همه آن‌ها یک‌جا. &#10;  &#10;  شرق در 374 ثروتمند، پرجمعیت و مضطرب است، و آن‌سوی دانوب چیزی در جنبش است که هیچ‌کس در شهر نمی‌تواند نامش را ببرد. مردان شمشیر به دست نخستین کسانی خواهند بود که با آن روبرو می‌شوند. اینکه آیا چیزی از آن دیدار جان به سلامت می‌برد، را مردان قلم به دست تعیین خواهند کرد."/>
+    <string id="BEHistoricalAnthemiusCompany" text="∙فیلیپوس (برادر)"/>
+    <string id="BEHistoricalAnthemiusGoal01" text="به امپراتوری روم شرقی خدمت کنید"/>
+    <string id="BEHistoricalAnthemiusGoal02" text="مالک قسطنطنیه شوید"/>
+    <string id="BEHistoricalAnthemiusGoal03" text="نفوذناپذیرترین استحکامات پیرامون شهر، دیوارهای تئودوسیوسی، را بسازید"/>
+    <string id="BEHistoricalAnthemiusGoal04" text="با یک لیدی ازدواج کن و دو فرزند به نام‌های ایزیدوروس و لوسینا بزرگ کن."/>
+    <string id="BEHistoricalAnthemiusGoal05" text="قدرتمندترین سیاستمدار امپراتوری روم شوید"/>
+    <string id="BEHistoricalAnthemiusGoals" text="∙به امپراتوری روم شرقی خدمت کنید&#10;  ∙مالک قسطنطنیه شوید&#10;  ∙نفوذناپذیرترین استحکامات پیرامون شهر، دیوارهای تئودوسیوسی، را بسازید&#10;  ∙با یک لیدی ازدواج کن و دو فرزند به نام‌های ایزیدوروس و لوسینا بزرگ کن&#10;  ∙قدرتمندترین سیاستمدار امپراتوری روم شوید"/>
+    <string id="BEHistoricalErrorClanMismatch" text="کلان تاریخی پیکربندی‌شده با قهرمان مطابقت ندارد."/>
+    <string id="BEHistoricalErrorDataMissing" text="داده‌های شخصیت تاریخی گم شده است."/>
+    <string id="BEHistoricalErrorFactionBridge" text="پشتیبانی از جناح بازیکن در بنرلرد 1.4.7 قابل تأیید نبود."/>
+    <string id="BEHistoricalErrorHeroMissing" text="قهرمان تاریخی پیکربندی‌شده وجود ندارد."/>
+    <string id="BEHistoricalErrorHeroUnavailable" text="قهرمان تاریخی برای بازی در دسترس نیست."/>
+    <string id="BEHistoricalErrorMercenaryStart" text="کلان تاریخی انتخاب‌شده نمی‌تواند به‌عنوان مزدور جناح اصلی خود آغاز کند."/>
+    <string id="BEHistoricalErrorNoSpawn" text="هیچ نقطه ظهور زمینی دوستانه و قابل دسترس برای این شخصیت یافت نشد."/>
+    <string id="BEHistoricalErrorOriginalKingdom" text="کلان تاریخی انتخاب‌شده باید به یک پادشاهی اصلی معتبر تعلق داشته باشد."/>
+    <string id="BEHistoricalErrorTransfer" text="انتقال شخصیت تاریخی شکست خورد:"/>
+    <string id="BEHistoricalErrorValidation" text="اعتبارسنجی شخصیت تاریخی شکست خورد."/>
+    <string id="BEHistoricalHamazaspBackstory" text="هامازاسپ مامیکونیان نجیب‌زاده‌ای ارمنی است، زاده‌شده در اشرافیت کهن پادشاهی‌ای که نقشه‌اش نفرینش کرده است: تنها پل زمینی میان روم و پارس، مطلوب هر دو، مورد اعتماد هیچ‌کدام. او به خاندان‌های بزرگ ناخارار پیوسته است - لردهای موروثی که ارتش‌های خصوصی، دژهای کوهستانی و امتیازات با حسادت شمرده‌شده‌شان اسکلت واقعی پادشاهی‌اند - و بالاتر از آنان، تبار مامیکونیان، که مقام اسپاراپت، فرماندهی عالی، را به حق خون در دست دارد. &#10;  &#10;  او در دل یک فاجعه به بلوغ رسیده است. پارسیان شاپور یک دهه را صرف خرد کردن ارمنستان کرده‌اند: شاه آرشاک به مذاکره فریب داده و در قلعه فراموشی زندانی شده، شهبانو در آرتوگراسا محاصره شده، شهرها تخلیه شده، و اشرافیت میان کسانی که برای خاندان اشکانی ایستادند و کسانی که تصمیم گرفتند پارس ارباب امن‌تری است، دو نیم شده است. بازگرداندن شاه جوان پاپ با پشتیبانی روم، پادشاهی را دوباره به هم دوخت، اما درزها پیدا هستند، و حمایت روم رفته‌رفته مانند نوع دیگری از مالکیت احساس می‌شود. پیروزی میان این دو امپراتوری ناممکن است، و هر لرد از خاندان‌های وفادار این را می‌داند، هرچند هیچ‌کس آن را آشکارا نمی‌گوید. پس هامازاسپ برای آنچه واقعاً می‌تواند فتح شود می‌جنگد: خاندان برپا، ایمان خاموش‌نشدنی، نامی که هنوز در کوه‌ها گفته می‌شود هنگامی که روم و پارس یکدیگر را تا حد چیزی ناشناختنی ساییده‌اند. او آموخته است که پادشاهی‌ها را می‌توان اشغال کرد. آنچه او به آن خدمت می‌کند از پادشاهی کهن‌تر است."/>
+    <string id="BEHistoricalHamazaspCompany" text="∙وارداندوخت (خواهر)&#10;  ∙همایاک (برادر)&#10;  ∙آرتاشس (برادر)"/>
+    <string id="BEHistoricalHamazaspGoal01" text="به ارمنستان خدمت کنید"/>
+    <string id="BEHistoricalHamazaspGoal02" text="از مرزها در برابر مهاجمان بیگانه محافظت کنید"/>
+    <string id="BEHistoricalHamazaspGoal03" text="توازن قدرت میان رومیان و پارسیان را حفظ کنید"/>
+    <string id="BEHistoricalHamazaspGoal04" text="دودمانی پایدار بسازید"/>
+    <string id="BEHistoricalHamazaspGoal05" text="با ساهاکانویش، دختر اسحاق بزرگ، ازدواج کنید"/>
+    <string id="BEHistoricalHamazaspGoal06" text="سه پسر بزرگ کنید: وارطان، همایاک و هامازاسپ"/>
+    <string id="BEHistoricalHamazaspGoals" text="∙به ارمنستان خدمت کنید&#10;  ∙از مرزها در برابر مهاجمان بیگانه محافظت کنید&#10;  ∙توازن قدرت میان رومیان و پارسیان را حفظ کنید&#10;  ∙دودمانی پایدار بسازید&#10;  ∙با ساهاکانویش، دختر اسحاق بزرگ، ازدواج کنید&#10;  ∙سه پسر بزرگ کنید: وارطان، همایاک و هامازاسپ"/>
+    <string id="BEHistoricalHermericBackstory" text="هرمریک نجیب‌زاده جوانی از مردمان سوئبی دانوب میانه است، وارث کنفدراسیون‌هایی که روم سیصد سال با آنان جنگید، رشوه داد، و در کنارشان زیست. پدربزرگانش در جنگ‌هایی که تقریباً امپراتوری را شکست، مارکوس اورلیوس را تا حد توقف به چالش کشیدند؛ نسل پدرش هنرهای آرام‌تری آموخت - یارانه‌ای که گرفته و از آن ناخشنود بود، پسرانی که به‌عنوان گروگان فرستاده شدند و نیمه‌رومی بازگشتند، رودی که در پیمان‌ها مرز است و در واقعیت بازار. هرمریک در دل هر دو حقیقت بزرگ شد. او مسیرهای جنگلی‌ای را می‌شناسد که هیچ لژیونی هرگز نقشه‌برداری نکرده، و می‌داند یک سررشته‌دار رومی برای پوست و کهربا چه می‌پردازد. او همچنین چیزی را می‌داند که هر مردم کنار رود تا کنون می‌داند: توازن کهن در حال مرگ است، مردمان مردمان را به سوی غرب می‌رانند، و کنفدراسیون‌های دانوب مستقیماً سر راه ایستاده‌اند. &#10;  &#10;  سه قرن بر رود به مردم او همه‌چیز داده، جز آن یک چیزی که او قصد دارد از آشوب پیش‌رو برباید - زمین خودشان، به حق نه به رضای روم، پادشاهی‌ای که بتواند در دستان پسری بگذارد نه پیمانی که با هر امپراتور می‌میرد. سرداران عصر پدرش هنوز برای یورش بعدی نقشه می‌کشند. هرمریک برای قرن بعدی برنامه می‌ریزد."/>
+    <string id="BEHistoricalHermericCompany" text="∙هرمیگار (برادر)"/>
+    <string id="BEHistoricalHermericGoal01" text="یک سال به پادشاهی کوادی خدمت کنید"/>
+    <string id="BEHistoricalHermericGoal02" text="به خاطر ترور شاه گابینیوس از رومیان انتقام بگیرید"/>
+    <string id="BEHistoricalHermericGoal03" text="به تمام پانونیا یورش ببرید و غارت کنید"/>
+    <string id="BEHistoricalHermericGoal04" text="پادشاهی خود را برای سوئبی‌ها در جای پادشاهی مارکومانی در حال زوال بنیان کنید"/>
+    <string id="BEHistoricalHermericGoal05" text="دو پسر بزرگ کنید: رکیلا و هونیموند"/>
+    <string id="BEHistoricalHermericGoal06" text="در 406 میلادی، مردم خود را به سرزمین‌های رومی ببرید و هیسپانیا را فتح کنید"/>
+    <string id="BEHistoricalHermericGoals" text="∙یک سال به پادشاهی کوادی خدمت کنید&#10;  ∙به خاطر ترور شاه گابینیوس از رومیان انتقام بگیرید&#10;  ∙به تمام پانونیا یورش ببرید و غارت کنید&#10;  ∙پادشاهی خود را برای سوئبی‌ها در جای پادشاهی مارکومانی در حال زوال بنیان کنید&#10;  ∙دو پسر بزرگ کنید: رکیلا و هونیموند&#10;  ∙در 406 میلادی، مردم خود را به سرزمین‌های رومی ببرید و هیسپانیا را فتح کنید"/>
+    <string id="BEHistoricalKhasidatBackstory" text="خاسیدات به نخبگان تنوخیان تعلق دارد، کنفدراسیون بزرگ عرب حاشیه صحرای سوریه، که چادرهایشان جایی برپاست که سه جهان به هم می‌رسند: مرز سنگفرش‌شده و مالیات‌گرفته روم، پادشاهی‌های دست‌نشانده پارس آن‌سوی شن، و صحرای ژرف که به هیچ‌کس پاسخ نمی‌دهد. مردم او فودراتی روم‌اند - متحد به پیمان، سواره‌نظام به پیشه، مسیحی به اعتقادی سخت و تازه - و زنانشان زینت‌آرای این ترتیب نیستند. حافظه قبیله‌ای عرب پر از شهبانوان جنگاور است، و خود روم هنوز داستان‌های زنوبیا پالمیرا را می‌گوید، که تا آستانه گرفتن تمام شرق از یک امپراتور رسید. خاسیدات در آن سنت پرورش یافت: سواری، داوری، سخن گفتن در شورا، و درک نخستین قانون مرز صحرا - مردمی کوچک میان امپراتوری‌ها با گران بودن برای آزردن و سودمند بودن بیش از حد برای دور انداختن زنده می‌ماند. هر نزاعی که اکنون میان چادرها و قسطنطنیه انبار می‌شود، بر همان دو چیز می‌گردد: پیمانی که به‌عنوان پیوند میان متحدان محترم شمرده شود نه سند فروش، و ایمانی که سر خود را داشته باشد - اسقفی به انتخاب خودشان، از ارتدکس خودشان، نه گماشته‌ای یونانی که برای مراقبت از آنان فرستاده شده. روم همه آن را گستاخی از سوی نیروهای کمکی می‌شنود. &#10;  &#10;  در چند سال، تنوخیان پشت شهبانویی برخواهند خاست - ماویا، که سوارانش به لبه مصر خواهند رسید - و روم آنان را به گونه‌ای دیگر خواهد شنید. آن جهانی است که خاسیدات برایش ساخته می‌شود: جهانی که در آن زنی از چادرها می‌تواند همتای روم باشد."/>
+    <string id="BEHistoricalKhasidatCompany" text="∙موسی ساراسن (مرشد)"/>
+    <string id="BEHistoricalKhasidatGoal01" text="به کنفدراسیون تنوخی خدمت کنید"/>
+    <string id="BEHistoricalKhasidatGoal02" text="تسلط مسیحیت نیقیه‌ای را تضمین کنید"/>
+    <string id="BEHistoricalKhasidatGoal03" text="به مادرت، شهبانو ماویا، در شورش علیه روم کمک کنید"/>
+    <string id="BEHistoricalKhasidatGoal04" text="قلمرو تنوخی را در سوریه گسترش دهید"/>
+    <string id="BEHistoricalKhasidatGoal05" text="پیمان صلحی با روم را اجرا کنید"/>
+    <string id="BEHistoricalKhasidatGoal06" text="با سردار رومی ویکتور ازدواج کنید"/>
+    <string id="BEHistoricalKhasidatGoal07" text="دختری بزرگ کنید: ماویا"/>
+    <string id="BEHistoricalKhasidatGoals" text="∙به کنفدراسیون تنوخی خدمت کنید&#10;  ∙تسلط مسیحیت نیقیه‌ای را تضمین کنید&#10;  ∙به مادرت، شهبانو ماویا، در شورش علیه روم کمک کنید&#10;  ∙قلمرو تنوخی را در سوریه گسترش دهید&#10;  ∙پیمان صلحی با روم را اجرا کنید&#10;  ∙با سردار رومی ویکتور ازدواج کنید&#10;  ∙دختری بزرگ کنید: ماویا"/>
+    <string id="BEHistoricalMundzukBackstory" text="موندزوک سرداری از هون‌ها است در سال‌هایی پیش از آنکه روم نوشتن این واژه را بیاموزد. اینکه مردم او از کجا آغاز کردند پرسشی است که جهان یکجانشین قرن‌ها بر سر آن بحث خواهد کرد: آنان از استپ ژرف شرق دریای آرال بیرون آمدند، و به احتمال زیاد توسط قدرت روبه‌افزایش خانات رووران در آن‌سوی آسیا به غرب رانده شدند - گسترش یک امپراتوری، نیمی از یک قاره را در دامان دیگری خالی می‌کند. اینکه خود موندزوک در سایه کوه‌های آلتای زاده شد یا بر علفزاری بسیار دورتر، نزدیک‌تر به خزر، هیچ سندی نمی‌گوید و هیچ‌گاه نخواهد گفت. &#10;  &#10;  آنچه مسلم است این است که جریان آنان را کجا برده: به سرزمین‌های شمال دریای سیاه، قبیله به قبیله، گروه جنگی به گروه جنگی، و سرزمینی را می‌گیرند که گوت‌ها و آلان‌ها نسل‌ها در آن زیسته‌اند، با شیوه‌ای از جنگ که غرب پاسخش را ندارد - کمان مرکب، گله اسب‌های یدکی، عقب‌نشینی دروغین که ارتشی در تعقیب را به ارتشی پراکنده تبدیل می‌کند. برای مردمان یکجانشین، هون‌ها مانند فاجعه‌ای بدون سیاست به نظر می‌رسند. موندزوک بهتر می‌داند، زیرا هون‌ها از درون چیزی جز سیاست نیستند: بافت متغیر قبایل که در آن جایگاه یک سردار هر فصل با یورش‌هایی که رهبری می‌کند، باجی که می‌گیرد، و جنگ‌هایی که به‌اندازه کافی خردمند است تا از آن‌ها بپرهیزد، از نو ساخته می‌شود. و فصل به فصل، ازدواج به ازدواج، کینه به کینه‌ای حل‌شده، او بر چیزی صبور، سرد، و بلندتر از زندگی خودش کار می‌کند: قبایلی که به یک چادر پاسخ دهند، و آن چادر از خانواده او باشد - دستان برادرانش بر افسار اگر چنین باشد، و پس از آن پسرانش. او نخواهد زیست تا ببیند این تا چه حد کامل محقق می‌شود."/>
+    <string id="BEHistoricalMundzukCompany" text="∙اوکتار (برادر)&#10;  ∙روگا (برادر)&#10;  ∙آیبارس (برادر)"/>
+    <string id="BEHistoricalMundzukGoal01" text="به امپراتوری هون خدمت کنید"/>
+    <string id="BEHistoricalMundzukGoal02" text="آلان‌ها، گروتونگی‌ها و بسفرنشین‌ها را فتح کنید"/>
+    <string id="BEHistoricalMundzukGoal03" text="در 378 میلادی امپراتور والنس را شکست دهید و بکشید"/>
+    <string id="BEHistoricalMundzukGoal04" text="دودمانی قدرتمند بنیان کنید"/>
+    <string id="BEHistoricalMundzukGoal05" text="مرزهای خود را به پانونیا گسترش دهید"/>
+    <string id="BEHistoricalMundzukGoal06" text="دو پسر بزرگ کنید: بلدا و آتیلا، بلای خدا"/>
+    <string id="BEHistoricalMundzukGoals" text="∙به امپراتوری هون خدمت کنید&#10;  ∙آلان‌ها، گروتونگی‌ها و بسفرنشین‌ها را فتح کنید&#10;  ∙در 378 میلادی امپراتور والنس را شکست دهید و بکشید&#10;  ∙دودمانی قدرتمند بنیان کنید&#10;  ∙مرزهای خود را به پانونیا گسترش دهید&#10;  ∙دو پسر بزرگ کنید: بلدا و آتیلا، بلای خدا"/>
+    <string id="BEHistoricalPreviewConfigErrorOk" text="تأیید"/>
+    <string id="BEHistoricalPreviewLoading" text="در حال بارگذاری پیش‌نمایش شخصیت..."/>
+    <string id="BEHistoricalRespendialBackstory" text="رسپندیال نجیب‌زاده جوانی میان آلان‌ها است، لردهای سوارکار کهن استپ میان دان و قفقاز - مردمی که رومیان سه قرن با آنان جنگیدند، استخدامشان کردند، و درباره‌شان نوشتند، مشهور به یورش نیزه‌دار، سوار زره‌پوش، و امتناع سرسختانه از ماندن طولانی در تابعیت کسی. آن استقلال اکنون در حال مرگ است. هون‌ها نخست به سرزمین‌های آلان رخنه کردند، پیش از آنکه هیچ گوت یا رومی آنان را حس کند، و ملت در امتداد درزهای شکست از هم می‌پاشد. برخی قبایل تسلیم شده‌اند و زیر پرچم‌های هونی می‌رانند. برخی به هر بهایی به چراگاه‌های کهن چنگ می‌زنند. دیگران به غرب می‌نگرند و چیزی را می‌سنجند که هیچ مردم استپی به‌سادگی نمی‌سنجد: اینکه بقا به معنای ترک استپ برای همیشه است یا نه. رسپندیال از میان شکاف رهبری می‌کند، و بی‌رحم‌ترین محاسباتی را که هرگز بر شاه تحمیل شده انجام می‌دهد - زمین را رها کن و مردم را نگه دار؛ استپ، گورها، تمام جغرافیای آنکه یک آلان چیست را از دست بده، و همچنان ملتی را از آن‌سو بیرون بیاور که نام خود را بداند. هر فصل همان انتخاب‌ها را با لباس‌های متفاوت پیش می‌گذارد. بجنگ یا کوچ کن. گله‌های اسب را خرج کن یا انبار کن. با خویشاوندانی که طرف دیگر را انتخاب کردند وفادار بمان، یا رهایشان کن. دهه‌ها بعد، بر رودی یخ‌زده در لبه دور جهان، او همه آن را در یک بعدازظهر پاسخ خواهد داد - و یک مرز رومی از هستی بازخواهد ایستاد."/>
+    <string id="BEHistoricalRespendialCompany" text="∙آتاکس (برادر)"/>
+    <string id="BEHistoricalRespendialGoal01" text="با هون‌های مهاجم جنگ کنید"/>
+    <string id="BEHistoricalRespendialGoal02" text="با کلانت به غرب سفر کنید"/>
+    <string id="BEHistoricalRespendialGoal03" text="در 378 میلادی امپراتور والنس را شکست دهید و بکشید"/>
+    <string id="BEHistoricalRespendialGoal04" text="پادشاهی‌ای در شمال امپراتوری روم بنیان کنید"/>
+    <string id="BEHistoricalRespendialGoal05" text="در 406 میلادی، مردم خود را به سرزمین‌های رومی ببرید و هیسپانیا را فتح کنید"/>
+    <string id="BEHistoricalRespendialGoals" text="∙با هون‌های مهاجم جنگ کنید&#10;  ∙با کلانت به غرب سفر کنید&#10;  ∙در 378 میلادی امپراتور والنس را شکست دهید و بکشید&#10;  ∙پادشاهی‌ای در شمال امپراتوری روم بنیان کنید&#10;  ∙در 406 میلادی، مردم خود را به سرزمین‌های رومی ببرید و هیسپانیا را فتح کنید"/>
+    <string id="BEHistoricalStilichoBackstory" text="فلاویوس استیلیکو از دو جهان زاده شد، و هیچ‌کدام هرگز نگذاشت فراموشش کند. &#10;  پدرش سوارکار وندالی بود که برای روم می‌راند؛ مادرش رومی بود، و پسری که پروردند تماماً به امپراتوری تعلق داشت و تنها نیمی به تصور خودش از خویش. در پادگان تا مغز استخوان رومی است - لاتینی‌زبان، ارتدکس، تعلیم‌یافته در عادات ارتشی که چهار قرن جهان را در دست داشته. میان مردان اصیل‌تر او وحشی‌ای است در یونیفرمی قرضی، و هیچ مقامی هرگز آنان را کاملاً ساکت نخواهد کرد. تنها رتبه هرگز این را درمان نمی‌کند، و او این را می‌داند. تنها خون درمان خواهد کرد: فرزندانش به خود خاندان امپراتوری پیوند خوردند، خانواده چنان عمیق در دودمان دوخته شد که هیچ‌کس دیگر نتواند بپرسد استیلیکو در کنار امپراتور چه می‌کند. &#10;  &#10;  در 374 میلادی، همه آن دور است. او جوانی از طبقه سرباز است، مرز راین می‌سوزد، دربار در مدیولانوم چاله‌ای از رقابت‌هاست، و ارتشی که زمانی امپراتوران می‌ساخت اکنون آنان را می‌بیند که با توطئه ساخته می‌شوند. زیر همه آن، این واقعیت نشسته که هر منشی پادگانی آرام آن را جذب کرده: دفاع امپراتوری اکنون بر پسران همان مردمانی استوار است که روزگاری فتح کرد. روزی آن پسران خواهند پرسید که چه طلبی دارند."/>
+    <string id="BEHistoricalStilichoCompany" text="∙باتاناریوس (برادر همسر)"/>
+    <string id="BEHistoricalStilichoGoal01" text="به امپراتوری روم غربی خدمت کنید"/>
+    <string id="BEHistoricalStilichoGoal02" text="با کوادی‌ها و یازیگ‌های مهاجم جنگ کنید"/>
+    <string id="BEHistoricalStilichoGoal03" text="رابطه‌ای خوب با تئودوسیوس بسازید"/>
+    <string id="BEHistoricalStilichoGoal04" text="با سرنا، دختر هونوریوس، ازدواج کنید"/>
+    <string id="BEHistoricalStilichoGoal05" text="سه فرزند بزرگ کنید: اوخریوس، ماریا و ترمانتیا"/>
+    <string id="BEHistoricalStilichoGoal06" text="قدرتمندترین سردار امپراتوری شوید"/>
+    <string id="BEHistoricalStilichoGoals" text="∙به امپراتوری روم غربی خدمت کنید&#10;  ∙با کوادی‌ها و یازیگ‌های مهاجم جنگ کنید&#10;  ∙رابطه‌ای خوب با تئودوسیوس بسازید&#10;  ∙با سرنا، دختر هونوریوس، ازدواج کنید&#10;  ∙سه فرزند بزرگ کنید: اوخریوس، ماریا و ترمانتیا&#10;  ∙قدرتمندترین سردار امپراتوری شوید"/>
+    <string id="BEWonderAltarsLandmarkBrokenPillar" text="ستون شکسته"/>
+    <string id="BEWonderAltarsLandmarkShepherdStash" text="ذخیره چوپان"/>
+    <string id="BEWonderAltarsLandmarkSmallGrave" text="گور کوچک"/>
+    <string id="BEWonderCimbrianDolmenLandmarkBurialMound" text="تپه تدفینی"/>
+    <string id="BEWonderCimbrianDolmenLandmarkDolmen" text="دولمن"/>
+    <string id="BEWonderCimbrianDolmenLandmarkSeaside" text="کنار دریا"/>
+    <string id="BEWonderColossusLandmarkBeach" text="ساحل"/>
+    <string id="BEWonderColossusLandmarkFeetoftheColossus" text="پاهای کولوس"/>
+    <string id="BEWonderColossusLandmarkRemainsoftheColossus" text="بقایای کولوس"/>
+    <string id="BEWonderDevilsDykesLandmarkDevilsDykes" text="خندق‌های شیطان"/>
+    <string id="BEWonderDevilsDykesLandmarkGuardTower" text="برج نگهبانی"/>
+    <string id="BEWonderDevilsDykesLandmarkSheperdsHut" text="کلبه چوپان"/>
+    <string id="BEWonderDonarsOakLandmarkCamp" text="اردوگاه"/>
+    <string id="BEWonderDonarsOakLandmarkDonarsOak" text="بلوط دونار"/>
+    <string id="BEWonderDonarsOakLandmarkEntrancePillars" text="ستون‌های ورودی"/>
+    <string id="BEWonderElnapaKurganLandmarkBurialChamber" text="اتاق تدفین"/>
+    <string id="BEWonderElnapaKurganLandmarkGrove" text="بیشه"/>
+    <string id="BEWonderElnapaKurganLandmarkMound" text="تپه"/>
+    <string id="BEWonderEtnaLandmarkMountAetna" text="کوه اتنا"/>
+    <string id="BEWonderEtnaLandmarkRuins" text="ویرانه‌ها"/>
+    <string id="BEWonderEtnaLandmarkVulcansShrine" text="زیارتگاه وولکان"/>
+    <string id="BEWonderGroveOfAlcisLandmarkBridge" text="پل کوچک"/>
+    <string id="BEWonderGroveOfAlcisLandmarkHuntersCamp" text="اردوگاه شکارچی"/>
+    <string id="BEWonderGroveOfAlcisLandmarkStatuesofAlcis" text="مجسمه‌های آلکیس"/>
+    <string id="BEWonderGroveofBaduhenaLandmarkAncientBattlefield" text="میدان نبرد کهن"/>
+    <string id="BEWonderGroveofBaduhenaLandmarkGroveofBaduhenna" text="بیشه بادوهنا"/>
+    <string id="BEWonderGroveofBaduhenaLandmarkSeaside" text="کنار دریا"/>
+    <string id="BEWonderGroveofSemnonLandmarkBridge" text="پل"/>
+    <string id="BEWonderGroveofSemnonLandmarkGroveofSemnon" text="بیشه سمنون"/>
+    <string id="BEWonderGroveofSemnonLandmarkStatue" text="مجسمه"/>
+    <string id="BEWonderHadriansWallLandmarkHadriansWall" text="دیوار هادریانوس"/>
+    <string id="BEWonderHadriansWallLandmarkRuinsofCoventinasWell" text="ویرانه‌های چاه کوونتیا"/>
+    <string id="BEWonderHadriansWallLandmarkRuinsofMithraeum" text="ویرانه‌های میترایوم"/>
+    <string id="BEWonderHangingGardensLandmarkEternalFlame" text="شعله جاودان"/>
+    <string id="BEWonderHangingGardensLandmarkHangingGardens" text="باغ‌های معلق"/>
+    <string id="BEWonderHangingGardensLandmarkIshtarGate" text="دروازه ایشتار"/>
+    <string id="BEWonderIrminsulLandmarkBridge" text="پل"/>
+    <string id="BEWonderIrminsulLandmarkFarm" text="مزرعه"/>
+    <string id="BEWonderIrminsulLandmarkGreatPillar" text="ستون بزرگ"/>
+    <string id="BEWonderLighthouseAlexandriaLandmarkHeptastadium" text="هپتاستادیوم"/>
+    <string id="BEWonderLighthouseAlexandriaLandmarkPharosLighthouse" text="فانوس دریایی فاروس"/>
+    <string id="BEWonderLighthouseAlexandriaLandmarkSignalFire" text="آتش علامت"/>
+    <string id="BEWonderLocationName" text="شگفتی"/>
+    <string id="BEWonderMausoleumHalicarnassusLandmarkGardens" text="باغ‌ها"/>
+    <string id="BEWonderMausoleumHalicarnassusLandmarkMausoleum" text="مقبره"/>
+    <string id="BEWonderMausoleumHalicarnassusLandmarkTemple" text="معبد"/>
+    <string id="BEWonderMountNemrutLandmarkEastTerrace" text="تراس شرقی"/>
+    <string id="BEWonderMountNemrutLandmarkSteppedAltar" text="محراب پله‌ای"/>
+    <string id="BEWonderMountNemrutLandmarkWestTerrace" text="تراس غربی"/>
+    <string id="BEWonderNewgrangeLandmarkAncientMound" text="تپه کهن"/>
+    <string id="BEWonderNewgrangeLandmarkPassageTomb" text="آرامگاه راهرویی"/>
+    <string id="BEWonderNewgrangeLandmarkRitualCircle" text="دایره آیینی"/>
+    <string id="BEWonderOpenStashAction" text="باز کردن"/>
+    <string id="BEWonderOpenStashDescription" text="ذخیره پنهان"/>
+    <string id="BEWonderPasyrisKurganLandmarkBankoftheBorysthenes" text="کرانه بوریستنس"/>
+    <string id="BEWonderPasyrisKurganLandmarkHerdersCamp" text="اردوگاه گله‌دار"/>
+    <string id="BEWonderPasyrisKurganLandmarkRoyalTomb" text="آرامگاه شاهی"/>
+    <string id="BEWonderPyramidsLandmarkGreatPyramid" text="هرم بزرگ"/>
+    <string id="BEWonderPyramidsLandmarkPyramidsofQueens" text="اهرام ملکه‌ها"/>
+    <string id="BEWonderPyramidsLandmarkSphynx" text="اسفینکس"/>
+    <string id="BEWonderRostamLandmarkCubeofZarathustra" text="مکعب زرتشت"/>
+    <string id="BEWonderRostamLandmarkTombofDariustheGreat" text="آرامگاه داریوش بزرگ"/>
+    <string id="BEWonderRostamLandmarkTombofXerxes" text="آرامگاه خشایارشا"/>
+    <string id="BEWonderSarbacumKurganLandmarkBurialChamber" text="اتاق تدفین"/>
+    <string id="BEWonderSarbacumKurganLandmarkCamp" text="اردوگاه"/>
+    <string id="BEWonderSarbacumKurganLandmarkExcavation" text="کاوش"/>
+    <string id="BEWonderSceneErrorTitle" text="صحنه شگفتی در دسترس نیست"/>
+    <string id="BEWonderStandingStonesLandmarkHut" text="کلبه"/>
+    <string id="BEWonderStandingStonesLandmarkStandingStones" text="سنگ‌های ایستاده"/>
+    <string id="BEWonderStandingStonesLandmarkWatchTower" text="برج دیده‌بانی"/>
+    <string id="BEWonderStatueZeusLandmarkNymphaeum" text="نیمفایوم"/>
+    <string id="BEWonderStatueZeusLandmarkStatueofZeus" text="مجسمه زئوس"/>
+    <string id="BEWonderStatueZeusLandmarkTempleofHera" text="معبد هرا"/>
+    <string id="BEWonderStoneFieldsDescription" text="ردیف عظیمی از هزاران سنگ ایستاده. بر پایه افسانه محلی، هر یک از این سنگ‌ها روزگاری سربازان بت‌پرست بودند که بیش از صد سال پیش به دست پاپ کورنلیوس مسیحی به سنگ بدل شدند."/>
+    <string id="BEWonderStoneFieldsLandmarkDolmen" text="دولمن"/>
+    <string id="BEWonderStoneFieldsLandmarkEasternAlignment" text="ردیف شرقی"/>
+    <string id="BEWonderStoneFieldsLandmarkWesternAlignment" text="ردیف غربی"/>
+    <string id="BEWonderStonehengeLandmarkBarrows" text="گورپشته‌ها"/>
+    <string id="BEWonderStonehengeLandmarkStonehenge" text="استون‌هنج"/>
+    <string id="BEWonderStonehengeLandmarkTheCursus" text="کورسوس"/>
+    <string id="BEWonderTempleArtemisLandmarkAltar" text="قربانگاه"/>
+    <string id="BEWonderTempleArtemisLandmarkArtemision" text="آرتمیسیون"/>
+    <string id="BEWonderTempleArtemisLandmarkBalcony" text="بالکن"/>
+    <string id="BEWonderTowerHerculesLandmarkBay" text="خلیج"/>
+    <string id="BEWonderTowerHerculesLandmarkCamp" text="اردوگاه"/>
+    <string id="BEWonderTowerHerculesLandmarkTowerofHercules" text="برج هرکول"/>
+    <string id="BEWonderTrajansBridgeLandmarkBankoftheDanubius" text="کرانه دانوبیوس"/>
+    <string id="BEWonderTrajansBridgeLandmarkBridgeofTraianus" text="پل ترایانوس"/>
+    <string id="BEWonderTrajansBridgeLandmarkPontesFort" text="دژ پونتس"/>
+    <string id="BEWonderTropaeaDrusiLandmarkBankoftheVisurgis" text="کرانه ویسورگیس"/>
+    <string id="BEWonderTropaeaDrusiLandmarkCamp" text="اردوگاه"/>
+    <string id="BEWonderTropaeaDrusiLandmarkMonumentofDrusus" text="یادمان دروسوس"/>
+    <string id="be_champion_bound_ask_duels" text="درباره دوئل‌های چمپیون‌ها برام بگو."/>
+    <string id="be_champion_bound_ask_role" text="چمپیون بودن یعنی چی؟"/>
+    <string id="be_champion_bound_ask_service" text="به کی خدمت می‌کنی؟"/>
+    <string id="be_champion_bound_duels_reply" text="وقتی لردم رو توی میدان نبرد به‌عنوان دشمن ببینی، می‌تونی پیش از درگیری سپاه‌ها من رو به نبرد تن‌به‌تن دعوت کنی. این مبارزه موقع رویارویی درخواست می‌شه، نه اینجا توی میخونه."/>
+    <string id="be_champion_bound_farewell" text="خدانگهدار."/>
+    <string id="be_champion_bound_intro" text="من {BE_CHAMPION_NAME} هستم، چمپیونِ {BE_CHAMPION_OWNER}. پیش‌تر سوگندم رو خوردم."/>
+    <string id="be_champion_bound_role_reply" text="من توی مبارزه و جنگ از شرافت لردم دفاع می‌کنم و هر جا وظیفه صدام کنه کنار {BE_CHAMPION_OWNER} می‌ایستم."/>
+    <string id="be_champion_bound_service_reply" text="من به {BE_CHAMPION_OWNER} از خاندان {BE_CHAMPION_OWNER_CLAN} خدمت می‌کنم. تا وقتی اون سوگند پایان نگیره، شمشیرم اجاره‌ای نیست."/>
+    <string id="be_champion_duel_accept" text="بسیار خب. چمپیون من توی میدان با تو روبه‌رو می‌شه."/>
+    <string id="be_champion_duel_challenge" text="پیش از اینکه بجنگیم، چمپیونت رو به نبرد تن‌به‌تن دعوت می‌کنم!"/>
+    <string id="be_champion_duel_champion_fallen" text="دوئل تموم شد. نبرد رو شروع کنید!"/>
+    <string id="be_champion_duel_no_show" text="چمپیون من نمی‌تونه به چالشت پاسخ بده. نبرد آغاز می‌شه!"/>
+    <string id="be_champion_duel_objective" text="باید چمپیون دشمن رو شکست بدم تا روحیه‌شون رو بشکنم!"/>
+    <string id="be_champion_duel_player_fallen" text="چالشگر از پا افتاد! به پیش!"/>
+    <string id="be_champion_duel_timeout" text="دوئل به‌اندازه کافی طول کشید. نبرد رو شروع کنید!"/>
+    <string id="be_champion_duel_treachery" text="خیانت! چالشگر قوانین دوئل رو زیر پا گذاشت!"/>
+    <string id="be_champion_fallen_house" text="خاندانی سقوط‌کرده"/>
+    <string id="be_champion_tavern_repeat_greeting" text="باز هم همدیگه رو دیدیم. سوگند قبلیم تموم شده و آماده‌ام درباره آینده حرف بزنم."/>
+    <string id="be_champion_tavern_story_1" text="یه زمانی چمپیونِ {BE_CHAMPION_FORMER_OWNER} و شمشیر سوگندخورده خاندان {BE_CHAMPION_FORMER_CLAN} بودم."/>
+    <string id="be_champion_tavern_story_2" text="اون خاندان سقوط کرده و حالا دیگه به هیچ پادشاهی‌ای تعلق نداره. با رفتن آخرین لردش، سوگندی که بهش پایبند بودم هم تموم شد."/>
+    <string id="be_champion_tavern_story_3" text="هنوز شمشیر و شرافتم رو دارم. دنبال رهبر تازه و آرمانی هستم که شایسته هر دوتاشون باشه."/>
+    <string id="be_champion_unknown_house" text="خاندان لردم"/>
+    <string id="be_champion_unknown_lord" text="لرد پیشینم"/>
+    <string id="be_life_ask_spouse_for_child" text="عزیزم، می‌خواهم فرزندی داشته باشیم."/>
+    <string id="be_life_spouse_agrees_to_child" text="من هم همین را می‌خواهم، عزیزم."/>
+    <string id="be_temple_arian_answer_1" text="بی‌شک! چون در نامه به قرنتیان نوشته شده: «حتی اگر در آسمان یا زمین خدایانی به‌اصطلاح وجود داشته باشن ــ چنان‌که در واقع خدایان و سروران بسیاری هستن ــ برای ما تنها یک خدا هست: پدر، که همه‌چیز از اوست و ما برای او هستیم؛ و تنها یک خداوند و سرور هست: عیسی مسیح، که همه‌چیز به واسطهٔ اوست و ما نیز به واسطهٔ او هستیم.» حتی در همین نامه هم روشنه که پدر و پسر دو موجود جدا هستن، چون پسر تابع پدره."/>
+    <string id="be_temple_arian_answer_2" text="قطعاً! آن اسقف‌های نیقیه‌ای چنان در امپراتوری و آسایش آن گیر کرده‌اند که بیرون نمی‌آیند تا برای توده‌ها موعظه کنند! ما در پادشاهی‌های گوتی و همچنین دورتر در غرب با برخی گروه‌های ژرمنی موفقیت بزرگی به دست آورده‌ایم. در واقع، گوت‌ها به دلیل اولفیلاس، مردی که به ماهیت حقیقی خدا باور دارد، الفبایی پدید آورده‌اند."/>
+    <string id="be_temple_arian_answer_3" text="بله، واقعاً! در حقیقت، فکر می‌کنم نزدیک شدیم - پیش از آنکه بمیرد، امپراتور کنستانتین توسط اوسبیوس نیکومدیه غسل تعمید یافت - اسقفی که با آموزه‌های آریوس و وضعیت ما که حقیقت را می‌بینیم همدل بود. پس روشن است که پیش از مرگش به حقیقت بازگشته بود، بنابراین معتقدم که نزدیکیم. تنها باید پایداری کنیم."/>
+    <string id="be_temple_arian_description_1" text="ما مسیحی هستیم، مانند دیگران؛ جز آنکه مسیحیان دیگر ما را به خاطر باور به حقیقت تحقیر می‌کنند. همان‌طور که آریوس اشاره کرد، پسر خدا نیست، بلکه نخستین و کامل‌ترین آفریده خداست."/>
+    <string id="be_temple_arian_description_2" text="آریوس به هیچ وجه نخستین باورمند به این نبود، اما او کسی است که این حقیقت ساده را به مخاطبان گسترده‌تری نشان داد. خدا خداست - ادعای اینکه خدا در سه بخش است، مانند شکستن طلا از یک شمش کامل است؛ بی‌معنی است."/>
+    <string id="be_temple_arian_description_3" text="باور به اینکه خدا ماهیتی مطلق دارد، اندیشه‌ای سنتی است، به‌ویژه در استان‌های شرقی. اثبات کتاب مقدسی وجود دارد، و صرفاً منطقی است. در واقع، گوت‌ها مسیحیت و دیدگاه ما را بر دیدگاه نیقیه‌ای پذیرفته‌اند؛ ما در واقع فراتر از مرزهای امپراتوری و به سوی کسانی می‌رسیم که معمولاً «بربر» نامیده می‌شوند!"/>
+    <string id="be_temple_arian_question_1" text="پس تو معتقدی که اعتقادنامه نیقیه نادرست است؟"/>
+    <string id="be_temple_arian_question_2" text="می‌گویی این آموزه‌ها در بیرون امپراتوری موفق بوده‌اند؟"/>
+    <string id="be_temple_arian_question_3" text="فکر می‌کنی روزی در امپراتوری پذیرفته خواهید شد؟"/>
+    <string id="be_temple_berber_answer_1" text="نیاکان، خدایان محلی، ارواح طبیعت، و شاهان محترمی که به امر الهی پیوسته‌اند. پس نام‌های بونخور، ویهینام و ماکورگوم را ذکر می‌کنم."/>
+    <string id="be_temple_berber_answer_2" text="قوچ رایج‌ترین حیوان قربانی است. گاو، کبوتر، غذاهای آماده، کیک‌ها، تاج‌های گل، و شاخه‌های نخل از جمله هدایایی بودند که به خدایان تقدیم می‌شد."/>
+    <string id="be_temple_berber_answer_3" text="ما آیین‌های گوناگونی انجام می‌دهیم. برای نمونه، در انقلاب تابستانی و زمان‌های خشکسالی، آیین‌های غسل و پاشیدن را به‌جا می‌آوریم، با هدف بارش باران، باروری خاک، و زادآوری گله‌ها."/>
+    <string id="be_temple_berber_description_1" text="مقدس در سراسر طبیعت سکنی دارد. کوه‌ها، غارها، چشمه‌ها، درختان و سنگ‌ها مسکن خدایان، ارواح و نگهبانان نادیده‌ای هستند که لطفشان را باید از طریق هدیه و احترام به دست آورد."/>
+    <string id="be_temple_berber_description_2" text="مؤمنان ما سرشار از شور و شوقند، چنان‌که مشتاق جلب لطف خدایان بی‌شمار ما هستند. پس به این عادت افتاده‌ایم که به آنان به‌طور جمعی به‌عنوان «خدایان مور» دعا کنیم، و بدین‌سان از خطر نادیده گرفتن خدایی ناشناخته بپرهیزیم."/>
+    <string id="be_temple_berber_description_3" text="هر قبیله سنت‌های مقدس خود را حفظ می‌کند. هرچند برخی خدایان با خدایان رومی شناخته می‌شوند، بسیاری از ارواح کهن پایدار مانده‌اند و در زیارتگاه‌های طبیعی، حرم‌ها و معابد سراسر شمال آفریقا پرستیده می‌شوند."/>
+    <string id="be_temple_berber_question_1" text="کدام خدایان را می‌پرستید؟"/>
+    <string id="be_temple_berber_question_2" text="چه هدایایی برای احترام به خدایان تقدیم می‌کنید؟"/>
+    <string id="be_temple_berber_question_3" text="چه نوع آیین‌هایی انجام می‌دهید؟"/>
+    <string id="be_temple_buddhism_answer_1" text="معلمی که راه روشنایی و رهایی از چرخه تولد دوباره را کشف کرد. نامش سیدارتا گوتاما است، و زاهدی بود که از جایگاهش به‌عنوان شاهزاده دست کشید تا در جستجوی معنویت و وارستگی پایداری کند."/>
+    <string id="be_temple_buddhism_answer_2" text="با مراقبه، انضباط اخلاقی و خرد به دست می‌آید. به‌طور دقیق‌تر، روشنایی درک مستقیم ماهیت حقیقی واقعیت، رهایی از جهل، و توقف کامل رنج، هدف معنوی نهایی ماست."/>
+    <string id="be_temple_buddhism_answer_3" text="آنان آموزه‌های بودا را حفظ می‌کنند، مراقبه می‌کنند و دیگران را به سوی روشنایی هدایت می‌کنند."/>
+    <string id="be_temple_buddhism_description_1" text="ما باور داریم که همه موجودات در چرخه پایان‌ناپذیر تولد دوباره گرفتارند. بودا آموخت که رنج ناشی از جهل و دلبستگی است، و پیروی از آموزه‌هایش به رهایی و نیروانا می‌رسد."/>
+    <string id="be_temple_buddhism_description_2" text="مراقبه، انضباط اخلاقی و خرد به مؤمنان امکان می‌دهد تا ماهیت حقیقی هستی را درک کنند و به روشنایی برسند."/>
+    <string id="be_temple_buddhism_description_3" text="راهبان آموزه‌های بودا را حفظ می‌کنند و مؤمنان را در مسیر روشنایی هدایت می‌کنند."/>
+    <string id="be_temple_buddhism_question_1" text="بودا که بود؟"/>
+    <string id="be_temple_buddhism_question_2" text="روشنایی چگونه حاصل می‌شود و دقیقاً چه معنایی دارد؟"/>
+    <string id="be_temple_buddhism_question_3" text="نقش راهبان چیست؟"/>
+    <string id="be_temple_celtic_answer_1" text="مشهورترینشان البته آکوآ سولیس در بریتانیا است، اما بسیاری دیگر در سراسر جهان وجود دارند. معبد بزرگ شفای نودنس را در نزدیکی بیرون کائرلویو خواهی یافت، چشمه‌های سکوانا در بیرون دیویو، و چشمه‌های لوکسوویوس را به‌راحتی از نامشان می‌توانی شناخت."/>
+    <string id="be_temple_celtic_answer_2" text="ما حیوانات را به خدایان و ایزدبانوان خود قربانی می‌کنیم، یا پیکره‌های نذری در زیارتگاه‌ها و معابدشان به‌جا می‌گذاریم، یا آن‌ها را برای محافظت بالای اجاقمان نگه می‌داریم. برخی مجسمه‌های سنگی سه‌سر بزرگ یا نیم‌تنه‌های سنگی می‌تراشند. قربانی اسب و گاو مهم‌ترین‌اند، زیرا رهبران بزرگ ما را تقدیس می‌کنند یا به پیشگویان در کشف خواست خدایان کمک می‌کنند."/>
+    <string id="be_temple_celtic_answer_3" text="اگر آن ادعاها درست باشند، فکر نمی‌کنم قرن‌ها چنین کاری انجام شده باشد."/>
+    <string id="be_temple_celtic_description_1" text="سنت‌های ما کهن‌اند، به پیش از فتح گال و بریتانیا توسط روم بازمی‌گردند و حتی فاتحان را تحت تأثیر قرار داده‌اند! ما به تنوعی عظیم از ارواح که از همه بخش‌های جهان ما سرچشمه می‌گیرند باور داریم. بسیاری از آنان منطقه‌ای‌اند، سولیس را در گال نمی‌پرستند. اما خدایان و ایزدبانوان مشترک خود را نیز داریم."/>
+    <string id="be_temple_celtic_description_2" text="خدایان اصلی ما تاناریس، خدای آسمان‌ها و چرخه‌های طبیعت، توتاته، محافظ گِنس، و ایزدبانوان مادر چون آنداته و نهالنیا هستند که برای مردمان ما نیز مهم‌اند. و آشکارا ایزدبانوی اسب، اپونا، در میان رومیان بسیار محبوب است."/>
+    <string id="be_temple_celtic_description_3" text="ما در برخی مناطق معابد موسوم به فانوم می‌سازیم، اما بسیاری از فضاهای مقدس ما بیشه‌ها و چشمه‌های شفابخشی هستند که ارواح محلی در آن ساکنند. این‌ها نیز مکان‌هایی هستند که آیین‌ها و زبان ما در آن‌ها زنده مانده و قوی مانده است."/>
+    <string id="be_temple_celtic_question_1" text="این چشمه‌های شفابخش را کجا می‌توانم بیابم؟"/>
+    <string id="be_temple_celtic_question_2" text="خدایان خود را چگونه می‌پرستید؟"/>
+    <string id="be_temple_celtic_question_3" text="آیا داستان‌های قربانی انسانی که تاسیتوس و دیگر نویسندگان گفته‌اند درست است؟"/>
+    <string id="be_temple_convert_no_reply" text="هر زمان که نیاز داری درنگ کن."/>
+    <string id="be_temple_germanic_answer_1" text="برای نمونه، مردمان شمال که نرتوز را می‌پرستند، ارابه تشریفاتی او را دارند که هر سال در یک رژه باشکوه با پارچه‌ای سفید می‌پوشانند و با تلیسه‌ها می‌کشند. هنگامی که زمان فرا رسد، ارابه، تلیسه‌ها و بردگانی که به ارابه خدمت می‌کنند به دریاچه یا مردابی مقدس برده می‌شوند و در آیین پاکسازی قربانی می‌شوند."/>
+    <string id="be_temple_germanic_answer_2" text="ما خدایان و ایزدبانوان جنگ داریم، چون تیواز و بادوهنای، اما معمولاً دین ما علت درگیری نیست. در رژه تشریفاتی نرتوز جنگ ممنوع است و جنگیدن در زمین‌های مقدس گناهی سنگین است. دروسوس و ژرمنیکوس در بسیاری از مکان‌های مقدس ما نبرد کردند و آن‌ها را هتک حرمت کردند و باعث رهاشدنشان شدند."/>
+    <string id="be_temple_germanic_answer_3" text="پانتئون جدیدی در میان مردمانی که از اقیانوس جداکننده ژرمانیا از اسکانیا به پایین مهاجرت می‌کنند محبوب می‌شود. خدایان اصلی‌شان ووداناز و تیواز هستند. گوت‌ها دومی را تیوس می‌نامند، اما ووداناز را مانند یوت‌ها که او را برتر از تیواز می‌دانند نمی‌پرستند. به نظر می‌رسد همه آنان بخشی از خاندان نرتوز هستند، اما فراتر از آن چیز زیادی نمی‌دانم."/>
+    <string id="be_temple_germanic_description_1" text="پانتئون متحدی از خدایان ژرمنی وجود ندارد، اما بسیاری از مردمان باورهای مشترک دارند. خاتی‌ها درخت مقدس جهان، معروف به درخت ژوپیتر، را می‌پرستند که واقعاً کهن و آشکارا از سپیده‌دم سرزمین میانه است. مردمان مرزی با گال ایزدبانوان مادر چون نرتوز، بادوهنای، تانفو و هریته را می‌پرستند. سوئبی‌ها ایدیزها از جمله نهالنیای سلتی را می‌پرستند، و لوگیی‌ها دوقلوهای الهی به نام آلهیز را می‌پرستند. برخی تازه‌واردان نیز هستند."/>
+    <string id="be_temple_germanic_description_2" text="مکان‌های مقدس ما معمولاً از بیشه‌ها، پاکی‌ها، دریاچه‌ها، مرداب‌ها و چشمه‌ها ساخته می‌شوند، جایی که آیین‌های مقدس خود را انجام می‌دهیم. این‌ها از خدایی به خدایی دیگر متفاوتند، که ما آنان را در پیکره‌های چوبی و توتم‌ها می‌تراشیم تا درخواست‌های خود را با آنان در میان بگذاریم. ما همچنین معابد می‌سازیم، معمولاً در جاهایی که نیاکانمان معبد ساخته بودند."/>
+    <string id="be_temple_germanic_description_3" text="کاهنان، پیشگویان، استادان رون و دیگر افراد مقدس ما به شکل‌های گوناگون ظاهر می‌شوند. آنان را از پوشیدن پوست حیوانات، حلقه‌های سوگند، عصاها و دیگر اشیای مقدس می‌توان شناخت. کاهنان آلهیز حتی لباس زنان می‌پوشند!"/>
+    <string id="be_temple_germanic_question_1" text="درباره این آیین‌ها بیشتر برایم بگو."/>
+    <string id="be_temple_germanic_question_2" text="آیا اغلب بر سر اختلافات دینی می‌جنگید؟"/>
+    <string id="be_temple_germanic_question_3" text="درباره این «تازه‌واردان» بیشتر برایم بگو."/>
+    <string id="be_temple_graeco_roman_answer_1" text="آیین‌های ما هماهنگی میان انسانیت، طبیعت و امر الهی را حفظ می‌کنند. با قربانی‌ها، دعاها و جشن‌ها، خدایان را گرامی می‌داریم و نظم کائنات را پاس می‌داریم."/>
+    <string id="be_temple_graeco_roman_answer_2" text="فیلسوفان می‌آموزند که اسطوره‌ها حاوی حقایق پنهانند و خدایان متعدد بازتاب واقعیتی الهی و برتر هستند. با جستجوی دانش و فضیلت، روح می‌تواند به سوی امر الهی عروج کند."/>
+    <string id="be_temple_graeco_roman_answer_3" text="امپراتوری در حال تغییر است و بسیاری از رسوم کهن در حال محو شدن. اما ما باور داریم که خرد خدایان را نمی‌توان پاک کرد، و سنت ما فراتر از فرمانروایی امپراتوران پایدار خواهد ماند.."/>
+    <string id="be_temple_graeco_roman_description_1" text="من به خدایان کهنی خدمت می‌کنم که از نخستین اعصار شهرهای ما را هدایت کرده‌اند: زئوس، آپولون، آتنا، هرمس، آفرودیت، و قدرت‌های الهی بی‌شماری که کائنات، طبیعت و سرنوشت بشر را فرمان می‌رانند."/>
+    <string id="be_temple_graeco_roman_description_2" text="خرد افلاطون، فیثاغورث و فیلسوفان مقدس نشان می‌دهد که خدایان تجلیات نظم الهی برترند. از طریق فلسفه، اخترشناسی، دانش، فضیلت و تئورژی، روح را پاک می‌کنیم و در پی پیوند با سرچشمه الهی فراتر از جهان مرئی هستیم."/>
+    <string id="be_temple_graeco_roman_description_3" text="سنت‌های کهن ما با عصری در حال تغییر روبرویند. ایمان مسیحی حمایت امپراتوران را به دست آورده، در حالی که معابد نفوذ خود را از دست می‌دهند و رسوم نیاکان محو می‌شوند. ما چون امپراتور ژولیان، در پی احیای تقوای هلنی هستیم، نه به‌عنوان سنتی محض، بلکه به‌عنوان مسیری معنوی و فلسفی که خرد نیاکان را حفظ می‌کند."/>
+    <string id="be_temple_graeco_roman_question_1" text="هدف سنت‌های مقدس شما چیست؟"/>
+    <string id="be_temple_graeco_roman_question_2" text="درباره اینکه خرد شما چگونه درک شما از خدایان را هدایت می‌کند بیشتر برایم بگو."/>
+    <string id="be_temple_graeco_roman_question_3" text="چگونه با ظهور مسیحیت روبرو می‌شوید؟"/>
+    <string id="be_temple_nicene_answer_1" text="ما آن را تثلیث مقدس می‌نامیم - در ذات، خدا پدر را داری، که همان خدای اسرائیل است. سپس عیسی مسیح را داری، که خدای پسر است. او به‌عنوان بشر پایین آمد تا با ما ساکن شود، هم کاملاً انسان و هم کاملاً خدا. سپس کشته شد و کلام پیامبران را تحقق بخشید و از مردگان بازگشت. با انجام همه این‌ها، بهای گناهان ما را پرداخت تا بتوانیم در بهشت با او ساکن شویم. هنگامی که به کنار پدر بازگشت، روح‌القدس را فرستاد تا با ما ساکن شود - که او نیز خداست. پس می‌بینی، خدا پدر، خدا پسر و خدا روح‌القدس است. و ما خدا را می‌پرستیم، زیرا خدا برای ما مرد تا حیات جاودان داشته باشیم."/>
+    <string id="be_temple_nicene_answer_2" text="امروزه بسیار بهتر از گذشته است. تازه‌ترین مشکلات از امپراتور ژولیان می‌آمد، اما اخیراً تا حد زیادی پذیرفته شده‌ایم - و شمارمان در حال رشد است! هر روز افراد بیشتری زندگی خود را وقف مسیح می‌کنند. کاش فقط با دیوانگی آریوس روبرو نبودیم…"/>
+    <string id="be_temple_nicene_answer_3" text="آموزه‌های مسیح تا شرق دور در هند و تا جنوب دور در آکسوم گسترش یافته است. ارمنستان و کارتلی مسیح را پذیرفته‌اند و فرمانروایان و قوانین مسیحی دارند. این بدان معنا نیست که هنوز آسان است - شنیده‌ام که مسیحیان با مردمان شمال امپراتوری دچار مشکل شده‌اند و پارسیان در اینکه ما را تحمل کنند یا نه ناپایدار به نظر می‌رسند."/>
+    <string id="be_temple_nicene_description_1" text="ما همه بخشی از کلیسا، بدن مسیح، که به او ایمان دارد هستیم. ما مطالعه می‌کنیم که او چه کرد و گفت، همان‌طور که شاگردانش نوشتند. با مرگ و رستاخیز او گناهان ما بخشیده شده است. باورهای ما در اعتقادنامه نیقیه در شورای نیقیه زیر نظر امپراتور کنستانتین تدوین شد."/>
+    <string id="be_temple_nicene_description_2" text="ما باور داریم که عیسی پسر خدا بود، و او نیز خدا بود. همان‌طور که یوحنا نوشت: «در ابتدا کلمه بود، و کلمه با خدا بود، و کلمه خدا بود.» باور به خلاف این، یعنی جدا بودن عیسی از خدا، قربانی او را برای ما بی‌اعتبار می‌کند."/>
+    <string id="be_temple_nicene_description_3" text="برای طولانی‌ترین زمان ما در سراسر امپراتوری آزار دیده‌ایم، هرچند تنها در زمان دیوکلتیان فرمانی امپراتوری و هدفمند بود. اکنون ما توسط امپراتوری پذیرفته شده‌ایم و به‌مرور امیدواریم که کاملاً در آغوش کشیده شویم، چنان‌که در ارمنستان پیش‌تر چنین شده‌ایم."/>
+    <string id="be_temple_nicene_question_1" text="درباره ماهیت مسیح بیشتر برایم بگو"/>
+    <string id="be_temple_nicene_question_2" text="مسیحی بودن در امپراتوری چگونه است؟"/>
+    <string id="be_temple_nicene_question_3" text="مسیحیان خارج از امپراتوری چطور؟"/>
+    <string id="be_temple_no_other_questions" text="متشکرم. این تمام چیزی بود که می‌خواستم بدانم."/>
+    <string id="be_temple_questions_done_reply" text="خواهش می‌کنم. آیا چیز دیگری هست که می‌خواهی بپرسی؟"/>
+    <string id="be_temple_sarmatian_answer_1" text="خب، والاترین و مهم‌ترین ایزدبانوی ما، تپاتی، ایزدبانوی آفریننده ازلی است که تو او را به‌خوبی به‌عنوان ایزدبانوی آتش ما می‌شناسی. او پاپایوس، خدای آسمان‌ها، و آپی، ایزدبانوی زمین و آب‌ها را زاد، که پیوندشان جهان ما را آفرید. سپس تارکا و پهلوانش تارگیتاوه هستند، که تقریباً مانند هراکلس شماست، بارتراز، خدای جنگ ما، گایتاسورا خدای خورشید، و آرتیمپاسا ایزدبانوی باروری و فرمانروایان."/>
+    <string id="be_temple_sarmatian_answer_2" text="آه بله، مانند دیگر مکان‌های مقدس معدود ما مثل زیارتگاه‌های هولایا و تیراس، آن‌ها نیز معمولاً در بیشه‌های جنگلی یا محوطه‌های پاک ساخته می‌شوند، جایی که سازه‌ای از شاخه‌ها با پلکانی در یک طرف ساخته می‌شود، و سکویی در بالا قرار می‌گیرد که شمشیری به‌صورت عمودی در آن فرو شده است به‌عنوان نمایشی از خود بارتراز. ممکن است این‌ها را در سفرهایت دیده باشی."/>
+    <string id="be_temple_sarmatian_answer_3" text="خب، آن که احتمالاً با آن برخورد کرده‌ای، تیاسوی تانائیس است، جایی که همه مردان آزاد عضو آن هستند و پاپایوس، خدای آسمان‌ها، را می‌پرستند. آنان نظام طبقاتی بر اساس پیشه، جایگاه و سن دارند، و در اجرای عدالت به شهر کمک می‌کنند."/>
+    <string id="be_temple_sarmatian_description_1" text="پانتئون ما از هفت خدا تشکیل شده که نماینده عناصر و قلمرو آسمانی هستند. ما را اغلب مانند زرتشتیان آتش‌پرست می‌نامند، اما پانتئون ما کمی کامل‌تر از آنان است. ممکن است از قبل آن را به‌خوبی بدانی، خود هرودوت سنت‌های ما را هرچند با اصطلاحات یونانی توصیف کرده است."/>
+    <string id="be_temple_sarmatian_description_2" text="ما سنت‌ها و رسوم بسیاری مرتبط با پرستش آنان داریم، هرچند به‌ندرت برای خدایان دیگر غیر از بارتراز، خدای جنگ ما، که تو او را آرس می‌شناسی، و ایزدبانوی مارپا که همه مردم را زاد، زیارتگاه و معبد می‌سازیم."/>
+    <string id="be_temple_sarmatian_description_3" text="البته ما مانند دیگران به خدایان حیوان قربانی می‌کنیم، و کاهنان ما، آناریا، پیشگویان توانمند و اشراف محترم در جامعه ما هستند. در برخی شهرها پرستندگان ما در میان شهرنشینان نیز انجمن‌هایی تشکیل می‌دهند و جشن‌ها برگزار می‌کنند."/>
+    <string id="be_temple_sarmatian_question_1" text="نام خدایان شما چیست؟"/>
+    <string id="be_temple_sarmatian_question_2" text="درباره زیارتگاه‌های بارتراز بیشتر برایم بگو."/>
+    <string id="be_temple_sarmatian_question_3" text="درباره این انجمن‌های شهری بیشتر برایم بگو."/>
+    <string id="be_temple_slavic_answer_1" text="در کشور ما بله، در اینجا افراد کمی هستند که ادیان جنوبی مانند مسیح یا زرتشت را می‌پرستند. ممکن است به‌اندازه رومیان پرشمار نباشیم، اما در باور مشترکمان نیرومندیم."/>
+    <string id="be_temple_slavic_answer_2" text="چند روایت متفاوت از این داستان وجود دارد. اولی از همکاری پرون و ولز می‌گوید، که شن و آب اقیانوس بزرگ را ترکیب کردند تا جهان را بسازند. اما سپس ولز گاوهای پرون را دزدید و از آن زمان آن دو در ستیز بوده‌اند! دومی از دو کبوتر بر درخت جهان می‌گوید که سنگ‌های آبی، شن نرم، و آب اقیانوس ازلی را ترکیب کردند تا جهان را بسازند."/>
+    <string id="be_temple_slavic_answer_3" text="هیچ‌کس واقعاً نمی‌داند جز کسانی که آنان را دیده‌اند و تصاویر را در معبد درونی می‌تراشند، که اجازه دیدن آن را نداری. با این حال می‌توان از برخی از بت‌های سنگی بزرگ بی‌چهره بازدید کرد، جایی که می‌توانی هدایایی تقدیم کنی یا روی یکی بنشینی تا شفا یابی. یافتنشان آسان است، آن‌ها شبیه قارچ‌های غول‌پیکر هستند…"/>
+    <string id="be_temple_slavic_description_1" text="ما خدایان بسیاری داریم، سرآمدشان پرون، خدای آسمان‌ها و درخت جهان، و ولز، خدای جهان زیرین و جادو هستند. دو خدای اصلی دیگر موکوش، ایزدبانوی آب و باروری، و لادا، ایزدبانوی جنگ هستند. دیگر خدایان ما دازبوگ، خدای خورشید، سواروگ، خدای آتش و فلزکاری، و بسیاری دیگر هستند."/>
+    <string id="be_temple_slavic_description_2" text="ما معابد خود را به‌درستی می‌سازیم، بر سکوهایی با پایه‌های بلند بر فراز تپه‌ها یا در محل تلاقی رودها برافراشته می‌شوند. آن‌ها را کانتینا می‌نامند زیرا خانه‌های خدایان هستند. دیگر مکان‌های مقدس ما در چشمه‌ها و بیشه‌های مقدس یافت می‌شوند."/>
+    <string id="be_temple_slavic_description_3" text="تنها کاهنان ما اجازه دیدن خدایان ما را دارند، اما همه در ضیافت‌های آیینی و قربانی‌هایی که در کانتینا برگزار می‌شود شرکت می‌کنند."/>
+    <string id="be_temple_slavic_question_1" text="آیا پرستندگان ایمان شما بسیارند؟"/>
+    <string id="be_temple_slavic_question_2" text="به نظر شما جهان چگونه به وجود آمد؟"/>
+    <string id="be_temple_slavic_question_3" text="خدایان شما چه شکلی هستند؟"/>
+    <string id="be_temple_tengrism_answer_1" text="وقتی می‌میری و با ارلیک به جهان زیرین می‌روی، تنگری روحت را می‌گیرد و تو را به زندگی بازمی‌گرداند. در حالی که روحت ممکن است دوباره متولد شود، روح شخصیت تو برای همیشه به طبیعت می‌پیوندد، به همین دلیل هر تجسم تو متفاوت است."/>
+    <string id="be_temple_tengrism_answer_2" text="همه مکان‌های مقدس ما وقف آسمان باز بزرگ و تنگری است که بر ما نظارت دارد. به همین دلیل معابد کوچک ما در دشت‌های باز مانند این قرار دارند. اما مقدس‌ترین مکان‌های ما بر بلندترین کوه‌ها هستند، از جمله قله خود تنگری در دور دست شرق."/>
+    <string id="be_temple_tengrism_answer_3" text="شمنان ما ما را در قربانی کردن حیوانات رهبری می‌کنند و جادو و پیشگویی انجام می‌دهند تا نشانه‌های آینده و راهنمایی از تنگری دریافت کنند."/>
+    <string id="be_temple_tengrism_description_1" text="تنگری خدای بزرگ آسمان ماست، که کردار آنیلیکی را مقرر می‌کند. او جهان را آفرید و از طریق درخت جهان به ما زندگی بخشید، در حالی که ارلیک بر مردگان و جهان زیرین ریاست دارد. ما خدایان و ایزدبانوان دیگری نیز داریم، اما آنان در طول سال‌ها کم‌اهمیت‌تر شده‌اند، و بسیاری دیگر هیچ‌یک از آنان را نمی‌پرستند جز تنگری و ارلیک."/>
+    <string id="be_temple_tengrism_description_2" text="ما معتقدیم سه جهان وجود دارد: آسمان‌ها و فلک، زمین، و جهان زیرین. شمنان ما، که کام نامیده می‌شوند، می‌توانند با پیشگویی و قربانی بین آن‌ها ارتباط برقرار کنند. درخت جهان همه آن‌ها را به هم متصل می‌کند، جایی که عقاب دو سر ساموریک بر جهان نظارت دارد، در حالی که ارلیک از درخت بالا می‌خزد تا سعی کند قدرتش را بدزدد."/>
+    <string id="be_temple_tengrism_description_3" text="ما معتقدیم هر شخص سه روح دارد: روحی که نیرو می‌بخشد، روحی که دوباره متولد می‌شود، و روح شخصیت."/>
+    <string id="be_temple_tengrism_question_1" text="تناسخ چگونه کار می‌کند؟"/>
+    <string id="be_temple_tengrism_question_2" text="مکان‌های مقدس شما چگونه‌اند؟"/>
+    <string id="be_temple_tengrism_question_3" text="دین خود را چگونه انجام می‌دهید؟"/>
+    <string id="be_temple_zoroastrian_answer_1" text="ما راه اندیشه نیک، گفتار نیک و کردار نیک را دنبال می‌کنیم. ما از حقیقت، پاکی و تمام آفرینش اهورامزدا محافظت می‌کنیم. ما زرتشت را به‌عنوان پیامبری که اهورامزدا برای راهنمایی ما فرستاده است گرامی می‌داریم."/>
+    <string id="be_temple_zoroastrian_answer_2" text="اوستاها شامل دعاها، سرودها و آموزه‌های مقدسی هستند که مؤمنان را در نبرد میان خوبی و بدی راهنمایی می‌کنند."/>
+    <string id="be_temple_zoroastrian_answer_3" text="ما نظم الهی پادشاهی را حفظ می‌کنیم و به فرمانروایانی که از قانون مقدس دفاع می‌کنند مشورت می‌دهیم. روحانیون ما از سنت‌ها، متون مقدس و رسوم مردمان ما محافظت می‌کنند."/>
+    <string id="be_temple_zoroastrian_description_1" text="من به اهورامزدا، آفریننده خرد و نظم، خدمت می‌کنم. ایمان ما می‌آموزد که هر شخص باید از طریق کردار خود میان حقیقت و دروغ یکی را برگزیند."/>
+    <string id="be_temple_zoroastrian_description_2" text="ما آتش مقدس را گرامی می‌داریم، نمادی از پاکی و حضور الهی، و کلمات کهن اوستا، متون مقدس ما را تلاوت می‌کنیم. از طریق دعاها و آیین‌هایمان، هماهنگی را در آفرینش حفظ می‌کنیم."/>
+    <string id="be_temple_zoroastrian_description_3" text="ایمان ما می‌آموزد که هر شخص باید از طریق اندیشه، گفتار و کردار خود میان خوبی و بدی یکی را برگزیند. ما معتقدیم اهورامزدا روزی نظم کامل جهان را بازمی‌گرداند."/>
+    <string id="be_temple_zoroastrian_question_1" text="باورها و ارزش‌های اصلی این دین چیست؟"/>
+    <string id="be_temple_zoroastrian_question_2" text="آموزه‌های متون مقدس شما چیست؟"/>
+    <string id="be_temple_zoroastrian_question_3" text="این دین چه نقشی در جامعه و سیاست دارد؟"/>
+    <string id="str_adjective_for_culture.alanian" text="آلانی"/>
+    <string id="str_adjective_for_culture.armenian" text="ارمنی"/>
+    <string id="str_adjective_for_culture.bosporan" text="بسفری"/>
+    <string id="str_adjective_for_culture.burgundian" text="بورگوندی"/>
+    <string id="str_adjective_for_culture.caucasian" text="قفقازی"/>
+    <string id="str_adjective_for_culture.eastroman" text="روم شرقی"/>
+    <string id="str_adjective_for_culture.frankish" text="فرانکی"/>
+    <string id="str_adjective_for_culture.gothic" text="گوتی"/>
+    <string id="str_adjective_for_culture.hibernian" text="هیبرنیایی"/>
+    <string id="str_adjective_for_culture.kushan" text="کوشانی"/>
+    <string id="str_adjective_for_culture.lakhmid" text="لخمی"/>
+    <string id="str_adjective_for_culture.langobard" text="لانگوباردی"/>
+    <string id="str_adjective_for_culture.marcomannic" text="مارکومانی"/>
+    <string id="str_adjective_for_culture.nordic" text="نوردیک"/>
+    <string id="str_adjective_for_culture.quadian" text="کوادی"/>
+    <string id="str_adjective_for_culture.salihid" text="صالحی"/>
+    <string id="str_adjective_for_culture.sarmatian" text="سرمتی"/>
+    <string id="str_adjective_for_culture.sassanid" text="ساسانی"/>
+    <string id="str_adjective_for_culture.saxon" text="ساکسونی"/>
+    <string id="str_adjective_for_culture.tanukhid" text="تنوخی"/>
+    <string id="str_adjective_for_culture.vandal" text="وندالی"/>
+    <string id="str_adjective_for_culture.westroman" text="روم غربی"/>
+    <string id="str_adjective_for_culture.xionite" text="خیونی"/>
+    <string id="str_crafting_template.TWB_Javelin" text="زوبین"/>
+    <string id="str_culture_description.armenian" text="ارمنی‌ها مردمی هستن که انگار برای بزرگی سرنوشتشون نوشته شده، اما&#xA;دخالت بیگانه‌ها و فرمانرواهای ضعیف مدام جلوشون رو گرفتن. سرزمینشون&#xA;زمانی زیر فرمان هخامنشی‌ها، سلوکی‌ها، رومی‌ها و اشکانی‌ها بود و حالا&#xA;بین روم شرقی و ساسانی‌ها دست‌به‌دست می‌شه. بعد از ترور شاه پاپ،&#xA;رومی‌ها کنترل کشور رو به دست گرفتن و خیلی‌ها می‌ترسن اون رو به یک استان&#xA;رومی تبدیل کنن. با این حال، نخستین ملت مسیحی جهان هنوز باور داره&#xA;که سرنوشت بزرگش در انتظارشه."/>
+    <string id="str_culture_description.bosporan" text="پادشاهی بسفر آخرین بازماندهٔ دولت‌شهرهای یونانی و امپراتوری بزرگ&#xA;مهرداد پونتوسه. این پادشاهی به‌عنوان دولت دست‌نشاندهٔ روم استقلالش رو&#xA;حفظ کرده. فرهنگش آمیزه‌ای از سنت‌های سرمتی، هلنیستی و رومیه و نیروهاش&#xA;هم با همین شیوه‌های گوناگون با گروتونگی‌ها و آلان‌های مهاجم می‌جنگن.&#xA;اون‌ها که از هجوم تازه‌واردهای ناشناس شرق دور فرار می‌کنن، دنبال سرپناه&#xA;و سرزمین تازه‌ان و می‌خوان بسفری‌ها رو از جای خودشون بیرون برونن."/>
+    <string id="str_culture_description.burgundian" text="بورگوندی‌ها زمانی برای رومی‌ها ناشناخته بودن. اون‌ها از اعماق ژرمانیا&#xA;در آن‌سوی البه به نزدیکی سرچشمهٔ رود نکار کوچ کردن و بخشی از خلأ&#xA;به‌جامونده از عقب‌نشینی روم از آگری دکوماتس رو پر کردن. بورگوندی‌ها&#xA;متحد نیستن و با همسایه‌های فرانک، آلمانی، سوئبی و وندالشون درآمیختن.&#xA;سرزمینشون در شرق تا مرز گوت‌ها می‌رسه، اما فشار مهاجرت کم‌کم&#xA;اون‌ها رو به سمت غرب می‌رونه."/>
+    <string id="str_culture_description.caucasian" text="کولخیس باستان در سراسر دنیای یونانی و رومی به جایگاه پشم زرین معروف&#xA;بود، هرچند مردمش اون رو اگریسی می‌نامیدن. کولخیس مدت‌ها پیش فروپاشید&#xA;و پادشاهی لازیکا جاش رو گرفت. کنار اون کارتلی قرار داره؛ سرزمینی که&#xA;رومی‌ها ایبریا می‌نامنش و بیشتر از همسایه‌اش کولخیس دوام آورده.&#xA;سرانجام آران رو داریم که زیر فرمان ساسانی‌هاست، اما می‌خواد قلمروش رو&#xA;تا آن‌سوی رود کورا گسترش بده."/>
+    <string id="str_culture_description.frankish" text="بیش از یک قرن پیش، بروکتری‌ها، کائوکی‌ها، کاماوی‌ها و چند اتحاد دیگه&#xA;کم‌کم جابه‌جا شدن و با هم مردم تازه‌ای ساختن: فرانک‌ها. فرانک‌ها مثل&#xA;همسایه‌های آلمانی‌شون یک ملت یکپارچه نیستن و از چند جنگ‌سالار و&#xA;ناحیه‌های متعدد تشکیل شدن. یک دهه پیش به گال حملهٔ بزرگی کردن و بعضی&#xA;از اون‌ها به‌عنوان فودراتی در آن‌سوی راین ساکن شدن. با این حال، این&#xA;رهبرهای ناسازگار شاید دوباره متحد بشن و پادشاهی خودشون رو بسازن."/>
+    <string id="str_culture_description.gothic" text="گوت‌ها مردمان گوناگونی رو در بر می‌گیرن: ترونگی‌ها در دامنهٔ کارپات،&#xA;وزی‌ها در جنگل‌های نزدیک و گروتونگی‌ها در استپ‌های پونتیک. فشار همسایه‌های&#xA;آلان، ترونگی‌ها و گروتونگی‌ها رو به طرف دانوب رونده و اون‌ها هر روز بیشتر&#xA;به توافق با رومی‌ها نیاز دارن. اتحادهاشون داره از هم می‌پاشه و ذخیرهٔ غذا&#xA;کم می‌شه؛ این استیصال به‌زودی ممکنه به انفجار برسه."/>
+    <string id="str_culture_description.hibernian" text="حدود یک قرن پیش، گائل‌های اولستر و هبریدها از سرزمینشون فراتر رفتن،&#xA;به سواحل آرگیل یورش بردن و اونجا ساکن شدن. رومی‌ها اون‌ها رو اسکوت&#xA;می‌نامن. «توطئهٔ بزرگ بربری» اخیر پیروزی‌هایی فراتر از تصورشون به بار&#xA;آورد، هرچند رومی‌ها سرانجام از بریتانیا عقبشون راندن. حالا که قدرت&#xA;روم و پیکت‌ها در جزیره رو به کاهشه، فرصتی پیش اومده تا اسکوت‌ها&#xA;پادشاهی خودشون رو بسازن."/>
+    <string id="str_culture_description.kushan" text="نیاکان کوشانی‌ها روزگاری پادشاهی هلنیستی باختر رو سرنگون کردن و&#xA;امپراتوری بزرگ کوشان رو ساختن. اما در صد سال اخیر، ساسانی‌ها و رقبای&#xA;شرق‌تر بخش‌هایی از سرزمینشون رو گرفتن. قلمرو کوشانی‌ها به ناحیهٔ کوچکی&#xA;رسید که به‌عنوان دست‌نشانده بر اون حکومت می‌کردن؛ خیونی‌ها هم همون&#xA;ناحیه رو ازشون گرفتن. آخرین شاه کوشان، کیپونادا، و مردم باقی‌مونده‌اش&#xA;حالا باید به دست‌نشاندگی قدرت‌های بزرگ‌تر بسنده کنن."/>
+    <string id="str_culture_description.lakhmid" text="لخمی‌ها رقیب قبیله‌های عرب وفادار به روم هستن و بیشترشون هنوز به&#xA;باورهای بت‌پرستانه پایبندن. شاه کنونی، امرؤالقیس دوم، با سرکوب شورش‌ها&#xA;به بی‌رحمی معروف شده؛ بعضی از این شورش‌ها رو مسیحیان لخمی برپا کردن.&#xA;با اینکه پادشاهی لخمی دست‌نشاندهٔ ساسانی‌هاست، خودمختاری و نفوذ سیاسی&#xA;زیادی داره. بعضی‌ها زیر لب می‌گن وقتش رسیده المناذره از فرمانروایان&#xA;پارسی خودشون جدا بشن."/>
+    <string id="str_culture_description.langobard" text="لانگوباردها، یا مردمان «ریش‌بلند»، زمانی در اعماق ژرمانیا، پایین‌تر از&#xA;یوتلاند و کنار رود البه زندگی می‌کردن. بعد در امتداد رود به سمت مرز&#xA;روم کوچ کردن. سرزمینشون پشت همسایه‌های بورگوندی، کوادی و مارکومان&#xA;قرار داره و گاهی در جنگ اون‌ها علیه رومی‌ها شرکت می‌کنن، اما هنوز&#xA;جایگاه متمایزی برای خودشون به دست نیاوردن. اگه بتونن متحد بشن،&#xA;شاید روزی به قدرت بزرگی تبدیل بشن."/>
+    <string id="str_culture_description.marcomannic" text="در روزگار آگوستوس، مارکومان‌ها بزرگ‌ترین اتحاد ژرمنی بودن. اون‌ها به&#xA;فرمان شاه ماروبودوئوس بر همسایه‌های سوئبی‌شون در بایوهاموم حکومت&#xA;می‌کردن و جامعه‌ای طبقاتی داشتن. در زمان مارکوس اورلیوس، طی جنگ‌های&#xA;چندده‌سالهٔ مارکومانی، رومی‌ها رو به چالش کشیدن. اما دخالت‌های پیاپی&#xA;روم اتحادشون رو از هم پاشید و حالا تنها سایه‌ای از قدرت گذشته‌شون&#xA;باقی مونده."/>
+    <string id="str_culture_description.nordic" text="قبیله‌های نوردیک قرن‌ها در سواحل دریای شمال تجارت و غارت کردن.&#xA;آنگل‌ها و یوت‌ها به فلزکاری ظریف و قربانی‌های مردابی معروفن و از&#xA;جایگاهشون در شبه‌جزیرهٔ یوتلاند راضی‌ان. خویشاوندان دانمارکی‌شون&#xA;جزیره‌های کاتگات رو در اختیار دارن و قبیله‌های گیت بر اسکاندزا حکومت&#xA;می‌کنن. با ضعیف شدن قدرت روم در بریتانیا، شاید آنگل‌ها همراه برادران&#xA;ساکسونشون برای یافتن زمین حاصلخیز از دریا بگذرن و یوتلاند رو در برابر&#xA;دانمارکی‌های مهاجم بی‌دفاع بذارن."/>
+    <string id="str_culture_description.quadian" text="کوادی‌ها قدرت قدیمیشون رو حفظ کردن و از سایهٔ همسایه‌های مارکومان&#xA;بیرون اومدن. رومی‌ها تازگی در قلمرو اون‌ها، در آن‌سوی دانوب، شروع به&#xA;ساخت قلعه کردن و حالا رومی‌ای به نام مارسلیانوس شاه گابینیوس رو کشته.&#xA;جنگ آشکار شده و کوادی‌ها می‌خوان از رومی‌های آن‌سوی رود انتقام بگیرن؛&#xA;پانونیا هم آمادهٔ تصرف به نظر می‌رسه."/>
+    <string id="str_culture_description.salihid" text="امپراتوری پالمیرا این قبیلهٔ عرب رو به دنیای روم معرفی و اون‌ها رو در&#xA;مرز روم شرقی و عربستان ساکن کرد. بعد از آرام شدن پالمیرا، صالحی‌ها&#xA;همون‌جا موندن و در نهایت مثل تنوخی‌ها به فودراتی عرب روم تبدیل شدن.&#xA;اون‌ها مسیحی هم شدن و فعلاً فقط یکی از گروه‌های فودراتی هستن. اما&#xA;اگه فرصت مناسبی پیش بیاد، صالحی‌ها آماده‌ان پیشرفت کنن و&#xA;چشم‌اندازهای بهتری برای خودشون بسازن."/>
+    <string id="str_culture_description.sarmatian" text="سرمتی‌ها گروه بزرگی از مردمان هندوایرانی‌زبان هستن و نزدیک هشت قرنه&#xA;که در استپ‌های اوراسیا زندگی می‌کنن. اون‌ها به نیزه‌داری و تیراندازی&#xA;سواره معروفن و معتبرترین پادشاهی‌هاشون، یعنی پادشاهی‌های&#xA;یازیگ‌ها و روکسولانی‌ها در حاشیهٔ پانونیای رومی هستن. حالا سرمتی‌ها&#xA;درگیر اختلاف کوادی‌ها و والنتینیان شدن و جنگ دشواری با روم&#xA;پیش رو دارن."/>
+    <string id="str_culture_description.sassanid" text="ایرانشهر، همون سرزمینی که یونانی‌ها «پارس» می‌نامیدن، حالا در عصر&#xA;طلایی خودشه. شاپور دوم که خیلی زود لقب «بزرگ» گرفت، نظام‌های اداری‌ای&#xA;برپا کرده که آیندهٔ روشنی برای مردم زیر فرمان وارثان ساسان نوید می‌ده.&#xA;هرچند شاهی که از همه بیشتر سلطنت کرده به سال‌های پایانی زندگیش نزدیک&#xA;می‌شه و ساسانی‌ها با مهاجمان و دست‌نشانده‌های سرکش روبه‌رو هستن،&#xA;ظاهراً چیزی نمی‌تونه جلو پیشرفت و شکوفاییشون رو بگیره."/>
+    <string id="str_culture_description.saxon" text="در سرزمین کائوکی‌ها و کاماوی‌های باستان، اتحاد تازه‌ای پا گرفته تا با&#xA;همسایه‌های فرانک و فریزی رقابت کنه. ساکسون‌ها با یورش در کانال مانش،&#xA;اتحاد با ماگننتیوس غاصب و بهره‌برداری از آشوب «توطئهٔ بزرگ بربری»&#xA;برای خودشون اسم‌ورسمی به هم زدن. حالا که با فرانک‌های قدرتمند در جنگن،&#xA;خیلی‌هاشون ناچارن آن‌سوی دریا، در بریتانیای رومی، دنبال&#xA;سرزمین تازه بگردن."/>
+    <string id="str_culture_description.tanukhid" text="تنوخی‌ها حدود صد سال پیش دنبال شاه بزرگشون، جذیمه، از صحرای عربستان&#xA;بیرون اومدن. بعدتر در مرزهای روم شرقی ساکن شدن و به‌عنوان نخستین&#xA;فودراتی عرب به روم سوگند وفاداری خوردن. حالا که التنوخیون از مهم‌ترین&#xA;فودراتی‌های عرب روم هستن، جایگاه و وظیفه‌شون رو جدی می‌گیرن. اون‌ها&#xA;حتی مسیحی شدن و برای ایمانشون می‌جنگن؛ اگر رهبران امپراتوری به بدعت&#xA;بیفتن، ممکنه علیه همون رومی‌هایی قیام کنن که بهشون وفادارن."/>
+    <string id="str_culture_description.vandal" text="وندال‌ها زمانی مردمانی به نام لوگیی بودن و کنار ویستولا، در شمال&#xA;کوادی‌ها زندگی می‌کردن. حالا در دره‌های میان دامنه‌های کارپات ساکنن&#xA;و به دو گروه سیلینگی و آسدینگی تقسیم شدن. با اینکه کوهستان از سرزمینشون&#xA;محافظت می‌کنه، ورود گوت‌ها، هرول‌ها و گپیدها از شرق بهشون فشار میاره.&#xA;با ضعیف شدن خویشاوندان سوئبی‌شون، شاید وندال‌ها هم اگر فرصت پیدا کنن&#xA;راه غرب و قلمرو روم رو در پیش بگیرن."/>
+    <string id="str_culture_rich_name.alanian" text="آلانی"/>
+    <string id="str_culture_rich_name.armenian" text="ارمنی"/>
+    <string id="str_culture_rich_name.bosporan" text="بسفری"/>
+    <string id="str_culture_rich_name.burgundian" text="بورگوندی"/>
+    <string id="str_culture_rich_name.caucasian" text="قفقازی"/>
+    <string id="str_culture_rich_name.frankish" text="فرانکی"/>
+    <string id="str_culture_rich_name.gothic" text="گوتی"/>
+    <string id="str_culture_rich_name.hibernian" text="هیبرنیایی"/>
+    <string id="str_culture_rich_name.kushan" text="کوشانی"/>
+    <string id="str_culture_rich_name.lakhmid" text="لخمی"/>
+    <string id="str_culture_rich_name.langobard" text="لانگوباردی"/>
+    <string id="str_culture_rich_name.marcomannic" text="مارکومانی"/>
+    <string id="str_culture_rich_name.nordic" text="نوردیک"/>
+    <string id="str_culture_rich_name.quadian" text="کوادی"/>
+    <string id="str_culture_rich_name.salihid" text="صالحی"/>
+    <string id="str_culture_rich_name.sarmatian" text="سرمتی"/>
+    <string id="str_culture_rich_name.saxon" text="ساکسونی"/>
+    <string id="str_culture_rich_name.tanukhid" text="تنوخی"/>
+    <string id="str_culture_rich_name.vandal" text="وندالی"/>
+    <string id="str_culture_rich_name.xionite" text="خیونی"/>
+    <string id="str_player_father_name.alemannic" text="ساگیلدو"/>
+    <string id="str_player_father_name.bosporan" text="تاسیوس"/>
+    <string id="str_player_father_name.burgundian" text="ویسکلاموندوس"/>
+    <string id="str_player_father_name.caledonian" text="دویهین"/>
+    <string id="str_player_father_name.caucasian" text="اوشاگان"/>
+    <string id="str_player_father_name.frankish" text="سندولفوس"/>
+    <string id="str_player_father_name.gothic" text="آدالریک"/>
+    <string id="str_player_father_name.hibernian" text="براداخ"/>
+    <string id="str_player_father_name.hunnic" text="المینگیر"/>
+    <string id="str_player_father_name.kushan" text="ساداشکانا"/>
+    <string id="str_player_father_name.lakhmid" text="قابوس"/>
+    <string id="str_player_father_name.langobard" text="تراساریوس"/>
+    <string id="str_player_father_name.marcomannic" text="رودمیروس"/>
+    <string id="str_player_father_name.nordic" text="ویلبور"/>
+    <string id="str_player_father_name.quadian" text="اودموندوس"/>
+    <string id="str_player_father_name.salihid" text="اسامه"/>
+    <string id="str_player_father_name.sarmatian" text="مورداگوس"/>
+    <string id="str_player_father_name.sassanid" text="سروش"/>
+    <string id="str_player_father_name.saxon" text="اوسریک"/>
+    <string id="str_player_father_name.slavic" text="میرکو"/>
+    <string id="str_player_father_name.tanukhid" text="لیث"/>
+    <string id="str_player_father_name.vandal" text="گومادوس"/>
+    <string id="str_player_father_name.xionite" text="کاندیک"/>
+    <string id="str_player_mother_name.alemannic" text="اونگیلدا"/>
+    <string id="str_player_mother_name.bosporan" text="سیرانیس"/>
+    <string id="str_player_mother_name.burgundian" text="ابریل‌دی"/>
+    <string id="str_player_mother_name.caledonian" text="مویرگن"/>
+    <string id="str_player_mother_name.caucasian" text="وازکانوش"/>
+    <string id="str_player_mother_name.frankish" text="اینگونده"/>
+    <string id="str_player_mother_name.gothic" text="الدسیندا"/>
+    <string id="str_player_mother_name.hibernian" text="اثنه"/>
+    <string id="str_player_mother_name.hunnic" text="آرزو"/>
+    <string id="str_player_mother_name.kushan" text="ماهین"/>
+    <string id="str_player_mother_name.lakhmid" text="امیمه"/>
+    <string id="str_player_mother_name.langobard" text="فرونیلدی"/>
+    <string id="str_player_mother_name.marcomannic" text="تئودوریگا"/>
+    <string id="str_player_mother_name.nordic" text="برگوسوئید"/>
+    <string id="str_player_mother_name.quadian" text="رانیورگا"/>
+    <string id="str_player_mother_name.salihid" text="حوا"/>
+    <string id="str_player_mother_name.sarmatian" text="کوفارنیس"/>
+    <string id="str_player_mother_name.sassanid" text="پوروندخت"/>
+    <string id="str_player_mother_name.saxon" text="گرترودیس"/>
+    <string id="str_player_mother_name.slavic" text="لیوبا"/>
+    <string id="str_player_mother_name.tanukhid" text="راضیه"/>
+    <string id="str_player_mother_name.vandal" text="نرتوز"/>
+    <string id="str_player_mother_name.xionite" text="آیدانا"/>
+  </strings>
+</base>

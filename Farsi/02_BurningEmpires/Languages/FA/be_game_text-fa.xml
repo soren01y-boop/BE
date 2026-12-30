@@ -4,6 +4,45 @@
         <tag language="Farsi"/>
     </tags>
     <strings>
+        <string id="str_adjective_for_faction.alemannic" text="آلامانی" />
+        <string id="str_adjective_for_faction.caledonian" text="کالدونیایی" />
+        <string id="str_adjective_for_faction.hibernian" text="هیبرنیایی" />
+        <string id="str_adjective_for_faction.hunnic" text="هونی" />
+        <string id="str_adjective_for_faction.slavic" text="اسلاوی" />
+        <string id="str_culture_rich_name.eastroman" text="روم شرقی" />
+        <string id="str_faction_formal_name_for_culture.hibernian" text="قبایل هیبرنیایی" />
+        <string id="str_faction_informal_name_for_culture.hibernian" text="هیبرنیایی‌ها" />
+        <string id="str_faction_noble_name_with_title.alemannic" text="{?RULER.GENDER}بانوی قبیله{?}سرکرده قبیله{\?} {RULER.NAME}" />
+        <string id="str_faction_noble_name_with_title.hibernian" text="{?RULER.GENDER}بانوی قبیله{?}سرکرده قبیله{\?} {RULER.NAME}" />
+        <string id="str_faction_noble_name_with_title.hunnic" text="{?RULER.GENDER}بانوی قبیله{?}سرکرده قبیله{\?} {RULER.NAME}" />
+        <string id="str_faction_noble_name_with_title.slavic" text="{?RULER.GENDER}بانوی قبیله{?}سرکرده قبیله{\?} {RULER.NAME}" />
+        <string id="str_faction_official.alemannic" text="سرکرده قبیله" />
+        <string id="str_faction_official.alemannic_f" text="بانوی قبیله" />
+        <string id="str_faction_official.hibernian" text="سرکرده قبیله" />
+        <string id="str_faction_official.hibernian_f" text="بانوی قبیله" />
+        <string id="str_faction_official.hunnic" text="سرکرده قبیله" />
+        <string id="str_faction_official.hunnic_f" text="بانوی قبیله" />
+        <string id="str_faction_official.slavic" text="سرکرده قبیله" />
+        <string id="str_faction_official.slavic_f" text="بانوی قبیله" />
+        <string id="str_faction_ruler.alemannic" text="شاه" />
+        <string id="str_faction_ruler.alemannic_f" text="ملکه" />
+        <string id="str_faction_ruler.hibernian" text="شاه" />
+        <string id="str_faction_ruler.hibernian_f" text="ملکه" />
+        <string id="str_faction_ruler.hunnic" text="شاه" />
+        <string id="str_faction_ruler.hunnic_f" text="ملکه" />
+        <string id="str_faction_ruler.slavic" text="شاه" />
+        <string id="str_faction_ruler.slavic_f" text="ملکه" />
+        <string id="str_faction_ruler_name_with_title.alemannic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_name_with_title.hibernian" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_name_with_title.hunnic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_name_with_title.slavic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_term_in_speech.alemannic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_term_in_speech.hibernian" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_term_in_speech.hunnic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_faction_ruler_term_in_speech.slavic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+        <string id="str_neutral_term_for_culture.hibernian" text="هیبرنیایی‌ها" />
+        <string id="str_short_term_for_faction.hibernian" text="هیبرنیایی" />
+
         <string id="1Gr3wo1m" text="من آهنگر بودم. همون‌طور که می‌بینی، مرد درشت‌هیکل و قوی‌ای هستم... توی کارم هم خوب بودم. یه مغازه خوب توی خیابون اصلی شهرمون داشتم. کمی پول پس‌انداز کردم و به فکر افتادم دختری پیدا کنم و باهاش ازدواج کنم."/>
         <string id="1m492a26b" text="نودم"/>
         <string id="1m492a6b" text="هفتادم"/>
@@ -362,7 +401,7 @@
         <string id="bc02S4A" text="پنجاه و یکم"/>
         <string id="bDidH1Pu" text="کسی که اون کار رو می‌کنه آدم پستیه، ولی کسی که بهش فخر می‌فروشه از اون هم بدتره."/>
         <string id="bE3LXxhw" text="آره... همه‌اش رو می‌تونم برات تعریف کنم."/>
-        <string id="BEHistoricalWandererRosterErrorBody" text="همراهان تاریخی مورد انتظار: {EXPECTED_COUNT}&amp;#xA;با موفقیت تولیدشده یا از قبل موجود: {GENERATED_COUNT}&amp;#xA;به دلیل خطاها رد‌شده: {FAILED_COUNT}&amp;#xA;&amp;#xA;{ISSUES}&amp;#xA;&amp;#xA;همراهان تاریخی معتبر به طور عادی ساخته شدند. قالب‌های رد‌شده به عنوان کامل علامت‌گذاری نشدند؛ داده‌های آنها را اصلاح کنید و ذخیره را دوباره بارگذاری کنید تا دوباره تلاش شود."/>
+        <string id="BEHistoricalWandererRosterErrorBody" text="همراهان تاریخی مورد انتظار: {EXPECTED_COUNT}&#xA;با موفقیت تولیدشده یا از قبل موجود: {GENERATED_COUNT}&#xA;به دلیل خطاها رد‌شده: {FAILED_COUNT}&#xA;&#xA;{ISSUES}&#xA;&#xA;همراهان تاریخی معتبر به طور عادی ساخته شدند. قالب‌های رد‌شده به عنوان کامل علامت‌گذاری نشدند؛ داده‌های آنها را اصلاح کنید و ذخیره را دوباره بارگذاری کنید تا دوباره تلاش شود."/>
         <string id="BEHistoricalWandererRosterErrorTitle" text="فهرست همراهان تاریخی نمی‌توانست کامل شود"/>
         <string id="BEHistoricalYazdegerdBackstory" text="..."/>
         <string id="BEHistoricalYazdegerdCompany" text="∙بهرام (برادر)"/>
@@ -373,24 +412,24 @@
         <string id="BEHistoricalYazdegerdGoal05" text="ازدواج با شوشاندخت"/>
         <string id="BEHistoricalYazdegerdGoal06" text="پرورش سه پسر: شاپور چهارم، بهرام گور و نرسی"/>
         <string id="BEHistoricalYazdegerdGoal07" text="شاهنشاه شدن"/>
-        <string id="BEHistoricalYazdegerdGoals" text="∙خدمت به امپراتوری ساسانی&amp;#xA; ∙مقاومت در برابر تهاجمات خیونی و هونی&amp;#xA; ∙تصرف بخش شرقی ارمنستان&amp;#xA; ∙حفظ روابط صلح‌آمیز با روم&amp;#xA; ∙ازدواج با شوشاندخت&amp;#xA; ∙پرورش سه پسر: شاپور چهارم، بهرام گور و نرسی&amp;#xA; ∙شاهنشاه شدن"/>
+        <string id="BEHistoricalYazdegerdGoals" text="∙خدمت به امپراتوری ساسانی&#xA; ∙مقاومت در برابر تهاجمات خیونی و هونی&#xA; ∙تصرف بخش شرقی ارمنستان&#xA; ∙حفظ روابط صلح‌آمیز با روم&#xA; ∙ازدواج با شوشاندخت&#xA; ∙پرورش سه پسر: شاپور چهارم، بهرام گور و نرسی&#xA; ∙شاهنشاه شدن"/>
         <string id="BEOrdinalNumber80" text="هشتادم"/>
-        <string id="BEQuestCharacterCancelBody" text="Burning Empires یک مأموریت بومی آسیب‌دیده را قبل از آنکه بتواند شخصیت وظیفه نامعتبری ایجاد کند لغو کرد.&amp;#xA;&amp;#xA;مأموریت: {QUEST_TYPE} ({QUEST_ID})&amp;#xA;سکونتگاه هدف: {SETTLEMENT_ID}&amp;#xA;داده مرتبط: {RELATED_ID}&amp;#xA;دلیل: {REASON}&amp;#xA;&amp;#xA;قالب‌های XML شخصیت-مأموریت BE را بررسی کنید و تأیید کنید که این DLL با Bannerlord 1.4.7 مطابقت دارد."/>
-        <string id="BEQuestCharacterCancelLog" text="این مأموریت لغو شد زیرا انتخاب شخصیت وظیفه فرهنگی Burning Empires آن نمی‌توانست به طور ایمن بارگذاری شود. دلیل: {REASON}"/>
+        <string id="BEQuestCharacterCancelBody" text="Burning Empires یک مأموریت اصلیِ بازی را لغو کرد تا از ساخته‌شدن شخصیتی با قالب نامعتبر جلوگیری کند.&#xA;&#xA;نوع مأموریت: {QUEST_TYPE} ({QUEST_ID})&#xA;سکونتگاه هدف: {SETTLEMENT_ID}&#xA;دادهٔ مرتبط: {RELATED_ID}&#xA;دلیل: {REASON}&#xA;&#xA;قالب‌های XML شخصیت‌های مأموریت در BE را بررسی کنید و مطمئن شوید این DLL با Bannerlord 1.4.7 سازگار است."/>
+        <string id="BEQuestCharacterCancelLog" text="این مأموریت لغو شد، چون انتخاب قالب فرهنگیِ شخصیت مأموریت در Burning Empires با اطمینان بارگذاری نشد. دلیل: {REASON}"/>
         <string id="BEQuestCharacterCancelTitle" text="مأموریت لغو شد: داده شخصیت نامعتبر"/>
-        <string id="BEQuestCharacterFallbackBody" text="Burning Empires نتوانست از قالب شخصیت وظیفه انتخاب‌شده از جمعیت استفاده کند، بنابراین این وظیفه جدید از یک جایگزین قالب BE ایمن استفاده کرد.&amp;#xA;&amp;#xA;مأموریت: {QUEST_TYPE} ({QUEST_ID})&amp;#xA;سکونتگاه هدف: {SETTLEMENT_ID}&amp;#xA;قالب درخواستی: {REQUESTED_TEMPLATE_ID}&amp;#xA;قالب انتخاب‌شده: {SELECTED_TEMPLATE_ID}&amp;#xA;دلیل: {REASON}&amp;#xA;&amp;#xA;داده جمعیت سکونتگاه و قالب‌های XML شخصیت-مأموریت be_* منطبق را بررسی کنید."/>
+        <string id="BEQuestCharacterFallbackBody" text="Burning Empires نتوانست از قالب شخصیت مأموریتی که بر اساس فرهنگ جمعیت انتخاب شده بود استفاده کند؛ بنابراین برای این مأموریت از یک قالب جایگزینِ امن در BE استفاده شد.&#xA;&#xA;نوع مأموریت: {QUEST_TYPE} ({QUEST_ID})&#xA;سکونتگاه هدف: {SETTLEMENT_ID}&#xA;قالب درخواستی: {REQUESTED_TEMPLATE_ID}&#xA;قالب انتخاب‌شده: {SELECTED_TEMPLATE_ID}&#xA;دلیل: {REASON}&#xA;&#xA;داده‌های جمعیت سکونتگاه و قالب‌های XML متناظرِ شخصیت مأموریت با پیشوند be_* را بررسی کنید."/>
         <string id="BEQuestCharacterFallbackTitle" text="جایگزین داده شخصیت مأموریت"/>
-        <string id="BEQuestCharacterReasonBehaviorUnavailable" text="رفتار کمپین شخصیت-مأموریت BE برای این کمپین ثبت نشده است."/>
-        <string id="BEQuestCharacterReasonMissingSavedSelection" text="مأموریت فعال هیچ انتخاب قالب BE ذخیره‌شده‌ای ندارد. مأموریت‌های فعال ایجادشده قبل از این ویژگی به طور عمدی منتقل نمی‌شوند."/>
-        <string id="BEQuestCharacterReasonNativeTemplateMissing" text="نه فرهنگ انتخاب‌شده از جمعیت و نه فرهنگ بومی سکونتگاه هدف، قالب شخصیت-مأموریت BE منطبقی ندارند."/>
-        <string id="BEQuestCharacterReasonPoacherRosterMigrationFailed" text="ورودی ثابت فهرست شکارچیان غیرقانونی بومی نمی‌توانست بدون از دست دادن وضعیت فهرست به قالب BE ذخیره‌شده منتقل شود."/>
+        <string id="BEQuestCharacterReasonBehaviorUnavailable" text="رفتار کمپینِ مربوط به شخصیت‌های مأموریت BE برای این کارزار ثبت نشده است."/>
+        <string id="BEQuestCharacterReasonMissingSavedSelection" text="برای این مأموریت فعال، هیچ انتخاب ذخیره‌شده‌ای برای قالب BE وجود ندارد. مأموریت‌هایی که پیش از اضافه‌شدن این قابلیت آغاز شده‌اند، عمداً به این سیستم منتقل نمی‌شوند."/>
+        <string id="BEQuestCharacterReasonNativeTemplateMissing" text="نه برای فرهنگ انتخاب‌شده از جمعیت و نه برای فرهنگ اصلیِ سکونتگاه هدف، قالب متناظری برای شخصیت مأموریت در BE پیدا نشد."/>
+        <string id="BEQuestCharacterReasonPoacherRosterMigrationFailed" text="ورودی ثابتِ فهرست شکارچیان غیرمجازِ بازی اصلی را نمی‌شد بدون از دست رفتن وضعیت فهرست، به قالب ذخیره‌شدهٔ BE منتقل کرد."/>
         <string id="BEQuestCharacterReasonPopulationUnavailable" text="سکونتگاه هدف هیچ سابقه جمعیت فرهنگی مثبت قابل استفاده‌ای ندارد."/>
-        <string id="BEQuestCharacterReasonSampledTemplateMissing" text="فرهنگ انتخاب‌شده از جمعیت سکونتگاه هدف هیچ قالب شخصیت-مأموریت BE منطبقی ندارد."/>
-        <string id="BEQuestCharacterReasonSpySelectedIdentityMismatch" text="هویت جاسوس محترم ذخیره‌شده با انتخاب قالب BE ذخیره‌شده این مأموریت مطابقت ندارد."/>
+        <string id="BEQuestCharacterReasonSampledTemplateMissing" text="برای فرهنگ انتخاب‌شده از جمعیتِ سکونتگاه هدف، هیچ قالب متناظری برای شخصیت مأموریت در BE وجود ندارد."/>
+        <string id="BEQuestCharacterReasonSpySelectedIdentityMismatch" text="هویت ذخیره‌شدهٔ جاسوس با قالب BE ذخیره‌شده برای این مأموریت مطابقت ندارد."/>
         <string id="BEQuestCharacterReasonSpySuspectReplacementFailed" text="فهرست مظنونان بومی دقیقا شامل یک ورودی شناخته‌شده مدعی محترم نبود."/>
-        <string id="BEQuestCharacterReasonStoredTemplateMissing" text="شناسه دقیق قالب BE ذخیره‌شده توسط این مأموریت دیگر وجود ندارد یا به دسته شخصیت-مأموریت اشتباهی تعلق دارد."/>
-        <string id="BEQuestCharacterReasonTemplateFamilyMissing" text="هیچ قالب BE برای این دسته شخصیت-مأموریت و سختی وجود ندارد."/>
-        <string id="BEQuestCharacterReasonVersionContractMismatch" text="روش مأموریت پشتیبانی‌شده Bannerlord 1.4.7 دیگر دقیقا شامل یک جستجوی قالب شخصیت شناخته‌شده نیست."/>
+        <string id="BEQuestCharacterReasonStoredTemplateMissing" text="شناسهٔ دقیق قالب BE که برای این مأموریت ذخیره شده، دیگر وجود ندارد یا به دستهٔ نادرستی از شخصیت‌های مأموریت تعلق دارد."/>
+        <string id="BEQuestCharacterReasonTemplateFamilyMissing" text="برای این دسته از شخصیت‌های مأموریت و این درجهٔ سختی، هیچ قالبی در BE وجود ندارد."/>
+        <string id="BEQuestCharacterReasonVersionContractMismatch" text="روش پشتیبانی‌شدهٔ ساخت مأموریت در Bannerlord 1.4.7 دیگر دقیقاً یک فراخوانیِ شناخته‌شده برای جست‌وجوی قالب شخصیت ندارد."/>
         <string id="BEWandererBackstoryD1_alanian" text="در هر صورت دشمن بر ما فرود آمد، و میزبان آلانی پراکنده شد. چندان مایل نیستم به چنین اوباشی بپیوندم، اما اگر سردار دیگری به قدری لطف داشته باشد که مرا بپذیرد، خوشحال می‌شوم شکوه خود را در خدمت او افزون کنم."/>
         <string id="BEWandererBackstoryD1_alemannic" text="در هر صورت دشمن بر ما فرود آمد، و میزبان آلامانی پراکنده شد. چندان مایل نیستم به چنین اوباشی بپیوندم، اما اگر سردار دیگری به قدری لطف داشته باشد که مرا بپذیرد، خوشحال می‌شوم شکوه خود را در خدمت او افزون کنم."/>
         <string id="BEWandererBackstoryD1_armenian" text="در هر صورت دشمن بر ما فرود آمد، و میزبان ارمنی پراکنده شد. چندان مایل نیستم به چنین اوباشی بپیوندم، اما اگر سردار دیگری به قدری لطف داشته باشد که مرا بپذیرد، خوشحال می‌شوم شکوه خود را در خدمت او افزون کنم."/>
@@ -1128,5 +1167,233 @@
         <string id="xSKbicft" text="فرض کن مردی هست که جونت رو نجات می‌ده و ضربه‌ای رو به‌جای تو تحمل می‌کنه. بهش فخر نمی‌فروشه و به کسی هم نمی‌گه؛ فقط بهت لبخند می‌زنه، چون می‌دونه تو هم همین کار رو براش می‌کردی. اون برادرته. هر مردی که کنارش می‌جنگه برادرشه."/>
         <string id="YgZJYYds" text="کمتر فرماندهی حوصله همراه‌هایی رو داره که دنبال انتقام شخصی‌ان."/>
         <string id="ZN3QD4Ks" text="برات می‌گم. برای هر کسی که گوش بده تعریف می‌کنم."/>
+        <string id="BEWonderAltarsDescription" text="قربانگاه‌های سنگیِ فرسوده بر فراز این بلندیِ بادخیز قرار گرفته‌اند. جغرافی‌دانان باستان می‌گفتند این قربانگاه‌ها دورترین نقطهٔ فتوحات اسکندر را نشان می‌دهند؛ جایی که جهان شناخته‌شده به سرزمین‌های ناشناخته می‌رسید." />
+        <string id="BEWonderAltarsName" text="قربانگاه‌های اسکندر" />
+        <string id="BEWonderCimbrianDolmenDescription" text="دُلمِنی باستانی و گورپشته‌ای در نزدیکی ساحل سیمبری." />
+        <string id="BEWonderCimbrianDolmenName" text="دُلمِن سیمبری" />
+        <string id="BEWonderColossusDescription" text="تندیس شکستهٔ هلیوس، خدای خورشید، در بندر رودس؛ تندیسی که روزگاری یکی از شگفتی‌های بزرگ جهان بود..." />
+        <string id="BEWonderColossusName" text="تندیس عظیم رودس" />
+        <string id="BEWonderDevilsDykesDescription" text="سامانه‌ای عظیم از خاکریزها و خندق‌های دفاعی که از سرزمین یازیگ‌ها محافظت می‌کند." />
+        <string id="BEWonderDevilsDykesName" text="خاکریزهای شیطان" />
+        <string id="BEWonderDonarsOakDescription" text="بیشه‌ای مقدس با درخت بلوطی بزرگ که به دونار، خداوندگار آذرخش، تقدیم شده است. این مکان برای بسیاری از قبایل آن سوی رود راین، هم جای نیایش است و هم محل گردهمایی." />
+        <string id="BEWonderDonarsOakName" text="بلوط دونار" />
+        <string id="BEWonderElnapaKurganDescription" text="گورپشته‌ای بزرگ در استپ‌ها، نزدیک دامنه‌های رشته‌کوه قفقاز." />
+        <string id="BEWonderElnapaKurganName" text="کورگان نزدیک اِلناپا" />
+        <string id="BEWonderEtnaDescription" text="طبق باور رومیان، وولکان، خدای آهنگری، کارگاهش را زیر کوه اِتنا برپا کرده بود. می‌گویند هر بار که همسرش، ونوسِ الهه، به او خیانت می‌کند، وولکان خشمگین می‌شود و آن‌قدر محکم بر فلز گداخته می‌کوبد که جرقه و دود از قلهٔ کوه به هوا برمی‌خیزد..." />
+        <string id="BEWonderEtnaName" text="کوه اِتنا" />
+        <string id="BEWonderExplore" text="گشت‌وگذار" />
+        <string id="BEWonderGroveOfAlcisDescription" text="بیشه‌ای مقدس که به دو خدای دوقلوی گوزن‌سان، آلکیس، تقدیم شده است." />
+        <string id="BEWonderGroveOfAlcisName" text="بیشهٔ مقدس آلکیس" />
+        <string id="BEWonderGroveofBaduhenaDescription" text="بیشه‌ای مقدس که به بادوهِنا، الههٔ ژرمنی، تقدیم شده و در نزدیکی میدان نبردی باستانی قرار دارد؛ جایی که فریسی‌ها در سال ۲۸ میلادی یک لژیون رومی را شکست دادند." />
+        <string id="BEWonderGroveofBaduhenaName" text="بیشهٔ مقدس بادوهِنا" />
+        <string id="BEWonderGroveofSemnonDescription" text="بیشه‌ای مقدس متعلق به قوم ژرمنی سمنون‌ها، در نزدیکی رود ویادر." />
+        <string id="BEWonderGroveofSemnonName" text="بیشهٔ مقدس سمنون‌ها" />
+        <string id="BEWonderHadriansWallDescription" text="در برابر دیوار عظیم امپراتور هادریانوس ایستاده‌ای؛ دیواری که روزگاری از استان بریتانیا محافظت می‌کرد. استحکامات هنوز پابرجا و نیرومندند، اما سکونتگاه‌های غیرنظامی ویران و متروک شده‌اند..." />
+        <string id="BEWonderHadriansWallName" text="دیوار هادریانوس" />
+        <string id="BEWonderHangingGardensDescription" text="باغ‌های معلق افسانه‌ای بابل، یکی از هفت شگفتی جهان باستان. وقتی به دروازهٔ مشهور ایشتار نزدیک می‌شوی، تراس‌های باشکوه و پرنقش‌ونگار باغ‌ها را در دوردست می‌بینی." />
+        <string id="BEWonderHangingGardensName" text="باغ‌های معلق" />
+        <string id="BEWonderIrminsulDescription" text="ستونی بزرگ و چوبی با نقش‌ونگارهای کنده‌کاری‌شده که قبایل ژرمنی منطقه آن را برپا کرده‌اند و زیر آسمان باز به نیایشش می‌پردازند." />
+        <string id="BEWonderIrminsulName" text="ایرمینسول" />
+        <string id="BEWonderLeave" text="خروج" />
+        <string id="BEWonderLighthouseAlexandriaDescription" text="فانوس دریایی مشهور اسکندریه؛ شگفتی بی‌همتایی از جهان. باور بر این است که بلندترین برج ساخته‌شده به دست بشر است." />
+        <string id="BEWonderLighthouseAlexandriaName" text="فانوس دریایی فاروس" />
+        <string id="BEWonderMausoleumHalicarnassusDescription" text="آرامگاه باشکوهی که در شهر هالیکارناسوس برای آرام گرفتن ماسولوس، ساتراپ امپراتوری هخامنشی، و خواهر و همسرش آرتمیسیا دوم ساخته شده است. آرامگاه بر فراز ساختمان‌های اطراف سر برافراشته و با نقش‌برجسته‌ها و تندیس‌هایی آراسته شده است." />
+        <string id="BEWonderMausoleumHalicarnassusName" text="آرامگاه هالیکارناسوس" />
+        <string id="BEWonderMissionPrerequisitesMissing" text="این صحنهٔ شگفتی نتوانست همهٔ سامانه‌های لازم برای گشت‌وگذار را راه‌اندازی کند. مأموریت برای جلوگیری از بروز مشکل، با ایمنی بسته شد." />
+        <string id="BEWonderMountNemrutDescription" text="بر فراز کوه‌های توروس، آرامگاه-نیایشگاهی قرار دارد که دو سوی آن را تراس‌هایی با تندیس‌های عظیم فرا گرفته‌اند." />
+        <string id="BEWonderMountNemrutName" text="کوه نمرود" />
+        <string id="BEWonderNewgrangeDescription" text="گورپشته‌ای دایره‌ای و بسیار باشکوه با نمایی از سنگ‌ریزه‌های سفید و حلقه‌ای از سنگ‌های حاشیه‌ایِ حکاکی‌شده. باور بر این است که در روزگاران دور از آن برای خاک‌سپاری مردگان استفاده می‌شده است." />
+        <string id="BEWonderNewgrangeName" text="گورپشتهٔ باستانی" />
+        <string id="BEWonderPasyrisKurganDescription" text="گورپشته‌ای چشمگیر در کنار رود بوروس‌تنس. به گفتهٔ مردم محلی، اینجا آرامگاه شاهان سکاهاست." />
+        <string id="BEWonderPasyrisKurganName" text="کورگان نزدیک پاسیریس" />
+        <string id="BEWonderPlayerSpawnMissing" text="این صحنهٔ شگفتی هیچ نقطهٔ ورود معتبری برای بازیکن ندارد. مأموریت گشت‌وگذار برای جلوگیری از بروز مشکل، با ایمنی بسته شد." />
+        <string id="BEWonderPyramidsDescription" text="کهن‌ترینِ هفت شگفتی جهان؛ اهرام عظیم که همچنان پابرجا هستند و یادآور شکوه تمدن مصرند." />
+        <string id="BEWonderPyramidsName" text="اهرام بزرگ" />
+        <string id="BEWonderRostamDescription" text="گورستان شاهان ایران که در دل صخره‌های خشک و سنگی کنده شده و آرامگاه‌های سلطنتی متعددی از دورهٔ هخامنشی، در کنار نقش‌برجسته‌هایی از شاهان ساسانی، در خود جای داده است." />
+        <string id="BEWonderRostamName" text="گورستان نقش رستم" />
+        <string id="BEWonderSarbacumKurganDescription" text="گورپشته‌ای بزرگ که در میان دشت‌های هموار اطراف، از دور خودنمایی می‌کند." />
+        <string id="BEWonderSarbacumKurganName" text="کورگان نزدیک سارباکوم" />
+        <string id="BEWonderStandingStonesDescription" text="بر فراز کوه، چند سنگ افراشته جایگاه یک محوطهٔ آیینی باستانی را نشان می‌دهند." />
+        <string id="BEWonderStandingStonesName" text="سنگ‌های افراشته" />
+        <string id="BEWonderStatueZeusDescription" text="نیایشگاه المپیا مکانی مقدس در جهان هلنی است؛ جایی که هر چهار سال یک‌بار مسابقاتی ورزشی به افتخار زئوس، شاه خدایان، برگزار می‌شود. تندیس عظیم زئوس که از طلا و عاج ساخته شده، در مرکز نیایشگاه قرار دارد." />
+        <string id="BEWonderStatueZeusName" text="تندیس زئوس در المپیا" />
+        <string id="BEWonderStoneFieldsName" text="دشت سنگی" />
+        <string id="BEWonderStonehengeDescription" text="ردیفی دایره‌ای و اسرارآمیز از سنگ‌های افراشته که از روزگاران بسیار دور، بنایی شگفت‌انگیز پدید آورده است." />
+        <string id="BEWonderStonehengeName" text="استون‌هنج" />
+        <string id="BEWonderTempleArtemisDescription" text="معبد باستانی و عظیمی در نزدیکی شهر اِفِسوس که به آرتمیس، الهه‌ای که رومیان او را دیانا می‌نامند، تقدیم شده است." />
+        <string id="BEWonderTempleArtemisName" text="معبد آرتمیس" />
+        <string id="BEWonderTowerHerculesDescription" text="فانوسی دریایی باستانی که به فاروم بریگانتیوم شهرت دارد. طبق افسانه‌ها، هرکول پس از سه روز و سه شب نبرد، جِریون، فرمانروای ستمگر و غول‌پیکر را کشت. این فانوس بر فراز بنایی ساخته شده که جمجمه و استخوان‌های متقاطع، سرِ دشمن شکست‌خوردهٔ هرکول را به یاد می‌آورند." />
+        <string id="BEWonderTowerHerculesName" text="برج هرکول" />
+        <string id="BEWonderTrajansBridgeDescription" text="پل قدیمی‌ای که امپراتور ترایانوس قرن‌ها پیش ساخته است و باور بر این است که طولانی‌ترین پل جهان بوده. سازهٔ چوبی آن ویران شده، اما پایه‌های سنگی هنوز استوارند." />
+        <string id="BEWonderTrajansBridgeName" text="پل ترایانوس" />
+        <string id="BEWonderTropaeaDrusiDescription" text="یادمان پیروزیِ کهنه و پوشیده از گیاهان، که به افتخار سردار رومی، نرون کلودیوس دروسوس، و پیروزی‌هایش بر قبایل محلی ساخته شده است." />
+        <string id="BEWonderTropaeaDrusiName" text="یادمان پیروزی دروسوس" />
+        <string id="BEWonderAltarsLandmarkBrokenPillar" text="ستون شکسته" />
+        <string id="BEWonderAltarsLandmarkShepherdStash" text="مخفیگاه چوپان" />
+        <string id="BEWonderAltarsLandmarkSmallGrave" text="گور کوچک" />
+        <string id="BEWonderCimbrianDolmenLandmarkBurialMound" text="گورپشته" />
+        <string id="BEWonderCimbrianDolmenLandmarkDolmen" text="دُلمِن" />
+        <string id="BEWonderCimbrianDolmenLandmarkSeaside" text="ساحل" />
+        <string id="BEWonderColossusLandmarkBeach" text="ساحل" />
+        <string id="BEWonderColossusLandmarkFeetoftheColossus" text="پای تندیس عظیم" />
+        <string id="BEWonderColossusLandmarkRemainsoftheColossus" text="بازمانده‌های تندیس عظیم" />
+        <string id="BEWonderDevilsDykesLandmarkDevilsDykes" text="خاکریزهای شیطان" />
+        <string id="BEWonderDevilsDykesLandmarkGuardTower" text="برج نگهبانی" />
+        <string id="BEWonderDevilsDykesLandmarkSheperdsHut" text="کلبهٔ چوپان" />
+        <string id="BEWonderDonarsOakLandmarkCamp" text="اردوگاه" />
+        <string id="BEWonderDonarsOakLandmarkDonarsOak" text="بلوط دونار" />
+        <string id="BEWonderDonarsOakLandmarkEntrancePillars" text="ستون‌های ورودی" />
+        <string id="BEWonderElnapaKurganLandmarkBurialChamber" text="اتاقک تدفین" />
+        <string id="BEWonderElnapaKurganLandmarkGrove" text="بیشه" />
+        <string id="BEWonderElnapaKurganLandmarkMound" text="گورپشته" />
+        <string id="BEWonderEtnaLandmarkMountAetna" text="کوه اِتنا" />
+        <string id="BEWonderEtnaLandmarkRuins" text="ویرانه‌ها" />
+        <string id="BEWonderEtnaLandmarkVulcansShrine" text="نیایشگاه وولکان" />
+        <string id="BEWonderGroveOfAlcisLandmarkBridge" text="پل کوچک" />
+        <string id="BEWonderGroveOfAlcisLandmarkHuntersCamp" text="اردوگاه شکارچیان" />
+        <string id="BEWonderGroveOfAlcisLandmarkStatuesofAlcis" text="تندیس‌های آلکیس" />
+        <string id="BEWonderGroveofBaduhenaLandmarkAncientBattlefield" text="میدان نبرد باستانی" />
+        <string id="BEWonderGroveofBaduhenaLandmarkGroveofBaduhenna" text="بیشهٔ مقدس بادوهِنا" />
+        <string id="BEWonderGroveofBaduhenaLandmarkSeaside" text="ساحل" />
+        <string id="BEWonderGroveofSemnonLandmarkBridge" text="پل" />
+        <string id="BEWonderGroveofSemnonLandmarkGroveofSemnon" text="بیشهٔ مقدس سمنون‌ها" />
+        <string id="BEWonderGroveofSemnonLandmarkStatue" text="تندیس" />
+        <string id="BEWonderHadriansWallLandmarkHadriansWall" text="دیوار هادریانوس" />
+        <string id="BEWonderHadriansWallLandmarkRuinsofCoventinasWell" text="ویرانه‌های چشمهٔ کوونتینا" />
+        <string id="BEWonderHadriansWallLandmarkRuinsofMithraeum" text="ویرانه‌های نیایشگاه مهر" />
+        <string id="BEWonderHangingGardensLandmarkEternalFlame" text="شعلهٔ جاودان" />
+        <string id="BEWonderHangingGardensLandmarkHangingGardens" text="باغ‌های معلق" />
+        <string id="BEWonderHangingGardensLandmarkIshtarGate" text="دروازهٔ ایشتار" />
+        <string id="BEWonderIrminsulLandmarkBridge" text="پل" />
+        <string id="BEWonderIrminsulLandmarkFarm" text="مزرعه" />
+        <string id="BEWonderIrminsulLandmarkGreatPillar" text="ستون بزرگ" />
+        <string id="BEWonderLighthouseAlexandriaLandmarkHeptastadium" text="هپتاستادیون" />
+        <string id="BEWonderLighthouseAlexandriaLandmarkPharosLighthouse" text="فانوس دریایی فاروس" />
+        <string id="BEWonderLighthouseAlexandriaLandmarkSignalFire" text="آتشِ علامت‌دهی" />
+        <string id="BEWonderLocationName" text="شگفتی" />
+        <string id="BEWonderMausoleumHalicarnassusLandmarkGardens" text="باغ‌ها" />
+        <string id="BEWonderMausoleumHalicarnassusLandmarkMausoleum" text="آرامگاه" />
+        <string id="BEWonderMausoleumHalicarnassusLandmarkTemple" text="معبد" />
+        <string id="BEWonderMountNemrutLandmarkEastTerrace" text="تراس شرقی" />
+        <string id="BEWonderMountNemrutLandmarkSteppedAltar" text="قربانگاه پلکانی" />
+        <string id="BEWonderMountNemrutLandmarkWestTerrace" text="تراس غربی" />
+        <string id="BEWonderNewgrangeLandmarkAncientMound" text="گورپشتهٔ باستانی" />
+        <string id="BEWonderNewgrangeLandmarkPassageTomb" text="آرامگاه دالان‌دار" />
+        <string id="BEWonderNewgrangeLandmarkRitualCircle" text="محوطهٔ آیینی دایره‌ای" />
+        <string id="BEWonderOpenStashAction" text="باز کردن" />
+        <string id="BEWonderOpenStashDescription" text="مخفیگاه پنهان" />
+        <string id="BEWonderPasyrisKurganLandmarkBankoftheBorysthenes" text="کرانهٔ رود بوروس‌تنس" />
+        <string id="BEWonderPasyrisKurganLandmarkHerdersCamp" text="اردوگاه دامداران" />
+        <string id="BEWonderPasyrisKurganLandmarkRoyalTomb" text="آرامگاه سلطنتی" />
+        <string id="BEWonderPyramidsLandmarkGreatPyramid" text="هرم بزرگ" />
+        <string id="BEWonderPyramidsLandmarkPyramidsofQueens" text="اهرام ملکه‌ها" />
+        <string id="BEWonderPyramidsLandmarkSphynx" text="ابوالهول" />
+        <string id="BEWonderRostamLandmarkCubeofZarathustra" text="کعبهٔ زرتشت" />
+        <string id="BEWonderRostamLandmarkTombofDariustheGreat" text="آرامگاه داریوش بزرگ" />
+        <string id="BEWonderRostamLandmarkTombofXerxes" text="آرامگاه خشایارشا" />
+        <string id="BEWonderSarbacumKurganLandmarkBurialChamber" text="اتاقک تدفین" />
+        <string id="BEWonderSarbacumKurganLandmarkCamp" text="اردوگاه" />
+        <string id="BEWonderSarbacumKurganLandmarkExcavation" text="محوطهٔ کاوش" />
+        <string id="BEWonderSceneErrorTitle" text="صحنهٔ شگفتی در دسترس نیست" />
+        <string id="BEWonderStandingStonesLandmarkHut" text="کلبه" />
+        <string id="BEWonderStandingStonesLandmarkStandingStones" text="سنگ‌های افراشته" />
+        <string id="BEWonderStandingStonesLandmarkWatchTower" text="برج دیده‌بانی" />
+        <string id="BEWonderStatueZeusLandmarkNymphaeum" text="نیمفائوم" />
+        <string id="BEWonderStatueZeusLandmarkStatueofZeus" text="تندیس زئوس" />
+        <string id="BEWonderStatueZeusLandmarkTempleofHera" text="معبد هرا" />
+        <string id="BEWonderStoneFieldsDescription" text="ردیفی عظیم متشکل از هزاران سنگ افراشته. طبق افسانهٔ محلی، هر یک از این سنگ‌ها زمانی سربازی بت‌پرست بوده که پاپ کورنلیوس، بیش از صد سال پیش، او را به سنگ تبدیل کرده است." />
+        <string id="BEWonderStoneFieldsLandmarkDolmen" text="دُلمِن" />
+        <string id="BEWonderStoneFieldsLandmarkEasternAlignment" text="ردیف شرقی سنگ‌ها" />
+        <string id="BEWonderStoneFieldsLandmarkWesternAlignment" text="ردیف غربی سنگ‌ها" />
+        <string id="BEWonderStonehengeLandmarkBarrows" text="گورپشته‌ها" />
+        <string id="BEWonderStonehengeLandmarkStonehenge" text="استون‌هنج" />
+        <string id="BEWonderStonehengeLandmarkTheCursus" text="کورسوس" />
+        <string id="BEWonderTempleArtemisLandmarkAltar" text="قربانگاه" />
+        <string id="BEWonderTempleArtemisLandmarkArtemision" text="آرتمیسیون" />
+        <string id="BEWonderTempleArtemisLandmarkBalcony" text="بالکن" />
+        <string id="BEWonderTowerHerculesLandmarkBay" text="خلیج" />
+        <string id="BEWonderTowerHerculesLandmarkCamp" text="اردوگاه" />
+        <string id="BEWonderTowerHerculesLandmarkTowerofHercules" text="برج هرکول" />
+        <string id="BEWonderTrajansBridgeLandmarkBankoftheDanubius" text="کرانهٔ رود دانوبیوس" />
+        <string id="BEWonderTrajansBridgeLandmarkBridgeofTraianus" text="پل ترایانوس" />
+        <string id="BEWonderTrajansBridgeLandmarkPontesFort" text="دژ پونتس" />
+        <string id="BEWonderTropaeaDrusiLandmarkBankoftheVisurgis" text="کرانهٔ رود ویزورگیس" />
+        <string id="BEWonderTropaeaDrusiLandmarkCamp" text="اردوگاه" />
+        <string id="BEWonderTropaeaDrusiLandmarkMonumentofDrusus" text="یادمان دروسوس" />
+        <string id="BEArmorCraftingAbandon" text="رها کردن" />
+        <string id="BEArmorCraftingAbandonBody" text="با این کار، کالای نیمه‌کاره از بین می‌رود. فقط به اندازهٔ کفِ نسبتِ (مواد پیش‌پرداخت‌شده × کار باقی‌مانده ÷ کل کار) از مواد پس داده می‌شود." />
+        <string id="BEArmorCraftingAbandonConfirm" text="اگر {ITEM} را رها کنی، کار نیمه‌تمام آن از بین می‌رود و فقط بخشی از مواد، متناسب با مقدار کار باقی‌مانده، پس داده می‌شود. ادامه می‌دهی؟" />
+        <string id="BEArmorCraftingAbandonTitle" text="رها کردن {ITEM}؟" />
+        <string id="BEArmorCraftingArmorTab" text="زره" />
+        <string id="BEArmorCraftingBody" text="زره بالاتنه" />
+        <string id="BEArmorCraftingCamel" text="زره شتر" />
+        <string id="BEArmorCraftingCancel" text="لغو" />
+        <string id="BEArmorCraftingChooseCraftspeopleBody" text="{PRIMARY} ساخت {ITEM} را بر عهده می‌گیرد. می‌توانی استادکاران کمکی انتخاب کنی یا همه را خالی بگذاری تا {PRIMARY} به‌تنهایی آن را بسازد. با تأیید سفارش، مواد مصرف می‌شوند. کار فقط وقتی زمان در حال گذر است و در شهرها، از ساعت ۰۹:۰۰ تا ۲۰:۰۰ پیش می‌رود." />
+        <string id="BEArmorCraftingChooseProject" text="برای ادامه، واگذاری دوباره یا رها کردن، یکی از پروژه‌ها را انتخاب کن." />
+        <string id="BEArmorCraftingConfirmTeam" text="تأیید گروه" />
+        <string id="BEArmorCraftingContinue" text="ادامه" />
+        <string id="BEArmorCraftingElephant" text="زره فیل" />
+        <string id="BEArmorCraftingHand" text="دستکش و ساعدبند" />
+        <string id="BEArmorCraftingHelmet" text="کلاهخود" />
+        <string id="BEArmorCraftingHeroLeft" text="{HERO} دیگر نمی‌تواند روی {ITEM} کار کند و از این پروژهٔ زره‌سازی کنار کشیده است." />
+        <string id="BEArmorCraftingHorse" text="زره اسب" />
+        <string id="BEArmorCraftingInterruptedBody" text="هیچ جایگزینی انتخاب نشد. کار روی {ITEM} متوقف شده، اما مواد، میزان پیشرفت و کالای نیمه‌تمام همچنان ذخیره شده‌اند." />
+        <string id="BEArmorCraftingInterruptedTitle" text="ساخت زره متوقف شد" />
+        <string id="BEArmorCraftingInvestment" text="میزان سرمایه‌گذاری روی مواد" />
+        <string id="BEArmorCraftingInvestmentDescription" text="مقداری بین ۱۰۰ تا ۲۰۰ درصد انتخاب کن. مواد بیشتر، احتمال دریافت ویژگیِ بهتر را افزایش می‌دهند؛ اما نتیجه تضمین‌شده نیست." />
+        <string id="BEArmorCraftingLeg" text="چکمه و زره پا" />
+        <string id="BEArmorCraftingManage" text="مدیریت پروژه‌ها" />
+        <string id="BEArmorCraftingNoArtisans" text="هیچ استادکاری به پروژه اختصاص داده نشده است" />
+        <string id="BEArmorCraftingNoProjectsBody" text="هیچ پروژهٔ زره‌سازی‌ای برای مدیریت وجود ندارد." />
+        <string id="BEArmorCraftingNoProjectsTitle" text="بدون پروژهٔ زره‌سازی" />
+        <string id="BEArmorCraftingProjectActions" text="پروژه: {ITEM}" />
+        <string id="BEArmorCraftingProjectActionsBody" text="برای جایگزین‌کردن یک‌جای کل گروه، «ادامه / واگذاری دوباره» را انتخاب کن؛ یا با انتخاب «رها کردن»، کار نیمه‌تمام را از بین ببر و مواد را متناسب با کار باقی‌مانده پس بگیر." />
+        <string id="BEArmorCraftingReassign" text="ادامه / واگذاری دوباره" />
+        <string id="BEArmorCraftingReassignBody" text="گروه کامل را انتخاب کن. تا زمانی که تأیید با موفقیت انجام نشود، گروه فعلی بدون تغییر باقی می‌ماند." />
+        <string id="BEArmorCraftingRecipe" text="مهارت آهنگری لازم: {SKILL} | ساعت‌های مفید پایه: {HOURS}&#xA;مواد: {MATERIALS}" />
+        <string id="BEArmorCraftingReplacementBody" text="هیچ‌یک از افرادی که روی {ITEM} کار می‌کردند در دسترس نیستند. برای ادامه، یک یا چند قهرمانِ در دسترس انتخاب کن؛ یا برای متوقف‌کردن پروژه، لغو را بزن." />
+        <string id="BEArmorCraftingReplacementTitle" text="انتخاب استادکاران جایگزین" />
+        <string id="BEArmorCraftingSelect" text="انتخاب" />
+        <string id="BEArmorCraftingSelectedSmithUnavailable" text="آهنگر انتخاب‌شده دیگر برای این پروژهٔ زره‌سازی در دسترس نیست." />
+        <string id="BEArmorCraftingShoulder" text="شنل و ردا" />
+        <string id="BEArmorCraftingSkill" text="آهنگری {SKILL}" />
+        <string id="BEArmorCraftingSkip" text="فعلاً رد کن" />
+        <string id="BEArmorCraftingStarted" text="کار روی {ITEM} شروع شد." />
+        <string id="BEArmorCraftingTier" text="ردهٔ {TIER}" />
+        <string id="BEArmorCraftingTooltipArtisans" text="استادکاران" />
+        <string id="BEArmorCraftingTooltipProgress" text="میزان پیشرفت" />
+        <string id="BEArmorCraftingTooltipRemaining" text="ساعت‌های مفید باقی‌مانده" />
+        <string id="BEArmorCraftingTooltipState" text="وضعیت پروژه" />
+        <string id="BEArmorCraftingTooltipTown" text="محل شروع" />
+        <string id="BEArmorCraftingUnfinishedBody" text="چند پروژهٔ زره‌سازی نیمه‌تمام داری. می‌خواهی همین حالا آن‌ها را مدیریت کنی؟" />
+        <string id="BEArmorCraftingUnfinishedTitle" text="پروژه‌های زره‌سازی نیمه‌تمام" />
+        <string id="BEArmorCraftingUnknownHero" text="یک استادکار" />
+        <string id="BEArmorCraftingWipDetails" text="{ITEM}&#xA;پیشرفت: {PROGRESS}%&#xA;ساعت‌های مفید باقی‌مانده: {HOURS}&#xA;محل شروع: {TOWN}&#xA;استادکاران: {ARTISANS}" />
+        <string id="BEArmorCraftingWipProtected" text="این کالای نیمه‌تمام را نمی‌توان فروخت، دور انداخت، منتقل کرد، پوشید، اهدا کرد، ذبح کرد یا ذوب کرد." />
+        <string id="BEArmorCraftingWipProxy" text="زره نیمه‌تمام" />
+        <string id="BEArmorCraftingWorkStartedNotification" text="زره‌سازی: {ITEM} - {PROGRESS}% تکمیل شده است." />
+        <string id="BEHistoricalBackgroundUnavailable" text="تصویر پس‌زمینهٔ تاریخیِ تعیین‌شده در دسترس نیست." />
+        <string id="BEHistoricalBackstoryTitle" text="پیشینه" />
+        <string id="BEHistoricalCampaignGoalQuestTitle" text="هدف‌های کارزاری {HERO}" />
+        <string id="BEHistoricalCampaignMenuEntry" text="برنینگ امپایرز: کارزار تاریخی" />
+        <string id="BEHistoricalCampaignMenuHint" text="کارزار را در نقش یکی از شخصیت‌های تاریخیِ ازپیش‌تعریف‌شده آغاز کن." />
+        <string id="BEHistoricalCampaignTitle" text="کارزار تاریخی" />
+        <string id="BEHistoricalConfirm" text="آغاز کارزار" />
+        <string id="BEHistoricalErrorNoCandidates" text="هیچ شخصیتی برای کارزار تاریخی تعریف نشده است." />
+        <string id="BEHistoricalErrorTextMissing" text="متن ترجمه‌شدهٔ لازم برای این شخصیت پیدا نشد." />
+        <string id="BEHistoricalFeatsTitle" text="ویژگی‌های فرهنگی" />
+        <string id="BEHistoricalGoalsTitle" text="هدف‌ها" />
+        <string id="BEHistoricalPreviewConfigErrorBody" text="این خطا به پیکربندی تجهیزاتِ پیش‌نمایش هنگام انتخاب شخصیت در کارزار تاریخی مربوط است.&#xA;&#xA;معنی خطا:&#xA;بازی نتوانست یک یا چند آیتمِ پیش‌نمایش یا فهرست تجهیزاتِ تعریف‌شده برای {CHARACTER_NAME} ({HERO_ID}) را در فایل BE ModuleData Source Files/BEData/be_historical_campaign.json پیدا کند.&#xA;&#xA;علت احتمالی:&#xA;یک itemId یا equipmentRosterId وجود ندارد، اشتباه نوشته شده یا در ModuleData فعلی بارگذاری نشده است. این مشکل فقط مدل موقتیِ شخصیت را که در صفحهٔ انتخاب کارزار تاریخی نمایش داده می‌شود، تحت تأثیر قرار می‌دهد و سن، تجهیزات، خانواده یا داده‌های کارزارِ قهرمان واقعی را تغییر نمی‌دهد.&#xA;&#xA;کاری که برنامه انجام داد:&#xA;مقدار نامعتبر به‌شکل ایمن جایگزین شد. اگر جایگاه یک آیتم نامعتبر باشد، همان جایگاه از قالب تجهیزات فرهنگِ تعریف‌شده استفاده می‌شود. اگر فهرست تجهیزات نامعتبر باشد، تجهیزات فعلیِ نبردِ خود قهرمان جایگزین آن می‌شود. همچنان می‌توانی این شخصیت را انتخاب کنی و کارزار را آغاز کنی.&#xA;&#xA;جزئیات پیکربندی:&#xA;{ISSUES}&#xA;&#xA;روش رفع مشکل:&#xA;فایل BE ModuleData Source Files/BEData/be_historical_campaign.json را باز کن و فیلد، جایگاه یا شناسهٔ شیء ذکرشده را اصلاح کن. سپس این فرمان‌ها را به‌ترتیب اجرا کن: validate، dry-run و pack با ابزار BE ModuleData Builder/BEModuleDataBuilder.exe. دوباره وارد بخش کارزار تاریخی شو و پیش‌نمایش را بررسی کن." />
+        <string id="BEHistoricalPreviewConfigErrorTitle" text="پیکربندی تجهیزات پیش‌نمایش کارزار تاریخی نیاز به بررسی دارد" />
+        <string id="BEHistoricalPreviewConfigIssueLine" text="فیلد یا جایگاه: {FIELD}&#xA;شناسهٔ شیء تعریف‌شده: {OBJECT_ID}&#xA;جایگزین استفاده‌شده: {FALLBACK}" />
+        <string id="BEHistoricalPreviewUnavailable" text="پیش‌نمایش شخصیت در دسترس نیست:" />
+        <string id="BEHistoricalRetirementSettlementName" text="ویلای استانی" />
+        <string id="BESandboxCampaignMenuEntry" text="برنینگ امپایرز: حالت سندباکس" />
+        <string id="BETempleSceneConfigurationErrorBody" text="ورودی معبد غیرفعال شده است، چون Burning Empires نتوانست صحنهٔ معبدِ متناسب با فرهنگ و سطح نمایش مذهب را بارگذاری کند.&#xA;&#xA;چه اتفاقی افتاده؟&#xA;{REASON}&#xA;&#xA;تنظیمات مربوط:&#xA;سکونتگاه: {SETTLEMENT}&#xA;فرهنگ: {CULTURE}&#xA;مذهب: {RELIGION}&#xA;صحنه: {SCENE}&#xA;سطح درخواستی: {LEVEL}&#xA;سطح جایگزین: {FALLBACK}&#xA;&#xA;برنامه چه کاری انجام داده؟&#xA;گزینهٔ ورود به معبد پنهان شد تا بازیکن وارد صحنه‌ای خالی یا نامعتبر نشود. هیچ تغییری در داده‌های سکونتگاه، مذهب، جمعیت، فایل ذخیره یا صحنه ایجاد نشده است.&#xA;&#xA;روش رفع مشکل:&#xA;فایل BE ModuleData Source Files/BEData/be_temple_scenes.json را باز کن و نگاشت فرهنگ، مذهب، صحنه یا سطح ذکرشده را اصلاح کن. مطمئن شو فایل SceneObj/{SCENE}/scene.xscene سطح درخواستی را دارد؛ سپس با ابزار BE ModuleData Builder/BEModuleDataBuilder.exe فرمان‌های validate، dry-run و pack را به‌ترتیب اجرا کن. یک جلسهٔ آزمایشی تازه آغاز کن و دوباره ورودی معبد را بررسی کن." />
+        <string id="BETempleSceneConfigurationErrorTitle" text="خطا در پیکربندی صحنهٔ معبد" />
+        <string id="BE_MCM_HistoricalCampaignLog" text="گزارش کارزار تاریخی" />
+        <string id="BE_MCM_HistoricalCampaignLogHint" text="گزارش‌های فنیِ زمان اجرا را دربارهٔ داده‌های نامزد، پیش‌نمایش‌ها، اعتبارسنجی، ظاهرشدن ایمن شخصیت‌ها و انتقال هویت بازیکن ثبت کن." />
+        <string id="BE_MCM_WonderSystemLog" text="گزارش سامانهٔ شگفتی‌ها" />
+        <string id="BE_MCM_WonderSystemLogHint" text="گزارش‌های فنیِ زمان اجرا را دربارهٔ کشف شگفتی‌ها، صحنه‌ها، ساکنان، جانوران، مکان‌های دیدنی و مخفیگاه‌ها ثبت کن." />
     </strings>
 </base>

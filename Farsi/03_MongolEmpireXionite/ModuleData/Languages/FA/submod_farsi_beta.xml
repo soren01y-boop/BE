@@ -4,18 +4,18 @@
     <tag language="Farsi"/>
   </tags>
   <strings>
-    <string id="AfricanHeroHeritageBoth" text="فرزند {FATHER} و {MOTHER} از یک خاندان میان مردم {CULTURE} است و {?GENDER}او{?}او{\?} با خدمت به خاندان و قلمرو برای خودش نامی دست‌وپا کرد."/>
-    <string id="AfricanHeroHeritageFather" text="فرزند {FATHER} از همان خاندان میان مردم {CULTURE} است و {?GENDER}او{?}او{\?} با خدمت به خاندان و قلمرو برای خودش نامی دست‌وپا کرد."/>
-    <string id="AfricanHeroHeritageMother" text="فرزند {MOTHER} از همان خاندان میان مردم {CULTURE} است و {?GENDER}او{?}او{\?} با خدمت به خاندان و قلمرو برای خودش نامی دست‌وپا کرد."/>
-    <string id="AfricanHeroHeritageNone" text="میان مردم {CULTURE} بزرگ شد و {?GENDER}او{?}او{\?} با خدمت به خاندان و قلمرو برای خودش نامی دست‌وپا کرد."/>
+    <string id="AfricanHeroHeritageBoth" text="فرزند {FATHER} و {MOTHER} از خاندانی در میان مردم {CULTURE} است. او با خدمت به خاندان و سرزمینش برای خود نامی به دست آورد."/>
+    <string id="AfricanHeroHeritageFather" text="فرزند {FATHER} و از همان خاندان در میان مردم {CULTURE} است. او با خدمت به خاندان و سرزمینش برای خود نامی به دست آورد."/>
+    <string id="AfricanHeroHeritageMother" text="فرزند {MOTHER} و از همان خاندان در میان مردم {CULTURE} است. او با خدمت به خاندان و سرزمینش برای خود نامی به دست آورد."/>
+    <string id="AfricanHeroHeritageNone" text="در میان مردم {CULTURE} بزرگ شد و با خدمت به خاندان و سرزمینش برای خود نامی به دست آورد."/>
     <string id="MongolClanStandingMinor" text="خاندانی که تازه به قدرت رسیده"/>
     <string id="MongolClanStandingNoble" text="خاندانی از اشراف قدیمی"/>
-    <string id="MongolClanStandingNomad" text="خاندانی از اردوگاه‌های نمدی"/>
+    <string id="MongolClanStandingNomad" text="خاندانی از کوچ‌نشینان استپ"/>
     <string id="MongolCultureTermFallback" text="مغول"/>
-    <string id="MongolHeritageBoth" text="فرزند {FATHER} و {MOTHER} از یک خاندان است؛ {?GENDER}او{?}او{\?} کمانداری را بر زین اسب و شمارش گله را کنار آتش اردو آموخت."/>
-    <string id="MongolHeritageFather" text="فرزند {FATHER} از همان خاندان است؛ {?GENDER}او{?}او{\?} کمانداری را بر زین اسب و شمارش گله را کنار آتش اردو آموخت."/>
-    <string id="MongolHeritageMother" text="فرزند {MOTHER} از همان خاندان است؛ {?GENDER}او{?}او{\?} کمانداری را بر زین اسب و شمارش گله را کنار آتش اردو آموخت."/>
-    <string id="MongolHeritageNone" text="تیراندازی از روی زین و شمردن گله رو کنار آتیش اردوگاه یاد گرفت."/>
+    <string id="MongolHeritageBoth" text="فرزند {FATHER} و {MOTHER} از یک خاندان است؛ کمانداری سواره و شیوهٔ نگهداری از گله را در اردوگاه آموخت."/>
+    <string id="MongolHeritageFather" text="فرزند {FATHER} از همان خاندان است؛ کمانداری سواره و شیوهٔ نگهداری از گله را در اردوگاه آموخت."/>
+    <string id="MongolHeritageMother" text="فرزند {MOTHER} از همان خاندان است؛ کمانداری سواره و شیوهٔ نگهداری از گله را در اردوگاه آموخت."/>
+    <string id="MongolHeritageNone" text="تیراندازی از روی زین و نگهداری از گله را کنار آتش اردوگاه یاد گرفت."/>
     <string id="MongolHeroIntroJoin" text="{INTRO}{HERITAGE}"/>
     <string id="MongolHeroIntroLeader" text="{NAME} سرپرست خاندان {CLAN_NAME} است؛ {CLAN_STANDING} از {FACTION_NAME}. "/>
     <string id="MongolHeroIntroMember" text="{NAME} عضوی از خاندان {CLAN_NAME} است؛ {CLAN_STANDING} از {FACTION_NAME}. "/>
@@ -132,7 +132,7 @@
     <string id="afriqiya_site_desc_village_afriqiya_thugga" text="آبادی‌ای در افریقیه در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
     <string id="afriqiya_site_desc_village_afriqiya_thysdrus" text="آبادی‌ای در افریقیه در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
     <string id="afriqiya_site_desc_village_afriqiya_tiddis" text="آبادی‌ای در نومیدیا در این کارزار. موقعیت و نقش آن در بازی ساختگی است و لزوماً با جغرافیای تاریخی مطابقت دقیق ندارد."/>
-    <string id="backstory_a.lord_companion_mongol_1" text="{=mongol_backstory_a_lord_companion_mongol_1}توی اردوگاهی از گله‌دارها به دنیا اومدم که دنبال علفزار کوچ می‌کرد. وقتی علف تموم شد، اردوگاه هم از هم پاشید."/>
+    <string id="backstory_a.lord_companion_mongol_1" text="{=mongol_backstory_a_lord_companion_mongol_1}در اردوگاهی از دامداران به دنیا آمدم که در جست‌وجوی چراگاه کوچ می‌کردند. وقتی علفزار دیگر خوراکی نداشت، اردوگاه هم از هم پاشید."/>
     <string id="backstory_a.lord_companion_mongol_2" text="{=mongol_backstory_a_lord_companion_mongol_2}پدرم دیده‌بان اردو بود و یادم داد زمین رو همون‌طور بخونم که بقیه آدما هوا رو می‌خونن."/>
     <string id="backstory_a.spc_wanderer_mongol_0" text="{=mongol_backstory_a_spc_wanderer_mongol_0}کنار رود اونون توی یه چادر نمدی به دنیا اومدم. پدرم از اسب‌های خانی نگهداری می‌کرد که هم گله‌ش هزاران رأس داشت، هم سربازهاش هزاران نفر بودن. هنوز درست راه رفتن بلد نبودم که سوار اسب شدم."/>
     <string id="backstory_a.spc_wanderer_mongol_1" text="{=mongol_backstory_a_spc_wanderer_mongol_1}مردم ما سالی دو بار کوچ می‌کردن و من دختری بودم که بعد از بوران هم می‌تونست راه‌های قدیمی رو پیدا کنه. یه کدخدا منو از عموم خرید تا برای گله‌دارهاش رد بزنم."/>
@@ -153,9 +153,9 @@
     <string id="backstory_c.spc_wanderer_mongol_2" text="{=mongol_backstory_c_spc_wanderer_mongol_2}بعد دستهٔ جنگی اون مرد شکست خورد و من از اون خرابه بیرون اومدم؛ فقط چکش پدرم رو داشتم و چیز دیگه‌ای نبود که ارزش بردن داشته باشه."/>
     <string id="backstory_c.spc_wanderer_mongol_3" text="{=mongol_backstory_c_spc_wanderer_mongol_3}اردو رو ترک کردم چون دیگه مهم نبود برای چی می‌جنگیم. تیری که بی‌دلیل رها بشه، بالاخره به خطا می‌ره."/>
     <string id="backstory_c.spc_wanderer_mongol_4" text="{=mongol_backstory_c_spc_wanderer_mongol_4}وقتی اون معامله به هم خورد، وسط جنگی گیر افتادم که خودم انتخابش نکرده بودم. باید تصمیم می‌گرفتم با گله‌دارها فرار کنم یا بمونم و راه دیگه‌ای انتخاب کنم."/>
-    <string id="backstory_d.lord_companion_mongol_1" text="{=mongol_backstory_d_lord_companion_mongol_1}حالا دنبال لردی می‌گردم که سر قولش بمونه. چنین آدمی از اسب خوب هم کمیاب‌تر و باارزش‌تره."/>
-    <string id="backstory_d.lord_companion_mongol_2" text="{=mongol_backstory_d_lord_companion_mongol_2}جنگی می‌خوام که معنایی داشته باشه؛ یا دست‌کم لردی که دربارهٔ دلیل جنگیدن بهمون دروغ نگه."/>
-    <string id="backstory_d.spc_wanderer_mongol_0" text="{=mongol_backstory_d_spc_wanderer_mongol_0}کمونم رو آماده نگه می‌دارم و با دقت نشونه می‌گیرم؛ در خدمت لردی درمیام که براش مهم نباشه توی کدوم خاندان به دنیا اومدم. چند سوار زیر دستم بده تا نونم رو دربیارم."/>
+    <string id="backstory_d.lord_companion_mongol_1" text="{=mongol_backstory_d_lord_companion_mongol_1}حالا دنبال لوردی می‌گردم که سر قولش بمونه. چنین آدمی از اسب خوب هم کمیاب‌تر و باارزش‌تره."/>
+    <string id="backstory_d.lord_companion_mongol_2" text="{=mongol_backstory_d_lord_companion_mongol_2}جنگی می‌خوام که معنایی داشته باشه؛ یا دست‌کم لوردی که دربارهٔ دلیل جنگیدن بهمون دروغ نگه."/>
+    <string id="backstory_d.spc_wanderer_mongol_0" text="{=mongol_backstory_d_spc_wanderer_mongol_0}کمونم رو آماده نگه می‌دارم و با دقت نشونه می‌گیرم؛ در خدمت لوردی درمیام که براش مهم نباشه توی کدوم خاندان به دنیا اومدم. چند سوار زیر دستم بده تا نونم رو دربیارم."/>
     <string id="backstory_d.spc_wanderer_mongol_1" text="{=mongol_backstory_d_spc_wanderer_mongol_1}زمین رو بهتر از اون می‌خونم که بیشتر مردها آسمون رو می‌خونن. اگه گروهت دیده‌بانی می‌خواد که هیچ‌وقت رد رو گم نمی‌کنه، پیداش کردی؛ البته به شرط اینکه دستمزد منصفانه باشه."/>
     <string id="backstory_d.spc_wanderer_mongol_2" text="{=mongol_backstory_d_spc_wanderer_mongol_2}یه گروه با مردهایی بهم بده که تیغه‌های تیز می‌خوان؛ من هم تیز نگهشون می‌دارم. وقتی لازم باشه توی صف بایستم، از پس اون هم برمیام."/>
     <string id="backstory_d.spc_wanderer_mongol_3" text="{=mongol_backstory_d_spc_wanderer_mongol_3}تیرم رو همون‌جا می‌زنم که نشون بدی و وقتی باد مناسب نباشه، رک بهت می‌گم. ارزش من همینه."/>
@@ -250,10 +250,10 @@
     <string id="geat_name_village_geat_skjoldborg_01" text="لیندولت"/>
     <string id="geat_name_village_geat_skjoldborg_02" text="سوناولیر"/>
     <string id="generic_backstory.lord_companion_mongol_1" text="{=mongol_generic_backstory_lord_companion_mongol_1}سواری از استپ که فعلاً به دستهٔ جنگی‌ای وابسته نیست و دنبال پرچمی شایسته می‌گرده."/>
-    <string id="generic_backstory.lord_companion_mongol_2" text="{=mongol_generic_backstory_lord_companion_mongol_2}کمانداری از استپ که فعلاً به دستهٔ جنگی‌ای وابسته نیست و دنبال لردی می‌گرده که ارزش پیروی داشته باشه."/>
-    <string id="generic_backstory.spc_wanderer_mongol_0" text="{=mongol_generic_backstory_spc_wanderer_mongol_0}کماندار سواره‌ای از استپم و دنبال لردی می‌گردم که سر قولش بمونه. چیز دیگه‌ای برای عرضه ندارم و قول دیگه‌ای هم نمی‌دم."/>
+    <string id="generic_backstory.lord_companion_mongol_2" text="{=mongol_generic_backstory_lord_companion_mongol_2}کمانداری از استپ که فعلاً به دستهٔ جنگی‌ای وابسته نیست و دنبال لوردی می‌گرده که ارزش پیروی داشته باشه."/>
+    <string id="generic_backstory.spc_wanderer_mongol_0" text="{=mongol_generic_backstory_spc_wanderer_mongol_0}کماندار سواره‌ای از استپم و دنبال لوردی می‌گردم که سر قولش بمونه. چیز دیگه‌ای برای عرضه ندارم و قول دیگه‌ای هم نمی‌دم."/>
     <string id="generic_backstory.spc_wanderer_mongol_1" text="{=mongol_generic_backstory_spc_wanderer_mongol_1}دیده‌بان مرغزارهای شرق هستم. ردها رو دنبال می‌کنم و دربارهٔ چیزی که می‌بینم دروغ نمی‌گم."/>
-    <string id="generic_backstory.spc_wanderer_mongol_2" text="{=mongol_generic_backstory_spc_wanderer_mongol_2}آهنگر اردوگاه‌های استپ هستم. اسب‌هات رو نعل می‌کنم و شمشیرهات رو تیز نگه می‌دارم."/>
+    <string id="generic_backstory.spc_wanderer_mongol_2" text="{=mongol_generic_backstory_spc_wanderer_mongol_2}آهنگر اردوگاه‌های استپم. اسب‌هایت را نعل می‌کنم و شمشیرهایت را تیز نگه می‌دارم."/>
     <string id="generic_backstory.spc_wanderer_mongol_3" text="{=mongol_generic_backstory_spc_wanderer_mongol_3}شکارچی استپم. تیرم خطا نمی‌ره و دربارهٔ باد حقیقت رو بهت می‌گم."/>
     <string id="generic_backstory.spc_wanderer_mongol_4" text="{=mongol_generic_backstory_spc_wanderer_mongol_4}اسب‌چران بودم. تنها چیزی که یاد گرفتم بهش اعتماد کنم، یه اسب خوب بود."/>
     <string id="mapungubwe_castle_mapungubwe_limpopo" text="قلعه ریور گیت"/>
@@ -382,7 +382,7 @@
     <string id="mongol_ancestor_padeshah_father_name" text="یسوگای"/>
     <string id="mongol_ancestor_padeshah_mother" text="آلون"/>
     <string id="mongol_ancestor_padeshah_mother_name" text="هوئلون"/>
-    <string id="mongol_backstory_a_lord_companion_mongol_1" text="توی اردوگاهی از گله‌دارها به دنیا اومدم که دنبال علفزار کوچ می‌کرد. وقتی علف تموم شد، اردوگاه هم از هم پاشید."/>
+    <string id="mongol_backstory_a_lord_companion_mongol_1" text="در اردوگاهی از دامداران به دنیا آمدم که در جست‌وجوی چراگاه کوچ می‌کردند. وقتی علفزار دیگر خوراکی نداشت، اردوگاه هم از هم پاشید."/>
     <string id="mongol_backstory_a_lord_companion_mongol_2" text="پدرم دیده‌بان اردو بود و یادم داد زمین رو همون‌طور بخونم که بقیه آدما هوا رو می‌خونن."/>
     <string id="mongol_backstory_a_spc_wanderer_mongol_0" text="کنار رود اونون توی یه چادر نمدی به دنیا اومدم. پدرم از اسب‌های خانی نگهداری می‌کرد که هم گله‌ش هزاران رأس داشت، هم سربازهاش هزاران نفر بودن. هنوز درست راه رفتن بلد نبودم که سوار اسب شدم."/>
     <string id="mongol_backstory_a_spc_wanderer_mongol_1" text="مردم ما سالی دو بار کوچ می‌کردن و من دختری بودم که بعد از بوران هم می‌تونست راه‌های قدیمی رو پیدا کنه. یه کدخدا منو از عموم خرید تا برای گله‌دارهاش رد بزنم."/>
@@ -403,21 +403,21 @@
     <string id="mongol_backstory_c_spc_wanderer_mongol_2" text="بعد دستهٔ جنگی اون مرد شکست خورد و من از اون خرابه بیرون اومدم؛ فقط چکش پدرم رو داشتم و چیز دیگه‌ای نبود که ارزش بردن داشته باشه."/>
     <string id="mongol_backstory_c_spc_wanderer_mongol_3" text="اردو رو ترک کردم چون دیگه مهم نبود برای چی می‌جنگیم. تیری که بی‌دلیل رها بشه، بالاخره به خطا می‌ره."/>
     <string id="mongol_backstory_c_spc_wanderer_mongol_4" text="وقتی اون معامله به هم خورد، وسط جنگی گیر افتادم که خودم انتخابش نکرده بودم. باید تصمیم می‌گرفتم با گله‌دارها فرار کنم یا بمونم و راه دیگه‌ای انتخاب کنم."/>
-    <string id="mongol_backstory_d_lord_companion_mongol_1" text="حالا دنبال لردی می‌گردم که سر قولش بمونه. چنین آدمی از اسب خوب هم کمیاب‌تر و باارزش‌تره."/>
-    <string id="mongol_backstory_d_lord_companion_mongol_2" text="جنگی می‌خوام که معنایی داشته باشه؛ یا دست‌کم لردی که دربارهٔ دلیل جنگیدن بهمون دروغ نگه."/>
-    <string id="mongol_backstory_d_spc_wanderer_mongol_0" text="کمونم رو آماده نگه می‌دارم و با دقت نشونه می‌گیرم؛ در خدمت لردی درمیام که براش مهم نباشه توی کدوم خاندان به دنیا اومدم. چند سوار زیر دستم بده تا نونم رو دربیارم."/>
+    <string id="mongol_backstory_d_lord_companion_mongol_1" text="حالا دنبال لوردی می‌گردم که سر قولش بمونه. چنین آدمی از اسب خوب هم کمیاب‌تر و باارزش‌تره."/>
+    <string id="mongol_backstory_d_lord_companion_mongol_2" text="جنگی می‌خوام که معنایی داشته باشه؛ یا دست‌کم لوردی که دربارهٔ دلیل جنگیدن بهمون دروغ نگه."/>
+    <string id="mongol_backstory_d_spc_wanderer_mongol_0" text="کمونم رو آماده نگه می‌دارم و با دقت نشونه می‌گیرم؛ در خدمت لوردی درمیام که براش مهم نباشه توی کدوم خاندان به دنیا اومدم. چند سوار زیر دستم بده تا نونم رو دربیارم."/>
     <string id="mongol_backstory_d_spc_wanderer_mongol_1" text="زمین رو بهتر از اون می‌خونم که بیشتر مردها آسمون رو می‌خونن. اگه گروهت دیده‌بانی می‌خواد که هیچ‌وقت رد رو گم نمی‌کنه، پیداش کردی؛ البته به شرط اینکه دستمزد منصفانه باشه."/>
     <string id="mongol_backstory_d_spc_wanderer_mongol_2" text="یه گروه با مردهایی بهم بده که تیغه‌های تیز می‌خوان؛ من هم تیز نگهشون می‌دارم. وقتی لازم باشه توی صف بایستم، از پس اون هم برمیام."/>
     <string id="mongol_backstory_d_spc_wanderer_mongol_3" text="تیرم رو همون‌جا می‌زنم که نشون بدی و وقتی باد مناسب نباشه، رک بهت می‌گم. ارزش من همینه."/>
     <string id="mongol_backstory_d_spc_wanderer_mongol_4" text="اسب‌ها رو بهتر از اون می‌شناسم که بیشتر مردها برادرهاشون رو می‌شناسن. یه گروه و یه اسب یدک بهم بده تا وقتی بقیه پیاده شدن، ستون تو هنوز حرکت کنه."/>
     <string id="mongol_chagatai" text="چغتای"/>
-    <string id="mongol_chagatai_description" text="اردوگاهی از گله‌دارها زیر کوه‌ها، جایی که چراگاه خوبه اما زمستونش نه. چادرهای نمدی، محل بستن اسب‌ها و چاهی که تعیین می‌کنه مرتع مال کیه."/>
-    <string id="mongol_culture_description" text="خاندان‌های مغول از استپ شرقی سوار می‌شن: کمانداران سواره‌ای که از روی زین می‌جنگن، گله‌دارهایی که ثروتشون رو با اسب و گوسفند می‌شمرن و اردویی که از یک خان فرمان می‌بره. ارزش هر مرد به قول و کمانش و اسب‌هاییه که می‌تونه پرورش بده؛ ارزش هر خاندان به پیمان‌هاییه که نگه می‌داره. زمستون رو در اردوگاه نمدی و تابستون رو در مرتع بلند می‌گذرونن و بین این دو فصل به شهرهای لبهٔ علفزار حمله می‌کنن، تجارت می‌کنن و خراج می‌گیرن."/>
+    <string id="mongol_chagatai_description" text="اردوگاه دامدارانی در دامنهٔ کوه‌ها؛ جایی که چراگاه‌هایش پربار است، اما زمستان‌های سختی دارد. چادرهای نمدی، محل بستن اسب‌ها و چاهی که مالکیت مرتع را تعیین می‌کند، چهرهٔ این سرزمین را می‌سازند."/>
+    <string id="mongol_culture_description" text="خاندان‌های مغول از استپ‌های شرقی برمی‌خیزند: کمانداران سواره‌ای که از روی زین می‌جنگند، دامدارانی که دارایی‌شان را با اسب و گوسفند می‌سنجند و اردوهایی که از یک خان فرمان می‌برند. ارزش هر مرد به پیمان و مهارتش در تیراندازی و پرورش اسب بستگی دارد؛ ارزش هر خاندان هم به پیمان‌هایی است که به آن‌ها وفادار می‌ماند. زمستان را در اردوگاه‌های نمدی و تابستان را در چراگاه‌های مرتفع می‌گذرانند و در فاصلهٔ این دو فصل، با شهرهای مرزی دادوستد می‌کنند، به آن‌ها یورش می‌برند یا از آن‌ها خراج می‌گیرند."/>
     <string id="mongol_culture_name" text="مغول"/>
     <string id="mongol_elite_archer" text="کماندار زبدهٔ مغول"/>
     <string id="mongol_elite_guardsman" text="نگهبان زبدهٔ مغول"/>
     <string id="mongol_elite_spearman" text="نیزه‌دار زبدهٔ مغول"/>
-    <string id="mongol_empire_description" text="اولوس مغول‌ها، مردم چادرهای نمدی. قبیله‌ها از دره‌های اونون و کرولن پشت سر تموچین سوار شدن؛ او کرائیت، نایمان و مرکیت رو شکست داد و در سال ببر روی نمد سفید به‌عنوان خان همهٔ چادرنشین‌ها بالا برده شد. اسب و کمان ثروتشه، خاندان قانونشه و اردوگاه لشکر پایتختشه: مردمی که با فصل‌ها کوچ می‌کنن و از سرزمین‌های یکجانشینی که ازشون می‌گذرن خراج می‌گیرن. بالای سرشون آسمان آبی جاودانه‌ست و زیر پاشون دریای علف."/>
+    <string id="mongol_empire_description" text="اولوس مغول، سرزمین مردمان چادرنشین. قبایل از دره‌های اونون و کرولن به فرمان تموچین متحد شدند. او کرائیت‌ها، نایمان‌ها و مرکیت‌ها را شکست داد و در سال ببر، بر نمد سفید به‌عنوان خانِ همهٔ مغولان برگزیده شد. اسب و کمان مایهٔ توانگری اوست، خاندان بنیاد جامعه‌اش و اردوگاه، مرکز فرمانروایی‌اش. این مردمان با فصل‌ها کوچ می‌کنند و از سرزمین‌های یکجانشینانی که در مسیرشان قرار دارند خراج می‌گیرند. آسمان آبی جاودانه بر فراز سرزمینشان گسترده است و دریایی از علف زیر پایشان."/>
     <string id="mongol_empire_name" text="اولوس مغول"/>
     <string id="mongol_empire_short" text="اردوی مغول"/>
     <string id="mongol_empire_title" text="اولوس مغول"/>
@@ -430,17 +430,17 @@
     <string id="mongol_encyclopedia_mongol_malek_sister" text="بیکی گرگ آبی."/>
     <string id="mongol_encyclopedia_mongol_malek_son" text="بیکی و وارث گرگ آبی که با اسب‌سواری و کمانداری بزرگ شده."/>
     <string id="mongol_encyclopedia_mongol_malek_spouse" text="خاتونِ گرگ آبی که از گله‌های خاندان و پیوندهای زناشویی اون نگهداری می‌کنه."/>
-    <string id="mongol_encyclopedia_mongol_padeshah" text="خان مغول‌ها و لرد دریای علف از اونون تا اورخون."/>
+    <string id="mongol_encyclopedia_mongol_padeshah" text="خان مغول‌ها و لورد دریای علف از اونون تا اورخون."/>
     <string id="mongol_encyclopedia_mongol_padeshah_brother" text="نویان، برادر خان و نیرومندترین کماندار بورجیگین."/>
     <string id="mongol_encyclopedia_mongol_padeshah_daughter" text="بیکی خاندان تموچین که برای پیوند دادن مردمی شکست‌خورده به اردو، به ازدواج داده شد."/>
     <string id="mongol_encyclopedia_mongol_padeshah_sister" text="بیکی بورجیگین و خواهر خان."/>
     <string id="mongol_encyclopedia_mongol_padeshah_spouse" text="خاتون مغول‌ها از خاندان خونگیراد و همسر تموچین از سال حملهٔ مرکیت‌ها."/>
     <string id="mongol_foot_archer" text="کماندار پیادهٔ مغول"/>
     <string id="mongol_generic_backstory_lord_companion_mongol_1" text="سواری از استپ که فعلاً به دستهٔ جنگی‌ای وابسته نیست و دنبال پرچمی شایسته می‌گرده."/>
-    <string id="mongol_generic_backstory_lord_companion_mongol_2" text="کمانداری از استپ که فعلاً به دستهٔ جنگی‌ای وابسته نیست و دنبال لردی می‌گرده که ارزش پیروی داشته باشه."/>
-    <string id="mongol_generic_backstory_spc_wanderer_mongol_0" text="کماندار سواره‌ای از استپم و دنبال لردی می‌گردم که سر قولش بمونه. چیز دیگه‌ای برای عرضه ندارم و قول دیگه‌ای هم نمی‌دم."/>
+    <string id="mongol_generic_backstory_lord_companion_mongol_2" text="کمانداری از استپ که فعلاً به دستهٔ جنگی‌ای وابسته نیست و دنبال لوردی می‌گرده که ارزش پیروی داشته باشه."/>
+    <string id="mongol_generic_backstory_spc_wanderer_mongol_0" text="کماندار سواره‌ای از استپم و دنبال لوردی می‌گردم که سر قولش بمونه. چیز دیگه‌ای برای عرضه ندارم و قول دیگه‌ای هم نمی‌دم."/>
     <string id="mongol_generic_backstory_spc_wanderer_mongol_1" text="دیده‌بان مرغزارهای شرق هستم. ردها رو دنبال می‌کنم و دربارهٔ چیزی که می‌بینم دروغ نمی‌گم."/>
-    <string id="mongol_generic_backstory_spc_wanderer_mongol_2" text="آهنگر اردوگاه‌های استپ هستم. اسب‌هات رو نعل می‌کنم و شمشیرهات رو تیز نگه می‌دارم."/>
+    <string id="mongol_generic_backstory_spc_wanderer_mongol_2" text="آهنگر اردوگاه‌های استپم. اسب‌هایت را نعل می‌کنم و شمشیرهایت را تیز نگه می‌دارم."/>
     <string id="mongol_generic_backstory_spc_wanderer_mongol_3" text="شکارچی استپم. تیرم خطا نمی‌ره و دربارهٔ باد حقیقت رو بهت می‌گم."/>
     <string id="mongol_generic_backstory_spc_wanderer_mongol_4" text="اسب‌چران بودم. تنها چیزی که یاد گرفتم بهش اعتماد کنم، یه اسب خوب بود."/>
     <string id="mongol_guard_spearman" text="نیزه‌دار گارد مغول"/>
@@ -450,9 +450,9 @@
     <string id="mongol_heavy_lancer" text="نیزه‌سوار سنگین مغول"/>
     <string id="mongol_heavy_spearman" text="نیزه‌دار سنگین مغول"/>
     <string id="mongol_karakorum" text="قراقوروم"/>
-    <string id="mongol_karakorum_description" text="اردوگاهی که به شهر تبدیل شد. قراقوروم جاییه که اورخون از خانگای بیرون می‌آد و هر بهار اردو با نمد و اسب و خراج به اونجا سرازیر می‌شه. دیواری نداره؛ چهار دروازه رو به چهار سوی دنیا داره و پشتشون دربار خود خان، آهنگرها، کاروان‌سراها و نیایشگاهی برای هر دینیه که بازرگان‌ها می‌آرن."/>
+    <string id="mongol_karakorum_description" text="اردوگاهی که به شهر بدل شد. قراقوروم جایی است که رود اورخون از کوه‌های خانگای سرازیر می‌شود و هر بهار، اردوها با چادرهای نمدی، اسب‌ها و خراج‌هایشان به آنجا می‌آیند. شهر دیوار ندارد؛ چهار دروازه‌اش رو به چهار سوی جهان باز می‌شود و درون آن، دربار خان، آهنگران، کاروان‌سراها و نیایشگاه‌های پیروان دین‌های گوناگون قرار دارد."/>
     <string id="mongol_khara" text="خارا"/>
-    <string id="mongol_khara_description" text="خاک سیاه و آب سیاه: اردوگاه گله‌دارها در لبهٔ شوره‌زار. خانواده‌هاش سالی دو بار کوچ می‌کنن و تقریباً چیزی از خودشون به جا نمی‌ذارن."/>
+    <string id="mongol_khara_description" text="سرزمین خاک سیاه و آب تیره؛ اردوگاه دامدارانی در حاشیهٔ شوره‌زار که خانواده‌هایش سالی دو بار کوچ می‌کنند و رد اندکی از خود بر جای می‌گذارند."/>
     <string id="mongol_kucha" text="قلعه کوچا"/>
     <string id="mongol_kucha_description" text="کوچا در لبهٔ شمالی تکله‌مکان قرار داره؛ واحه‌ای از باغ‌ها و کانال‌های آبیاری در جادهٔ ابریشم. مردمش کشاورز و کاروان‌دارن و قلعه‌اش گذرگاه‌های حوضهٔ تاریم رو زیر نظر داره. هر که کوچا رو داشته باشه، جادهٔ شرق رو در اختیار داره."/>
     <string id="mongol_lord_companion_mongol_1_name" text="بوخاس"/>
@@ -853,7 +853,7 @@
     <string id="mongol_response_2_spc_wanderer_mongol_4" text="فروخته شدن افتخاری نداره؛ افتخار توی کاریه که بعدش می‌کنی."/>
     <string id="mongol_ruler_title" text="خان"/>
     <string id="mongol_salkhit" text="سالخیت"/>
-    <string id="mongol_salkhit_description" text="روستایی بادخورده در علفزار باز. مردمش گوسفند و چند اسب نگه می‌دارن و خراج لردشون رو با پشم و جوان‌هایی می‌دن که هر بهار همراه اردوش سوار می‌شن."/>
+    <string id="mongol_salkhit_description" text="روستایی بادخورده در علفزار باز. مردمش گوسفند و چند اسب نگه می‌دارن و خراج لوردشون رو با پشم و جوان‌هایی می‌دن که هر بهار همراه اردوش سوار می‌شن."/>
     <string id="mongol_sassanian_culture_name" text="ایرانی"/>
     <string id="mongol_sharpshooter" text="تیرانداز ماهر مغول"/>
     <string id="mongol_spearman" text="نیزه‌دار مغول"/>
@@ -887,9 +887,9 @@
     <string id="norge_clan_norge_yngling_desc" text="خاندان اینگلینگ، دودمان سلطنتی نورگه، مدعی تباری کهن از خدایان شمالیه."/>
     <string id="norge_clan_norge_yngling_name" text="اینگلینگ"/>
     <string id="norge_hero_norge_harald_fairhair_name" text="هارالد فیرهیر"/>
-    <string id="norge_hero_norge_harald_fairhair_text" text="شاه نورگه و لرد خاندان اینگلینگ."/>
+    <string id="norge_hero_norge_harald_fairhair_text" text="شاه نورگه و لورد خاندان اینگلینگ."/>
     <string id="norge_hero_norge_ulf_hrafnsson_name" text="اولف هرافنسون"/>
-    <string id="norge_hero_norge_ulf_hrafnsson_text" text="لرد خاندان هرافنسون."/>
+    <string id="norge_hero_norge_ulf_hrafnsson_text" text="لورد خاندان هرافنسون."/>
     <string id="norge_kingdom_desc" text="پادشاهی شمالی آبدره‌ها، دریانوردان و سنت‌های کهن پاگانی."/>
     <string id="norge_kingdom_name" text="نورگه"/>
     <string id="norge_kingdom_short" text="نورگه"/>
@@ -927,7 +927,7 @@
     <string id="rashidun_clan_banu_sahm_name" text="بنی سهم"/>
     <string id="rashidun_clan_banu_taym_desc" text="بنی تیم، با نمایندگی طلحه. ابوبکر فقط به‌عنوان پیوند تاریخی درگذشته حفظ شده و عایشه و ام‌رومان با خانواده‌اش پیوند دارن. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
     <string id="rashidun_clan_banu_taym_name" text="بنی تیم"/>
-    <string id="rashidun_clan_banu_umayya_desc" text="بنی امیه، با نمایندگی عثمان و شاخهٔ شامی ابوسفیان و معاویه. یزید پیوند دودمانی متأخره، نه لرد فعال دورهٔ عمر. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
+    <string id="rashidun_clan_banu_umayya_desc" text="بنی امیه، با نمایندگی عثمان و شاخهٔ شامی ابوسفیان و معاویه. یزید پیوند دودمانی متأخره، نه لورد فعال دورهٔ عمر. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
     <string id="rashidun_clan_banu_umayya_name" text="بنی امیه"/>
     <string id="rashidun_clan_banu_zuhra_desc" text="بنی زهره، با نمایندگی سعد بن ابی‌وقاص و عبدالرحمن بن عوف؛ بقیهٔ اشراف ساختهٔ بازی معرفی شدن. نقش نشان نمادی مناسب بازیه، نه نشان رسمی با تأیید تاریخی."/>
     <string id="rashidun_clan_banu_zuhra_name" text="بنی زهره"/>
@@ -996,10 +996,10 @@
     <string id="rashidun_hero_lakhmid_lord_2_2_desc" text="از بزرگان بنی امیه، پدر معاویه و رمله و شوهر هند بنت عتبه."/>
     <string id="rashidun_hero_lakhmid_lord_2_2_name" text="ابوسفیان بن حرب"/>
     <string id="rashidun_hero_muawiya_name" text="معاویه بن ابی‌سفیان"/>
-    <string id="rashidun_hero_rashidun_abu_bakr_desc" text="خلیفهٔ پیشین و چهره‌ای از بنی تیم؛ صراحتاً مدخلی درگذشته در دودمان تاریخی است، نه لردی فعال."/>
+    <string id="rashidun_hero_rashidun_abu_bakr_desc" text="خلیفهٔ پیشین و چهره‌ای از بنی تیم؛ صراحتاً مدخلی درگذشته در دودمان تاریخی است، نه لوردی فعال."/>
     <string id="rashidun_hero_rashidun_abu_bakr_name" text="ابوبکر صدیق"/>
     <string id="rashidun_hero_rashidun_umar_desc" text="خلیفه و رهبر بنی عدی؛ فرمانروای پادشاهی. دارای هویت تاریخی."/>
-    <string id="rashidun_hero_rashidun_yazid_desc" text="پیوند دودمانی متأخر بنی امیه و پسر معاویه؛ بعد از مرگ عمر به دنیا اومده و بنابراین در آغاز این کارزار لرد فعال نیست."/>
+    <string id="rashidun_hero_rashidun_yazid_desc" text="پیوند دودمانی متأخر بنی امیه و پسر معاویه؛ بعد از مرگ عمر به دنیا اومده و بنابراین در آغاز این کارزار لورد فعال نیست."/>
     <string id="rashidun_hero_rashidun_yazid_name" text="یزید بن معاویه"/>
     <string id="rashidun_hero_sad_name" text="سعد بن ابی‌وقاص"/>
     <string id="rashidun_hero_said_name" text="سعید بن زید"/>
@@ -1093,7 +1093,7 @@
     <string id="spc_notable_mongol_merchant_1" text="{FIRSTNAME} بازرگان"/>
     <string id="str_adjective_for_culture.mongol" text="مغول"/>
     <string id="str_adjective_for_faction.mongol_kingdom" text="مغول"/>
-    <string id="str_culture_description.mongol" text="خاندان‌های مغول از استپ شرقی سوار می‌شن: کمانداران سواره‌ای که از روی زین می‌جنگن، گله‌دارهایی که ثروتشون رو با اسب و گوسفند می‌شمرن و اردویی که از یک خان فرمان می‌بره. ارزش هر مرد به قول و کمانش و اسب‌هاییه که می‌تونه پرورش بده؛ ارزش هر خاندان به پیمان‌هاییه که نگه می‌داره. زمستون رو در اردوگاه نمدی و تابستون رو در مرتع بلند می‌گذرونن و بین این دو فصل به شهرهای لبهٔ علفزار حمله می‌کنن، تجارت می‌کنن و خراج می‌گیرن."/>
+    <string id="str_culture_description.mongol" text="خاندان‌های مغول از استپ‌های شرقی برمی‌خیزند: کمانداران سواره‌ای که از روی زین می‌جنگند، دامدارانی که دارایی‌شان را با اسب و گوسفند می‌سنجند و اردوهایی که از یک خان فرمان می‌برند. ارزش هر مرد به پیمان و مهارتش در تیراندازی و پرورش اسب بستگی دارد؛ ارزش هر خاندان هم به پیمان‌هایی است که به آن‌ها وفادار می‌ماند. زمستان را در اردوگاه‌های نمدی و تابستان را در چراگاه‌های مرتفع می‌گذرانند و در فاصلهٔ این دو فصل، با شهرهای مرزی دادوستد می‌کنند، به آن‌ها یورش می‌برند یا از آن‌ها خراج می‌گیرند."/>
     <string id="str_culture_rich_name.sassanid" text="ایرانی"/>
     <string id="str_faction_formal_name_for_culture.mongol" text="اولوس مغول"/>
     <string id="str_faction_informal_name_for_culture.mongol" text="اردوی مغول"/>
@@ -1118,7 +1118,7 @@
     <string id="str_neutral_term_for_culture.mongol" text="مغول"/>
     <string id="str_neutral_term_for_culture.sassanid" text="ساسانیان"/>
     <string id="str_religion_description.ShasheLimpopoSacredTradition" text="نامی تفسیری برای سنت رهبری مقدسی که در پژوهش‌های باستان‌شناسی به منطقهٔ شاشه–لیمپوپو نسبت داده می‌شه: اقتدار پادشاهی، زمین، نیاکان و باران‌آوری به هم پیوند دارن. باستان‌شناسی وجود یک آیین رسمی واحد یا باور یکسان برای همهٔ ساکنان رو اثبات نمی‌کنه؛ این تصویری محتاطانه در بازیِ تاریخ جایگزینه، نه یک عنوان مستقیم تاریخی."/>
-    <string id="str_religion_description.SteppeShamanism" text="شمنیسم استپ آیین کهن علفزارهای بازه. شمن‌هاش برای آسمون نیایشگاه نمی‌سازن؛ با طبل‌ها، پیکره‌های نمدی و استخوان‌های نیاکانشون بین اردوگاه‌ها سفر می‌کنن و از طرف روح‌هایی حرف می‌زنن که در رودها، کوه‌ها و باد زندگی می‌کنن. تنگری‌باوری به آسمان جاودانهٔ بالا احترام می‌ذاره؛ شمنیسم با هرچه زیر اونه معامله می‌کنه."/>
+    <string id="str_religion_description.SteppeShamanism" text="شمنیسم استپ، آیین کهن مردمان علفزارهای پهناور است. شمن‌ها برای آسمان نیایشگاه نمی‌سازند؛ آن‌ها با طبل، پیکره‌های نمدی و استخوان نیاکان میان اردوگاه‌ها سفر می‌کنند و پیام ارواحی را می‌رسانند که باور دارند در رودها، کوه‌ها و بادها ساکن‌اند. تنگری‌باوری به آسمان آبی جاودانهٔ بالای سر احترام می‌گذارد؛ شمنیسم نیز با نیروهای نهفته در جهان پیرامون سروکار دارد."/>
     <string id="str_religion_name.ShasheLimpopoSacredTradition" text="سنت مقدس شاشه–لیمپوپو"/>
     <string id="str_religion_name.SteppeShamanism" text="شمنیسم استپ"/>
     <string id="town_africa_carthago" text="کارتاژ"/>

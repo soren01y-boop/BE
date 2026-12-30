@@ -5,12 +5,12 @@
   </tags>
   <strings>
     <string id="CEEVENTS0999" text="خطا: راه‌اندازی صحنه‌ها ناموفق بود."/>
-    <string id="CEEVENTS1000" text="مود کپتیویتی ایونتس با {EVENT_COUNT} رویداد بارگذاری شد ({RANDOM_EVENT_COUNT} رویداد تصادفی، {CAPTOR_EVENT_COUNT} رویداد اسیرکننده و {CAPTIVE_EVENT_COUNT} رویداد اسیر)، شامل {EVENT_CALLABLE_COUNT} رویداد قابل فراخوانی، {ALTERNATIVE_EVENT_COUNT} رویداد جایگزین و {IMAGE_COUNT} تصویر. {newline}^o^ از رویدادها لذت ببر. یادت نره از مود حمایت کنی!"/>
+    <string id="CEEVENTS1000" text="مود رویدادهای اسارت با {EVENT_COUNT} رویداد بارگذاری شد ({RANDOM_EVENT_COUNT} رویداد تصادفی، {CAPTOR_EVENT_COUNT} رویداد اسیرکننده و {CAPTIVE_EVENT_COUNT} رویداد اسیر)، شامل {EVENT_CALLABLE_COUNT} رویداد قابل فراخوانی، {ALTERNATIVE_EVENT_COUNT} رویداد جایگزین و {IMAGE_COUNT} تصویر. {newline}^o^ از رویدادها لذت ببر. یادت نره از مود حمایت کنی!"/>
     <string id="CEEVENTS1001" text="بارگذاری {FILE} ناموفق بود. برای جزئیات بیشتر به Modules\\zCaptivityEvents\\ModuleLogs\\LoadingFailedXML.txt مراجعه کن."/>
     <string id="CEEVENTS1002" text="بارگذاری {FILE} ناموفق بود. برای جزئیات بیشتر به Modules\\zCaptivityEvents\\ModuleLogs\\LoadingFailedXML.txt مراجعه کن."/>
     <string id="CEEVENTS1003" text="بارگذاری رویدادهای اسارت ناموفق بود. برای جزئیات بیشتر به Modules\\zCaptivityEvents\\ModuleLogs\\LoadingFailedXML.txt مراجعه کن."/>
     <string id="CEEVENTS1004" text="بارگذاری رویداد {NAME} ناموفق بود: {ERROR}. برای جزئیات بیشتر به گزارش‌های Modules\\zCaptivityEvents\\ModuleLogs مراجعه کن."/>
-    <string id="CEEVENTS1005" text="خطا: مود کپتیویتی ایونتس نتونست رویدادها رو بارگذاری کنه و غیرفعال شد. گزارش‌های Modules\\zCaptivityEvents\\ModuleLogs رو ببین."/>
+    <string id="CEEVENTS1005" text="خطا: مود رویدادهای اسارت نتونست رویدادها رو بارگذاری کنه و غیرفعال شد. گزارش‌های Modules\\zCaptivityEvents\\ModuleLogs رو ببین."/>
     <string id="CEEVENTS1006" text="خطا در بازنشانی فهرست تجهیزات قابل بازگرداندن."/>
     <string id="CEEVENTS1007" text="خطا در بازنشانی فهرست بارداری مود اسارت."/>
     <string id="CEEVENTS1008" text="خطا: مورد بارداری نامعتبر در فهرست بارداری مود اسارت."/>
@@ -18,8 +18,8 @@
     <string id="CEEVENTS1050" text="دستیار فاحشه‌خانه"/>
     <string id="CEEVENTS1051" text="بی‌خیال."/>
     <string id="CEEVENTS1052" text="تو با من میای."/>
-    <string id="CEEVENTS1053" text="بله، اومدین {?PLAYER.GENDER}بانوی من{?}ارباب من{\?}! [ib:confident][rb:very_positive]"/>
-    <string id="CEEVENTS1054" text="بله، {?PLAYER.GENDER}بانوی من{?}ارباب من{\?}؟ [ib:confident2][rb:positive]"/>
+    <string id="CEEVENTS1053" text="بله، اومدین {?PLAYER.GENDER}لیدی من{?}لورد من{\?}! [ib:confident][rb:very_positive]"/>
+    <string id="CEEVENTS1054" text="بله، {?PLAYER.GENDER}لیدی من{?}لورد من{\?}؟ [ib:confident2][rb:positive]"/>
     <string id="CEEVENTS1055" text="بله؟ [ib:weary][rb:unsure]"/>
     <string id="CEEVENTS1056" text="من بردهٔ تو نیستم! [ib:aggressive][rb:very_negative]"/>
     <string id="CEEVENTS1057" text="چی می‌خوای؟ [ib:nervous][rb:very_negative]"/>
@@ -36,14 +36,14 @@
     <string id="CEEVENTS1068" text="دنبالشون کنین!"/>
     <string id="CEEVENTS1069" text="بذارین قبل از شروع تعقیب، کمی جلو بیفتن."/>
     <string id="CEEVENTS1070" text="باشه. [ib:weary][rb:unsure]"/>
-    <string id="CEEVENTS1071" text="بله، {?PLAYER.GENDER}بانوی من{?}ارباب من{\?}. [ib:confident2][rb:positive]"/>
+    <string id="CEEVENTS1071" text="بله، {?PLAYER.GENDER}لیدی من{?}لورد من{\?}. [ib:confident2][rb:positive]"/>
     <string id="CEEVENTS1072" text="چی؟! [ib:aggressive][rb:very_negative]"/>
     <string id="CEEVENTS1073" text="بالاخره! [ib:confident][rb:very_positive]"/>
     <string id="CEEVENTS1074" text="نتونستی تجهیزاتت رو به‌موقع پس بگیری."/>
     <string id="CEEVENTS1075" text="نتونستی تجهیزاتت رو پس بگیری."/>
     <string id="CEEVENTS1076" text="تجهیزاتت رو از {QUEST_GIVER.LINK} پس گرفتی."/>
     <string id="CEEVENTS1077" text="{QUEST_GIVER.LINK} از {QUEST_SETTLEMENT.LINK} تجهیزاتت رو پیدا کرده. باید {?QUEST_GIVER.GENDER}پیداش کنی{?}پیداش کنی{\?}، وگرنه تجهیزاتت رو می‌فروشه."/>
-    <string id="CEEVENTS1078" text="بفرمایین، {?PLAYER.GENDER}لیدی من{?}سِر{\?}."/>
+    <string id="CEEVENTS1078" text="بفرمایین، {?PLAYER.GENDER}لیدی من{?}آقا{\?}."/>
     <string id="CEEVENTS1079" text="اومدی تجهیزاتت رو پس بگیری؟"/>
     <string id="CEEVENTS1080" text="جدی می‌گم."/>
     <string id="CEEVENTS1081" text="تجهیزات گمشده در روستای {ISSUE_SETTLEMENT} پیدا شد"/>
