@@ -1097,5 +1097,60 @@
     <string id="AIGroup_Fight_Act_StandDown" text="{NPC_NAME} سلاحش را پایین می‌آورد."/>
     <string id="AIGroup_Fight_Act_Flee" text="{NPC_NAME} فرار می‌کند!"/>
     <string id="AIGroup_Fight_Act_Spare" text="{NPC_NAME} از جان شما می‌گذرد."/>
+      <string id="AIGroup_Fight_Act_Truce" text="{NPC_NAME} با آتش‌بس موافقت کرد: {SIDE_NAME}."/>
+    <string id="AIGroup_Fight_TruceOffered" text="{NPC_NAME} به شما پیشنهاد آتش‌بس می‌دهد."/>
+    <string id="AIGroup_Fight_Over" text="نبرد به پایان رسید."/>
+    <string id="AIGroup_Fight_SideMilitia" text="شبه‌نظامیان"/>
+    <string id="AIGroup_Fight_SideGuard" text="نگهبانان"/>
+    <string id="AIGroup_Fight_Steel" text="{NPC_NAME} سلاحش را بیرون می‌کشد؛ درگیری به نبردی تا پای مرگ تبدیل شد!"/>
+    <string id="AIGroup_Fight_AlarmVillage" text="{SETTLEMENT}: زنگ خطر به صدا درآمده و روستاییان سلاح برداشته‌اند!"/>
+    <string id="AIGroup_Fight_Alarm" text="{SETTLEMENT}: ناقوس خطر به صدا درآمده؛ همهٔ نگهبانان به اینجا می‌آیند!"/>
+    <string id="AIGroup_Fight_MilitiaComing" text="{SETTLEMENT}: شبه‌نظامیان صدای درگیری را شنیده‌اند و با شتاب به اینجا می‌آیند."/>
+    <string id="AIGroup_Fight_GuardComing" text="{SETTLEMENT}: نگهبانان صدای درگیری را شنیده‌اند و با شتاب به اینجا می‌آیند."/>
+    <string id="AIGroup_Fight_MilitiaSeparates" text="شبه‌نظامیان برای جداکردن افراد درگیر وارد عمل می‌شوند!"/>
+    <string id="AIGroup_Fight_GuardSeparates" text="نگهبانان برای جداکردن افراد درگیر وارد عمل می‌شوند!"/>
+    <string id="AIGroup_Fight_MilitiaAgainstYou" text="شبه‌نظامیان به شما حمله می‌کنند!"/>
+    <string id="AIGroup_Fight_GuardAgainstYou" text="نگهبانان به شما حمله می‌کنند!"/>
+    <string id="AIGroup_Fight_MilitiaJoins" text="شبه‌نظامیان وارد نبرد می‌شوند!"/>
+    <string id="AIGroup_Fight_GuardJoins" text="نگهبانان وارد نبرد می‌شوند!"/>
+    <string id="AIGroup_Fight_Retinue" text="{LORD_NAME} همراه افرادش وارد نبرد می‌شود!"/>
+    <string id="AIGroup_CallGuards" text="{NPC_NAME} نگهبانان را خبر می‌کند!"/>
+    <string id="AIGroup_CallHelp" text="{NPC_NAME} کمک می‌خواهد!"/>
+    <string id="AIDoor_OpenToPlayer" text="در برای شما باز شده است: {PLACE} ({NPC_NAME})."/>
+    <string id="AIDoor_OpenedByHim" text="{NPC_NAME} در را برایتان باز کرد: {PLACE}"/>
+    <string id="AIDoor_OpenedByHer" text="{NPC_NAME} در را برایتان باز کرد: {PLACE}"/>
+    <string id="AIInfluence_GroupSelection_Title" text="انتخاب اعضا"/>
+    <string id="AIInfluence_GroupSelection_Description" text="شخصیت‌هایی را انتخاب کنید که می‌خواهید در گفت‌وگوی گروهی شرکت کنند."/>
+    <string id="AIInfluence_GroupSelection_Affirmative" text="شروع گفت‌وگو"/>
+    <string id="AIInfluence_GroupSelection_Negative" text="لغو"/>
+    <string id="AIInfluence_GroupSelection_NoCandidates" text="هیچ‌کس در نزدیکی نیست که بتوان با او صحبت کرد."/>
+    <string id="AIInfluence_GroupConversation_Ended" text="گفت‌وگوی گروهی به پایان رسید."/>
+    <string id="AIGroup_SettlementCombat_Analyzing" text="در حال بررسی وضعیت پیش از نبرد در سکونتگاه... درگیری به‌زودی آغاز می‌شود."/>
+    <string id="AIGroup_NPC_Surrenders" text="{NPC_NAME} تسلیم می‌شود!"/>
+    <string id="AIGroup_NPC_Proposes_Marriage_ToNpc" text="{PROPOSER_NAME} به {TARGET_NAME} پیشنهاد ازدواج می‌دهد!"/>
+    <string id="AIGroup_NPC_Accepts_Marriage_NpcPair" text="{ACCEPTER_NAME} پیشنهاد {PROPOSER_NAME} را می‌پذیرد!"/>
+    <string id="AIGroup_NPC_Rejects_Marriage_Npc" text="{NPC_NAME} پیشنهاد {TARGET_NAME} را رد می‌کند."/>
+    <string id="AIGroup_Marriage_TwoNPCs" text="{NAME1} و {NAME2} با یکدیگر ازدواج کردند!"/>
+    <string id="AIGroup_Marriage_AlreadyWed" text="{NAME1} و {NAME2}: یکی از این دو قهرمان از قبل ازدواج کرده است."/>
+    <string id="AIGroup_Marriage_CannotPair" text="{NAME1} و {NAME2}: در حال حاضر امکان ازدواج وجود ندارد."/>
+    <string id="AIGroup_Marriage_Failed" text="{NAME1} و {NAME2}: تکمیل ازدواج ناموفق بود."/>
+    <string id="AIGroup_Navigation_CannotFindHere" text="{NPC_NAME}: نمی‌توانم این شخص را اینجا پیدا کنم."/>
+    <string id="AIGroup_Navigation_CannotFindNow" text="{NPC_NAME}: در حال حاضر نمی‌توانم این شخص را پیدا کنم."/>
+    <string id="AIGroup_Navigation_LeadingTo" text="{NPC_NAME} شما را نزد {TARGET_NAME} می‌برد..."/>
+    <string id="AIGroup_Navigation_WalkingTo" text="{NPC_NAME} به‌سوی {TARGET_NAME} می‌رود..."/>
+    <string id="AIGroup_Navigation_ReturningToPlayer" text="{NPC_NAME} به‌سوی شما بازمی‌گردد..."/>
+    <string id="AIInfluence_NPCGaveItem" text="{npcName} تعداد {amount} عدد {itemId} به شما داد."/>
+    <string id="AIInfluence_NPCTookItem" text="{npcName} تعداد {amount} عدد {itemId} از شما گرفت."/>
+    <string id="AIInfluence_ItemTransferFailed" text="انتقال {itemId} انجام نشد: {error}"/>
+    <string id="AIInfluence_Category_Military" text="نظامی"/>
+    <string id="AIInfluence_Category_Political" text="سیاسی"/>
+    <string id="AIInfluence_Category_Economic" text="اقتصادی"/>
+    <string id="AIInfluence_Category_Social" text="اجتماعی"/>
+    <string id="AIInfluence_Category_Mysterious" text="اسرارآمیز"/>
+    <string id="AIInfluence_Category_News" text="خبرها"/>
+    <string id="AIInfluence_Category_Local" text="محلی"/>
+    <string id="AIInfluence_Category_Rumor" text="شایعه"/>
+    <string id="AIInfluence_Category_DiseaseOutbreak" text="شیوع بیماری"/>
+    <string id="AIInfluence_Category_Other" text="سایر"/>
   </strings>
 </base>
