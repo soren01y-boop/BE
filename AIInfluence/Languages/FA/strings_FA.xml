@@ -504,5 +504,61 @@
     <string id="AIInfluence_TestOllama_Hint" text="اتصال به Ollama را آزمایش می‌کند. نتیجه در پیام‌های داخل بازی نمایش داده می‌شود."/>
     <string id="AIInfluence_TestKoboldCpp" text="آزمایش اتصال به KoboldCpp"/>
     <string id="AIInfluence_TestKoboldCpp_Hint" text="اتصال به KoboldCpp را آزمایش می‌کند. نتیجه در پیام‌های داخل بازی نمایش داده می‌شود."/>
+      <string id="AIInfluence_EnableTTS" text="فعال‌کردن تبدیل متن به گفتار (TTS)"/>
+    <string id="AIInfluence_EnableTTS_Hint" text="پاسخ‌های شخصیت‌های غیرقابل‌بازی را با صدا پخش می‌کند. صداها بر اساس جنسیت به‌طور خودکار اختصاص داده می‌شوند."/>
+    <string id="AIInfluence_TTSSpeed" text="سرعت پخش TTS"/>
+    <string id="AIInfluence_TTSSpeed_Hint" text="سرعت خواندن متن با صدا (از ۰٫۲۵ تا ۴٫۰)."/>
+    <string id="AIInfluence_TTSVolume" text="بلندی صدای TTS"/>
+    <string id="AIInfluence_TTSVolume_Hint" text="ضریب بلندی صدای گوینده (۰٫۱ کم، ۱٫۰ معمولی، ۳٫۰ بسیار بلند). تقویت صدا هنگام رمزگذاری صوت اعمال می‌شود."/>
+    <string id="AIInfluence_ExportTTSVoices" text="خروجی‌گرفتن از صداهای موجود"/>
+    <string id="AIInfluence_ExportTTSVoices_Button" text="خروجی‌گرفتن از صداها"/>
+    <string id="AIInfluence_ExportTTSVoices_Hint" text="فهرست صداهای موجود برای TTS را در یک فایل متنی داخل پوشهٔ مود ذخیره می‌کند. می‌توانید از این فهرست برای اختصاص دستی صدا به شخصیت‌ها در فایل‌های JSON استفاده کنید."/>
+    <string id="AIInfluence_OpenLogsFolder" text="بازکردن پوشهٔ گزارش‌ها"/>
+    <string id="AIInfluence_OpenLogsFolder_Button" text="بازکردن پوشهٔ گزارش‌ها"/>
+    <string id="AIInfluence_OpenLogsFolder_Hint" text="پوشهٔ گزارش‌های مود را در فایل‌اکسپلورر ویندوز باز می‌کند."/>
+    <string id="AIInfluence_EnableSpatialVoice" text="صدای سه‌بعدی (OpenAL)"/>
+    <string id="AIInfluence_EnableSpatialVoice_Hint" text="صدا از موقعیت مکانی گوینده پخش می‌شود: هرچه نزدیک‌تر باشید بلندتر شنیده می‌شود، بیرون از محدودهٔ شنود شنیده نمی‌شود و جهت صدا نسبت به دوربین تغییر می‌کند. فایل soft_oal.dll (نسخهٔ Win64 از OpenAL Soft) باید کنار AIInfluence.dll باشد؛ در غیر این صورت، صدا مثل قبل بدون موقعیت مکانی پخش می‌شود، چون موتور بازی نمی‌تواند فایل‌های صوتی خارجی را در فضا جای‌گذاری کند."/>
+    <string id="AIInfluence_SpatialVoiceHeadphones" text="صدای سه‌بعدی: حالت هدفون"/>
+    <string id="AIInfluence_SpatialVoiceHeadphones_Hint" text="OpenAL صدا را برای هدفون با فناوری HRTF محاسبه می‌کند تا حس ارتفاع و شنیدن صدا از پشت سر ایجاد شود. برای بلندگوها این گزینه را خاموش بگذارید. تغییر پس از اجرای دوبارهٔ بازی اعمال می‌شود، چون دستگاه صوتی فقط یک‌بار در هر نشست باز می‌شود."/>
+    <string id="AIInfluence_OverheardLifespan" text="مدت نگهداری صدای شنیده‌شده (روز)"/>
+    <string id="AIInfluence_OverheardLifespan_Hint" text="تعداد روزهای داخل بازی که جملهٔ شنیده‌شده در تاریخچهٔ شخصیت باقی می‌ماند و پس از آن حذف می‌شود. این مدت درست پیش از ارسال دستورالعمل بررسی می‌شود؛ یعنی وقتی بازیکن با شخصیت حرف می‌زند یا شخصیت خودش آغازگر گفت‌وگو است. مقدار پیش‌فرض: ۱۵. مقدار ۰ یعنی حذف نشود."/>
+    <string id="AIInfluence_ForceCloseDialog" text="بستن اجباری گفت‌وگو"/>
+    <string id="AIInfluence_ForceCloseDialog_Button" text="رفع گیرکردن گفت‌وگو"/>
+    <string id="AIInfluence_ForceCloseDialog_Hint" text="گفت‌وگوی فعلی را به‌اجبار تمام می‌کند و قفل‌های شخصیت‌ها را آزاد می‌کند. اگر گفت‌وگو گیر کرده است، از این گزینه استفاده کنید."/>
+    <string id="AIInfluence_SettlementCombatTavern" text="درگیری در میخانه! {npcName} میان میزهای واژگون‌شده وارد نبرد می‌شود!"/>
+    <string id="AIInfluence_SettlementCombatVillage" text="درگیری در روستای {settlementName}! اهالی وحشت‌زده شده‌اند!"/>
+    <string id="AIInfluence_SettlementCombatCastle" text="نبرد در قلعهٔ {settlementName}! نگهبانان باخبر خواهند شد!"/>
+    <string id="AIInfluence_SettlementCombatTown" text="نبرد در شهر {settlementName}! نگهبانان باخبر خواهند شد!"/>
+    <string id="AIInfluence_SettlementCombatArena" text="{npcName} شما را در میدان مسابقه به دوئل دعوت می‌کند!"/>
+    <string id="AIInfluence_GuardsArriving" text="نگهبانان به محل حادثه رسیدند!"/>
+    <string id="AIInfluence_LordArriving" text="{lordName} برای کمک به اهالی از راه می‌رسد!"/>
+    <string id="AIInfluence_PlayerArmyArriving" text="ارتش شما به محل نبرد رسید!"/>
+    <string id="AIInfluence_CompanionsJoin" text="همراهان شما به نبرد پیوستند!"/>
+    <string id="AIInfluence_VillagersRebel" text="اهالی علیه مهاجم شورش می‌کنند!"/>
+    <string id="AIInfluence_CiviliansIntervene" text="دیگر حاضران وارد درگیری می‌شوند!"/>
+    <string id="AIInfluence_AdditionalForces" text="نیروهای کمکی بیشتری به محل می‌رسند!"/>
+    <string id="AIInfluence_MarriageProposal" text="{npcName} به شما پیشنهاد ازدواج می‌دهد. قبول می‌کنید؟"/>
+    <string id="AIInfluence_Birth_OnlyYouKnowFather" text="فقط شما می‌دانید که پدر فرزندتان {FATHER} است. برای دیگران، نام پدر مشخص نشده است."/>
+    <string id="AIInfluence_Child_GivenToYou" text="{NPC_NAME} فرزند را به شما می‌سپارد: {CHILD_NAME} از این پس در خاندان شما زندگی می‌کند."/>
+    <string id="AIInfluence_Child_TakenFromYou" text="{NPC_NAME} فرزند را از شما می‌گیرد: {CHILD_NAME} از این پس در خاندان {NPC_NAME} زندگی می‌کند."/>
+    <string id="AIInfluence_Child_FatherNamed" text="اکنون همه می‌دانند که پدر {CHILD_NAME}، {FATHER_NAME} است."/>
+    <string id="AIInfluence_Child_StillbornFatherNamed" text="اکنون همه می‌دانند که پدر فرزند مرده‌ای که {MOTHER_NAME} به دنیا آورد، {FATHER_NAME} است."/>
+    <string id="AIInfluence_AnswerMarriageProposal" text="می‌خواهم به پیشنهاد ازدواج شما پاسخ بدهم."/>
+    <string id="AIInfluence_MarriageRejected" text="{npcName} پیشنهاد ازدواج را رد کرد."/>
+    <string id="AIInfluence_MarriageComplete" text="{npcName} با شما ازدواج می‌کند! تبریک می‌گوییم!"/>
+    <string id="AIInfluence_WarDeclared" text="{FACTION_NAME} به رهبری {LEADER_NAME} به شما اعلان جنگ می‌کند!"/>
+    <string id="AIInfluence_SettlementCombatStart" text="درگیری در {settlementName}! {npcName} برای نبرد آماده می‌شود!"/>
+    <string id="AIInfluence_SettlementCombatError" text="شروع نبرد ممکن نیست؛ هیچ مأموریت فعالی وجود ندارد!"/>
+    <string id="AIInfluence_SettlementCombatGenericError" text="هنگام شروع نبرد در سکونتگاه مشکلی پیش آمد!"/>
+    <string id="AIInfluence_NPCAttacks" text="{npcName} به شما حمله می‌کند!"/>
+    <string id="AIInfluence_TavernGuards" text="نگهبانان میخانه از راه رسیدند!"/>
+    <string id="AIInfluence_TavernPatrons" text="دیگر مشتریان میخانه وارد درگیری می‌شوند!"/>
+    <string id="AIInfluence_VillageGuards" text="نگهبانان روستا برای کمک رسیدند!"/>
+    <string id="AIInfluence_LordArrives" text="{lordName} برای کمک به اهالی {settlementName} از راه می‌رسد!"/>
+    <string id="AIInfluence_CityGuards" text="نگهبانان شهر رسیدند!"/>
+    <string id="AIInfluence_VillagersRise" text="اهالی {settlementName} علیه مهاجم شورش می‌کنند!"/>
+    <string id="AIInfluence_AdditionalForcesArrive" text="نیروهای کمکی بیشتری به {settlementName} می‌رسند!"/>
+    <string id="AIInfluence_PlayerArmyArrives" text="ارتش شما به {settlementName} می‌رسد!"/>
+    <string id="AIInfluence_CompanionsJoinBattle" text="همراهان شما به نبرد می‌پیوندند!"/>
   </strings>
 </base>
