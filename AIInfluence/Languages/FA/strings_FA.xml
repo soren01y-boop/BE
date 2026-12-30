@@ -2096,5 +2096,63 @@
     <string id="AIInfluence_Hosp_DoneNone" text="برای درمان پول کافی ندارید."/>
     <string id="AIInfluence_Hosp_DoneSome" text="درمان آغاز شد: {DONE}؛ برای {POOR} هزینهٔ کافی وجود نداشت."/>
     <string id="AIInfluence_Hosp_EffMorale" text="روحیه {VALUE}"/>
+      <string id="AIInfluence_Hosp_EffSkills" text="مهارت‌های نبرد {VALUE}"/>
+    <string id="AIInfluence_Hosp_EffDamage" text="آسیب: {PERCENT}٪-"/>
+    <string id="AIInfluence_Hosp_EffArmor" text="زره: {PERCENT}٪-"/>
+    <string id="AIInfluence_Hosp_EffSpeed" text="سرعت نبرد: {PERCENT}٪-"/>
+    <string id="AIInfluence_Hosp_EffAccuracy" text="دقت: {PERCENT}٪-"/>
+    <string id="AIInfluence_Hosp_EffMapSpeed" text="سرعت روی نقشه: {PERCENT}٪-"/>
+    <string id="AIInfluence_Hosp_FactGold" text="خزانهٔ شما"/>
+    <string id="AIInfluence_Hosp_FactQuarantine" text="قرنطینه"/>
+    <string id="AIInfluence_Hosp_FactSeason" text="فصل"/>
+    <string id="AIInfluence_Hosp_FactTier" text="سطح درمان"/>
+    <string id="AIInfluence_Hosp_FootHint" text="هر دورهٔ درمان چند روز طول می‌کشد؛ وقتی اثر آن به نصف رسید، می‌توانید دورهٔ تازه‌ای را آغاز کنید."/>
+    <string id="AIInfluence_Hosp_ForMarked" text="{METHOD} برای افراد انتخاب‌شده ({COUNT})"/>
+    <string id="AIInfluence_Hosp_ForRoadTotal" text="{HERB} برای سفر"/>
+    <string id="AIInfluence_Hosp_ForRoad" text="ذخیرهٔ گیاهان برای سفر"/>
+    <string id="AIInfluence_Hosp_HeadCompanions" text="همراهان: چه کسانی درمان شوند"/>
+    <string id="AIInfluence_Hosp_HeadPrisoners" text="اسیران: بیماری‌ها"/>
+    <string id="AIInfluence_Hosp_HeadTroops" text="نیروها: بیماری‌ها"/>
+    <string id="AIInfluence_Hosp_HeadYou" text="بیماری‌های شما"/>
+    <string id="AIInfluence_Hosp_HealerSub" text="درمانگر با جوشانده و مراقبت درمان می‌کند · سطح درمان {TIER} از ۴"/>
+    <string id="AIInfluence_Hosp_HealerTitle" text="درمانگر روستای {SETTLEMENT}"/>
+    <string id="AIInfluence_Hosp_Healthy" text="سالم هستند"/>
+    <string id="AIInfluence_Hosp_HerbNote" text="×{BONUS} به سرعت بهبود"/>
+    <string id="AIInfluence_Hosp_Leave" text="رفتن"/>
+    <string id="AIInfluence_Hosp_MarkAll" text="انتخاب همه"/>
+    <string id="AIInfluence_Hosp_MarkFirst" text="بیماران را علامت بزنید"/>
+    <string id="AIInfluence_Hosp_MarkNone" text="لغو انتخاب همه"/>
+    <string id="AIInfluence_Hosp_MarkSevere" text="فقط موارد شدید"/>
+    <string id="AIInfluence_Hosp_Marked" text="{MARKED} نفر از {COUNT} نفر انتخاب شده‌اند · {SICK} نفر از {TOTAL} همراه بیمارند"/>
+    <string id="AIInfluence_Hosp_Method" text="روش درمان"/>
+    <string id="AIInfluence_Hosp_ModeRoad" text="برای سفر، جهت پیشگیری"/>
+    <string id="AIInfluence_Hosp_ModeTreat" text="برای درمان"/>
+    <string id="AIInfluence_Hosp_NoMethod" text="اینجا چیزی برای خرید وجود ندارد"/>
+    <string id="AIInfluence_Hosp_NobodySick" text="اینجا کسی بیمار نیست."/>
+    <string id="AIInfluence_Hosp_No" text="خیر"/>
+    <string id="AIInfluence_Hosp_PrevActive" text="اثر گیاهان دارویی فعال است"/>
+    <string id="AIInfluence_Hosp_PrevDesc" text="گیاهان دارویی پیشگیرانه"/>
+    <string id="AIInfluence_Hosp_PrevExplainShort" text="گیاه دارویی در مدت اثر خود به ایمنی بدن اضافه می‌کند؛ گیاه تازه جایگزین گیاه قبلی می‌شود."/>
+    <string id="AIInfluence_Hosp_PrevExplain" text="گیاه دارویی در تمام مدت اثرش به ایمنی بدن شما اضافه می‌کند؛ چه سالم باشید و چه بیمار. گیاه تازه جایگزین گیاه قبلی می‌شود. فقط خودتان آن را می‌نوشید؛ از همراهان و نیروها محافظت نمی‌کند."/>
+    <string id="AIInfluence_Hosp_PrevNone" text="در حال حاضر هیچ محافظت گیاهی فعالی ندارید."/>
+    <string id="AIInfluence_Hosp_PrevNote" text="+{BONUS}٪ به ایمنی بدن · {DAYS} روز"/>
+    <string id="AIInfluence_Hosp_PrevNow" text="در حال حاضر: {HERB}، +{BONUS}٪ ایمنی بدن، {DAYS} روز باقی مانده"/>
+    <string id="AIInfluence_Hosp_PrevTitle" text="گیاهان دارویی برای سفر"/>
+    <string id="AIInfluence_Hosp_Prevention" text="پیشگیری"/>
+    <string id="AIInfluence_Hosp_PrisonersCount" text="{COUNT} اسیر"/>
+    <string id="AIInfluence_Hosp_PrisonersNote" text="تا وقتی پول نپردازید، کسی اسیران را درمان نمی‌کند."/>
+    <string id="AIInfluence_Hosp_Prisoners" text="اسیران"/>
+    <string id="AIInfluence_Hosp_Progress" text="{NAME} · پیشرفت بیماری {PERCENT}٪"/>
+    <string id="AIInfluence_Hosp_SheetHint" text="بیماران را علامت بزنید؛ هزینهٔ پایین با انتخاب شما تغییر می‌کند."/>
+    <string id="AIInfluence_Hosp_Sick" text="بیماران"/>
+    <string id="AIInfluence_Hosp_SoldiersCount" text="{COUNT} سرباز"/>
+    <string id="AIInfluence_Hosp_StateDying" text="ممکن است هر روز جان بدهد"/>
+    <string id="AIInfluence_Hosp_StateGrows" text="روزانه {PERCENT}٪ بدتر می‌شود"/>
+    <string id="AIInfluence_Hosp_StateHealing" text="خودبه‌خود برطرف می‌شود"/>
+    <string id="AIInfluence_Hosp_StatePeak" text="تا شروع بهبود {DAYS} روز باقی مانده"/>
+    <string id="AIInfluence_Hosp_StatePost" text="در حال بهبود نهایی · {DAYS} روز باقی مانده"/>
+    <string id="AIInfluence_Hosp_StateCourse" text="در حال درمان · {DAYS} روز دیگر"/>
+    <string id="AIInfluence_Hosp_StateHeld" text="کنترل شده · {DAYS} روز دیگر"/>
+    <string id="AIInfluence_Hosp_BlockedCourseEnd" text="دورهٔ درمان هنوز ادامه دارد؛ پس از پایان دوره و دوران نقاهت می‌توانید دورهٔ تازه‌ای بخرید."/>
   </strings>
 </base>
