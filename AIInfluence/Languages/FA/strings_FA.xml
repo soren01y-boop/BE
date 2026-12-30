@@ -704,5 +704,43 @@
     <string id="AIInfluence_SelectRecipientDone" text="انتخاب"/>
     <string id="AIInfluence_Group_DebugTools" text="ابزارهای خطایابی"/>
     <string id="AIInfluence_ExportPlayerAppearance" text="خروجی‌گرفتن از اطلاعات ظاهر بازیکن"/>
+      <string id="AIInfluence_ExportPlayerAppearance_Hint" text="اطلاعات ظاهر بازیکن را استخراج می‌کند، از جمله شناسه‌های مو، ریش و خال‌کوبی، و برای مراجعه در فایل mod_log.txt ذخیره می‌کند."/>
+    <string id="AIInfluence_TestPartyMemberInitiative" text="آزمایش ابتکار عمل عضو گروه"/>
+    <string id="AIInfluence_TestPartyMemberInitiative_Hint" text="به‌اجبار یک عضو تصادفی گروه را وادار می‌کند برای آزمایش، گفت‌وگو با شما را آغاز کند."/>
+    <string id="AIInfluence_TestMessengerInitiative" text="آزمایش ابتکار عمل پیک"/>
+    <string id="AIInfluence_TestMessengerInitiative_Hint" text="به‌اجبار یک شخصیت تصادفی را وادار می‌کند برای آزمایش، پیکی نزد شما بفرستد."/>
+    <string id="AIInfluence_RelationWorsenedTone" text="{npcName} از لحن شما خوشش نیامده است."/>
+    <string id="AIInfluence_NPCSurrender" text="{npcName} نمی‌خواهد با نیروهای شما روبه‌رو شود و تسلیم می‌شود."/>
+    <string id="AIInfluence_RelationImprovedSurrender" text="رابطهٔ شما با {npcName} به‌دلیل تسلیم‌شدن او بدتر شد."/>
+    <string id="AIInfluence_PersuasionFailure" text="{npcName} حاضر نیست عقب‌نشینی کند!"/>
+    <string id="AIInfluence_PersuasionSuccessWar" text="{npcName} با اکراه قبول می‌کند فعلاً نبرد را به تعویق بیندازد."/>
+    <string id="AIInfluence_PersuasionSuccess" text="{npcName} آرام می‌شود و قبول می‌کند از درگیری دوری کند."/>
+    <string id="AIInfluence_PersuasionResponseWar" text="فعلاً شمشیرم را پایین نگه می‌دارم."/>
+    <string id="AIInfluence_PersuasionResponse" text="باشد، بهتر است صلح را حفظ کنیم."/>
+    <string id="AIInfluence_PersuasionFailureResponse" text="حرف‌هایتان برای من هیچ اهمیتی ندارد!"/>
+    <string id="AIInfluence_PlayerInputTitle" text="پیام شما برای {npcName}:"/>
+    <string id="AIInfluence_PlayerSilent" text="سکوت می‌کنید."/>
+    <string id="AIInfluence_DiplomaticInputTitle" text="اعلامیهٔ دیپلماتیک شما:"/>
+    <string id="AIInfluence_GroupConversation_Title" text="گفت‌وگوی گروهی"/>
+    <string id="AIInfluence_GroupConversation_Description" text="چیزی به همهٔ شخصیت‌های نزدیک بگویید..."/>
+    <string id="AIInfluence_Dialog_STT_Hint" text="برای نوشتن این پیام، کلید {KEY} را نگه دارید و صحبت کنید."/>
+    <string id="AIInfluence_STT_Listening" text="STT: در حال گوش‌دادن..."/>
+    <string id="AIInfluence_STT_NoSpeech" text="STT: گفتاری تشخیص داده نشد."/>
+    <string id="AIInfluence_STT_NoInputOpen" text="STT گفتار را تشخیص داد، اما پنجرهٔ ورودی AI Influence باز نیست."/>
+    <string id="AIInfluence_STT_StartError" text="شروع STT ممکن نشد. بررسی کنید که Player2 در حال اجرا باشد."/>
+    <string id="AIInfluence_STT_StopError" text="پایان‌دادن به تشخیص STT ممکن نشد."/>
+    <string id="AIInfluence_Confirm" text="تأیید"/>
+    <string id="AIInfluence_CombatErrorArmy" text="شروع نبرد با {npcName} در ارتش ممکن نیست!"/>
+    <string id="AIInfluence_CombatErrorGeneric" text="شروع نبرد با {npcName} ممکن نیست!"/>
+    <string id="AIInfluence_CombatErrorFailed" text="شروع نبرد با {npcName} ناموفق بود!"/>
+    <string id="AIInfluence_CombatErrorSomething" text="هنگام رویارویی با {npcName} مشکلی پیش آمد!"/>
+    <string id="AIInfluence_RelationImprovedTone" text="رابطهٔ شما با {npcName} به‌خاطر لحن دوستانه‌تان بهتر شد."/>
+    <string id="AIInfluence_RelationWorsenedTone" text="رابطهٔ شما با {npcName} به‌خاطر لحن تهاجمی‌تان بدتر شد."/>
+    <string id="AIInfluence_ConflictErrorUnsettled" text="به نظر می‌رسد {npcName} نگران است، اما درگیری شروع نمی‌شود."/>
+    <string id="AIInfluence_WorldEventsViewModelCreated" text="WorldEventsViewModel ساخته شد"/>
+    <string id="AIInfluence_WorldEventsUILayerCreated" text="لایهٔ رابط کاربری WorldEventsUILayer در حال ساخته‌شدن است"/>
+    <string id="AIInfluence_UIWorldEventsButtonLoaded" text="دکمهٔ UI WorldEventsButton بارگذاری شد"/>
+    <string id="AIInfluence_WorldEventsWindowLayerCreated" text="لایهٔ پنجرهٔ رویدادهای جهان در حال ساخته‌شدن است"/>
+    <string id="AIInfluence_WorldEventsWindowViewModelCreated" text="مدل نمای پنجرهٔ رویدادهای جهان ساخته شد"/>
   </strings>
 </base>
