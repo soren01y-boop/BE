@@ -5,12 +5,12 @@
   </tags>
   <strings>
     <string id="CEEVENTS0999" text="خطا: راه‌اندازی صحنه‌ها ناموفق بود."/>
-    <string id="CEEVENTS1000" text="مود کپتیویتی ایونتس با {EVENT_COUNT} رویداد بارگذاری شد ({RANDOM_EVENT_COUNT} رویداد تصادفی، {CAPTOR_EVENT_COUNT} رویداد اسیرکننده و {CAPTIVE_EVENT_COUNT} رویداد اسیر)، شامل {EVENT_CALLABLE_COUNT} رویداد قابل فراخوانی، {ALTERNATIVE_EVENT_COUNT} رویداد جایگزین و {IMAGE_COUNT} تصویر. {newline}^o^ از رویدادها لذت ببر. یادت نره از مود حمایت کنی!"/>
+    <string id="CEEVENTS1000" text="مود رویدادهای اسارت با {EVENT_COUNT} رویداد بارگذاری شد ({RANDOM_EVENT_COUNT} رویداد تصادفی، {CAPTOR_EVENT_COUNT} رویداد اسیرکننده و {CAPTIVE_EVENT_COUNT} رویداد اسیر)، شامل {EVENT_CALLABLE_COUNT} رویداد قابل فراخوانی، {ALTERNATIVE_EVENT_COUNT} رویداد جایگزین و {IMAGE_COUNT} تصویر. {newline}^o^ از رویدادها لذت ببر. یادت نره از مود حمایت کنی!"/>
     <string id="CEEVENTS1001" text="بارگذاری {FILE} ناموفق بود. برای جزئیات بیشتر به Modules\\zCaptivityEvents\\ModuleLogs\\LoadingFailedXML.txt مراجعه کن."/>
     <string id="CEEVENTS1002" text="بارگذاری {FILE} ناموفق بود. برای جزئیات بیشتر به Modules\\zCaptivityEvents\\ModuleLogs\\LoadingFailedXML.txt مراجعه کن."/>
     <string id="CEEVENTS1003" text="بارگذاری رویدادهای اسارت ناموفق بود. برای جزئیات بیشتر به Modules\\zCaptivityEvents\\ModuleLogs\\LoadingFailedXML.txt مراجعه کن."/>
     <string id="CEEVENTS1004" text="بارگذاری رویداد {NAME} ناموفق بود: {ERROR}. برای جزئیات بیشتر به گزارش‌های Modules\\zCaptivityEvents\\ModuleLogs مراجعه کن."/>
-    <string id="CEEVENTS1005" text="خطا: مود کپتیویتی ایونتس نتونست رویدادها رو بارگذاری کنه و غیرفعال شد. گزارش‌های Modules\\zCaptivityEvents\\ModuleLogs رو ببین."/>
+    <string id="CEEVENTS1005" text="خطا: مود رویدادهای اسارت نتونست رویدادها رو بارگذاری کنه و غیرفعال شد. گزارش‌های Modules\\zCaptivityEvents\\ModuleLogs رو ببین."/>
     <string id="CEEVENTS1006" text="خطا در بازنشانی فهرست تجهیزات قابل بازگرداندن."/>
     <string id="CEEVENTS1007" text="خطا در بازنشانی فهرست بارداری مود اسارت."/>
     <string id="CEEVENTS1008" text="خطا: مورد بارداری نامعتبر در فهرست بارداری مود اسارت."/>
