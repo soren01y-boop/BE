@@ -1996,5 +1996,64 @@
     <string id="AIInfluence_InformationVisit_Title" text="{HERO_NAME} نزد شما آمد"/>
     <string id="AIInfluence_InformationVisit_Message" text="{HERO_NAME} جلوی شما را گرفت تا چیزی به شما بگوید."/>
     <string id="AIInfluence_InformationVisit_OK" text="باشه"/>
+      <string id="AIInfluence_DeathNews_RulerTitle" text="فرمانروای {KINGDOM} دیگر در قید حیات نیست"/>
+    <string id="AIInfluence_DeathNews_RulerDescription" text="{RULER} دیگر بر سرزمین «{KINGDOM}» فرمانروایی نمی‌کند؛ فرمانروا درگذشته است."/>
+    <string id="AIInfluence_DeathNews_RulerElection" text="اشراف فرمانروای تازه‌ای انتخاب می‌کنند."/>
+    <string id="AIInfluence_DeathNews_RulerHeir" text="فرمانروای تازه {HEIR} است."/>
+    <string id="AIInfluence_Letter_NoticeTitle" text="نامه"/>
+    <string id="AIInfluence_Letter_NoticeDescription" text="نامه‌ای از طرف {NPC_NAME}"/>
+    <string id="AIInfluence_Letter_Arrived" text="پیک نامه‌ای از طرف {NPC_NAME} رساند."/>
+    <string id="AIInfluence_Letter_ReplyLabel" text="پاسخ شما"/>
+    <string id="AIInfluence_Letter_Send" text="فرستادن پیک · {COST}{GOLD_ICON}"/>
+    <string id="AIInfluence_Letter_NoReply" text="بدون پاسخ"/>
+    <string id="AIInfluence_Letter_Gold" text="موجودی شما: {GOLD}{GOLD_ICON}"/>
+    <string id="AIInfluence_Letter_SenderGone" text="{NPC_NAME} دیگر نمی‌تواند پاسخ شما را دریافت کند."/>
+    <string id="AIInfluence_Letter_ClanLeader" text="سرکردهٔ خاندان {CLAN}"/>
+    <string id="AIInfluence_Letter_ClanMember" text="خاندان {CLAN}"/>
+    <string id="AIInfluence_Letter_Placeholder" text="پاسخ خود را بنویسید..."/>
+    <string id="AIInfluence_EnableMenuMusic" text="موسیقی AI Influence"/>
+    <string id="AIInfluence_EnableMenuMusic_Hint" text="موسیقی AI Influence را در منوی اصلی و روی نقشهٔ جهان فعال می‌کند؛ از جمله قطعه‌های آمادهٔ فرهنگی و نظامی. اگر خاموش باشد، موسیقی اصلی بازی پخش می‌شود. روی نقشه، تنظیم از قطعهٔ بعدی اعمال می‌شود. برای بخش‌هایی که موسیقی جایگزین ندارند، موسیقی پیش‌فرض بازی حفظ می‌شود."/>
+    <string id="AIInfluence_Group_ResidentFaces" text="چهرهٔ ساکنان"/>
+    <string id="AIInfluence_EnableUniqueResidentFaces" text="چهره‌های منحصربه‌فرد برای ساکنان"/>
+    <string id="AIInfluence_EnableUniqueResidentFaces_Hint" text="برای هر روستایی، شهروند، کودک، کارمند میخانه و بازرگان چهره‌ای جداگانه می‌سازد: شکل صورت، چند ویژگی به‌یادماندنی، قد و اندام مخصوص و گاهی جای زخم، همراه با انتخاب‌های بیشتر برای مو و ریش متناسب با فرهنگشان. چهرهٔ لردها و همراهان تغییر نمی‌کند. این گزینه روی افرادی اثر می‌گذارد که پس از تغییر وارد بازی شوند؛ برای دیدن نتیجه، دوباره وارد سکونتگاه شوید."/>
+    <string id="AIInfluence_ResidentFaceVariety" text="تنوع چهره‌ها"/>
+    <string id="AIInfluence_ResidentFaceVariety_Hint" text="میزان تفاوت ساکنان با الگوی معمول: شکل و ویژگی‌های صورت، قد، وزن و اندام، رنگ پوست، مو و چشم و احتمال داشتن جای زخم. مقدار کم، چهره‌ها را به نمونهٔ اصلی نزدیک نگه می‌دارد؛ مقدار زیاد، ظاهر متفاوت‌تر و شاخص‌تری می‌سازد. برای کودکان همیشه نسخه‌ای ملایم‌تر انتخاب می‌شود."/>
+    <string id="AIInfluence_UniqueFacesForFighters" text="برای سربازان، نگهبانان و راهزنان هم فعال باشد"/>
+    <string id="AIInfluence_UniqueFacesForFighters_Hint" text="برای جنگجویان عادی، نگهبانان، مزدوران و راهزنان نیز چهره‌های منحصربه‌فرد می‌سازد؛ هم در نبردها و هم در سکونتگاه‌ها. مدل مو فقط وقتی تغییر می‌کند که چیزی سر را نپوشانده باشد."/>
+    <string id="AIInfluence_EnableUniqueResidentClothes" text="لباس‌های متنوع برای ساکنان"/>
+    <string id="AIInfluence_EnableUniqueResidentClothes_Hint" text="شهرنشینان و روستاییان از میان لباس‌های روزمرهٔ مردم عادی فرهنگ خود، مثل پیراهن، لباس، شلوار، شنل و دستکش، لباس می‌پوشند؛ نه فقط از چند لباس محدود الگوی معمولشان. لباس‌هایی بسیار گران‌تر از جایگاه خودشان انتخاب نمی‌شود. پوشش سر تغییر نمی‌کند. این گزینه روی افرادی اثر می‌گذارد که پس از تغییر وارد بازی شوند."/>
+    <string id="AIInfluence_ShowDialogNpcStats" text="نمایش رابطه‌ها در پنجرهٔ گفت‌وگو"/>
+    <string id="AIInfluence_ShowDialogNpcStats_Hint" text="اگر روشن باشد، هنگام گفت‌وگوی هوش مصنوعی با یک شخصیت، شاخص‌های رابطه، اعتماد و علاقهٔ عاشقانهٔ او به شما کنار نامش نمایش داده می‌شوند؛ همچنین هشدارهای گاه‌به‌گاه، مثل شک‌کردن به دروغ‌گویی یا بیمار بودن. اعداد به‌محض تغییر به‌روزرسانی می‌شوند."/>
+    <string id="AIInfluence_EnableCharacterArchetypes" text="الگوهای شخصیتی NPCها"/>
+    <string id="AIInfluence_EnableCharacterArchetypes_Hint" text="اگر روشن باشد، هر شخصیت غیرقابل‌بازی از کتابخانه یک الگوی شخصیتی، خلق‌وخو (مهربان / معمولی / بدذات) و تمایل به بددهنی دریافت می‌کند و هوش مصنوعی شخصیتش را بر اساس آن‌ها می‌سازد. عادت‌های گفتاری کلید جداگانه‌ای در پایین دارند. اگر خاموش باشد، این ویژگی‌ها استفاده نمی‌شوند و در ویرایشگر محتوا پنهان می‌مانند."/>
+    <string id="AIInfluence_EnableSpeechHabits" text="عادت‌های گفتاری NPCها"/>
+    <string id="AIInfluence_EnableSpeechHabits_Hint" text="اگر روشن باشد، هر شخصیت از فهرست جهان یک عادت گفتاری می‌گیرد؛ مثلاً با پرسش پاسخ می‌دهد یا برای همه لقب می‌سازد و هوش مصنوعی شیوهٔ حرف‌زدنش را بر اساس آن شکل می‌دهد. این گزینه مستقل از الگوهای شخصیتی کار می‌کند و با روشن یا خاموش‌بودن آن‌ها قابل استفاده است. اگر خاموش باشد، عادت‌ها اختصاص داده نمی‌شوند، استفاده نمی‌شوند و در ویرایشگر محتوا پنهان می‌مانند."/>
+    <string id="AIInfluence_EnableReligions" text="باورهای دینی NPCها"/>
+    <string id="AIInfluence_EnableReligions_Hint" text="اگر روشن باشد، هر شخصیت باوری از فهرست ادیان جهان، میزان دینداری و اصطلاحات دینی در گفتارش خواهد داشت؛ مذهب او در دانشنامه نیز نمایش داده می‌شود. اگر خاموش باشد، این ویژگی‌ها استفاده نمی‌شوند و در ویرایشگر محتوا پنهان می‌مانند."/>
+    <string id="AIInfluence_DialogStats_Relation" text="رابطه"/>
+    <string id="AIInfluence_DialogStats_Trust" text="اعتماد"/>
+    <string id="AIInfluence_DialogStats_Romance" text="علاقهٔ عاشقانه"/>
+    <string id="AIInfluence_DialogStats_SuspectsLie" text="به دروغ‌گویی شما مشکوک است"/>
+    <string id="AIInfluence_DialogStats_Sick" text="بیمار است"/>
+    <string id="AIInfluence_EnablePlayerLessons" text="درس‌های بازیکن برای هوش مصنوعی"/>
+    <string id="AIInfluence_EnablePlayerLessons_Hint" text="گزینهٔ «گزارش اشتباه به هوش مصنوعی» را به پنجرهٔ گفت‌وگو اضافه می‌کند. می‌توانید توضیح دهید چه چیزی در جمله‌های شخصیت اشتباه بوده؛ چه در آخرین پاسخ و چه در حرف‌های قبلی، حتی در گفت‌وگوهای گروهی. هوش مصنوعی درخواست شما را همراه با تاریخچهٔ گفت‌وگو دوباره بررسی می‌کند، اشتباه را پیدا می‌کند و یک درس کوتاه ثبت می‌کند؛ درس‌های مشابه با هم ادغام می‌شوند. نتیجه در یک پنجرهٔ بازشو نمایش داده می‌شود. درس‌ها در هر گفت‌وگو و با هر مدل و در همهٔ کارزارها اضافه می‌شوند؛ تعدادشان از سقف تنظیم‌شده در گزینهٔ بعد بیشتر نمی‌شود (مقدار پیش‌فرض: ۲۰). درس‌ها در فایل save_data/player_lessons.txt ذخیره می‌شوند و می‌توانید دستی ویرایششان کنید. هر گزارش یک درخواست اضافی، تقریباً به اندازهٔ یک پاسخ معمولی، مصرف می‌کند. اگر خاموش باشد، گزینه پنهان می‌شود و درس‌ها استفاده نخواهند شد."/>
+    <string id="AIInfluence_PlayerLessonsLimit" text="سقف فهرست درس‌های بازیکن"/>
+    <string id="AIInfluence_PlayerLessonsLimit_Hint" text="حداکثر تعداد درس‌هایی که می‌توان در فهرست نگه داشت. هر درس به همهٔ گفت‌وگوها اضافه می‌شود، بنابراین فهرست طولانی هر درخواست را کمی بزرگ‌تر می‌کند. اگر عددی کمتر از تعداد درس‌های فعلی وارد کنید، چیزی حذف نمی‌شود؛ فقط سطرهای اول استفاده می‌شوند و با گزارش بعدی، هوش مصنوعی فهرست را به اندازهٔ تازه خلاصه می‌کند. مقدار پیش‌فرض: ۲۰."/>
+    <string id="AIInfluence_PlayerLesson_Button" text="<span style="Conversation.Persuasion.Negative">گزارش اشتباه به هوش مصنوعی</span>"/>
+    <string id="AIInfluence_PlayerLesson_Title" text="هوش مصنوعی در جمله‌های {npcName} چه اشتباهی کرده است؟"/>
+    <string id="AIInfluence_PlayerLesson_HistoryHint" text="هوش مصنوعی تمام تاریخچهٔ گفت‌وگو، از جمله گفته‌های مطرح‌شده در گفت‌وگوهای گروهی را خواهد دید."/>
+    <string id="AIInfluence_PlayerLesson_Started" text="هوش مصنوعی در حال بررسی گزارش شماست..."/>
+    <string id="AIInfluence_PlayerLesson_Recorded" text="درس ثبت‌شده:"/>
+    <string id="AIInfluence_PlayerLesson_Unchanged" text="فهرست درس‌ها بدون تغییر ماند."/>
+    <string id="AIInfluence_PlayerLesson_Full" text="فهرست درس‌ها پر است. برای خالی‌کردن جا، یک سطر از فایل save_data/player_lessons.txt حذف کنید."/>
+    <string id="AIInfluence_PlayerLesson_Failed" text="هوش مصنوعی نتوانست گزارش را بررسی کند. دوباره امتحان کنید."/>
+    <string id="AIInfluence_PlayerLesson_PopupTitle" text="بررسی گزارش شما"/>
+    <string id="AIInfluence_PlayerLesson_Ok" text="متوجه شدم"/>
+    <string id="AIInfluence_PlayerLesson_YourComplaint" text="گزارش شما:"/>
+    <string id="AIInfluence_PlayerLesson_VerdictIgnored" text="نتیجه: هوش مصنوعی اطلاعات لازم را داشت، اما از آن استفاده نکرد."/>
+    <string id="AIInfluence_PlayerLesson_VerdictMissing" text="نتیجه: این اطلاعات در اختیار هوش مصنوعی نبود، پس ثبت درس کمکی نمی‌کند. چیزی ذخیره نشد."/>
+    <string id="AIInfluence_PlayerLesson_VerdictPreference" text="نتیجه: هوش مصنوعی دستورالعمل‌ها را نقض نکرده بود؛ ترجیح شما به‌عنوان یک درس ثبت شد."/>
+    <string id="AIInfluence_PlayerLesson_Removed" text="درس‌هایی که جایگزین شدند (ادغام یا بازنویسی):"/>
+    <string id="AIInfluence_PlayerLesson_Count" text="تعداد درس‌ها در فهرست: {COUNT} از {LIMIT}."/>
   </strings>
 </base>
