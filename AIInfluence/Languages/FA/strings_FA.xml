@@ -244,5 +244,92 @@
     <string id="AIInfluence_CompanionAutoRecognize" text="همراهان به‌طور خودکار بازیکن را می‌شناسند"/>
     <string id="AIInfluence_CompanionAutoRecognize_Hint" text="شخصیت‌های غیرقابل‌بازی اگر از همراهان شما باشند، به‌طور خودکار شما را می‌شناسند."/>
     <string id="AIInfluence_KingdomAutoRecognize" text="اعضای پادشاهی به‌طور خودکار بازیکن را می‌شناسند"/>
+      <string id="AIInfluence_KingdomAutoRecognize_Hint" text="همهٔ شخصیت‌های غیرقابل‌بازیِ پادشاهی شما، اگر فرمانروای آن باشید، به‌طور خودکار شما را می‌شناسند."/>
+    <string id="AIInfluence_ClanTierAutoRecognize" text="شناخت خودکار بر اساس ردهٔ خاندان"/>
+    <string id="AIInfluence_ClanTierAutoRecognize_Hint" text="شخصیت‌های غیرقابل‌بازی بر اساس ردهٔ خاندان شما، احتمال دارد شما را بشناسند."/>
+    <string id="AIInfluence_ClanTierThreshold" text="حداقل ردهٔ خاندان برای شناخته‌شدن"/>
+    <string id="AIInfluence_ClanTierThreshold_Hint" text="حداقل ردهٔ خاندان لازم برای اینکه شخصیت‌ها احتمال داشته باشد شما را بشناسند. مقدار پیش‌فرض: ۳."/>
+    <string id="AIInfluence_ClanTierRecognitionChance" text="احتمال شناخته‌شدن بر اساس ردهٔ خاندان"/>
+    <string id="AIInfluence_ClanTierRecognitionChance_Hint" text="احتمال درصدی اینکه شخصیت‌ها بر اساس ردهٔ خاندان شما را بشناسند. مقدار پیش‌فرض: ۲۵٪."/>
+    <string id="AIInfluence_RealisticInfoSpread" text="پخش واقع‌گرایانهٔ اطلاعات"/>
+    <string id="AIInfluence_RealisticInfoSpread_Hint" text="پخش واقع‌گرایانهٔ اطلاعات را فعال می‌کند؛ شخصیت‌ها فقط بر اساس فاصله، جایگاه اجتماعی و رابطه‌هایشان از رویدادها باخبر می‌شوند. اگر خاموش باشد، رفتار کلاسیک فعال می‌شود و همهٔ شخصیت‌ها از همه‌چیز خبر دارند."/>
+    <string id="AIInfluence_LocalNewsDistance" text="فاصلهٔ انتشار خبرهای محلی"/>
+    <string id="AIInfluence_LocalNewsDistance_Hint" text="حداکثر فاصله برای انتشار رویدادهای محلی، مثل مسابقات، ازدواج‌ها و مرگ‌ها. مقدار پیش‌فرض: ۱۵ واحد."/>
+    <string id="AIInfluence_RegionalNewsDistance" text="فاصلهٔ انتشار خبرهای منطقه‌ای"/>
+    <string id="AIInfluence_RegionalNewsDistance_Hint" text="حداکثر فاصله برای انتشار رویدادهای منطقه‌ای، مثل جنگ‌ها، نبردها و رویدادهای سکونتگاه‌ها. مقدار پیش‌فرض: ۵۰ واحد."/>
+    <string id="AIInfluence_KingdomNewsDistance" text="فاصلهٔ انتشار خبرهای پادشاهی"/>
+    <string id="AIInfluence_KingdomNewsDistance_Hint" text="حداکثر فاصله برای انتشار رویدادهای مربوط به پادشاهی، مثل قوانین و تصمیم‌های سیاسی. مقدار پیش‌فرض: ۱۵۰ واحد."/>
+    <string id="AIInfluence_NobleDistanceMultiplier" text="ضریب فاصله برای اشراف"/>
+    <string id="AIInfluence_NobleDistanceMultiplier_Hint" text="ضریب فاصله برای اشراف که دسترسی متوسطی به اطلاعات دارند. مقدار پیش‌فرض: ۱٫۵ برابر."/>
+    <string id="AIInfluence_RoyalDistanceMultiplier" text="ضریب فاصله برای شاهان"/>
+    <string id="AIInfluence_RoyalDistanceMultiplier_Hint" text="ضریب فاصله برای شاهان و سران خاندان‌ها که دسترسی بالایی به اطلاعات دارند. مقدار پیش‌فرض: ۲ برابر."/>
+    <string id="AIInfluence_RelationshipThreshold" text="حداقل رابطه"/>
+    <string id="AIInfluence_RelationshipThreshold_Hint" text="حداقل میزان رابطه‌ای که باعث می‌شود شخصیت‌ها، فارغ از فاصله، از رویدادهای شخصی باخبر شوند. مقدار پیش‌فرض: ۲۰ امتیاز."/>
+    <string id="AIInfluence_EnableSocialFiltering" text="فعال‌کردن فیلتر اجتماعی"/>
+    <string id="AIInfluence_EnableSocialFiltering_Hint" text="فیلترکردن اطلاعات بر اساس طبقهٔ اجتماعی را فعال می‌کند: مردم عادی از رویدادهای سیاسی باخبر نمی‌شوند و اشراف دسترسی اولویت‌دار به اطلاعات دارند."/>
+    <string id="AIInfluence_EnableRelationshipOverride" text="فعال‌کردن استثنا برای رابطه‌ها"/>
+    <string id="AIInfluence_EnableRelationshipOverride_Hint" text="به دوستان و دشمنان نزدیک اجازه می‌دهد فارغ از فاصله و جایگاه اجتماعی از رویدادها باخبر شوند."/>
+    <string id="AIInfluence_EnableFactionOverride" text="فعال‌کردن استثنا برای جناح‌ها"/>
+    <string id="AIInfluence_EnableFactionOverride_Hint" text="اعضای یک جناح همیشه از رویدادهای مرتبط با جناح خود، مثل جنگ‌ها و نبردها، باخبر می‌شوند."/>
+    <string id="AIInfluence_EnableDetailedLogging" text="فعال‌کردن ثبت جزئیات انتشار خبر"/>
+    <string id="AIInfluence_EnableDetailedLogging_Hint" text="جزئیات اینکه چه کسی از کدام رویداد و به چه دلیلی باخبر می‌شود را در گزارش ثبت می‌کند. برای خطایابی سیستم انتشار اطلاعات مفید است."/>
+    <string id="AIInfluence_NewsDelayHours" text="تأخیر انتشار خبر به‌ازای هر واحد فاصله (ساعت)"/>
+    <string id="AIInfluence_NewsDelayHours_Hint" text="تعداد ساعت تأخیر به‌ازای هر واحد فاصله در انتشار خبرها. مقدار بالاتر، انتشار خبر را کندتر می‌کند. مقدار پیش‌فرض: ۲ ساعت به‌ازای هر واحد فاصله."/>
+    <string id="AIInfluence_RecentEventsLifetimeDays" text="مدت نگهداری رویدادهای اخیر (روز)"/>
+    <string id="AIInfluence_RecentEventsLifetimeDays_Hint" text="تعداد روزهایی که رویدادها در حافظهٔ شخصیت‌ها نگهداری می‌شوند و پس از آن به‌طور خودکار پاک می‌شوند. مقدار کمتر عملکرد را بهتر می‌کند. مقدار پیش‌فرض: ۳۰ روز."/>
+    <string id="AIInfluence_MaxRecentEvents" text="حداکثر رویدادهای اخیر برای هر شخصیت"/>
+    <string id="AIInfluence_MaxRecentEvents_Hint" text="بیشترین تعداد رویدادهای اخیری که برای هر شخصیت نگهداری می‌شود. رویدادهای قدیمی‌تر حذف می‌شوند. مقدار کمتر عملکرد را بهتر می‌کند. مقدار پیش‌فرض: ۵۰ رویداد."/>
+    <string id="AIInfluence_Group_NPCManagement" text="مدیریت شخصیت‌های غیرقابل‌بازی"/>
+    <string id="AIInfluence_ClearAllNPCs" text="پاک‌کردن اطلاعات شخصیت‌های کارزار فعلی"/>
+    <string id="AIInfluence_ClearAllNPCs_Hint" text="هشدار: با این کار، همهٔ اطلاعات گفت‌وگوها و زمینه‌های مربوط به شخصیت‌ها فقط در کارزار فعلی برای همیشه حذف می‌شود. کارزارهای دیگر تحت تأثیر قرار نمی‌گیرند. این کار قابل بازگشت نیست! برای اجرا، گزینه را روی True بگذارید و تنظیمات را ذخیره کنید."/>
+    <string id="AIInfluence_ResetUserEdits" text="بازنشانی تغییرات کاربر در دانش شخصیت‌ها"/>
+    <string id="AIInfluence_ResetUserEdits_Hint" text="همهٔ علامت‌های تغییر دستیِ KnownSecrets و KnownInfo را در کارزار فعلی بازنشانی می‌کند تا سیستم بتواند دوباره آن‌ها را خودکار بسازد. دانش موجود حذف نمی‌شود، اما سیستم اجازه پیدا می‌کند آن را تغییر دهد."/>
+    <string id="AIInfluence_Group_DynamicEvents" text="رویدادهای پویا"/>
+    <string id="AIInfluence_EnableDynamicEvents" text="فعال‌کردن رویدادهای پویا"/>
+    <string id="AIInfluence_EnableDynamicEvents_Hint" text="ساخت رویدادهای پویا بر اساس تحلیل گفت‌وگوها را روشن یا خاموش می‌کند."/>
+    <string id="AIInfluence_DynamicEventsInternalThoughts" text="فعال‌کردن افکار درونی هوش مصنوعی (آزمایشی)"/>
+    <string id="AIInfluence_DynamicEventsInternalThoughts_Hint" text="قابلیتی آزمایشی: اگر فعال باشد، هوش مصنوعی پیش از ساخت رویدادها، روند پنهانِ فکرکردن خود را تولید می‌کند. این کار منطق و پیوستگی رویدادها را بهتر می‌کند، اما توکن بیشتری مصرف می‌کند."/>
+    <string id="AIInfluence_GenerateDynamicEventImages" text="ساخت تصویر برای رویدادها"/>
+    <string id="AIInfluence_GenerateDynamicEventImages_Hint" text="برای هر رویداد تازهٔ جهان، از طریق Player2 تصویری می‌سازد و آن را در پنجرهٔ رویدادهای جهان نمایش می‌دهد. این قابلیت از اعتبار ساخت تصویر Player2 استفاده می‌کند."/>
+    <string id="AIInfluence_DynamicEventsAIBackend" text="موتور هوش مصنوعی رویدادها"/>
+    <string id="AIInfluence_DynamicEventsAIBackend_Hint" text="موتور هوش مصنوعی مورد استفاده برای ساخت رویدادهای پویا را انتخاب کنید. این موتور می‌تواند با هوش مصنوعی گفت‌وگوها متفاوت باشد. در Player2، مدل را از مسیر «اتصال به هوش مصنوعی ← Player2 ← مدل‌ها بر اساس وظیفه» انتخاب کنید."/>
+    <string id="AIInfluence_DynamicEventsInterval" text="فاصلهٔ زمانی ساخت رویدادها (روز)"/>
+    <string id="AIInfluence_DynamicEventsInterval_Hint" text="هر چند روزِ داخل بازی، هوش مصنوعی رویدادهای تازه تولید کند. مقدار پیش‌فرض: ۱۴ روز."/>
+    <string id="AIInfluence_DynamicEventsMinLength" text="حداقل طول توضیح رویداد"/>
+    <string id="AIInfluence_DynamicEventsMinLength_Hint" text="حداقل تعداد نویسه برای توضیح رویدادها. مقدار پیش‌فرض: ۵۰."/>
+    <string id="AIInfluence_DynamicEventsMaxLength" text="حداکثر طول توضیح رویداد"/>
+    <string id="AIInfluence_DynamicEventsMaxLength_Hint" text="حداکثر تعداد نویسه برای توضیح رویدادها. مقدار پیش‌فرض: ۵۰۰."/>
+    <string id="AIInfluence_DynamicEventsLifespan" text="مدت نمایش رویدادها (روز)"/>
+    <string id="AIInfluence_DynamicEventsLifespan_Hint" text="تعداد روزهای داخل بازی که رویداد در دستورالعمل‌های هوش مصنوعی، گفت‌وگوهای شخصیت‌ها و رابط رویدادهای جهان نمایش داده می‌شود؛ پس از آن پنهان می‌شود. رویدادهای پنهان حذف نمی‌شوند و برای ثبت تاریخچهٔ دیپلماسی، از جمله دلایل جنگ‌ها، آتش‌بس‌ها و ادعاهای فرمانروایان، در فایل ذخیره باقی می‌مانند. مقدار پیش‌فرض: ۱۰۰ روز."/>
+    <string id="AIInfluence_EnableMilitaryEvents" text="فعال‌کردن رویدادهای نظامی"/>
+    <string id="AIInfluence_EnableMilitaryEvents_Hint" text="ساخت رویدادهای نظامی، مثل نبردها، جنگ‌ها و محاصره‌ها را فعال می‌کند."/>
+    <string id="AIInfluence_MilitaryEventsChance" text="احتمال رویدادهای نظامی (%)"/>
+    <string id="AIInfluence_MilitaryEventsChance_Hint" text="احتمال ساخته‌شدن رویدادهای نظامی در صورت فعال‌بودن این گزینه. مقدار پیش‌فرض: ۲۰٪."/>
+    <string id="AIInfluence_EnablePoliticalEvents" text="فعال‌کردن رویدادهای سیاسی"/>
+    <string id="AIInfluence_EnablePoliticalEvents_Hint" text="ساخت رویدادهای سیاسی، مثل دیپلماسی، جانشینی تاج‌وتخت و دسیسه‌ها را فعال می‌کند."/>
+    <string id="AIInfluence_PoliticalEventsChance" text="احتمال رویدادهای سیاسی (%)"/>
+    <string id="AIInfluence_PoliticalEventsChance_Hint" text="احتمال ساخته‌شدن رویدادهای سیاسی در صورت فعال‌بودن این گزینه. مقدار پیش‌فرض: ۲۰٪."/>
+    <string id="AIInfluence_EnableEconomicEvents" text="فعال‌کردن رویدادهای اقتصادی"/>
+    <string id="AIInfluence_EnableEconomicEvents_Hint" text="ساخت رویدادهای اقتصادی، مثل تجارت، منابع و رونق را فعال می‌کند."/>
+    <string id="AIInfluence_EconomicEventsChance" text="احتمال رویدادهای اقتصادی (%)"/>
+    <string id="AIInfluence_EconomicEventsChance_Hint" text="احتمال ساخته‌شدن رویدادهای اقتصادی در صورت فعال‌بودن این گزینه. مقدار پیش‌فرض: ۲۰٪."/>
+    <string id="AIInfluence_EnableSocialEvents" text="فعال‌کردن رویدادهای اجتماعی"/>
+    <string id="AIInfluence_EnableSocialEvents_Hint" text="ساخت رویدادهای اجتماعی، مثل ازدواج‌ها، جشنواره‌ها و رویدادهای فرهنگی را فعال می‌کند."/>
+    <string id="AIInfluence_SocialEventsChance" text="احتمال رویدادهای اجتماعی (%)"/>
+    <string id="AIInfluence_SocialEventsChance_Hint" text="احتمال ساخته‌شدن رویدادهای اجتماعی در صورت فعال‌بودن این گزینه. مقدار پیش‌فرض: ۲۰٪."/>
+    <string id="AIInfluence_EnableMysteriousEvents" text="فعال‌کردن رویدادهای اسرارآمیز"/>
+    <string id="AIInfluence_EnableMysteriousEvents_Hint" text="ساخت رویدادهای اسرارآمیز، مثل پدیده‌های فراطبیعی و اتفاق‌های توضیح‌ناپذیر را فعال می‌کند."/>
+    <string id="AIInfluence_MysteriousEventsChance" text="احتمال رویدادهای اسرارآمیز (%)"/>
+    <string id="AIInfluence_MysteriousEventsChance_Hint" text="احتمال ساخته‌شدن رویدادهای اسرارآمیز در صورت فعال‌بودن این گزینه. مقدار پیش‌فرض: ۲۰٪."/>
+    <string id="AIInfluence_MaxDynamicEvents" text="حداکثر تعداد رویدادهای پویا"/>
+    <string id="AIInfluence_MaxDynamicEvents_Hint" text="بیشترین تعداد رویدادهای پویایی که می‌توانند هم‌زمان فعال باشند."/>
+    <string id="AIInfluence_DynamicEventCreationInterval" text="فاصلهٔ زمانی ایجاد رویدادها (روز)"/>
+    <string id="AIInfluence_DynamicEventCreationInterval_Hint" text="هر چند روز یک‌بار گفت‌وگوها تحلیل شوند و رویدادهای پویای تازه ساخته شوند."/>
+    <string id="AIInfluence_DynamicEventLifetime" text="مدت اعتبار رویدادها (روز)"/>
+    <string id="AIInfluence_DynamicEventLifetime_Hint" text="مدت‌زمانی که رویدادهای پویا پیش از حذف خودکار فعال باقی می‌مانند."/>
+    <string id="AIInfluence_MaxDialogueMessages" text="حداکثر پیام‌های گفت‌وگو"/>
+    <string id="AIInfluence_MaxDialogueMessages_Hint" text="بیشترین تعداد پیام‌های پایانی گفت‌وگو که برای تحلیل در نظر گرفته می‌شوند. فقط پیام‌های جدیدتر، تا رسیدن به این سقف، تحلیل خواهند شد."/>
+    <string id="AIInfluence_MinEventImportance" text="حداقل اهمیت رویداد"/>
+    <string id="AIInfluence_MinEventImportance_Hint" text="حداقل سطح اهمیت (۱ تا ۱۰) لازم برای ساخت یک رویداد پویا از گفت‌وگو. مقدار بالاتر یعنی فقط گفت‌وگوهای مهم‌تر به رویداد تبدیل می‌شوند."/>
   </strings>
 </base>
