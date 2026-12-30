@@ -386,5 +386,43 @@
     <string id="AIInfluence_NPC_Erase_Failed_Message" text="حذف {NAME} ممکن نشد. برای دیدن جزئیات، گزارش‌ها را بررسی کنید."/>
     <string id="AIInfluence_NPC_Erase_Invalid_Number_Message" text="شمارهٔ شخصیت نامعتبر است. عددی بین ۱ تا {COUNT} وارد کنید."/>
     <string id="AIInfluence_NPC_Erase_Error_Message" text="خطا در نمایش پنجرهٔ انتخاب شخصیت: {ERROR}"/>
+      <string id="AIInfluence_ClearAllNPCEvents" text="پاک‌کردن همهٔ رویدادهای شخصیت‌ها"/>
+    <string id="AIInfluence_ClearAllNPCEvents_Hint" text="همهٔ رویدادهای (RecentEvents) مربوط به تمام شخصیت‌های غیرقابل‌بازی در کارزار فعلی را پاک می‌کند. تاریخچهٔ رویدادها حذف می‌شود، اما اطلاعات گفت‌وگوها و زمینه‌های شخصیتی باقی می‌ماند."/>
+    <string id="AIInfluence_LoadAllNPCs" text="بارگذاری همهٔ شخصیت‌ها در حافظه"/>
+    <string id="AIInfluence_LoadAllNPCs_Hint" text="همهٔ زمینه‌های شخصیتی را از فایل‌های JSON به حافظهٔ بازی بارگذاری می‌کند. برای بازیابی اطلاعات پس از خرابی یا به‌روزرسانی اجباری زمینه‌ها مفید است."/>
+    <string id="AIInfluence_EraseSpecificNPC" text="پاک‌کردن اطلاعات یک شخصیت مشخص"/>
+    <string id="AIInfluence_EraseSpecificNPC_Hint" text="پنجره‌ای باز می‌کند تا بتوانید اطلاعات یک شخصیت مشخص را از حافظه و فایل‌های ذخیره برای همیشه حذف کنید. این کار قابل بازگشت نیست!"/>
+    <string id="AIInfluence_EnableDeadNPCCleanup" text="فعال‌کردن پاک‌سازی شخصیت‌های مرده"/>
+    <string id="AIInfluence_EnableDeadNPCCleanup_Hint" text="اطلاعات شخصیت‌های مرده را به‌طور خودکار از حافظه حذف و فایل‌های JSON آن‌ها را پاک می‌کند. اگر خاموش باشد، اطلاعات شخصیت‌های مرده نگهداری می‌شود. این کار سیستم را مرتب نگه می‌دارد و از پرشدن بیش از حد حافظه جلوگیری می‌کند."/>
+    <string id="AIInfluence_MinPositiveRelationChange" text="حداقل افزایش مثبت رابطه"/>
+    <string id="AIInfluence_MinPositiveRelationChange_Hint" text="حداقل میزان افزایش رابطه در تعامل‌های موفق با شخصیت‌های غیرقابل‌بازی."/>
+    <string id="AIInfluence_MaxPositiveRelationChange" text="حداکثر افزایش مثبت رابطه"/>
+    <string id="AIInfluence_MaxPositiveRelationChange_Hint" text="حداکثر میزان افزایش رابطه در تعامل‌های موفق با شخصیت‌های غیرقابل‌بازی."/>
+    <string id="AIInfluence_MinNegativeRelationChange" text="حداقل کاهش رابطه"/>
+    <string id="AIInfluence_MinNegativeRelationChange_Hint" text="حداقل میزان کاهش رابطه در تعامل‌های ناموفق با شخصیت‌های غیرقابل‌بازی."/>
+    <string id="AIInfluence_MaxNegativeRelationChange" text="حداکثر کاهش رابطه"/>
+    <string id="AIInfluence_MaxNegativeRelationChange_Hint" text="حداکثر میزان کاهش رابطه در تعامل‌های ناموفق با شخصیت‌های غیرقابل‌بازی."/>
+    <string id="AIInfluence_Group_AIBackend" text="موتور هوش مصنوعی"/>
+    <string id="AIInfluence_AIBackend" text="موتور هوش مصنوعی"/>
+    <string id="AIInfluence_AIBackend_Hint" text="موتور هوش مصنوعی مورد استفاده در این مود را انتخاب کنید."/>
+    <string id="AIInfluence_EnableStreamingResponses" text="پاسخ‌های جریانی هوش مصنوعی"/>
+    <string id="AIInfluence_EnableStreamingResponses_Hint" text="پاسخ هوش مصنوعی را هم‌زمان با نوشته‌شدنش بخوانید، نه بعد از رسیدن آخرین نویسه. در گفت‌وگوهای گروهیِ مأموریت، جمله به‌صورت بخش‌به‌بخش و جمله‌به‌جمله پخش می‌شود؛ بنابراین کلمات اول زودتر شنیده می‌شوند. اگر خاموش باشد، شخصیت پس از دریافت پاسخ، تمام جمله را یک‌جا می‌گوید. در پنجرهٔ گفت‌وگو، پاسخ همیشه یک‌جا پخش می‌شود. اگر موتور هوش مصنوعی از ارسال جریانی پشتیبانی نکند، جمله باز هم یک‌جا پخش خواهد شد."/>
+    <string id="AIInfluence_Player2Temperature" text="دمای Player2"/>
+    <string id="AIInfluence_Player2Temperature_Hint" text="دمای نمونه‌گیری مدل زبانی بزرگ برای تکمیل گفت‌وگو در Player2؛ مقدار ۰ یعنی پاسخ‌های قابل‌پیش‌بینی و مقدار ۲ یعنی خلاقانه‌تر. گام تغییر: ۰٫۱."/>
+    <string id="AIInfluence_Group_Player2Models" text="مدل‌ها بر اساس وظیفه"/>
+    <string id="AIInfluence_RefreshPlayer2Models" text="به‌روزرسانی مدل‌های Player2"/>
+    <string id="AIInfluence_RefreshPlayer2Models_Button" text="به‌روزرسانی مدل‌ها"/>
+    <string id="AIInfluence_RefreshPlayer2Models_Hint" text="فهرست مدل‌های در دسترس را برای همهٔ فهرست‌های زیر از Player2 دریافت می‌کند. Player2 باید در حال اجرا باشد. پس از دریافت، تنظیمات مود را ببندید و دوباره باز کنید تا فهرست‌های به‌روز را ببینید."/>
+    <string id="AIInfluence_Player2Model" text="قهرمانان"/>
+    <string id="AIInfluence_Player2Model_Hint" text="مدل Player2 برای قهرمانان، از جمله لردها، لیدی‌ها، همراهان و افراد بانفوذ، در پنجرهٔ گفت‌وگو و صحنه‌ها. قهرمانان دستورالعمل کامل را دریافت می‌کنند. گزینهٔ «(Player2 app default)» مدلی انتخاب نمی‌کند؛ انتخاب مدل را به خود برنامهٔ Player2 می‌سپارد. می‌توانید انتخاب را در برنامهٔ Player2 تغییر دهید."/>
+    <string id="AIInfluence_Player2ModelTownsfolk" text="مردم عادی نزدیک بازیکن"/>
+    <string id="AIInfluence_Player2ModelTownsfolk_Hint" text="مدل Player2 برای شخصیت‌هایی که قهرمان نیستند، مثل روستاییان، شهرنشینان، نگهبانان، سربازان و گروه‌های بدون قهرمان، وقتی نزدیک بازیکن‌اند؛ چه با بازیکن در صحنه یا پنجرهٔ گفت‌وگو حرف بزنند، چه آن‌قدر نزدیک با هم صحبت کنند که بازیکن صدایشان را بشنود. دستورالعمل آن‌ها کوتاه‌تر و قوانینشان یکسان است؛ بنابراین یک مدل مشترک می‌تواند این قوانین را در حافظهٔ موقت نگه دارد. مدل پیش‌فرض: Gemini 3.1 Flash Lite. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelBackgroundTalk" text="مردم عادی دور از بازیکن"/>
+    <string id="AIInfluence_Player2ModelBackgroundTalk_Hint" text="مدل Player2 برای شخصیت‌های غیرقهرمان که دور از بازیکن با یکدیگر حرف می‌زنند و بازیکن صدایشان را نمی‌شنود؛ جمله‌هایشان پخش صوتی نمی‌شود. تعداد این جمله‌ها زیاد است و کسی هم آن‌ها را نمی‌شنود، پس مدلی ارزان‌تر و سریع‌تر مناسب است. مدل پیش‌فرض: DeepSeek V4.1 Flash. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelDynamicEvents" text="رویدادها"/>
+    <string id="AIInfluence_Player2ModelDynamicEvents_Hint" text="مدل Player2 برای رویدادهای پویای جهان و صدور حکم صاحب سکونتگاه پس از درگیری یا دستگیری. فقط وقتی کار می‌کند که «موتور هوش مصنوعی رویدادها» روی Player2 باشد. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelUniqueCharacters" text="شخصیت‌های منحصربه‌فرد"/>
+    <string id="AIInfluence_Player2ModelUniqueCharacters_Hint" text="مدل Player2 برای ساخت شخصیت‌های منحصربه‌فرد هوش مصنوعی. فقط وقتی کار می‌کند که «موتور هوش مصنوعی برای شخصیت‌های منحصربه‌فرد» روی Player2 باشد. گزینهٔ «(Player2 app default)» انتخاب مدل را به برنامهٔ Player2 می‌سپارد."/>
+    <string id="AIInfluence_Player2ModelDiplomacy" text="دیپلماسی"/>
   </strings>
 </base>
