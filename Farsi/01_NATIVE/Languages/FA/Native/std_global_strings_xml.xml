@@ -126,7 +126,7 @@
         <string id="9zns14aF" text="انتخاب نحوه دفاع کردن. حالت خودکار در بخش چندنفره روی «بر اساس جهت نگاه» تنظیم می‌شود."/>
         <string id="A0bqGRQc" text="F"/>
         <string id="a5l0tTLE" text="فعال‌سازی گزارش رویدادها"/>
-        <string id="a8MvWaSN" text="اجبار VSync در منوها (مانند لابی، اینونتوری، گروه، شخصیت، مأموریت و غیره)"/>
+        <string id="a8MvWaSN" text="فعال‌کردن همگام‌سازی عمودی در منوها (مثل لابی، فهرست تجهیزات، گروه، شخصیت، مأموریت و بخش‌های دیگر)"/>
         <string id="Aa2Yokz3" text="صفحه‌کلید عددی *"/>
         <string id="aAaF9FWC" text="کنترل راست"/>
         <string id="aAAl11qM" text="جابه‌جایی بین قفل و باز کردن دید روی دشمن فوکوس شده. برای مشاهده نمایش باجزئیات بیشتر فشار دهید."/>
@@ -307,7 +307,7 @@
         <string id="hHxSj7tY" text="انتخاب دستور 3"/>
         <string id="HHyqabMX" text="{LEFT}/{RIGHT}"/>
         <string id="Hiv0420V" text="انتخاب گروه 6."/>
-        <string id="Hj1bsSbW" text="اجبار VSync در منوها"/>
+        <string id="Hj1bsSbW" text="فعال‌کردن همگام‌سازی عمودی در منوها"/>
         <string id="hjsLo4ri" text="مشاهده دستورات."/>
         <string id="hkiuDcb6" text="انتخاب گروه 5."/>
         <string id="HmgPBPeq" text="وضوح دسکتاپ"/>
@@ -460,7 +460,7 @@
         <string id="nD11hOsQ" text="باز کردن گزارش مأموریت‌ها."/>
         <string id="nDjFBDvE" text="حداکثر تعداد نیروها در نبردها را تعیین می‌کند. مقدار بالاتر نیازمند پردازنده و کارت گرافیک قوی‌تر است."/>
         <string id="nLhH8JhZ" text="سطح صدای چت صوتی."/>
-        <string id="NMP6nR8C" text="عملکرد DLSS"/>
+        <string id="NMP6nR8C" text="حالت عملکرد DLSS"/>
         <string id="NN7DHB1A" text="شنیدن توسط گروه 1"/>
         <string id="noYzJpKr" text="تغییر حالت بزرگ‌نمایی"/>
         <string id="nTEif0m6" text="کشتی هدف را برای صدور دستور انتخاب کنید."/>
@@ -507,7 +507,7 @@
         <string id="pQVSwtfn" text="نزدیک‌تر کردن دوربین به شخصیت در نمای سوم شخص."/>
         <string id="PRsSB9B8" text="تعامل با سلاح‌ها، اسب‌ها، درها، افراد و غیره."/>
         <string id="ps103cxD" text="حمله با سلاح."/>
-        <string id="psCircleButton" text="دکمه circle"/>
+        <string id="psCircleButton" text="دکمهٔ دایره"/>
         <string id="psDownDirectionButton" text="دکمهٔ پایین"/>
         <string id="pshodFff" text="نمایش رد سلاح"/>
         <string id="psL1Button" text="دکمه L1"/>
@@ -518,7 +518,7 @@
         <string id="psLeftStickLeft" text="اهرم چپ به چپ"/>
         <string id="psLeftStickRight" text="اهرم چپ به راست"/>
         <string id="psLeftStickUp" text="اهرم چپ به بالا"/>
-        <string id="psOptionsButton" text="دکمه OPTIONS"/>
+        <string id="psOptionsButton" text="دکمهٔ گزینه‌ها"/>
         <string id="psR1Button" text="دکمه R1"/>
         <string id="psR2Button" text="دکمه R2"/>
         <string id="psRightDirectionButton" text="دکمهٔ راست"/>
@@ -527,11 +527,11 @@
         <string id="psRightStickLeft" text="اهرم راست به چپ"/>
         <string id="psRightStickRight" text="اهرم راست به راست"/>
         <string id="psRightStickUp" text="اهرم راست به بالا"/>
-        <string id="psSquareButton" text="دکمه square"/>
+        <string id="psSquareButton" text="دکمهٔ مربع"/>
         <string id="psTouchpadButton" text="دکمه تاچ پد"/>
-        <string id="psTriangleButton" text="دکمه triangle"/>
+        <string id="psTriangleButton" text="دکمهٔ مثلث"/>
         <string id="psUpDirectionButton" text="دکمهٔ بالا"/>
-        <string id="psXButton" text="دکمه cross"/>
+        <string id="psXButton" text="دکمهٔ ضربدر"/>
         <string id="PtI8voo3" text="F8"/>
         <string id="pvit1VDX" text="فعال سازی تاچ پد برای کنترل مکان نما"/>
         <string id="PvNGaexX" text="برای نمایش نشانه‌های افراد مهم، مکان‌ها، پلاک‌های نام و غیره نگه دارید."/>
@@ -556,7 +556,7 @@
         <string id="QoGjzEwI" text="حرکت به عقب"/>
         <string id="Qp3i4PrW" text="تلویزیون"/>
         <string id="QpUkFQnj" text="قفل کردن نرخ فریم روی 40 هرتز در حالت کیفیت و باز گذاشتن آن در حالت عملکرد."/>
-        <string id="qR4S6PeD" text="کیفیت DLSS"/>
+        <string id="qR4S6PeD" text="حالت کیفیت DLSS"/>
         <string id="qS0z458V" text="~"/>
         <string id="QsdUafoH" text="انتخاب دستور 5"/>
         <string id="qSJZyoro" text="F2"/>
@@ -599,7 +599,7 @@
         <string id="sPqkglTv" text="مخفی کردن رابط کاربری نبرد"/>
         <string id="sQCP8t0U" text="صبر کردن در نقشه"/>
         <string id="StaoHYba" text="شنیدن توسط گروه 4"/>
-        <string id="sTlHHQPs" text="برای اعمال این تنظیم باید Bannerlord را مجددا راه‌اندازی کنید"/>
+        <string id="sTlHHQPs" text="برای اعمال این تنظیم، باید بازی را دوباره اجرا کنید."/>
         <string id="SuYh3GtG" text="تغییر حالت سلاح"/>
         <string id="SWDHaFCK" text="انتخاب دستور 4"/>
         <string id="swdKFkfu" text="F21"/>
@@ -643,7 +643,7 @@
         <string id="Uaae1eBV" text="دوبار فشردن راست: گردش ناگهانی به راست"/>
         <string id="UboDNGJw" text="انتخاب گروه 7"/>
         <string id="uBRn8Je8" text="3"/>
-        <string id="Uc1n5MRj" text="اِن‌ویدیا DLSS"/>
+        <string id="Uc1n5MRj" text="فناوری DLSS انویدیا"/>
         <string id="UFHqkvah" text="چمن تعاملی"/>
         <string id="uGEcLaqw" text="چرخش دوربین به راست"/>
         <string id="UItoMdHh" text="امکان ایجاد فایل تنظیمات وجود ندارد. فضا کافی نیست."/>
@@ -712,11 +712,11 @@
         <string id="X5cSNxHf" text="5"/>
         <string id="x7kYOUfi" text="میزان صدای افکت‌ها"/>
         <string id="x7qfk550" text="Q"/>
-        <string id="xboxBackButton" text="دکمه View"/>
-        <string id="xboxDpadDown" text="D-pad پایین"/>
-        <string id="xboxDpadLeft" text="D-pad چپ"/>
-        <string id="xboxDpadRight" text="D-pad راست"/>
-        <string id="xboxDpadUp" text="D-pad بالا"/>
+        <string id="xboxBackButton" text="دکمهٔ نمایش"/>
+        <string id="xboxDpadDown" text="کلید جهت‌نمای پایین"/>
+        <string id="xboxDpadLeft" text="کلید جهت‌نمای چپ"/>
+        <string id="xboxDpadRight" text="کلید جهت‌نمای راست"/>
+        <string id="xboxDpadUp" text="کلید جهت‌نمای بالا"/>
         <string id="xboxLeftBumper" text="ماشه چپ"/>
         <string id="xboxLeftStick" text="اهرمک چپ"/>
         <string id="xboxLeftStickDown" text="اهرمک چپ پایین"/>
@@ -731,10 +731,10 @@
         <string id="xboxRightStickRight" text="اهرمک راست راست"/>
         <string id="xboxRightStickUp" text="اهرمک راست بالا"/>
         <string id="xboxRightTrigger" text="ماشه راست"/>
-        <string id="xboxStartButton" text="دکمه Menu"/>
+        <string id="xboxStartButton" text="دکمهٔ منو"/>
         <string id="XCB1SGxZ" text="شروع بنچمارک"/>
         <string id="xEquRfRF" text="10"/>
-        <string id="xikMYwty" text="عملکرد فوق‌العادهٔ DLSS"/>
+        <string id="xikMYwty" text="حالت عملکرد بسیار بالا با DLSS"/>
         <string id="xJpOH8DU" text="باز کردن دانشنامه"/>
         <string id="XldS0fkN" text="تغییر حالت تعقیب دوربین"/>
         <string id="xlxTJuJ9" text="انتخاب همه."/>
@@ -764,7 +764,7 @@
         <string id="YWIndpqk" text="نمایش بصری بافر خروجی"/>
         <string id="YZv1752W" text="D"/>
         <string id="yZvw7EQb" text="بازتاب فضای صفحه"/>
-        <string id="z5Kbb4pC" text="متعادل DLSS"/>
+        <string id="z5Kbb4pC" text="حالت متعادل DLSS"/>
         <string id="z6ezjlkX" text="شیفت"/>
         <string id="z7QqUGlm" text="تغییر وضعیت پاروزنان / رهاسازی"/>
         <string id="z8XjxODK" text="تغییر به کاربرد جایگزین سلاح. نزدیک‌برد یا دوربرد، یک‌دستی یا دودستی."/>
