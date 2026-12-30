@@ -1849,5 +1849,52 @@
     <string id="AIInfluence_LawPartySizeMin_Hint" text="کمترین افزایش یا کاهش در سقف تعداد افراد گروه لردها. قوانین پیش‌فرض بازی ۴۰ نفر برای خاندان‌های بزرگ و ۶۰ نفر برای فرمانروا اضافه می‌کنند. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
     <string id="AIInfluence_LawPartySizeMax" text="حداکثر اندازهٔ گروه"/>
     <string id="AIInfluence_LawPartySizeMax_Hint" text="بیشترین افزایش یا کاهش در سقف تعداد افراد گروه لردها. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+      <string id="AIInfluence_LawWagesMin" text="حداقل تغییر دستمزد نیروها (%)"/>
+    <string id="AIInfluence_LawWagesMin_Hint" text="کمترین تغییری که یک قانون می‌تواند در دستمزد نیروهای گروه لردها ایجاد کند. قانون پیش‌فرض «تاج‌گل‌های جنگی» ۱۰٪ اضافه می‌کند. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawWagesMax" text="حداکثر تغییر دستمزد نیروها (%)"/>
+    <string id="AIInfluence_LawWagesMax_Hint" text="بیشترین تغییر دستمزد نیروها. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawMoraleMin" text="حداقل تغییر روحیهٔ گروه"/>
+    <string id="AIInfluence_LawMoraleMin_Hint" text="کمترین تغییری که یک قانون می‌تواند در روحیهٔ گروه‌های لردها ایجاد کند. قوانین پیش‌فرض بازی روی آن اثر نمی‌گذارند؛ مهارت‌ها حدود ۵ تا ۱۵ امتیاز اضافه می‌کنند. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawMoraleMax" text="حداکثر تغییر روحیهٔ گروه"/>
+    <string id="AIInfluence_LawMoraleMax_Hint" text="بیشترین تغییر روحیهٔ گروه‌های لردها. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawRecruitMin" text="حداقل تغییر جذب سرباز تازه‌کار (%)"/>
+    <string id="AIInfluence_LawRecruitMin_Hint" text="کمترین تغییری که یک قانون می‌تواند در سرعت جذب سربازان تازه‌کار توسط اشراف ایجاد کند. قانون پیش‌فرض «کانتون‌ها» ۲۰٪ اضافه می‌کند. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawRecruitMax" text="حداکثر تغییر جذب سرباز تازه‌کار (%)"/>
+    <string id="AIInfluence_LawRecruitMax_Hint" text="بیشترین تغییر سرعت جذب سربازان تازه‌کار. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawArmyCostMin" text="حداقل تغییر هزینهٔ نفوذ برای تشکیل ارتش (%)"/>
+    <string id="AIInfluence_LawArmyCostMin_Hint" text="کمترین تغییری که یک قانون می‌تواند در هزینهٔ نفوذ لازم برای فراخوانی گروه‌ها به ارتش ایجاد کند. در قوانین پیش‌فرض بازی: از ۳۰٪- تا ۲۰٪+. مقدار منفی یعنی تشکیل ارتش ارزان‌تر می‌شود. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawArmyCostMax" text="حداکثر تغییر هزینهٔ نفوذ برای تشکیل ارتش (%)"/>
+    <string id="AIInfluence_LawArmyCostMax_Hint" text="بیشترین تغییر هزینهٔ نفوذ برای فراخوانی ارتش. این مقدار فقط برای راهنمایی هوش مصنوعی است."/>
+    <string id="AIInfluence_LawEffect_Loyalty" text="وفاداری: روزانه {VALUE}"/>
+    <string id="AIInfluence_LawEffect_Prosperity" text="رونق: روزانه {VALUE}"/>
+    <string id="AIInfluence_LawEffect_Security" text="امنیت: روزانه {VALUE}"/>
+    <string id="AIInfluence_LawEffect_Militia" text="شبه‌نظامیان: روزانه {VALUE}"/>
+    <string id="AIInfluence_LawEffect_Food" text="آذوقه: روزانه {VALUE}"/>
+    <string id="AIInfluence_LawEffect_Hearth" text="جمعیت روستا: روزانه {VALUE}"/>
+    <string id="AIInfluence_LawEffect_Workshop" text="تولید کارگاه‌ها: {VALUE}٪"/>
+    <string id="AIInfluence_LawEffect_Veterancy" text="سربازان کارکشتهٔ شبه‌نظامی: {VALUE}٪"/>
+    <string id="AIInfluence_LawEffect_Construction" text="سرعت ساخت‌وساز: {VALUE}٪"/>
+    <string id="AIInfluence_LawEffect_Influence" text="نفوذ: روزانه {VALUE}"/>
+    <string id="AIInfluence_LawEffect_PartySize" text="اندازهٔ گروه: {VALUE}"/>
+    <string id="AIInfluence_LawEffect_Wages" text="دستمزد نیروها: {VALUE}٪"/>
+    <string id="AIInfluence_LawEffect_Morale" text="روحیهٔ گروه: {VALUE}"/>
+    <string id="AIInfluence_LawEffect_Recruitment" text="جذب سرباز تازه‌کار: {VALUE}٪"/>
+    <string id="AIInfluence_LawEffect_ArmyCost" text="هزینهٔ نفوذ برای تشکیل ارتش: {VALUE}٪"/>
+    <string id="AIInfluence_LawTarget_Ruler" text="فقط فرمانروا"/>
+    <string id="AIInfluence_LawTarget_RulerFiefs" text="تیول‌های خاندان فرمانروا"/>
+    <string id="AIInfluence_LawTarget_RulerClan" text="خاندان فرمانروا"/>
+    <string id="AIInfluence_LawTarget_OtherFiefs" text="تیول‌های خاندان‌های دیگر"/>
+    <string id="AIInfluence_LawTarget_OtherClans" text="همهٔ خاندان‌ها به‌جز خاندان فرمانروا"/>
+    <string id="AIInfluence_LawTarget_Tier" text="خاندان‌های ردهٔ {TIER} به بالا"/>
+    <string id="AIInfluence_LawUnnamed" text="فرمان سلطنتی"/>
+    <string id="AIInfluence_Law_Repealed" text="{SOURCE} قانون «{NAME}» را لغو می‌کند"/>
+    <string id="AIInfluence_Law_Created" text="{SOURCE} قانون تازه‌ای با عنوان «{NAME}» وضع می‌کند"/>
+    <string id="AIInfluence_Law_Enacted" text="{SOURCE} قانون «{NAME}» را می‌پذیرد"/>
+    <string id="AIInfluence_Law_Pending" text="{SOURCE}: قانون در دست آماده‌سازی است..."/>
+    <string id="AIInfluence_LawPolicyHint" text="این قانون با فرمان فرمانروا وضع شده است. فقط خود فرمانروا می‌تواند آن را با صدور یک اعلامیهٔ دیپلماتیک لغو کند."/>
+    <string id="AIInfluence_CompanionSelection_Title" text="انتخاب همراهان"/>
+    <string id="AIInfluence_CompanionSelection_Description" text="انتخاب کنید کدام همراهان و اعضای خانواده از گروه شما وارد این مکان شوند. کسانی که بازی از قبل در سکونتگاه مستقر کرده است، در فهرست نمایش داده نمی‌شوند."/>
+    <string id="AIInfluence_CompanionSelection_Affirmative" text="برداشتن افراد انتخاب‌شده"/>
+    <string id="AIInfluence_CompanionSelection_Negative" text="تنها واردشدن"/>
   </strings>
 </base>
