@@ -8,7 +8,7 @@
         <string id="5MxTYApM" text="این سن مناسب برای شروع است، سال‌ها تجربه دارید و به اندازه کافی پیر هستید که مردم به شما احترام بگذارند و زیر پرچم شما جمع شوند."/>
         <string id="aKaGaOQx" text="{CLAN_LEADER.NAME}{.o} کلان"/>
         <string id="BE_CC_ParentsWantedTitle" text="والدین شما می‌خواستند شما..."/>
-        <string id="BE_CULTURE_VISUAL_MAPPING_MISSING_BODY" text="Burning Empires نتوانست خانواده بصری فرهنگ '{CULTURE_ID}' را تشخیص دهد. جایگزینی بصری برای این فرهنگ غیرفعال شده است؛ شناسه فرهنگ اصلی آن به‌جای استفاده بی‌صدا از یک پس‌زمینه نامرتبط Empire به Bannerlord ارسال می‌شود."/>
+        <string id="BE_CULTURE_VISUAL_MAPPING_MISSING_BODY" text="Burning Empires نتوانست خانواده بصری فرهنگ '{CULTURE_ID}' را تشخیص دهد. جایگزینی بصری برای این فرهنگ غیرفعال شده است؛ شناسه فرهنگ اصلی آن به‌جای استفاده بی‌صدا از یک پس‌زمینه نامرتبطِ امپراتوری به Bannerlord ارسال می‌شود." />
         <string id="BE_CULTURE_VISUAL_MAPPING_MISSING_TITLE" text="نگاشت بصری فرهنگ موجود نیست"/>
         <string id="BE_HIDEOUT_TEXT" text="از کنار یک سکونتگاه کوچک متعلق به {BANDIT_FACTION} می‌گذرید. این منطقه توسط مردان مسلح محافظت می‌شود، اما فعلا از حضور شما بی‌خبرند..."/>
         <string id="BE_LoyaltyCultureRelations" text="روابط فرهنگی جمعیت"/>
@@ -19,11 +19,11 @@
         <string id="BE_MCM_AllowKingdomExileHint" text="پادشاهی‌های بی‌زمین آینده ممکن است در تبعید ادامه دهند تا زمانی که امید بازسازی واقع‌بینانه داشته باشند. تغییر این تنظیم پادشاهی‌هایی که قبلا در تبعید هستند را تغییر نمی‌دهد."/>
         <string id="BE_MCM_AllowRebelKingdoms" text="اجازه تشکیل پادشاهی‌های شورشی"/>
         <string id="BE_MCM_AllowRebelKingdomsHint" text="وقتی یک قبیله شورشی شهر از دوره 30 روزه شورش عادی Bannerlord جان سالم به در ببرد، اجازه دهید پادشاهی تأسیس کند. خود شورش شهر تغییر نمی‌کند."/>
-        <string id="BE_MCM_ChampionSystemLog" text="گزارش سیستم چمپیون"/>
-        <string id="BE_MCM_ChampionSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای بارگذاری داده‌های چمپیون، ایجاد، جایگاه‌های در انتظار، مالکیت، جانشینی، پیوستن به گروه، آزادسازی، چرخه عمر میخانه و دوئل‌ها."/>
+        <string id="BE_MCM_ChampionSystemLog" text="گزارش سیستم قهرمانان" />
+        <string id="BE_MCM_ChampionSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای بارگذاری داده‌های قهرمانان، ایجاد، جایگاه‌های در انتظار، مالکیت، جانشینی، پیوستن به گروه، آزادسازی، چرخه عمر میخانه و دوئل‌ها." />
         <string id="BE_MCM_ClassMobilityRate" text="نرخ تحرک طبقاتی"/>
         <string id="BE_MCM_ClassMobilityRateHint" text="ضریب اعمال‌شده به جابجایی تدریجی بین طبقات جمعیتی."/>
-        <string id="BE_MCM_CombatGroup" text="مبارزه/{=BE_MCM_MountStaminaGroup}استقامت مرکب"/>
+        <string id="BE_MCM_CombatGroup" text="نبرد/{=BE_MCM_MountStaminaGroup}استقامت مرکب" />
         <string id="BE_MCM_CreateNewCampaignLog" text="ایجاد گزارش کمپین جدید"/>
         <string id="BE_MCM_CreateNewCampaignLogHint" text="خروجی گزارش هنگام ایجاد یک کمپین جدید"/>
         <string id="BE_MCM_CtrlSpaceTimeAccelerationMultiplier" text="سرعت تسریع زمان Ctrl+Space"/>
@@ -38,7 +38,7 @@
         <string id="BE_MCM_CultureSecurityMultiplier" text="اثر فرهنگ بر امنیت"/>
         <string id="BE_MCM_CultureSecurityMultiplierHint" text="ضریب برای روابط فرهنگی وزن‌دار جمعیتی در امنیت سکونتگاه."/>
         <string id="BE_MCM_DaylightLockThreshold" text="آستانه قفل روشنایی روز"/>
-        <string id="BE_MCM_DaylightLockThresholdHint" text="قفل کردن روشنایی روز Main_map در ساعت 09:00 زمانی که سرعت زمان مؤثر نهایی به این ضریب برسد. زمان کمپین با سرعت MCM انتخاب‌شده و سرعت عادی یا تند Bannerlord ادامه می‌یابد."/>
+        <string id="BE_MCM_DaylightLockThresholdHint" text="قفل کردن روشنایی روز نقشه اصلی در ساعت 09:00 زمانی که سرعت زمان مؤثر نهایی به این ضریب برسد. زمان کمپین با سرعت MCM انتخاب‌شده و سرعت عادی یا تند Bannerlord ادامه می‌یابد." />
         <string id="BE_MCM_DebugLogGroup" text="گزارش اشکال‌زدایی"/>
         <string id="BE_MCM_DisplayName" text="Burning Empires"/>
         <string id="BE_MCM_ElephantAIAttackChance" text="شانس حمله هوش مصنوعی فیل"/>
@@ -46,11 +46,11 @@
         <string id="BE_MCM_ElephantRiderCameraDistance" text="فاصله دوربین سوار فیل"/>
         <string id="BE_MCM_ElephantRiderCameraDistanceHint" text="فاصله اضافی دوربین استفاده‌شده زمانی که بازیکن سوار فیل است."/>
         <string id="BE_MCM_EnableCtrlSpaceTimeAcceleration" text="فعال‌سازی تسریع زمان Ctrl+Space"/>
-        <string id="BE_MCM_EnableCtrlSpaceTimeAccelerationHint" text="در Main_map، نگه داشتن Ctrl+Space برای استفاده از ضریب جریان زمان میانبر. رها کردن هر یک از کلیدها بلافاصله ضریب پیکربندی‌شده عادی را بازمی‌گرداند. میانبر حالت توقف، عادی یا تند Bannerlord را تغییر نمی‌دهد."/>
+        <string id="BE_MCM_EnableCtrlSpaceTimeAccelerationHint" text="در نقشه اصلی، نگه داشتن Ctrl+Space برای استفاده از ضریب جریان زمان میانبر. رها کردن هر یک از کلیدها بلافاصله ضریب پیکربندی‌شده عادی را بازمی‌گرداند. میانبر حالت توقف، عادی یا تند Bannerlord را تغییر نمی‌دهد." />
         <string id="BE_MCM_EnableMountStamina" text="فعال‌سازی استقامت مرکب"/>
         <string id="BE_MCM_EnableMountStaminaHint" text="این تنظیم را خاموش کنید تا سیستم استقامت مرکب غیرفعال شود."/>
         <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancy" text="فعال‌سازی بارداری خودکار زوج بازیکن"/>
-        <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancyHint" text="فقط بررسی روزانه خودکار بارداری vanilla برای بازیکن و همسر را کنترل می‌کند. غیرفعال کردن آن بارداری موجود را پایان نمی‌دهد و بارداری ناشی از گفتگوی همسر یا Mod دیگر را مسدود نمی‌کند."/>
+        <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancyHint" text="فقط بررسی روزانه خودکار بارداری نسخه پایه بازی برای بازیکن و همسر را کنترل می‌کند. غیرفعال کردن آن بارداری موجود را پایان نمی‌دهد و بارداری ناشی از گفتگوی همسر یا مود دیگر را مسدود نمی‌کند." />
         <string id="BE_MCM_FirstMeetingRelations" text="روابط اولین ملاقات مذهبی بر بازیکن اثر می‌گذارد"/>
         <string id="BE_MCM_FirstMeetingRelationsHint" text="اعمال نگرش مذهبی یک NPC وقتی آن NPC برای اولین بار با بازیکن صحبت می‌کند."/>
         <string id="BE_MCM_GovernmentGroup" text="حکومت"/>
@@ -59,9 +59,9 @@
         <string id="BE_MCM_HistoricalSimulationGroup" text="شبیه‌سازی تاریخی"/>
         <string id="BE_MCM_LifeGroup" text="زندگی"/>
         <string id="BE_MCM_MusicSystemLog" text="گزارش سیستم موسیقی"/>
-        <string id="BE_MCM_MusicSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای داده‌های موسیقی سفارشی، تطبیق زمینه، انتخاب آهنگ، انتقال کانال و بازگشت به موسیقی vanilla."/>
-        <string id="BE_MCM_OnlyHistoricalChampions" text="فقط استفاده از چمپیون‌های تاریخی"/>
-        <string id="BE_MCM_OnlyHistoricalChampionsHint" text="وقتی فعال باشد، فقط چمپیون‌های تاریخی استفاده می‌شوند؛ پس از مرگ آن‌ها، هیچ چمپیون غیرتاریخی برای جایگزینی آن‌ها تولید نمی‌شود. وقتی غیرفعال باشد، چمپیون‌های تاریخی همچنان ظاهر می‌شوند، اما چمپیون‌های تولیدشده متناسب با فرهنگ، جای خالی‌ها را پس از مرگ پر می‌کنند."/>
+        <string id="BE_MCM_MusicSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای داده‌های موسیقی سفارشی، تطبیق زمینه، انتخاب آهنگ، انتقال کانال و بازگشت به موسیقی نسخه پایه بازی." />
+        <string id="BE_MCM_OnlyHistoricalChampions" text="فقط استفاده از قهرمانان تاریخی" />
+        <string id="BE_MCM_OnlyHistoricalChampionsHint" text="وقتی فعال باشد، فقط قهرمانان تاریخی استفاده می‌شوند؛ پس از مرگ آن‌ها، هیچ قهرمان غیرتاریخی برای جایگزینی آن‌ها تولید نمی‌شود. وقتی غیرفعال باشد، قهرمانان تاریخی همچنان ظاهر می‌شوند، اما قهرمانان تولیدشده متناسب با فرهنگ، جای خالی‌ها را پس از مرگ پر می‌کنند." />
         <string id="BE_MCM_OnlyHistoricalCompanions" text="فقط استفاده از همراهان تاریخی"/>
         <string id="BE_MCM_OnlyHistoricalCompanionsHint" text="همراهان تاریخی ثابت Burning Empires را نگه دارید، اما ایجاد سرگردان‌های تصادفی اضافی را متوقف کنید. سرگردان‌های تصادفی موجود چرخه عمر عادی خود را حفظ می‌کنند."/>
         <string id="BE_MCM_OutputDebugLog" text="خروجی گزارش اشکال‌زدایی"/>
@@ -75,7 +75,7 @@
         <string id="BE_MCM_PersonalReligionSecurityMultiplier" text="اثر اعتبار مذهبی شخصی بر امنیت"/>
         <string id="BE_MCM_PersonalReligionSecurityMultiplierHint" text="ضریب برای اثر اعتبار مذهبی مالک و فرماندار بر امنیت سکونتگاه."/>
         <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplier" text="شانس بارداری خودکار زوج بازیکن"/>
-        <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplierHint" text="مقیاس‌دهی به شانس بارداری روزانه vanilla زمانی که مادر در محدوده باروری عادی Burning Empires یعنی 16 تا 45 سال قرار دارد. 100% به معنای شانس vanilla بدون تغییر است، نه بارداری تضمینی هر روز. این تنظیم نمی‌تواند محدوده سن باروری را گسترش دهد. بارداری ناشی از گفتگوی همسر یا Mod دیگر تحت تأثیر قرار نمی‌گیرد."/>
+        <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplierHint" text="مقیاس‌دهی به شانس بارداری روزانه نسخه پایه بازی زمانی که مادر در محدوده باروری عادی Burning Empires یعنی 16 تا 45 سال قرار دارد. 100% به معنای شانس نسخه پایه بازی بدون تغییر است، نه بارداری تضمینی هر روز. این تنظیم نمی‌تواند محدوده سن باروری را گسترش دهد. بارداری ناشی از گفتگوی همسر یا مود دیگر تحت تأثیر قرار نمی‌گیرد." />
         <string id="BE_MCM_PopulationGrowthRate" text="نرخ رشد جمعیت"/>
         <string id="BE_MCM_PopulationGrowthRateHint" text="ضریب اعمال‌شده به رشد خالص طبیعی جمعیت."/>
         <string id="BE_MCM_PopulationMigrationRate" text="نرخ مهاجرت جمعیت"/>
@@ -99,8 +99,8 @@
         <string id="BE_MCM_TimeGroup" text="زمان"/>
         <string id="BE_MCM_WarPopulationLossMultiplier" text="تلفات جمعیتی جنگ"/>
         <string id="BE_MCM_WarPopulationLossMultiplierHint" text="ضریب اعمال‌شده به مرگ‌ها، بردگی و آوارگی ناشی از یورش‌ها و پیامدهای محاصره."/>
-        <string id="BE_MCM_WonderSystemLog" text="گزارش سیستم شگفتی"/>
-        <string id="BE_MCM_WonderSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای کشف شگفتی، صحنه‌ها، ساکنان، حیوانات، نشانه‌های زمین و مخفیگاه‌ها."/>
+        <string id="BE_MCM_WonderSystemLog" text="گزارش سیستم شگفتی‌ها" />
+        <string id="BE_MCM_WonderSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای کشف شگفتی‌ها، صحنه‌ها، ساکنان، حیوانات، نشانه‌های زمین و مخفیگاه‌ها." />
         <string id="BE_MountStaminaUiDisableFailedBody" text="استقامت مرکب خاموش شد، اما UIExtenderEx هنگام حذف قلاب‌های HUD آن خطایی گزارش کرد. هیچ رفتار جدید ماموریت استقامت مرکب شروع نشد. قبل از آزمایش حالت غیرفعال، بازی را کاملا دوباره راه‌اندازی کنید. خطای فنی: {ERROR}"/>
         <string id="BE_MountStaminaUiDisableFailedTitle" text="استقامت مرکب نیاز به راه‌اندازی مجدد دارد"/>
         <string id="BE_MountStaminaUiEnableFailedBody" text="استقامت مرکب برای این نبرد غیرفعال شد زیرا HUD آن ثبت نشد. هیچ شبیه‌سازی استقامت مرکب یا محدودیت سرعتی شروع نشد. بازی را کاملا دوباره راه‌اندازی کنید، UIExtenderEx و GUI/PrefabExtensions/Mission/MountStaminaBar.xml را بررسی کنید، سپس دوباره تلاش کنید. خطای فنی: {ERROR}"/>
@@ -111,14 +111,14 @@
         <string id="BE_SecurityReligionRelations" text="روابط مذهبی جمعیت"/>
         <string id="BE_SlaveLaborConstruction" text="کار برده"/>
         <string id="be_temple_tell_me_about_faith" text="درباره {BE_RELIGION_NAME} برایم بگو."/>
-        <string id="BE_TIME_CTRL_SPACE_PATCH_INCOMPATIBLE_MESSAGE" text="وصله تسریع زمان Ctrl+Space در Burning Empires با روش ورودی نقشه Bannerlord 1.4.7 پشتیبانی‌شده مطابقت نداشت. Burning Empires فقط میانبر Ctrl+Space را غیرفعال کرد؛ Space معمولی و سرعت جریان زمان پیکربندی‌شده همچنان در دسترس هستند. جزئیات فنی: {DETAIL} سایر Modهایی که ورودی MapScreen را وصله می‌کنند را غیرفعال کنید یا فایل‌های بازی پشتیبانی‌شده را بازیابی کنید، سپس بازی را دوباره راه‌اندازی کنید."/>
+        <string id="BE_TIME_CTRL_SPACE_PATCH_INCOMPATIBLE_MESSAGE" text="وصله تسریع زمان Ctrl+Space در Burning Empires با روش ورودی نقشه Bannerlord 1.4.7 پشتیبانی‌شده مطابقت نداشت. Burning Empires فقط میانبر Ctrl+Space را غیرفعال کرد؛ Space معمولی و سرعت جریان زمان پیکربندی‌شده همچنان در دسترس هستند. جزئیات فنی: {DETAIL} سایر مودهایی که ورودی MapScreen را وصله می‌کنند را غیرفعال کنید یا فایل‌های بازی پشتیبانی‌شده را بازیابی کنید، سپس بازی را دوباره راه‌اندازی کنید."/>
         <string id="BE_TIME_CTRL_SPACE_PATCH_INCOMPATIBLE_TITLE" text="تسریع Ctrl+Space در Burning Empires در دسترس نیست"/>
-        <string id="BE_TIME_DAYLIGHT_PATCH_INCOMPATIBLE_MESSAGE" text="وصله قفل روشنایی روز Main_map در Burning Empires با روش Bannerlord 1.4.7 پشتیبانی‌شده مطابقت نداشت. Burning Empires فقط قفل روشنایی روز ساعت 09:00 را برای این جلسه غیرفعال کرد؛ پیشرفت عادی زمان فعال باقی می‌ماند. جزئیات فنی: {DETAIL} سایر Modهایی که MapScreen.TickVisuals را وصله می‌کنند را غیرفعال کنید یا فایل‌های بازی پشتیبانی‌شده را بازیابی کنید، سپس بازی را دوباره راه‌اندازی کنید."/>
+        <string id="BE_TIME_DAYLIGHT_PATCH_INCOMPATIBLE_MESSAGE" text="وصله قفل روشنایی روز نقشه اصلی در Burning Empires با روش Bannerlord 1.4.7 پشتیبانی‌شده مطابقت نداشت. Burning Empires فقط قفل روشنایی روز ساعت 09:00 را برای این جلسه غیرفعال کرد؛ پیشرفت عادی زمان فعال باقی می‌ماند. جزئیات فنی: {DETAIL} سایر مودهایی که MapScreen.TickVisuals را وصله می‌کنند را غیرفعال کنید یا فایل‌های بازی پشتیبانی‌شده را بازیابی کنید، سپس بازی را دوباره راه‌اندازی کنید."/>
         <string id="BE_TIME_DAYLIGHT_PATCH_INCOMPATIBLE_TITLE" text="قفل روشنایی روز Burning Empires در دسترس نیست"/>
         <string id="BEAgeGroupsTitle" text="گروه‌های سنی"/>
         <string id="BEArianTempleExplanation" text="ما خدای یگانه را می‌پرستیم و مسیح را به‌عنوان پسری که به خواست پدر پدید آمد، گرامی می‌داریم."/>
         <string id="BEArmorCraftingAbandon" text="رها کردن"/>
-        <string id="BEArmorCraftingAbandonBody" text="این آیتم ناتمام را از بین می‌برد. فقط floor(مواد پیش‌پرداخت × کار باقی‌مانده / کل کار) بازگردانده می‌شود."/>
+        <string id="BEArmorCraftingAbandonBody" text="این آیتم ناتمام را از بین می‌برد. فقط مقدارِ رو به پایین گرد‌شدهٔ (مواد پیش‌پرداخت × کار باقی‌مانده ÷ کل کار) بازگردانده می‌شود." />
         <string id="BEArmorCraftingAbandonConfirm" text="رها کردن پروژه"/>
         <string id="BEArmorCraftingAbandonTitle" text="رها کردن {ITEM}؟"/>
         <string id="BEArmorCraftingArmorTab" text="زره"/>
@@ -143,7 +143,7 @@
         <string id="BEArmorCraftingInterruptedBody" text="هیچ جایگزینی انتخاب نشد. کار روی {ITEM} قطع شد؛ مواد، پیشرفت و آیتم در حال ساخت آن ذخیره شده باقی می‌مانند."/>
         <string id="BEArmorCraftingInterruptedTitle" text="ساخت زره قطع شد"/>
         <string id="BEArmorCraftingInvestment" text="سرمایه‌گذاری مواد"/>
-        <string id="BEArmorCraftingInvestmentDescription" text="۱۰۰٪ تا ۲۰۰٪ را انتخاب کنید. مواد بیشتر شانس تعدیل‌کننده بهتر را افزایش می‌دهد؛ نتایج تضمین نمی‌شوند."/>
+        <string id="BEArmorCraftingInvestmentDescription" text="۱۰۰٪ تا ۲۰۰٪ را انتخاب کنید. مواد بیشتر شانس اصلاحگر بهتر را افزایش می‌دهد؛ نتایج تضمین نمی‌شوند." />
         <string id="BEArmorCraftingLeg" text="چکمه‌ها و زره پا"/>
         <string id="BEArmorCraftingManage" text="مدیریت پروژه‌ها"/>
         <string id="BEArmorCraftingMaterials" text="مواد"/>
@@ -209,7 +209,7 @@
         <string id="BEClassMobilityTargetShareLine" text="{NAME}: {PERCENT}%"/>
         <string id="BEClassMobilityTargetSharesTitle" text="سهم‌های هدف طبقاتی"/>
         <string id="BECulturalCompositionTitle" text="ترکیب فرهنگی"/>
-        <string id="BECustomBattleConfigurationErrorBody" text="نبرد سفارشی نمی‌تواند شروع شود زیرا فهرست دستی نگهداری‌شده آن نامعتبر است: {REASON} فایل BE ModuleData Source Files/CustomBattle/be_custom_battle_roster.xml را اصلاح کنید، گردش کار Builder validate، dry-run و pack را اجرا کنید، سپس بازی را دوباره راه‌اندازی کنید."/>
+        <string id="BECustomBattleConfigurationErrorBody" text="نبرد سفارشی شروع نمی‌شود، چون فهرست دستی آن نامعتبر است: {REASON} فایل BE ModuleData Source Files/CustomBattle/be_custom_battle_roster.xml را اصلاح کنید، سپس گردش کار Builder را با فرمان‌های validate، dry-run و pack اجرا کنید و بازی را دوباره راه‌اندازی کنید." />
         <string id="BECustomBattleConfigurationErrorTitle" text="خطای پیکربندی نبرد سفارشی"/>
         <string id="BECustomBattleRuntimeErrorBody" text="نبرد سفارشی نتوانست عملیات درخواستی را کامل کند: {REASON} به منوی نبرد سفارشی بازگردید و دوباره تلاش کنید. اگر مشکل تکرار شد، بازی را دوباره راه‌اندازی کنید."/>
         <string id="BECustomBattleRuntimeErrorTitle" text="خطای زمان اجرای نبرد سفارشی"/>
@@ -352,14 +352,14 @@
         <string id="BELifePatchErrorTitle" text="خطای سازگاری چرخه حیات"/>
         <string id="BEMigrationFailedTitle" text="ذخیره قدیمی Burning Empires نمی‌تواند منتقل شود"/>
         <string id="BEMigrationFailureBody" text="Burning Empires بارگذاری این کمپین را متوقف کرد زیرا داده سفارشی آن نمی‌توانست به طور ایمن منتقل شود. چه اتفاقی افتاد: ذخیره نسخه داده {SOURCE_VERSION} را اعلام می‌کند، در حالی که این نسخه نیاز به نسخه {TARGET_VERSION} دارد. زنجیره انتقال مداوم ماژول یا اعتبارسنجی آن شکست خورد. دلیل فنی: {REASON} برنامه چه کرد: هیچ داده جمعیت، مذهب، رابطه، اعتبار، شگفتی، کمپین تاریخی، یا مقدار سفارشی به کمپین در حال اجرا متعهد نشد. فایل .sav اصلی و عکس‌های فوری خارجی آن تغییر نکردند. چه باید کرد: ذخیره اصلی و پوشه کمپین BESavedata منطبق را با هم نگه دارید. یک نسخه Burning Empires که از این نسخه منبع پشتیبانی می‌کند را بازیابی کنید، یا مرحله انتقال و اعتبارسنجی مداوم ماژول گمشده را قبل از تلاش مجدد اضافه کنید."/>
-        <string id="BEMigrationOrdinarySaveBlockedBody" text="Burning Empires {OPERATION} را مسدود کرد زیرا این جلسه حاوی داده منتقل‌شده از یک ذخیره قدیمی‌تر است. چرا این اتفاق افتاد: ذخیره اصلی نسخه قدیمی به عنوان نقطه بازگردانی حفظ می‌شود. ذخیره عادی غیرفعال است تا زمانی که Save As انتقال مورد نیاز موفق شود. چه باید کرد: این پیام را ببندید و از اعلان انتقال برای وارد کردن یک نام ذخیره جدید و منحصربه‌فرد استفاده کنید. پس از موفقیت آن Save As، همه دستورات ذخیره عادی و ذخیره‌های خودکار شاخه‌های خاص دوباره در دسترس قرار می‌گیرند."/>
+        <string id="BEMigrationOrdinarySaveBlockedBody" text="Burning Empires {OPERATION} را مسدود کرد زیرا این جلسه حاوی داده منتقل‌شده از یک ذخیره قدیمی‌تر است. چرا این اتفاق افتاد: ذخیره اصلی نسخه قدیمی به عنوان نقطه بازگردانی حفظ می‌شود. ذخیره عادی غیرفعال است تا زمانی که ذخیره با نام انتقال مورد نیاز موفق شود. چه باید کرد: این پیام را ببندید و از اعلان انتقال برای وارد کردن یک نام ذخیره جدید و منحصربه‌فرد استفاده کنید. پس از موفقیت آن ذخیره با نام، همه دستورات ذخیره عادی و ذخیره‌های خودکار شاخه‌های خاص دوباره در دسترس قرار می‌گیرند."/>
         <string id="BEMigrationOrdinarySaveBlockedTitle" text="ذخیره به طور موقت مسدود است"/>
         <string id="BEMigrationSaveAsBody" text="این کمپین از نسخه داده Burning Empires {SOURCE_VERSION} بارگذاری شده و به نسخه {TARGET_VERSION} منتقل شده است. معنی این: داده منتقل‌شده در حال حاضر فقط در حافظه نگهداری می‌شود. Burning Empires ذخیره قدیمی را بازنویسی نخواهد کرد. شما باید یک جایگاه ذخیره جدید قبل از استفاده از ذخیره سریع، ذخیره خودکار، ذخیره، یا ذخیره و خروج ایجاد کنید. ماژول‌های منتقل‌شده: {MODULES} چه باید کرد: یک نام ذخیره جدید و منحصربه‌فرد در زیر وارد کنید و ذخیره کمپین منتقل‌شده را انتخاب کنید. جایگاه جدید بخشی از همان کمپین Bannerlord باقی می‌ماند، اما هویت شاخه ذخیره Burning Empires خود و سه جایگاه ذخیره خودکار خود را دریافت می‌کند."/>
         <string id="BEMigrationSaveAsConfirm" text="ذخیره کمپین منتقل‌شده"/>
         <string id="BEMigrationSaveAsLater" text="هنوز نه"/>
         <string id="BEMigrationSaveAsTitle" text="ذخیره کمپین منتقل‌شده"/>
         <string id="BEMigrationSavedNotice" text="کمپین منتقل‌شده Burning Empires در جایگاه جدید خود ذخیره شد."/>
-        <string id="BEMigrationSaveFailedBody" text="Bannerlord نتوانست عملیات Save As مورد نیاز را کامل کند. چه اتفاقی افتاد: داده منتقل‌شده Burning Empires فقط در حافظه باقی می‌ماند، بنابراین ذخیره‌های عادی هنوز برای محافظت از ذخیره اصلی نسخه قدیمی مسدود هستند. چه باید کرد: بررسی کنید که پوشه ذخیره قابل نوشتن است و فضای دیسک کافی موجود است. این پیام را ببندید، سپس وقتی اعلان انتقال دوباره ظاهر شد، یک نام ذخیره جدید متفاوت وارد کنید."/>
+        <string id="BEMigrationSaveFailedBody" text="Bannerlord نتوانست عملیات ذخیره با نام مورد نیاز را کامل کند. چه اتفاقی افتاد: داده منتقل‌شده Burning Empires فقط در حافظه باقی می‌ماند، بنابراین ذخیره‌های عادی هنوز برای محافظت از ذخیره اصلی نسخه قدیمی مسدود هستند. چه باید کرد: بررسی کنید که پوشه ذخیره قابل نوشتن است و فضای دیسک کافی موجود است. این پیام را ببندید، سپس وقتی اعلان انتقال دوباره ظاهر شد، یک نام ذخیره جدید متفاوت وارد کنید."/>
         <string id="BEMigrationSaveFailedTitle" text="کمپین منتقل‌شده ذخیره نشد"/>
         <string id="BEMigrationSaveNameCharacters" text="فقط از حروف، اعداد و فاصله استفاده کنید."/>
         <string id="BEMigrationSaveNameEmpty" text="یک نام برای ذخیره منتقل‌شده وارد کنید."/>
@@ -470,7 +470,7 @@
         <string id="BERenameSettlementTitle" text="تغییر نام سکونتگاه"/>
         <string id="BERenameSettlementUnauthorized" text="فقط قبیله حاکم سکونتگاه یا فرمانروای پادشاهی آن می‌تواند نام آن را تغییر دهد."/>
         <string id="BESandboxCampaignMenuEntry" text="بازی آزاد           :شعله‌ی امپراتوری‌ها"/>
-        <string id="BESaveBranchCompatibilityBody" text="Burning Empires ذخیره‌های خودکار شاخه‌های خاص را برای این جلسه بازی غیرفعال کرد. چه اتفاقی افتاد: قلاب ذخیره خودکار قفل‌شده با نسخه یا قرارداد UI فهرست ذخیره گم شده، شکست خورده، یا با Mod دیگری تضاد دارد. اجرای هر دو پیاده‌سازی می‌تواند شاخه ذخیره دیگری را بازنویسی کند، فراخوانی ذخیره Bannerlord را دو بار فراخوانی کند، یا یک فهرست ذخیره نامعتبر بسازد. جزئیات فنی: {REASON} برنامه چه کرد: هیچ تلاشی برای بازگشت به جایگاه‌های saveauto1-3 جهانی انجام نشد. اگر تضاد بر SavedGameGroup تأثیر بگذارد، سلسله‌مراتب شاخه BE نیز غیرفعال می‌شود و فهرست ذخیره تخت اصلی حفظ می‌شود. ذخیره دستی، ذخیره سریع، Save As، ذخیره و خروج، و بارگذاری در دسترس باقی می‌مانند. چه باید کرد: این گزارش را نگه دارید، مالک Harmony یا UIExtenderEx فهرست‌شده را با لیست ماژول‌های فعال مقایسه کنید، و Modی را که همان روش ذخیره یا پیش‌ساخته SavedGameGroup را تغییر می‌دهد غیرفعال یا به‌روزرسانی کنید. پس از تغییر لیست ماژول، Bannerlord را دوباره راه‌اندازی کنید."/>
+        <string id="BESaveBranchCompatibilityBody" text="Burning Empires ذخیرهٔ خودکار شاخه‌ای را برای این جلسه غیرفعال کرد. علت: قلاب قفل‌شدهٔ ذخیرهٔ خودکار به‌دلیل ناسازگاری نسخه یا قرارداد رابط کاربریِ فهرست ذخیره، از کار افتاده یا با مود دیگری تداخل دارد. اجرای هم‌زمان هر دو پیاده‌سازی ممکن است شاخهٔ ذخیرهٔ دیگری را بازنویسی کند، عملیات ذخیره در Bannerlord را دوبار اجرا کند یا فهرست ذخیرهٔ نامعتبری بسازد. جزئیات فنی: {REASON} اقدام انجام‌شده: هیچ تلاشی برای بازگرداندن جایگاه‌های عمومی saveauto1-3 انجام نشد. اگر تداخل به SavedGameGroup مربوط باشد، سلسله‌مراتب شاخه‌های BE نیز غیرفعال می‌شود و فهرست اصلی حفظ خواهد شد. ذخیرهٔ دستی، ذخیرهٔ سریع، ذخیره با نام، ذخیره و خروج و بارگذاری همچنان در دسترس‌اند. راهکار: این گزارش را نگه دارید، مودهایی را که از Harmony یا UIExtenderEx استفاده می‌کنند با فهرست ماژول‌های فعال تطبیق دهید و مودی را که همان روش ذخیره یا پیش‌ساختهٔ SavedGameGroup را تغییر می‌دهد، غیرفعال یا به‌روزرسانی کنید. پس از تغییر فهرست ماژول‌ها، Bannerlord را دوباره راه‌اندازی کنید." />
         <string id="BESaveBranchCompatibilityTitle" text="ذخیره‌های خودکار شاخه غیرفعال شدند"/>
         <string id="BESettlementBaseCapacityLine" text="ظرفیت پایه: {CAPACITY}"/>
         <string id="BESettlementCivilizationBonusHidden" text="پاداش تمدن: {VALUE}"/>
@@ -540,8 +540,8 @@
         <string id="BEVillageIrrigationContribution" text="آبیاری"/>
         <string id="BEWonderExplore" text="کاوش"/>
         <string id="BEWonderLeave" text="ترک کردن"/>
-        <string id="BEWonderMissionPrerequisitesMissing" text="این صحنه شگفتی نتوانست همه سیستم‌های کاوش مورد نیاز را برقرار کند. مأموریت به‌صورت ایمن بسته شد."/>
-        <string id="BEWonderPlayerSpawnMissing" text="این صحنه شگفتی هیچ نقطه ظهور معتبری برای بازیکن ندارد. مأموریت کاوش به‌صورت ایمن بسته شد."/>
+        <string id="BEWonderMissionPrerequisitesMissing" text="این صحنه شگفتی نتوانست همه سیستم‌های کاوش مورد نیاز را برقرار کند. مأموریت به‌صورت ایمن بسته شد." />
+        <string id="BEWonderPlayerSpawnMissing" text="این صحنه شگفتی هیچ نقطه ظهور معتبری برای بازیکن ندارد. مأموریت کاوش به‌صورت ایمن بسته شد." />
         <string id="CCR_Education_Choice_Cataphract" text="یک کاتافراکت شوید."/>
         <string id="CCR_Education_Choice_Commander" text="ارتش‌ها را رهبری کنید."/>
         <string id="CCR_Education_Choice_Court" text="بخشی از دربار باشید."/>
@@ -688,7 +688,7 @@
         <string id="dzXaXKaC" text="بسیار خوب."/>
         <string id="ePD5Afvy" text="در حالی که از اوج خود گذشته‌اید، هنوز زمان کافی برای آن آخرین ماجراجویی بزرگ برای شما وجود دارد. و تمام تجربه لازم برای غلبه بر هر چیزی را دارید!"/>
         <string id="HDFEAYDk" text="سن شروع"/>
-        <string id="HLI5zAMV" text="شهرهای زیر فرمان حاکمان باتانیایی ۲۰٪ شانس بیشتری دارن که شبه‌نظامی‌هاشون به‌صورت کهنه‌کار ظاهر بشن."/>
+        <string id="HLI5zAMV" text="در شهرهای زیر فرمان حاکمان باتانیایی، احتمال ظهور شبه‌نظامیان کهنه‌کار ۲۰٪ بیشتره." />
         <string id="maEmutDP" text="جاده‌ها و مسیرها"/>
         <string id="NUlVFRtK" text="شما در اوج خود هستید. هنوز کمی انرژی جوانی دارید اما مقدار قابل توجهی تجربه نیز در کارنامه خود دارید."/>
         <string id="O4cknzhW" text="آبیاری"/>
@@ -696,7 +696,7 @@
         <string id="VlOGrGSn" text="شخصیت شما مسیر ماجراجویی را در سن... آغاز کرد"/>
         <string id="W6pKpEoT" text="آماده می‌شی تا یه ماجراجویی بزرگ رو در کالرادیا شروع کنی! این هم شخصیت توئه. اگه آماده‌ای ادامه بده، یا برگرد و تغییرش بده."/>
         <string id="WXAaWZVf" text="بازگشت"/>
-        <string id="Xaw2CoCG" text="تولید اسب، قاطر، گاو و گوسفند در روستاهای زیر فرمان حاکمان خوزایتی ۲۵٪ بیشتره."/>
+        <string id="Xaw2CoCG" text="در روستاهای زیر فرمان حاکمان خوزایتی، تولید اسب، قاطر، گاو و گوسفند ۲۵٪ بیشتره." />
         <string id="XgFU1pCx" text="شما در خانواده‌ای از... متولد شدید"/>
         <string id="yS7PvrTD" text="تأیید"/>
     </strings>
