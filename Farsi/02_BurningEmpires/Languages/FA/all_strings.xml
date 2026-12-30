@@ -20,7 +20,7 @@
         <string id="BE_MCM_AllowKingdomExile" text="اجازه پادشاهی‌های در تبعید"/>
         <string id="BE_MCM_AllowKingdomExileHint" text="پادشاهی‌های بی‌زمین آینده ممکن است در تبعید ادامه دهند تا زمانی که امید بازسازی واقع‌بینانه داشته باشند. تغییر این تنظیم پادشاهی‌هایی که قبلا در تبعید هستند را تغییر نمی‌دهد."/>
         <string id="BE_MCM_AllowRebelKingdoms" text="اجازه تشکیل پادشاهی‌های شورشی"/>
-        <string id="BE_MCM_AllowRebelKingdomsHint" text="وقتی یک قبیله شورشی شهر از دوره 30 روزه شورش عادی Bannerlord جان سالم به در ببرد، اجازه دهید پادشاهی تأسیس کند. خود شورش شهر تغییر نمی‌کند."/>
+        <string id="BE_MCM_AllowRebelKingdomsHint" text="اگر قبیله‌ای که شورش کرده، شهرش رو تا پایان دورهٔ معمول ۳۰روزهٔ شورش در Bannerlord حفظ کنه، اجازه بده پادشاهی خودش رو تشکیل بده. خودِ روند شورش شهر تغییری نمی‌کنه."/>
         <string id="BE_MCM_ChampionSystemLog" text="گزارش سیستم قهرمانان" />
         <string id="BE_MCM_ChampionSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای بارگذاری داده‌های قهرمانان، ایجاد، جایگاه‌های در انتظار، مالکیت، جانشینی، پیوستن به گروه، آزادسازی، چرخه عمر میخانه و دوئل‌ها." />
         <string id="BE_MCM_ClassMobilityRate" text="نرخ تحرک طبقاتی"/>
@@ -40,7 +40,7 @@
         <string id="BE_MCM_CultureSecurityMultiplier" text="اثر فرهنگ بر امنیت"/>
         <string id="BE_MCM_CultureSecurityMultiplierHint" text="ضریب برای روابط فرهنگی وزن‌دار جمعیتی در امنیت سکونتگاه."/>
         <string id="BE_MCM_DaylightLockThreshold" text="آستانه قفل روشنایی روز"/>
-        <string id="BE_MCM_DaylightLockThresholdHint" text="قفل کردن روشنایی روز نقشه اصلی در ساعت 09:00 زمانی که سرعت زمان مؤثر نهایی به این ضریب برسد. زمان کمپین با سرعت MCM انتخاب‌شده و سرعت عادی یا تند Bannerlord ادامه می‌یابد." />
+        <string id="BE_MCM_DaylightLockThresholdHint" text="وقتی سرعت نهایی زمان به این ضریب برسه، روشنایی روزِ نقشهٔ اصلی روی ساعت ۰۹:۰۰ ثابت می‌مونه. زمان کارزار همچنان با سرعت انتخاب‌شده در MCM و سرعت عادی یا سریع Bannerlord جلو می‌ره." />
         <string id="BE_MCM_DebugLogGroup" text="گزارش اشکال‌زدایی"/>
         <string id="BE_MCM_DisplayName" text="Burning Empires"/>
         <string id="BE_MCM_ElephantAIAttackChance" text="شانس حملهٔ فیلِ تحت کنترل هوش مصنوعی"/>
@@ -54,7 +54,7 @@
         <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancy" text="فعال‌سازی بارداری خودکار زوج بازیکن"/>
         <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancyHint" text="فقط بررسی روزانه خودکار بارداری نسخه پایه بازی برای بازیکن و همسر را کنترل می‌کند. غیرفعال کردن آن بارداری موجود را پایان نمی‌دهد و بارداری ناشی از گفتگوی همسر یا مود دیگر را مسدود نمی‌کند." />
         <string id="BE_MCM_FirstMeetingRelations" text="روابط اولین ملاقات مذهبی بر بازیکن اثر می‌گذارد"/>
-        <string id="BE_MCM_FirstMeetingRelationsHint" text="اعمال نگرش مذهبی یک NPC وقتی آن NPC برای اولین بار با بازیکن صحبت می‌کند."/>
+        <string id="BE_MCM_FirstMeetingRelationsHint" text="وقتی یک شخصیت غیرقابل‌بازی (NPC) برای اولین بار با بازیکن حرف می‌زنه، نگرش مذهبی اون هم اعمال بشه."/>
         <string id="BE_MCM_GovernmentGroup" text="حکومت"/>
         <string id="BE_MCM_HistoricalCampaignLog" text="گزارش کمپین تاریخی"/>
         <string id="BE_MCM_HistoricalCampaignLogHint" text="خروجی تشخیص‌های زمان اجرا برای داده‌های کاندید، پیش‌نمایش‌ها، اعتبارسنجی، ظهور ایمن و انتقال هویت بازیکن."/>
@@ -65,9 +65,9 @@
         <string id="BE_MCM_OnlyHistoricalChampions" text="فقط استفاده از قهرمانان تاریخی" />
         <string id="BE_MCM_OnlyHistoricalChampionsHint" text="وقتی فعال باشد، فقط قهرمانان تاریخی استفاده می‌شوند؛ پس از مرگ آن‌ها، هیچ قهرمان غیرتاریخی برای جایگزینی آن‌ها تولید نمی‌شود. وقتی غیرفعال باشد، قهرمانان تاریخی همچنان ظاهر می‌شوند، اما قهرمانان تولیدشده متناسب با فرهنگ، جای خالی‌ها را پس از مرگ پر می‌کنند." />
         <string id="BE_MCM_OnlyHistoricalCompanions" text="فقط استفاده از همراهان تاریخی"/>
-        <string id="BE_MCM_OnlyHistoricalCompanionsHint" text="همراهان تاریخی ثابت Burning Empires را نگه دارید، اما ایجاد سرگردان‌های تصادفی اضافی را متوقف کنید. سرگردان‌های تصادفی موجود چرخه عمر عادی خود را حفظ می‌کنند."/>
+        <string id="BE_MCM_OnlyHistoricalCompanionsHint" text="همراهان تاریخی و ثابت Burning Empires حفظ می‌شن، اما همراهان سرگردان تصادفیِ جدید ساخته نمی‌شن. سرگردان‌هایی که از قبل توی بازی هستن، روند عادی خودشون رو ادامه می‌دن."/>
         <string id="BE_MCM_OutputDebugLog" text="خروجی گزارش اشکال‌زدایی"/>
-        <string id="BE_MCM_OutputDebugLogHint" text="کلید اصلی خروجی گزارش اشکال‌زدایی. اگر غیرفعال باشد، هیچ گزارشی برای Burning Empires خروجی داده نمی‌شود"/>
+        <string id="BE_MCM_OutputDebugLogHint" text="کلید اصلی ثبت گزارش‌های اشکال‌زداییه. اگه خاموشش کنی، Burning Empires هیچ گزارش اشکال‌زدایی‌ای ثبت نمی‌کنه."/>
         <string id="BE_MCM_PersonalCultureLoyaltyMultiplier" text="اثر اعتبار فرهنگی شخصی بر وفاداری"/>
         <string id="BE_MCM_PersonalCultureLoyaltyMultiplierHint" text="ضریب برای اثر اعتبار فرهنگی مالک و فرماندار بر وفاداری سکونتگاه."/>
         <string id="BE_MCM_PersonalCultureSecurityMultiplier" text="اثر اعتبار فرهنگی شخصی بر امنیت"/>
@@ -77,7 +77,7 @@
         <string id="BE_MCM_PersonalReligionSecurityMultiplier" text="اثر اعتبار مذهبی شخصی بر امنیت"/>
         <string id="BE_MCM_PersonalReligionSecurityMultiplierHint" text="ضریب برای اثر اعتبار مذهبی مالک و فرماندار بر امنیت سکونتگاه."/>
         <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplier" text="شانس بارداری خودکار زوج بازیکن"/>
-        <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplierHint" text="مقیاس‌دهی به شانس بارداری روزانه نسخه پایه بازی زمانی که مادر در محدوده باروری عادی Burning Empires یعنی 16 تا 45 سال قرار دارد. 100% به معنای شانس نسخه پایه بازی بدون تغییر است، نه بارداری تضمینی هر روز. این تنظیم نمی‌تواند محدوده سن باروری را گسترش دهد. بارداری ناشی از گفتگوی همسر یا مود دیگر تحت تأثیر قرار نمی‌گیرد." />
+        <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplierHint" text="احتمال بارداری روزانهٔ نسخهٔ اصلی بازی رو برای مادرانی که در محدودهٔ سنی باروری Burning Empires، یعنی ۱۶ تا ۴۵ سال، هستن کم‌وزیاد می‌کنه. مقدار ۱۰۰٪ یعنی همون احتمال پیش‌فرض بازی؛ نه اینکه بارداری هر روز حتمی باشه. این تنظیم محدودهٔ سنی باروری رو تغییر نمی‌ده و روی بارداری‌هایی که از گفت‌وگوی همسر یا مودهای دیگه شروع می‌شن اثری نداره." />
         <string id="BE_MCM_PopulationGrowthRate" text="نرخ رشد جمعیت"/>
         <string id="BE_MCM_PopulationGrowthRateHint" text="ضریب اعمال‌شده به رشد خالص طبیعی جمعیت."/>
         <string id="BE_MCM_PopulationMigrationRate" text="نرخ مهاجرت جمعیت"/>
@@ -103,9 +103,9 @@
         <string id="BE_MCM_WarPopulationLossMultiplierHint" text="ضریب اعمال‌شده به مرگ‌ها، بردگی و آوارگی ناشی از یورش‌ها و پیامدهای محاصره."/>
         <string id="BE_MCM_WonderSystemLog" text="گزارش سیستم شگفتی‌ها" />
         <string id="BE_MCM_WonderSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای کشف شگفتی‌ها، صحنه‌ها، ساکنان، حیوانات، نشانه‌های زمین و مخفیگاه‌ها." />
-        <string id="BE_MountStaminaUiDisableFailedBody" text="استقامت مرکب خاموش شد، اما UIExtenderEx هنگام حذف قلاب‌های HUD آن خطایی گزارش کرد. هیچ رفتار جدید ماموریت استقامت مرکب شروع نشد. قبل از آزمایش حالت غیرفعال، بازی را کاملا دوباره راه‌اندازی کنید. خطای فنی: {ERROR}"/>
+        <string id="BE_MountStaminaUiDisableFailedBody" text="استقامت مرکب خاموش شد، اما UIExtenderEx هنگام برداشتن قلاب‌های HUD خطا داد. رفتار جدید استقامت مرکب در این نبرد شروع نشد. قبل از امتحان کردن حالت غیرفعال، بازی رو کاملاً ببند و دوباره اجرا کن. خطای فنی: {ERROR}"/>
         <string id="BE_MountStaminaUiDisableFailedTitle" text="استقامت مرکب نیاز به راه‌اندازی مجدد دارد"/>
-        <string id="BE_MountStaminaUiEnableFailedBody" text="استقامت مرکب برای این نبرد غیرفعال شد زیرا HUD آن ثبت نشد. هیچ شبیه‌سازی استقامت مرکب یا محدودیت سرعتی شروع نشد. بازی را کاملا دوباره راه‌اندازی کنید، UIExtenderEx و GUI/PrefabExtensions/Mission/MountStaminaBar.xml را بررسی کنید، سپس دوباره تلاش کنید. خطای فنی: {ERROR}"/>
+        <string id="BE_MountStaminaUiEnableFailedBody" text="استقامت مرکب در این نبرد غیرفعال شد، چون HUD اون ثبت نشد. در نتیجه نه شبیه‌سازی استقامت مرکب شروع شد و نه محدودیت سرعتی اعمال شد. بازی رو کاملاً ببند و دوباره اجرا کن؛ بعد UIExtenderEx و فایل GUI/PrefabExtensions/Mission/MountStaminaBar.xml رو بررسی کن و دوباره امتحان کن. خطای فنی: {ERROR}"/>
         <string id="BE_MountStaminaUiEnableFailedTitle" text="استقامت مرکب در دسترس نیست"/>
         <string id="BE_SecurityCultureRelations" text="روابط فرهنگی جمعیت"/>
         <string id="BE_SecurityPersonalCultureReputation" text="اعتبار فرهنگی فرمانروا"/>
@@ -185,8 +185,8 @@
         <string id="BEArmorCraftingWorkStartedNotification" text="ساخت زره: {ITEM} - {PROGRESS}% کامل شد."/>
         <string id="BECampaignCleanupDeferredBody" text="Bannerlord ذخیره انتخاب‌شده را حذف کرد، اما Burning Empires نمی‌توانست به طور ایمن اثبات کند که پوشه کمپین کامل منسوخ شده است. شناسه کمپین: {CAMPAIGN_ID} جایگاه ذخیره حذف‌شده: {SAVE_NAME} دلیل: {REASON} جایگاه حذف‌شده دقیق توسط سنگ قبر حذف آن محافظت می‌شود. سایر داده‌های کمپین به جای حدس زدن یا حذف بازگشتی حفظ شدند."/>
         <string id="BECampaignCleanupDeferredTitle" text="پاکسازی پوشه کمپین به تعویق افتاد"/>
-        <string id="BEChampionDataErrorBody" text="ایجاد چمپیون غیرفعال شد زیرا داده‌های آن نامعتبر است: {REASON}"/>
-        <string id="BEChampionDataErrorTitle" text="داده‌های چمپیون بارگذاری نشد"/>
+        <string id="BEChampionDataErrorBody" text="ایجاد قهرمان غیرفعال شد زیرا داده‌های آن نامعتبر است: {REASON}"/>
+        <string id="BEChampionDataErrorTitle" text="داده‌های قهرمان بارگذاری نشد"/>
         <string id="BECitizensToNobilityRateLine" text="شهروندان به اشرافیت: {PERCENT}%"/>
         <string id="BECivilizationContributionLevelLine" text="{NAME} (سطح {LEVEL}): +{VALUE}"/>
         <string id="BECivilizationContributionLine" text="{NAME}: +{VALUE}"/>
@@ -251,7 +251,7 @@
         <string id="BEExternalSavePreflightOk" text="تأیید"/>
         <string id="BEExternalSavePreparationFailedText" text="داده‌های جمعیت و مذهب نمی‌توانستند قبل از ذخیره آماده شوند. ذخیره بازی ادامه خواهد یافت، اما داده سفارشی ممکن است به آخرین عکس فوری خارجی معتبر قبلی بازگردد."/>
         <string id="BEExternalSavePreparationFailedTitle" text="آماده‌سازی داده سفارشی شکست خورد"/>
-        <string id="BEExternalSaveUnavailableText" text=":همه عکس‌های فوری خارجی همان جایگاه در دسترس نیستند و محموله بازیابی حداقلی جاسازی‌شده در این .sav قابل اعتماد نیست. دلیل فنی"/>
+        <string id="BEExternalSaveUnavailableText" text="هیچ‌کدوم از نسخه‌های پشتیبان خارجی این جایگاه ذخیره در دسترس نیستن و دادهٔ بازیابیِ حداقلی داخل فایل .sav هم قابل اعتماد نیست. دلیل فنی هم مشخص نشده."/>
         <string id="BEExternalSaveUnavailableTitle" text="داده ذخیره خارجی در دسترس نیست"/>
         <string id="BEExternalSaveWarningOk" text="تأیید"/>
         <string id="BEExternalSaveWriteFailedText" text="عکس فوری خارجی جمعیت و مذهب نمی‌توانست نوشته شود. ذخیره بازی ادامه خواهد یافت، اما داده سفارشی ممکن است به آخرین عکس فوری خارجی معتبر قبلی بازگردد."/>
