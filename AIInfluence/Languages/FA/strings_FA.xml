@@ -1049,5 +1049,53 @@
     <string id="AIGroup_NPC_Attacks" text="{NPC_NAME} به شما حمله می‌کند!"/>
     <string id="AIGroup_NPC_Attacks_NPC" text="{ATTACKER_NAME} به {TARGET_NAME} حمله می‌کند!"/>
     <string id="AIGroup_Fight_Brawl" text="{ATTACKER_NAME} و {TARGET_NAME} با مشت به جان هم افتادند!"/>
+      <string id="AIGroup_Fight_BrawlPlayer" text="{NPC_NAME} با مشت به شما حمله می‌کند!"/>
+    <string id="AIGroup_Fight_Joins" text="{NPC_NAME} وارد نبرد می‌شود. طرف: {SIDE_NAME}."/>
+    <string id="AIGroup_Fight_BrawlWon" text="درگیری تن‌به‌تن تمام شد. برنده: {WINNER_NAME}، بازنده: {LOSER_NAME}."/>
+    <string id="AIGroup_Fight_BrawlStopped" text="درگیری تن‌به‌تن تمام شد؛ دیگران آن‌ها را از هم جدا کردند."/>
+    <string id="AIGroup_Fight_Captured" text="در نبرد بیهوش شدید. نگهبانان شما را گرفتند و به سیاه‌چال {JAIL} انداختند. افرادتان اسیر یا پراکنده شدند."/>
+    <string id="AIGroup_Surrender_Captured" text="به نگهبانان تسلیم شدید. شما را به سیاه‌چال {JAIL} بردند. افرادتان اسیر یا پراکنده شدند."/>
+    <string id="AIGroup_Detained" text="نگهبانان شما را بازداشت کرده‌اند: تسلیم شوید، توضیح بدهید یا مقاومت کنید."/>
+    <string id="AIGroup_TakenAway" text="نگهبانان شما را به سیاه‌چال می‌برند."/>
+    <string id="AIGroup_Escape_LeftBehind" text="{COUNT} نفر از افرادتان نتوانستند همراه شما فرار کنند و در سیاه‌چال {SETTLEMENT} زندانی شدند."/>
+    <string id="AIGroup_Released" text="نگهبانان شما را آزاد می‌کنند."/>
+    <string id="AIGroup_Arrest_CannotLeave" text="در بازداشت هستید؛ نمی‌توانید همین‌طور آزادانه بروید."/>
+    <string id="AIGroup_Arrest_CannotLeaveOutside" text="در بازداشت هستید؛ نمی‌توانید همین‌طور آزادانه بروید. از مرز نقشه فرار کنید."/>
+    <string id="AIGroup_Arrest_CannotEnter" text="در بازداشت هستید؛ نگهبانان اجازه نمی‌دهند وارد آنجا شوید."/>
+    <string id="AIGroup_Arrest_GuardNear" text="نگهبان پشت سرتان است؛ نمی‌توانید فرار کنید!"/>
+    <string id="AIGroup_Arrest_ChasedOut" text="نگهبانان به دنبالتان می‌دوند!"/>
+    <string id="AIGroup_Arrest_Escaped" text="از دست نگهبانان گریختید و پیش از رسیدن تعقیب‌کنندگان از سکونتگاه {SETTLEMENT} خارج شدید."/>
+    <string id="AIGroup_Verdict_Title" text="دادگاه: {JUDGE}"/>
+    <string id="AIGroup_Verdict_Crime" text="سابقهٔ جرم شما نزد جناح {FACTION} به‌اندازهٔ {CRIME} افزایش یافت."/>
+    <string id="AIGroup_Verdict_None" text="{JUDGE} شما را تحت پیگرد قرار نمی‌دهد."/>
+    <string id="AIInfluence_Letter_InDungeon" text="در سیاه‌چال هستید و نمی‌توانید نامه بفرستید."/>
+    <string id="AIInfluence_Letter_InCaptivity" text="اسیر هستید و نمی‌توانید نامه بفرستید."/>
+    <string id="AIGroup_Verdict_Close" text="بستن"/>
+    <string id="AIGroup_Verdict_Release" text="از سیاه‌چال آزاد خواهید شد."/>
+    <string id="AIGroup_Escape_Chance" text="شب‌هنگام، نگهبان کنار در سلولتان چرتش برده و چفت قدیمی در هم کمی شل شده است. می‌توانید برای فرار از سیاه‌چال {JAIL} تلاش کنید. اگر نگهبانان دستگیرتان کنند، دادگاه ({JUDGE}) دوباره محاکمه‌تان خواهد کرد. پس از این تلاش، {LEFT} بار دیگر فرصت خواهید داشت."/>
+    <string id="AIGroup_Escape_Try" text="تلاش برای فرار (احتمال موفقیت: {AIGROUP_ESCAPE_ODDS}٪)"/>
+    <string id="AIGroup_Escape_Stay" text="در سلول بمانید"/>
+    <string id="AIGroup_Escape_Success" text="از کنار نگهبان خواب‌آلود می‌لغزید، از پله‌ها بالا می‌روید و از سیاه‌چال {JAIL} می‌گریزید. تا صبح از دیوارهای آن دور شده‌اید، اما دادگاه ({JUDGE}) از فرارتان باخبر خواهد شد."/>
+    <string id="AIGroup_Escape_Caught" text="فقط تا پله‌ها پیش می‌روید که نگهبانان شما را می‌گیرند. کتکتان می‌زنند و دوباره به سلول سیاه‌چال {JAIL} می‌اندازند. به‌خاطر این کار، دادگاه ({JUDGE}) دوباره محاکمه‌تان خواهد کرد."/>
+    <string id="AIGroup_Verdict_Prison" text="برای مدت {DAYS} روز در سیاه‌چال {JAIL} زندانی خواهید ماند."/>
+    <string id="AIGroup_Verdict_Execution" text="به مرگ محکوم شده‌اید."/>
+    <string id="AIGroup_Verdict_TheLord" text="صاحب سکونتگاه"/>
+    <string id="AIGroup_Verdict_ReleasedMenu" text="طبق حکم دادگاه ({JUDGE})، نگهبانان در سلول را باز می‌کنند و شما را از سیاه‌چال {JAIL} بیرون می‌آورند."/>
+    <string id="AIGroup_Sentence_Served" text="مدت زندان شما در سیاه‌چال {JAIL} به پایان رسیده است ({DAYS} روز). طبق حکم دادگاه ({JUDGE})، نگهبانان در سلول را باز می‌کنند و آزادتان می‌کنند."/>
+    <string id="AIGroup_Verdict_ExecutionMenu" text="سپیده‌دم نگهبانان به سراغتان می‌آیند. دادگاه ({JUDGE}) شما را به مرگ محکوم کرده و حکم در برابر چشم اهالی {JAIL} اجرا می‌شود."/>
+    <string id="AIGroup_Fight_Carried" text="در نبرد بیهوش شدید، اما افرادتان پیش از آنکه نگهبانان شما را بگیرند، از سکونتگاه {SETTLEMENT} بیرون بردند."/>
+    <string id="AIGroup_Fight_Escaped" text="از نبرد گریختید و پیش از رسیدن تعقیب‌کنندگان از سکونتگاه {SETTLEMENT} خارج شدید."/>
+    <string id="AIGroup_Fight_ChasedOut" text="{NPC_NAME} به دنبالتان می‌دود!"/>
+    <string id="AIGroup_Fight_ChasedOutMany" text="تعقیب‌کنندگان به دنبالتان می‌دوند!"/>
+    <string id="AIGroup_Fight_SoldiersWait" text="سربازانتان کنار ایستاده‌اند و دخالت نمی‌کنند. CTRL+X را بزنید تا وارد نبرد شوند."/>
+    <string id="AIGroup_Fight_SoldiersIn" text="سربازانتان وارد نبرد می‌شوند!"/>
+    <string id="AIGroup_Fight_SoldiersAttacked" text="به سربازانتان حمله شده است؛ آن‌ها وارد نبرد می‌شوند!"/>
+    <string id="AIGroup_Village_WhenYouLeave" text="این کار به‌محض خروج شما از روستا انجام می‌شود."/>
+    <string id="AIGroup_Fight_Act_Attack" text="{NPC_NAME} حمله می‌کند: {SIDE_NAME}!"/>
+    <string id="AIGroup_Fight_Act_Join" text="{NPC_NAME} به طرف دیگر می‌پیوندد: {SIDE_NAME}!"/>
+    <string id="AIGroup_Fight_Act_Yield" text="{NPC_NAME} تسلیم می‌شود!"/>
+    <string id="AIGroup_Fight_Act_StandDown" text="{NPC_NAME} سلاحش را پایین می‌آورد."/>
+    <string id="AIGroup_Fight_Act_Flee" text="{NPC_NAME} فرار می‌کند!"/>
+    <string id="AIGroup_Fight_Act_Spare" text="{NPC_NAME} از جان شما می‌گذرد."/>
   </strings>
 </base>
