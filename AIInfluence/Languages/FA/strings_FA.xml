@@ -1197,5 +1197,56 @@
     <string id="AIInfluence_Action_AcceptPeace" text="{SOURCE} با {TARGETS} صلح می‌کند"/>
     <string id="AIInfluence_Action_ProposePeaceTerms" text="{SOURCE} به {TARGETS} پیشنهاد صلح می‌دهد، به‌شرط آنکه آن‌ها این موارد را بپردازند: {TERMS}"/>
     <string id="AIInfluence_Action_AcceptPeaceTerms" text="{SOURCE} با {TARGETS} صلح می‌کند و این موارد را می‌پردازد: {TERMS}"/>
+      <string id="AIInfluence_Action_DemandReparationsAmount" text="{SOURCE} از {TARGETS} غرامت جنگی می‌خواهد: {TERMS}"/>
+    <string id="AIInfluence_Action_DemandTributeAmount" text="{SOURCE} از {TARGETS} خراج می‌خواهد: {TERMS}"/>
+    <string id="AIInfluence_Terms_Reparations" text="{GOLD} دینار، یک‌جا"/>
+    <string id="AIInfluence_Terms_Tribute" text="روزانه {GOLD} دینار به‌مدت {DAYS} روز"/>
+    <string id="AIInfluence_Action_RejectPeace" text="{SOURCE} پیشنهاد صلح با {TARGETS} را رد می‌کند."/>
+    <string id="AIInfluence_Action_ProposeAlliance" text="{SOURCE} به {TARGETS} پیشنهاد اتحاد می‌دهد."/>
+    <string id="AIInfluence_Action_AcceptAlliance" text="{SOURCE} پیشنهاد اتحاد با {TARGETS} را می‌پذیرد."/>
+    <string id="AIInfluence_Action_RejectAlliance" text="{SOURCE} اتحاد با {TARGETS} را رد می‌کند."/>
+    <string id="AIInfluence_Action_BreakAlliance" text="{SOURCE} اتحاد خود را با {TARGETS} برهم می‌زند."/>
+    <string id="AIInfluence_Action_ProposeTrade" text="{SOURCE} به {TARGETS} پیشنهاد پیمان تجاری می‌دهد."/>
+    <string id="AIInfluence_Action_AcceptTrade" text="{SOURCE} پیمان تجاری با {TARGETS} را می‌پذیرد."/>
+    <string id="AIInfluence_Action_RejectTrade" text="{SOURCE} پیمان تجاری با {TARGETS} را رد می‌کند."/>
+    <string id="AIInfluence_Action_EndTrade" text="{SOURCE} پیمان تجاری خود را با {TARGETS} پایان می‌دهد."/>
+    <string id="AIInfluence_Action_DemandTribute" text="{SOURCE} از {TARGETS} خراج می‌خواهد."/>
+    <string id="AIInfluence_Action_AcceptTribute" text="{SOURCE} به {TARGETS} خراج می‌پردازد."/>
+    <string id="AIInfluence_Action_RejectTribute" text="{SOURCE} از پرداخت خراج به {TARGETS} خودداری می‌کند."/>
+    <string id="AIInfluence_Action_EndTribute" text="{SOURCE} پرداخت خراج به {TARGETS} را متوقف می‌کند."/>
+    <string id="AIInfluence_Action_DemandReparations" text="{SOURCE} از {TARGETS} غرامت جنگی می‌خواهد."/>
+    <string id="AIInfluence_Action_AcceptReparations" text="{SOURCE} به {TARGETS} غرامت جنگی می‌پردازد."/>
+    <string id="AIInfluence_Action_RejectReparations" text="{SOURCE} از پرداخت غرامت جنگی به {TARGETS} خودداری می‌کند."/>
+    <string id="AIInfluence_Action_TransferTerritory" text="{SOURCE} سرزمینی را به {TARGETS} واگذار می‌کند."/>
+    <string id="AIInfluence_Action_DemandTerritory" text="{SOURCE} از {TARGETS} درخواست واگذاری سرزمین می‌کند."/>
+    <string id="AIInfluence_Action_RejectTerritory" text="{SOURCE} درخواست واگذاری سرزمین از سوی {TARGETS} را رد می‌کند."/>
+    <string id="AIInfluence_Action_DemandRelease" text="{SOURCE} از {TARGETS} می‌خواهد لردهای اسیرش را آزاد کنند."/>
+    <string id="AIInfluence_Action_ReleasePrisoners" text="{SOURCE} لردهای اسیر {TARGETS} را آزاد می‌کند."/>
+    <string id="AIInfluence_Action_RejectRelease" text="{SOURCE} از آزادکردن لردهای اسیر {TARGETS} خودداری می‌کند."/>
+    <string id="AIInfluence_Diplomacy_ReleasedLords" text="{KINGDOM} لردهای اسیر {TARGET} را آزاد می‌کند: {NAMES}."/>
+    <string id="AIInfluence_Action_ExpelClan" text="{SOURCE} خاندان {TARGETS} را از پادشاهی اخراج می‌کند."/>
+    <string id="AIInfluence_Action_QuarantineSettlement" text="{SOURCE} سکونتگاه {SETTLEMENT} را به‌مدت {DAYS} روز قرنطینه می‌کند."/>
+    <string id="AIInfluence_Action_GrantFief" text="{SOURCE} ملکی را به خاندان {TARGETS} واگذار می‌کند."/>
+    <string id="AIInfluence_Action_GrantFiefSettlement" text="{SOURCE} سکونتگاه {SETTLEMENT} را به خاندان {CLAN} واگذار می‌کند."/>
+    <string id="AIInfluence_Action_ConfiscateFief" text="{SOURCE} ملک {TARGETS} را پس می‌گیرد."/>
+    <string id="AIInfluence_Action_DeclareWarOnClan" text="{SOURCE} به خاندان {TARGETS} اعلان جنگ می‌کند."/>
+    <string id="AIInfluence_Action_MakePeaceWithClan" text="{SOURCE} با خاندان {TARGETS} صلح می‌کند."/>
+    <string id="AIInfluence_Action_LiftQuarantine" text="{SOURCE} قرنطینهٔ {TARGETS} را لغو می‌کند."/>
+    <string id="AIInfluence_ReasonHeader" text="دلیل:"/>
+    <string id="AIInfluence_EconomicEffect_Scope_AllSettlements" text="همهٔ سکونتگاه‌ها"/>
+    <string id="AIInfluence_EconomicEffect_Scope_Towns" text="شهرها"/>
+    <string id="AIInfluence_EconomicEffect_Scope_Castles" text="قلعه‌ها"/>
+    <string id="AIInfluence_EconomicEffect_Scope_Villages" text="روستاها"/>
+    <string id="AIInfluence_EconomicEffect_ProsperityDelta" text="رونق: {VALUE}"/>
+    <string id="AIInfluence_EconomicEffect_ProsperityDeltaPerDay" text="رونق: روزانه {VALUE} به‌مدت {DAYS} روز"/>
+    <string id="AIInfluence_EconomicEffect_FoodDelta" text="آذوقه: {VALUE}"/>
+    <string id="AIInfluence_EconomicEffect_FoodDeltaPerDay" text="آذوقه: روزانه {VALUE} به‌مدت {DAYS} روز"/>
+    <string id="AIInfluence_EconomicEffect_SecurityDelta" text="امنیت: {VALUE}"/>
+    <string id="AIInfluence_EconomicEffect_SecurityDeltaPerDay" text="امنیت: روزانه {VALUE} به‌مدت {DAYS} روز"/>
+    <string id="AIInfluence_EconomicEffect_LoyaltyDelta" text="وفاداری: {VALUE}"/>
+    <string id="AIInfluence_EconomicEffect_LoyaltyDeltaPerDay" text="وفاداری: روزانه {VALUE} به‌مدت {DAYS} روز"/>
+    <string id="AIInfluence_EconomicEffect_IncomeMultiplier" text="درآمد: {VALUE}٪"/>
+    <string id="AIInfluence_EconomicEffect_MarketPriceRose" text="قیمت {CATEGORY} به‌اندازهٔ {PERCENT}٪ افزایش یافت"/>
+    <string id="AIInfluence_EconomicEffect_MarketPriceFell" text="قیمت {CATEGORY} به‌اندازهٔ {PERCENT}٪ کاهش یافت"/>
   </strings>
 </base>
