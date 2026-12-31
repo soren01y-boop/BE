@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="فارسی" />
+  </tags>
+  <strings>
+    <string id="AIInfluence_Settings" text="تنظیمات AI Influence" />
+    <string id="AIInfluence_Group_Community" text="انجمن و پشتیبانی" />
+    <string id="AIInfluence_JoinDiscord" text="Discord ـ پشتیبانی و انجمن" />
+    <string id="AIInfluence_JoinDiscord_Button" text="باز کردن Discord" />
+    <string id="AIInfluence_JoinDiscord_Content" text="پیوستن به Discord" />
+    <string id="AIInfluence_JoinDiscord_Hint" text="برای دریافت پشتیبانی، خبرهای به‌روزرسانی و گفت‌وگو با بقیه کاربران، به سرور Discord ما بپیوندید." />
+    <string id="AIInfluence_OpenBoosty" text="حمایت در Boosty" />
+    <string id="AIInfluence_OpenBoosty_Button" text="باز کردن Boosty" />
+    <string id="AIInfluence_OpenBoosty_Content" text="باز کردن صفحه Boosty" />
+    <string id="AIInfluence_OpenBoosty_Hint" text="صفحه حمایت از مود AI Influence در Boosty را در مرورگر باز می‌کند." />
+    <string id="AIInfluence_OpenAfdian" text="حمایت در Afdian" />
+    <string id="AIInfluence_OpenAfdian_Button" text="باز کردن Afdian" />
+    <string id="AIInfluence_OpenAfdian_Content" text="باز کردن صفحه Afdian" />
+    <string id="AIInfluence_OpenAfdian_Hint" text="صفحه حمایت از مود AI Influence در Afdian را در مرورگر باز می‌کند." />
+    <string id="AIInfluence_Group_General" text="تنظیمات عمومی" />
+    <string id="AIInfluence_EnableModification" text="فعال‌سازی مود" />
+    <string id="AIInfluence_EnableModification_Hint" text="قابلیت‌های مود AI Influence را روشن یا خاموش می‌کند." />
+    <string id="AIInfluence_EnableNearbyNPCInitialization" text="آماده‌سازی NPCهای اطراف بازیکن" />
+    <string id="AIInfluence_EnableNearbyNPCInitialization_Hint" text="هر دو ساعت، NPCهای نزدیک بازیکن را به‌طور خودکار آماده‌سازی می‌کند." />
+    <string id="AIInfluence_EnableDebugLogging" text="فعال‌سازی ثبت گزارش اشکال‌زدایی" />
+    <string id="AIInfluence_EnableDebugLogging_Hint" text="پیام‌های اشکال‌زدایی را در یک فایل ذخیره می‌کند." />
+    <string id="AIInfluence_ShowFpsDebugOverlay" text="نمایش اطلاعات اشکال‌زدایی FPS" />
+    <string id="AIInfluence_ShowFpsDebugOverlay_Hint" text="FPS، میزان فشار وصله‌های Harmony و tick/update را نمایش می‌دهد. حتی اگر مود در MCM خاموش باشد هم کار می‌کند." />
+    <string id="AIInfluence_ResetFpsPeaks" text="بازنشانی بیشترین مقدار FPS" />
+    <string id="AIInfluence_ResetFpsPeaks_Hint" text="بیشترین میزان فشار ثبت‌شده در نمایشگر اشکال‌زدایی FPS را پاک می‌کند." />
+    <string id="AIInfluence_ContentEditorPort" text="درگاه ویرایشگر محتوا" />
+    <string id="AIInfluence_ContentEditorPort_Hint" text="درگاه localhost که ویرایشگر محتوای داخل بازی از آن استفاده می‌کند." />
+    <string id="AIInfluence_ContentEditor_MenuItem" text="تنظیمات AI Influence" />
+    <string id="AIInfluence_ContentEditor_Title" text="تنظیمات AI Influence" />
+    <string id="AIInfluence_ContentEditor_Description" text="ویرایشگر محتوا روی localhost اجرا شده و باید داخل همین پنجره بازی نمایش داده شود." />
+    <string id="AIInfluence_ContentEditor_BrowserPlaceholder" text="در حال راه‌اندازی WebView2 داخلی..." />
+    <string id="AIInfluence_ContentEditor_ServerRunning" text="سرور محلی فعال است" />
+    <string id="AIInfluence_ContentEditor_ServerStopped" text="سرور محلی اجرا نمی‌شود" />
+    <string id="AIInfluence_ContentEditor_DisabledMod" text="اول AI Influence را در MCM فعال کنید." />
+    <string id="AIInfluence_ContentEditor_DisabledNoCampaign" text="ویرایشگر محتوا فقط هنگام فعال بودن کارزار در دسترس است." />
+    <string id="AIInfluence_ContentEditor_DisabledConversation" text="هنگام گفت‌وگو روی نقشه، ویرایشگر محتوا در دسترس نیست." />
+    <string id="AIInfluence_WebUi_ExclusiveFullscreenBlocked" text="رابط وب فقط در حالت پنجره‌ای یا تمام‌صفحه بدون حاشیه در دسترس است. حالت نمایش را از تنظیمات تصویر عوض کنید و دوباره امتحان کنید." />
+    <string id="AIInfluence_WebUi_RuntimeMissing" text="برای این پنجره به Microsoft Edge WebView2 نیاز است، اما روی رایانه شما نصب نشده." />
+    <string id="AIInfluence_WebUi_LoaderMissing" text="فایل WebView2Loader.dll مود پیدا نشد (bin\Win64_Shipping_Client\runtimes\win-x64\native). کل AI Influence را همراه با همه پوشه‌هایش دوباره نصب کنید." />
+    <string id="AIInfluence_WebUi_RuntimeTitle" text="Microsoft Edge WebView2 لازم است" />
+    <string id="AIInfluence_WebUi_RuntimeBody" text="پنجره‌های مود (دفتر خاطرات، گزارش رویدادهای جهان و ویرایشگر محتوا) با Microsoft Edge WebView2 نمایش داده می‌شوند. این برنامه روی رایانه شما نصب نیست.&amp;#xA;&amp;#xA;همین حالا نصبش کنیم؟ مود نصب‌کننده رسمی مایکروسافت را اجرا می‌کند تا WebView2 را از اینترنت دریافت کند. ممکن است ویندوز اجازه دسترسی بخواهد. پس از پایان نصب، پنجره را دوباره باز کنید؛ نیازی به راه‌اندازی دوباره بازی نیست." />
+    <string id="AIInfluence_WebUi_RuntimeInstall" text="نصب" />
+    <string id="AIInfluence_WebUi_RuntimeLater" text="فعلاً نه" />
+    <string id="AIInfluence_WebUi_RuntimeDownloading" text="در حال اجرای نصب‌کننده Microsoft Edge WebView2..." />
+    <string id="AIInfluence_WebUi_RuntimeInstalled" text="Microsoft Edge WebView2 نصب شد. پنجره را دوباره باز کنید." />
+    <string id="AIInfluence_WebUi_RuntimeInstallFailed" text="نصب خودکار Microsoft Edge WebView2 انجام نشد. صفحه دانلود آن در مرورگر باز می‌شود؛ Evergreen Bootstrapper را دانلود و نصب کنید، سپس پنجره را دوباره باز کنید." />
+    <string id="AIInfluence_WebUi_OpenedInBrowser" text="پنجره در مرورگرتان باز شد. با Alt+Tab به آن بروید." />
+    <string id="AIInfluence_WebUi_FallbackToBrowser" text="پنجره به‌دلیل خطای Microsoft Edge WebView2 روی بازی نمایش داده نشد. از این به بعد پنجره‌های مود در مرورگر باز می‌شوند؛ با Alt+Tab به مرورگر بروید. برای بازگشت به نمایش داخل بازی، فایل {FILE} را حذف کنید." />
+    <string id="AIInfluence_WebUi_BrowserOpenFailed" text="باز کردن مرورگر انجام نشد. این نشانی را خودتان در مرورگر باز کنید: {URL}" />
+    <string id="AIInfluence_CampaignOverlay_NavigationBlocked" text="این صفحه در حال حاضر در دسترس نیست." />
+    <string id="AIInfluence_Group_GroupAmbientConversations" text="گفت‌وگوهای گروهی و پس‌زمینه" />
+    <string id="AIInfluence_EnableGroupConversations" text="فعال‌سازی گفت‌وگوهای گروهی" />
+    <string id="AIInfluence_EnableGroupConversations_Hint" text="امکان گفت‌وگوی گروهی در مأموریت‌ها را با فشردن ALT+T در نزدیکی NPCها فراهم می‌کند." />
+    <string id="AIInfluence_GroupConversationSearchRadius" text="شعاع پیدا کردن اعضای گروه" />
+    <string id="AIInfluence_GroupConversationSearchRadius_Hint" text="NPCها تا چه فاصله‌ای از شما می‌توانند باشند تا بتوانید با آن‌ها صحبت کنید؛ یعنی کسانی که با نگاه یا نام انتخاب می‌کنید، در پنجره انتخاب ظاهر می‌شوند و دور هم جمع می‌شوند. فاصله از مسیر حرکت سنجیده می‌شود، پس کسی که یک طبقه بالاتر ایستاده نزدیک به حساب نمی‌آید. پیش‌فرض: ۵." />
+    <string id="AIInfluence_GroupConversationGraceRadius" text="شعاع حفظ گروه گفت‌وگو" />
+    <string id="AIInfluence_GroupConversationGraceRadius_Hint" text="تا چه فاصله‌ای می‌توانید از مرکز گفت‌وگو دور شوید و همچنان عضو آن بمانید. در گفت‌وگویی که خودتان شروع کرده‌اید، بقیه همراهتان می‌آیند و هرکس بیش از این فاصله عقب بماند، از گفت‌وگو خارج می‌شود. در گفت‌وگویی که به آن ملحق شده‌اید، با دور شدن به همین فاصله از آن خارج می‌شوید. باید از شعاع جست‌وجو بیشتر باشد. پیش‌فرض: ۱۰." />
+    <string id="AIInfluence_GroupConversationMaxParticipants" text="حداکثر تعداد شرکت‌کنندگان گروه" />
+    <string id="AIInfluence_GroupConversationMaxParticipants_Hint" text="چند NPC را می‌توانید به گفت‌وگوی خود دعوت کنید؛ همین تعداد را می‌توان در پنجره انتخاب علامت زد و اگر پنجره خاموش باشد، فرمان صوتی همین تعداد از نزدیک‌ترین افراد را صدا می‌زند. یک جای دیگر هم برای کسی باقی می‌ماند که خودش به گفت‌وگو نزدیک شود یا وارد آن شود. پیش‌فرض: ۶." />
+    <string id="AIInfluence_GroupConversationSelectionWindow" text="انتخاب هم‌صحبت‌ها در پنجره" />
+    <string id="AIInfluence_GroupConversationSelectionWindow_Hint" text="خاموش: با ALT+T یا فرمان صوتی، NPCای که به او نگاه می‌کنید (یا از قبل با او حرف می‌زنید یا نامش را می‌گویید) مخاطب قرار می‌گیرد و فقط او پاسخ می‌دهد. روشن: با ALT+T اول پنجره انتخاب شرکت‌کنندگان باز می‌شود و فرمان صوتی همه افراد نزدیک را خطاب قرار می‌دهد. پیش‌فرض: خاموش." />
+    <string id="AIInfluence_EnableConversationIntervention" text="اجازه دخالت دیگران در گفت‌وگو" />
+    <string id="AIInfluence_EnableConversationIntervention_Hint" text="بعد از هر جمله، هوش مصنوعی تصمیم می‌گیرد نفر بعدی چه کسی باشد. اگر این گزینه روشن باشد، ممکن است فردی نزدیک را که جمله را شنیده و دلیلی برای دخالت دارد انتخاب کند؛ او نزدیک می‌شود و وارد گفت‌وگو می‌شود. اگر خاموش باشد، فقط کسانی پاسخ می‌دهند که از قبل در گفت‌وگو هستند. درخواست اضافی ایجاد نمی‌کند. پیش‌فرض: روشن." />
+    <string id="AIInfluence_MaxConversationsAtOnce" text="حداکثر گفت‌وگوهای هم‌زمان" />
+    <string id="AIInfluence_MaxConversationsAtOnce_Hint" text="حداکثر چند گروه گفت‌وگو می‌توانند هم‌زمان در یک صحنه فعال باشند؛ گفت‌وگویی که خودتان در آن هستید هم حساب می‌شود. وقتی ظرفیت پر شود، NPCها گفت‌وگوهای پس‌زمینه جدیدی شروع نمی‌کنند تا یکی تمام شود؛ اما شما همیشه می‌توانید گفت‌وگوی خودتان را شروع کنید یا به گفت‌وگوهای در جریان نزدیک شوید. هر گروه درخواست‌های جداگانه‌ای به هوش مصنوعی می‌فرستد، پس تعداد بیشتر فشار بیشتری ایجاد می‌کند. پیش‌فرض: ۲." />
+    <string id="AIInfluence_SilentLinePause" text="مکث بین جمله‌های بدون صدا" />
+    <string id="AIInfluence_SilentLinePause_Hint" text="فقط وقتی جمله با صدا خوانده نمی‌شود (TTS خاموش است): گفت‌وگو پس از نمایش جمله چند ثانیه صبر می‌کند تا نفر بعدی حرف بزند و فرصت خواندن و پاسخ دادن داشته باشید. اگر شروع به تایپ کنید، گفت‌وگو مثل قبل فوراً متوقف می‌شود. از ۳ تا ۲۵ ثانیه. پیش‌فرض: ۷." />
+    <string id="AIInfluence_Group_SettlementBattles" text="نبردهای داخل سکونتگاه" />
+    <string id="AIInfluence_SettlementBattleMaxFighters" text="حداکثر تعداد جنگجویان در صحنه" />
+    <string id="AIInfluence_SettlementBattleMaxFighters_Hint" text="حداکثر تعداد افرادی که می‌توانند هم‌زمان در یک صحنه از سکونتگاه بجنگند؛ مجموع همه طرف‌ها، از جمله مردم شهر، نگهبانان، افراد لردها و سربازان شما. با رسیدن به این عدد، نیروی کمکی دیگری وارد نمی‌شود. مقدارهای بالاتر صحنه را شلوغ‌تر می‌کنند، اما نرخ فریم را پایین می‌آورند. پیش‌فرض: ۱۵۰." />
+    <string id="AIInfluence_SettlementBattleMaxGuards" text="حداکثر نگهبانان خیابان" />
+    <string id="AIInfluence_SettlementBattleMaxGuards_Hint" text="حداکثر تعداد نگهبانان (در روستا، شبه‌نظامیان) که می‌توانند هم‌زمان در نبرد خیابانی حضور داشته باشند. آن‌ها به‌صورت موجی از پادگان واقعی می‌آیند و هر نگهبان کشته‌شده از پادگان کم می‌شود. مقدار ۰ یعنی هیچ نگهبانی وارد نمی‌شود. پیش‌فرض: ۴۰." />
+    <string id="AIInfluence_SettlementBattleIndoorPerSide" text="نیروی کمکی هر طرف در فضای داخلی" />
+    <string id="AIInfluence_SettlementBattleIndoorPerSide_Hint" text="میخانه، تالار لرد یا سیاه‌چال فضای کمی دارد؛ این تعداد نگهبان یا جنگجوی همراه از هر طرف می‌توانند از در وارد شوند. پیش‌فرض: ۵." />
+    <string id="AIInfluence_SettlementBattleGuardDelayScale" text="ضریب تأخیر رسیدن نگهبانان" />
+    <string id="AIInfluence_SettlementBattleGuardDelayScale_Hint" text="ضریب مدت زمانی که نگهبانان برای رسیدن به محل سر و صدا نیاز دارند. تأخیر پایه به مکان بستگی دارد (خیابان ۲۰ ثانیه، میخانه ۳۰، تالار لرد ۵، حیاط قلعه ۱۰ و روستا ۱۵ ثانیه) و در جاهای امن‌تر کمتر است. هنگام اعلام خطر، نگهبانان تقریباً فوراً می‌رسند. پیش‌فرض: ۱٫۰." />
+    <string id="AIInfluence_SettlementBattleLordsFromMap" text="ورود لردها از نقشه" />
+    <string id="AIInfluence_SettlementBattleLordsFromMap_Hint" text="در نبردهای مسلحانه، لردهایی که گروهشان نزدیک سکونتگاه است ممکن است از ماجرا باخبر شوند و به تصمیم هوش مصنوعی همراه افرادشان وارد شوند: پس از ۶۰ ثانیه به‌علاوه ۲۰ ثانیه برای هر واحد فاصله، گروهشان کنار دروازه می‌ایستد و سربازان وارد نبرد می‌شوند. پیش‌فرض: روشن." />
+    <string id="AIInfluence_VerdictAllowExecution" text="دادگاه می‌تواند حکم اعدام بدهد" />
+    <string id="AIInfluence_VerdictAllowExecution_Hint" text="پس از دستگیری یا نبرد در سکونتگاه، صاحب آن درباره شما حکم می‌دهد. اگر در سیاه‌چال او باشید، سرنوشتتان را تعیین می‌کند: آزادی، چند روز زندان یا در صورت فعال بودن این گزینه اعدام. پس از اعدام، بازی مثل مرگ شما در نبرد ادامه پیدا می‌کند. اگر خاموش باشد، شدیدترین مجازات زندان است. پیش‌فرض: روشن." />
+    <string id="AIInfluence_VerdictPrisonMinDays" text="حداقل مدت زندان" />
+    <string id="AIInfluence_VerdictPrisonMinDays_Hint" text="اگر صاحب سکونتگاه شما را به زندان محکوم کند، مدت زندان نمی‌تواند کمتر از این تعداد روز باشد. پیش‌فرض: ۱." />
+    <string id="AIInfluence_VerdictPrisonMaxDays" text="حداکثر مدت زندان" />
+    <string id="AIInfluence_VerdictPrisonMaxDays_Hint" text="مدت زندان نمی‌تواند بیشتر از این تعداد روز باشد. اگر اعدام غیرفعال باشد، به‌جای اعدام همین مدت زندان در نظر گرفته می‌شود. پیش‌فرض: ۲۰." />
+    <string id="AIInfluence_VerdictEscapeChance" text="شانس روزانه فرصت فرار (%)" />
+    <string id="AIInfluence_VerdictEscapeChance_Hint" text="تا وقتی دوران زندانتان را می‌گذرانید، هر روز با این احتمال فرصتی برای فرار پیش می‌آید. تصمیم با شماست که خطر کنید یا نه؛ موفقیت به مهارت «فریبکاری» بستگی دارد. اگر فرار کنید یا دستگیر شوید، صاحب سکونتگاه دوباره درباره‌تان حکم می‌دهد. مقدار ۰ یعنی هیچ فرصتی پیش نمی‌آید. پیش‌فرض: ۵." />
+    <string id="AIInfluence_VerdictEscapeAttempts" text="تعداد تلاش برای فرار در هر دوره زندان" />
+    <string id="AIInfluence_VerdictEscapeAttempts_Hint" text="در طول یک دوره زندان، چند بار می‌توانید برای فرار تلاش کنید. اگر تلاش ناموفق باشد و دوباره محکوم شوید، فرصت تازه‌ای برای تلاش دریافت نمی‌کنید. پیش‌فرض: ۲." />
+    <string id="AIInfluence_SettlementBattleMapLordRadius" text="شعاع دسترسی لردهای روی نقشه" />
+    <string id="AIInfluence_SettlementBattleMapLordRadius_Hint" text="گروه لرد تا چه فاصله‌ای از دروازه سکونتگاه (بر اساس واحدهای نقشه) می‌تواند باشد تا از نبرد باخبر شود و به آن بپیوندد. حداکثر چهار لرد نزدیک‌تر بررسی می‌شوند. پیش‌فرض: ۱۲." />
+    <string id="AIInfluence_Group_MapTalk" text="صحنه‌های گفت‌وگو روی نقشه" />
+    <string id="AIInfluence_EnableMapTalk" text="فعال‌سازی صحنه‌های گفت‌وگو روی نقشه" />
+    <string id="AIInfluence_EnableMapTalk_Hint" text="گفت‌وگوهای روی نقشه جهان می‌توانند در یک صحنه سه‌بعدی واقعی از محیط برگزار شوند؛ جایی که هر دو گروه روبه‌روی هم می‌ایستند. اگر خاموش باشد، صحنه‌ای باز نمی‌شود و گزینه «گفت‌وگو در صحنه» هم نمایش داده نمی‌شود. پیش‌فرض: روشن." />
+    <string id="AIInfluence_MapTalkAutoScene" text="باز کردن خودکار صحنه" />
+    <string id="AIInfluence_MapTalkAutoScene_Hint" text="روشن: هنگام روبه‌رو شدن با یک لرد روی نقشه، چه شما به سراغش بروید و چه دشمن به شما حمله کند، صحنه فوراً باز می‌شود. خاموش: گفت‌وگو به شکل معمول انجام می‌شود و می‌توانید از گزینه «گفت‌وگو در صحنه» وارد شوید. اگر در صحنه با دشمن روبه‌رو شوید، نتیجه همان‌جا مشخص می‌شود: نبرد، تسلیم یا آزاد کردن شما. اگر بدون تعیین تکلیف خارج شوید، به برخورد معمول روی نقشه برمی‌گردید. پیش‌فرض: روشن." />
+    <string id="AIInfluence_MapTalk_ExternalMod" text="مود جداگانه MapTalk نصب شده است. این صحنه‌ها حالا داخل AI Influence قرار دارند؛ MapTalk را حذف کنید، وگرنه صحنه‌های AI Influence خاموش می‌مانند." />
+    <string id="AIInfluence_MapTalk_TalkInScene" text="گفت‌وگو در صحنه [AI Influence]" />
+    <string id="AIInfluence_MapTalk_Unavailable" text="باز کردن صحنه در اینجا ممکن نیست." />
+    <string id="AIInfluence_MapTalk_OrdersOn" text="فرمان‌ها: روشن (F1 تا F7). کلید F12: آزادی عمل." />
+    <string id="AIInfluence_MapTalk_OrdersOff" text="آزادی عمل. کلید F12: صدور فرمان." />
+    <string id="AIInfluence_EnableAmbientNpcConversations" text="فعال‌سازی گفت‌وگوهای خودجوش NPCها" />
+    <string id="AIInfluence_EnableAmbientNpcConversations_Hint" text="به NPCهای نزدیک اجازه می‌دهد گاهی خودشان گفت‌وگوهای کوتاهی را با یکدیگر شروع کنند." />
+    <string id="AIInfluence_AmbientNpcConversationCheckInterval" text="فاصله بررسی گفت‌وگوهای پس‌زمینه" />
+    <string id="AIInfluence_AmbientNpcConversationCheckInterval_Hint" text="فاصله زمانی به ثانیه بین تلاش‌ها برای شروع یک گفت‌وگوی خودجوش میان NPCها. پیش‌فرض: ۴۵." />
+    <string id="AIInfluence_AmbientNpcConversationPlayerRadius" text="شعاع گفت‌وگوهای پس‌زمینه از بازیکن" />
+    <string id="AIInfluence_AmbientNpcConversationPlayerRadius_Hint" text="گفت‌وگوهای خودجوش و نزدیک شدن افراد به آن‌ها فقط در این فاصله از بازیکن رخ می‌دهد؛ هر دو هم‌صحبت، فردی که نزدیک می‌شود و خود گروه گفت‌وگو باید در این محدوده باشند. پیش‌فرض: ۳۰." />
+    <string id="AIInfluence_AmbientNpcConversationMaxExchanges" text="حداکثر تعداد نوبت‌های گفت‌وگوی پس‌زمینه" />
+    <string id="AIInfluence_AmbientNpcConversationMaxExchanges_Hint" text="بیشترین تعداد جمله در یک گفت‌وگوی خودجوش میان NPCها؛ البته اگر حرفی برای گفتن باقی نماند، ممکن است زودتر تمام شود. پیش‌فرض: ۱۰." />
+    <string id="AIInfluence_AmbientNpcConversationApproachDistance" text="فاصله لازم برای نزدیک شدن به گفت‌وگوی پس‌زمینه" />
+    <string id="AIInfluence_AmbientNpcConversationApproachDistance_Hint" text="فاصله‌ای که اگر دو NPC از هم کمتر داشته باشند، به‌اندازه کافی نزدیک محسوب می‌شوند تا گفت‌وگوی خودجوش را شروع کنند. پیش‌فرض: ۲٫۵." />
+    <string id="AIInfluence_AmbientNpcConversationPairCooldown" text="زمان انتظار بین گفت‌وگوهای پس‌زمینه" />
+    <string id="AIInfluence_AmbientNpcConversationPairCooldown_Hint" text="چند ثانیه پس از پایان یک گفت‌وگوی خودجوش باید بگذرد تا گفت‌وگوی تازه‌ای شروع شود. همان دو نفر تا مدتی پس از گفت‌وگو کمتر سراغ هم می‌روند. پیش‌فرض: ۱۸۰." />
+    <string id="AIInfluence_AmbientNpcConversationMaxMembers" text="حداکثر افراد در گروه گفت‌وگوی پس‌زمینه" />
+    <string id="AIInfluence_AmbientNpcConversationMaxMembers_Hint" text="چند نفر می‌توانند در یک گفت‌وگوی خودجوش NPCها حضور داشته باشند؛ دو نفری که گفت‌وگو را شروع کرده‌اند و کسانی که خودشان نزدیک می‌شوند، دعوت می‌شوند یا وسط حرف می‌پرند. کسی که در راه پیوستن است هم یک جایگاه را اشغال می‌کند. اگر شما به چنین گفت‌وگویی بپیوندید، محدودیت گفت‌وگوی خودتان اعمال می‌شود. پیش‌فرض: ۴." />
+    <string id="AIInfluence_Group_AIConfiguration" text="تنظیمات هوش مصنوعی" />
+    <string id="AIInfluence_AIModel" text="مدل هوش مصنوعی" />
+    <string id="AIInfluence_AIModel_Hint" text="مدل هوش مصنوعی مورد استفاده برای گفت‌وگوها را وارد کنید (مثلاً gpt-3.5-turbo یا gpt-4)." />
+    <string id="AIInfluence_ApiKey" text="کلید API سرویس OpenRouter" />
+    <string id="AIInfluence_ApiKey_Hint" text="کلید API سرویس OpenRouter را وارد کنید." />
+    <string id="AIInfluence_Group_Prompt" text="تنظیمات پرامپت" />
+    <string id="AIInfluence_Settings" text="تنظیمات AI Influence" />
+  </strings>
+</base>
