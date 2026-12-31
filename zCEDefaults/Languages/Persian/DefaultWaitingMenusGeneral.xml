@@ -4,7 +4,7 @@
     <tag language="English" />
   </tags>
   <strings>
-    <string id="DefaultWaitingMenusGeneral1" text="{?DAYS}شما به‌مدت {NUMBER_OF_DAYS} {?PLURAL}روز{?}روز{\?} است که در {PARTY_NAME} اسیر هستید.{?}شما در {PARTY_NAME} اسیر هستید.{\?}" />
+    <string id="DefaultWaitingMenusGeneral1" text="{?DAYS}شما به‌مدت {NUMBER_OF_DAYS} {?PLURAL}روز{?}روز{\?} است که {?ISCARAVAN}در گروه {PARTY_NAME}{?}وابسته به {PARTY_NAME}{\?} اسیر هستید.{?}شما در گروه {?ISCARAVAN}{PARTY_NAME}{?}وابسته به {PARTY_NAME}{\?} اسیر هستید.{\?}" />
     <string id="DefaultWaitingMenusGeneral2" text="{?DAYS}شما به‌مدت {NUMBER_OF_DAYS} {?PLURAL}روز{?}روز{\?} است که در {SETTLEMENT_NAME} زندانی هستید.{?}شما در {SETTLEMENT_NAME} زندانی هستید.{\?}&#xD;&#xA;&#xD;&#xA;انتظار در اسارت..." />
   </strings>
 </base>
