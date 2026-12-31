@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <NPCCharacters>
-	<NPCCharacter id="mapungubwe_lord_1_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Tavhuri Mavhula" age="54" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lord_1_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}تاوهوری ماوهولا" age="54" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -19,7 +19,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lord_2_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Kavhondo" age="51" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lord_2_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}کاوهوندو" age="51" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -38,7 +38,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lord_3_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Mavhango" age="50" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lord_3_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}ماوهانگو" age="50" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -57,7 +57,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lord_4_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Dambwa" age="47" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lord_4_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}دامبوا" age="47" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -76,7 +76,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lord_5_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Muthudi" age="52" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lord_5_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}موتودی" age="52" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -95,7 +95,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lord_6_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Raluvhimba" age="48" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lord_6_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}رالوهیمبا" age="48" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -114,7 +114,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_river_levy" default_group="Infantry" level="6" name="{=!}Riverland Levy" occupation="Soldier" is_basic_troop="true" culture="Culture.mapungubwe">
+	<NPCCharacter id="mapungubwe_river_levy" default_group="Infantry" level="6" name="{=!}سربازگیری سرزمین رودخانه" occupation="Soldier" is_basic_troop="true" culture="Culture.mapungubwe">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
 		</face>
@@ -149,7 +149,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_spearhand" default_group="Infantry" level="11" name="{=!}Trained Spearhand" occupation="Soldier" culture="Culture.mapungubwe">
+	<NPCCharacter id="mapungubwe_spearhand" default_group="Infantry" level="11" name="{=!}نیزه‌دار آموزش‌دیده" occupation="Soldier" culture="Culture.mapungubwe">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
 		</face>
@@ -184,7 +184,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_shielded_river_guard" default_group="Infantry" level="16" name="{=!}Shielded River Guard" occupation="Soldier" culture="Culture.mapungubwe">
+	<NPCCharacter id="mapungubwe_shielded_river_guard" default_group="Infantry" level="16" name="{=!}نگهبان سپردار رودخانه" occupation="Soldier" culture="Culture.mapungubwe">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
 		</face>
@@ -219,7 +219,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_hill_sentinel" default_group="Infantry" level="21" name="{=!}Hill Sentinel" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
+	<NPCCharacter id="mapungubwe_hill_sentinel" default_group="Infantry" level="21" name="{=!}دیده‌بان تپه" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
 		</face>
@@ -235,7 +235,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_river_scout" default_group="Ranged" level="11" name="{=!}River Scout" occupation="Soldier" culture="Culture.mapungubwe">
+	<NPCCharacter id="mapungubwe_river_scout" default_group="Ranged" level="11" name="{=!}دیده‌بان رودخانه" occupation="Soldier" culture="Culture.mapungubwe">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
 		</face>
@@ -267,7 +267,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_household_retainer" default_group="Infantry" level="21" name="{=!}Household Retainer" occupation="Soldier" culture="Culture.mapungubwe">
+	<NPCCharacter id="mapungubwe_household_retainer" default_group="Infantry" level="21" name="{=!}خدمتکار خاندان" occupation="Soldier" culture="Culture.mapungubwe">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
 		</face>
@@ -302,7 +302,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_elite_retainer" default_group="Infantry" level="26" name="{=!}Royal Court Guard" occupation="Soldier" culture="Culture.mapungubwe">
+	<NPCCharacter id="mapungubwe_elite_retainer" default_group="Infantry" level="26" name="{=!}نگهبان دربار شاهی" occupation="Soldier" culture="Culture.mapungubwe">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
 		</face>
@@ -335,7 +335,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lady_1_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_1_1_name}Nyadani" age="45" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lady_1_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_1_1_name}نیادانی" age="45" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
 		</face>
@@ -350,7 +350,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lord_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_1_2_name}Muthusi" age="26" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lord_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_1_2_name}موتوسی" age="26" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -365,7 +365,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lady_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_1_2_name}Tariro" age="22" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lady_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_1_2_name}تاریرو" age="22" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
 		</face>
@@ -380,7 +380,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lady_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_2_1_name}Vhuhosi" age="44" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lady_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_2_1_name}وهوسـی" age="44" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
 		</face>
@@ -395,7 +395,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lord_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_2_2_name}Makhubele" age="25" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lord_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_2_2_name}ماخوبله" age="25" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -410,7 +410,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lady_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_2_2_name}Nyamiti" age="21" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lady_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_2_2_name}نیامیتی" age="21" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
 		</face>
@@ -425,7 +425,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lady_3_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_3_1_name}Nyasha" age="43" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lady_3_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_3_1_name}نیاشا" age="43" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
 		</face>
@@ -440,7 +440,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lord_3_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_3_2_name}Nyalube" age="24" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lord_3_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_3_2_name}نیالوبه" age="24" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -455,7 +455,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lady_3_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_3_2_name}Nneka" age="20" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lady_3_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_3_2_name}ننکا" age="20" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
 		</face>
@@ -470,7 +470,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lady_4_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_4_1_name}Ndivhuwo" age="42" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lady_4_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_4_1_name}ندیوه‌وو" age="42" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
 		</face>
@@ -485,7 +485,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lord_4_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_4_2_name}Lushaka" age="23" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lord_4_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_4_2_name}لوشاکا" age="23" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -500,7 +500,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lady_4_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_4_2_name}Sefora" age="19" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lady_4_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_4_2_name}سفورا" age="19" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
 		</face>
@@ -515,7 +515,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lady_5_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_5_1_name}Tshifhiwa" age="41" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lady_5_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_5_1_name}تشیفیوا" age="41" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
 		</face>
@@ -530,7 +530,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lord_5_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_5_2_name}Tshivhase" age="22" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lord_5_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_5_2_name}تشیواسه" age="22" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -545,7 +545,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lady_5_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_5_2_name}Vhukoni" age="18" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lady_5_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_5_2_name}وهکونی" age="18" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
 		</face>
@@ -560,7 +560,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lady_6_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_6_1_name}Munyai" age="40" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lady_6_1" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_6_1_name}مون‌یای" age="40" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
 		</face>
@@ -575,7 +575,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lord_6_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_6_2_name}Dovhani" age="21" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lord_6_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lord_6_2_name}دووهانی" age="21" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -590,7 +590,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="mapungubwe_lady_6_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_6_2_name}Tshilidzi" age="18" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="mapungubwe_lady_6_2" skill_template="SkillSet.spc_tactician_skills" name="{=mapungubwe_lady_6_2_name}تشیلی‌دزی" age="18" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord" face_mesh_cache="true">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep" />
 		</face>
@@ -605,7 +605,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="be_temple_priest_mapungubwe" default_group="Infantry" name="{=BETemplePriestName}Priest" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+	<NPCCharacter id="be_temple_priest_mapungubwe" default_group="Infantry" name="{=BETemplePriestName}کاهن" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_deep" />
 		</face>
