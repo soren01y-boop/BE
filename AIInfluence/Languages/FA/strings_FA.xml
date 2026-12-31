@@ -1788,5 +1788,109 @@
     <string id="AIInfluence_Law_Enacted" text="{SOURCE} قانون «{NAME}» را می‌پذیرد" />
     <string id="AIInfluence_Law_Pending" text="{SOURCE}: قانون در حال آماده‌سازی است..." />
     <string id="AIInfluence_LawPolicyHint" text="این قانون با فرمان فرمانروا وضع شده است. فقط فرمانروا می‌تواند آن را با یک بیانیه دیپلماتیک لغو کند." />
+      <string id="AIInfluence_CompanionSelection_Title" text="انتخاب همراهان" />
+    <string id="AIInfluence_CompanionSelection_Description" text="انتخاب کنید کدام همراهان و اعضای خانواده از گروهتان همراه شما وارد این مکان شوند. کسانی که بازی از قبل در سکونتگاه مستقر کرده، در فهرست نمایش داده نمی‌شوند." />
+    <string id="AIInfluence_CompanionSelection_Affirmative" text="بردن افراد انتخاب‌شده" />
+    <string id="AIInfluence_CompanionSelection_Negative" text="تنها وارد شدن" />
+    <string id="AIInfluence_CompanionSelection_FollowHint" text="این همراه در حال حاضر شما را دنبال می‌کند، اما همچنان می‌توانید او را بیرون از این صحنه بگذارید." />
+    <string id="AIInfluence_Group_Rag" text="RAG تاریخچه گفت‌وگو" />
+    <string id="AIInfluence_EnableConversationRag" text="فعال‌سازی RAG تاریخچه" />
+    <string id="AIInfluence_EnableConversationRag_Hint" text="وقتی تاریخچه از «حداکثر طول تاریخچه گفت‌وگو» در تنظیمات پرامپت طولانی‌تر شود، بخش‌های مرتبط گفت‌وگوهای قدیمی‌تر در کنار پنجره پیام‌های اخیر به پرامپت اضافه می‌شوند. به بک‌اند گفت‌وگوی Player2 نیاز دارد؛ جست‌وجو بر اساس embeddingهای Player2 انجام می‌شود، بنابراین با تغییر بک‌اند این گزینه خودکار خاموش می‌شود." />
+    <string id="AIInfluence_Group_DeedsRag" text="RAG اقدام‌ها" />
+    <string id="AIInfluence_EnableDeedsRag" text="فعال‌سازی RAG اقدام‌ها" />
+    <string id="AIInfluence_EnableDeedsRag_Hint" text="فهرست اقدام‌های در دسترس NPCها طولانی است. اگر این گزینه روشن باشد، اقدام‌های روزمره (رابطه، اعتماد، علاقه عاشقانه، ترک محل و موارد مشابه) همیشه کامل نمایش داده می‌شوند؛ اما اقدام‌های کم‌کاربرد (انتقال کالا و سرباز، فرمان‌های نقشه، ارتش‌ها، امور پادشاهی، دوئل، ازدواج، مأموریت و نامه) فقط وقتی کامل نمایش داده می‌شوند که با موضوع پیام‌های اخیر گفت‌وگو ارتباط داشته باشند؛ در غیر این صورت وارد پرامپت نمی‌شوند. پرامپت کوتاه‌تر می‌شود و مدل کمتر اقدام‌های نامربوط را انتخاب می‌کند. اگر خاموش باشد، هر بار فهرست کامل چاپ می‌شود. فقط همراه با RAG تاریخچه و بک‌اند گفت‌وگوی Player2 کار می‌کند؛ جست‌وجو بر اساس embeddingهای Player2 است." />
+    <string id="AIInfluence_Group_MemoryTop" text="حافظه" />
+    <string id="AIInfluence_Group_RagTop" text="RAG" />
+    <string id="AIInfluence_DeedsRagMaxFields" text="حداکثر گروه اقدام کامل" />
+    <string id="AIInfluence_DeedsRagMaxFields_Hint" text="تعداد گروه‌های کم‌کاربرد اقدام (انتقال کالا و سرباز، فرمان‌های نقشه، ارتش، امور پادشاهی، دوئل، ازدواج، مأموریت و موارد مشابه) که جست‌وجو می‌تواند در هر نوبت به‌طور کامل نمایش دهد. فقط گروه‌هایی نمایش داده می‌شوند که به پیام‌های اخیر نزدیک باشند؛ بنابراین معمولاً هیچ‌کدام یا فقط یکی نمایش داده می‌شود. این مقدار سقف است. گروه‌های نمایش‌داده‌نشده وارد پرامپت نمی‌شوند. مقدار بیشتر پرامپت را طولانی‌تر می‌کند. پیش‌فرض: ۳." />
+    <string id="AIInfluence_RagTopK" text="تعداد بخش‌ها در پرامپت (Top-K)" />
+    <string id="AIInfluence_RagTopK_Hint" text="چند بخش مرتبط از گفت‌وگوهای قبلی در پرامپت قرار بگیرد. پیش‌فرض: ۵." />
+    <string id="AIInfluence_RagChunkSize" text="اندازه هر بخش (تعداد پیام‌ها)" />
+    <string id="AIInfluence_RagChunkSize_Hint" text="هنگام نمایه‌سازی، چند خط از گفت‌وگو در یک بخش ادغام شوند. پیش‌فرض: ۶." />
+    <string id="AIInfluence_RagEmbeddingDimensions" text="ابعاد embedding (Player2)" />
+    <string id="AIInfluence_RagEmbeddingDimensions_Hint" text="اندازه بردار embeddingهای Player2؛ مقدار ۰ یعنی اندازه اصلی مدل در لانچر. هم برای جست‌وجوی تاریخچه گفت‌وگو و هم انتخاب اقدام‌ها استفاده می‌شود. مقدار کمتر (مثلاً ۵۱۲) فضای دیسک کمتری می‌گیرد. با تغییر آن، نمایه‌سازی دوباره انجام می‌شود." />
+    <string id="AIInfluence_Group_DiplomacyRag" text="RAG دیپلماسی" />
+    <string id="AIInfluence_EnableDiplomacyRag" text="فعال‌سازی RAG دیپلماسی" />
+    <string id="AIInfluence_EnableDiplomacyRag_Hint" text="برای بیانیه‌های فرمانروایان و تولیدکننده رویدادهای جهان: فقط وضعیت‌های اخیر به‌طور کامل در خط زمانی نمایش داده می‌شوند و وضعیت‌های قدیمی‌تر از آرشیو جست‌وجو می‌شوند؛ بنابراین فرمانروایان و تولیدکننده رویدادها حتی مسائل منقضی‌شده را هم به یاد می‌آورند. اگر خاموش باشد، خط زمانی همه وضعیت‌های فعال را نشان می‌دهد و جست‌وجویی انجام نمی‌شود. به بک‌اند گفت‌وگوی Player2 نیاز دارد؛ جست‌وجو بر اساس embeddingهای Player2 است و با تغییر بک‌اند، این گزینه خودکار خاموش می‌شود." />
+    <string id="AIInfluence_DiplomacyChronologySituations" text="تعداد وضعیت‌ها در خط زمانی" />
+    <string id="AIInfluence_DiplomacyChronologySituations_Hint" text="چند وضعیت اخیر جهان همراه با همه بیانیه‌های مربوط به آن‌ها به‌طور کامل در اختیار فرمانروایان و تولیدکننده رویدادها قرار بگیرد. پیش‌فرض: ۵. «اخیر» بر اساس آخرین اظهار نظر درباره هر وضعیت سنجیده می‌شود؛ بنابراین موضوعی که هنوز درباره‌اش بحث می‌شود، در دید باقی می‌ماند. وضعیت‌های قدیمی‌تر از خط زمانی خارج و از آرشیو جست‌وجو می‌شوند. مثل «حداکثر طول تاریخچه گفت‌وگو» عمل می‌کند: مقدار کمتر، پرامپت کوتاه‌تر." />
+    <string id="AIInfluence_DiplomacyArchiveRecords" text="تعداد رکوردهای آرشیو" />
+    <string id="AIInfluence_DiplomacyArchiveRecords_Hint" text="چند رکورد قدیمی پس از خط زمانی با جست‌وجو به پرامپت اضافه شود. پیش‌فرض: ۳. هر رکورد یک وضعیت یا یک بیانیه فرمانرواست که دیگر در خط زمانی نیست؛ از جمله وضعیت‌هایی که مدت نمایششان تمام شده است. جست‌وجو رکوردهای مرتبط‌تر با موضوع فعلی را انتخاب می‌کند. در کارزار تازه، آرشیو برای نخستین بار در پس‌زمینه نمایه‌سازی می‌شود، بنابراین ممکن است پرامپت‌های اولیه بدون آن ارسال شوند." />
+    <string id="AIInfluence_Group_ActionRag" text="RAG اقدام‌ها" />
+    <string id="AIInfluence_EnableActionRag" text="فعال‌سازی RAG اقدام‌ها" />
+    <string id="AIInfluence_EnableActionRag_Hint" text="به‌جای فهرست کامل، فقط اقدام‌های مرتبط با موضوع فعلی گفت‌وگو را در پرامپت نمایش می‌دهد. اقدام‌های پایه (اجتماعی، عاشقانه و درگیری) همیشه دیده می‌شوند؛ فرمان‌های عملی، اقتصاد، اقدام‌های پادشاهی و مأموریت‌ها بر اساس ارتباط انتخاب می‌شوند و پس از تاریخچه گفت‌وگو می‌آیند. به بک‌اند گفت‌وگوی Player2 نیاز دارد؛ انتخاب بر اساس embeddingهای Player2 انجام می‌شود. با تغییر بک‌اند، این گزینه خودکار خاموش می‌شود و مثل قبل همه اقدام‌ها در ابتدای پرامپت فهرست می‌شوند." />
+    <string id="AIInfluence_ActionRagTopK" text="تعداد اقدام‌ها در پرامپت (Top-K)" />
+    <string id="AIInfluence_ActionRagTopK_Hint" text="چند اقدام «پنهان» و مرتبط در پرامپت گنجانده شود. پیش‌فرض: ۷. اقدام‌های پایه جزو این سقف نیستند." />
+    <string id="AIInfluence_RagPlayer2Only" text="RAG فقط با بک‌اند Player2 در دسترس است؛ جست‌وجوی معنایی به embeddingهای Player2 نیاز دارد. در تنظیمات API، «AI Backend» را روی Player2 بگذارید." />
+    <string id="AIInfluence_RagDisabledByBackend" text="تنظیمات RAG خاموش شدند: جست‌وجوی معنایی از embeddingهای Player2 استفاده می‌کند، اما بک‌اند گفت‌وگو دیگر Player2 نیست. تاریخچه گفت‌وگو و فهرست اقدام‌ها به‌طور کامل در پرامپت قرار می‌گیرند." />
+    <string id="AIInfluence_ScenePromotionFailed" text="تبدیل این ساکن به یک شخصیت دائمی انجام نشد. استخدام یا ازدواج به نتیجه نرسید." />
+    <string id="AIInfluence_NPCAction_Recruit" text="گروه {NPC_NAME} آماده پیوستن به شما می‌شود... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_FamilyGrandfather" text="پدربزرگ" />
+    <string id="AIInfluence_FamilyGrandmother" text="مادربزرگ" />
+    <string id="AIInfluence_FamilyGreatGrandfather" text="پدرِ پدربزرگ / جد" />
+    <string id="AIInfluence_FamilyGreatGrandmother" text="مادرِ پدربزرگ / جده" />
+    <string id="AIInfluence_FamilyGreatGrandson" text="نتیجه پسر" />
+    <string id="AIInfluence_FamilyGreatGranddaughter" text="نتیجه دختر" />
+    <string id="AIInfluence_FamilyCousinMale" text="پسرعمو / پسرخاله / پسرعمه / پسردایی" />
+    <string id="AIInfluence_FamilyCousinFemale" text="دخترعمو / دخترخاله / دخترعمه / دختردایی" />
+    <string id="AIInfluence_FamilyHalfBrother" text="برادر ناتنی" />
+    <string id="AIInfluence_FamilyHalfSister" text="خواهر ناتنی" />
+    <string id="AIInfluence_FamilyStepfather" text="ناپدری" />
+    <string id="AIInfluence_FamilyStepmother" text="نامادری" />
+    <string id="AIInfluence_FamilyStepson" text="پسر همسر" />
+    <string id="AIInfluence_FamilyStepdaughter" text="دختر همسر" />
+    <string id="AIInfluence_FamilyStepbrother" text="برادر ناتنی از ازدواج مجدد والدین" />
+    <string id="AIInfluence_FamilyStepsister" text="خواهر ناتنی از ازدواج مجدد والدین" />
+    <string id="AIInfluence_FamilyBrother" text="برادر" />
+    <string id="AIInfluence_FamilySister" text="خواهر" />
+    <string id="AIInfluence_FamilyUncle" text="عمو / دایی" />
+    <string id="AIInfluence_FamilyAunt" text="عمه / خاله" />
+    <string id="AIInfluence_FamilyNephew" text="خواهرزاده / برادرزاده پسر" />
+    <string id="AIInfluence_FamilyNiece" text="خواهرزاده / برادرزاده دختر" />
+    <string id="AIInfluence_FamilyBrotherInLaw" text="برادر همسر" />
+    <string id="AIInfluence_FamilySisterInLaw" text="خواهر همسر" />
+    <string id="AIInfluence_ArmyActionFailed" text="{HERO}: شرایط تغییر کرد و توافق مربوط به ارتش قابل اجرا نیست." />
+    <string id="AIInfluence_ArmyJoined" text="گروه {HERO} به ارتش پیوست و به‌سوی فرمانده حرکت می‌کند." />
+    <string id="AIInfluence_ArmyGathering" text="{HERO} گردآوری ارتش را آغاز می‌کند." />
+    <string id="AIInfluence_ArmyGathered" text="ارتش {HERO} گردآوری نیروها را به پایان رساند." />
+    <string id="AIInfluence_ArmyLeft" text="{HERO} همراه گروهش ارتش را ترک می‌کند." />
+    <string id="AIInfluence_ArmyDisbanded" text="{HERO} ارتش خود را منحل می‌کند." />
+    <string id="AIInfluence_MessageSecret" text="محرمانه" />
+    <string id="AIInfluence_MessagePrivate" text="خصوصی" />
+    <string id="AIInfluence_MessagePublic" text="پیام عمومی" />
+    <string id="AIInfluence_MessageReceived" text="دریافت‌شده" />
+    <string id="AIInfluence_EnableNPCInformationExchange" text="تبادل اطلاعات میان NPCها" />
+    <string id="AIInfluence_EnableNPCInformationExchange_Hint" text="تبادل اطلاعات میان NPCها، گفت‌وگوهای پس‌زمینه، دیدار با بازیکن و نامه‌هایی را که NPCها پس از چنین دیدارهایی برای بازیکن می‌فرستند فعال می‌کند (این نامه‌ها به گزینه «ابتکار عمل NPC» وابسته نیستند). اگر خاموش باشد، دستورهای انتقال پیام از پرامپت NPCها حذف می‌شوند؛ ارسال پیام، گفت‌وگوهای پس‌زمینه، دیدارها و این نامه‌ها متوقف می‌شوند. پیام‌ها و تاریخچه حفظ می‌شوند و زمان تحویل نامه‌ها همچنان می‌گذرد. اقدام‌های دیگری که از قبل آغاز شده‌اند طبق روال عادی ادامه می‌یابند. نیازی به راه‌اندازی دوباره بازی نیست." />
+    <string id="AIInfluence_MaxSimultaneousNpcMeetings" text="حداکثر دیدارهای هم‌زمان NPCها" />
+    <string id="AIInfluence_MaxSimultaneousNpcMeetings_Hint" text="چند جفت NPC می‌توانند هم‌زمان به‌سمت یکدیگر حرکت کنند یا کنار هم بایستند و صحبت کنند. هر دیدار درخواست‌هایی به هوش مصنوعی می‌فرستد؛ بقیه در صف می‌مانند. پیش‌فرض: ۱." />
+    <string id="AIInfluence_MeetingTalking" text="در حال گفت‌وگو با {NAME}." />
+    <string id="AIInfluence_MeetingRiding" text="در راه دیدار با {NAME}." />
+    <string id="AIInfluence_MeetingBusy" text="{NAME} در حال حاضر با {OTHER} صحبت می‌کند." />
+    <string id="AIInfluence_MeetingSkirmish" text="{ATTACKER} به {DEFENDER} حمله کرد؛ گفت‌وگویشان به نبرد کشیده شد." />
+    <string id="AIInfluence_Duel_FriendlyProposal" text="{NPC} به شما پیشنهاد دوئل دوستانه می‌دهد. برای پذیرفتن یا رد پیشنهاد در چت پاسخ دهید." />
+    <string id="AIInfluence_Duel_HostileProposal" text="{NPC} به شما پیشنهاد دوئل خصمانه می‌دهد. برای پذیرفتن یا رد پیشنهاد در چت پاسخ دهید." />
+    <string id="AIInfluence_Duel_Prepare" text="دوئل سه ثانیه دیگر آغاز می‌شود. سلاح‌هایتان را آماده کنید." />
+    <string id="AIInfluence_Duel_Begin" text="دوئل آغاز می‌شود!" />
+    <string id="AIInfluence_Duel_FriendlyOffer" text="{NPC} پیشنهاد دوئل دوستانه می‌دهد. مرگ و دخالت سربازان در آن ممکن نیست." />
+    <string id="AIInfluence_Duel_HostileOffer" text="{NPC} پیشنهاد دوئل خصمانه می‌دهد. هر یک از طرفین ممکن است کشته شود. هر طرف می‌تواند توافق را زیر پا بگذارد و سربازان منتظرش را به میدان فرا بخواند." />
+    <string id="AIInfluence_Duel_HostileArenaOffer" text="{NPC} در میدان تمرین به شما پیشنهاد دوئل خصمانه می‌دهد. هر یک از طرفین ممکن است کشته شود. دخالت نیروها ممکن نیست." />
+    <string id="AIInfluence_Duel_Unavailable" text="شروع دوئل ممکن نشد. می‌توانید برای دیداری دیگر توافق کنید." />
+    <string id="AIInfluence_Duel_VenueTitle" text="محل مبارزه را انتخاب کنید" />
+    <string id="AIInfluence_Duel_CountdownFriendly" text="دوئل دوستانه با {NPC} تا {SECONDS} ثانیه دیگر آغاز می‌شود. آماده باشید!" />
+    <string id="AIInfluence_Duel_CountdownHostile" text="دوئل مرگبار با {NPC} تا {SECONDS} ثانیه دیگر آغاز می‌شود. آماده باشید!" />
+    <string id="AIInfluence_Duel_VenueFriendly" text="شما و {NPC} برای یک دوئل دوستانه توافق کرده‌اید. همین‌جا مبارزه می‌کنید یا به میدان تمرین شهر می‌روید؟ در میدان تمرین، این مکان و افراد حاضر در آن را ترک می‌کنید." />
+    <string id="AIInfluence_Duel_VenueHostile" text="شما و {NPC} برای یک دوئل مرگبار توافق کرده‌اید. همین‌جا مبارزه می‌کنید یا به میدان تمرین شهر می‌روید؟ در میدان تمرین، این مکان و افراد حاضر در آن را ترک می‌کنید." />
+    <string id="AIInfluence_Duel_VenueArena" text="در میدان تمرین" />
+    <string id="AIInfluence_Duel_VenueHere" text="همین‌جا" />
+    <string id="AIInfluence_Duel_ChatHint" text="دوئل: ALT + T ـ خطاب قرار دادن حریف. برای ورود صوتی از کلید معمول گفتار استفاده کنید." />
+    <string id="AIInfluence_Duel_ChatDescription" text="حریفتان را خطاب قرار دهید. تا وقتی متن وارد می‌کنید، سرعت دوئل کاهش می‌یابد." />
+    <string id="AIInfluence_Duel_Winner" text="{WINNER} در دوئل پیروز شد." />
+    <string id="AIInfluence_Duel_NoLeave" text="در میانه دوئل نمی‌توانید محل را ترک کنید." />
+    <string id="AIInfluence_Duel_Ended" text="دوئل پایان یافت." />
+    <string id="AIInfluence_Duel_InputUnavailable" text="باز کردن پنجره گفت‌وگو انجام نشد. ورود صوتی همچنان در دسترس است." />
+    <string id="AIInfluence_NPCAction_Duel" text="{NPC_NAME} برای دوئل توافق‌شده آماده می‌شود... (جمله را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_InformationVisit_Title" text="{HERO_NAME} به دیدنتان آمده است" />
+    <string id="AIInfluence_InformationVisit_Message" text="{HERO_NAME} جلوی شما را می‌گیرد تا چیزی به شما بگوید." />
+    <string id="AIInfluence_InformationVisit_OK" text="باشه" />
   </strings>
 </base>
