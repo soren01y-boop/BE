@@ -556,7 +556,7 @@
 			<EquipmentSet id="misri_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="misr_lord_5_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_5_1_name}Pana" age="43" voice="softspoken" default_group="Ranged" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="misr_lord_5_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_5_1_name}پانا" age="43" voice="softspoken" default_group="Ranged" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="0013600FDE70300EB894246A34775339751E552244D675979E7287384ED79D9704DF26460D776886000000000000000000000000000000000000000015B49082" /></face>
 		<skills />
@@ -571,7 +571,7 @@
 			<EquipmentSet id="misri_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="misr_lady_5_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lady_5_1_name}Tasōni" age="38" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="misr_lady_5_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lady_5_1_name}تاسونی" age="38" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="0005D80D140000047B96AA803D460D9873B588D9A366BB009F5743C5800C20970047860304493AF80000000000000000000000004AFC4086000000003E8C20C3" /></face>
 		<skills />
@@ -586,7 +586,7 @@
 			<EquipmentSet id="misri_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="misr_lord_5_2" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_5_2_name}Panau" age="34" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="misr_lord_5_2" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_5_2_name}پاناو" age="34" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="000098078C001144A8AD59168C474A5C97E65AA289996A83427CA579924B785903FC86350FFCDCBC000000000000000000000000000000000000000049F40042" /></face>
 		<skills />
@@ -601,7 +601,7 @@
 			<EquipmentSet id="misri_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="misr_lord_5_3" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_5_3_name}Panine" age="28" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="misr_lord_5_3" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_5_3_name}پانینه" age="28" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="001BB80D1900090BF076560A8877FF7F38F0860F0090F043C4B6403F8CFFFE0000FF06030F80F0F100000000000000000000000000000000000000003BFC1002" /></face>
 		<skills />
@@ -635,7 +635,7 @@
 		</Equipments>
 	</NPCCharacter>
 
-<NPCCharacter id="afriqiya_leader_cinithi" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_cinithi_name}Iulius Chinitius" age="31" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+<NPCCharacter id="afriqiya_leader_cinithi" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_cinithi_name}یولیوس کینیتیوس" age="31" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="0020C40E40A014828978583B754A6A82D93A9677363C35859D6548A3489B78C300CD06030CAC7AAD0000000000000000000000004AFC408600000000539C9046"/></face>
 		<skills/>
@@ -650,7 +650,7 @@
 			<EquipmentSet id="afriqi_lord_civ" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqiya_leader_numidae" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_numidae_name}Iader Mastanes" age="44" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+<NPCCharacter id="afriqiya_leader_numidae" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_numidae_name}یادر ماستانس" age="44" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="000A20081ECC224FCE7485BAAA53EAD5915DB36D66996D18B5AC57976BCCC6A50089560308A7BF580000000000000000000000004AFC40860000000037143142"/></face>
 		<skills/>
@@ -665,7 +665,7 @@
 			<EquipmentSet id="afriqi_lord_civ" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqiya_leader_mauri" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=afriqiya_leader_mauri_name}Masties Nubel" age="52" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+<NPCCharacter id="afriqiya_leader_mauri" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=afriqiya_leader_mauri_name}ماستیِس نوبل" age="52" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="000D0008C0883509DF795D5C4DA2569BA8239862B3866420934C6D9D8A2767B5009776030989AFAC0000000000000000000000004AFC40860000000027347104"/></face>
 		<skills/>
@@ -683,7 +683,7 @@
 			<EquipmentSet id="afriqi_king_civ" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqiya_leader_gaetuli" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_gaetuli_name}Afer Iugur" age="27" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+<NPCCharacter id="afriqiya_leader_gaetuli" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_gaetuli_name}آفِر یوگور" age="27" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="0020D40FC00019568B766244532367858759835C4171844A2793C5339194B89A0077760307973554000000000000000000000000000000000000000042F44042"/></face>
 		<skills/>
@@ -698,7 +698,7 @@
 			<EquipmentSet id="afriqi_lord_civ" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqiya_leader_austuriani" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_austuriani_name}Cabaon" age="30" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+<NPCCharacter id="afriqiya_leader_austuriani" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_austuriani_name}کابائون" age="30" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="001BC80FD20029D4B0756DC7E73391E83ED18336C8A3EA45F1FBF5347FE34E0E00BBA6030BDAB6550000000000000000000000000000000000000000056C1002"/></face>
 		<skills/>
@@ -712,7 +712,7 @@
 			<EquipmentSet id="berber_lord_civ" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqiya_leader_macae" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_macae_name}Hanno Macae" age="25" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
+<NPCCharacter id="afriqiya_leader_macae" skill_template="SkillSet.spc_tactician_skills" name="{=afriqiya_leader_macae_name}هانو ماکایی" age="25" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="0026A40FD8CC10930F7DCFFEB8FC7FD79AC8C9B1546CA00FFFC7B0FF8544C76903FF36350FCEFFFF00000000000000000000000000000000000000004FFC9144"/></face>
 		<skills/>
