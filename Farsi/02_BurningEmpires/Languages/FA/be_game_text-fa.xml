@@ -1128,5 +1128,43 @@
         <string id="xSKbicft" text="فرض کن مردی هست که جونت رو نجات می‌ده و ضربه‌ای رو به‌جای تو تحمل می‌کنه. بهش فخر نمی‌فروشه و به کسی هم نمی‌گه؛ فقط بهت لبخند می‌زنه، چون می‌دونه تو هم همین کار رو براش می‌کردی. اون برادرته. هر مردی که کنارش می‌جنگه برادرشه."/>
         <string id="YgZJYYds" text="کمتر فرماندهی حوصله همراه‌هایی رو داره که دنبال انتقام شخصی‌ان."/>
         <string id="ZN3QD4Ks" text="برات می‌گم. برای هر کسی که گوش بده تعریف می‌کنم."/>
-    </strings>
+        <string id="str_adjective_for_faction.alemannic" text="آلامانی" />
+    <string id="str_adjective_for_faction.caledonian" text="کالدونیایی" />
+    <string id="str_adjective_for_faction.hibernian" text="هیبرنیایی" />
+    <string id="str_adjective_for_faction.hunnic" text="هونی" />
+    <string id="str_adjective_for_faction.slavic" text="اسلاوی" />
+    <string id="str_culture_rich_name.eastroman" text="روم شرقی" />
+    <string id="str_faction_formal_name_for_culture.hibernian" text="قبایل هیبرنیایی" />
+    <string id="str_faction_informal_name_for_culture.hibernian" text="هیبرنیایی‌ها" />
+    <string id="str_faction_noble_name_with_title.alemannic" text="{?RULER.GENDER}بانوی قبیله{?}سرکردهٔ قبیله{\?} {RULER.NAME}" />
+    <string id="str_faction_noble_name_with_title.hibernian" text="{?RULER.GENDER}بانوی قبیله{?}سرکردهٔ قبیله{\?} {RULER.NAME}" />
+    <string id="str_faction_noble_name_with_title.hunnic" text="{?RULER.GENDER}بانوی قبیله{?}سرکردهٔ قبیله{\?} {RULER.NAME}" />
+    <string id="str_faction_noble_name_with_title.slavic" text="{?RULER.GENDER}بانوی قبیله{?}سرکردهٔ قبیله{\?} {RULER.NAME}" />
+    <string id="str_faction_official.alemannic" text="سرکردهٔ قبیله" />
+    <string id="str_faction_official.alemannic_f" text="بانوی قبیله" />
+    <string id="str_faction_official.hibernian" text="سرکردهٔ قبیله" />
+    <string id="str_faction_official.hibernian_f" text="بانوی قبیله" />
+    <string id="str_faction_official.hunnic" text="سرکردهٔ قبیله" />
+    <string id="str_faction_official.hunnic_f" text="بانوی قبیله" />
+    <string id="str_faction_official.slavic" text="سرکردهٔ قبیله" />
+    <string id="str_faction_official.slavic_f" text="بانوی قبیله" />
+    <string id="str_faction_ruler.alemannic" text="شاه" />
+    <string id="str_faction_ruler.alemannic_f" text="ملکه" />
+    <string id="str_faction_ruler.hibernian" text="شاه" />
+    <string id="str_faction_ruler.hibernian_f" text="ملکه" />
+    <string id="str_faction_ruler.hunnic" text="شاه" />
+    <string id="str_faction_ruler.hunnic_f" text="ملکه" />
+    <string id="str_faction_ruler.slavic" text="شاه" />
+    <string id="str_faction_ruler.slavic_f" text="ملکه" />
+    <string id="str_faction_ruler_name_with_title.alemannic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+    <string id="str_faction_ruler_name_with_title.hibernian" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+    <string id="str_faction_ruler_name_with_title.hunnic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+    <string id="str_faction_ruler_name_with_title.slavic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+    <string id="str_faction_ruler_term_in_speech.alemannic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+    <string id="str_faction_ruler_term_in_speech.hibernian" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+    <string id="str_faction_ruler_term_in_speech.hunnic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+    <string id="str_faction_ruler_term_in_speech.slavic" text="{?RULER.GENDER}ملکه{?}شاه{\?} {RULER.NAME}" />
+    <string id="str_neutral_term_for_culture.hibernian" text="هیبرنیایی‌ها" />
+    <string id="str_short_term_for_faction.hibernian" text="هیبرنیایی‌ها" />
+</strings>
 </base>
