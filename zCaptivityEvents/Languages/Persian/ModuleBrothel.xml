@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+    <tags>
+        <tag language="English" />
+    </tags>
+    <strings>
+        <string id="CEBROTHEL0973" text="فروش" />
+        <string id="CEBROTHEL0974" text="فروش این روسپی‌خانه به قیمت {GOLD_AMOUNT}{GOLD_ICON}" />
+        <string id="CEBROTHEL0975" text="مدیریت روسپی‌خانه" />
+
+        <string id="CEBROTHEL0976" text="سطح" />
+        <string id="CEBROTHEL0977" text="سرمایه اولیه" />
+        <string id="CEBROTHEL0978" text="کمک به روسپی‌های روسپی‌خانه‌ات" />
+        <string id="CEBROTHEL0979" text="وقتشه توی روسپی‌خانه کار کنی." />
+        <string id="CEBROTHEL0980" text="البته، بانوی من." />
+        <string id="CEBROTHEL0981" text="کار دیگه‌ای هست، بانوی من؟ [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL0982" text="می‌خوام محل کارمون رو مدیریت کنم." />
+        <string id="CEBROTHEL0983" text="دشمن روسپی‌خانهٔ {SETTLEMENT} رو تصرف کرده و اون رو مصادره کرده." />
+        <string id="CEBROTHEL0984" text="روسپی‌خانهٔ {SETTLEMENT}" />
+        <string id="CEBROTHEL0985" text="توضیحات" />
+        <string id="CEBROTHEL0986" text="از بیرون، ساختمون دل‌نشین و گرم و راحت به نظر می‌رسه. سنگ‌های بزرگ روی هم چیده‌شده و جزئیات مرمری، بخش عمده نمای بیرونی رو تشکیل می‌دن.{newline}از پشت پنجره‌های بزرگ شیشه‌رنگی تقریباً چیزی دیده نمی‌شه؛ اما سکوت داخل و نبود صدای قاشق‌چنگال و لیوان نشون می‌ده که کسی اونجا نیست." />
+        <string id="CEBROTHEL0987" text="از بیرون، ساختمون دل‌نشین و گرم و راحت به نظر می‌رسه. سنگ‌های بزرگ روی هم چیده‌شده و جزئیات مرمری، بخش عمده نمای بیرونی رو تشکیل می‌دن.{newline}از پشت پنجره‌های بزرگ شیشه‌رنگی تقریباً چیزی دیده نمی‌شه؛ اما صدای قاشق‌چنگال و لیوان‌ها از داخل به گوش می‌رسه." />
+        <string id="CEBROTHEL0988" text="وضعیت" />
+        <string id="CEBROTHEL0989" text="دستمزد روزانه" />
+        <string id="CEBROTHEL0990" text="سرمایه" />
+        <string id="CEBROTHEL0991" text="بسته" />
+        <string id="CEBROTHEL0992" text="عادی" />
+        <string id="CEBROTHEL0993" text="هیچ‌کدام" />
+        <string id="CEBROTHEL0994" text="روسپی‌های سرشناس" />
+        <string id="CEBROTHEL0995" text="توقف فعالیت" />
+        <string id="CEBROTHEL0996" text="شروع فعالیت" />
+        <string id="CEBROTHEL0997" text="روسپی‌خانه در حال حاضر {?ISRUNNING}باز{?}بسته است؛ برای شروع دوباره به {AMOUNT} دینار نیاز داری{\?}." />
+        <string id="CEBROTHEL0998" text="روسپی‌خانهٔ {SETTLEMENT} ورشکست شده و دیگر باز نیست." />
+        <string id="CEBROTHEL0999" text="روسپی‌خانهٔ {SETTLEMENT} ورشکست شده و مصادره شده است." />
+        <string id="CEBROTHEL1000" text="می‌تونی این روسپی‌خانه رو به قیمت {AMOUNT} دینار بفروشی." />
+        <string id="CEBROTHEL1001" text="درآمد روسپی‌خانه." />
+        <string id="CEBROTHEL1002" text="همین‌طور ادامه بده." />
+        <string id="CEBROTHEL1003" text="برو کمی استراحت کن." />
+        <string id="CEBROTHEL1004" text="نه، مشتری‌های زیادی منتظرن؛ باید به کارت ادامه بدی." />
+        <string id="CEBROTHEL1005" text="ممنونم، بانوی من." />
+        <string id="CEBROTHEL1006" text="سلام بانوی من، فکر کنم به کمی استراحت نیاز دارم." />
+        <string id="CEBROTHEL1007" text="دلم می‌خواد کمی خوش بگذرونم." />
+        <string id="CEBROTHEL1008" text="کاری از دستم برمیاد، بانوی من؟ [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1009" text="ببخشید بانوی من، الان خیلی سرم شلوغه." />
+        <string id="CEBROTHEL1010" text="چی می‌خوای؟ نمی‌بینی دارم از وقت‌گذرونی با این روسپی‌ها لذت می‌برم؟ [ib:normal][rb:unsure]" />
+        <string id="CEBROTHEL1011" text="اوه، بی‌خیال." />
+        <string id="CEBROTHEL1012" text="بله؟ [ib:normal][rb:unsure]" />
+        <string id="CEBROTHEL1013" text="مایلی در ازای {AMOUNT} دینار از خدماتم استفاده کنی؟" />
+        <string id="CEBROTHEL1014" text="سلام خوشگله، مایلی در ازای خدماتت {AMOUNT} دینار بگیری؟ [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1015" text="بله سرورم، انجامش می‌دم." />
+        <string id="CEBROTHEL1016" text="ببخشید، من اینجا کار نمی‌کنم!" />
+        <string id="CEBROTHEL1017" text="ببخشید قربان، باید برم." />
+        <string id="CEBROTHEL1018" text="به نظرم قیمت منصفانه‌ایه." />
+        <string id="CEBROTHEL1019" text="خیلی گرونه، نه ممنون." />
+        <string id="CEBROTHEL1020" text="دنبالم بیا عزیزم. [ib:normal][rb:positive]" />
+        <string id="CEBROTHEL1021" text="پس دیگه وقتم رو تلف نکن. [ib:aggressive][rb:unsure]" />
+        <string id="CEBROTHEL1022" text="سلام خوشگله، دلت می‌خواد کمی خوش بگذرونیم؟ [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1023" text="آره، بدجور به یه نوشیدنی نیاز دارم." />
+        <string id="CEBROTHEL1024" text="نه، ممنون. خوبم." />
+        <string id="CEBROTHEL1025" text="عالیه، می‌شه {AMOUNT} دینار. [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1026" text="سلام عزیزم، به نظر میاد به هم‌صحبت نیاز داری. [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1027" text="مدت‌هاست حسابی احساس تنهایی می‌کنم..." />
+        <string id="CEBROTHEL1028" text="نه، ممنون." />
+        <string id="CEBROTHEL1029" text="متأسفم که این‌طوریه؛ بیا امشب با {AMOUNT} دینار تنهاییت رو از بین ببریم. [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1030" text="امشب کاری هست که بتونم برات انجام بدم؟ [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1031" text="آره، فکر کنم بتونی مشکلی رو که دارم حل کنی." />
+        <string id="CEBROTHEL1032" text="شاید بعداً." />
+        <string id="CEBROTHEL1033" text="عالیه، هزینهٔ «درمان» کامل من {AMOUNT} دیناره. [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1034" text="این درمان به دلم می‌شینه." />
+        <string id="CEBROTHEL1035" text="می‌دونی، وضعیتم اون‌قدرها هم بد نیست." />
+        <string id="CEBROTHEL1036" text="بیا بریم مطب دکتر تا معاینه‌ات کنه. [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1037" text="فعلاً خداحافظ. [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1038" text="چی می‌خوای؟ [ib:closed][rb:unsure]" />
+        <string id="CEBROTHEL1039" text="برای امشب به خدماتت نیاز دارم." />
+        <string id="CEBROTHEL1040" text="باشه، ولی باید {AMOUNT} دینار رو از قبل پرداخت کنی. [ib:closed][rb:unsure]" />
+        <string id="CEBROTHEL1041" text="خیلی خب." />
+        <string id="CEBROTHEL1042" text="یکم زیادی گرونه." />
+        <string id="CEBROTHEL1043" text="از این طرف... [ib:closed][rb:unsure]" />
+        <string id="CEBROTHEL1044" text="خدا رو شکر... [ib:closed][rb:unsure]" />
+        <string id="CEBROTHEL1045" text="کاری با من داری؟ [ib:closed][rb:unsure]" />
+        <string id="CEBROTHEL1046" text="برای وقتت چقدر می‌گیری؟" />
+        <string id="CEBROTHEL1047" text="الان نه." />
+        <string id="CEBROTHEL1048" text="خب... {AMOUNT} دینار قیمت مناسبیه. [ib:closed][rb:unsure]" />
+        <string id="CEBROTHEL1049" text="باشه، بفرما." />
+        <string id="CEBROTHEL1050" text="بی‌خیال." />
+        <string id="CEBROTHEL1051" text="دنبالم بیا، بریم پشت ساختمان. [ib:closed][rb:unsure]" />
+        <string id="CEBROTHEL1052" text="اَه... [ib:closed][rb:unsure]" />
+        <string id="CEBROTHEL1053" text="اوه، مشتری عزیز! امروز چطور می‌تونم کمکت کنم؟ [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1054" text="می‌خوام محل کارت رو بخرم." />
+        <string id="CEBROTHEL1055" text="فعلاً چیزی لازم ندارم." />
+        <string id="CEBROTHEL1056" text="این محل رو به قیمت {AMOUNT} دینار می‌فروشم." />
+        <string id="CEBROTHEL1057" text="از معامله با شما خوشحال شدم. [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1058" text="خیلی خب، هر وقت کاری داشتی من همین‌جام. [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1059" text="اجازه بده محل رو آماده کنم؛ به‌زودی برات آماده می‌شه." />
+        <string id="CEBROTHEL1060" text="سلام بانوی من، امروز چطور می‌تونم کمکتون کنم؟ [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1061" text="می‌خوام محل کارمون رو بفروشم." />
+        <string id="CEBROTHEL1062" text="می‌تونیم این محل رو به قیمت {AMOUNT} دینار بفروشیم." />
+        <string id="CEBROTHEL1063" text="کار کردن برای شما باعث افتخار بود! [ib:confident][rb:very_positive]" />
+        <string id="CEBROTHEL1064" text="مالک جدید به‌زودی می‌رسه؛ فعلاً من اینجا رو مرتب می‌کنم." />
+        <string id="CEBROTHEL1065" text="شاید بهتر باشه این کار رو بکنی؛ چون حسابی شبیه یه روسپی به نظر می‌رسی!" />
+        <string id="CEBROTHEL1066" text="عذر می‌خوام، بانوی من!" />
+        <string id="CEBROTHEL1067" text="این‌جا جای من نیست، بانوی من! چی می‌خوای؟ [ib:closed][rb:unsure]" />
+
+        <string id="CEBROTHEL1068" text="می‌خوام برای افراد گروهم خدماتی بخرم." />
+        <string id="CEBROTHEL1069" text="چند نفر رو بفرست تا روحیهٔ افراد گروهم بهتر بشه." />
+        <string id="CEBROTHEL1070" text="بله بانوی من، اول اون رو می‌فرستم." />
+        <string id="CEBROTHEL1071" text="ببخشید بانوی من، همه فعلاً سرشون شلوغه." />
+        <string id="CEBROTHEL1072" text="می‌تونم چند نفر رو بیارم، اما هزینه‌اش {AMOUNT} دینار می‌شه." />
+        <string id="CEBROTHEL1073" text="اول دوست داری چه کسی رو بفرستم؟" />
+        <string id="CEBROTHEL1074" text="فرستادن {NAME}، از کارکنان ثابت." />
+        <string id="CEBROTHEL1075" text="فرستادن {HERO.LINK}." />
+        <string id="CEBROTHEL1076" text="دارایی‌ها" />
+        <string id="CEBROTHEL1077" text="ممنونم بانوی من!" />
+
+        <string id="CEBROTHEL1078" text="چیزی برای نوشیدن میل دارید، بانوی من؟" />
+        <string id="CEBROTHEL1079" text="شراب عسل رو پیشنهاد می‌کنم، بانوی من. همین امروز صبح آماده شده. آبجو و شراب انگور هم داریم." />
+        <string id="CEBROTHEL1080" text="شراب انگور رو پیشنهاد می‌کنم، بانوی من. این چند بطری آخر بین مشتری‌های دیگه حسابی محبوب شده. آبجو و شراب عسل هم داریم." />
+        
+        <string id="CEBROTHEL1086" text="بله، چی پیشنهاد می‌کنی؟" />
+
+        <string id="CEBROTHEL1083" text="دنبال شخص مشخصی می‌گردم." />
+        <string id="CEBROTHEL1084" text="دنبال شخص خاصی می‌گردید؟ مطمئنم دستیارم با خوشحالی راهنمایی‌تون می‌کنه، بانوی من." />
+        <string id="CEBROTHEL1085" text="دنبال شخص خاصی می‌گردید؟ مطمئنم صاحب اینجا با خوشحالی راهنمایی‌تون می‌کنه، بانوی من." />
+
+        <string id="CEBROTHEL1086" text="بله، چی پیشنهاد می‌کنی؟" />
+        <string id="CEBROTHEL1087" text="شراب عسل می‌خورم." />
+        <string id="CEBROTHEL1088" text="شراب انگور می‌خورم." />
+        <string id="CEBROTHEL1089" text="یک جام آبجوی تازه میل دارید، بانوی من؟ شراب عسل و شراب انگور هم داریم." />
+        <string id="CEBROTHEL1090" text="آبجو می‌خورم." />
+
+        <string id="CEBROTHEL1091" text="می‌شه {AMOUNT} دینار. [ib:confident][rb:very_positive]" />
+
+        <string id="CEBROTHEL1092" text="نوشیدنی دیگه‌ای میل دارید، بانوی من؟" />
+        <string id="CEBROTHEL1093" text="هزینهٔ کل گروه {AMOUNT} دینار می‌شه. [ib:confident][rb:very_positive]" />
+
+        <string id="CEBROTHEL1094" text="یعنی این مبلغ برای کل گروهه؟ [rb:very_positive]" />
+
+        <string id="CEBROTHEL1095" text="بله، برای همهٔ افراد گروهم." />
+        <string id="CEBROTHEL1096" text="نه، فقط برای خودم." />
+     
+        <string id="CEBROTHEL1097" text="سلام بانوی من، چی میل دارید؟" />
+        <string id="CEBROTHEL1098" text="چه ظاهر آراسته‌ای دارید، بانوی من. چی براتون بیارم؟" />
+
+        <string id="CEBROTHEL1099" text="می‌خوام محل کارمون رو ارتقا بدم." />
+        <string id="CEBROTHEL1100" text="می‌تونیم این محل رو با {AMOUNT} دینار ارتقا بدیم." />
+
+        <string id="CEBROTHEL1101" text="بله بانوی من، انجامش می‌دم." />
+        <string id="CEBROTHEL1102" text="ببخشید بانوی من، باید برم." />
+
+        <string id="CEBROTHEL1103" text="ظرفیت پذیرش روسپی" />
+        <string id="CEBROTHEL1104" text="روسپی‌های ثابت" />
+    </strings>
+</base>
