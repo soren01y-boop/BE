@@ -1579,5 +1579,96 @@
     <string id="AIInfluence_ArenaTrainTroops" text="آموزش سربازان در میدان تمرین" />
     <string id="AIInfluence_ArenaTrainMyTroops" text="آموزش جنگجویان من" />
     <string id="AIInfluence_ArenaTrainCompanion" text="آموزش سربازان همراه" />
+      <string id="AIInfluence_ArenaTrainAll" text="آموزش همه با هم" />
+    <string id="AIInfluence_ArenaTrainBack" text="بازگشت به میدان تمرین" />
+    <string id="AIInfluence_ArenaTrainLeave" text="پایان آموزش و خروج" />
+    <string id="AIInfluence_ArenaTrainCancelled" text="آموزش لغو شد. سربازان بدون دریافت تجربه اضافی بازمی‌گردند." />
+    <string id="AIInfluence_ArenaNoTroops" text="سربازی برای آموزش ندارید (سربازان با بالاترین رده نیازی به آموزش ندارند)." />
+    <string id="AIInfluence_ArenaCooldownTip" text="سربازانتان هنوز پس از آخرین تمرین در حال استراحت‌اند. ساعت‌های باقی‌مانده: {HOURS}." />
+    <string id="AIInfluence_ArenaNoCompanion" text="در این شهر هیچ گروهی از همراهانتان حضور ندارد." />
+    <string id="AIInfluence_ArenaNoCompanionAvailable" text="در حال حاضر هیچ سرباز همراهی برای آموزش در دسترس نیست." />
+    <string id="AIInfluence_ArenaNoTroopsAll" text="هیچ سربازی برای آموزش در دسترس نیست." />
+    <string id="AIInfluence_ArenaNoCompanionsForAll" text="گزینه «آموزش همه با هم» فقط وقتی در شهر گروه‌های دیگری از خاندان شما حضور داشته باشند در دسترس است. برای آموزش سربازان خودتان از «آموزش جنگجویان من» استفاده کنید." />
+    <string id="AIInfluence_ArenaSelectCompanion" text="انتخاب گروه همراه" />
+    <string id="AIInfluence_ArenaSelectCompanionDesc" text="انتخاب کنید سربازان کدام همراه آموزش ببینند:" />
+    <string id="AIInfluence_ArenaConfirm" text="تأیید" />
+    <string id="AIInfluence_ArenaCancel" text="لغو" />
+    <string id="AIInfluence_ArenaNotEnoughGold" text="برای آموزش طلای کافی ندارید." />
+    <string id="AIInfluence_ArenaTournamentBlockTip" text="هنگام برگزاری مسابقات، میدان تمرین اشغال است و نمی‌توانید آموزش برگزار کنید. تا پایان مسابقات صبر کنید." />
+    <string id="AIInfluence_ArenaMenuText" text="میدان تمرین، محل آموزش سربازان شماست. استادکاران باتجربه تمرین‌های رزمی فشرده‌ای برگزار می‌کنند.\n\nتعداد سربازان شما که می‌توانند آموزش ببینند: {PLAYER_TROOPS} نفر. هزینه کل آموزش: {PLAYER_COST} دینار.{COMPANION_INFO}\n\nمحاسبه هزینه: نرخ پایه {BASE} دینار برای هر سرباز عادی است و با هر رده افزایش می‌یابد. حداقل هزینه: {MIN} دینار.\n\nمدت آموزش: {DURATION} ساعت. احتمال آسیب‌دیدگی در تمرین‌های رزمی وجود دارد." />
+    <string id="AIInfluence_ArenaCompanionInfo" text="\n\nهمراهان خاندان شما در این شهر: {COMP_COUNT} گروه، در مجموع {COMP_TROOPS} جنگجو برای آموزش." />
+    <string id="AIInfluence_ArenaTrainTargetPlayer" text="سربازان شما" />
+    <string id="AIInfluence_ArenaTrainTargetCompanion" text="سربازان {LEADER}" />
+    <string id="AIInfluence_ArenaTrainTargetAll" text="همه سربازان" />
+    <string id="AIInfluence_ArenaWaitText" text="{TARGET} در میدان تمرین مشغول آموزش‌اند. صدای برخورد سلاح‌ها و فریاد استادکاران در اطراف می‌پیچد." />
+    <string id="AIInfluence_ArenaTrainResult" text="آموزش میدان تمرین به پایان رسید! تعداد سربازان آموزش‌دیده: {TRAINED}، تجربه کسب‌شده: {XP}. تعداد زخمی‌ها در تمرین: {WOUNDED}." />
+    <string id="AIInfluence_ArenaTrainWounded" text="{WOUNDED} جنگجو در جریان آموزش آسیب دیدند و به استراحت نیاز دارند." />
+    <string id="AIInfluence_ArenaHourlyWound" text="در این ساعت، {WOUNDED} جنگجو هنگام تمرین زخمی شدند." />
+    <string id="AIInfluence_ArenaHourlyXp" text="در این ساعت، {TRAINED} جنگجو {XP} تجربه کسب کردند." />
+    <string id="AIInfluence_ArenaTrainNotification" text="در حال آموزش سربازان" />
+    <string id="AIInfluence_ArenaTrainPaid" text="مبلغ {COST} دینار برای آموزش در میدان تمرین پرداخت شد." />
+    <string id="AIInfluence_ArenaTrainingExpense" text="آموزش سربازان در میدان تمرین" />
+    <string id="AIInfluence_Train_Title" text="آموزش سربازان" />
+    <string id="AIInfluence_Train_Whose" text="سربازان چه کسی آموزش ببینند؟" />
+    <string id="AIInfluence_Train_YourParty" text="گروه شما" />
+    <string id="AIInfluence_Train_RowTroops" text="جنگجویان: {COUNT}" />
+    <string id="AIInfluence_Train_RowRest" text="به‌تازگی آموزش دیده‌اند. آموزش دوباره پس از {HOURS} ساعت ممکن است." />
+    <string id="AIInfluence_Train_RowBusy" text="هم‌اکنون در حال آموزش‌اند" />
+    <string id="AIInfluence_Train_RowNobody" text="سربازی برای آموزش وجود ندارد" />
+    <string id="AIInfluence_Train_FieldName" text="میدان تمرین · سطح {LEVEL}" />
+    <string id="AIInfluence_Train_Field1" text="آموزش معمولی: آدمک‌های تمرینی و محل تمرین آرایش نظامی. مدت: {HOURS} ساعت." />
+    <string id="AIInfluence_Train_Field2" text="استادکاران باتجربه: جنگجویان تجربه بیشتری کسب می‌کنند. مدت آموزش: {HOURS} ساعت." />
+    <string id="AIInfluence_Train_Field3" text="بهترین استادکاران و میدان تیراندازی: جنگجویان تجربه بسیار بیشتری کسب می‌کنند. مدت آموزش: {HOURS} ساعت." />
+    <string id="AIInfluence_Train_Fee" text="دستمزد استادکاران" />
+    <string id="AIInfluence_Train_OwnLand" text="حق مالکیت سرزمین: استادکاران در شهرهای پادشاهی شما هزینه کمتری می‌گیرند." />
+    <string id="AIInfluence_Train_RestNote" text="پس از آموزش، گروه تا {DAYS} روز نمی‌تواند دوباره تمرین کند." />
+    <string id="AIInfluence_Train_MarkFirst" text="ابتدا یک گروه را انتخاب کنید" />
+    <string id="AIInfluence_Train_Start" text="شروع آموزش" />
+    <string id="AIInfluence_Train_Back" text="بازگشت" />
+    <string id="AIInfluence_Train_NoFieldTip" text="در این شهر میدان تمرین وجود ندارد؛ جایی برای آموزش سربازان نیست." />
+    <string id="AIInfluence_Train_Bld1" text="در این شهر می‌توانید سربازانتان را در میدان تمرین آموزش دهید. مدت آموزش: {HOURS} ساعت." />
+    <string id="AIInfluence_Train_Bld2" text="آموزش سربازان در میدان تمرین: تجربه بیشتر، مدت {HOURS} ساعت." />
+    <string id="AIInfluence_Train_Bld3" text="آموزش سربازان در میدان تمرین: تجربه بسیار بیشتر، مدت {HOURS} ساعت." />
+    <string id="AIInfluence_Forge_Taken" text="{SMITH} ساخت سفارش شما را آغاز کرد: {ITEM}. تا {DAYS} روز دیگر آماده می‌شود." />
+    <string id="AIInfluence_Forge_Ready" text="سفارش شما آماده است: {ITEM}. محل دریافت: {PLACE}." />
+    <string id="AIInfluence_Forge_Got" text="سفارش خود را دریافت کردید: {ITEM}." />
+    <string id="AIInfluence_Forge_Dropped" text="{SMITH} از پذیرفتن سفارش شما منصرف شد: {ITEM}." />
+    <string id="AIInfluence_Forge_NotWritten" text="{SMITH} سفارش شما را نمی‌پذیرد." />
+    <string id="AIInfluence_Forge_Title" text="سفارش شما" />
+    <string id="AIInfluence_Forge_Kind" text="{CLASS} · رده {TIER}" />
+    <string id="AIInfluence_Forge_Maker" text="ساختهٔ استادکار: {SMITH}" />
+    <string id="AIInfluence_Forge_TurnHint" text="برای چرخاندن سلاح دکمه ماوس را نگه دارید؛ برای بزرگ‌نمایی از چرخ ماوس استفاده کنید." />
+    <string id="AIInfluence_Forge_Price" text="قیمت" />
+    <string id="AIInfluence_Forge_YourGold" text="موجودی شما" />
+    <string id="AIInfluence_Forge_Pay" text="پرداخت و دریافت" />
+    <string id="AIInfluence_Forge_LaterBtn" text="پرداخت در فرصتی دیگر" />
+    <string id="AIInfluence_Forge_RefuseBtn" text="رد کردن سفارش" />
+    <string id="AIInfluence_Forge_HoldNote" text="استادکار سلاح پرداخت‌نشده را {LATER} روز و پس از رد سفارش {REFUSED} روز نگه می‌دارد؛ سپس آن را به شخص دیگری می‌فروشد." />
+    <string id="AIInfluence_Forge_StatLength" text="طول" />
+    <string id="AIInfluence_Forge_StatWeight" text="وزن" />
+    <string id="AIInfluence_Forge_StatSwing" text="آسیب ضربه" />
+    <string id="AIInfluence_Forge_StatSwingSpeed" text="سرعت ضربه" />
+    <string id="AIInfluence_Forge_StatThrust" text="آسیب thrust" />
+    <string id="AIInfluence_Forge_StatThrustSpeed" text="سرعت thrust" />
+    <string id="AIInfluence_Forge_StatMissile" text="آسیب پرتاب" />
+    <string id="AIInfluence_Forge_StatMissileSpeed" text="سرعت پرتابه" />
+    <string id="AIInfluence_Forge_StatStack" text="تعداد در دسته" />
+    <string id="AIInfluence_Forge_StatHandling" text="خوش‌دستی" />
+    <string id="AIInfluence_Forge_Paid" text="مبلغ {AMOUNT}{GOLD_ICON} را پرداخت کردید و سفارش خود را تحویل گرفتید: {ITEM}." />
+    <string id="AIInfluence_Forge_Later" text="{SMITH} سفارش شما را {DAYS} روز دیگر نگه می‌دارد: {ITEM}." />
+    <string id="AIInfluence_Forge_Refused" text="سفارش را رد کردید: {ITEM}. {SMITH} آن را {DAYS} روز دیگر نگه می‌دارد." />
+    <string id="AIInfluence_Forge_Sold" text="{SMITH} دیگر منتظر نماند و سفارش شما را به شخص دیگری فروخت: {ITEM}." />
+    <string id="AIInfluence_Forge_AskPlain" text="{SMITH} «{ITEM}» را به شما تحویل می‌دهد. قیمت: {AMOUNT}{GOLD_ICON}." />
+    <string id="AIInfluence_BattleTactics_Hint" text="هوش مصنوعی نبرد: برای فرمان صوتی ALT + B را فشار دهید." />
+    <string id="AIInfluence_BattleTactics_STT_Hint" text="هوش مصنوعی نبرد: برای صدور فرمان، کلید {KEY} را نگه دارید و صحبت کنید." />
+    <string id="AIInfluence_BattleTactics_AICommander" text="[تاکتیک هوش مصنوعی] فرمانده {0} اکنون رهبری نیروها را بر عهده دارد." />
+    <string id="AIInfluence_BattleTactics_Title" text="فرمان نبرد" />
+    <string id="AIInfluence_BattleTactics_Desc" text="به سربازانتان فرمان بدهید..." />
+    <string id="AIInfluence_BattleTactics_CommanderFallen" text="فرمانده {0} کشته شد! {1} فرماندهی را بر عهده می‌گیرد!" />
+    <string id="AIInfluence_Group_BattleTactics" text="تاکتیک‌های رزمی هوش مصنوعی" />
+    <string id="AIInfluence_EnableBattleTactics" text="فعال‌سازی تاکتیک‌های رزمی هوش مصنوعی" />
+    <string id="AIInfluence_EnableBattleTactics_Hint" text="کلید اصلی این بخش. رهبران نبرد برای فرماندهی نیروها از مدل زبانی بزرگ (LLM) استفاده می‌کنند. بازیکن تا وقتی زنده است با Alt+B فرمان می‌دهد؛ اگر کشته شود، همراه هوش مصنوعی فرماندهی را بر عهده می‌گیرد. رهبر دشمن همیشه از هوش مصنوعی استفاده می‌کند. برای محاصره‌ها و نبردهای داخل سکونتگاه (Settlement Combat) اعمال نمی‌شود." />
+    <string id="AIInfluence_BattleTacticsAIBackend" text="بک‌اند هوش مصنوعی برای تاکتیک‌های رزمی" />
+    <string id="AIInfluence_BattleTacticsAIBackend_Hint" text="انتخاب کنید کدام بک‌اند هوش مصنوعی فرمان‌های رزمی را صادر و دستورهای بازیکن را تفسیر کند. ممکن است با بک‌اند گفت‌وگوها متفاوت باشد. در Player2، مدل از مسیر «اتصال به هوش مصنوعی ← Player2 ← مدل‌ها بر اساس وظیفه» انتخاب می‌شود." />
   </strings>
 </base>
