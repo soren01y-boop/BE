@@ -451,28 +451,28 @@
 		<string id="mongol_salkhit_description" text="A wind-scoured village on the open grass. Its people keep sheep and a few horses, and they pay their lord in wool and in the young men who ride with his horde each spring."/>
 	<string id="mongol_sharpshooter" text="Mongol Sharpshooter"/>
 	<string id="mongol_spearman" text="Mongol Spearman"/>
-																	<string id="mongol_temple_priest" text="Kham"/>
-	<string id="mongol_town_militia" text="Mongol Town Militia"/>
-	<string id="mongol_troop_mongol_cataphract" text="Mongol Cataphract"/>
-	<string id="mongol_troop_mongol_elite_cataphract" text="Mongol Elite Cataphract"/>
-	<string id="mongol_troop_mongol_elite_horse_archer" text="Mongol Elite Horse Archer"/>
-	<string id="mongol_troop_mongol_heavy_vanguard" text="Mongol Heavy Vanguard"/>
-	<string id="mongol_troop_mongol_horse_archer" text="Mongol Horse Archer"/>
-	<string id="mongol_troop_mongol_hunter" text="Mongol Hunter"/>
-	<string id="mongol_troop_mongol_lancer" text="Mongol Lancer"/>
-	<string id="mongol_troop_mongol_raider" text="Mongol Raider"/>
-	<string id="mongol_troop_mongol_tribesman" text="Mongol Tribesman"/>
-	<string id="mongol_troop_mongol_vanguard" text="Mongol Vanguard"/>
-	<string id="mongol_troop_mongol_veteran_horse_archer" text="Mongol Veteran Horse Archer"/>
-	<string id="mongol_veteran_archer" text="Mongol Veteran Archer"/>
-	<string id="mongol_veteran_spearman" text="Mongol Veteran Spearman"/>
+																	<string id="mongol_temple_priest" text="خانِ معبد"/>
+	<string id="mongol_town_militia" text="نیروی مردمی شهر مغول"/>
+	<string id="mongol_troop_mongol_cataphract" text="سواره‌نظام زره‌پوش مغول"/>
+	<string id="mongol_troop_mongol_elite_cataphract" text="سواره‌نظام زره‌پوش نخبهٔ مغول"/>
+	<string id="mongol_troop_mongol_elite_horse_archer" text="کماندار سوارهٔ نخبهٔ مغول"/>
+	<string id="mongol_troop_mongol_heavy_vanguard" text="پیشتاز سنگین‌اسلحهٔ مغول"/>
+	<string id="mongol_troop_mongol_horse_archer" text="کماندار سوارهٔ مغول"/>
+	<string id="mongol_troop_mongol_hunter" text="شکارچی مغول"/>
+	<string id="mongol_troop_mongol_lancer" text="نیزه‌دار سوارهٔ مغول"/>
+	<string id="mongol_troop_mongol_raider" text="غارتگر مغول"/>
+	<string id="mongol_troop_mongol_tribesman" text="مرد قبیله‌ای مغول"/>
+	<string id="mongol_troop_mongol_vanguard" text="پیشتاز مغول"/>
+	<string id="mongol_troop_mongol_veteran_horse_archer" text="کماندار سوارهٔ کارکشتهٔ مغول"/>
+	<string id="mongol_veteran_archer" text="کماندار کارکشتهٔ مغول"/>
+	<string id="mongol_veteran_spearman" text="نیزه‌دار کارکشتهٔ مغول"/>
 	<string id="mongol_wanderer_0" text="{FIRSTNAME} of the Steppe"/>
 	<string id="mongol_wanderer_1" text="{FIRSTNAME} the Far Rider"/>
 	<string id="mongol_wanderer_2" text="{FIRSTNAME} of the Old Horde"/>
 	<string id="mongol_wanderer_3" text="{FIRSTNAME} the Quiet Bow"/>
 	<string id="mongol_wanderer_4" text="{FIRSTNAME} of the White Herd"/>
-	<string id="mongol_zamiin" text="Zamiin"/>
-		<string id="mongol_zamiin_description" text="A road village where the caravan track from the south crosses a shallow river. There is a ford, a smithy, and a market that fills for two weeks a year and is empty for the rest."/>
+	<string id="mongol_zamiin" text="زامین"/>
+		<string id="mongol_zamiin_description" text="آبادی‌ای در کنار راه کاروان‌رو که از جنوب می‌آید و از رودخانه‌ای کم‌عمق می‌گذرد. اینجا گذرگاه رود، آهنگری و بازاری دارد که سالی دو هفته پررونق است و باقی سال خلوت می‌ماند."/>
 	<string id="prebackstory.lord_companion_mongol_1" text="{=mongol_prebackstory_lord_companion_mongol_1}سواره‌ای از تپه‌های شمالی پایین آمد؛ زینش شکسته بود و دیگر خاندانی نداشت که نامش را ببرد."/>
 	<string id="prebackstory.lord_companion_mongol_2" text="{=mongol_prebackstory_lord_companion_mongol_2}کمانی که به دست دارم از درختی ساخته شده که دیگر وجود ندارد."/>
 	<string id="prebackstory.spc_wanderer_mongol_0" text="{=mongol_prebackstory_spc_wanderer_mongol_0}برایت می‌گویم. داستان کوتاهی است، اما چندان شیرین نیست."/>
@@ -494,28 +494,28 @@
 	<string id="response_2.spc_wanderer_mongol_2" text="{=mongol_response_2_spc_wanderer_mongol_2}آهنگر بی‌کوره، فقط مردی با یک چکش است."/>
 	<string id="response_2.spc_wanderer_mongol_3" text="{=mongol_response_2_spc_wanderer_mongol_3}کمان نمی‌پرسد دعوا بر سر چیست."/>
 	<string id="response_2.spc_wanderer_mongol_4" text="{=mongol_response_2_spc_wanderer_mongol_4}فروخته‌شدن هیچ افتخاری ندارد؛ افتخار در کاری است که بعدش می‌کنی."/>
-		<string id="str_adjective_for_culture.mongol" text="Mongol"/>
-		<string id="str_adjective_for_faction.mongol_kingdom" text="Mongol"/>
-		<string id="str_culture_description.mongol" text="The Mongol clans ride out of the eastern steppe: horse archers who fight from the saddle, herders who count their wealth in horses and sheep, and a horde that answers to one Khan. A man's worth is his word, his bow and the horses he can raise; a clan's worth is the oaths it keeps. They winter in the felt-walled camp, they summer on the high pasture, and in between they raid, trade and take tribute from the towns at the edge of the grass."/>
-		<string id="str_faction_formal_name_for_culture.mongol" text="Mongol Ulus"/>
-		<string id="str_faction_informal_name_for_culture.mongol" text="Mongol Horde"/>
-		<string id="str_faction_noble_name_with_title.mongol" text="Noyan {RULER.NAME}"/>
-		<string id="str_faction_official.mongol" text="a Khan"/>
-		<string id="str_faction_official_f.mongol" text="a Khatun"/>
-		<string id="str_faction_ruler.mongol" text="the Khan"/>
-		<string id="str_faction_ruler_f.mongol" text="the Khatun"/>
-		<string id="str_faction_ruler_name_with_title.mongol" text="Ruler {RULER.NAME}"/>
-		<string id="str_faction_ruler_name_with_title_f.mongol" text="Khatun of the {FACTION}"/>
-		<string id="str_faction_ruler_term_in_speech.mongol" text="the Khan, {RULER.NAME}"/>
-		<string id="str_faction_ruler_term_in_speech_f.mongol" text="the Khatun, {RULER.NAME}"/>
-		<string id="str_kingdom_formal_name.clan_mongol_malek" text="Khongirad"/>
-		<string id="str_kingdom_formal_name.clan_mongol_padeshah" text="Borjigin"/>
-		<string id="str_kingdom_formal_name.mongol_kingdom" text="Mongol Ulus"/>
-		<string id="str_liege_title.mongol" text="Khagan"/>
-		<string id="str_liege_title_female.mongol" text="Khatun"/>
-		<string id="str_neutral_term_for_culture.mongol" text="Mongol"/>
-	<string id="str_religion_description.SteppeShamanism" text="Steppe Shamanism is the older faith of the open grass. Its shamans do not build temples to the sky; they travel between camps with drums, felt idols and the bones of their ancestors, and they speak for the spirits that live in rivers, mountains and the wind. Tengrism honours the eternal heaven above; shamanism bargains with everything underneath it."/>
-	<string id="str_religion_name.SteppeShamanism" text="Steppe Shamanism"/>
+		<string id="str_adjective_for_culture.mongol" text="مغولی"/>
+		<string id="str_adjective_for_faction.mongol_kingdom" text="مغولی"/>
+		<string id="str_culture_description.mongol" text="خاندان‌های مغول از استپ‌های شرقی به میدان می‌آیند؛ کماندارانی سواره که از پشت زین می‌جنگند، دامدارانی که دارایی‌شان را با اسب و گوسفند می‌سنجند و اردویی که فرمان یک خان را می‌برد. ارزش هر مرد به قولی است که می‌دهد، کمانی که به دست می‌گیرد و اسب‌هایی که پرورش می‌دهد؛ ارزش هر خاندان هم به پیمان‌هایی است که نگه می‌دارد. زمستان را در اردوگاه‌های دیوارنمدی می‌گذرانند، تابستان را در چراگاه‌های بلند و میان این دو فصل، یورش می‌برند، دادوستد می‌کنند و از شهرهای حاشیهٔ علفزار خراج می‌گیرند."/>
+		<string id="str_faction_formal_name_for_culture.mongol" text="اولوس مغول"/>
+		<string id="str_faction_informal_name_for_culture.mongol" text="اردوی مغول"/>
+		<string id="str_faction_noble_name_with_title.mongol" text="نویان {RULER.NAME}"/>
+		<string id="str_faction_official.mongol" text="خان"/>
+		<string id="str_faction_official_f.mongol" text="خاتون"/>
+		<string id="str_faction_ruler.mongol" text="خان"/>
+		<string id="str_faction_ruler_f.mongol" text="خاتون"/>
+		<string id="str_faction_ruler_name_with_title.mongol" text="فرمانروا {RULER.NAME}"/>
+		<string id="str_faction_ruler_name_with_title_f.mongol" text="خاتونِ {FACTION}"/>
+		<string id="str_faction_ruler_term_in_speech.mongol" text="خان، {RULER.NAME}"/>
+		<string id="str_faction_ruler_term_in_speech_f.mongol" text="خاتون، {RULER.NAME}"/>
+		<string id="str_kingdom_formal_name.clan_mongol_malek" text="قونقیرات"/>
+		<string id="str_kingdom_formal_name.clan_mongol_padeshah" text="بورجیگین"/>
+		<string id="str_kingdom_formal_name.mongol_kingdom" text="اولوس مغول"/>
+		<string id="str_liege_title.mongol" text="خاقان"/>
+		<string id="str_liege_title_female.mongol" text="خاتون"/>
+		<string id="str_neutral_term_for_culture.mongol" text="مغول"/>
+	<string id="str_religion_description.SteppeShamanism" text="شمنیسم استپی، آیین کهن مردمان علفزارهای باز است. شمن‌های این آیین برای آسمان پرستشگاه نمی‌سازند؛ آن‌ها با طبل، بت‌های نمدی و استخوان نیاکان از اردوگاهی به اردوگاه دیگر می‌روند و از ارواحی سخن می‌گویند که در رودها، کوه‌ها و باد زندگی می‌کنند. تنگری‌باوری آسمان جاودان را گرامی می‌دارد؛ شمنیسم با هرآنچه در زیر آن است، سر و کار دارد."/>
+	<string id="str_religion_name.SteppeShamanism" text="شمنیسم استپی"/>
 	<string id="spc_notable_mongol_merchant_1" text="{FIRSTNAME} the Merchant"/>
 	<string id="spc_notable_mongol_0b" text="{FIRSTNAME} the Merchant"/>
 	<string id="spc_notable_mongol_1" text="{FIRSTNAME} the Merchant"/>
@@ -536,7 +536,7 @@
 	<string id="spc_mongol_headman_1" text="{FIRSTNAME} the Headman"/>
 	<string id="spc_mongol_headman_2" text="{FIRSTNAME} the Headman"/>
 	<string id="spc_mongol_headman_3" text="{FIRSTNAME} the Headman"/>
-		<string id="mongol_ruler_title" text="Khan"/>
+		<string id="mongol_ruler_title" text="خان"/>
 	<string id="mongol_name_male_000" text="Temujin"/>
 	<string id="mongol_name_male_001" text="Jochi"/>
 	<string id="mongol_name_male_002" text="Chagatai"/>
