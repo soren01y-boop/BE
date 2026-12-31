@@ -1078,5 +1078,123 @@
     <string id="AIInfluence_MemoryBookPageInHistory_Hint" text="هرکسی که در گفت‌وگو شرکت داشته، صفحه دفتر خاطرات را دریافت می‌کند. اگر روشن باشد، صفحه در تاریخچه گفت‌وگوی همه شرکت‌کنندگان هم نمایش داده می‌شود؛ درست در زمان ثبت آن. پیام‌های تازه زیر آن می‌آیند و صفحه همراه پیام‌ها به بالا می‌رود. صفحه تازه جای صفحه قبلی را می‌گیرد. پرامپت‌ها به‌اندازه یک صفحه طولانی‌تر می‌شوند. اگر خاموش باشد، صفحه‌ها در دفتر می‌مانند اما به شخصیت‌ها نشان داده نمی‌شوند (پیش‌فرض: خاموش)." />
     <string id="AIInfluence_EncyclopediaReligion" text="مذهب:" />
     <string id="AIInfluence_MemoryBookGenerateImages" text="ساخت تصویر برای دفتر خاطرات (فقط Player2)" />
+      <string id="AIInfluence_MemoryBookGenerateImages_Hint" text="پس از ساخته شدن خاطره، از طریق Player2 برای صحنه تصویر تولید می‌کند و تصویر چهره و اندام حداکثر ۴ شخصیت نام‌برده‌شده را به‌عنوان مرجع به آن می‌دهد." />
+    <string id="AIInfluence_Today" text="امروز" />
+    <string id="AIInfluence_1DayAgo" text="یک روز پیش" />
+    <string id="AIInfluence_DaysAgoFew" text="{DAYS} روز پیش" />
+    <string id="AIInfluence_DaysAgoMany" text="{DAYS} روز پیش" />
+    <string id="AIInfluence_DaysAgo" text="{DAYS} روز پیش" />
+    <string id="AIInfluence_WorldEvent" text="رویداد جهانی" />
+    <string id="AIInfluence_AllKingdoms" text="همه پادشاهی‌ها" />
+    <string id="AIInfluence_Unknown" text="نامشخص" />
+    <string id="AIInfluence_Participants" text="شرکت‌کنندگان" />
+    <string id="AIInfluence_MultipleFactions" text="چندین جناح" />
+    <string id="AIInfluence_RulerStatement" text="بیانیه فرمانروا" />
+    <string id="AIInfluence_UnknownRuler" text="فرمانروای ناشناس" />
+    <string id="AIInfluence_ErrorLoadingEvents" text="خطا در بارگذاری رویدادها" />
+    <string id="AIInfluence_ActionHeader" text="اقدام‌ها:" />
+    <string id="AIInfluence_Action_DeclareWar" text="{SOURCE} به {TARGETS} اعلان جنگ می‌کند" />
+    <string id="AIInfluence_Action_ProposePeace" text="{SOURCE} به {TARGETS} پیشنهاد صلح می‌دهد" />
+    <string id="AIInfluence_Action_AcceptPeace" text="{SOURCE} صلح با {TARGETS} را می‌پذیرد" />
+    <string id="AIInfluence_Action_ProposePeaceTerms" text="{SOURCE} به {TARGETS} پیشنهاد صلح می‌دهد، به‌شرط پرداخت: {TERMS}" />
+    <string id="AIInfluence_Action_AcceptPeaceTerms" text="{SOURCE} صلح با {TARGETS} را می‌پذیرد و پرداخت می‌کند: {TERMS}" />
+    <string id="AIInfluence_Action_DemandReparationsAmount" text="{SOURCE} از {TARGETS} غرامت جنگی می‌خواهد: {TERMS}" />
+    <string id="AIInfluence_Action_DemandTributeAmount" text="{SOURCE} از {TARGETS} خراج می‌خواهد: {TERMS}" />
+    <string id="AIInfluence_Terms_Reparations" text="پرداخت یک‌باره {GOLD} دینار" />
+    <string id="AIInfluence_Terms_Tribute" text="روزانه {GOLD} دینار به‌مدت {DAYS} روز" />
+    <string id="AIInfluence_Action_RejectPeace" text="{SOURCE} پیشنهاد صلح با {TARGETS} را رد می‌کند" />
+    <string id="AIInfluence_Action_ProposeAlliance" text="{SOURCE} به {TARGETS} پیشنهاد اتحاد می‌دهد" />
+    <string id="AIInfluence_Action_AcceptAlliance" text="{SOURCE} پیشنهاد اتحاد با {TARGETS} را می‌پذیرد" />
+    <string id="AIInfluence_Action_RejectAlliance" text="{SOURCE} پیشنهاد اتحاد با {TARGETS} را رد می‌کند" />
+    <string id="AIInfluence_Action_BreakAlliance" text="{SOURCE} اتحاد با {TARGETS} را لغو می‌کند" />
+    <string id="AIInfluence_Action_ProposeTrade" text="{SOURCE} به {TARGETS} پیشنهاد پیمان تجاری می‌دهد" />
+    <string id="AIInfluence_Action_AcceptTrade" text="{SOURCE} پیمان تجاری با {TARGETS} را می‌پذیرد" />
+    <string id="AIInfluence_Action_RejectTrade" text="{SOURCE} پیمان تجاری با {TARGETS} را رد می‌کند" />
+    <string id="AIInfluence_Action_EndTrade" text="{SOURCE} پیمان تجاری با {TARGETS} را پایان می‌دهد" />
+    <string id="AIInfluence_Action_DemandTribute" text="{SOURCE} از {TARGETS} خراج می‌خواهد" />
+    <string id="AIInfluence_Action_AcceptTribute" text="{SOURCE} خراج می‌پردازد: {TARGETS}" />
+    <string id="AIInfluence_Action_RejectTribute" text="{SOURCE} از پرداخت خراج به {TARGETS} خودداری می‌کند" />
+    <string id="AIInfluence_Action_EndTribute" text="{SOURCE} پرداخت خراج به {TARGETS} را متوقف می‌کند" />
+    <string id="AIInfluence_Action_DemandReparations" text="{SOURCE} از {TARGETS} غرامت جنگی می‌خواهد" />
+    <string id="AIInfluence_Action_AcceptReparations" text="{SOURCE} غرامت جنگی می‌پردازد: {TARGETS}" />
+    <string id="AIInfluence_Action_RejectReparations" text="{SOURCE} از پرداخت غرامت جنگی به {TARGETS} خودداری می‌کند" />
+    <string id="AIInfluence_Action_TransferTerritory" text="{SOURCE} سرزمینی را به {TARGETS} واگذار می‌کند" />
+    <string id="AIInfluence_Action_DemandTerritory" text="{SOURCE} از {TARGETS} درخواست واگذاری سرزمین می‌کند" />
+    <string id="AIInfluence_Action_RejectTerritory" text="{SOURCE} درخواست واگذاری سرزمین از سوی {TARGETS} را رد می‌کند" />
+    <string id="AIInfluence_Action_DemandRelease" text="{SOURCE} از {TARGETS} می‌خواهد لردهای اسیرش را آزاد کنند" />
+    <string id="AIInfluence_Action_ReleasePrisoners" text="{SOURCE} لردهای اسیر {TARGETS} را آزاد می‌کند" />
+    <string id="AIInfluence_Action_RejectRelease" text="{SOURCE} از آزاد کردن لردهای اسیر {TARGETS} خودداری می‌کند" />
+    <string id="AIInfluence_Diplomacy_ReleasedLords" text="{KINGDOM} لردهای اسیر {TARGET} را آزاد می‌کند: {NAMES}." />
+    <string id="AIInfluence_Action_ExpelClan" text="{SOURCE} خاندان {TARGETS} را از پادشاهی بیرون می‌کند" />
+    <string id="AIInfluence_Action_QuarantineSettlement" text="{SOURCE}، {SETTLEMENT} را به‌مدت {DAYS} روز قرنطینه می‌کند" />
+    <string id="AIInfluence_Action_GrantFief" text="{SOURCE} ملکی را به خاندان {TARGETS} واگذار می‌کند" />
+    <string id="AIInfluence_Action_GrantFiefSettlement" text="{SOURCE}، {SETTLEMENT} را به خاندان {CLAN} واگذار می‌کند" />
+    <string id="AIInfluence_Action_ConfiscateFief" text="{SOURCE} املاک {TARGETS} را مصادره می‌کند" />
+    <string id="AIInfluence_Action_DeclareWarOnClan" text="{SOURCE} به خاندان {TARGETS} اعلان جنگ می‌کند" />
+    <string id="AIInfluence_Action_MakePeaceWithClan" text="{SOURCE} با خاندان {TARGETS} صلح می‌کند" />
+    <string id="AIInfluence_Action_LiftQuarantine" text="{SOURCE} قرنطینه {TARGETS} را لغو می‌کند" />
+    <string id="AIInfluence_ReasonHeader" text="دلیل:" />
+    <string id="AIInfluence_EconomicEffect_Scope_AllSettlements" text="همه سکونتگاه‌ها" />
+    <string id="AIInfluence_EconomicEffect_Scope_Towns" text="شهرها" />
+    <string id="AIInfluence_EconomicEffect_Scope_Castles" text="قلعه‌ها" />
+    <string id="AIInfluence_EconomicEffect_Scope_Villages" text="روستاها" />
+    <string id="AIInfluence_EconomicEffect_ProsperityDelta" text="رونق: {VALUE}" />
+    <string id="AIInfluence_EconomicEffect_ProsperityDeltaPerDay" text="رونق: روزانه {VALUE} (به‌مدت {DAYS} روز)" />
+    <string id="AIInfluence_EconomicEffect_FoodDelta" text="آذوقه: {VALUE}" />
+    <string id="AIInfluence_EconomicEffect_FoodDeltaPerDay" text="آذوقه: روزانه {VALUE} (به‌مدت {DAYS} روز)" />
+    <string id="AIInfluence_EconomicEffect_SecurityDelta" text="امنیت: {VALUE}" />
+    <string id="AIInfluence_EconomicEffect_SecurityDeltaPerDay" text="امنیت: روزانه {VALUE} (به‌مدت {DAYS} روز)" />
+    <string id="AIInfluence_EconomicEffect_LoyaltyDelta" text="وفاداری: {VALUE}" />
+    <string id="AIInfluence_EconomicEffect_LoyaltyDeltaPerDay" text="وفاداری: روزانه {VALUE} (به‌مدت {DAYS} روز)" />
+    <string id="AIInfluence_EconomicEffect_IncomeMultiplier" text="درآمد: {VALUE}٪" />
+    <string id="AIInfluence_EconomicEffect_MarketPriceRose" text="قیمت {CATEGORY} به‌اندازه {PERCENT}٪ افزایش یافت" />
+    <string id="AIInfluence_EconomicEffect_MarketPriceFell" text="قیمت {CATEGORY} به‌اندازه {PERCENT}٪ کاهش یافت" />
+    <string id="AIInfluence_EconomicEffect_AndMore" text="{SETTLEMENTS} و {COUNT} مورد دیگر" />
+    <string id="AIInfluence_EconomicEffect_In" text="در {TARGET}" />
+    <string id="AIInfluence_Group_Economic" text="اثرات اقتصادی" />
+    <string id="AIInfluence_ProsperityDeltaMin" text="حداقل تغییر رونق" />
+    <string id="AIInfluence_ProsperityDeltaMin_Hint" text="کمترین مقدار تغییر رونق که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۱۰۰-." />
+    <string id="AIInfluence_ProsperityDeltaMax" text="حداکثر تغییر رونق" />
+    <string id="AIInfluence_ProsperityDeltaMax_Hint" text="بیشترین مقدار تغییر رونق که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۱۰۰." />
+    <string id="AIInfluence_ProsperityDeltaPerDayMin" text="حداقل تغییر روزانه رونق" />
+    <string id="AIInfluence_ProsperityDeltaPerDayMin_Hint" text="کمترین مقدار تغییر روزانه رونق که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۱۰-." />
+    <string id="AIInfluence_ProsperityDeltaPerDayMax" text="حداکثر تغییر روزانه رونق" />
+    <string id="AIInfluence_ProsperityDeltaPerDayMax_Hint" text="بیشترین مقدار تغییر روزانه رونق که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۱۰." />
+    <string id="AIInfluence_FoodDeltaMin" text="حداقل تغییر آذوقه" />
+    <string id="AIInfluence_FoodDeltaMin_Hint" text="کمترین مقدار تغییر آذوقه که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۱۰۰-." />
+    <string id="AIInfluence_FoodDeltaMax" text="حداکثر تغییر آذوقه" />
+    <string id="AIInfluence_FoodDeltaMax_Hint" text="بیشترین مقدار تغییر آذوقه که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۱۰۰." />
+    <string id="AIInfluence_FoodDeltaPerDayMin" text="حداقل تغییر روزانه آذوقه" />
+    <string id="AIInfluence_FoodDeltaPerDayMin_Hint" text="کمترین مقدار تغییر روزانه آذوقه که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۱۰-." />
+    <string id="AIInfluence_FoodDeltaPerDayMax" text="حداکثر تغییر روزانه آذوقه" />
+    <string id="AIInfluence_FoodDeltaPerDayMax_Hint" text="بیشترین مقدار تغییر روزانه آذوقه که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۱۰." />
+    <string id="AIInfluence_SecurityDeltaMin" text="حداقل تغییر امنیت" />
+    <string id="AIInfluence_SecurityDeltaMin_Hint" text="کمترین مقدار تغییر امنیت که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۵-." />
+    <string id="AIInfluence_SecurityDeltaMax" text="حداکثر تغییر امنیت" />
+    <string id="AIInfluence_SecurityDeltaMax_Hint" text="بیشترین مقدار تغییر امنیت که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۵." />
+    <string id="AIInfluence_LoyaltyDeltaMin" text="حداقل تغییر وفاداری" />
+    <string id="AIInfluence_LoyaltyDeltaMin_Hint" text="کمترین مقدار تغییر وفاداری که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۵-." />
+    <string id="AIInfluence_LoyaltyDeltaMax" text="حداکثر تغییر وفاداری" />
+    <string id="AIInfluence_LoyaltyDeltaMax_Hint" text="بیشترین مقدار تغییر وفاداری که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۵." />
+    <string id="AIInfluence_SecurityDeltaPerDayMin" text="حداقل تغییر روزانه امنیت" />
+    <string id="AIInfluence_SecurityDeltaPerDayMin_Hint" text="کمترین مقدار تغییر روزانه امنیت که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. چون امنیت بین ۰ تا ۱۰۰ است، مقدارها باید کوچک باشند (۰٫۲ یا ۰٫۵). پیش‌فرض: ۱-." />
+    <string id="AIInfluence_SecurityDeltaPerDayMax" text="حداکثر تغییر روزانه امنیت" />
+    <string id="AIInfluence_SecurityDeltaPerDayMax_Hint" text="بیشترین مقدار تغییر روزانه امنیت که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. چون امنیت بین ۰ تا ۱۰۰ است، مقدارها باید کوچک باشند (۰٫۲ یا ۰٫۵). پیش‌فرض: ۱." />
+    <string id="AIInfluence_LoyaltyDeltaPerDayMin" text="حداقل تغییر روزانه وفاداری" />
+    <string id="AIInfluence_LoyaltyDeltaPerDayMin_Hint" text="کمترین مقدار تغییر روزانه وفاداری که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. چون وفاداری بین ۰ تا ۱۰۰ است، مقدارها باید کوچک باشند (۰٫۲ یا ۰٫۵). پیش‌فرض: ۱-." />
+    <string id="AIInfluence_LoyaltyDeltaPerDayMax" text="حداکثر تغییر روزانه وفاداری" />
+    <string id="AIInfluence_LoyaltyDeltaPerDayMax_Hint" text="بیشترین مقدار تغییر روزانه وفاداری که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. چون وفاداری بین ۰ تا ۱۰۰ است، مقدارها باید کوچک باشند (۰٫۲ یا ۰٫۵). پیش‌فرض: ۱." />
+    <string id="AIInfluence_MarketPriceChangePercentMin" text="حداقل تغییر قیمت کالاها (%)" />
+    <string id="AIInfluence_MarketPriceChangePercentMin_Hint" text="حد پایین فیلد price_change_percent در market_price_modifiers (عدد منفی یعنی ارزان‌تر شدن). هنگام اعمال اثرها، مقدارها به این بازه محدود می‌شوند. پیش‌فرض: ۵۰-." />
+    <string id="AIInfluence_MarketPriceChangePercentMax" text="حداکثر تغییر قیمت کالاها (%)" />
+    <string id="AIInfluence_MarketPriceChangePercentMax_Hint" text="حد بالای فیلد price_change_percent در market_price_modifiers (عدد مثبت یعنی گران‌تر شدن). هنگام اعمال اثرها، مقدارها به این بازه محدود می‌شوند. پیش‌فرض: ۵۰." />
+    <string id="AIInfluence_IncomeMultiplierMin" text="حداقل ضریب درآمد" />
+    <string id="AIInfluence_IncomeMultiplierMin_Hint" text="کمترین ضریب درآمدی که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۰٫۵ (۵۰٪ درآمد)." />
+    <string id="AIInfluence_IncomeMultiplierMax" text="حداکثر ضریب درآمد" />
+    <string id="AIInfluence_IncomeMultiplierMax_Hint" text="بیشترین ضریب درآمدی که هوش مصنوعی می‌تواند در اثرات اقتصادی اعمال کند. پیش‌فرض: ۱٫۵ (۱۵۰٪ درآمد)." />
+    <string id="AIInfluence_DurationDaysMin" text="حداقل مدت اثر (روز)" />
+    <string id="AIInfluence_DurationDaysMin_Hint" text="حداقل مدت اثرات اقتصادی بر حسب روز. پیش‌فرض: ۷ روز." />
+    <string id="AIInfluence_DurationDaysMax" text="حداکثر مدت اثر (روز)" />
+    <string id="AIInfluence_DurationDaysMax_Hint" text="حداکثر مدت اثرات اقتصادی بر حسب روز. پیش‌فرض: ۹۰ روز." />
   </strings>
 </base>
