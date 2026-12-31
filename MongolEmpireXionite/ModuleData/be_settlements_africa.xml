@@ -32,7 +32,7 @@
      Nothing else is touched: the five original settlements keep the positions, gate rotations,
      building levels, scenes and prosperity they shipped with.
 ============================================================================================ --><Settlements>
-<Settlement id="town_ere_alexandria" name="{=Settlements.Settlement.name.town_ere_alexandria}Alexandria" owner="Faction.clan_misr_magna" posX="884.851" posY="737.6" culture="Culture.misri" gate_posX="886.2572" gate_posY="734.1033" text="{=Alexandria}A city in Aegyptus">
+<Settlement id="town_ere_alexandria" name="{=Settlements.Settlement.name.town_ere_alexandria}اسکندریه" owner="Faction.clan_misr_magna" posX="884.851" posY="737.6" culture="Culture.misri" gate_posX="886.2572" gate_posY="734.1033" text="{=Alexandria}شهری در مصر">
 	<Components>
 		<Town id="town_comp_ere_alexandria" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -67,7 +67,7 @@
 		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="town_ere_ptolemais_hermiou" name="{=Settlements.Settlement.name.town_ere_ptolemais_hermiou}Ptolemais Hermiou" owner="Faction.clan_misr_heb" posX="930.650" posY="639.690" culture="Culture.misri" gate_posX="931.238" gate_posY="636.8886" text="{=Ptolemais Hermiou}A city in Aegyptus">
+<Settlement id="town_ere_ptolemais_hermiou" name="{=Settlements.Settlement.name.town_ere_ptolemais_hermiou}پتولماییس هرمئو" owner="Faction.clan_misr_heb" posX="930.650" posY="639.690" culture="Culture.misri" gate_posX="931.238" gate_posY="636.8886" text="{=Ptolemais Hermiou}شهری در مصر">
 	<Components>
 		<Town id="town_comp_ere_ptolemais_hermiou" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -102,7 +102,7 @@
 		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="castle_ere_pelusium" name="{=Settlements.Settlement.name.castle_ere_pelusium}Pelusium" owner="Faction.clan_misr_magna" posX="935.926" posY="746.309" culture="Culture.misri" gate_posX="936.2438" gate_posY="743.2829">
+<Settlement id="castle_ere_pelusium" name="{=Settlements.Settlement.name.castle_ere_pelusium}پلوزیوم" owner="Faction.clan_misr_magna" posX="935.926" posY="746.309" culture="Culture.misri" gate_posX="936.2438" gate_posY="743.2829">
 	<Components>
 		<Town id="castle_comp_ere_pelusium" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -126,7 +126,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="castle_ere_oxyrhynchus" name="{=Settlements.Settlement.name.castle_ere_oxyrhynchus}Oxyrhynchus" owner="Faction.clan_misr_theb" posX="900.656" posY="681.435" culture="Culture.misri" gate_posX="898.3444" gate_posY="679.5769">
+<Settlement id="castle_ere_oxyrhynchus" name="{=Settlements.Settlement.name.castle_ere_oxyrhynchus}اکسی‌رینخوس" owner="Faction.clan_misr_theb" posX="900.656" posY="681.435" culture="Culture.misri" gate_posX="898.3444" gate_posY="679.5769">
 	<Components>
 		<Town id="castle_comp_ere_oxyrhynchus" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -150,7 +150,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="castle_ere_mothis" name="{=Settlements.Settlement.name.castle_ere_mothis}Mothis" owner="Faction.clan_misr_magna" posX="890.836" posY="608.573" culture="Culture.misri" gate_posX="893.3289" gate_posY="606.9663">
+<Settlement id="castle_ere_mothis" name="{=Settlements.Settlement.name.castle_ere_mothis}موتیس" owner="Faction.clan_misr_magna" posX="890.836" posY="608.573" culture="Culture.misri" gate_posX="893.3289" gate_posY="606.9663">
 	<Components>
 		<Town id="castle_comp_ere_mothis" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -174,7 +174,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="castle_ere_syene" name="{=Settlements.Settlement.name.castle_ere_syene}Syene" owner="Faction.clan_misr_syene" posX="993.706" posY="576.153" culture="Culture.misri" gate_posX="995.306" gate_posY="573.553">
+<Settlement id="castle_ere_syene" name="{=Settlements.Settlement.name.castle_ere_syene}اسوان" owner="Faction.clan_misr_syene" posX="993.706" posY="576.153" culture="Culture.misri" gate_posX="995.306" gate_posY="573.553">
 	<Components>
 		<Town id="castle_comp_ere_syene" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -198,7 +198,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="castle_ere_didyme" name="{=Settlements.Settlement.name.castle_ere_didyme}Didyme" owner="Faction.clan_misr_theb" posX="993.136" posY="467.809" culture="Culture.misri" gate_posX="994.736" gate_posY="465.209">
+<Settlement id="castle_ere_didyme" name="{=Settlements.Settlement.name.castle_ere_didyme}دیدیمه" owner="Faction.clan_misr_theb" posX="993.136" posY="467.809" culture="Culture.misri" gate_posX="994.736" gate_posY="465.209">
 	<Components>
 		<Town id="town_comp_ere_didyme" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -233,7 +233,7 @@
 		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="castle_ere_philoteras" name="{=Settlements.Settlement.name.castle_ere_philoteras}Philoteras" owner="Faction.clan_misr_red" posX="1004.576" posY="392.243" culture="Culture.misri" gate_posX="1006.176" gate_posY="389.643">
+<Settlement id="castle_ere_philoteras" name="{=Settlements.Settlement.name.castle_ere_philoteras}فیلوتراس" owner="Faction.clan_misr_red" posX="1004.576" posY="392.243" culture="Culture.misri" gate_posX="1006.176" gate_posY="389.643">
 	<Components>
 		<Town id="castle_comp_ere_philoteras" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -257,7 +257,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="town_ere_antinoopolis" name="{=Settlements.Settlement.name.town_ere_antinoopolis}Antinoopolis" owner="Faction.clan_misr_heb" posX="950.830" posY="673.560" culture="Culture.misri" gate_posX="952.430" gate_posY="670.960" text="{=Ptolemais Hermiou}A city in Aegyptus">
+<Settlement id="town_ere_antinoopolis" name="{=Settlements.Settlement.name.town_ere_antinoopolis}آنتینوپولیس" owner="Faction.clan_misr_heb" posX="950.830" posY="673.560" culture="Culture.misri" gate_posX="952.430" gate_posY="670.960" text="{=Ptolemais Hermiou}شهری در مصر">
 	<Components>
 		<Town id="town_comp_ere_antinoopolis" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -292,7 +292,7 @@
 		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_raphia" name="{=Settlements.Settlement.name.village_ere_raphia}Raphia" posX="966.400" posY="750.500" culture="Culture.misri" text="{=Raphia}A town in Aegyptus.">
+<Settlement id="village_ere_raphia" name="{=Settlements.Settlement.name.village_ere_raphia}رافیا" posX="966.400" posY="750.500" culture="Culture.misri" text="{=Raphia}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_ere_raphia" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.castle_ere_pelusium" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -305,7 +305,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_parva" name="{=Settlements.Settlement.name.village_ere_parva}Parva" posX="868.400" posY="671.700" culture="Culture.misri" text="{=Parva}A town in Aegyptus.">
+<Settlement id="village_ere_parva" name="{=Settlements.Settlement.name.village_ere_parva}پاروا" posX="868.400" posY="671.700" culture="Culture.misri" text="{=Parva}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_ere_parva" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_ere_oxyrhynchus" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -318,7 +318,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_hibis" name="{=Settlements.Settlement.name.village_ere_hibis}Hibis" posX="921.500" posY="617.400" culture="Culture.misri" text="{=Hibis}A town in Aegyptus.">
+<Settlement id="village_ere_hibis" name="{=Settlements.Settlement.name.village_ere_hibis}هیبیس" posX="921.500" posY="617.400" culture="Culture.misri" text="{=Hibis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_ere_hibis" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_ere_mothis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -331,7 +331,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_coptos" name="{=Settlements.Settlement.name.village_ere_coptos}Coptos" posX="986.937" posY="638.711" culture="Culture.misri" text="{=Coptos}A town in Aegyptus.">
+<Settlement id="village_ere_coptos" name="{=Settlements.Settlement.name.village_ere_coptos}قبطوس" posX="986.937" posY="638.711" culture="Culture.misri" text="{=Coptos}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_ere_coptos" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -344,7 +344,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_hermopolis" name="{=Settlements.Settlement.name.village_ere_hermopolis}Hermopolis" posX="907.400" posY="666.200" culture="Culture.misri" text="{=Hermopolis}A town in Aegyptus.">
+<Settlement id="village_ere_hermopolis" name="{=Settlements.Settlement.name.village_ere_hermopolis}هرموپولیس" posX="907.400" posY="666.200" culture="Culture.misri" text="{=Hermopolis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_ere_hermopolis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -357,7 +357,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_lyconpolis" name="{=Settlements.Settlement.name.village_ere_lyconpolis}Lyconpolis" posX="900.926" posY="639.565" culture="Culture.misri" text="{=Lyconpolis}A town in Aegyptus.">
+<Settlement id="village_ere_lyconpolis" name="{=Settlements.Settlement.name.village_ere_lyconpolis}لیکوپولیس" posX="900.926" posY="639.565" culture="Culture.misri" text="{=Lyconpolis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_ere_lyconpolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -370,7 +370,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_thebae" name="{=Settlements.Settlement.name.village_ere_thebae}Thebae" posX="955.000" posY="619.500" culture="Culture.misri" text="{=Thebae}A town in Aegyptus.">
+<Settlement id="village_ere_thebae" name="{=Settlements.Settlement.name.village_ere_thebae}تبای" posX="955.000" posY="619.500" culture="Culture.misri" text="{=Thebae}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_ere_thebae" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -383,7 +383,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_memphis" name="{=Settlements.Settlement.name.village_ere_memphis}Memphis" posX="909.700" posY="718.900" culture="Culture.misri" text="{=Memphis}A town in Aegyptus.">
+<Settlement id="village_ere_memphis" name="{=Settlements.Settlement.name.village_ere_memphis}ممفیس" posX="909.700" posY="718.900" culture="Culture.misri" text="{=Memphis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_ere_memphis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -396,7 +396,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_leontopolis" name="{=Settlements.Settlement.name.village_ere_leontopolis}Leontopolis" posX="919.500" posY="738.000" culture="Culture.misri" text="{=Leontopolis}A town in Aegyptus.">
+<Settlement id="village_ere_leontopolis" name="{=Settlements.Settlement.name.village_ere_leontopolis}لئونتوپولیس" posX="919.500" posY="738.000" culture="Culture.misri" text="{=Leontopolis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_ere_leontopolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -409,7 +409,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_nilopolis" name="{=Settlements.Settlement.name.village_ere_nilopolis}Nilopolis" posX="909.600" posY="698.800" culture="Culture.misri" text="{=Nilopolis}A town in Aegyptus.">
+<Settlement id="village_ere_nilopolis" name="{=Settlements.Settlement.name.village_ere_nilopolis}نیلوپولیس" posX="909.600" posY="698.800" culture="Culture.misri" text="{=Nilopolis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_ere_nilopolis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -422,7 +422,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_antiphrae" name="{=Settlements.Settlement.name.village_ere_antiphrae}Antiphrae" posX="884.851" posY="723.600" culture="Culture.misri" text="{=Antiphrae}A town in Aegyptus.">
+<Settlement id="village_ere_antiphrae" name="{=Settlements.Settlement.name.village_ere_antiphrae}آنتیفرای" posX="884.851" posY="723.600" culture="Culture.misri" text="{=Antiphrae}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_ere_antiphrae" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -435,7 +435,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_naukratis" name="{=Settlements.Settlement.name.village_egy_naukratis}Naukratis" posX="897.465" posY="731.526" culture="Culture.misri" text="{=Naukratis}A town in Aegyptus.">
+<Settlement id="village_egy_naukratis" name="{=Settlements.Settlement.name.village_egy_naukratis}نائوکراتیس" posX="897.465" posY="731.526" culture="Culture.misri" text="{=Naukratis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_naukratis" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -448,7 +448,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_sais" name="{=Settlements.Settlement.name.village_egy_sais}Sais" posX="854.781" posY="726.655" culture="Culture.misri" text="{=Sais}A town in Aegyptus.">
+<Settlement id="village_egy_sais" name="{=Settlements.Settlement.name.village_egy_sais}سائیس" posX="854.781" posY="726.655" culture="Culture.misri" text="{=Sais}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_sais" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -461,7 +461,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_bubastis" name="{=Settlements.Settlement.name.village_egy_bubastis}Bubastis" posX="922.277" posY="749.424" culture="Culture.misri" text="{=Bubastis}A town in Aegyptus.">
+<Settlement id="village_egy_bubastis" name="{=Settlements.Settlement.name.village_egy_bubastis}بوباستیس" posX="922.277" posY="749.424" culture="Culture.misri" text="{=Bubastis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_bubastis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_ere_pelusium" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -474,7 +474,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_tanis" name="{=Settlements.Settlement.name.village_egy_tanis}Tanis" posX="949.926" posY="746.309" culture="Culture.misri" text="{=Tanis}A town in Aegyptus.">
+<Settlement id="village_egy_tanis" name="{=Settlements.Settlement.name.village_egy_tanis}تانis" posX="949.926" posY="746.309" culture="Culture.misri" text="{=Tanis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_tanis" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_ere_pelusium" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -487,7 +487,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_herakleopolis" name="{=Settlements.Settlement.name.village_egy_herakleopolis}Herakleopolis" posX="876.896" posY="699.283" culture="Culture.misri" text="{=Herakleopolis}A town in Aegyptus.">
+<Settlement id="village_egy_herakleopolis" name="{=Settlements.Settlement.name.village_egy_herakleopolis}هراکلوپولیس" posX="876.896" posY="699.283" culture="Culture.misri" text="{=Herakleopolis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_herakleopolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_ere_oxyrhynchus" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -500,7 +500,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_aphroditopolis" name="{=Settlements.Settlement.name.village_egy_aphroditopolis}Aphroditopolis" posX="916.416" posY="691.535" culture="Culture.misri" text="{=Aphroditopolis}A town in Aegyptus.">
+<Settlement id="village_egy_aphroditopolis" name="{=Settlements.Settlement.name.village_egy_aphroditopolis}آفرودیتوپولیس" posX="916.416" posY="691.535" culture="Culture.misri" text="{=Aphroditopolis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_aphroditopolis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_ere_oxyrhynchus" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -513,7 +513,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_zawty" name="{=Settlements.Settlement.name.village_egy_zawty}Zawty" posX="876.000" posY="651.000" culture="Culture.misri" text="{=Zawty}A town in Aegyptus.">
+<Settlement id="village_egy_zawty" name="{=Settlements.Settlement.name.village_egy_zawty}زاوتی" posX="876.000" posY="651.000" culture="Culture.misri" text="{=Zawty}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_zawty" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_ere_mothis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -526,7 +526,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_trimithis" name="{=Settlements.Settlement.name.village_egy_trimithis}Trimithis" posX="879.216" posY="579.291" culture="Culture.misri" text="{=Trimithis}A town in Aegyptus.">
+<Settlement id="village_egy_trimithis" name="{=Settlements.Settlement.name.village_egy_trimithis}تریمیتیس" posX="879.216" posY="579.291" culture="Culture.misri" text="{=Trimithis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_trimithis" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_ere_mothis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -539,7 +539,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_hermonthis" name="{=Settlements.Settlement.name.village_egy_hermonthis}Hermonthis" posX="945.000" posY="606.000" culture="Culture.misri" text="{=Hermonthis}A town in Aegyptus.">
+<Settlement id="village_egy_hermonthis" name="{=Settlements.Settlement.name.village_egy_hermonthis}هرمونتیس" posX="945.000" posY="606.000" culture="Culture.misri" text="{=Hermonthis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_hermonthis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -552,7 +552,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_abydos" name="{=Settlements.Settlement.name.village_egy_abydos}Abydos" posX="948.000" posY="585.000" culture="Culture.misri" text="{=Abydos}A town in Aegyptus.">
+<Settlement id="village_egy_abydos" name="{=Settlements.Settlement.name.village_egy_abydos}آبیدوس" posX="948.000" posY="585.000" culture="Culture.misri" text="{=Abydos}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_abydos" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -565,7 +565,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_latopolis" name="{=Settlements.Settlement.name.village_egy_latopolis}Latopolis" posX="955.410" posY="558.810" culture="Culture.misri" text="{=Latopolis}A town in Aegyptus.">
+<Settlement id="village_egy_latopolis" name="{=Settlements.Settlement.name.village_egy_latopolis}لاتوپولیس" posX="955.410" posY="558.810" culture="Culture.misri" text="{=Latopolis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_latopolis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_ere_syene" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -578,7 +578,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_apollonopolis" name="{=Settlements.Settlement.name.village_egy_apollonopolis}Apollonopolis" posX="960.000" posY="532.000" culture="Culture.misri" text="{=Apollonopolis}A town in Aegyptus.">
+<Settlement id="village_egy_apollonopolis" name="{=Settlements.Settlement.name.village_egy_apollonopolis}آپولونوپولیس" posX="960.000" posY="532.000" culture="Culture.misri" text="{=Apollonopolis}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_apollonopolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_ere_syene" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -591,7 +591,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_ombos" name="{=Settlements.Settlement.name.village_egy_ombos}Ombos" posX="988.540" posY="541.720" culture="Culture.misri" text="{=Ombos}A town in Aegyptus.">
+<Settlement id="village_egy_ombos" name="{=Settlements.Settlement.name.village_egy_ombos}اومبوس" posX="988.540" posY="541.720" culture="Culture.misri" text="{=Ombos}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_ombos" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_ere_syene" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -604,7 +604,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_philae" name="{=Settlements.Settlement.name.village_egy_philae}Philae" posX="923.480" posY="542.780" culture="Culture.misri" text="{=Philae}A town in Aegyptus.">
+<Settlement id="village_egy_philae" name="{=Settlements.Settlement.name.village_egy_philae}فیله" posX="923.480" posY="542.780" culture="Culture.misri" text="{=Philae}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_philae" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_ere_syene" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -617,7 +617,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_nechesia" name="{=Settlements.Settlement.name.village_egy_nechesia}Nechesia" posX="1144.751" posY="410.806" culture="Culture.misri" text="{=Nechesia}A town in Aegyptus.">
+<Settlement id="village_egy_nechesia" name="{=Settlements.Settlement.name.village_egy_nechesia}نخسیا" posX="1144.751" posY="410.806" culture="Culture.misri" text="{=Nechesia}آبادی‌ای در مصر.">
 	<Components>
 		<Village id="village_comp_egy_nechesia" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_ere_philoteras" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -630,7 +630,7 @@
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="castle_ere_paraetonium" name="{=Settlements.Settlement.name.castle_ere_paraetonium}Paraetonium" owner="Faction.clan_barqa_2" posX="821.445" posY="735.914" culture="Culture.berber" gate_posX="821.2554" gate_posY="732.8772">
+<Settlement id="castle_ere_paraetonium" name="{=Settlements.Settlement.name.castle_ere_paraetonium}پارائتونیوم" owner="Faction.clan_barqa_2" posX="821.445" posY="735.914" culture="Culture.berber" gate_posX="821.2554" gate_posY="732.8772">
 		<Components>
 			<Town id="castle_comp_ere_paraetonium" is_castle="true" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="500">
 				<Buildings>
@@ -713,7 +713,7 @@
 			<Location id="prison" scene_name="empire_dungeon_stealth"/>
 		</Locations>
 	</Settlement>
-<Settlement id="town_africa_carthago" name="{=town_africa_carthago}Carthage" owner="Faction.clan_ifriqiya_1" posX="464.380" posY="805.110" culture="Culture.afriqi" gate_posX="465.780" gate_posY="802.310" text="{=town_africa_carthago_desc}The greatest city of the Latin West after Rome herself - double harbour, grain fleet, and the schools where Augustine learned and Cyprian wrote. Scipio levelled her, Caesar rebuilt her, the Vandals took her, and the emperor has just taken her back. Under the surface the old Punic ditches still run.">
+<Settlement id="town_africa_carthago" name="{=town_africa_carthago}کارتاژ" owner="Faction.clan_ifriqiya_1" posX="464.380" posY="805.110" culture="Culture.afriqi" gate_posX="465.780" gate_posY="802.310" text="{=town_africa_carthago_desc}The greatest city of the Latin West after Rome herself - double harbour, grain fleet, and the schools where Augustine learned and Cyprian wrote. Scipio levelled her, Caesar rebuilt her, the Vandals took her, and the emperor has just taken her back. Under the surface the old Punic ditches still run.">
 		<Components>
 			<Town id="town_comp_africa_carthago" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -929,7 +929,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="castle_egy_trimithis" name="{=egy_name_castle_egy_trimithis}Trimithis" owner="Faction.clan_misr_syene" posX="720.540" posY="489.150" culture="Culture.misri" gate_posX="722.140" gate_posY="486.550">
+<Settlement id="castle_egy_trimithis" name="{=egy_name_castle_egy_trimithis}تریمیتیس" owner="Faction.clan_misr_syene" posX="720.540" posY="489.150" culture="Culture.misri" gate_posX="722.140" gate_posY="486.550">
 	<Components>
 		<Town id="castle_comp_castle_egy_trimithis" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
