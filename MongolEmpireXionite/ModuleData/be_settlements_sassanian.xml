@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <Settlements>
-  <Settlement id="be_wonder_hanging_gardens" name="{=BEWonderHangingGardensName}باغ‌های معلق" posX="1175.25" posY="807.91" gate_posX="1175.25" gate_posY="807.91" culture="Culture.sassanid" text="{=BEWonderHangingGardensDescription}The legendary Hanging Gardens of Babylon, one of the seven wonders of the ancient world. As you approach the famous Ishtar Gate, you see the fabulously ornamented terraces of the gardens in the distance.">
+  <Settlement id="be_wonder_hanging_gardens" name="{=BEWonderHangingGardensName}باغ‌های معلق" posX="1175.25" posY="807.91" gate_posX="1175.25" gate_posY="807.91" culture="Culture.sassanid" text="{=BEWonderHangingGardensDescription}باغ‌های معلق افسانه‌ای بابل، یکی از عجایب هفت‌گانهٔ جهان باستان، در اینجا قرار دارند. وقتی به دروازهٔ مشهور ایشتار نزدیک می‌شوید، تراس‌های پرزرق‌وبرق باغ را از دور می‌بینید.">
 	<Components>
 		<CustomSettlementComponent id="be_wonder_hanging_gardens_component" component_name="BEWonderSettlementComponent" map_icon="bandit_hideout_b" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="retirement_wait"/>
 	</Components>
@@ -8,7 +8,7 @@
 		<Location id="wonder_center" scene_name="be_wonder_hanging_gardens" max_prosperity="100"/>
 	</Locations>
 </Settlement>
-  <Settlement id="be_wonder_rostam" name="{=BEWonderRostamName}آرامگاه‌های صخره‌ای رستم" posX="1349.00" posY="788.85" gate_posX="1349.00" gate_posY="788.85" culture="Culture.sassanid" text="{=BEWonderRostamDescription}Necropolis of the Persian Kings, carved into the arid cliffside, featuring several Achaemenid royal tombs, as well as rock reliefs of Sassanid kings.">
+  <Settlement id="be_wonder_rostam" name="{=BEWonderRostamName}آرامگاه‌های صخره‌ای رستم" posX="1349.00" posY="788.85" gate_posX="1349.00" gate_posY="788.85" culture="Culture.sassanid" text="{=BEWonderRostamDescription}آرامگاه شاهان ایران که در دل صخره‌های خشک کوهستان کنده شده؛ این مجموعه چند آرامگاه شاهی هخامنشی و نقش‌برجسته‌هایی از شاهان ساسانی را در خود جای داده است.">
 	<Components>
 		<CustomSettlementComponent id="be_wonder_rostam_component" component_name="BEWonderSettlementComponent" map_icon="bandit_hideout_b" background_crop_position="0.0" background_mesh="gui_bg_village_battania" wait_mesh="retirement_wait"/>
 	</Components>
@@ -232,7 +232,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-  <Settlement id="castle_east_rhagae" name="{=Settlements.Settlement.name.castle_east_rhagae}ری" owner="Faction.clan_sassanid_4" posX="1296.759" posY="887.425" culture="Culture.sassanid" gate_posX="1297.266" gate_posY="885.413" text="{=Ray}A city in Asia">
+  <Settlement id="castle_east_rhagae" name="{=Settlements.Settlement.name.castle_east_rhagae}ری" owner="Faction.clan_sassanid_4" posX="1296.759" posY="887.425" culture="Culture.sassanid" gate_posX="1297.266" gate_posY="885.413" text="{=Ray}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_rhagae" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -260,9 +260,9 @@
 		<Location id="house_2" scene_name="arabian_house_new_a_interior_a_house"/>
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations><CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas></Settlement>
   <Settlement id="castle_east_susa" name="{=Settlements.Settlement.name.castle_east_susa}شوش" owner="Faction.clan_sassanid_1" posX="1253.965" posY="813.71" culture="Culture.sassanid" gate_posX="1252.745" gate_posY="812.3757">
 	<Components>
@@ -312,7 +312,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-  <Settlement id="town_east_abarshar" name="{=Settlements.Settlement.name.town_east_abarshar}نیشابور" owner="Faction.clan_sassanid_6" posX="1446.741" posY="929.171" culture="Culture.sassanid" gate_posX="1444.058" gate_posY="926.2107" text="{=Abarshar}A city in Asia">
+  <Settlement id="town_east_abarshar" name="{=Settlements.Settlement.name.town_east_abarshar}نیشابور" owner="Faction.clan_sassanid_6" posX="1446.741" posY="929.171" culture="Culture.sassanid" gate_posX="1444.058" gate_posY="926.2107" text="{=Abarshar}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_abarshar" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -342,12 +342,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="town_east_aspahan" name="{=Settlements.Settlement.name.town_east_aspahan}سپاهان" owner="Faction.clan_sassanid_1" posX="1305.003" posY="831.725" culture="Culture.sassanid" gate_posX="1308.71" gate_posY="830.5139" text="{=Aspahan}A city in Asia">
+  <Settlement id="town_east_aspahan" name="{=Settlements.Settlement.name.town_east_aspahan}سپاهان" owner="Faction.clan_sassanid_1" posX="1305.003" posY="831.725" culture="Culture.sassanid" gate_posX="1308.71" gate_posY="830.5139" text="{=Aspahan}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_aspahan" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -377,12 +377,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="town_east_ctesiphon" name="{=Settlements.Settlement.name.town_east_ctesiphon}تیسفون" owner="Faction.clan_sassanid_1" posX="1174.9" posY="827.435" culture="Culture.sassanid" gate_posX="1172.26" gate_posY="830.3048" text="{=Ctesiphon}A city in Asia">
+  <Settlement id="town_east_ctesiphon" name="{=Settlements.Settlement.name.town_east_ctesiphon}تیسفون" owner="Faction.clan_sassanid_1" posX="1174.9" posY="827.435" culture="Culture.sassanid" gate_posX="1172.26" gate_posY="830.3048" text="{=Ctesiphon}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_ctesiphon" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -412,12 +412,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="town_east_ecbatana" name="{=Settlements.Settlement.name.town_east_ecbatana}هگمتانه" owner="Faction.clan_sassanid_5" posX="1240.997" posY="862.045" culture="Culture.sassanid" gate_posX="1242.985" gate_posY="859.8669" text="{=Ecbatana}A city in Asia">
+  <Settlement id="town_east_ecbatana" name="{=Settlements.Settlement.name.town_east_ecbatana}هگمتانه" owner="Faction.clan_sassanid_5" posX="1240.997" posY="862.045" culture="Culture.sassanid" gate_posX="1242.985" gate_posY="859.8669" text="{=Ecbatana}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_ecbatana" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -447,12 +447,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="town_east_ganzaga" name="{=Settlements.Settlement.name.town_east_ganzaga}گنجک" owner="Faction.clan_sassanid_7" posX="1197.755" posY="904.067" culture="Culture.sassanid" gate_posX="1194.317" gate_posY="902.0317" text="{=Ganzaga}A city in Asia">
+  <Settlement id="town_east_ganzaga" name="{=Settlements.Settlement.name.town_east_ganzaga}گنجک" owner="Faction.clan_sassanid_7" posX="1197.755" posY="904.067" culture="Culture.sassanid" gate_posX="1194.317" gate_posY="902.0317" text="{=Ganzaga}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_ganzaga" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -482,12 +482,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="town_east_gor" name="{=Settlements.Settlement.name.town_east_gor}گور" owner="Faction.clan_sassanid_1" posX="1349.047" posY="752.793" culture="Culture.sassanid" gate_posX="1348.112" gate_posY="748.909" text="{=Gor}A city in Asia">
+  <Settlement id="town_east_gor" name="{=Settlements.Settlement.name.town_east_gor}گور" owner="Faction.clan_sassanid_1" posX="1349.047" posY="752.793" culture="Culture.sassanid" gate_posX="1348.112" gate_posY="748.909" text="{=Gor}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_gor" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -517,12 +517,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="town_east_komis" name="{=Settlements.Settlement.name.town_east_komis}قومس" owner="Faction.clan_sassanid_3" posX="1362.242" posY="897.202" culture="Culture.sassanid" gate_posX="1362.768" gate_posY="894.3008" text="{=Komis}A city in Asia">
+  <Settlement id="town_east_komis" name="{=Settlements.Settlement.name.town_east_komis}قومس" owner="Faction.clan_sassanid_3" posX="1362.242" posY="897.202" culture="Culture.sassanid" gate_posX="1362.768" gate_posY="894.3008" text="{=Komis}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_komis" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -552,12 +552,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="town_east_marv" name="{=Settlements.Settlement.name.town_east_marv}مرو" owner="Faction.clan_sassanid_1" posX="1515.187" posY="963.122" culture="Culture.sassanid" gate_posX="1517.989" gate_posY="964.0412" text="{=Marv}A city in Asia">
+  <Settlement id="town_east_marv" name="{=Settlements.Settlement.name.town_east_marv}مرو" owner="Faction.clan_sassanid_1" posX="1515.187" posY="963.122" culture="Culture.sassanid" gate_posX="1517.989" gate_posY="964.0412" text="{=Marv}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_marv" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -587,12 +587,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="town_east_nisibis" name="{=Settlements.Settlement.name.town_east_nisibis}نصیبین" owner="Faction.clan_sassanid_1" posX="1083.47" posY="897.121" culture="Culture.sassanid" gate_posX="1080.946" gate_posY="895.5958" text="{=Nisibis}A city in Asia">
+  <Settlement id="town_east_nisibis" name="{=Settlements.Settlement.name.town_east_nisibis}نصیبین" owner="Faction.clan_sassanid_1" posX="1083.47" posY="897.121" culture="Culture.sassanid" gate_posX="1080.946" gate_posY="895.5958" text="{=Nisibis}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_nisibis" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -622,12 +622,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="town_east_phrada" name="{=Settlements.Settlement.name.town_east_phrada}فرادا" owner="Faction.clan_sassanid_2" posX="1517.346" posY="854.786" culture="Culture.sassanid" gate_posX="1518.147" gate_posY="850.9702" text="{=Phrada}A city in Asia">
+  <Settlement id="town_east_phrada" name="{=Settlements.Settlement.name.town_east_phrada}فرادا" owner="Faction.clan_sassanid_2" posX="1517.346" posY="854.786" culture="Culture.sassanid" gate_posX="1518.147" gate_posY="850.9702" text="{=Phrada}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_phrada" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -657,12 +657,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="town_east_pura" name="{=Settlements.Settlement.name.town_east_pura}پورا" owner="Faction.clan_sassanid_1" posX="1506.188" posY="738.779" culture="Culture.sassanid" gate_posX="1503.289" gate_posY="739.3198" text="{=Pura}A city in Asia">
+  <Settlement id="town_east_pura" name="{=Settlements.Settlement.name.town_east_pura}پورا" owner="Faction.clan_sassanid_1" posX="1506.188" posY="738.779" culture="Culture.sassanid" gate_posX="1503.289" gate_posY="739.3198" text="{=Pura}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_pura" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -692,12 +692,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_abivard" name="{=Settlements.Settlement.name.village_east_abivard}ابیورد" posX="1459.759" posY="969.287" culture="Culture.sassanid" text="{=Abivard}A town in Asia.">
+  <Settlement id="village_east_abivard" name="{=Settlements.Settlement.name.village_east_abivard}ابیورد" posX="1459.759" posY="969.287" culture="Culture.sassanid" text="{=Abivard}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_abivard" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_east_nisa" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -705,12 +705,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_aganzana" name="{=Settlements.Settlement.name.village_east_aganzana}آگانزانا" posX="1247.882" posY="908.706" culture="Culture.sassanid" text="{=Aganzana}A town in Asia.">
+  <Settlement id="village_east_aganzana" name="{=Settlements.Settlement.name.village_east_aganzana}آگانزانا" posX="1247.882" posY="908.706" culture="Culture.sassanid" text="{=Aganzana}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_aganzana" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_east_ecbatana" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -718,12 +718,12 @@
 		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_aharawan" name="{=Settlements.Settlement.name.village_east_aharawan}اهاروان" posX="1207.966" posY="949.403" culture="Culture.sassanid" text="{=Aharawan}A town in Asia.">
+  <Settlement id="village_east_aharawan" name="{=Settlements.Settlement.name.village_east_aharawan}اهاروان" posX="1207.966" posY="949.403" culture="Culture.sassanid" text="{=Aharawan}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_aharawan" village_type="VillageType.cattle_farm" hearth="1000" bound="Settlement.castle_east_ardabil" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -731,12 +731,12 @@
 		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_akhur" name="{=Settlements.Settlement.name.village_east_akhur}آخور" posX="1352.573" posY="955.716" culture="Culture.sassanid" text="{=Akhur}A town in Asia.">
+  <Settlement id="village_east_akhur" name="{=Settlements.Settlement.name.village_east_akhur}آخور" posX="1352.573" posY="955.716" culture="Culture.sassanid" text="{=Akhur}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_akhur" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_east_gurgan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -744,12 +744,12 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_amol" name="{=Settlements.Settlement.name.village_east_amol}آمل" posX="1317.94" posY="917.55" culture="Culture.sassanid" text="{=Amol}A town in Asia.">
+  <Settlement id="village_east_amol" name="{=Settlements.Settlement.name.village_east_amol}آمل" posX="1317.94" posY="917.55" culture="Culture.sassanid" text="{=Amol}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_amol" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_east_kyropolis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -757,12 +757,12 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_anatha" name="{=Settlements.Settlement.name.village_east_anatha}آناثا" posX="1118.409" posY="846.885" culture="Culture.sassanid" text="{=Anatha}A town in Asia.">
+  <Settlement id="village_east_anatha" name="{=Settlements.Settlement.name.village_east_anatha}آناثا" posX="1118.409" posY="846.885" culture="Culture.sassanid" text="{=Anatha}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_anatha" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_east_ctesiphon" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -770,12 +770,12 @@
 		<Location id="village_center" scene_name="be_arab_village_zenobia" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_appha" name="{=Settlements.Settlement.name.village_east_appha}آپفا" posX="1414.76" posY="865.131" culture="Culture.sassanid" text="{=Appha}A town in Asia.">
+  <Settlement id="village_east_appha" name="{=Settlements.Settlement.name.village_east_appha}آپفا" posX="1414.76" posY="865.131" culture="Culture.sassanid" text="{=Appha}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_appha" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_east_komis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -783,12 +783,12 @@
 		<Location id="village_center" scene_name="aserai_village_b" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_arghiyan" name="{=Settlements.Settlement.name.village_east_arghiyan}ارغیان" posX="1402.163" posY="929.244" culture="Culture.sassanid" text="{=Arghiyan}A town in Asia.">
+  <Settlement id="village_east_arghiyan" name="{=Settlements.Settlement.name.village_east_arghiyan}ارغیان" posX="1402.163" posY="929.244" culture="Culture.sassanid" text="{=Arghiyan}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_arghiyan" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_east_abarshar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -796,12 +796,12 @@
 		<Location id="village_center" scene_name="aserai_village_b" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_arrapha" name="{=Settlements.Settlement.name.village_east_arrapha}اراپخا" posX="1161.53" posY="871.67" culture="Culture.sassanid" text="{=Arrapha}A town in Asia.">
+  <Settlement id="village_east_arrapha" name="{=Settlements.Settlement.name.village_east_arrapha}اراپخا" posX="1161.53" posY="871.67" culture="Culture.sassanid" text="{=Arrapha}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_arrapha" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_east_arbela" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -809,12 +809,12 @@
 		<Location id="village_center" scene_name="aserai_village_g" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_arregan" name="{=Settlements.Settlement.name.village_east_arregan}ارگان" posX="1289.725" posY="790.066" culture="Culture.sassanid" text="{=Arregan}A town in Asia.">
+  <Settlement id="village_east_arregan" name="{=Settlements.Settlement.name.village_east_arregan}ارگان" posX="1289.725" posY="790.066" culture="Culture.sassanid" text="{=Arregan}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_arregan" village_type="VillageType.cattle_farm" hearth="1000" bound="Settlement.town_east_aspahan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -822,12 +822,12 @@
 		<Location id="village_center" scene_name="aserai_village_k" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_artacana" name="{=Settlements.Settlement.name.village_east_artacana}آرتاکانا" posX="1368.905" posY="848.627" culture="Culture.sassanid" text="{=Artacana}A town in Asia.">
+  <Settlement id="village_east_artacana" name="{=Settlements.Settlement.name.village_east_artacana}آرتاکانا" posX="1368.905" posY="848.627" culture="Culture.sassanid" text="{=Artacana}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_artacana" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_east_komis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -835,12 +835,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_babylon" name="{=Settlements.Settlement.name.village_east_babylon}بابل" posX="1171.527" posY="807.19" culture="Culture.sassanid" text="{=Babylon}A town in Asia.">
+  <Settlement id="village_east_babylon" name="{=Settlements.Settlement.name.village_east_babylon}بابل" posX="1171.527" posY="807.19" culture="Culture.sassanid" text="{=Babylon}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_babylon" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_east_ctesiphon" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -848,12 +848,12 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_badaca" name="{=Settlements.Settlement.name.village_east_badaca}باداکا" posX="1238.711" posY="816.757" culture="Culture.sassanid" text="{=Badaca}A town in Asia.">
+  <Settlement id="village_east_badaca" name="{=Settlements.Settlement.name.village_east_badaca}باداکا" posX="1238.711" posY="816.757" culture="Culture.sassanid" text="{=Badaca}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_badaca" village_type="VillageType.cattle_farm" hearth="1000" bound="Settlement.castle_east_susa" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -861,12 +861,12 @@
 		<Location id="village_center" scene_name="aserai_village_b" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_balad" name="{=Settlements.Settlement.name.village_east_balad}بلد" posX="1116.566" posY="896.348" culture="Culture.sassanid" text="{=Balad}A town in Asia.">
+  <Settlement id="village_east_balad" name="{=Settlements.Settlement.name.village_east_balad}بلد" posX="1116.566" posY="896.348" culture="Culture.sassanid" text="{=Balad}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_balad" village_type="VillageType.cattle_farm" hearth="1000" bound="Settlement.town_east_nisibis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -874,12 +874,12 @@
 		<Location id="village_center" scene_name="be_arab_village_zenobia" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_bam" name="{=Settlements.Settlement.name.village_east_bam}بم" posX="1461.753" posY="774.204" culture="Culture.sassanid" text="{=Bam}A town in Asia.">
+  <Settlement id="village_east_bam" name="{=Settlements.Settlement.name.village_east_bam}بم" posX="1461.753" posY="774.204" culture="Culture.sassanid" text="{=Bam}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_bam" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_east_pura" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -887,12 +887,12 @@
 		<Location id="village_center" scene_name="aserai_village_k" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_barsa" name="{=Settlements.Settlement.name.village_east_barsa}برسا" posX="1214.554" posY="873.815" culture="Culture.sassanid" text="{=Barsa}A town in Asia.">
+  <Settlement id="village_east_barsa" name="{=Settlements.Settlement.name.village_east_barsa}برسا" posX="1214.554" posY="873.815" culture="Culture.sassanid" text="{=Barsa}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_barsa" village_type="VillageType.cattle_farm" hearth="1000" bound="Settlement.town_east_ganzaga" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -900,12 +900,12 @@
 		<Location id="village_center" scene_name="aserai_village_k" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_behdeshir" name="{=Settlements.Settlement.name.village_east_behdeshir}به‌اردشیر" posX="1444.372" posY="755.184" culture="Culture.sassanid" text="{=Behdeshir}A town in Asia.">
+  <Settlement id="village_east_behdeshir" name="{=Settlements.Settlement.name.village_east_behdeshir}به‌اردشیر" posX="1444.372" posY="755.184" culture="Culture.sassanid" text="{=Behdeshir}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_behdeshir" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_east_pura" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -913,12 +913,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_bigis" name="{=Settlements.Settlement.name.village_east_bigis}بیگیس" posX="1550.495" posY="831.009" culture="Culture.sassanid" text="{=Bigis}A town in Asia.">
+  <Settlement id="village_east_bigis" name="{=Settlements.Settlement.name.village_east_bigis}بیگیس" posX="1550.495" posY="831.009" culture="Culture.sassanid" text="{=Bigis}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_bigis" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_east_phrada" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -926,12 +926,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_bishapur" name="{=Settlements.Settlement.name.village_east_bishapur}بیشاپور" posX="1323.465" posY="776.638" culture="Culture.sassanid" text="{=Bishapur}A town in Asia.">
+  <Settlement id="village_east_bishapur" name="{=Settlements.Settlement.name.village_east_bishapur}بیشاپور" posX="1323.465" posY="776.638" culture="Culture.sassanid" text="{=Bishapur}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_bishapur" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_east_gor" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -939,12 +939,12 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_bushahr" name="{=Settlements.Settlement.name.village_east_bushahr}بوشهر" posX="1312.176" posY="747.926" culture="Culture.sassanid" text="{=Bushahr}A town in Asia.">
+  <Settlement id="village_east_bushahr" name="{=Settlements.Settlement.name.village_east_bushahr}بوشهر" posX="1312.176" posY="747.926" culture="Culture.sassanid" text="{=Bushahr}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_bushahr" village_type="VillageType.salt_mine" hearth="1000" bound="Settlement.town_east_gor" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -952,12 +952,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_caumata" name="{=Settlements.Settlement.name.village_east_caumata}کوماتا" posX="1459.404" posY="818.838" culture="Culture.sassanid" text="{=Caumata}A town in Asia.">
+  <Settlement id="village_east_caumata" name="{=Settlements.Settlement.name.village_east_caumata}کوماتا" posX="1459.404" posY="818.838" culture="Culture.sassanid" text="{=Caumata}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_caumata" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_east_phrada" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -965,12 +965,12 @@
 		<Location id="village_center" scene_name="aserai_village_k" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_chauvrina" name="{=Settlements.Settlement.name.village_east_chauvrina}چاوورینا" posX="1508.847" posY="909.357" culture="Culture.sassanid" text="{=Chauvrina}A town in Asia.">
+  <Settlement id="village_east_chauvrina" name="{=Settlements.Settlement.name.village_east_chauvrina}چاوورینا" posX="1508.847" posY="909.357" culture="Culture.sassanid" text="{=Chauvrina}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_chauvrina" village_type="VillageType.cattle_farm" hearth="1000" bound="Settlement.castle_east_harev" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -978,12 +978,12 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_choara" name="{=Settlements.Settlement.name.village_east_choara}خوآرا" posX="1326.023" posY="879.284" culture="Culture.sassanid" text="{=Choara}A town in Asia.">
+  <Settlement id="village_east_choara" name="{=Settlements.Settlement.name.village_east_choara}خوآرا" posX="1326.023" posY="879.284" culture="Culture.sassanid" text="{=Choara}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_choara" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_east_komis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -991,12 +991,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_chodda" name="{=Settlements.Settlement.name.village_east_chodda}خودا" posX="1559.293" posY="737.383" culture="Culture.sassanid" text="{=Chodda}A town in Asia.">
+  <Settlement id="village_east_chodda" name="{=Settlements.Settlement.name.village_east_chodda}خودا" posX="1559.293" posY="737.383" culture="Culture.sassanid" text="{=Chodda}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_chodda" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_east_pura" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1004,12 +1004,12 @@
 		<Location id="village_center" scene_name="aserai_village_b" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_cyiza" name="{=Settlements.Settlement.name.village_east_cyiza}کیزا" posX="1508.268" posY="696.48" culture="Culture.sassanid" text="{=Cyiza}A town in Asia.">
+  <Settlement id="village_east_cyiza" name="{=Settlements.Settlement.name.village_east_cyiza}کیزا" posX="1508.268" posY="696.48" culture="Culture.sassanid" text="{=Cyiza}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_cyiza" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_east_pura" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1017,12 +1017,12 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_damghan" name="{=Settlements.Settlement.name.village_east_damghan}دامغان" posX="1376.28" posY="906.813" culture="Culture.sassanid" text="{=Damghan}A town in Asia.">
+  <Settlement id="village_east_damghan" name="{=Settlements.Settlement.name.village_east_damghan}دامغان" posX="1376.28" posY="906.813" culture="Culture.sassanid" text="{=Damghan}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_damghan" village_type="VillageType.cattle_farm" hearth="1000" bound="Settlement.town_east_komis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1030,12 +1030,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_darabgird" name="{=Settlements.Settlement.name.village_east_darabgird}دارابگرد" posX="1383.284" posY="748.541" culture="Culture.sassanid" text="{=Darabgird}A town in Asia.">
+  <Settlement id="village_east_darabgird" name="{=Settlements.Settlement.name.village_east_darabgird}دارابگرد" posX="1383.284" posY="748.541" culture="Culture.sassanid" text="{=Darabgird}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_darabgird" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_east_gor" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1043,12 +1043,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_daskara" name="{=Settlements.Settlement.name.village_east_daskara}دسکره" posX="1178.826" posY="847.955" culture="Culture.sassanid" text="{=Daskara}A town in Asia.">
+  <Settlement id="village_east_daskara" name="{=Settlements.Settlement.name.village_east_daskara}دسکره" posX="1178.826" posY="847.955" culture="Culture.sassanid" text="{=Daskara}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_daskara" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_east_ctesiphon" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1056,12 +1056,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_denabaran" name="{=Settlements.Settlement.name.village_east_denabaran}دین‌آوران" posX="1223.503" posY="862.782" culture="Culture.sassanid" text="{=Denabaran}A town in Asia.">
+  <Settlement id="village_east_denabaran" name="{=Settlements.Settlement.name.village_east_denabaran}دین‌آوران" posX="1223.503" posY="862.782" culture="Culture.sassanid" text="{=Denabaran}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_denabaran" village_type="VillageType.silver_mine" hearth="1000" bound="Settlement.town_east_ecbatana" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1069,12 +1069,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_dura" name="{=Settlements.Settlement.name.village_east_dura}دورا" posX="1081.519" posY="849.437" culture="Culture.sassanid" text="{=Dura}A town in Arabia.">
+  <Settlement id="village_east_dura" name="{=Settlements.Settlement.name.village_east_dura}دورا" posX="1081.519" posY="849.437" culture="Culture.sassanid" text="{=Dura}شهری در عربستان.">
 	<Components>
 		<Village id="village_comp_east_dura" village_type="VillageType.cattle_farm" hearth="1000" bound="Settlement.castle_arab_agamana" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1082,12 +1082,12 @@
 		<Location id="village_center" scene_name="be_arab_village_zenobia" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_goyman" name="{=Settlements.Settlement.name.village_east_goyman}گوی‌مان" posX="1286.122" posY="864.604" culture="Culture.sassanid" text="{=Goyman}A town in Asia.">
+  <Settlement id="village_east_goyman" name="{=Settlements.Settlement.name.village_east_goyman}گوی‌مان" posX="1286.122" posY="864.604" culture="Culture.sassanid" text="{=Goyman}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_goyman" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_east_aspahan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1095,12 +1095,12 @@
 		<Location id="village_center" scene_name="aserai_village_g" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_gurbayigan" name="{=Settlements.Settlement.name.village_east_gurbayigan}گوربایگان" posX="1277.117" posY="843.314" culture="Culture.sassanid" text="{=Gurbayigan}A town in Asia.">
+  <Settlement id="village_east_gurbayigan" name="{=Settlements.Settlement.name.village_east_gurbayigan}گوربایگان" posX="1277.117" posY="843.314" culture="Culture.sassanid" text="{=Gurbayigan}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_gurbayigan" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_east_aspahan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1108,12 +1108,12 @@
 		<Location id="village_center" scene_name="aserai_village_j" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_guriana" name="{=Settlements.Settlement.name.village_east_guriana}گوریانا" posX="1501.616" posY="938.875" culture="Culture.sassanid" text="{=Guriana}A town in Asia.">
+  <Settlement id="village_east_guriana" name="{=Settlements.Settlement.name.village_east_guriana}گوریانا" posX="1501.616" posY="938.875" culture="Culture.sassanid" text="{=Guriana}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_guriana" village_type="VillageType.iron_mine" hearth="1000" bound="Settlement.town_east_marv" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1121,12 +1121,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_hatra" name="{=Settlements.Settlement.name.village_east_hatra}هترا" posX="1128.281" posY="870.805" culture="Culture.sassanid" text="{=Hatra}A town in Asia.">
+  <Settlement id="village_east_hatra" name="{=Settlements.Settlement.name.village_east_hatra}هترا" posX="1128.281" posY="870.805" culture="Culture.sassanid" text="{=Hatra}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_hatra" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_east_nisibis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1134,12 +1134,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_hormizd_ardashir" name="{=Settlements.Settlement.name.village_east_hormizd_ardashir}هرمزاردشیر" posX="1260.079" posY="797.513" culture="Culture.sassanid" text="{=Hormizd Ardashir}A town in Asia.">
+  <Settlement id="village_east_hormizd_ardashir" name="{=Settlements.Settlement.name.village_east_hormizd_ardashir}هرمزاردشیر" posX="1260.079" posY="797.513" culture="Culture.sassanid" text="{=Hormizd Ardashir}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_hormizd_ardashir" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_east_susa" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1147,12 +1147,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_iasonion" name="{=Settlements.Settlement.name.village_east_iasonion}یاسونیون" posX="1530.266" posY="927.947" culture="Culture.sassanid" text="{=Iasonion}A town in Asia.">
+  <Settlement id="village_east_iasonion" name="{=Settlements.Settlement.name.village_east_iasonion}یاسونیون" posX="1530.266" posY="927.947" culture="Culture.sassanid" text="{=Iasonion}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_iasonion" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_east_marv" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1160,12 +1160,12 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_issatis" name="{=Settlements.Settlement.name.village_east_issatis}ایساتیس" posX="1386.967" posY="825.604" culture="Culture.sassanid" text="{=Issatis}A town in Asia.">
+  <Settlement id="village_east_issatis" name="{=Settlements.Settlement.name.village_east_issatis}ایساتیس" posX="1386.967" posY="825.604" culture="Culture.sassanid" text="{=Issatis}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_issatis" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_east_veh_ardashir" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1173,12 +1173,12 @@
 		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_karkuya" name="{=Settlements.Settlement.name.village_east_karkuya}کارکویا" posX="1520.55" posY="825.8" culture="Culture.sassanid" text="{=Karkuya}A town in Asia.">
+  <Settlement id="village_east_karkuya" name="{=Settlements.Settlement.name.village_east_karkuya}کارکویا" posX="1520.55" posY="825.8" culture="Culture.sassanid" text="{=Karkuya}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_karkuya" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_east_phrada" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1186,12 +1186,12 @@
 		<Location id="village_center" scene_name="aserai_village_b" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_kashkar" name="{=Settlements.Settlement.name.village_east_kashkar}کشکر" posX="1211.65" posY="802.994" culture="Culture.sassanid" text="{=Kashkar}A town in Asia.">
+  <Settlement id="village_east_kashkar" name="{=Settlements.Settlement.name.village_east_kashkar}کشکر" posX="1211.65" posY="802.994" culture="Culture.sassanid" text="{=Kashkar}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_kashkar" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.town_east_ctesiphon" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1199,12 +1199,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_khuvar" name="{=Settlements.Settlement.name.village_east_khuvar}خوار" posX="1526.109" posY="868.153" culture="Culture.sassanid" text="{=Khuvar}A town in Asia.">
+  <Settlement id="village_east_khuvar" name="{=Settlements.Settlement.name.village_east_khuvar}خوار" posX="1526.109" posY="868.153" culture="Culture.sassanid" text="{=Khuvar}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_khuvar" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_east_phrada" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1212,12 +1212,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_kushmeikhan" name="{=Settlements.Settlement.name.village_east_kushmeikhan}کوش‌میخان" posX="1516.74" posY="972.93" culture="Culture.sassanid" text="{=Kushmeikhan}A town in Asia.">
+  <Settlement id="village_east_kushmeikhan" name="{=Settlements.Settlement.name.village_east_kushmeikhan}کوش‌میخان" posX="1516.74" posY="972.93" culture="Culture.sassanid" text="{=Kushmeikhan}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_kushmeikhan" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_east_marv" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1225,12 +1225,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_marriche" name="{=Settlements.Settlement.name.village_east_marriche}ماریچه" posX="1454.408" posY="906.964" culture="Culture.sassanid" text="{=Marriche}A town in Asia.">
+  <Settlement id="village_east_marriche" name="{=Settlements.Settlement.name.village_east_marriche}ماریچه" posX="1454.408" posY="906.964" culture="Culture.sassanid" text="{=Marriche}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_marriche" village_type="VillageType.silver_mine" hearth="1000" bound="Settlement.town_east_abarshar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1238,12 +1238,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_massice" name="{=Settlements.Settlement.name.village_east_massice}ماسیس" posX="1157.338" posY="824.414" culture="Culture.sassanid" text="{=Massice}A town in Asia.">
+  <Settlement id="village_east_massice" name="{=Settlements.Settlement.name.village_east_massice}ماسیس" posX="1157.338" posY="824.414" culture="Culture.sassanid" text="{=Massice}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_massice" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_east_ctesiphon" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1251,12 +1251,12 @@
 		<Location id="village_center" scene_name="aserai_village_j" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_nahavand" name="{=Settlements.Settlement.name.village_east_nahavand}نهاوند" posX="1239.521" posY="850.115" culture="Culture.sassanid" text="{=Nahavand}A town in Asia.">
+  <Settlement id="village_east_nahavand" name="{=Settlements.Settlement.name.village_east_nahavand}نهاوند" posX="1239.521" posY="850.115" culture="Culture.sassanid" text="{=Nahavand}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_nahavand" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_east_ecbatana" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1264,12 +1264,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_nineveh" name="{=Settlements.Settlement.name.village_east_nineveh}نینوا" posX="1138.484" posY="888.946" culture="Culture.sassanid" text="{=Nineveh}A town in Asia.">
+  <Settlement id="village_east_nineveh" name="{=Settlements.Settlement.name.village_east_nineveh}نینوا" posX="1138.484" posY="888.946" culture="Culture.sassanid" text="{=Nineveh}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_nineveh" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_east_arbela" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1277,12 +1277,12 @@
 		<Location id="village_center" scene_name="aserai_village_j" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_nios" name="{=Settlements.Settlement.name.village_east_nios}نیوس" posX="1474.125" posY="856.252" culture="Culture.sassanid" text="{=Nios}A town in Asia.">
+  <Settlement id="village_east_nios" name="{=Settlements.Settlement.name.village_east_nios}نیوس" posX="1474.125" posY="856.252" culture="Culture.sassanid" text="{=Nios}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_nios" village_type="VillageType.iron_mine" hearth="1000" bound="Settlement.town_east_phrada" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1290,12 +1290,12 @@
 		<Location id="village_center" scene_name="aserai_village_g" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_pasira" name="{=Settlements.Settlement.name.village_east_pasira}پاسیرا" posX="1568.012" posY="699.482" culture="Culture.sassanid" text="{=Pasira}A town in Asia.">
+  <Settlement id="village_east_pasira" name="{=Settlements.Settlement.name.village_east_pasira}پاسیرا" posX="1568.012" posY="699.482" culture="Culture.sassanid" text="{=Pasira}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_pasira" village_type="VillageType.silk_plant" hearth="1000" bound="Settlement.town_east_pura" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1303,12 +1303,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_phraaspa" name="{=Settlements.Settlement.name.village_east_phraaspa}فراسپا" posX="1213.43" posY="914.73" culture="Culture.sassanid" text="{=Phraaspa}A town in Asia.">
+  <Settlement id="village_east_phraaspa" name="{=Settlements.Settlement.name.village_east_phraaspa}فراسپا" posX="1213.43" posY="914.73" culture="Culture.sassanid" text="{=Phraaspa}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_phraaspa" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_east_ganzaga" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1316,12 +1316,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_rhagiana" name="{=Settlements.Settlement.name.village_east_rhagiana}راغیانا" posX="1566.31" posY="772.98" culture="Culture.sassanid" text="{=Rhagiana}A town in Asia.">
+  <Settlement id="village_east_rhagiana" name="{=Settlements.Settlement.name.village_east_rhagiana}راغیانا" posX="1566.31" posY="772.98" culture="Culture.sassanid" text="{=Rhagiana}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_rhagiana" village_type="VillageType.silk_plant" hearth="1000" bound="Settlement.castle_east_badara" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1329,12 +1329,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_riskephas" name="{=Settlements.Settlement.name.village_east_riskephas}ریسکفاس" posX="1093.16" posY="912.82" culture="Culture.sassanid" text="{=Riskephas}A town in Asia.">
+  <Settlement id="village_east_riskephas" name="{=Settlements.Settlement.name.village_east_riskephas}ریسکفاس" posX="1093.16" posY="912.82" culture="Culture.sassanid" text="{=Riskephas}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_riskephas" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_east_nisibis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1342,12 +1342,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_saavakineh" name="{=Settlements.Settlement.name.village_east_saavakineh}ساواکینه" posX="1272.443" posY="870.471" culture="Culture.sassanid" text="{=Saavakineh}A town in Asia.">
+  <Settlement id="village_east_saavakineh" name="{=Settlements.Settlement.name.village_east_saavakineh}ساواکینه" posX="1272.443" posY="870.471" culture="Culture.sassanid" text="{=Saavakineh}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_saavakineh" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_east_ecbatana" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1355,12 +1355,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_sariga" name="{=Settlements.Settlement.name.village_east_sariga}ساریگا" posX="1488.586" posY="982.174" culture="Culture.sassanid" text="{=Sariga}A town in Asia.">
+  <Settlement id="village_east_sariga" name="{=Settlements.Settlement.name.village_east_sariga}ساریگا" posX="1488.586" posY="982.174" culture="Culture.sassanid" text="{=Sariga}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_sariga" village_type="VillageType.cattle_farm" hearth="1000" bound="Settlement.town_east_marv" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1368,12 +1368,12 @@
 		<Location id="village_center" scene_name="aserai_village_g" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_semnan" name="{=Settlements.Settlement.name.village_east_semnan}سمنان" posX="1347.596" posY="888.12" culture="Culture.sassanid" text="{=Semnan}A town in Asia.">
+  <Settlement id="village_east_semnan" name="{=Settlements.Settlement.name.village_east_semnan}سمنان" posX="1347.596" posY="888.12" culture="Culture.sassanid" text="{=Semnan}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_semnan" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_east_komis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1381,12 +1381,12 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_shad_asaak" name="{=Settlements.Settlement.name.village_east_shad_asaak}شادآساک" posX="1437.39" posY="952.12" culture="Culture.sassanid" text="{=Shad Asaak}A town in Asia.">
+  <Settlement id="village_east_shad_asaak" name="{=Settlements.Settlement.name.village_east_shad_asaak}شادآساک" posX="1437.39" posY="952.12" culture="Culture.sassanid" text="{=Shad Asaak}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_shad_asaak" village_type="VillageType.lumberjack" hearth="1000" bound="Settlement.town_east_abarshar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1394,12 +1394,12 @@
 		<Location id="village_center" scene_name="aserai_village_j" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_shad_shapur" name="{=Settlements.Settlement.name.village_east_shad_shapur}شادشاپور" posX="1268.68" posY="900.15" culture="Culture.sassanid" text="{=Shad Shapur}A town in Asia.">
+  <Settlement id="village_east_shad_shapur" name="{=Settlements.Settlement.name.village_east_shad_shapur}شادشاپور" posX="1268.68" posY="900.15" culture="Culture.sassanid" text="{=Shad Shapur}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_shad_shapur" village_type="VillageType.trapper" hearth="1000" bound="Settlement.castle_east_rhagae" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1407,12 +1407,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_sheytanabad" name="{=Settlements.Settlement.name.village_east_sheytanabad}شیطان‌آباد" posX="1185.439" posY="898.656" culture="Culture.sassanid" text="{=Sheytanabad}A town in Asia.">
+  <Settlement id="village_east_sheytanabad" name="{=Settlements.Settlement.name.village_east_sheytanabad}شیطان‌آباد" posX="1185.439" posY="898.656" culture="Culture.sassanid" text="{=Sheytanabad}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_sheytanabad" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_east_ganzaga" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1420,12 +1420,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_shiragan" name="{=Settlements.Settlement.name.village_east_shiragan}شیراگان" posX="1397.34" posY="771.895" culture="Culture.sassanid" text="{=Shiragan}A town in Asia.">
+  <Settlement id="village_east_shiragan" name="{=Settlements.Settlement.name.village_east_shiragan}شیراگان" posX="1397.34" posY="771.895" culture="Culture.sassanid" text="{=Shiragan}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_shiragan" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_east_veh_ardashir" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1433,12 +1433,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_sicta" name="{=Settlements.Settlement.name.village_east_sicta}سیکتا" posX="1330.715" posY="809.266" culture="Culture.sassanid" text="{=Sicta}A town in Asia.">
+  <Settlement id="village_east_sicta" name="{=Settlements.Settlement.name.village_east_sicta}سیکتا" posX="1330.715" posY="809.266" culture="Culture.sassanid" text="{=Sicta}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_sicta" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_east_aspahan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1446,12 +1446,12 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_singara" name="{=Settlements.Settlement.name.village_east_singara}سینگارا" posX="1106.095" posY="882.815" culture="Culture.sassanid" text="{=Singara}A town in Asia.">
+  <Settlement id="village_east_singara" name="{=Settlements.Settlement.name.village_east_singara}سینگارا" posX="1106.095" posY="882.815" culture="Culture.sassanid" text="{=Singara}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_singara" village_type="VillageType.iron_mine" hearth="1000" bound="Settlement.town_east_nisibis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1459,12 +1459,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_siraf" name="{=Settlements.Settlement.name.village_east_siraf}سیراف" posX="1343.84" posY="719.734" culture="Culture.sassanid" text="{=Siraf}A town in Asia.">
+  <Settlement id="village_east_siraf" name="{=Settlements.Settlement.name.village_east_siraf}سیراف" posX="1343.84" posY="719.734" culture="Culture.sassanid" text="{=Siraf}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_siraf" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_east_gor" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1472,12 +1472,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_spandaran" name="{=Settlements.Settlement.name.village_east_spandaran}سپنداران" posX="1229.29" posY="966.591" culture="Culture.sassanid" text="{=Spandaran}A town in Asia.">
+  <Settlement id="village_east_spandaran" name="{=Settlements.Settlement.name.village_east_spandaran}سپنداران" posX="1229.29" posY="966.591" culture="Culture.sassanid" text="{=Spandaran}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_spandaran" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_east_ardabil" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1485,12 +1485,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_stakhr" name="{=Settlements.Settlement.name.village_east_stakhr}استخر" posX="1353.289" posY="784.998" culture="Culture.sassanid" text="{=Stakhr}A town in Asia.">
+  <Settlement id="village_east_stakhr" name="{=Settlements.Settlement.name.village_east_stakhr}استخر" posX="1353.289" posY="784.998" culture="Culture.sassanid" text="{=Stakhr}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_stakhr" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_east_gor" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1498,12 +1498,12 @@
 		<Location id="village_center" scene_name="aserai_village_b" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_syarazur" name="{=Settlements.Settlement.name.village_east_syarazur}شهرزور" posX="1195.8" posY="871.36" culture="Culture.sassanid" text="{=Syarazur}A town in Asia.">
+  <Settlement id="village_east_syarazur" name="{=Settlements.Settlement.name.village_east_syarazur}شهرزور" posX="1195.8" posY="871.36" culture="Culture.sassanid" text="{=Syarazur}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_syarazur" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_east_ganzaga" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1511,12 +1511,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_takrit" name="{=Settlements.Settlement.name.village_east_takrit}تکریت" posX="1144.84" posY="856.862" culture="Culture.sassanid" text="{=Takrit}A town in Asia.">
+  <Settlement id="village_east_takrit" name="{=Settlements.Settlement.name.village_east_takrit}تکریت" posX="1144.84" posY="856.862" culture="Culture.sassanid" text="{=Takrit}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_takrit" village_type="VillageType.lumberjack" hearth="1000" bound="Settlement.town_east_ctesiphon" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1524,12 +1524,12 @@
 		<Location id="village_center" scene_name="be_arab_village_zenobia" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_thannuris" name="{=Settlements.Settlement.name.village_east_thannuris}ثانوریس" posX="1079.43" posY="882.805" culture="Culture.sassanid" text="{=Thannuris}A town in Asia.">
+  <Settlement id="village_east_thannuris" name="{=Settlements.Settlement.name.village_east_thannuris}ثانوریس" posX="1079.43" posY="882.805" culture="Culture.sassanid" text="{=Thannuris}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_thannuris" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_east_nisibis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1537,12 +1537,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_tusa" name="{=Settlements.Settlement.name.village_east_tusa}طوس" posX="1457.837" posY="940.372" culture="Culture.sassanid" text="{=Tusa}A town in Asia.">
+  <Settlement id="village_east_tusa" name="{=Settlements.Settlement.name.village_east_tusa}طوس" posX="1457.837" posY="940.372" culture="Culture.sassanid" text="{=Tusa}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_tusa" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_east_abarshar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1550,12 +1550,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_valashgerd" name="{=Settlements.Settlement.name.village_east_valashgerd}ولاشگرد" posX="1435.926" posY="735.286" culture="Culture.sassanid" text="{=Valashgerd}A town in Asia.">
+  <Settlement id="village_east_valashgerd" name="{=Settlements.Settlement.name.village_east_valashgerd}ولاشگرد" posX="1435.926" posY="735.286" culture="Culture.sassanid" text="{=Valashgerd}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_valashgerd" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_east_harmosia" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1563,12 +1563,12 @@
 		<Location id="village_center" scene_name="aserai_village_j" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_vishpauzatis" name="{=Settlements.Settlement.name.village_east_vishpauzatis}ویشفاوزاتیس" posX="1426.803" posY="917.494" culture="Culture.sassanid" text="{=Vishpauzatis}A town in Asia.">
+  <Settlement id="village_east_vishpauzatis" name="{=Settlements.Settlement.name.village_east_vishpauzatis}ویشفاوزاتیس" posX="1426.803" posY="917.494" culture="Culture.sassanid" text="{=Vishpauzatis}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_vishpauzatis" village_type="VillageType.iron_mine" hearth="1000" bound="Settlement.town_east_abarshar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1576,12 +1576,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-  <Settlement id="village_east_zadrakarta" name="{=Settlements.Settlement.name.village_east_zadrakarta}زادراکارتا" posX="1338.07" posY="924.3" culture="Culture.sassanid" text="{=Zadrakarta}A town in Asia.">
+  <Settlement id="village_east_zadrakarta" name="{=Settlements.Settlement.name.village_east_zadrakarta}زادراکارتا" posX="1338.07" posY="924.3" culture="Culture.sassanid" text="{=Zadrakarta}شهری در آسیا.">
 	<Components>
 		<Village id="village_comp_east_zadrakarta" village_type="VillageType.lumberjack" hearth="1000" bound="Settlement.castle_east_gurgan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1589,13 +1589,13 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
   <!-- Approved coordinate XYZ for Jahrom: 1403.12, 715.89, 1.4; Z is documented, not a Settlement XML attribute. -->
-  <Settlement id="town_east_jahrom" name="{=Settlements.Settlement.name.town_east_jahrom}جهرم" owner="Faction.clan_sassanid_1" posX="1402.228" posY="717.949" culture="Culture.sassanid" gate_posX="1401.2930" gate_posY="714.0650" text="{=Jahrom}A city in Asia">
+  <Settlement id="town_east_jahrom" name="{=Settlements.Settlement.name.town_east_jahrom}جهرم" owner="Faction.clan_sassanid_1" posX="1402.228" posY="717.949" culture="Culture.sassanid" gate_posX="1401.2930" gate_posY="714.0650" text="{=Jahrom}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_jahrom" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -1625,13 +1625,13 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
   <!-- Approved coordinate XYZ for Sistan: 1592.09, 816.46, 2.79; Z is documented, not a Settlement XML attribute. -->
-  <Settlement id="town_east_sistan" name="{=Settlements.Settlement.name.town_east_sistan}سیستان" owner="Faction.clan_sassanid_10" posX="1592.09" posY="816.46" culture="Culture.sassanid" gate_posX="1592.8910" gate_posY="812.6442" text="{=Sistan}A city in Asia">
+  <Settlement id="town_east_sistan" name="{=Settlements.Settlement.name.town_east_sistan}سیستان" owner="Faction.clan_sassanid_10" posX="1592.09" posY="816.46" culture="Culture.sassanid" gate_posX="1592.8910" gate_posY="812.6442" text="{=Sistan}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_sistan" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -1661,13 +1661,13 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
   <!-- Approved coordinate XYZ for Bastam: 1423.46, 883.22, 3.61; Z is documented, not a Settlement XML attribute. -->
-  <Settlement id="town_east_bastam" name="{=Settlements.Settlement.name.town_east_bastam}بسطام" owner="Faction.clan_sassanid_5" posX="1423.46" posY="883.22" culture="Culture.sassanid" gate_posX="1423.9860" gate_posY="880.3188" text="{=Bastam}A city in Asia">
+  <Settlement id="town_east_bastam" name="{=Settlements.Settlement.name.town_east_bastam}بسطام" owner="Faction.clan_sassanid_5" posX="1423.46" posY="883.22" culture="Culture.sassanid" gate_posX="1423.9860" gate_posY="880.3188" text="{=Bastam}شهری در آسیا">
 	<Components>
 		<Town id="town_comp_east_bastam" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -1697,9 +1697,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
   <!-- Approved coordinate XYZ for Persepolis: 1372.65, 799.33, 6.32; Z is documented, not a Settlement XML attribute. -->
@@ -1778,7 +1778,7 @@
 	</Locations>
 </Settlement>
 
-  <Settlement id="village_east_jahrom_01" name="{=Settlements.Settlement.name.village_east_jahrom_01}Jahrom Northwest" posX="1377.079" posY="710.112" culture="Culture.sassanid" text="{=Village.description.village_east_jahrom_01}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Jahrom.">
+  <Settlement id="village_east_jahrom_01" name="{=Settlements.Settlement.name.village_east_jahrom_01}جهرم شمال‌غربی" posX="1377.079" posY="710.112" culture="Culture.sassanid" text="{=Village.description.village_east_jahrom_01}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Jahrom.">
     <Components>
       <Village id="village_comp_east_jahrom_01" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_east_jahrom" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1786,12 +1786,12 @@
       <Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
     </Locations>
     <CommonAreas>
-      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+      <Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+      <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_east_jahrom_02" name="{=Settlements.Settlement.name.village_east_jahrom_02}Jahrom Northeast" posX="1409.1" posY="733.9" culture="Culture.sassanid" text="{=Village.description.village_east_jahrom_02}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Jahrom.">
+  <Settlement id="village_east_jahrom_02" name="{=Settlements.Settlement.name.village_east_jahrom_02}جهرم شمال‌شرقی" posX="1409.1" posY="733.9" culture="Culture.sassanid" text="{=Village.description.village_east_jahrom_02}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Jahrom.">
     <Components>
       <Village id="village_comp_east_jahrom_02" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_east_jahrom" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1799,12 +1799,12 @@
       <Location id="village_center" scene_name="aserai_village_j" max_prosperity="1000"/>
     </Locations>
     <CommonAreas>
-      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+      <Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+      <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_east_sistan_01" name="{=Settlements.Settlement.name.village_east_sistan_01}Sistan West" posX="1572.186" posY="816.463" culture="Culture.sassanid" text="{=Village.description.village_east_sistan_01}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Sistan.">
+  <Settlement id="village_east_sistan_01" name="{=Settlements.Settlement.name.village_east_sistan_01}سیستان غربی" posX="1572.186" posY="816.463" culture="Culture.sassanid" text="{=Village.description.village_east_sistan_01}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Sistan.">
     <Components>
       <Village id="village_comp_east_sistan_01" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_east_sistan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1812,12 +1812,12 @@
       <Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
     </Locations>
     <CommonAreas>
-      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+      <Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+      <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_east_sistan_02" name="{=Settlements.Settlement.name.village_east_sistan_02}Sistan Northwest" posX="1582.100" posY="834.500" culture="Culture.sassanid" text="{=Village.description.village_east_sistan_02}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Sistan.">
+  <Settlement id="village_east_sistan_02" name="{=Settlements.Settlement.name.village_east_sistan_02}سیستان شمال‌غربی" posX="1582.100" posY="834.500" culture="Culture.sassanid" text="{=Village.description.village_east_sistan_02}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Sistan.">
     <Components>
       <Village id="village_comp_east_sistan_02" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_east_sistan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1825,12 +1825,12 @@
       <Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
     </Locations>
     <CommonAreas>
-      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+      <Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+      <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_east_bastam_01" name="{=Settlements.Settlement.name.village_east_bastam_01}Bastam Northwest" posX="1411.500" posY="899.200" culture="Culture.sassanid" text="{=Village.description.village_east_bastam_01}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Bastam.">
+  <Settlement id="village_east_bastam_01" name="{=Settlements.Settlement.name.village_east_bastam_01}بسطام شمال‌غربی" posX="1411.500" posY="899.200" culture="Culture.sassanid" text="{=Village.description.village_east_bastam_01}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Bastam.">
     <Components>
       <Village id="village_comp_east_bastam_01" village_type="VillageType.iron_mine" hearth="1000" bound="Settlement.town_east_bastam" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1838,12 +1838,12 @@
       <Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
     </Locations>
     <CommonAreas>
-      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+      <Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+      <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_east_bastam_02" name="{=Settlements.Settlement.name.village_east_bastam_02}Bastam Northeast" posX="1432.4" posY="905.36" culture="Culture.sassanid" text="{=Village.description.village_east_bastam_02}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Bastam.">
+  <Settlement id="village_east_bastam_02" name="{=Settlements.Settlement.name.village_east_bastam_02}بسطام شمال‌شرقی" posX="1432.4" posY="905.36" culture="Culture.sassanid" text="{=Village.description.village_east_bastam_02}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Bastam.">
     <Components>
       <Village id="village_comp_east_bastam_02" village_type="VillageType.silver_mine" hearth="1000" bound="Settlement.town_east_bastam" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1851,12 +1851,12 @@
       <Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
     </Locations>
     <CommonAreas>
-      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+      <Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+      <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_east_persepolis_01" name="{=Settlements.Settlement.name.village_east_persepolis_01}Persepolis South" posX="1375.2" posY="743.39" culture="Culture.sassanid" text="{=Village.description.village_east_persepolis_01}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Persepolis.">
+  <Settlement id="village_east_persepolis_01" name="{=Settlements.Settlement.name.village_east_persepolis_01}تخت‌جمشید جنوبی" posX="1375.2" posY="743.39" culture="Culture.sassanid" text="{=Village.description.village_east_persepolis_01}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Persepolis.">
     <Components>
       <Village id="village_comp_east_persepolis_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_east_persepolis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1864,12 +1864,12 @@
       <Location id="village_center" scene_name="aserai_village_b" max_prosperity="1000"/>
     </Locations>
     <CommonAreas>
-      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+      <Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+      <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_east_persepolis_02" name="{=Settlements.Settlement.name.village_east_persepolis_02}Persepolis East" posX="1375.97" posY="844.29" culture="Culture.sassanid" text="{=Village.description.village_east_persepolis_02}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Persepolis.">
+  <Settlement id="village_east_persepolis_02" name="{=Settlements.Settlement.name.village_east_persepolis_02}تخت‌جمشید شرقی" posX="1375.97" posY="844.29" culture="Culture.sassanid" text="{=Village.description.village_east_persepolis_02}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Persepolis.">
     <Components>
       <Village id="village_comp_east_persepolis_02" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_east_persepolis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1877,12 +1877,12 @@
       <Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
     </Locations>
     <CommonAreas>
-      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+      <Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+      <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_east_makran_01" name="{=Settlements.Settlement.name.village_east_makran_01}Makran Northwest" posX="1581.700" posY="738.000" culture="Culture.sassanid" text="{=Village.description.village_east_makran_01}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Makran.">
+  <Settlement id="village_east_makran_01" name="{=Settlements.Settlement.name.village_east_makran_01}مکران شمال‌غربی" posX="1581.700" posY="738.000" culture="Culture.sassanid" text="{=Village.description.village_east_makran_01}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Makran.">
     <Components>
       <Village id="village_comp_east_makran_01" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_east_makran" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1890,12 +1890,12 @@
       <Location id="village_center" scene_name="aserai_village_b" max_prosperity="1000"/>
     </Locations>
     <CommonAreas>
-      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+      <Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+      <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_east_makran_02" name="{=Settlements.Settlement.name.village_east_makran_02}Makran Northeast" posX="1605.19" posY="734.32" culture="Culture.sassanid" text="{=Village.description.village_east_makran_02}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Makran.">
+  <Settlement id="village_east_makran_02" name="{=Settlements.Settlement.name.village_east_makran_02}مکران شمال‌شرقی" posX="1605.19" posY="734.32" culture="Culture.sassanid" text="{=Village.description.village_east_makran_02}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Makran.">
     <Components>
       <Village id="village_comp_east_makran_02" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_east_makran" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1903,12 +1903,12 @@
       <Location id="village_center" scene_name="aserai_village_b" max_prosperity="1000"/>
     </Locations>
     <CommonAreas>
-      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+      <Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+      <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_east_kapisa_01" name="{=Settlements.Settlement.name.village_east_kapisa_01}Kapisa Northwest" posX="1651.39" posY="804.32" culture="Culture.sassanid" text="{=Village.description.village_east_kapisa_01}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Kapisa.">
+  <Settlement id="village_east_kapisa_01" name="{=Settlements.Settlement.name.village_east_kapisa_01}کاپیسا شمال‌غربی" posX="1651.39" posY="804.32" culture="Culture.sassanid" text="{=Village.description.village_east_kapisa_01}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Kapisa.">
     <Components>
       <Village id="village_comp_east_kapisa_01" village_type="VillageType.silk_plant" hearth="1000" bound="Settlement.castle_east_kapisa" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1916,12 +1916,12 @@
       <Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
     </Locations>
     <CommonAreas>
-      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+      <Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+      <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_east_kapisa_02" name="{=Settlements.Settlement.name.village_east_kapisa_02}Kapisa Northeast" posX="1661.88" posY="809.81" culture="Culture.sassanid" text="{=Village.description.village_east_kapisa_02}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Kapisa.">
+  <Settlement id="village_east_kapisa_02" name="{=Settlements.Settlement.name.village_east_kapisa_02}کاپیسا شمال‌شرقی" posX="1661.88" posY="809.81" culture="Culture.sassanid" text="{=Village.description.village_east_kapisa_02}آبادی کوچکی که روستاها و زمین‌های کشاورزی پیرامون را در نزدیکی Kapisa.">
     <Components>
       <Village id="village_comp_east_kapisa_02" village_type="VillageType.silk_plant" hearth="1000" bound="Settlement.castle_east_kapisa" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1929,9 +1929,9 @@
       <Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
     </Locations>
     <CommonAreas>
-      <Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-      <Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-      <Area type="Bog" name="{=iXA5SttU}Bog"/>
+      <Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+      <Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+      <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
 </Settlements>
