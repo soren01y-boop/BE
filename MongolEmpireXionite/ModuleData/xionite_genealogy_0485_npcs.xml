@@ -3368,7 +3368,7 @@
 		<EquipmentSet id="caledonian_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_pict_lord_3_1_mother" name="{=!}Meaghan" age="69" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.caledonian" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_pict_lord_3_1_mother" name="{=!}میگن" age="69" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.caledonian" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_caledonian"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="20"/>
@@ -3380,7 +3380,7 @@
 		<EquipmentSet id="caledonian_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_quadian_lord_1_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}Argemirus" age="83" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.quadian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_quadian_lord_1_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}آرگمیروس" age="83" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.quadian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_quadian"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3398,7 +3398,7 @@
 		<EquipmentSet id="quadian_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_quadian_lord_1_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Nisilo" age="83" voice="curt" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.quadian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_quadian_lord_1_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}نیسیلو" age="83" voice="curt" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.quadian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_quadian"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3410,7 +3410,7 @@
 		<EquipmentSet id="quadian_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_quadian_lord_2_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}Blandinus" age="63" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.quadian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_quadian_lord_2_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}بلاندینوس" age="63" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.quadian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_quadian"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3428,7 +3428,7 @@
 		<EquipmentSet id="quadian_king_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_quadian_lord_2_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Cagita" age="63" voice="curt" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.quadian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_quadian_lord_2_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}کاگیتا" age="63" voice="curt" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.quadian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_quadian"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3440,7 +3440,7 @@
 		<EquipmentSet id="quadian_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_quadian_lord_3_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}Nandaricus" age="56" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.quadian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_quadian_lord_3_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}نانداریکوس" age="56" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.quadian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_quadian"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3458,7 +3458,7 @@
 		<EquipmentSet id="quadian_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_quadian_lord_3_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Guisenda" age="56" voice="curt" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.quadian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_quadian_lord_3_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}گویسندا" age="56" voice="curt" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.quadian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_quadian"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3484,7 +3484,7 @@
 		<EquipmentSet id="marcomannic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_rashidun_umar_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}al-Khattab ibn Nufayl" age="67" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_rashidun_umar_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}خطاب بن نفیل" age="67" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3502,7 +3502,7 @@
 		<EquipmentSet id="arab_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_rashidun_umar_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Hantamah bint Hisham" age="67" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_rashidun_umar_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}حنتمه بنت هشام" age="67" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3514,7 +3514,7 @@
 		<EquipmentSet id="arab_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_sabir_lady_2_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Bolorma" age="51" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.hunnic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_sabir_lady_2_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}بولورما" age="51" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.hunnic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_hunnic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3526,7 +3526,7 @@
 		<EquipmentSet id="hunnic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_sabir_lord_1_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}Simmas" age="62" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.hunnic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_sabir_lord_1_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}سیماس" age="62" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.hunnic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_hunnic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3561,7 +3561,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_sabir_lord_1_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Uranbika" age="62" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.hunnic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_sabir_lord_1_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}اورانبیکا" age="62" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.hunnic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_hunnic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3573,7 +3573,7 @@
 		<EquipmentSet id="hunnic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}Abu Talib ibn Abd al-Muttalib" age="54" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}ابوطالب بن عبدالمطلب" age="54" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3591,7 +3591,7 @@
 		<EquipmentSet id="arab_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Fatimah bint Asad" age="54" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}فاطمه بنت اسد" age="54" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3603,7 +3603,7 @@
 		<EquipmentSet id="arab_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_2_father" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Affan ibn Abi al-As" age="78" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_2_father" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}عفان بن ابی‌العاص" age="78" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3621,7 +3621,7 @@
 		<EquipmentSet id="arab_king_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_2_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Arwa bint Kurayz" age="78" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_2_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}اروی بنت کریز" age="78" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3633,7 +3633,7 @@
 		<EquipmentSet id="arab_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_3_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}Zakariya" age="55" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_3_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}زکریا" age="55" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3651,7 +3651,7 @@
 		<EquipmentSet id="arab_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_3_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Salma" age="55" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_3_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}سلمی" age="55" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3663,7 +3663,7 @@
 		<EquipmentSet id="arab_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_4_father" name="{=!}al-Awwam ibn Khuwaylid" age="54" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.arab" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_4_father" name="{=!}عوام بن خویلد" age="54" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.arab" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord">
 		<face><face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/></face><skills/>
 		<Traits>
 			<Trait id="BalancedFightingSkills" value="12"/>
@@ -3681,7 +3681,7 @@
 			<EquipmentSet id="arab_king_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_4_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Safiyya bint Abd al-Muttalib" age="54" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_4_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}صفیه بنت عبدالمطلب" age="54" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3693,7 +3693,7 @@
 		<EquipmentSet id="arab_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_5_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}Malik ibn Uhayb" age="60" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_5_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}مالک بن اُهیب" age="60" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3711,7 +3711,7 @@
 		<EquipmentSet id="arab_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_5_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Hamnah bint Sufyan" age="60" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_5_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}حمنه بنت سفیان" age="60" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3723,7 +3723,7 @@
 		<EquipmentSet id="arab_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_6_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}al-Walid ibn al-Mughira" age="70" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_6_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}ولید بن مغیره" age="70" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="9"/>
@@ -3741,7 +3741,7 @@
 		<EquipmentSet id="arab_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_6_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Lubaba al-Sughra bint al-Harith" age="70" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_6_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}لبابه صغری بنت حارث" age="70" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3753,7 +3753,7 @@
 		<EquipmentSet id="arab_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_7_father" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}al-As ibn Wail" age="75" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_7_father" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}عاص بن وائل" age="75" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3771,7 +3771,7 @@
 		<EquipmentSet id="arab_king_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_7_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}al-Nabigha bint Harmala" age="75" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_1_7_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}نابغه بنت حرمله" age="75" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3783,7 +3783,7 @@
 		<EquipmentSet id="arab_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_2_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}Imran" age="70" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_2_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}عمران" age="70" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3801,7 +3801,7 @@
 		<EquipmentSet id="arab_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_2_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Zubaydah" age="70" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_salihid_lord_2_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}زبیده" age="70" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3813,7 +3813,7 @@
 		<EquipmentSet id="arab_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_sarmatian_lady_1_1_father" name="{=!}Arseochos" age="65" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sarmatian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_sarmatian_lady_1_1_father" name="{=!}آرسئوچوس" age="65" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sarmatian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_sarmatian"/></face><skills>
 		<skill id="Engineering" value="200"/>
 		<skill id="Medicine" value="150"/>
@@ -3849,7 +3849,7 @@
 		<EquipmentSet id="sarmatian_king_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_sarmatian_lady_1_1_mother" name="{=!}Maiisara" age="65" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sarmatian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_sarmatian_lady_1_1_mother" name="{=!}میسارا" age="65" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sarmatian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_sarmatian"/></face><skills>
 		<skill id="Engineering" value="200"/>
 		<skill id="Medicine" value="150"/>
@@ -3901,7 +3901,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_sarmatian_lord_2_1_father" name="{=!}Badagos" age="64" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sarmatian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_sarmatian_lord_2_1_father" name="{=!}باداگوس" age="64" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sarmatian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_sarmatian"/></face><skills>
 		<skill id="Engineering" value="200"/>
 		<skill id="Medicine" value="150"/>
@@ -3938,7 +3938,7 @@
 		<EquipmentSet id="sarmatian_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_sarmatian_lord_2_1_mother" name="{=!}Auasis" age="64" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sarmatian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_sarmatian_lord_2_1_mother" name="{=!}آواسیس" age="64" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sarmatian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_sarmatian"/></face><skills>
 		<skill id="Engineering" value="200"/>
 		<skill id="Medicine" value="150"/>
@@ -3990,7 +3990,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_sarmatian_lord_3_1_mother" name="{=!}Madakis" age="63" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sarmatian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_sarmatian_lord_3_1_mother" name="{=!}ماداکیس" age="63" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sarmatian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_sarmatian"/></face><skills>
 		<skill id="Engineering" value="200"/>
 		<skill id="Medicine" value="150"/>
@@ -4042,7 +4042,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_saxon_lord_1_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Aedelhild" age="60" voice="earnest" is_female="true" default_group="Infantry" is_hero="true" culture="Culture.saxon" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_saxon_lord_1_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}ایدلهیلد" age="60" voice="earnest" is_female="true" default_group="Infantry" is_hero="true" culture="Culture.saxon" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_saxon"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -4055,7 +4055,7 @@
 		<EquipmentSet id="saxon_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_saxon_lord_2_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}Wilfrid" age="78" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.saxon" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_saxon_lord_2_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}ویلفرید" age="78" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.saxon" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_saxon"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -4073,7 +4073,7 @@
 		<EquipmentSet id="saxon_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_saxon_lord_2_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Achae" age="78" voice="earnest" is_female="true" default_group="Infantry" is_hero="true" culture="Culture.saxon" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_saxon_lord_2_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}آکائه" age="78" voice="earnest" is_female="true" default_group="Infantry" is_hero="true" culture="Culture.saxon" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_saxon"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -4086,7 +4086,7 @@
 		<EquipmentSet id="saxon_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_saxon_lord_3_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}Coenred" age="62" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.saxon" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_saxon_lord_3_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}کوئنرد" age="62" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.saxon" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_saxon"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -4104,7 +4104,7 @@
 		<EquipmentSet id="saxon_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_saxon_lord_3_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Hild" age="62" voice="softspoken" is_female="true" default_group="Infantry" is_hero="true" culture="Culture.saxon" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_saxon_lord_3_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}هیلد" age="62" voice="softspoken" is_female="true" default_group="Infantry" is_hero="true" culture="Culture.saxon" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_saxon"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -4117,7 +4117,7 @@
 		<EquipmentSet id="saxon_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_scirian_lord_1_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}Kindaswinth" age="52" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.gothic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_scirian_lord_1_1_father" skill_template="SkillSet.spc_tactician_skills" name="{=!}کینداسوینت" age="52" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.gothic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_gothic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -4135,7 +4135,7 @@
 		<EquipmentSet id="gothic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0485_scirian_lord_1_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}Aniedrudia" age="52" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.gothic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0485_scirian_lord_1_1_mother" skill_template="SkillSet.spc_tactician_skills" name="{=!}آنی‌درودیا" age="52" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.gothic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_gothic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
