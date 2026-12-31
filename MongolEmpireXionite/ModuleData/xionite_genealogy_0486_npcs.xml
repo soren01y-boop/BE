@@ -1742,7 +1742,7 @@
 		<EquipmentSet id="caucasian_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_arran_lord_1_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Azkanush" age="44" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.caucasian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_arran_lord_1_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}آزکانوش" age="44" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.caucasian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_caucasian"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -1755,7 +1755,7 @@
 		<EquipmentSet id="caucasian_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_antean_lord_1_1_brother_1" name="{=!}Bolek" age="46" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.slavic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_antean_lord_1_1_brother_1" name="{=!}بولک" age="46" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.slavic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_slavic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -1773,7 +1773,7 @@
 		<EquipmentSet id="slavic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_antean_lord_1_1_brother_2" name="{=!}Goran" age="46" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.slavic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_antean_lord_1_1_brother_2" name="{=!}گوران" age="46" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.slavic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_slavic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -1791,7 +1791,7 @@
 		<EquipmentSet id="slavic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_antean_lord_1_1_sister_1" name="{=!}Dana" age="50" voice="softspoken" is_female="true" default_group="Infantry" is_hero="true" culture="Culture.slavic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_antean_lord_1_1_sister_1" name="{=!}دانا" age="50" voice="softspoken" is_female="true" default_group="Infantry" is_hero="true" culture="Culture.slavic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_slavic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -1803,7 +1803,7 @@
 		<EquipmentSet id="slavic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_langobard_lord_3_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Theodivertus" age="35" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.langobard" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_langobard_lord_3_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}تئودیوِرتوس" age="35" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.langobard" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_langobard"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -1821,7 +1821,7 @@
 		<EquipmentSet id="langobard_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_langobard_lord_3_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Hermundus" age="37" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.langobard" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_langobard_lord_3_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}هرموندوس" age="37" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.langobard" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_langobard"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -1839,7 +1839,7 @@
 		<EquipmentSet id="langobard_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_langobard_lord_3_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Vistresilli" age="38" voice="curt" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.langobard" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_langobard_lord_3_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}ویسترسلی" age="38" voice="curt" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.langobard" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_langobard"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -1852,7 +1852,7 @@
 		<EquipmentSet id="langobard_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_langobard_lord_3_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Tructesinda" age="37" voice="ironic" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.langobard" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_langobard_lord_3_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}تروکتسیندا" age="37" voice="ironic" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.langobard" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_langobard"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -1865,7 +1865,7 @@
 		<EquipmentSet id="langobard_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_norge_ulf_hrafnsson_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Egbert" age="30" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_norge_ulf_hrafnsson_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}اگبرت" age="30" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -1883,7 +1883,7 @@
 		<EquipmentSet id="nordic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_norge_ulf_hrafnsson_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Wilbur" age="37" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_norge_ulf_hrafnsson_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}ویلبور" age="37" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -1901,7 +1901,7 @@
 		<EquipmentSet id="nordic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_norge_ulf_hrafnsson_brother_3" skill_template="SkillSet.spc_tactician_skills" name="{=!}Caedmon" age="36" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_norge_ulf_hrafnsson_brother_3" skill_template="SkillSet.spc_tactician_skills" name="{=!}کدمون" age="36" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -1918,7 +1918,7 @@
 		<EquipmentSet id="nordic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_norge_ulf_hrafnsson_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Edyd" age="41" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_norge_ulf_hrafnsson_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}ادید" age="41" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -1932,7 +1932,7 @@
 		<EquipmentSet id="nordic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_norge_ulf_hrafnsson_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Earcongota" age="37" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_norge_ulf_hrafnsson_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}ارکونگوتا" age="37" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -1944,7 +1944,7 @@
 		<EquipmentSet id="nordic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_scottish_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Muadhnait" age="48" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.hibernian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_scottish_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}موذنیت" age="48" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.hibernian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_hibernian"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -1957,7 +1957,7 @@
 		<EquipmentSet id="hibernian_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_scottish_lord_2_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Aithne" age="47" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.hibernian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_scottish_lord_2_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}ایتنه" age="47" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.hibernian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_hibernian"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -1969,7 +1969,7 @@
 		<EquipmentSet id="hibernian_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_ere_lord_13_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Iustianus" age="19" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.eastroman" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_ere_lord_13_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}یوستیانوس" age="19" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.eastroman" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_eastroman"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -1991,7 +1991,7 @@
 		<EquipmentSet id="eastroman_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_ere_lord_13_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Nerius" age="23" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.eastroman" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_ere_lord_13_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}نریوس" age="23" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.eastroman" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_eastroman"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2013,7 +2013,7 @@
 		<EquipmentSet id="eastroman_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_ere_lord_13_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Mania" age="27" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.eastroman" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_ere_lord_13_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}مانیا" age="27" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.eastroman" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_eastroman"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="20"/>
@@ -2026,7 +2026,7 @@
 		<EquipmentSet id="eastroman_queen_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_ere_lord_13_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Viciria" age="27" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.eastroman" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_ere_lord_13_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}ویسیریا" age="27" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.eastroman" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_eastroman"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="20"/>
@@ -2039,7 +2039,7 @@
 		<EquipmentSet id="eastroman_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_barqa_lord_1_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Bomilcar" age="50" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_barqa_lord_1_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}بومی‌لکار" age="50" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord">
 		<face><face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local"/></face><skills/>
 		<Traits>
 			<Trait id="BalancedFightingSkills" value="12"/>
@@ -2051,7 +2051,7 @@
 			<EquipmentSet id="berber_lord_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_barqa_lord_1_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Nanna" age="45" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_barqa_lord_1_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}نانا" age="45" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord">
 		<face><face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local"/></face><skills/>
 		<Traits>
 			<Trait id="BalancedFightingSkills" value="13"/>
@@ -2062,7 +2062,7 @@
 			<EquipmentSet id="berber_lord_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_barqa_lord_1_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Domitia" age="49" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.berber" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_barqa_lord_1_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}دومیتیا" age="49" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.berber" occupation="Lord">
 		<face><face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_berber_roman"/></face><skills/>
 		<Traits>
 			<Trait id="Mercy" value="1"/>
@@ -2074,7 +2074,7 @@
 			<EquipmentSet id="berber_lady_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_wre_lord_5_1_brother_1" name="{=!}Oppianicus" age="30" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_wre_lord_5_1_brother_1" name="{=!}اوپیانیکوس" age="30" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_westroman"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2096,7 +2096,7 @@
 		<EquipmentSet id="westroman_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_wre_lord_5_1_brother_2" name="{=!}Oceanus" age="34" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_wre_lord_5_1_brother_2" name="{=!}اوشیانوس" age="34" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_westroman"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2135,7 +2135,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_wre_lord_5_1_brother_3" name="{=!}Lunaris" age="37" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_wre_lord_5_1_brother_3" name="{=!}لوناریس" age="37" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_westroman"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2157,7 +2157,7 @@
 		<EquipmentSet id="westroman_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_wre_lord_5_1_sister_1" name="{=!}Gaia" age="38" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_wre_lord_5_1_sister_1" name="{=!}گایا" age="38" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_westroman"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="20"/>
@@ -2170,7 +2170,7 @@
 		<EquipmentSet id="westroman_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_danish_lord_2_1_brother_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Osric" age="35" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_danish_lord_2_1_brother_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}اوسریک" age="35" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2201,7 +2201,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_danish_lord_2_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Brogan" age="32" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_danish_lord_2_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}بروگان" age="32" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2219,7 +2219,7 @@
 		<EquipmentSet id="nordic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_danish_lord_2_1_brother_3" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Coenred" age="38" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_danish_lord_2_1_brother_3" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}کوئنرد" age="38" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2251,7 +2251,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_danish_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Quoenburg" age="40" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_danish_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}کوئن‌بورگ" age="40" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2265,7 +2265,7 @@
 		<EquipmentSet id="nordic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_danish_lord_2_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Coenberg" age="39" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_danish_lord_2_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}کوئنبرگ" age="39" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2279,7 +2279,7 @@
 		<EquipmentSet id="nordic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_6_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Muthusi" age="44" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_6_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}موتوسی" age="44" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord">
 		<face><face_key_template value="BodyProperty.fighter_afriqi_deep"/></face><skills/>
 		<Traits>
 			<Trait id="Politician" value="11"/>
@@ -2291,7 +2291,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_6_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Sefora" age="47" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_6_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}سفورا" age="47" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord">
 		<face><face_key_template value="BodyProperty.townswoman_afriqi_deep"/></face><skills/>
 		<Traits>
 			<Trait id="Politician" value="11"/>
@@ -2303,7 +2303,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_6_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Ndivhuwo" age="50" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_6_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}ندیوه‌وو" age="50" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord">
 		<face><face_key_template value="BodyProperty.townswoman_afriqi_deep"/></face><skills/>
 		<Traits>
 			<Trait id="Politician" value="11"/>
@@ -2315,7 +2315,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_wre_lord_4_1_brother_1" name="{=!}Lucius" age="37" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_wre_lord_4_1_brother_1" name="{=!}لوکیوس" age="37" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_westroman"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2337,7 +2337,7 @@
 		<EquipmentSet id="westroman_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_wre_lord_4_1_sister_1" name="{=!}Vettia" age="42" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_wre_lord_4_1_sister_1" name="{=!}وتیا" age="42" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_westroman"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="20"/>
@@ -2350,7 +2350,7 @@
 		<EquipmentSet id="westroman_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_wre_lord_4_1_sister_2" name="{=!}Hosidia" age="40" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_wre_lord_4_1_sister_2" name="{=!}هوسیدیا" age="40" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_westroman"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="20"/>
@@ -2363,7 +2363,7 @@
 		<EquipmentSet id="westroman_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_vandal_lord_2_1_brother_1" name="{=!}Seniaredus" age="36" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.vandal" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_vandal_lord_2_1_brother_1" name="{=!}سنیارِدوس" age="36" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.vandal" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_vandal"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2399,7 +2399,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_vandal_lord_2_1_brother_2" name="{=!}Vistresindus" age="38" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.vandal" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_vandal_lord_2_1_brother_2" name="{=!}ویسترسین‌دوس" age="38" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.vandal" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_vandal"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2417,7 +2417,7 @@
 		<EquipmentSet id="vandal_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_vandal_lord_2_1_sister_1" name="{=!}Frumildi" age="48" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.vandal" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_vandal_lord_2_1_sister_1" name="{=!}فرومیلدی" age="48" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.vandal" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_vandal"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2429,7 +2429,7 @@
 		<EquipmentSet id="vandal_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_vandal_lord_2_1_sister_2" name="{=!}Qualavara" age="40" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.vandal" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_vandal_lord_2_1_sister_2" name="{=!}کوالاوارا" age="40" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.vandal" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_vandal"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2441,7 +2441,7 @@
 		<EquipmentSet id="vandal_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lord_3_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Remismundus" age="31" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.marcomannic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lord_3_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}رمیسموندوس" age="31" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.marcomannic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_marcomannic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2459,7 +2459,7 @@
 		<EquipmentSet id="marcomannic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lord_3_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Hermellus" age="38" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.marcomannic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lord_3_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}هرملوس" age="38" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.marcomannic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_marcomannic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2477,7 +2477,7 @@
 		<EquipmentSet id="marcomannic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lord_3_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Vestregoti" age="39" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.marcomannic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lord_3_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}وستروگوتی" age="39" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.marcomannic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_marcomannic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2507,7 +2507,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_lakhmid_lord_1_1_brother_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Hamid" age="45" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_lakhmid_lord_1_1_brother_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}حمید" age="45" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2525,7 +2525,7 @@
 		<EquipmentSet id="arab_king_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_lakhmid_lord_1_1_brother_2" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Jibril" age="48" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_lakhmid_lord_1_1_brother_2" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}جبرئیل" age="48" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2543,7 +2543,7 @@
 		<EquipmentSet id="arab_king_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_lakhmid_lord_1_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Sumayya" age="50" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_lakhmid_lord_1_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}سمیه" age="50" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2555,7 +2555,7 @@
 		<EquipmentSet id="arab_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_lakhmid_lord_1_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Itimad" age="51" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_lakhmid_lord_1_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}اعتماد" age="51" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord">
 	<face><face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2567,7 +2567,7 @@
 		<EquipmentSet id="arab_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_bosporan_lord_1_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Arseoachos" age="50" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.bosporan" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_bosporan_lord_1_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}آرسئوآخوس" age="50" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.bosporan" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_bosporan"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2585,7 +2585,7 @@
 		<EquipmentSet id="bosporan_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_bosporan_lord_1_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Meuakos" age="49" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.bosporan" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_bosporan_lord_1_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}مئواكوس" age="49" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.bosporan" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_bosporan"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2603,7 +2603,7 @@
 		<EquipmentSet id="bosporan_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_bosporan_lord_1_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Phlianis" age="55" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.bosporan" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_bosporan_lord_1_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}فلیانیس" age="55" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.bosporan" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_bosporan"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2615,7 +2615,7 @@
 		<EquipmentSet id="bosporan_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_bosporan_lord_1_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Dadagis" age="56" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.bosporan" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_bosporan_lord_1_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}داداگیس" age="56" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.bosporan" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_bosporan"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2627,7 +2627,7 @@
 		<EquipmentSet id="bosporan_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_afriqiya_leader_mauri_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Atbir" age="48" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_afriqiya_leader_mauri_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}اتبیر" age="48" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord">
 		<face><face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local"/></face><skills/>
 		<Traits>
 			<Trait id="BalancedFightingSkills" value="13"/>
@@ -2638,7 +2638,7 @@
 			<EquipmentSet id="berber_lord_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_afriqiya_leader_mauri_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Ursus" age="43" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_afriqiya_leader_mauri_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}اورسوس" age="43" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.berber" occupation="Lord">
 		<face><face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local"/></face><skills/>
 		<Traits>
 			<Trait id="BalancedFightingSkills" value="13"/>
@@ -2649,7 +2649,7 @@
 			<EquipmentSet id="berber_lord_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_afriqiya_leader_mauri_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Tafsut" age="53" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.berber" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_afriqiya_leader_mauri_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}تفسوت" age="53" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.berber" occupation="Lord">
 		<face><face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_berber_roman"/></face><skills/>
 		<Traits>
 			<Trait id="Mercy" value="1"/>
@@ -2661,7 +2661,7 @@
 			<EquipmentSet id="berber_lady_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_afriqiya_leader_mauri_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Wazira" age="52" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.berber" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_afriqiya_leader_mauri_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}وزیره" age="52" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.berber" occupation="Lord">
 		<face><face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_berber_roman"/></face><skills/>
 		<Traits>
 			<Trait id="Manager" value="13"/>
@@ -2673,7 +2673,7 @@
 			<EquipmentSet id="berber_lady_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_scirian_lord_1_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Ferhonanths" age="26" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.gothic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_scirian_lord_1_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}فرهونانتس" age="26" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.gothic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_gothic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2691,7 +2691,7 @@
 		<EquipmentSet id="gothic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_scirian_lord_1_1_brother_2" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Frideger" age="23" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.gothic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_scirian_lord_1_1_brother_2" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}فریدگر" age="23" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.gothic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_gothic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2725,7 +2725,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_scirian_lord_1_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Sindiverga" age="31" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.gothic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_scirian_lord_1_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}سیندیورگا" age="31" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.gothic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_gothic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2737,7 +2737,7 @@
 		<EquipmentSet id="gothic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_scirian_lord_1_1_sister_2" name="{=!}Guisenda" age="30" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.gothic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_scirian_lord_1_1_sister_2" name="{=!}گویسندا" age="30" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.gothic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_gothic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2749,7 +2749,7 @@
 		<EquipmentSet id="gothic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_angle_lord_1_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Raegenhere" age="68" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_angle_lord_1_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}رگن‌هره" age="68" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2767,7 +2767,7 @@
 		<EquipmentSet id="nordic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_angle_lord_1_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Eadbert" age="69" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_angle_lord_1_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}ادبرت" age="69" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2785,7 +2785,7 @@
 		<EquipmentSet id="nordic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_angle_lord_1_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Ealdgyth" age="75" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_angle_lord_1_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}الدگیت" age="75" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2799,7 +2799,7 @@
 		<EquipmentSet id="nordic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lady_1_1_brother_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}Mervigius" age="26" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.marcomannic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lady_1_1_brother_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=!}مرویگیوس" age="26" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.marcomannic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_marcomannic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2817,7 +2817,7 @@
 		<EquipmentSet id="marcomannic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lady_1_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Modericus" age="30" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.marcomannic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lady_1_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}مودریکوس" age="30" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.marcomannic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_marcomannic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2835,7 +2835,7 @@
 		<EquipmentSet id="marcomannic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lady_1_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Meitilli" age="35" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.marcomannic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lady_1_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}میتیلی" age="35" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.marcomannic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_marcomannic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2847,7 +2847,7 @@
 		<EquipmentSet id="marcomannic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lady_1_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Teodeverga" age="35" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.marcomannic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_marcomannic_lady_1_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}تئودوِرگا" age="35" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.marcomannic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_marcomannic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2859,7 +2859,7 @@
 		<EquipmentSet id="marcomannic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_sassanid_lord_11_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Belka" age="39" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_sassanid_lord_11_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}بلکا" age="39" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_sassanid"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2877,7 +2877,7 @@
 		<EquipmentSet id="sassanid_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_sassanid_lord_11_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Hamaseh" age="37" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_sassanid_lord_11_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}هماسه" age="37" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_sassanid"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2895,7 +2895,7 @@
 		<EquipmentSet id="sassanid_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_sassanid_lord_11_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Gooar" age="42" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_sassanid_lord_11_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}گوار" age="42" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_sassanid"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2907,8 +2907,8 @@
 		<EquipmentSet id="sassanid_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_sassanid_lord_11_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Arameity" age="38" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord"><Equipments><EquipmentSet id="sassanid_lady"/><EquipmentSet id="sassanid_lady_civ" equipmentType="Civilian"/></Equipments><face><face_key_template value="BodyProperty.townswoman_sassanid"/></face></NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_2_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Muthusi" age="49" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_sassanid_lord_11_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}آرامیتی" age="38" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord"><Equipments><EquipmentSet id="sassanid_lady"/><EquipmentSet id="sassanid_lady_civ" equipmentType="Civilian"/></Equipments><face><face_key_template value="BodyProperty.townswoman_sassanid"/></face></NPCCharacter>
+  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_2_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}موتوسی" age="49" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord">
 		<face><face_key_template value="BodyProperty.fighter_afriqi_deep"/></face><skills/>
 		<Traits>
 			<Trait id="Politician" value="11"/>
@@ -2920,7 +2920,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_2_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Muthudi" age="43" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_2_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}موتودی" age="43" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord">
 		<face><face_key_template value="BodyProperty.fighter_afriqi_deep"/></face><skills/>
 		<Traits>
 			<Trait id="Politician" value="11"/>
@@ -2932,7 +2932,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Tshifhiwa" age="47" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}تشیفیهوا" age="47" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord">
 		<face><face_key_template value="BodyProperty.townswoman_afriqi_deep"/></face><skills/>
 		<Traits>
 			<Trait id="Politician" value="11"/>
@@ -2944,7 +2944,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_2_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Nyadani" age="52" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_2_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}نیادانی" age="52" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord">
 		<face><face_key_template value="BodyProperty.townswoman_afriqi_deep"/></face><skills/>
 		<Traits>
 			<Trait id="Politician" value="11"/>
@@ -2956,7 +2956,7 @@
 			<EquipmentSet id="mapungubwe_lady_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_lazica_lord_2_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Lernig" age="64" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.caucasian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_lazica_lord_2_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}لرنیگ" age="64" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.caucasian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_caucasian"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -2978,7 +2978,7 @@
 		<EquipmentSet id="caucasian_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_lazica_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Dzovinar" age="69" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.caucasian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_lazica_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}زووینار" age="69" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.caucasian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_caucasian"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -2991,7 +2991,7 @@
 		<EquipmentSet id="caucasian_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_quadian_lord_2_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Remismundus" age="35" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.quadian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_quadian_lord_2_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}رمیسموندوس" age="35" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.quadian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_quadian"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3009,7 +3009,7 @@
 		<EquipmentSet id="quadian_king_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_quadian_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Genilo" age="42" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.quadian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_quadian_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}ژنیلو" age="42" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.quadian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_quadian"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3021,7 +3021,7 @@
 		<EquipmentSet id="quadian_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_ere_lord_8_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Faucius" age="22" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.eastroman" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_ere_lord_8_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}فاوسیوس" age="22" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.eastroman" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_eastroman"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3043,7 +3043,7 @@
 		<EquipmentSet id="eastroman_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_ere_lord_8_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Luciena" age="25" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.eastroman" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_ere_lord_8_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}لوسیانا" age="25" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.eastroman" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_eastroman"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="20"/>
@@ -3056,7 +3056,7 @@
 		<EquipmentSet id="eastroman_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_ere_lord_8_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Oppidia" age="24" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.eastroman" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_ere_lord_8_1_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}اوپیدیا" age="24" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.eastroman" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_eastroman"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="20"/>
@@ -3069,7 +3069,7 @@
 		<EquipmentSet id="eastroman_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_greuthungian_lord_4_1_sister_1" name="{=!}Ermegundia" age="18" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.gothic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_greuthungian_lord_4_1_sister_1" name="{=!}ارمگون‌دیا" age="18" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.gothic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_gothic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3081,7 +3081,7 @@
 		<EquipmentSet id="gothic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_greuthungian_lord_4_1_sister_2" name="{=!}Bertosinda" age="18" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.gothic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_greuthungian_lord_4_1_sister_2" name="{=!}برتوسیندا" age="18" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.gothic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_gothic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3093,7 +3093,7 @@
 		<EquipmentSet id="gothic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_wre_lord_7_1_brother_1" name="{=!}Amator" age="36" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_wre_lord_7_1_brother_1" name="{=!}آماتور" age="36" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_westroman"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3115,7 +3115,7 @@
 		<EquipmentSet id="westroman_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_wre_lord_7_1_brother_2" name="{=!}Sepunius" age="29" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_wre_lord_7_1_brother_2" name="{=!}سپونیوس" age="29" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.fighter_westroman"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3137,7 +3137,7 @@
 		<EquipmentSet id="westroman_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_wre_lord_7_1_sister_1" name="{=!}Petreia" age="36" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_wre_lord_7_1_sister_1" name="{=!}پتریا" age="36" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.westroman" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_westroman"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="20"/>
@@ -3151,7 +3151,7 @@
 		<EquipmentSet id="westroman_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_arran_lord_2_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Brosh" age="28" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.caucasian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_arran_lord_2_1_brother_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}بروش" age="28" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.caucasian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_caucasian"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3170,7 +3170,7 @@
 		<EquipmentSet id="caucasian_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_arran_lord_2_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Avedis" age="29" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.caucasian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_arran_lord_2_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}آودیس" age="29" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.caucasian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_caucasian"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3192,7 +3192,7 @@
 		<EquipmentSet id="caucasian_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_arran_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Varteres" age="33" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.caucasian" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_arran_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}وارتِرس" age="33" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.caucasian" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_caucasian"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -3205,7 +3205,7 @@
 		<EquipmentSet id="caucasian_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_venedian_lord_3_1_brother_1" name="{=!}Borislav" age="53" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.slavic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_venedian_lord_3_1_brother_1" name="{=!}بوریسلاو" age="53" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.slavic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_slavic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -3223,7 +3223,7 @@
 		<EquipmentSet id="slavic_lord_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_venedian_lord_3_1_brother_2" name="{=!}Ardagast" age="51" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.slavic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_venedian_lord_3_1_brother_2" name="{=!}آرداگاست" age="51" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.slavic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_slavic"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
@@ -4677,7 +4677,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_3_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Sefora" age="47" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_3_1_brother_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}سفورا" age="47" voice="soft" default_group="Cavalry" is_hero="true" culture="Culture.mapungubwe" occupation="Lord">
 		<face><face_key_template value="BodyProperty.fighter_afriqi_deep"/></face><skills/>
 		<Traits>
 			<Trait id="Politician" value="11"/>
@@ -4689,7 +4689,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" equipmentType="Civilian"/>
 		</Equipments>
 	</NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_3_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Nyadani" age="51" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_mapungubwe_lord_3_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}نیادانی" age="51" voice="soft" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mapungubwe" occupation="Lord">
 		<face><face_key_template value="BodyProperty.townswoman_afriqi_deep"/></face><skills/>
 		<Traits>
 			<Trait id="Politician" value="11"/>
@@ -5041,7 +5041,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_geatish_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Earcongota" age="48" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_geatish_lord_2_1_sister_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}ارکونگوتا" age="48" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
@@ -5410,7 +5410,7 @@
 		<EquipmentSet id="nordic_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_norge_harald_fairhair_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Ealdgyth" age="46" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_norge_harald_fairhair_sister_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}الدگیت" age="46" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.nordic" occupation="Lord">
 	<face><face_key_template value="BodyProperty.townswoman_nordic"/></face><skills/>
 	<Traits>
 		<Trait id="Politician" value="14"/>
