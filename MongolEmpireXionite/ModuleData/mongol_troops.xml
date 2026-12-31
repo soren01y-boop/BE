@@ -49,7 +49,7 @@
 		<EquipmentSet id="npc_companion_equipment_template_mongol" civilian="true"/>
 		<EquipmentSet id="npc_companion_equipment_template_mongol"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_mongol_4" name="{=spc_wanderer_mongol_4}{FIRSTNAME} of the Horse Herd" voice="ironic" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_4_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_mongol_4" name="{=spc_wanderer_mongol_4}{FIRSTNAME} از گلهٔ اسبان" voice="ironic" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_4_skills">
 	<face>
 		<BodyProperties version="4" key="001EB40D98FC115410FB79B27B5F859EA218DF6CE16FDE1E54E01C1C6A1110BA00AD66030A0ACDEA0000000000000000000000004AFC40860000000059443045"/></face>
 	<Traits>
