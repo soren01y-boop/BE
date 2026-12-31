@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<NPCCharacters><NPCCharacter id="salihid_lady_1_1" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lady_1_1_name}Fatimah bint al-Khattab" age="30" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+<NPCCharacters><NPCCharacter id="salihid_lady_1_1" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lady_1_1_name}فاطمه بنت خطاب" age="30" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="002EF00D9414000214B4695159447597DAC7D7378876411F4895ED4861634B5800677603063C785E0000000000000000000000005CFC2042000000005CC41042" />
 	</face>
@@ -13,7 +13,7 @@
 		<EquipmentSet id="arab_lady" />
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lady_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lady_1_2_name}Lubaba bint al-Harith (Umm al-Fadl)" age="45" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lady_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lady_1_2_name}لبابه بنت حارث (ام‌فضل)" age="45" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029FC0E522C1001C77E845D96A69BC915D072DCFB267319D82C9A6BDB4ABA98005776030593A4170000000000000000000000005CFC20420000000014BC10C2" />
 	</face>
@@ -27,7 +27,7 @@
 		<EquipmentSet id="arab_lady" />
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lady_1_3" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lady_1_3_name}Zaynab al-Sahmiyya" age="20" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lady_1_3" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lady_1_3_name}زینب سهمیه" age="20" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="002EE00FD214100181B469555044A58275FD357AB8665B77A9C77917680EEB56026776240659E7670000000000000000000000005CFC20420000000070C41004" />
 	</face>
@@ -41,7 +41,7 @@
 		<EquipmentSet id="arab_lady" />
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lady_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lady_2_1_name}Hind bint Utbah" age="58" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lady_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lady_2_1_name}هند بنت عتبه" age="58" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029E40E542C100ED75158FBA567A97D07B3CAA17CC5B325697943113DDCBD630059F603052CA99400000000000000000000000000000000000000005C9C1044" />
 	</face>
@@ -55,7 +55,7 @@
 		<EquipmentSet id="arab_lady" />
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lady_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lady_2_2_name}Ramlah bint Abi Sufyan (Umm Habiba)" age="44" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lady_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lady_2_2_name}رمله بنت ابوسفیان (ام‌حبیبه)" age="44" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0026F00FD114000501838CE8580700744E9C793B35459707A984AF2979CC9472006606030619E343000000000000000000000000000000000000000048CC10C3" />
 	</face>
@@ -69,7 +69,7 @@
 		<EquipmentSet id="arab_lady" />
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lord_1_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=rashidun_hero_salihid_lord_1_1_name}Ali ibn Abi Talib" age="34" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lord_1_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=rashidun_hero_salihid_lord_1_1_name}علی بن ابی‌طالب" age="34" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020880C5888044B566A8C8553B47BC63C958887563B99397899937673A873A900EF76030EB4C8393444400000000000000000000000190D0000000009DC2000" />
 	</face>
@@ -89,7 +89,7 @@
 		<EquipmentSet id="arab_king" />
 		<EquipmentSet id="arab_king_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lord_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_1_2_name}Uthman ibn Affan" age="58" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lord_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_1_2_name}عثمان بن عفان" age="58" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023D00D8E8803CC16DDDC075A959BC5389888877646B96FD8979C7679A8777900DB96030DE4A5983444400000000000000000000000190D000000003FB43004" />
 	</face>
@@ -109,7 +109,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lord_1_3" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_1_3_name}Talha ibn Ubaydullah" age="35" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lord_1_3" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_1_3_name}طلحه بن عبیدالله" age="35" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020D00D8088224B28DC8C94579D7BC878B8188876A5998BD59B9576753C777900CAE6030CE99CCA3444400000000000000000000000190D00000000298C9005" />
 	</face>
@@ -129,7 +129,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lord_1_4" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_1_4_name}Al-Zubayr ibn al-Awwam" age="34" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lord_1_4" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_1_4_name}زبیر بن عوام" age="34" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023780D00880082B268C88573747BC63C9588875637993B7899637673A873A900DC76030DB4A87B3444400000000000000000000000190D0000000049B43000" />
 	</face>
@@ -149,7 +149,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lord_1_5" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_1_5_name}Sa'd ibn Abi Waqqas" age="40" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lord_1_5" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_1_5_name}سعد بن ابی‌وقاص" age="40" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029FC0E402C02C9C77E845A9B6691C915D072DCFB267319D82C9A6B987ABA98009B76030993A4170000000000000000000000005CFC2042000000003B343004" />
 	</face>
@@ -169,7 +169,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lord_1_6" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_1_6_name}Khalid ibn al-Walid" age="50" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lord_1_6" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_1_6_name}خالد بن ولید" age="50" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029A40F002C319288965969B209269715D0038C64528B2AD82C9A6B987ABA98009B76030993A4170000000000000000000000005CFC2042000000003B343004" />
 	</face>
@@ -189,7 +189,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lord_1_7" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_1_7_name}Amr ibn al-As" age="55" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lord_1_7" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_1_7_name}عمرو بن عاص" age="55" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0026A40F002C319288965969B209269B7C95068C6416852AE68D986BB72C577B0088D60308A758750000000000000000000000005CFC2042000000004D1C3004" />
 	</face>
@@ -209,7 +209,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lord_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_2_1_name}Abu Ubayda ibn al-Jarrah" age="50" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lord_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_2_1_name}ابوعبیده جراح" age="50" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0026F00FC00033866173A8EB5504007B7EBC833B31714F8F598328097BCC6B72006606030694F861000000000000000000000000000000000000000048CC70C2" />
 	</face>
@@ -229,7 +229,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="salihid_lord_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_2_2_name}Sa'id ibn Zayd" age="40" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="salihid_lord_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_salihid_lord_2_2_name}سعید بن زید" age="40" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0026F00FD70033C311E38CFE5503007B7E8C093B31019FEF59832F0978CC9B72006606030629C6A7000000000000000000000000000000000000000048CC30C2" />
 	</face>
@@ -249,7 +249,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lord_1_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=rashidun_hero_lakhmid_lord_1_1_name}Usayd ibn Hudayr" age="52" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lord_1_1" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=rashidun_hero_lakhmid_lord_1_1_name}اسید بن حضیر" age="52" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="002BD80FD20014848874B4B9A139AD6A778A8376B7722909221990087AA81A4100C9A6030CAACAA00000000000000000000000000000000000000000299C3106" />
 	</face>
@@ -269,7 +269,7 @@
 		<EquipmentSet id="arab_king" />
 		<EquipmentSet id="arab_king_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lord_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lord_1_2_name}Sa'd ibn Ubadah" age="58" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lord_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lord_1_2_name}سعد بن عباده" age="58" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="00269C0F00002003087474659159AC68B68F8372B5A3263128124A097CA5134100C9A6030C66C7300000000000000000000000000000000000000000299C3106" />
 	</face>
@@ -289,7 +289,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lord_1_3" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lord_1_3_name}Abbas ibn Abd al-Muttalib" age="55" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lord_1_3" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lord_1_3_name}عباس بن عبدالمطلب" age="55" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029800F00B4165346479630FC0FF77A185E85C9CEAB890BEF76FE3360C09066006EA603069B50FC000000000000000000000000000000000000000024DC4042" />
 	</face>
@@ -309,7 +309,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lord_1_4" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lord_1_4_name}Mu'awiya ibn Abi Sufyan" age="35" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lord_1_4" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lord_1_4_name}معاویه بن ابوسفیان" age="35" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0026600E40583A40852A636D98B99633478C9538AA6E3AA866BA39567DD95B7900D896030D887182000000000000000000000000000000000000000067A47102" />
 	</face>
@@ -329,7 +329,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lord_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lord_2_1_name}Abd al-Rahman ibn Awf" age="45" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lord_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lord_2_1_name}عبدالرحمان بن عوف" age="45" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029C80FD70013D49A84A5D453354387FCFC833B3F51ED4561FAF01186CC8F570044D60304782773000000000000000000000000000000000000000072947042" />
 	</face>
@@ -349,7 +349,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lord_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lord_2_2_name}Abu Sufyan ibn Harb" age="64" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lord_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lord_2_2_name}ابوسفیان بن حرب" age="64" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0026D80FDC0010929A8487F1593E238BACF7833B3F51ED4561FAF0118C5C8F950048F603047A6BF9000000000000000000000000000000000000000056847044" />
 	</face>
@@ -369,7 +369,7 @@
 		<EquipmentSet id="arab_lord" />
 		<EquipmentSet id="arab_lord_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lady_1_1" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_1_1_name}Aisha bint Abi Bakr" age="21" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lady_1_1" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_1_1_name}عایشه بنت ابوبکر" age="21" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="00268C0F14002006087474659159A36899DF8372B5A326316CB3AF597CA5735600A676030A33A420000000000000000000000000000000000000000047543104" />
 	</face>
@@ -383,7 +383,7 @@
 		<EquipmentSet id="arab_lady" />
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lady_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_1_2_name}Umm Ruman bint Amir" age="60" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lady_1_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_1_2_name}ام‌رومان بنت عامر" age="60" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029E00E40A0300294AA485D2394BC7A58A7626449999B2D826A78941C6A99660094A60309348B8800000000000000000000000000000000000000005B344043" />
 	</face>
@@ -397,7 +397,7 @@
 		<EquipmentSet id="arab_lady" />
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lady_1_3" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_1_3_name}Asma bint Abi Bakr" age="39" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lady_1_3" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_1_3_name}اسماء بنت ابوبکر" age="39" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0026B00D90A00004E3A553467728878988CCC3B53D593068469775BA9975283700742603077A1997000000000000000000000000000000000000000032E41083" />
 	</face>
@@ -411,7 +411,7 @@
 		<EquipmentSet id="arab_lady" />
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lady_1_4" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_1_4_name}Maryam al-Awsiyya" age="28" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lady_1_4" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_1_4_name}مریم اوسی" age="28" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029B00E50A01001E3835A3586A822745A84C3B53D593068E788349B4D586D6900457603044A95B60000000000000000000000000000000000000000329410C3" />
 	</face>
@@ -425,7 +425,7 @@
 		<EquipmentSet id="arab_lady" />
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lady_1_5" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_1_5_name}Layla al-Zuhriyya" age="32" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lady_1_5" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_1_5_name}لیلا زهری" age="32" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029EC0F11143001FD9223D58FE6978948FBA94666A7F518BF64E5AD8FFF07FB0386763508E7764D0000000000000000000000000000000000000000770C1083" />
 	</face>
@@ -439,7 +439,7 @@
 		<EquipmentSet id="arab_lady" />
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lady_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_2_1_name}Umm Salama (Hind bint Abi Umayya)" age="38" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lady_2_1" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_2_1_name}ام‌سلمه (هند بنت ابی‌امیه)" age="38" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029F40FD400108D0A8487F08C3E429BA6F7833B4F54CD50DD78FF818C598F750048F60304AFDEFC00000000000000000000000000000000000000003A847044" />
 	</face>
@@ -453,7 +453,7 @@
 		<EquipmentSet id="arab_lady" />
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lady_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_2_2_name}Nuwaira al-Fihriyya" age="27" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lady_2_2" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_2_2_name}نویره فهری" age="27" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029F40FD00010820A898BF0693F029BA3F7833B4F54CD50ED28FF47883C3F79004BF60304A9C6F7000000000000000000000000000000000000000050847043" />
 	</face>
@@ -467,7 +467,7 @@
 		<EquipmentSet id="arab_lady" />
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="lakhmid_lady_2_3" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_2_3_name}Asma bint Yazid" age="30" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="lakhmid_lady_2_3" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_lady_2_3_name}اسماء بنت یزید" age="30" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029E80FD100108129893CF006560298A3F7F6372F83B837ED64E457883C3F79003C36030396A2530000000000000000000000000000000000000000686C7004" />
 	</face>
@@ -482,7 +482,7 @@
 		<EquipmentSet id="arab_lady_civ" civilian="true" />
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="lakhmid_landless_lord" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_landless_lord_name}Imru al-Qays, Sheikh of the Lakhm" age="52" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
+<NPCCharacter id="lakhmid_landless_lord" skill_template="SkillSet.spc_tactician_skills" name="{=rashidun_hero_lakhmid_landless_lord_name}امرؤالقیس، شیخ لخمیان" age="52" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.arab" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0026B40FD35819198624968CC7B8E7D644784968A854779788973938BA6E88C402EB76240E56E964000000000000000000000000000000000000000059CC5042" /></face>
 	<skills />
