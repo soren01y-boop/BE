@@ -1499,5 +1499,62 @@
     <string id="AIInfluence_SeasonalWeatherLightRainBonus_Hint" text="هنگام باران ملایم به شانس پایه اضافه می‌شود. پیش‌فرض: ۰٫۱٪+." />
     <string id="AIInfluence_SeasonalWeatherHeavyRainBonus" text="پاداش: باران شدید / توفان" />
     <string id="AIInfluence_SeasonalWeatherHeavyRainBonus_Hint" text="هنگام باران شدید یا توفان به شانس پایه اضافه می‌شود. پیش‌فرض: ۰٫۲٪+." />
+      <string id="AIInfluence_SeasonalWeatherSnowyBonus" text="پاداش: بارش برف" />
+    <string id="AIInfluence_SeasonalWeatherSnowyBonus_Hint" text="هنگام بارش برف به شانس پایه اضافه می‌شود. پیش‌فرض: ۰٫۲٪+." />
+    <string id="AIInfluence_SeasonalWeatherBlizzardBonus" text="پاداش: کولاک" />
+    <string id="AIInfluence_SeasonalWeatherBlizzardBonus_Hint" text="هنگام کولاک به شانس پایه اضافه می‌شود. پیش‌فرض: ۰٫۴٪+." />
+    <string id="AIInfluence_SeasonalWeatherWetBonus" text="پاداش: زمین خیس" />
+    <string id="AIInfluence_SeasonalWeatherWetBonus_Hint" text="وقتی زمین مرطوب یا باتلاقی باشد به شانس پایه اضافه می‌شود. پیش‌فرض: ۰٫۱٪+." />
+    <string id="AIInfluence_SeasonalShipAtSeaBonus" text="پاداش: سفر با کشتی" />
+    <string id="AIInfluence_SeasonalShipAtSeaBonus_Hint" text="به گروه‌هایی که در دریا هستند اضافه می‌شود؛ باد و رطوبت باعث سرماخوردگی می‌شوند. پیش‌فرض: ۰٫۲٪+." />
+    <string id="AIInfluence_Group_DiseaseTreatment" text="درمان و بهبودی" />
+    <string id="AIInfluence_DiseaseProgressionMultiplier" text="ضریب پیشرفت بیماری" />
+    <string id="AIInfluence_DiseaseProgressionMultiplier_Hint" text="ضریب سرعت بدتر شدن بیماری در هر روز. ۱٫۰ یعنی حالت عادی؛ ۲٫۰ یعنی بیماری دو برابر سریع‌تر پیشرفت می‌کند؛ ۰٫۵ یعنی دو برابر کندتر. پیش‌فرض: ۱٫۰." />
+    <string id="AIInfluence_DiseaseRecoveryMultiplier" text="سرعت بهبودی" />
+    <string id="AIInfluence_DiseaseRecoveryMultiplier_Hint" text="ضریب سرعت بهبودی، چه با درمان و چه با بهبود خودبه‌خودی بیماری. ۱٫۰ یعنی حالت عادی؛ ۲٫۰ یعنی بهبودی دو برابر سریع‌تر؛ ۰٫۵ یعنی دو برابر کندتر. پیش‌فرض: ۱٫۰." />
+    <string id="AIInfluence_SeasonalPostRecoveryImmunityDays" text="مدت ایمنی پس از بیماری فصلی (روز)" />
+    <string id="AIInfluence_SeasonalPostRecoveryImmunityDays_Hint" text="قهرمان پس از بهبود از یک بیماری فصلی، چند روز در برابر همه بیماری‌های فصلی ایمنی داشته باشد. فقط قهرمانان؛ وضعیت سربازان جداگانه ثبت نمی‌شود. مقدار ۰ ایمنی را غیرفعال می‌کند. پیش‌فرض: ۱۲." />
+    <string id="AIInfluence_DiseaseSpreadInheritFactor" text="مدت بیماری جدید هنگام سرایت" />
+    <string id="AIInfluence_DiseaseSpreadInheritFactor_Hint" text="وقتی بیماری به سکونتگاه تازه‌ای سرایت می‌کند، همه‌گیری جدید به‌اندازه این نسبت از مدت بیماری اصلی طول می‌کشد (حداقل ۷ روز). پیش‌فرض: ۰٫۷۵ (۷۵٪)." />
+    <string id="AIInfluence_DiseaseTreatmentBaseCost" text="هزینه پایه درمان" />
+    <string id="AIInfluence_DiseaseTreatmentBaseCost_Hint" text="قیمت پایه یک دوره درمان قهرمان در بیمارستان. هزینه نهایی = پایه × شدت بیماری × رونق سکونتگاه نسبت به سکونتگاه‌های هم‌نوع (۰٫۷ تا ۱٫۶؛ روستا ۸۰٪ قیمت شهر خودش را می‌پردازد) × ذخیره گیاهان دارویی معمولی (۰٫۸ تا ۱٫۷۵) × (۰٫۵ + پیشرفت بیماری/۱۰۰): فردی که تقریباً بهبود یافته نصف هزینه و فرد در آستانه مرگ یک‌ونیم برابر می‌پردازد. پیش‌فرض: ۱۰۰." />
+    <string id="AIInfluence_DiseaseTreatmentTroopMultiplier" text="ضریب هزینه درمان سربازان" />
+    <string id="AIInfluence_DiseaseTreatmentTroopMultiplier_Hint" text="هزینه درمان سربازان. درمان هر سرباز ۰٫۲ × این مقدار × هزینه درمان قهرمان است؛ هزینه گروهی با N سرباز بیمار برابر N^۰٫۸۵ سرباز محاسبه می‌شود (تخفیف جزئی برای تعداد بالا) و همه موج‌های یک بیماری با یک دوره درمان برطرف می‌شوند. پیش‌فرض: ۰٫۵." />
+    <string id="AIInfluence_DiseasePreventionHerbCostMultiplier" text="ضریب قیمت گیاهان دارویی" />
+    <string id="AIInfluence_DiseasePreventionHerbCostMultiplier_Hint" text="ضریب قیمت گیاهان دارویی، هم برای پیشگیری و هم برای درمان. پیش‌فرض: ۱٫۰ (بدون تغییر)." />
+    <string id="AIInfluence_DiseaseMedicineSkillForTroopsMultiplier" text="کارایی پزشکی برای سربازان" />
+    <string id="AIInfluence_DiseaseMedicineSkillForTroopsMultiplier_Hint" text="چه نسبتی از مهارت پزشکی درمانگر گروه هنگام درمان سربازان (نه قهرمانان) اعمال شود. پیش‌فرض: ۰٫۷۵ (۷۵٪)." />
+    <string id="AIInfluence_Group_DiseaseSpread" text="گسترش بیماری‌ها" />
+    <string id="AIInfluence_SettlementInfectionBaseChance" text="شانس ابتلا در سکونتگاه" />
+    <string id="AIInfluence_SettlementInfectionBaseChance_Hint" text="شانس پایه ابتلای قهرمان در سکونتگاه آلوده به‌ازای هر ۶ ساعت؛ این شانس با شدت و واگیرداری بیماری افزایش می‌یابد. هر سرباز گروهی که آنجا مستقر باشد، یک‌چهارم این شانس را دریافت می‌کند. پیش‌فرض: ۰٫۰۵ (۵٪)." />
+    <string id="AIInfluence_MissionInfectionBaseChance" text="شانس ابتلا در مأموریت" />
+    <string id="AIInfluence_MissionInfectionBaseChance_Hint" text="شانس ابتلا به‌ازای هر دقیقه زمان واقعی، وقتی در سکونتگاه آلوده (خیابان‌ها، میخانه یا قلعه) قدم می‌زنید. در تالار لرد، شانس ابتلا از لردهای بیمار محاسبه می‌شود. پیش‌فرض: ۰٫۰۸ (۸٪ در دقیقه)." />
+    <string id="AIInfluence_PlayerFromTroopsBaseChance" text="شانس ابتلای بازیکن از سربازان" />
+    <string id="AIInfluence_PlayerFromTroopsBaseChance_Hint" text="شانس روزانه ابتلای قهرمانان گروه (بازیکن، همراهان و لردها) از افراد بیمار نزدیک: سربازان، قهرمانان و زندانیان همان گروه. اگر همه بیمار باشند، مقدار کامل اعمال می‌شود و در غیر این صورت متناسب با تعداد بیماران کاهش می‌یابد؛ واگیرداری و شدت بیماری هم آن را افزایش می‌دهند. پیش‌فرض: ۰٫۱۷۵ (۱۷٫۵٪)." />
+    <string id="AIInfluence_LordHallInfectionChancePerLord" text="شانس ابتلا در تالار لرد (به‌ازای هر لرد)" />
+    <string id="AIInfluence_LordHallInfectionChancePerLord_Hint" text="شانس ابتلا به‌ازای هر لرد بیمار هنگام بازدید از تالار لرد در مأموریت. با تعداد لردهای آلوده جمع می‌شود. پیش‌فرض: ۰٫۰۲۵ (۲٫۵٪)." />
+    <string id="AIInfluence_QuarantineInfectionReduction" text="کاهش ابتلا در قرنطینه" />
+    <string id="AIInfluence_QuarantineInfectionReduction_Hint" text="ضریب شانس ابتلا برای همه افراد داخل سکونتگاه قرنطینه‌شده (قهرمانان، سربازان، پادگان و شبه‌نظامیان). قرنطینه همچنین سرایت بیماری از سکونتگاه به بیرون را کاملاً متوقف می‌کند. ۰٫۵ یعنی خطر ابتلا در داخل نصف می‌شود. پیش‌فرض: ۰٫۵." />
+    <string id="AIInfluence_PrisonerSpreadModifier" text="ضریب سرایت بیماری از زندانیان" />
+    <string id="AIInfluence_PrisonerSpreadModifier_Hint" text="ضریبی که در همه بررسی‌های سرایت بیماری از زندانیان اعمال می‌شود. ۰٫۵ یعنی زندانیان با نصف احتمال معمول بیماری را منتقل می‌کنند. مقدار ۰ سرایت از زندانیان را کاملاً غیرفعال می‌کند. پیش‌فرض: ۰٫۵." />
+    <string id="AIInfluence_Group_DiseaseAILimits" text="محدودیت‌های بیماری‌های هوش مصنوعی" />
+    <string id="AIInfluence_DiseaseMaxSeverity" text="حداکثر شدت بیماری" />
+    <string id="AIInfluence_DiseaseMaxSeverity_Hint" text="بیشترین سطح شدتی که هوش مصنوعی می‌تواند برای بیماری‌های ساخته‌شده تعیین کند. ۱ = خفیف (سرماخوردگی)، ۵ = شدید و مرگبار (طاعون). بر مدت بیماری، دشواری درمان و شانس مرگ اثر دارد. پیش‌فرض: ۵." />
+    <string id="AIInfluence_DiseaseMaxSimultaneous" text="حداکثر بیماری‌های هم‌زمان" />
+    <string id="AIInfluence_DiseaseMaxSimultaneous_Hint" text="بیشترین تعداد همه‌گیری‌های فعال هوش مصنوعی در جهان. تا وقتی همه‌گیری‌های فعلی پایان نیافته‌اند، بیماری تازه‌ای ساخته نمی‌شود. پیش‌فرض: ۳." />
+    <string id="AIInfluence_DiseaseMinDaysBetweenOutbreaks" text="حداقل فاصله میان همه‌گیری‌ها (روز)" />
+    <string id="AIInfluence_DiseaseMinDaysBetweenOutbreaks_Hint" text="حداقل تعداد روزهای داخل بازی بین دو همه‌گیری پیاپی هوش مصنوعی. برای جلوگیری از تکرار بیش از حد بیماری‌هاست. پیش‌فرض: ۱۴." />
+    <string id="AIInfluence_DiseaseMaxSpreadRate" text="حداکثر سرعت سرایت" />
+    <string id="AIInfluence_DiseaseMaxSpreadRate_Hint" text="سقف سرعت سرایتی که هوش مصنوعی تعیین می‌کند. مقدار بالاتر یعنی بیماری سریع‌تر میان سکونتگاه‌ها و قهرمانان پخش می‌شود. پیش‌فرض: ۰٫۸." />
+    <string id="AIInfluence_DiseaseMaxDeathChance" text="حداکثر شانس مرگ" />
+    <string id="AIInfluence_DiseaseMaxDeathChance_Hint" text="بیشترین شانس روزانه مرگ بر اثر بیماری‌های هوش مصنوعی. برای بیماری‌های با شدت ۳ تا ۵ و پیشرفت ۸۰٪ یا بیشتر اعمال می‌شود؛ مقادیر بالاتر از این سقف کاهش می‌یابند. پیش‌فرض: ۰٫۳ (۳۰٪)." />
+    <string id="AIInfluence_DiseaseMinCombatModifier" text="حداقل ضریب توان رزمی" />
+    <string id="AIInfluence_DiseaseMinCombatModifier_Hint" text="حد پایین ضرایب رزمی (آسیب، دفاع و سرعت) برای بیماری‌های هوش مصنوعی. مقدار ۰٫۵ یعنی بیماری نمی‌تواند ویژگی‌های رزمی را به کمتر از ۵۰٪ حالت عادی کاهش دهد. پیش‌فرض: ۰٫۵." />
+    <string id="AIInfluence_DiseaseMinMapSpeedModifier" text="حداقل ضریب سرعت روی نقشه" />
+    <string id="AIInfluence_DiseaseMinMapSpeedModifier_Hint" text="حد پایین ضریب سرعت حرکت روی نقشه جهان برای بیماری‌های هوش مصنوعی. مقدار ۰٫۵ یعنی بیماری نمی‌تواند گروه را به کمتر از ۵۰٪ سرعت عادی کند. پیش‌فرض: ۰٫۵." />
+    <string id="AIInfluence_DiseaseMaxMoralePenalty" text="حداکثر جریمه روحیه" />
+    <string id="AIInfluence_DiseaseMaxMoralePenalty_Hint" text="بیشترین جریمه مجاز روحیه برای بیماری‌های هوش مصنوعی. مقدار ۳۰- یعنی هیچ بیماری نمی‌تواند بیش از ۳۰ امتیاز از روحیه کم کند. پیش‌فرض: ۳۰-." />
+    <string id="AIInfluence_DiseaseMaxPhysicalSkillPenalty" text="حداکثر جریمه مهارت‌های جسمانی" />
+    <string id="AIInfluence_DiseaseMaxPhysicalSkillPenalty_Hint" text="بیشترین جریمه مجاز برای مهارت‌های جسمانی در بیماری‌های هوش مصنوعی. روی همه مهارت‌های رزمی اعمال می‌شود. پیش‌فرض: ۳۰-." />
   </strings>
 </base>
