@@ -34,21 +34,21 @@
 	<string id="clan_barqa_2_name" text="بنی‌هواره"/>
 	<string id="clan_barqa_2_desc" text="هواره‌های بیابان‌های داخلی؛ دامدار، جنگجو و راهنمای کاروان‌اند و تمام آبشخورهای میان خلیج سدره و واحه‌های جنوبی را می‌شناسند. سوارکار هواره از هر جنبنده‌ای، چه انسان و چه حیوان، تندتر می‌تازد و پیش از آن‌که کسی به او برسد، ناپدید می‌شود."/>
 	<string id="misr_lord_1_1_name" text="المپیودوروس"/>
-	<string id="misr_lady_1_1_name" text="Tsenpetnefer"/>
-	<string id="misr_lord_1_2_name" text="Patermoute"/>
-	<string id="misr_lord_1_3_name" text="Paphnouti"/>
-	<string id="misr_lady_1_2_name" text="Martha"/>
-	<string id="misr_lord_2_1_name" text="Pachomios"/>
-	<string id="misr_lady_2_1_name" text="Tamouthe"/>
-	<string id="misr_lord_2_2_name" text="Shenoute"/>
-	<string id="barqa_lord_1_1_name" text="Iaudas of the Lawata"/>
-	<string id="barqa_lady_1_1_name" text="Tala"/>
-	<string id="barqa_lord_1_2_name" text="Antalas"/>
-	<string id="barqa_lord_1_3_name" text="Carcasan"/>
-	<string id="barqa_lady_1_2_name" text="Tiziri"/>
-	<string id="barqa_lord_2_1_name" text="Masties of the Hawwara"/>
-	<string id="barqa_lady_2_1_name" text="Dihya"/>
-	<string id="barqa_lord_2_2_name" text="Ierna"/>
+	<string id="misr_lady_1_1_name" text="تسن‌پت‌نفر"/>
+	<string id="misr_lord_1_2_name" text="پاترموت"/>
+	<string id="misr_lord_1_3_name" text="پافنوتی"/>
+	<string id="misr_lady_1_2_name" text="مارتا"/>
+	<string id="misr_lord_2_1_name" text="پاکومیوس"/>
+	<string id="misr_lady_2_1_name" text="تاموته"/>
+	<string id="misr_lord_2_2_name" text="شنوده"/>
+	<string id="barqa_lord_1_1_name" text="ایوداس از لواته"/>
+	<string id="barqa_lady_1_1_name" text="تالا"/>
+	<string id="barqa_lord_1_2_name" text="آنتالاس"/>
+	<string id="barqa_lord_1_3_name" text="کارکاسان"/>
+	<string id="barqa_lady_1_2_name" text="تیزیری"/>
+	<string id="barqa_lord_2_1_name" text="ماستیِس از هواره"/>
+	<string id="barqa_lady_2_1_name" text="دیهیا"/>
+	<string id="barqa_lord_2_2_name" text="یرنا"/>
 
 	<!-- troop names -->
 	<string id="misri_fellah" text="کشاورز مصری"/>
@@ -69,29 +69,29 @@
 	<string id="berber_militia_javelineer" text="زوبین‌انداز مردمی بربر"/>
 	<string id="berber_militia_veteran_spearman" text="نیزه‌دار کارکشتهٔ مردمی بربر"/>
 	<string id="berber_militia_veteran_javelineer" text="زوبین‌انداز کارکشتهٔ مردمی بربر"/>
-	<string id="be_afriqi" text="{=be_afriqi}Ifriqiya"/>
-	<string id="be_afriqi_desc" text="{=be_afriqi_desc}Africa Proconsularis - Carthage and the Medjerda valley"/>
+	<string id="be_afriqi" text="افریقیه"/>
+	<string id="be_afriqi_desc" text="آفریکا پروکنسولاریس؛ سرزمین کارتاژ و درهٔ مَجَرده."/>
 	<string id="afriqiya_kingdom_name" text="پادشاهی آفریقا"/>
 	<string id="afriqiya_kingdom_short" text="آفریقا"/>
 	<string id="afriqiya_kingdom_title" text="پادشاهی آفریقا"/>
-	<string id="afriqiya_ruler_title" text="{=afriqiya_ruler_title}Rex"/>
-	<string id="afriqiya_kingdom_desc" text="A single playable realm uniting Ifriqiya, Numidia and Tripolitania in this alternate-history campaign; its borders and political coalition are a gameplay design, not a claim of an exact historical state."/>
-	<string id="clan_ifriqiya_1_name" text="{=clan_ifriqiya_1_name}Aurelii"/>
-	<string id="clan_ifriqiya_1_desc" text="{=clan_ifriqiya_1_desc}The old senatorial families of Carthage"/>
-	<string id="clan_ifriqiya_2_name" text="{=clan_ifriqiya_2_name}Cresconii"/>
-	<string id="clan_ifriqiya_2_desc" text="{=clan_ifriqiya_2_desc}The Donatist house of the Numidian hills"/>
-	<string id="town_africa_carthago" text="{=town_africa_carthago}Carthage"/>
-	<string id="town_africa_carthago_desc" text="{=town_africa_carthago_desc}Greatest city of the Latin West after Rome"/>
-	<string id="castle_africa_carthago" text="{=castle_africa_carthago}Carthage Bursa"/>
-	<string id="castle_africa_carthago_desc" text="{=castle_africa_carthago_desc}The fortress above the double harbour"/>
-	<string id="afr_lord_1_1_name" text="{=afr_lord_1_1_name}Lucius Aurelius Fortunatus"/>
-	<string id="afr_lord_1_2_name" text="{=afr_lord_1_2_name}Cresconius"/>
-	<string id="afr_lord_1_3_name" text="{=afr_lord_1_3_name}Saturninus Felix"/>
-	<string id="afr_lady_1_1_name" text="{=afr_lady_1_1_name}Fortunata"/>
-	<string id="afr_lady_1_2_name" text="{=afr_lady_1_2_name}Cypriana"/>
-	<string id="afr_lord_2_1_name" text="{=afr_lord_2_1_name}Quodvultdeus Cresconius"/>
-	<string id="afr_lord_2_2_name" text="{=afr_lord_2_2_name}Donatus"/>
-	<string id="afr_lady_2_1_name" text="{=afr_lady_2_1_name}Adeodata"/>
+	<string id="afriqiya_ruler_title" text="رِکس"/>
+	<string id="afriqiya_kingdom_desc" text="قلمرویی قابل‌بازی که در این تاریخ بدیل، افریقیه، نومیدیا و طرابلس را زیر یک فرمانروایی گرد آورده است. مرزها و ائتلاف سیاسی آن برای گیم‌پلی طراحی شده‌اند و ادعای بازسازی دقیق یک دولت تاریخی نیستند."/>
+	<string id="clan_ifriqiya_1_name" text="اورلی‌ها"/>
+	<string id="clan_ifriqiya_1_desc" text="خاندان‌های کهن سناتوری کارتاژ که نفوذشان از روزگار فرمانروایی روم به‌جا مانده است."/>
+	<string id="clan_ifriqiya_2_name" text="کرسکونی‌ها"/>
+	<string id="clan_ifriqiya_2_desc" text="خاندانی دوناتیستی از تپه‌ماهورهای نومیدیا."/>
+	<string id="town_africa_carthago" text="کارتاژ"/>
+	<string id="town_africa_carthago_desc" text="بزرگ‌ترین شهر غرب لاتین پس از روم."/>
+	<string id="castle_africa_carthago" text="دژ بورسا در کارتاژ"/>
+	<string id="castle_africa_carthago_desc" text="دژی بر فراز بندرگاه دوقلوی کارتاژ."/>
+	<string id="afr_lord_1_1_name" text="لوکیوس اورلیوس فورتوناتوس"/>
+	<string id="afr_lord_1_2_name" text="کرسکونیوس"/>
+	<string id="afr_lord_1_3_name" text="ساتورنینوس فلیکس"/>
+	<string id="afr_lady_1_1_name" text="فورتوناتا"/>
+	<string id="afr_lady_1_2_name" text="سیپریانا"/>
+	<string id="afr_lord_2_1_name" text="کودوولْت‌دئوس کرسکونیوس"/>
+	<string id="afr_lord_2_2_name" text="دوناتوس"/>
+	<string id="afr_lady_2_1_name" text="آدئوداتا"/>
 	<string id="misr_kingdom.name" text="مصر"/>
 	<string id="misr_kingdom.short_name" text="مصر"/>
 	<string id="misr_kingdom.title" text="ولایت مصر"/>
@@ -102,48 +102,48 @@
 	<string id="clan_misr_heb_name" text="خاندان تبای"/>
 	<string id="clan_misr_heb_desc" text="خاندان‌های مصر علیا از فیوم تا آبشار نخست نیل املاک گسترده‌ای دارند. ثروتشان از کشت کتان، تولید پاپیروس و گرفتن عوارض عبور از رودخانه به دست می‌آید و همهٔ روستاها و راه‌های کنار نیل را می‌شناسند."/>
 	<string id="clan_misr_syene_name" text="خاندان اسوان"/>
-	<string id="clan_misr_syene_desc" text="The lords of the first cataract, who hold the last mile of the Nile before the desert swallows it. Half their kin are Nubian, their marriages run upriver past any emperor's reach, and their toll on the granite road is the oldest tax in Egypt."/>
+	<string id="clan_misr_syene_desc" text="سروران آبشار نخست نیل، که واپسین گذرگاه رود پیش از بلعیده‌شدنش در دل بیابان را در اختیار دارند. نیمی از خویشاوندانشان نوبی‌اند؛ پیوندهای زناشویی‌شان تا بالادست رود و فراتر از دسترس هر امپراتوری می‌رود و عوارض جادهٔ سنگ گرانیت، از کهن‌ترین مالیات‌های مصر است."/>
 	<string id="clan_misr_red_name" text="خاندان میوس هورموس"/>
 	<string id="clan_misr_red_desc" text="اربابان کاروان‌دار کرانهٔ دریای سرخ‌اند. کشاورزی نمی‌کنند؛ کارشان جابه‌جایی کالاست. کندر جنوب، سنگ پورفیری کوهستان و پارچه‌های هندی از بندر میوس هورموس می‌گذرند. هیچ‌کدام بدون اجازهٔ آن‌ها به نیل نمی‌رسد و این اجازه هم ارزان نیست."/>
 	<string id="clan_misr_theb_name" text="خاندان هرمونتیس"/>
 	<string id="clan_misr_theb_desc" text="اربابان بخش میانی نیل و راه‌های بیابانی پشت آن‌اند. قلعه‌هایشان مسیر ورودی فیوم و راه کاروان‌های واحه‌ها را زیر نظر دارد. افرادشان به همان اندازه که دیده‌بان بیابان‌اند، قایقران رودخانه هم هستند و بسته به شرایط، جانبشان را عوض می‌کنند."/>
-	<string id="AegHeroBio_misr_lord_1_1" text="Augustal Prefect of Aegyptus. He has held the Delta against three imperial envoys and one rival magnate, and he keeps the grain fleet in harbour until the price is right."/>
-	<string id="AegHeroBio_misr_lady_1_1" text="Mistress of the Alexandrian household. She owns half the warehouses on the Great Harbour and knows the weight of every ship that leaves it."/>
-	<string id="AegHeroBio_misr_lord_1_2" text="Commander of the Delta garrisons. He learned war on the Thebaid frontier and has never trusted a man who fights from a horse."/>
-	<string id="AegHeroBio_misr_lord_1_3" text="The prefect’s youngest son, trained for administration but drawn to the docks, where he is more at home among sailors and merchants."/>
-	<string id="misr_lord_1_4_name" text="Pishoy"/>
-	<string id="AegHeroBio_misr_lord_1_4" text="A nephew of the great house and a competent sailor."/>
-	<string id="AegHeroBio_misr_lord_2_1" text="Lord of the Thebaid. He holds estates from the Fayyum to the cataract and knows every river crossing, village and storehouse along the route."/>
-	<string id="AegHeroBio_misr_lady_2_1" text="Mistress of Ptolemais Hermiou. Her flax contracts clothe half of Constantinople and she has never once lowered a price."/>
-	<string id="AegHeroBio_misr_lord_2_2" text="The Thebaid's envoy and tax-farmer. He knows which villages can pay, which can only promise, and which must be shown a soldier."/>
-	<string id="misr_lord_2_3_name" text="Bishop Theophilos"/>
-	<string id="AegHeroBio_misr_lord_2_3" text="A senior official of the Upper Nile. He helped install the prefect and has reminded him of the debt at every feast since."/>
-	<string id="misr_lord_2_4_name" text="Horos"/>
-	<string id="AegHeroBio_misr_lord_2_4" text="A young Egyptian notable with a taste for desert horses and caravan debts."/>
-	<string id="misr_lord_3_1_name" text="Silko"/>
-	<string id="AegHeroBio_misr_lord_3_1" text="Lord of Syene. He bargains with tax collectors, river captains and southern traders, and keeps his plans from every rival."/>
-	<string id="misr_lady_3_1_name" text="Nasalsa"/>
-	<string id="AegHeroBio_misr_lady_3_1" text="Mistress of the cataract. Her marriage ties run upriver past Aswan, into a kingdom no emperor has ever held."/>
-	<string id="misr_lord_3_2_name" text="Pakhom"/>
-	<string id="AegHeroBio_misr_lord_3_2" text="Commander of the granite road. He takes a toll on every boat and every oxcart and can name the weight of a granite block by the sound it makes."/>
-	<string id="misr_lord_3_3_name" text="Charamobis"/>
-	<string id="AegHeroBio_misr_lord_3_3" text="A kinsman of the cataract lords, posted to the southern watch."/>
-	<string id="misr_lord_4_1_name" text="Sarabammon"/>
-	<string id="AegHeroBio_misr_lord_4_1" text="Lord of Philoteras. He has crossed the Eastern Desert eleven times and lost two brothers to it; he knows every well from the Nile to the sea by the taste of its water."/>
-	<string id="misr_lady_4_1_name" text="Berenike"/>
-	<string id="AegHeroBio_misr_lady_4_1" text="Mistress of the Red Sea shore. She keeps the caravan ledgers and has buried three guides who tried to cheat her."/>
-	<string id="misr_lord_4_2_name" text="Noumenios"/>
-	<string id="AegHeroBio_misr_lord_4_2" text="Master of the desert tracks. He owns the wells at Didyme and sells water at four times the price of wheat."/>
-	<string id="misr_lord_4_3_name" text="Abgar"/>
-	<string id="AegHeroBio_misr_lord_4_3" text="A caravan captain of the Red Sea road, half merchant and half raider."/>
-	<string id="misr_lord_5_1_name" text="Aurelius Nemesianus"/>
-	<string id="AegHeroBio_misr_lord_5_1" text="Lord of Oxyrhynchus. He holds the Fayyum approach and the desert roads beyond it, and his loyalty has been for sale exactly once - to the highest bidder."/>
-	<string id="misr_lady_5_1_name" text="Serapias"/>
-	<string id="AegHeroBio_misr_lady_5_1" text="Mistress of the middle Nile. She manages the family's papyrus works and the quiet business of buying desert silence."/>
-	<string id="misr_lord_5_2_name" text="Besas"/>
-	<string id="AegHeroBio_misr_lord_5_2" text="A desert scout who rose to lordship by knowing where the wells are."/>
-	<string id="misr_lord_5_3_name" text="Panine"/>
-	<string id="AegHeroBio_misr_lord_5_3" text="A younger son given the thankless watch over the caravan track."/>
+	<string id="AegHeroBio_misr_lord_1_1" text="فرماندار آگوستالی مصر. او دلتا را در برابر سه فرستادهٔ امپراتوری و یک رقیب بانفوذ نگه داشته و ناوگان غله را تا رسیدن قیمت دلخواهش در بندر متوقف می‌کند."/>
+	<string id="AegHeroBio_misr_lady_1_1" text="بانوی خاندان اسکندریه. نیمی از انبارهای بندر بزرگ در اختیار اوست و وزن بار هر کشتیِ خارج‌شونده را می‌داند."/>
+	<string id="AegHeroBio_misr_lord_1_2" text="فرماندهٔ پادگان‌های دلتا. جنگ را در مرز تِبای آموخته و هرگز به مردی که سواره می‌جنگد اعتماد نکرده است."/>
+	<string id="AegHeroBio_misr_lord_1_3" text="کوچک‌ترین پسر فرماندار؛ برای کار دیوانی آموزش دیده، اما دلش در اسکله‌ها و میان ملوانان و بازرگانان است."/>
+	<string id="misr_lord_1_4_name" text="پیشوی"/>
+	<string id="AegHeroBio_misr_lord_1_4" text="خواهرزادهٔ خاندان بزرگ و دریانوردی کاربلد."/>
+	<string id="AegHeroBio_misr_lord_2_1" text="سرور تِبای. املاک او از فیوم تا آبشار نیل گسترده شده و همهٔ گذرگاه‌های رود، روستاها و انبارهای مسیر را می‌شناسد."/>
+	<string id="AegHeroBio_misr_lady_2_1" text="بانوی پتولماییس هِرمیو. قراردادهای کتان او نیمی از قسطنطنیه را می‌پوشاند و حتی یک‌بار هم قیمتش را پایین نیاورده است."/>
+	<string id="AegHeroBio_misr_lord_2_2" text="فرستاده و مالیات‌گیر تِبای. خوب می‌داند کدام روستا توان پرداخت دارد، کدام فقط وعده می‌دهد و کدام را باید با نشان‌دادن شمشیر به راه آورد."/>
+	<string id="misr_lord_2_3_name" text="اسقف تئوفیلوس"/>
+	<string id="AegHeroBio_misr_lord_2_3" text="مقامی بلندپایه در نیل علیا. او در به‌قدرت‌رسیدن فرماندار نقش داشت و از آن زمان در هر مهمانی بدهی‌اش را یادآوری می‌کند."/>
+	<string id="misr_lord_2_4_name" text="هوروس"/>
+	<string id="AegHeroBio_misr_lord_2_4" text="بزرگ‌زاده‌ای جوان از مصر که دل‌بستهٔ اسب‌های بیابانی و بدهی‌های کاروانی است."/>
+	<string id="misr_lord_3_1_name" text="سیلکو"/>
+	<string id="AegHeroBio_misr_lord_3_1" text="سرور سیئنه. با مالیات‌گیران، ناخدایان رود و بازرگانان جنوب چانه می‌زند و نقشه‌هایش را از همهٔ رقیبان پنهان نگه می‌دارد."/>
+	<string id="misr_lady_3_1_name" text="ناسالسا"/>
+	<string id="AegHeroBio_misr_lady_3_1" text="بانوی آبشار نیل. پیوندهای زناشویی او تا بالادست آسوان و قلمرویی می‌رسد که هیچ امپراتوری نتوانسته بر آن چیره شود."/>
+	<string id="misr_lord_3_2_name" text="پاخوم"/>
+	<string id="AegHeroBio_misr_lord_3_2" text="فرماندهٔ جادهٔ گرانیت. از هر قایق و گاری عوارض می‌گیرد و وزن هر تخته‌سنگ را از صدایش تشخیص می‌دهد."/>
+	<string id="misr_lord_3_3_name" text="خاراموبیس"/>
+	<string id="AegHeroBio_misr_lord_3_3" text="خویشاوندی از خاندان سروران آبشار که به دیده‌بانی مرزهای جنوبی گمارده شده است."/>
+	<string id="misr_lord_4_1_name" text="سارابامون"/>
+	<string id="AegHeroBio_misr_lord_4_1" text="سرور فیلوتراس. یازده بار از بیابان شرقی گذشته و دو برادرش را در آن از دست داده؛ هر چاه میان نیل و دریا را از مزهٔ آبش می‌شناسد."/>
+	<string id="misr_lady_4_1_name" text="برنیکه"/>
+	<string id="AegHeroBio_misr_lady_4_1" text="بانوی کرانهٔ دریای سرخ. دفتر حساب کاروان‌ها را نگه می‌دارد و سه راهنما را که خواستند سرش کلاه بگذارند به خاک سپرده است."/>
+	<string id="misr_lord_4_2_name" text="نومنیوس"/>
+	<string id="AegHeroBio_misr_lord_4_2" text="سرور راه‌های بیابانی. چاه‌های دیدیمه را در اختیار دارد و آب را چهار برابر بهای گندم می‌فروشد."/>
+	<string id="misr_lord_4_3_name" text="آبگار"/>
+	<string id="AegHeroBio_misr_lord_4_3" text="سرکاروان جادهٔ دریای سرخ؛ نیمی بازرگان و نیمی راهزن."/>
+	<string id="misr_lord_5_1_name" text="اورلیوس نمسیانوس"/>
+	<string id="AegHeroBio_misr_lord_5_1" text="سرور اوکسی‌رنخوس. راه فیوم و جاده‌های بیابانی آن‌سوتر را در اختیار دارد و وفاداری‌اش فقط یک‌بار فروخته شده؛ آن هم به بالاترین پیشنهاددهنده."/>
+	<string id="misr_lady_5_1_name" text="سراپیاس"/>
+	<string id="AegHeroBio_misr_lady_5_1" text="بانوی میانهٔ نیل. کارگاه‌های پاپیروس خاندان و معاملهٔ پنهانیِ خرید سکوت بیابان را اداره می‌کند."/>
+	<string id="misr_lord_5_2_name" text="بِساس"/>
+	<string id="AegHeroBio_misr_lord_5_2" text="دیده‌بان بیابان که تنها به‌خاطر شناختن جای چاه‌ها به مقام سروری رسید."/>
+	<string id="misr_lord_5_3_name" text="پانینه"/>
+	<string id="AegHeroBio_misr_lord_5_3" text="پسر کوچک‌تر خاندان که نگهبانی بی‌مزد و پرزحمت مسیر کاروان را به او سپرده‌اند."/>
 	<string id="Settlements.Settlement.name.town_ere_alexandria" text="Alexandria"/>
 	<string id="Settlements.Settlement.name.town_ere_ptolemais_hermiou" text="Ptolemais Hermiou"/>
 	<string id="Settlements.Settlement.name.castle_ere_pelusium" text="Pelusium"/>
