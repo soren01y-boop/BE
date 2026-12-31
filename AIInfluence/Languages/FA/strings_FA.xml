@@ -667,5 +667,86 @@
     <string id="AIInfluence_ConversationStartFailed" text="شروع گفت‌وگو انجام نشد" />
     <string id="AIInfluence_MessengerDeparted" text="پیک تعظیم می‌کند و راه بازگشت را در پیش می‌گیرد." />
     <string id="AIInfluence_NotEnoughGold" text="برای فرستادن پیک طلای کافی ندارید." />
+      <string id="AIInfluence_Cancel" text="لغو" />
+    <string id="AIInfluence_RelationWorsenedTone" text="رابطه‌ات با {npcName} به‌خاطر لحن تهاجمی‌ات بدتر شد." />
+    <string id="AIInfluence_NPCSurrender" text="{npcName} برای روبه‌رو نشدن با نیروهای شما تسلیم می‌شود." />
+    <string id="AIInfluence_RelationImprovedSurrender" text="رابطه‌ات با {npcName} به‌خاطر تسلیم شدنش بدتر شد." />
+    <string id="AIInfluence_PersuasionFailure" text="{npcName} حاضر نیست عقب‌نشینی کند!" />
+    <string id="AIInfluence_PersuasionSuccessWar" text="{npcName} با اکراه موافقت می‌کند که فعلاً نبرد را به تعویق بیندازد." />
+    <string id="AIInfluence_PersuasionSuccess" text="{npcName} آرام می‌شود و موافقت می‌کند از درگیری دوری کند." />
+    <string id="AIInfluence_PersuasionResponseWar" text="فعلاً شمشیرم را غلاف می‌کنم..." />
+    <string id="AIInfluence_PersuasionResponse" text="باشد، بیایید صلح را حفظ کنیم." />
+    <string id="AIInfluence_PersuasionFailureResponse" text="حرف‌هایت برای من هیچ اهمیتی ندارد!" />
+    <string id="AIInfluence_PlayerInputTitle" text="پیام شما برای {npcName}:" />
+    <string id="AIInfluence_PlayerSilent" text="سکوت می‌کنید." />
+    <string id="AIInfluence_DiplomaticInputTitle" text="بیانیه دیپلماتیک شما:" />
+    <string id="AIInfluence_GroupConversation_Title" text="گفت‌وگوی گروهی" />
+    <string id="AIInfluence_GroupConversation_Description" text="چیزی به همه NPCهای اطراف بگویید..." />
+    <string id="AIInfluence_Dialog_STT_Hint" text="برای پر کردن این پیام، کلید {KEY} را نگه دارید و صحبت کنید." />
+    <string id="AIInfluence_STT_Listening" text="STT: در حال گوش دادن..." />
+    <string id="AIInfluence_STT_NoSpeech" text="STT: گفتاری تشخیص داده نشد." />
+    <string id="AIInfluence_STT_NoInputOpen" text="STT گفتار را تشخیص داد، اما پنجره ورود متن AI Influence باز نیست." />
+    <string id="AIInfluence_STT_StartError" text="شروع STT انجام نشد. مطمئن شوید Player2 اجرا شده است." />
+    <string id="AIInfluence_STT_StopError" text="پایان دادن به تشخیص گفتار STT انجام نشد." />
+    <string id="AIInfluence_Confirm" text="تأیید" />
+    <string id="AIInfluence_Cancel" text="لغو" />
+    <string id="AIInfluence_CombatErrorArmy" text="شروع نبرد با {npcName} در ارتش ممکن نیست!" />
+    <string id="AIInfluence_CombatErrorGeneric" text="شروع نبرد با {npcName} ممکن نیست!" />
+    <string id="AIInfluence_CombatErrorFailed" text="شروع نبرد با {npcName} انجام نشد!" />
+    <string id="AIInfluence_CombatErrorSomething" text="هنگام روبه‌رو شدن با {npcName} مشکلی پیش آمد!" />
+    <string id="AIInfluence_RelationImprovedTone" text="رابطه‌ات با {npcName} به‌خاطر لحن دوستانه‌ات بهتر شد." />
+    <string id="AIInfluence_RelationWorsenedTone" text="رابطه‌ات با {npcName} به‌خاطر لحن تهاجمی‌ات بدتر شد." />
+    <string id="AIInfluence_ConflictErrorUnsettled" text="به نظر می‌رسد {npcName} نگران شده، اما درگیری شروع نمی‌شود." />
+    <string id="AIInfluence_WorldEventsViewModelCreated" text="WorldEventsViewModel ساخته شد" />
+    <string id="AIInfluence_WorldEventsUILayerCreated" text="WorldEventsUILayer در حال ساخته شدن است" />
+    <string id="AIInfluence_UIWorldEventsButtonLoaded" text="دکمه UI WorldEventsButton بارگذاری شد" />
+    <string id="AIInfluence_WorldEventsWindowLayerCreated" text="لایه WorldEventsWindowLayer در حال ساخته شدن است" />
+    <string id="AIInfluence_WorldEventsWindowViewModelCreated" text="WorldEventsWindowViewModel ساخته شد" />
+    <string id="AIAction_TemporaryPartyName" text="گروه {HERO_NAME} (گروه موقت)" />
+    <string id="AIAction_FollowStarted" text="{HERO_NAME} حالا شما را دنبال می‌کند" />
+    <string id="AIAction_FollowStartedMap" text="گروه {HERO_NAME} حالا شما را روی نقشه دنبال می‌کند" />
+    <string id="AIAction_FollowStopped" text="{HERO_NAME} دیگر شما را دنبال نمی‌کند" />
+    <string id="AIAction_FollowStoppedMap" text="گروه {HERO_NAME} دیگر شما را دنبال نمی‌کند" />
+    <string id="AIAction_AttackIssued" text="{HERO_NAME} گروهش را به مقابله با {TARGET_NAME} می‌فرستد." />
+    <string id="AIAction_SiegeCompleted" text="{HERO_NAME} محاصرهٔ {SETTLEMENT_NAME} را به پایان رساند." />
+    <string id="AIAction_SiegeMarch" text="{HERO_NAME} نیروهایش را برای محاصرهٔ {SETTLEMENT_NAME} می‌برد." />
+    <string id="AIAction_SiegeStarted" text="{HERO_NAME} محاصرهٔ {SETTLEMENT_NAME} را آغاز کرد." />
+    <string id="AIAction_GoToHeading" text="{HERO_NAME} به‌سمت {SETTLEMENT_NAME} حرکت می‌کند." />
+    <string id="AIAction_GoToFailed" text="فرستادن {HERO_NAME} به سکونتگاه انجام نشد." />
+    <string id="AIAction_CreatePartyFailed" text="{HERO_NAME} نتوانست گروهی تشکیل دهد." />
+    <string id="AIAction_CreatePartySuccess" text="{HERO_NAME} گروه «{PARTY_NAME}» را تشکیل داد و حالا مستقل عمل می‌کند." />
+    <string id="AIAction_PatrolIssued" text="{HERO_NAME} در اطراف {SETTLEMENT_NAME} گشت‌زنی می‌کند." />
+    <string id="AIAction_WaitNearIssued" text="{HERO_NAME} نزدیک {SETTLEMENT_NAME} منتظر می‌ماند." />
+    <string id="AIAction_RaidIssued" text="{HERO_NAME} برای غارت روستای {SETTLEMENT_NAME} حرکت می‌کند." />
+    <string id="AIAction_RaidCompleted" text="{HERO_NAME} غارت روستای {SETTLEMENT_NAME} را به پایان رساند." />
+    <string id="AIAction_FollowCannotStart" text="{HERO_NAME} نمی‌تواند شما را دنبال کند؛ شرایط لازم فراهم نیست." />
+    <string id="AIAction_TemporaryShipGranted" text="{HERO_NAME} برای بازگشت به خانه یک کشتی موقت دریافت کرد." />
+    <string id="AIAction_GoToNoTarget" text="{HERO_NAME} نمی‌تواند سفر کند؛ سکونتگاه مقصد مشخص نشده است." />
+    <string id="AIAction_GoToNoParty" text="{HERO_NAME} نمی‌تواند سفر کند؛ ساخت گروه ممکن نشد." />
+    <string id="AIAction_PatrolNoClan" text="{HERO_NAME} نمی‌تواند گشت‌زنی کند؛ فقط اعضای خاندان‌ها و لردها می‌توانند فرمانده گشت باشند." />
+    <string id="AIAction_PatrolSettlementNotFound" text="{HERO_NAME} نمی‌تواند گشت‌زنی کند؛ سکونتگاه «{SETTLEMENT_ID}» پیدا نشد." />
+    <string id="AIAction_PatrolNoParty" text="{HERO_NAME} نمی‌تواند گشت‌زنی کند؛ ساخت گروه ممکن نشد." />
+    <string id="AIAction_WaitNearNoTarget" text="{HERO_NAME} نمی‌تواند منتظر بماند؛ سکونتگاه مقصد مشخص نشده است." />
+    <string id="AIAction_SiegeNoTarget" text="{HERO_NAME} نمی‌تواند محاصره کند؛ سکونتگاه مقصد پیدا نشد." />
+    <string id="AIAction_SiegeNoParty" text="{HERO_NAME} نمی‌تواند محاصره کند؛ باید فرمانده یک گروه مستقل باشد (اول یک گروه تشکیل دهید)." />
+    <string id="AIAction_SiegeOwnSettlement" text="{HERO_NAME} نمی‌تواند {SETTLEMENT_NAME} را محاصره کند؛ این سکونتگاه متعلق به جناح خودش است." />
+    <string id="AIAction_SiegeOwnSettlementStart" text="{HERO_NAME} نمی‌تواند {SETTLEMENT_NAME} را محاصره کند؛ این سکونتگاه متعلق به جناح خودش است." />
+    <string id="AIAction_CreatePartyNotClan" text="{HERO_NAME} نمی‌تواند گروه تشکیل دهد؛ عضو خاندان شما نیست." />
+    <string id="AIAction_CreatePartyAlreadyHas" text="{HERO_NAME} نمی‌تواند گروه تشکیل دهد؛ همین حالا فرمانده گروه خودش است." />
+    <string id="AIAction_RaidNoParty" text="{HERO_NAME} نمی‌تواند غارت کند؛ باید فرمانده یک گروه مستقل باشد (اول یک گروه تشکیل دهید)." />
+    <string id="AIAction_RaidNoTarget" text="{HERO_NAME} نمی‌تواند غارت کند؛ روستای مقصد مشخص نشده است." />
+    <string id="AIAction_RaidNotVillage" text="{HERO_NAME} نمی‌تواند «{SETTLEMENT_ID}» را غارت کند؛ این مکان روستای معتبری نیست." />
+    <string id="AIAction_RaidOwnVillage" text="{HERO_NAME} نمی‌تواند روستای {VILLAGE_NAME} را غارت کند؛ این روستا متعلق به جناح خودش است." />
+    <string id="AIAction_RaidOwnVillageStart" text="{HERO_NAME} نمی‌تواند روستای {VILLAGE_NAME} را غارت کند؛ این روستا متعلق به جناح خودش است." />
+    <string id="AIAction_AttackNoParty" text="{HERO_NAME} نمی‌تواند حمله کند؛ باید فرمانده یک گروه مستقل باشد (اول یک گروه تشکیل دهید)." />
+    <string id="AIAction_AttackNoTarget" text="{HERO_NAME} نمی‌تواند حمله کند؛ گروه هدف مشخص نشده است." />
+    <string id="AIAction_AttackInPlayerParty" text="{HERO_NAME} نمی‌تواند حمله کند؛ اول باید گروه شما را ترک کند." />
+    <string id="AIAction_AttackTargetNotFound" text="{HERO_NAME} نمی‌تواند حمله کند؛ گروه هدف «{PARTY_ID}» پیدا نشد." />
+    <string id="AIAction_ReturnFailed" text="{HERO_NAME} نمی‌تواند به شما برگردد؛ شروع سفر انجام نشد." />
+    <string id="AIInfluence_NPCInsufficientGold" text="{npcName} پول کافی ندارد (موجودی: {npcGold}؛ مبلغ پیشنهادی: {amount})." />
+    <string id="AIInfluence_NPCGaveGold" text="{npcName} مبلغ {amount} دینار به شما داد." />
+    <string id="AIInfluence_NPCGaveGoldToNPC" text="{FROM_NPC} مبلغ {AMOUNT} دینار به {TO_NPC} داد." />
+    <string id="AIInfluence_PlayerInsufficientGold" text="پول کافی ندارید! شما {playerGold} دینار دارید، اما {npcName} مبلغ {amount} دینار می‌خواهد." />
+    <string id="AIInfluence_PlayerGaveGold" text="شما مبلغ {amount} دینار به {npcName} دادید." />
   </strings>
 </base>
