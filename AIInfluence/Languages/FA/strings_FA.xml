@@ -748,5 +748,85 @@
     <string id="AIInfluence_NPCGaveGoldToNPC" text="{FROM_NPC} مبلغ {AMOUNT} دینار به {TO_NPC} داد." />
     <string id="AIInfluence_PlayerInsufficientGold" text="پول کافی ندارید! شما {playerGold} دینار دارید، اما {npcName} مبلغ {amount} دینار می‌خواهد." />
     <string id="AIInfluence_PlayerGaveGold" text="شما مبلغ {amount} دینار به {npcName} دادید." />
+      <string id="AIInfluence_PlayerTroopsSummoned" text="«به نبرد! کنار من بایستید!»" />
+    <string id="AIInfluence_PlayerAllTroopsSummoned" text="«جنگجویان، سلاح بردارید! پیروزی یا مرگ!»" />
+    <string id="AIInfluence_PlayerAllTroopsSummonedWithReserve" text="«همه نیروها، پیش من بیایید! ({SPAWNED} نفر وارد نبرد شدند، {RESERVED} نفر در ذخیره ماندند)»" />
+    <string id="AIInfluence_PlayerReserveReleasedWithRemaining" text="نیروهای ذخیره وارد نبرد شدند: {RELEASED}. هنوز در ذخیره: {RESERVED}." />
+    <string id="AIInfluence_PlayerReserveReleasedAll" text="نیروهای ذخیره وارد نبرد شدند: {RELEASED}." />
+    <string id="AIInfluence_PlayerReserveWaiting" text="فعلاً جایی برای نیروی کمکی نیست. تعداد نیروهای ذخیره: {RESERVED}." />
+    <string id="AIInfluence_CannotLeaveDuringCombat" text="هنگام نبرد نمی‌توانید سکونتگاه را ترک کنید! از محدوده نقشه فرار کنید." />
+    <string id="AIInfluence_CannotRetreatEnemyNear" text="تا وقتی دشمنان نزدیک شما هستند، نمی‌توانید عقب‌نشینی کنید!" />
+    <string id="AIInfluence_CannotEnterLocationDuringCombat" text="هنگام نبرد نمی‌توانید وارد مکان‌های دیگر شوید!" />
+    <string id="AIInfluence_EscapePenaltyTitle" text="عقب‌نشینی به بهای سنگین" />
+    <string id="AIInfluence_EscapePenaltyLine1" text="توانستید از سکونتگاه خارج شوید، اما {LOST_TROOPS} نفر برای پوشش عقب‌نشینی شما ماندند و جان باختند." />
+    <string id="AIInfluence_EscapePenaltyLine2" text="{NEARBY} نفر از {TOTAL} نفر همراه شما خارج شدند ({RATIO}٪)." />
+    <string id="AIInfluence_SummonTroopsHint_1" text="می‌توانید نیروهای خود را فرا بخوانید:" />
+    <string id="AIInfluence_SummonTroopsHint_2" text="CTRL + X ـ فراخواندن ۱۰ سرباز در نزدیکی شما." />
+    <string id="AIInfluence_SummonTroopsHint_3" text="CTRL + ALT + X ـ فراخواندن همه نیروهایی که از حاشیه سکونتگاه می‌توانند وارد شوند." />
+    <string id="AIInfluence_SummonTroops_NoTroopsAvailable" text="هیچ نیرویی برای فراخواندن ندارید." />
+    <string id="AIInfluence_SummonTroops_NoMoreTroops" text="دیگر نیرویی برای فراخواندن باقی نمانده است." />
+    <string id="AIInfluence_SummonTroops_FollowModeHint" text="راهنما: Backspace ـ منوی فرمان‌ها، مثل نبرد؛ ۱ تا ۸ ـ انتخاب دسته‌ها (۰ برای همه)، F1 تا F8 ـ صدور فرمان." />
+    <string id="AIInfluence_SummonTroops_FormationsReady" text="آماده است: {COUNT} آرایش برای دریافت فرمان آماده‌اند." />
+    <string id="AIInfluence_PlayerEvacuatedAfterKnockout" text="در جریان نبرد بیهوش شدید، اما افرادتان شما را از میدان بیرون کشیدند و از اسارت نجات دادند." />
+    <string id="AIInfluence_PlayerEvacuated_Title" text="شما را از میدان نبرد بیرون بردند" />
+    <string id="AIInfluence_PlayerCapturedAfterKnockout" text="هنگام حمله بیهوش شدید. وقتی بیهوش بودید، مدافعان {SETTLEMENT} شما را اسیر کردند و به {PRISON_SETTLEMENT} بردند." />
+    <string id="AIInfluence_PlayerCaptured_Title" text="به اسارت درآمدید" />
+    <string id="AIInfluence_SettlementCombat_Retry" text="[AI Influence] تحلیل نبرد در سکونتگاه انجام نشد (تلاش {current}/{max}). تلاش دوباره پس از {seconds} ثانیه." />
+    <string id="AIInfluence_SettlementCombat_Failed" text="[AI Influence] تحلیل نبرد در سکونتگاه پس از همه تلاش‌ها ناموفق ماند. دوباره نبرد را آغاز کنید." />
+    <string id="AIInfluence_PlayerStanceTitle" text="موضع شما در این درگیری" />
+    <string id="AIInfluence_PlayerStanceDesc" text="شما آغازگر این درگیری نبودید. طرف کدام گروه را می‌گیرید، یا کنار می‌مانید؟ (مهاجمان: {aggressor}، مدافعان: {defender})" />
+    <string id="AIInfluence_StanceUnknownAggressor" text="مهاجمان" />
+    <string id="AIInfluence_StanceUnknownDefender" text="مدافعان" />
+    <string id="AIInfluence_StanceNeutral" text="بی‌طرف ماندن" />
+    <string id="AIInfluence_StanceNeutralHint" text="آشکارا در دعوای دیگران دخالت نمی‌کنید." />
+    <string id="AIInfluence_StanceDefenders" text="طرف {NAME} را گرفتن" />
+    <string id="AIInfluence_StanceDefendersHint" text="در کنار مدافع و متحدانش بجنگید." />
+    <string id="AIInfluence_StanceAggressors" text="طرف {NAME} را گرفتن" />
+    <string id="AIInfluence_StanceAggressorsHint" text="در کنار مهاجم و متحدانش بجنگید." />
+    <string id="AIInfluence_StanceAppliedNeutral" text="بی‌طرف می‌مانید." />
+    <string id="AIInfluence_StanceAppliedDefenders" text="در کنار {NAME} می‌جنگید." />
+    <string id="AIInfluence_StanceAppliedAggressors" text="در کنار {NAME} می‌جنگید." />
+    <string id="AIInfluence_DefendersGeneric" text="مدافعان" />
+    <string id="AIInfluence_AggressorsGeneric" text="مهاجمان" />
+    <string id="AIInfluence_KingdomAction_HireMercenary" text="{KINGDOM_LEADER} شما را به‌عنوان مزدور در خدمت {KINGDOM} استخدام کرد! روزانه {GOLD} طلا دریافت می‌کنید. دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_OfferVassalage" text="{KINGDOM_LEADER} شما را به تابعیت {KINGDOM} پذیرفت! حالا می‌توانید در تصمیم‌های پادشاهی رأی بدهید و زمین بگیرید. دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_DismissMercenary" text="{KINGDOM_LEADER} خدمت مزدوری شما را در {KINGDOM} پایان داد. حالا آزاد هستید. دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_DismissVassal" text="{KINGDOM_LEADER} شما را از سوگند وفاداری به {KINGDOM} آزاد کرد! دیگر تابع آن پادشاهی نیستید. دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_JoinPlayerClan" text="{NPC_NAME} به خاندان شما پیوست! دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_JoinPlayerClan_Family" text="{NPC_NAME} قول داد به شما خدمت کند! دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_JoinPlayerKingdomMerc" text="خاندان {NPC_NAME} به‌عنوان مزدور به پادشاهی شما، {KINGDOM}، پیوست! دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_JoinPlayerKingdom" text="خاندان {NPC_NAME} به پادشاهی شما، {KINGDOM}، سوگند وفاداری یاد کرد! دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_HireMercenaryClan" text="خاندان {NPC_NAME} به‌عنوان مزدور به پادشاهی شما، {KINGDOM}، پیوست! دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_KickFromClan" text="{LEADER}، {TARGET} را از خاندان شما بیرون کرد. دلیل: {REASON}" />
+    <string id="AIInfluence_ReleasePrisoner" text="{CAPTOR}، {PRISONER} را آزاد کرد." />
+    <string id="AIInfluence_ReleasePrisoner_You" text="شما {PRISONER} را آزاد کردید." />
+    <string id="AIInfluence_KingdomAction_KickFromClan_Observer" text="{LEADER}، {TARGET} را از خاندان {CLAN} بیرون کرد. دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_DismissNPCMercenary" text="خاندان {NPC_NAME} از خدمت مزدوری شما خارج شد. دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_ReleaseNPCVassal" text="خاندان {NPC_NAME} از سوگند وفاداری به {KINGDOM} آزاد شد. حالا مستقل است. دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_TransferKingdom_NPCToPlayer" text="{OLD_RULER} فرمانروایی {KINGDOM} را به شما واگذار کرد! حالا شما فرمانروا هستید. دلیل: {REASON}" />
+    <string id="AIInfluence_KingdomAction_TransferKingdom_PlayerToNPC" text="شما فرمانروایی {KINGDOM} را به {NEW_RULER} واگذار کردید! حالا او فرمانرواست. دلیل: {REASON}" />
+    <string id="AIInfluence_TransferKingdom_NoClan" text="{NPC_NAME} می‌خواست پادشاهی را به شما واگذار کند، اما شما خاندانی ندارید." />
+    <string id="AIInfluence_TransferKingdom_NotInKingdom" text="{NPC_NAME} می‌خواست پادشاهی را به شما واگذار کند، اما عضو {KINGDOM} نیستید." />
+    <string id="AIInfluence_TransferKingdom_LowTier" text="{NPC_NAME} می‌خواست پادشاهی را به شما واگذار کند، اما خاندان شما اعتبار کافی برای فرمانروایی ندارد. باید احترام و جایگاه بیشتری میان اشراف به دست آورید." />
+    <string id="AIInfluence_TransferKingdom_NPCNotInKingdom" text="می‌خواستید پادشاهی را به {NPC_NAME} واگذار کنید، اما او عضو {KINGDOM} نیست." />
+    <string id="AIInfluence_TransferKingdom_NPCNoClan" text="می‌خواستید پادشاهی را به {NPC_NAME} واگذار کنید، اما او خاندانی ندارد." />
+    <string id="AIInfluence_TransferKingdom_NoLeader" text="واگذاری پادشاهی انجام نشد: نه شما و نه {NPC_NAME} فرمانروای پادشاهی نیستید." />
+    <string id="AIInfluence_TransferKingdomFailed" text="واگذاری پادشاهی به‌دلیل خطای فنی انجام نشد." />
+    <string id="AIInfluence_GrantFief_NoClan" text="{NPC_NAME} می‌خواست یک ملک به شما واگذار کند، اما شما خاندانی ندارید." />
+    <string id="AIInfluence_GrantFief_NoSettlement" text="{NPC_NAME} می‌خواست یک ملک به شما واگذار کند، اما سکونتگاهی مشخص نشده بود." />
+    <string id="AIInfluence_GrantFief_SettlementNotFound" text="{NPC_NAME} می‌خواست یک ملک به شما واگذار کند، اما سکونتگاه پیدا نشد." />
+    <string id="AIInfluence_GrantFief_NoPermission" text="{NPC_NAME} می‌خواست {SETTLEMENT} را به شما واگذار کند، اما اختیار این کار را ندارد. {REASON}" />
+    <string id="AIInfluence_GrantFief_Reason_NotLeader" text="شخصیت، فرمانروای پادشاهی یا رئیس خاندان نیست." />
+    <string id="AIInfluence_GrantFief_Reason_ClanLeaderOnlyOwn" text="رئیس خاندان فقط می‌تواند املاک خاندان خودش را واگذار کند." />
+    <string id="AIInfluence_GrantFief_Reason_SettlementNotInKingdom" text="این سکونتگاه متعلق به پادشاهی او نیست." />
+    <string id="AIInfluence_GrantFief_Reason_Unknown" text="واگذاری این ملک ممکن نیست." />
+    <string id="AIInfluence_GrantFief_DefaultReason" text="واگذاری از سوی فرمانروای بالادست." />
+    <string id="AIInfluence_GrantFief_OtherKingdom" text="{NPC_NAME} می‌خواست یک ملک به شما واگذار کند، اما شما عضو پادشاهی دیگری ({PLAYER_KINGDOM}) هستید. ابتدا باید پادشاهی فعلی‌تان را ترک کنید." />
+    <string id="AIInfluence_KingdomAction_GrantFief_Generic" text="{NPC_NAME}، {SETTLEMENT} را به شما واگذار کرد! دلیل: {REASON}" />
+    <string id="AIInfluence_GrantFiefFailed" text="واگذاری ملک به‌دلیل خطای فنی انجام نشد." />
+    <string id="AIInfluence_GrantFief_AlreadyOwnedByRecipientClan" text="{SETTLEMENT} از قبل متعلق به خاندان {CLAN} است. واگذاری آن به لردی از همان خاندان مالکیت سکونتگاه را تغییر نمی‌دهد؛ از رابط بازی یک حاکم محلی تعیین کنید." />
+    <string id="AIInfluence_GrantFief_TransferFailed" text="واگذاری {SETTLEMENT} به خاندان {CLAN} انجام نشد: یا از قبل مالک آن هستند یا انتقال مسدود شده است." />
+    <string id="AIInfluence_GrantFief_OneSettlementManyHeroes" text="نمی‌توان یک ملک را هم‌زمان به چند خاندان واگذار کرد؛ برای هر قهرمان، چند شناسه settlement_id جداگانه وارد کنید." />
+    <string id="AIInfluence_GrantFief_PairMismatch" text="تعداد سکونتگاه‌ها باید با تعداد شناسه قهرمانان دریافت‌کننده برابر باشد، یا برای همه املاک یک قهرمان تعیین کنید." />
   </strings>
 </base>
