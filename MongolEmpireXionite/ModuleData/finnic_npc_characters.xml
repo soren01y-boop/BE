@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<NPCCharacters><NPCCharacter id="finnic_lord_1" name="{=!}Valto Narvan" age="42" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord" face_mesh_cache="true">
+<NPCCharacters><NPCCharacter id="finnic_lord_1" name="{=!}والتو ناروان" age="42" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<!--face_key value="0016ff8fc000274d9ebf61ffb76ea46ea4959af6f9a58e3dc8756149d64b84a8000ee65d09b1e944000000000000000000000000000000000000000000a07080" /-->
 		<BodyProperties version="4" key="000A680340A027D417968747E46B85649C7D8B846255587AC64779BCD135787800E9C6030E5B5BB60000000000000000000000004AFC40860000000007E42142"/>
@@ -34,7 +34,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="finnic_lord_2" name="{=!}Ahti Laukian" age="39" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+  <NPCCharacter id="finnic_lord_2" name="{=!}آهتی لاوکیان" age="39" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="00086C0780CC1483565577A85770A89EC83847547E393964B04E9779675BA97B00DCC6030D1324BA0000000000000000000000004AFC40860000000035BC3042"/>
 	</face>
@@ -55,7 +55,7 @@
 		<EquipmentSet id="slavic_lord_civ" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="finnic_lord_3" name="{=!}Kauko Jarvan" age="36" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+  <NPCCharacter id="finnic_lord_3" name="{=!}کائوکو یاروان" age="36" voice="curt" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="000D180F1A1424CA49BC610A858A78B2C8C6996926766BA63984A92D9367877700E936030E89C63A0000000000000000000000004AFC40860000000019D40082"/>
 	</face>
@@ -76,7 +76,7 @@
 		<EquipmentSet id="slavic_lord_civ" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="finnic_lady_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}Ilma Narvan" age="39" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.finnic" occupation="Lord" face_mesh_cache="true">
+  <NPCCharacter id="finnic_lady_1" skill_template="SkillSet.spc_tactician_skills" name="{=!}ایلمـا ناروان" age="39" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.finnic" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0005440FD11400063455B8C685E8A85458AD5D26A557DAE754B3794DBC32649500A286030A385C660000000000000000000000000000000000000000395420C3"/>
 	</face>
@@ -91,7 +91,7 @@
 		<EquipmentSet id="slavic_lady_civ" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="finnic_child_1" name="{=!}Kaleva Narvan" age="20" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+  <NPCCharacter id="finnic_child_1" name="{=!}کالِوا ناروان" age="20" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="00086C0780CC1483565577A85770A89EC83847547E393964B04E9779675BA97B00DCC6030D1324BA0000000000000000000000004AFC40860000000035BC3042"/>
 	</face>
@@ -112,7 +112,7 @@
 		<EquipmentSet id="slavic_lord_civ" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="finnic_lady_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Aino Laukian" age="37" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.finnic" occupation="Lord" face_mesh_cache="true">
+  <NPCCharacter id="finnic_lady_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}آینو لاوکیان" age="37" voice="softspoken" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.finnic" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0008600D9044200AA7B87B7896CBCB96B97E936578566A7A73737B8768838436009D8603096C82870000000000000000000000000000000000000000493C3083"/>
 	</face>
@@ -127,7 +127,7 @@
 		<EquipmentSet id="slavic_lady_civ" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="finnic_child_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}Kerttu Laukian" age="18" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.finnic" occupation="Lord" face_mesh_cache="true">
+  <NPCCharacter id="finnic_child_2" skill_template="SkillSet.spc_tactician_skills" name="{=!}کرتو لاوکیان" age="18" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.finnic" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0008C403402C00022898A59396845596983C598A9B73B7BE36538686B7A9967B005656030579D84400000000000000000000000000000000000000002C941043"/>
 	</face>
@@ -142,7 +142,7 @@
 		<EquipmentSet id="slavic_lady_civ" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="finnic_lady_3" skill_template="SkillSet.spc_tactician_skills" name="{=!}Vira Jarvan" age="35" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.finnic" occupation="Lord" face_mesh_cache="true">
+  <NPCCharacter id="finnic_lady_3" skill_template="SkillSet.spc_tactician_skills" name="{=!}ویرا یاروان" age="35" voice="earnest" default_group="Infantry" is_hero="true" is_female="true" culture="Culture.finnic" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0008C403402C00022898A59396845596983C598A9B73B7BE36538686B7A9967B005656030579D84400000000000000000000000000000000000000002C941043"/>
 	</face>
@@ -157,7 +157,7 @@
 		<EquipmentSet id="slavic_lady_civ" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="finnic_child_3" name="{=!}Toivo Jarvan" age="18" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+  <NPCCharacter id="finnic_child_3" name="{=!}تویوو یاروان" age="18" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.finnic" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="00086C0780CC1483565577A85770A89EC83847547E393964B04E9779675BA97B00DCC6030D1324BA0000000000000000000000004AFC40860000000035BC3042"/>
 	</face>
@@ -180,7 +180,7 @@
 </NPCCharacter>
   
 <!-- v0.49.4: generic BE temple priest for this culture -->
-<NPCCharacter id="be_temple_priest_finnic" default_group="Infantry" name="{=BETemplePriestName}Priest" occupation="Townsfolk" culture="Culture.finnic" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+<NPCCharacter id="be_temple_priest_finnic" default_group="Infantry" name="{=BETemplePriestName}کاهن" occupation="Townsfolk" culture="Culture.finnic" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
 	<face>
 		<face_key_template value="BodyProperty.be_slavic_man"/>
 	</face>
