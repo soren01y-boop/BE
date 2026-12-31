@@ -1245,7 +1245,7 @@
     <string id="AIInfluence_Disease_TroopsRecovered" text="سربازانتان کاملاً بهبود پیدا کردند." />
     <string id="AIInfluence_LordDeathFromDisease" text="{HERO_NAME} بر اثر {DISEASE_NAME} درگذشت" />
     <string id="AIInfluence_str_died_of_disease" text="{NAME} در روز {DAY_OF_YEAR} از سال {YEAR} بر اثر بیماری {DISEASE_NAME} {?NAME.GENDER}درگذشت{?}درگذشت{\?}." />
-    <string id="AIInfluence_HeroDiedFromDisease" text="{VICTIM.NAME} بر اثر {DISEASE_NAME} درگذشت. {?VICTIM.GENDER}خانواده و دوستانش او را{?}خانواده و دوستانش او را{\?} به یاد خواهند داشت." />
+    <string id="AIInfluence_HeroDiedFromDisease" text="{VICTIM.NAME} بر اثر {DISEASE_NAME} درگذشت. خانواده و دوستانش {?VICTIM.GENDER}او را{?}او را{\?} به یاد خواهند داشت؛ خاطره {?VICTIM.GENDER}او{?}او{\?} همیشه زنده می‌ماند." />
     <string id="AIInfluence_HeroDiedFromDiseaseEnc" text="{VICTIM.LINK} بر اثر {DISEASE_NAME} درگذشت." />
     <string id="AIInfluence_DiseaseObituary" text="{?CHARACTER.GENDER}او{?}او{\?} در سال {YEAR}، در سن {CHARACTER.AGE} سالگی بر اثر {DISEASE_NAME} درگذشت. از {?CHARACTER.GENDER}او{?}او{\?} به‌عنوان {REPUTATION} یاد می‌شد." />
     <string id="AIInfluence_Disease_EventTitle" text=" {NAME}" />
