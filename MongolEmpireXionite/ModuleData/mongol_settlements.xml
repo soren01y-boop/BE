@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<Settlements><Settlement id="town_mongol_karakorum" name="{=mongol_karakorum}Karakorum" owner="Faction.clan_mongol_padeshah" posX="1480.000" posY="1296.000" culture="Culture.mongol" gate_posX="1482.945" gate_posY="1293.301" text="{=mongol_karakorum_description}The camp that became a city. Karakorum sits where the Orkhon runs out of the Khangai, and every spring the horde comes down to it with felt, horses and tribute. There is no wall; there are four gates to the four quarters of the world, and behind them the Khan's own court, the smiths, the caravan yards and a temple for every faith the merchants bring with them.">
+<Settlements><Settlement id="town_mongol_karakorum" name="{=mongol_karakorum}قره‌قوروم" owner="Faction.clan_mongol_padeshah" posX="1480.000" posY="1296.000" culture="Culture.mongol" gate_posX="1482.945" gate_posY="1293.301" text="{=mongol_karakorum_description}اردویی که کم‌کم به شهر تبدیل شد. قره‌قوروم جایی قرار دارد که رود ارخون از کوهستان خانگای بیرون می‌آید. هر بهار، اردوی مغول با نمد، اسب و خراج به اینجا بازمی‌گردد. شهر دیوار ندارد و چهار دروازه‌اش رو به چهار سوی جهان باز می‌شود. پشت این دروازه‌ها دربار خان، آهنگران، کاروان‌سراها و پرستشگاه‌هایی برای دین‌های گوناگونی قرار دارند که بازرگانان با خود آورده‌اند.">
 	<Components>
 		<Town id="town_comp_mongol_karakorum" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -33,7 +33,7 @@
 		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
 		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
 	</CommonAreas>
-</Settlement><Settlement id="town_mongol_otrar" name="{=mongol_otrar}Otrar" owner="Faction.clan_mongol_malek" posX="1592.000" posY="1288.000" culture="Culture.mongol" gate_posX="1589.357" gate_posY="1285.134" text="{=mongol_otrar_description}Otrar guards the Syr Darya where the caravan road from Khwarazm meets the steppe. Its walls are mud and its wealth is tolls: silk, silver, and the caravans that cross between the settled south and the grass. A town held by a clan whose loyalty is measured in the tax it forwards.">
+</Settlement><Settlement id="town_mongol_otrar" name="{=mongol_otrar}اُترار" owner="Faction.clan_mongol_malek" posX="1592.000" posY="1288.000" culture="Culture.mongol" gate_posX="1589.357" gate_posY="1285.134" text="{=mongol_otrar_description}اُترار در جایی کنار سیردریا قرار دارد که راه کاروانی خوارزم به استپ می‌رسد. دیوارهای شهر از خشت خام‌اند و ثروتش از عوارض بازرگانی به دست می‌آید: ابریشم، نقره و کاروان‌هایی که میان سرزمین‌های یکجانشین جنوب و علفزارهای شمال رفت‌وآمد می‌کنند. این شهر در دست خاندانی است که وفاداری‌اش را با مقدار خراجی که می‌فرستد می‌سنجند.">
 	<Components>
 		<Town id="town_comp_mongol_otrar" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -67,7 +67,7 @@
 		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
 		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
 	</CommonAreas>
-</Settlement><Settlement id="castle_mongol_kucha" name="{=mongol_kucha}Kucha" owner="Faction.clan_mongol_padeshah" posX="1424.000" posY="1320.000" culture="Culture.mongol" gate_posX="1422.035" gate_posY="1320.667" text="{=mongol_kucha_description}Kucha lies on the northern rim of the Taklamakan, an oasis of orchards and irrigation canals on the Silk Road. Its people are farmers and caravan handlers, and its castle watches the passes toward the Tarim Basin. Whoever holds Kucha holds the road that runs east.">
+</Settlement><Settlement id="castle_mongol_kucha" name="{=mongol_kucha}کوچا" owner="Faction.clan_mongol_padeshah" posX="1424.000" posY="1320.000" culture="Culture.mongol" gate_posX="1422.035" gate_posY="1320.667" text="{=mongol_kucha_description}کوچا در لبهٔ شمالی بیابان تکله‌مکان قرار دارد؛ واحه‌ای با باغ‌ها و کانال‌های آبیاری در مسیر جادهٔ ابریشم. مردمش کشاورز و کاروان‌دارند و قلعهٔ شهر گذرگاه‌های رو به حوضهٔ تاریم را زیر نظر دارد. هرکس بر کوچا مسلط باشد، راهی را در اختیار دارد که به شرق می‌رود.">
 	<Components>
 		<Town id="castle_comp_mongol_kucha" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -150,7 +150,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
-</Settlement><Settlement id="town_arab_medina" name="{=be_rashidun_medina}Medina" owner="Faction.clan_rashidun" posX="1086.600" posY="639.550" culture="Culture.arab" gate_posX="1089.230" gate_posY="637.4498" text="{=be_rashidun_medina_desc}Medina, the city of the Prophet and the seat of the Rashidun Caliphate. From here the armies of the faith marched into Syria and Iraq, and at Yarmouk and al-Qadisiyya the two great empires of that age were broken.">
+</Settlement><Settlement id="town_arab_medina" name="{=be_rashidun_medina}مدینه" owner="Faction.clan_rashidun" posX="1086.600" posY="639.550" culture="Culture.arab" gate_posX="1089.230" gate_posY="637.4498" text="{=be_rashidun_medina_desc}مدینه، شهر پیامبر و مرکز خلافت راشدین است. سپاهیان اسلام از همین‌جا به سوی شام و عراق حرکت کردند و در نبردهای یرموک و قادسیه، دو امپراتوری بزرگ آن روزگار را شکست دادند.">
 	<Components>
 		<Town id="town_comp_arab_medina" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -184,7 +184,7 @@
 		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
 		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_quba" name="{=be_village_rashidun_quba}Quba" posX="1062.000" posY="632.000" culture="Culture.arab" text="{=be_village_rashidun_quba_desc}A village in the Hijaz, bound to Medina. Its mosque was the first that the Prophet built after the Flight.">
+</Settlement><Settlement id="village_rashidun_quba" name="{=be_village_rashidun_quba}قبا" posX="1062.000" posY="632.000" culture="Culture.arab" text="{=be_village_rashidun_quba_desc}روستایی در حجاز که به مدینه وابسته است. مسجد آن نخستین مسجدی بود که پیامبر پس از هجرت ساخت.">
 	<Components>
 		<Village id="village_comp_rashidun_quba" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_arab_medina" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -196,7 +196,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
 		<Area type="Bog" name="{=iXA5SttU}Bog"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_badr" name="{=be_village_rashidun_badr}Badr" posX="1104.000" posY="630.000" culture="Culture.arab" text="{=be_village_rashidun_badr_desc}A village in the Hijaz, bound to Medina. At its wells the believers won their first battle in the year 2.">
+</Settlement><Settlement id="village_rashidun_badr" name="{=be_village_rashidun_badr}بدر" posX="1104.000" posY="630.000" culture="Culture.arab" text="{=be_village_rashidun_badr_desc}روستایی در حجاز که به مدینه وابسته است. مسلمانان در سال دوم هجری، نخستین نبرد بزرگ خود را کنار چاه‌های این منطقه پیروز شدند.">
 	<Components>
 		<Village id="village_comp_rashidun_badr" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_arab_medina" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
