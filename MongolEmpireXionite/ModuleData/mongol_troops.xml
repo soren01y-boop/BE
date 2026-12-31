@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<NPCCharacters><NPCCharacter id="spc_wanderer_mongol_0" name="{=spc_wanderer_mongol_0}{FIRSTNAME} of the Steppe" voice="earnest" age="29" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_0_skills">
+<NPCCharacters><NPCCharacter id="spc_wanderer_mongol_0" name="{=spc_wanderer_mongol_0}{FIRSTNAME} دشت‌نشین" voice="earnest" age="29" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_0_skills">
 	<face>
 		<BodyProperties version="4" key="001EE80C54143480FA599A9768D689AE39275F5A9ECF9400396E104F188B7EC400CCA6030CBBDC6F0000000000000000000000000000000000000000018C5084"/></face>
 	<Traits>
@@ -12,7 +12,7 @@
 		<EquipmentSet id="npc_wanderer_equipment_template_mongol"/>
 		<EquipmentSet id="npc_companion_equipment_template_mongol"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_mongol_1" name="{=spc_wanderer_mongol_1}{FIRSTNAME} the Far Rider" voice="earnest" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_1_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_mongol_1" name="{=spc_wanderer_mongol_1}{FIRSTNAME} سوار دوردست" voice="earnest" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_1_skills">
 	<face>
 		<BodyProperties version="4" key="000AE00B9DCC1914781AEBFF9E9A849F49786FED8656843576A6B3C766B5297400CBF6030CE74AFF00000000000000000000000044FC1002000000002F841045"/></face>
 	<Traits>
@@ -25,7 +25,7 @@
 		<EquipmentSet id="npc_companion_equipment_template_mongol" civilian="true"/>
 		<EquipmentSet id="npc_companion_equipment_template_mongol"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_mongol_2" name="{=spc_wanderer_mongol_2}{FIRSTNAME} of the Ordu" voice="earnest" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_2_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_mongol_2" name="{=spc_wanderer_mongol_2}{FIRSTNAME} اردویی" voice="earnest" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_2_skills">
 	<face>
 		<BodyProperties version="4" key="0023C40E4014120EC987BC389441CA769D5DFD77B001E4899A6C7F5C839FB49800B586030B9EDA3E0000000000000000000000004AFC408600000000616C30C5"/></face>
 	<Traits>
@@ -37,7 +37,7 @@
 		<EquipmentSet id="npc_companion_equipment_template_mongol" civilian="true"/>
 		<EquipmentSet id="npc_companion_equipment_template_mongol"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_mongol_3" name="{=spc_wanderer_mongol_3}{FIRSTNAME} the Quiet Bow" voice="curt" age="27" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_3_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_mongol_3" name="{=spc_wanderer_mongol_3}{FIRSTNAME} کمان‌خاموش" voice="curt" age="27" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mongol" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_3_skills">
 	<face>
 		<BodyProperties version="4" key="001BC80FD82C1790FA873EFFFFF0C04DCD39E06CB4BC9E01F38E2EDC814C95D700CBD6030C0DEC5D0000000000000000000000004AFC4086000000003D8C9045"/></face>
 	<Traits>
@@ -62,7 +62,7 @@
 		<EquipmentSet id="npc_companion_equipment_template_mongol" civilian="true"/>
 		<EquipmentSet id="npc_companion_equipment_template_mongol"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="mongol_amlah_horseman" default_group="Cavalry" level="26" name="{=mongol_troop_amlah_horseman}Heavy Lancer" occupation="Soldier" culture="Culture.mongol">
+</NPCCharacter><NPCCharacter id="mongol_amlah_horseman" default_group="Cavalry" level="26" name="{=mongol_troop_amlah_horseman}نیزه‌دار سنگین‌اسلحه" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -118,7 +118,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_ashab_cavalryman" default_group="Cavalry" level="26" name="{=mongol_troop_ashab_cavalryman}Noble Cavalryman" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_ashab_cavalryman" default_group="Cavalry" level="26" name="{=mongol_troop_ashab_cavalryman}سواره‌نظام اشرافی" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -175,7 +175,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_camel_cataphract" default_group="Cavalry" level="26" name="{=mongol_troop_camel_cataphract}Cataphract" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_camel_cataphract" default_group="Cavalry" level="26" name="{=mongol_troop_camel_cataphract}سواره‌نظام زره‌پوش" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -231,7 +231,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_ashab_cataphract" default_group="Cavalry" level="31" name="{=mongol_troop_ashab_cataphract}Noble Cataphract" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_ashab_cataphract" default_group="Cavalry" level="31" name="{=mongol_troop_ashab_cataphract}سواره‌نظام زره‌پوش اشرافی" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -285,7 +285,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_ashab_horseman" default_group="Cavalry" level="21" name="{=mongol_troop_ashab_horseman}Noble Horseman" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_ashab_horseman" default_group="Cavalry" level="21" name="{=mongol_troop_ashab_horseman}سوارکار اشرافی" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -342,7 +342,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_bowman" default_group="Ranged" level="21" name="{=mongol_troop_bowman}Elite Horse Archer" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_bowman" default_group="Ranged" level="21" name="{=mongol_troop_bowman}کماندار زبدهٔ سواره" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -395,7 +395,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_camel_warrior" default_group="Cavalry" level="21" name="{=mongol_troop_camel_warrior}Horse Archer" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_camel_warrior" default_group="Cavalry" level="21" name="{=mongol_troop_camel_warrior}کماندار سواره" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -452,7 +452,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_desert_horseman" default_group="Cavalry" level="21" name="{=mongol_troop_desert_horseman}Lancer" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_desert_horseman" default_group="Cavalry" level="21" name="{=mongol_troop_desert_horseman}نیزه‌دار سواره" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -509,7 +509,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_militia_veteran_archer" default_group="Ranged" level="21" name="{=mongol_troop_militia_veteran_archer}Veteran Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
+<NPCCharacter id="mongol_militia_veteran_archer" default_group="Ranged" level="21" name="{=mongol_troop_militia_veteran_archer}کماندار کارکشتهٔ مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills/>
@@ -540,7 +540,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_militia_veteran_spearman" default_group="Infantry" level="21" name="{=mongol_troop_militia_veteran_spearman}Veteran Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
+<NPCCharacter id="mongol_militia_veteran_spearman" default_group="Infantry" level="21" name="{=mongol_troop_militia_veteran_spearman}نیزه‌دار کارکشتهٔ مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills/>
@@ -569,7 +569,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_saniah_spearman" default_group="Infantry" level="21" name="{=mongol_troop_saniah_spearman}Guard Spearman" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_saniah_spearman" default_group="Infantry" level="21" name="{=mongol_troop_saniah_spearman}نیزه‌دار گارد" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -620,7 +620,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_saniah_warrior" default_group="Infantry" level="21" name="{=mongol_troop_saniah_warrior}Heavy Guard" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_saniah_warrior" default_group="Infantry" level="21" name="{=mongol_troop_saniah_warrior}نگهبان سنگین‌اسلحه" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -671,7 +671,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_veteran_slinger" default_group="Ranged" level="21" name="{=mongol_troop_veteran_slinger}Veteran Horse Archer" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_veteran_slinger" default_group="Ranged" level="21" name="{=mongol_troop_veteran_slinger}کماندار سوارهٔ کارکشته" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -724,7 +724,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_desert_hunter" default_group="Ranged" level="16" name="{=mongol_troop_desert_hunter}Steppe Hunter" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_desert_hunter" default_group="Ranged" level="16" name="{=mongol_troop_desert_hunter}شکارچی استپ" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -778,7 +778,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_desert_slinger" default_group="Ranged" level="16" name="{=mongol_troop_desert_slinger}Horse Archer" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_desert_slinger" default_group="Ranged" level="16" name="{=mongol_troop_desert_slinger}کماندار سواره" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -832,7 +832,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_light_horseman" default_group="Cavalry" level="16" name="{=mongol_troop_light_horseman}Light Horseman" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_light_horseman" default_group="Cavalry" level="16" name="{=mongol_troop_light_horseman}سوارکار سبک‌اسلحه" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -890,7 +890,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_rahinah_spearman" default_group="Infantry" level="16" name="{=mongol_troop_rahinah_spearman}Veteran Spearman" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_rahinah_spearman" default_group="Infantry" level="16" name="{=mongol_troop_rahinah_spearman}نیزه‌دار کارکشته" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -923,7 +923,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_wadiah_veteran" default_group="Infantry" level="16" name="{=mongol_troop_wadiah_veteran}Tribal Veteran" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_wadiah_veteran" default_group="Infantry" level="16" name="{=mongol_troop_wadiah_veteran}جنگجوی کارکشتهٔ قبیله" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -955,7 +955,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_desert_skirmisher" default_group="Ranged" level="11" name="{=mongol_troop_desert_skirmisher}Mounted Scout" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_desert_skirmisher" default_group="Ranged" level="11" name="{=mongol_troop_desert_skirmisher}دیده‌بان سواره" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -1010,7 +1010,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_militia_archer" default_group="Ranged" level="11" name="{=mongol_troop_militia_archer}Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
+<NPCCharacter id="mongol_militia_archer" default_group="Ranged" level="11" name="{=mongol_troop_militia_archer}کماندار مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills/>
@@ -1042,7 +1042,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_militia_spearman" default_group="Infantry" level="11" name="{=mongol_troop_militia_spearman}Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
+<NPCCharacter id="mongol_militia_spearman" default_group="Infantry" level="11" name="{=mongol_troop_militia_spearman}نیزه‌دار مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills/>
@@ -1072,7 +1072,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_rahinah_recruit" default_group="Infantry" level="11" name="{=mongol_troop_rahinah_recruit}Foot Spearman" occupation="Soldier" culture="Culture.mongol">
+<NPCCharacter id="mongol_rahinah_recruit" default_group="Infantry" level="11" name="{=mongol_troop_rahinah_recruit}نیزه‌دار پیاده" occupation="Soldier" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -1125,7 +1125,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_wadiah_footman" default_group="Infantry" level="11" name="{=mongol_troop_wadiah_footman}Tribal Footman" occupation="Soldier" is_basic_troop="true" culture="Culture.mongol">
+<NPCCharacter id="mongol_wadiah_footman" default_group="Infantry" level="11" name="{=mongol_troop_wadiah_footman}پیاده‌نظام قبیله" occupation="Soldier" is_basic_troop="true" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
@@ -1177,7 +1177,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_tribesman" default_group="Infantry" level="6" name="{=mongol_troop_tribesman}Steppe Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.mongol">
+<NPCCharacter id="mongol_tribesman" default_group="Infantry" level="6" name="{=mongol_troop_tribesman}سرباز تازه‌وارد استپ" occupation="Soldier" is_basic_troop="true" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<skills>
