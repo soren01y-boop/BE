@@ -414,13 +414,13 @@
         <string id="BEQuestTemplateDuelStartError" text="خطای شروع دوئل: {ERROR}" />
         <string id="BEQuestTemplateDuelTargetNotFound" text="هدف دوئل یافت نشد: {TARGET_ID}" />
         <string id="BEQuestTemplateGiverSpawnError" text="خطای تولید دهنده مأموریت: {ERROR}" />
-        <string id="BEQuestTemplateInvalidPrisonerActionObjective" text="RemovePrisoners نیاز به هدف CaptureHero یا CapturePrisoners دارد." />
+        <string id="BEQuestTemplateInvalidPrisonerActionObjective" text="عملیات RemovePrisoners به هدف CaptureHero یا CapturePrisoners نیاز دارد." />
         <string id="BEQuestTemplateInvalidTroopFallback" text="شناسه سرباز '{TROOP_ID}' نامعتبر است؛ به جای آن غارتگران تولید شدند." />
         <string id="BEQuestTemplateItemNotFound" text="آیتم یافت نشد: {ITEM_ID}" />
         <string id="BEQuestTemplateMissingGiver" text="دهنده مأموریت '{GIVER_ID}' برای مأموریت '{QUEST_ID}' نمی‌توانست بارگذاری شود. ورودی NPCCharacters XML آن را بررسی کنید." />
-        <string id="BEQuestTemplateMissingHeroParameter" text="هدف CaptureHero فاقد پارامتر heroId است." />
+        <string id="BEQuestTemplateMissingHeroParameter" text="هدف CaptureHero پارامتر heroId را ندارد." />
         <string id="BEQuestTemplateMissingSettlementParameter" text="DefeatQuestParty فاقد settlementId برای هدف {OBJECTIVE_ID} است." />
-        <string id="BEQuestTemplateNoBanditClan" text="هیچ کلان راهزنی برای DefeatQuestParty یافت نشد." />
+        <string id="BEQuestTemplateNoBanditClan" text="هیچ خاندان راهزنی برای مأموریت DefeatQuestParty پیدا نشد." />
         <string id="BEQuestTemplateNoPoachersVillage" text="هیچ روستای مناسبی برای مأموریت شکارچیان غیرقانونی یافت نشد." />
         <string id="BEQuestTemplateNotEnoughGold" text="طلا کافی نیست." />
         <string id="BEQuestTemplateObjectiveComplete" text="هدف کامل شد: {OBJECTIVE}." />
