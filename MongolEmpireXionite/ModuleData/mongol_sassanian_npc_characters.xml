@@ -338,7 +338,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_royal_bahram_mother" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_royal_bahram_mother}Parvaneh of Sasan" age="45" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_royal_bahram_mother" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_royal_bahram_mother}پروانه ساسان" age="45" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029C80FD1001002BA479399E17957630CD676AB4806AC4ACD98CE3C7EE449880097260309B554A4000000000000000000000000000000000000000031244003"/>
 	</face>
@@ -352,7 +352,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c2_suren_boraza_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c2_suren_boraza_f}Farrokh of the House of Zarathustra" age="74" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c2_suren_boraza_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c2_suren_boraza_f}فرخ از خاندان زرتشت" age="74" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0013880FC02C25D4F87E38AB7B8CE15987667FA985ADE309BDAAAF6F9696A53D0094660309939B573444400000000000000000000000190D0000000063349140"/>
 	</face>
@@ -372,7 +372,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c2_suren_boraza_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c2_suren_boraza_m}Anahid of the House of Zarathustra" age="71" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c2_suren_boraza_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c2_suren_boraza_m}آناهید از خاندان زرتشت" age="71" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023EC0FD0B400025C76C95B0596936929BB7C36B920BA5F3B7B85978B9F759800A776030A8563390000000000000000000000004AFC4086000000003D4C0004"/>
 	</face>
@@ -386,7 +386,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c2_mihr_f" skill_template="SkillSet.spc_wanderer_empire_0_skills" name="{=sassanid_ancestor_c2_mihr_f}Siyavakhsh of Pars" age="75" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c2_mihr_f" skill_template="SkillSet.spc_wanderer_empire_0_skills" name="{=sassanid_ancestor_c2_mihr_f}سیاوش پارس" age="75" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023DC0FD70029122C74AAA72871478B87BB7164AB72DC07AB6964768C6B428900BE26030BBD98EA0000000000000000000000004AFC408600000000477C7084"/>
 	</face>
@@ -412,7 +412,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c2_mihr_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c2_mihr_m}Gulbanu of Pars" age="72" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c2_mihr_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c2_mihr_m}گل‌بانو پارس" age="72" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020D40FD40030028B766244532367855BBAF5984794844AA793C5337B9626290077760307979497000000000000000000000000000000000000000042F41003"/>
 	</face>
@@ -426,7 +426,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c2_rox_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c2_rox_f}Ardashir of Ray" age="73" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c2_rox_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c2_rox_f}اردشیر ری" age="73" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020D40FC00019568B766244532367858759835C4171844A2793C5339194B89A0077760307973554000000000000000000000000000000000000000042F44042"/>
 	</face>
@@ -446,7 +446,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c2_rox_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c2_rox_m}Roxana of Media" age="70" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c2_rox_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c2_rox_m}روکسانا ماد" age="70" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023D80FD1143010F7EBDB91AF9A74C7ECF5881D4640BFF7D4ACDE5880BBFAF600BA66030B0EEEF70000000000000000000000000000000000000000237C4044"/>
 	</face>
@@ -460,7 +460,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c3_mihran_ashtat_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c3_mihran_ashtat_f}Bahram Mihran" age="72" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c3_mihran_ashtat_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c3_mihran_ashtat_f}بهرام مهران" age="72" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0013880FC02C25D4F87E38AB7B8CE15987667FA985ADE309BDAAAF6F9696A53D0094660309939B573444400000000000000000000000190D0000000063349140"/>
 	</face>
@@ -480,7 +480,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c3_mihran_ashtat_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c3_mihran_ashtat_m}Gulbanu Mihran" age="69" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c3_mihran_ashtat_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c3_mihran_ashtat_m}گل‌بانو مهران" age="69" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029C80FD1001002BA479399E17957630CD676AB4806AC4ACD98CE3C7EE449880097260309B554A4000000000000000000000000000000000000000031244003"/>
 	</face>
@@ -494,7 +494,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c3_parv_f" skill_template="SkillSet.spc_wanderer_empire_0_skills" name="{=sassanid_ancestor_c3_parv_f}Shapur of Mihran" age="75" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c3_parv_f" skill_template="SkillSet.spc_wanderer_empire_0_skills" name="{=sassanid_ancestor_c3_parv_f}شاپور مهران" age="75" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023DC0FD70029122C74AAA72871478B87BB7164AB72DC07AB6964768C6B428900BE26030BBD98EA0000000000000000000000004AFC408600000000477C7084"/>
 	</face>
@@ -520,7 +520,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c3_parv_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c3_parv_m}Mahin of Mihran" age="70" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c3_parv_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c3_parv_m}ماهین مهران" age="70" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023EC0FD0B400025C76C95B0596936929BB7C36B920BA5F3B7B85978B9F759800A776030A8563390000000000000000000000004AFC4086000000003D4C0004"/>
 	</face>
@@ -534,7 +534,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c3_katin_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c3_katin_f}Hormozd of Gurgan" age="73" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c3_katin_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c3_katin_f}هرمزد گرگان" age="73" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020D40FC00019568B766244532367858759835C4171844A2793C5339194B89A0077760307973554000000000000000000000000000000000000000042F44042"/>
 	</face>
@@ -554,7 +554,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c3_katin_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c3_katin_m}Denag of Gurgan" age="70" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c3_katin_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c3_katin_m}دینَگ گرگان" age="70" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020D40FD40030028B766244532367855BBAF5984794844AA793C5337B9626290077760307979497000000000000000000000000000000000000000042F41003"/>
 	</face>
@@ -568,7 +568,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c4_narses_antonius_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c4_narses_antonius_f}Gushnasp of Spandiyadh" age="73" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c4_narses_antonius_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c4_narses_antonius_f}گشنسپ اسپندیاذ" age="73" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0013880FC02C25D4F87E38AB7B8CE15987667FA985ADE309BDAAAF6F9696A53D0094660309939B573444400000000000000000000000190D0000000063349140"/>
 	</face>
@@ -588,7 +588,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c4_narses_antonius_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c4_narses_antonius_m}Daduxt of Spandiyadh" age="70" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c4_narses_antonius_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c4_narses_antonius_m}دادوخت اسپندیاذ" age="70" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023D80FD1143010F7EBDB91AF9A74C7ECF5881D4640BFF7D4ACDE5880BBFAF600BA66030B0EEEF70000000000000000000000000000000000000000237C4044"/>
 	</face>
@@ -602,7 +602,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c4_irundoxt_f" skill_template="SkillSet.spc_wanderer_empire_0_skills" name="{=sassanid_ancestor_c4_irundoxt_f}Mihr-Narseh of Spandiyadh" age="74" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c4_irundoxt_f" skill_template="SkillSet.spc_wanderer_empire_0_skills" name="{=sassanid_ancestor_c4_irundoxt_f}مهرنرسه اسپندیاذ" age="74" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023DC0FD70029122C74AAA72871478B87BB7164AB72DC07AB6964768C6B428900BE26030BBD98EA0000000000000000000000004AFC408600000000477C7084"/>
 	</face>
@@ -628,7 +628,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c4_irundoxt_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c4_irundoxt_m}Gordiya of Spandiyadh" age="70" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c4_irundoxt_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c4_irundoxt_m}گُردیه اسپندیاذ" age="70" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029C80FD1001002BA479399E17957630CD676AB4806AC4ACD98CE3C7EE449880097260309B554A4000000000000000000000000000000000000000031244003"/>
 	</face>
@@ -642,7 +642,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c5_burzmihr_tamsapor_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c5_burzmihr_tamsapor_f}Adurfarrbay of Karen" age="76" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c5_burzmihr_tamsapor_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c5_burzmihr_tamsapor_f}آذرفرنبغ کارن" age="76" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020D40FC00019568B766244532367858759835C4171844A2793C5339194B89A0077760307973554000000000000000000000000000000000000000042F44042"/>
 	</face>
@@ -662,7 +662,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c5_burzmihr_tamsapor_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c5_burzmihr_tamsapor_m}Mehrbanu of Karen" age="72" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c5_burzmihr_tamsapor_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c5_burzmihr_tamsapor_m}مهربانو کارن" age="72" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023EC0FD0B400025C76C95B0596936929BB7C36B920BA5F3B7B85978B9F759800A776030A8563390000000000000000000000004AFC4086000000003D4C0004"/>
 	</face>
@@ -676,7 +676,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c5_rudova_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c5_rudova_f}Sasan of Nahavand" age="72" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c5_rudova_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c5_rudova_f}ساسان نهاوند" age="72" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0013880FC02C25D4F87E38AB7B8CE15987667FA985ADE309BDAAAF6F9696A53D0094660309939B573444400000000000000000000000190D0000000063349140"/>
 	</face>
@@ -696,7 +696,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c5_rudova_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c5_rudova_m}Rudag of Karen" age="68" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c5_rudova_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c5_rudova_m}رودگ کارن" age="68" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020D40FD40030028B766244532367855BBAF5984794844AA793C5337B9626290077760307979497000000000000000000000000000000000000000042F41003"/>
 	</face>
@@ -710,7 +710,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c6_pigranes_f" skill_template="SkillSet.spc_wanderer_empire_0_skills" name="{=sassanid_ancestor_c6_pigranes_f}Peroz of Ispahbudhan" age="74" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c6_pigranes_f" skill_template="SkillSet.spc_wanderer_empire_0_skills" name="{=sassanid_ancestor_c6_pigranes_f}پیروز اسپهبذان" age="74" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023DC0FD70029122C74AAA72871478B87BB7164AB72DC07AB6964768C6B428900BE26030BBD98EA0000000000000000000000004AFC408600000000477C7084"/>
 	</face>
@@ -736,7 +736,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c6_pigranes_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c6_pigranes_m}Anahid of Ispahbudhan" age="70" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c6_pigranes_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c6_pigranes_m}آناهید اسپهبذان" age="70" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023D80FD1143010F7EBDB91AF9A74C7ECF5881D4640BFF7D4ACDE5880BBFAF600BA66030B0EEEF70000000000000000000000000000000000000000237C4044"/>
 	</face>
@@ -750,7 +750,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c6_boran_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c6_boran_f}Ardashir of Adurbadagan" age="74" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c6_boran_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c6_boran_f}اردشیر آذربایجان" age="74" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020D40FC00019568B766244532367858759835C4171844A2793C5339194B89A0077760307973554000000000000000000000000000000000000000042F44042"/>
 	</face>
@@ -770,7 +770,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c6_boran_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c6_boran_m}Boran-Dokht of Adurbadagan" age="69" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c6_boran_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c6_boran_m}پوراندخت آذربایجان" age="69" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029C80FD1001002BA479399E17957630CD676AB4806AC4ACD98CE3C7EE449880097260309B554A4000000000000000000000000000000000000000031244003"/>
 	</face>
@@ -784,7 +784,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c7_varaz_atasxoday_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c7_varaz_atasxoday_f}Varaz of the House of Varaz" age="73" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c7_varaz_atasxoday_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c7_varaz_atasxoday_f}وراز از خاندان وراز" age="73" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0013880FC02C25D4F87E38AB7B8CE15987667FA985ADE309BDAAAF6F9696A53D0094660309939B573444400000000000000000000000190D0000000063349140"/>
 	</face>
@@ -804,7 +804,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c7_varaz_atasxoday_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c7_varaz_atasxoday_m}Gordiya of the House of Varaz" age="70" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c7_varaz_atasxoday_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c7_varaz_atasxoday_m}گُردیه از خاندان وراز" age="70" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023EC0FD0B400025C76C95B0596936929BB7C36B920BA5F3B7B85978B9F759800A776030A8563390000000000000000000000004AFC4086000000003D4C0004"/>
 	</face>
@@ -818,7 +818,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c7_niwandukht_f" skill_template="SkillSet.spc_wanderer_empire_0_skills" name="{=sassanid_ancestor_c7_niwandukht_f}Hormizd of Khorasan" age="72" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c7_niwandukht_f" skill_template="SkillSet.spc_wanderer_empire_0_skills" name="{=sassanid_ancestor_c7_niwandukht_f}هرمزد خراسان" age="72" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023DC0FD70029122C74AAA72871478B87BB7164AB72DC07AB6964768C6B428900BE26030BBD98EA0000000000000000000000004AFC408600000000477C7084"/>
 	</face>
@@ -844,7 +844,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c7_niwandukht_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c7_niwandukht_m}Niwandokht of Khorasan" age="68" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c7_niwandukht_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c7_niwandukht_m}نیوان‌دخت خراسان" age="68" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020D40FD40030028B766244532367855BBAF5984794844AA793C5337B9626290077760307979497000000000000000000000000000000000000000042F41003"/>
 	</face>
@@ -858,7 +858,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c8_zik_arraces_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c8_zik_arraces_f}Zik of Spahan" age="74" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c8_zik_arraces_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c8_zik_arraces_f}زیک سپاهان" age="74" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020D40FC00019568B766244532367858759835C4171844A2793C5339194B89A0077760307973554000000000000000000000000000000000000000042F44042"/>
 	</face>
@@ -878,7 +878,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c8_zik_arraces_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c8_zik_arraces_m}Azarmig of Spahan" age="70" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c8_zik_arraces_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c8_zik_arraces_m}آذرمیگ سپاهان" age="70" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023D80FD1143010F7EBDB91AF9A74C7ECF5881D4640BFF7D4ACDE5880BBFAF600BA66030B0EEEF70000000000000000000000000000000000000000237C4044"/>
 	</face>
@@ -892,7 +892,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c8_gordiya_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c8_gordiya_f}Mardanshah of Zik" age="73" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c8_gordiya_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c8_gordiya_f}مردانشاه زیک" age="73" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0013880FC02C25D4F87E38AB7B8CE15987667FA985ADE309BDAAAF6F9696A53D0094660309939B573444400000000000000000000000190D0000000063349140"/>
 	</face>
@@ -912,7 +912,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c8_gordiya_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c8_gordiya_m}Golnar of Zik" age="68" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c8_gordiya_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c8_gordiya_m}گل‌نار زیک" age="68" voice="ironic" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0029C80FD1001002BA479399E17957630CD676AB4806AC4ACD98CE3C7EE449880097260309B554A4000000000000000000000000000000000000000031244003"/>
 	</face>
@@ -926,7 +926,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c10_kanadbak_f" skill_template="SkillSet.spc_wanderer_empire_0_skills" name="{=sassanid_ancestor_c10_kanadbak_f}Vistahm of Kanarangiyan" age="76" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c10_kanadbak_f" skill_template="SkillSet.spc_wanderer_empire_0_skills" name="{=sassanid_ancestor_c10_kanadbak_f}ویستهم کنارنگیان" age="76" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023DC0FD70029122C74AAA72871478B87BB7164AB72DC07AB6964768C6B428900BE26030BBD98EA0000000000000000000000004AFC408600000000477C7084"/>
 	</face>
@@ -952,7 +952,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_shoes_dark"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c10_kanadbak_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c10_kanadbak_m}Anahid of Abarshahr" age="71" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c10_kanadbak_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c10_kanadbak_m}آناهید ابرشهر" age="71" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023EC0FD0B400025C76C95B0596936929BB7C36B920BA5F3B7B85978B9F759800A776030A8563390000000000000000000000004AFC4086000000003D4C0004"/>
 	</face>
@@ -966,7 +966,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c11_smbat_iv" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c11_smbat_iv}Smbat IV Bagratuni" age="68" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c11_smbat_iv" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c11_smbat_iv}سمبات چهارم باگراتونی" age="68" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020D40FC00019568B766244532367858759835C4171844A2793C5339194B89A0077760307973554000000000000000000000000000000000000000042F44042"/>
 	</face>
@@ -986,7 +986,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c11_varaztirots_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c11_varaztirots_m}Lady of the Bagratuni House" age="66" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c11_varaztirots_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c11_varaztirots_m}بانوی خاندان باگراتونی" age="66" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0020D40FD40030028B766244532367855BBAF5984794844AA793C5337B9626290077760307979497000000000000000000000000000000000000000042F41003"/>
 	</face>
@@ -1000,7 +1000,7 @@
 		<EquipmentSet id="sassanid_lady"/>
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c12_namdar_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c12_namdar_f}Adur-Gushnasp of Nimruz" age="75" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c12_namdar_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c12_namdar_f}آذرگشنسپ نیمروز" age="75" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0013880FC02C25D4F87E38AB7B8CE15987667FA985ADE309BDAAAF6F9696A53D0094660309939B573444400000000000000000000000190D0000000063349140"/>
 	</face>
@@ -1020,7 +1020,7 @@
 		<EquipmentSet id="sassanid_lord"/>
 		<EquipmentSet id="sassanid_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="sassanid_ancestor_c12_namdar_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c12_namdar_m}Gul-Naz of Nimruz" age="70" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="sassanid_ancestor_c12_namdar_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c12_namdar_m}گل‌ناز نیمروز" age="70" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023D80FD1143010F7EBDB91AF9A74C7ECF5881D4640BFF7D4ACDE5880BBFAF600BA66030B0EEEF70000000000000000000000000000000000000000237C4044"/>
 	</face>
@@ -1035,13 +1035,13 @@
 		<EquipmentSet id="sassanid_lady_civ" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="sassanid_lord_9_2" skill_template="SkillSet.spc_tactician_skills" name="{=Bahram}Bahram" age="20" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><skills/><Traits><Trait id="Calculating" value="1"/></Traits><Equipments><EquipmentSet id="sassanid_lord"/><EquipmentSet id="sassanid_lord_civ" civilian="true"/></Equipments></NPCCharacter>
-<NPCCharacter id="sassanid_lord_9_3" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_lord_9_3_name}Narseh Arvand" age="42" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><skills/><Traits><Trait id="Calculating" value="1"/></Traits><Equipments><EquipmentSet id="sassanid_lord"/><EquipmentSet id="sassanid_lord_civ" civilian="true"/></Equipments></NPCCharacter>
-<NPCCharacter id="sassanid_lady_9_1" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_lady_9_1_name}Shirin Arvand" age="38" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><skills/><Traits/><Equipments><EquipmentSet id="sassanid_lady"/><EquipmentSet id="sassanid_lady_civ" civilian="true"/></Equipments></NPCCharacter>
-<NPCCharacter id="sassanid_lord_9_4" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_lord_9_4_name}Ardeshir Arvand" age="19" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><skills/><Traits/><Equipments><EquipmentSet id="sassanid_lord"/><EquipmentSet id="sassanid_lord_civ" civilian="true"/></Equipments></NPCCharacter>
+<NPCCharacter id="sassanid_lord_9_2" skill_template="SkillSet.spc_tactician_skills" name="{=Bahram}بهرام" age="20" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><skills/><Traits><Trait id="Calculating" value="1"/></Traits><Equipments><EquipmentSet id="sassanid_lord"/><EquipmentSet id="sassanid_lord_civ" civilian="true"/></Equipments></NPCCharacter>
+<NPCCharacter id="sassanid_lord_9_3" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_lord_9_3_name}نرسه اروند" age="42" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><skills/><Traits><Trait id="Calculating" value="1"/></Traits><Equipments><EquipmentSet id="sassanid_lord"/><EquipmentSet id="sassanid_lord_civ" civilian="true"/></Equipments></NPCCharacter>
+<NPCCharacter id="sassanid_lady_9_1" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_lady_9_1_name}شیرین اروند" age="38" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><skills/><Traits/><Equipments><EquipmentSet id="sassanid_lady"/><EquipmentSet id="sassanid_lady_civ" civilian="true"/></Equipments></NPCCharacter>
+<NPCCharacter id="sassanid_lord_9_4" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_lord_9_4_name}اردشیر اروند" age="19" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><skills/><Traits/><Equipments><EquipmentSet id="sassanid_lord"/><EquipmentSet id="sassanid_lord_civ" civilian="true"/></Equipments></NPCCharacter>
 
-<NPCCharacter id="sassanid_ancestor_c9_arvand_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c9_arvand_f}Vardan Arvand" age="70" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><Equipments><EquipmentSet id="sassanid_lord"/><EquipmentSet id="sassanid_lord_civ" civilian="true"/></Equipments></NPCCharacter>
-<NPCCharacter id="sassanid_ancestor_c9_arvand_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c9_arvand_m}Mahin Arvand" age="68" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><Equipments><EquipmentSet id="sassanid_lady"/><EquipmentSet id="sassanid_lady_civ" civilian="true"/></Equipments></NPCCharacter>
-<NPCCharacter id="sassanid_ancestor_c9_arvand_maternal_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c9_arvand_maternal_f}Rostam of Ray" age="70" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><Equipments><EquipmentSet id="sassanid_lord"/><EquipmentSet id="sassanid_lord_civ" civilian="true"/></Equipments></NPCCharacter>
-<NPCCharacter id="sassanid_ancestor_c9_arvand_maternal_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c9_arvand_maternal_m}Darya of Ray" age="68" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><Equipments><EquipmentSet id="sassanid_lady"/><EquipmentSet id="sassanid_lady_civ" civilian="true"/></Equipments></NPCCharacter>
+<NPCCharacter id="sassanid_ancestor_c9_arvand_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c9_arvand_f}واردان اروند" age="70" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><Equipments><EquipmentSet id="sassanid_lord"/><EquipmentSet id="sassanid_lord_civ" civilian="true"/></Equipments></NPCCharacter>
+<NPCCharacter id="sassanid_ancestor_c9_arvand_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c9_arvand_m}ماهین اروند" age="68" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><Equipments><EquipmentSet id="sassanid_lady"/><EquipmentSet id="sassanid_lady_civ" civilian="true"/></Equipments></NPCCharacter>
+<NPCCharacter id="sassanid_ancestor_c9_arvand_maternal_f" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c9_arvand_maternal_f}رستم ری" age="70" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><Equipments><EquipmentSet id="sassanid_lord"/><EquipmentSet id="sassanid_lord_civ" civilian="true"/></Equipments></NPCCharacter>
+<NPCCharacter id="sassanid_ancestor_c9_arvand_maternal_m" skill_template="SkillSet.spc_tactician_skills" name="{=sassanid_ancestor_c9_arvand_maternal_m}دریا ری" age="68" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.sassanid" occupation="Lord" face_mesh_cache="true"><Equipments><EquipmentSet id="sassanid_lady"/><EquipmentSet id="sassanid_lady_civ" civilian="true"/></Equipments></NPCCharacter>
 </NPCCharacters>
