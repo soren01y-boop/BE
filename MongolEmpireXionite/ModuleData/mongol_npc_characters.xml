@@ -385,7 +385,7 @@
 			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="armed_trader_mongol" default_group="Ranged" level="16" name="{=mongol_npc_armed_trader}Armed Trader" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mongol" is_basic_troop="true">
+</NPCCharacter><NPCCharacter id="armed_trader_mongol" default_group="Ranged" level="16" name="{=mongol_npc_armed_trader}بازرگان مسلح" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mongol" is_basic_troop="true">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -439,7 +439,7 @@
 			<equipment slot="Cape" id="Item.wrapped_scarf"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="armorer_mongol" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.mongol" name="{=jx8ohENz}Armorer" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="armorer_mongol" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.mongol" name="{=jx8ohENz}زره‌ساز" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -458,7 +458,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="artisan_notary_mongol" default_group="Infantry" name="{=ECxiXTbF}Artisan Notary" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="artisan_notary_mongol" default_group="Infantry" name="{=ECxiXTbF}کاتب پیشه‌ور" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -542,7 +542,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="barber_mongol" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mongol" name="{=WH7EGGIg}Barber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="barber_mongol" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mongol" name="{=WH7EGGIg}آرایشگر" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -563,7 +563,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="be_dignified_contender_easy_mongol" default_group="Infantry" is_hero="false" is_female="false" age="40" culture="Culture.mongol" name="{=sk64gxdw}Dignified Contender" banner_symbol_mesh_name="test_symbol_a" occupation="Soldier" banner_symbol_color="FF000000" level="16" is_hidden_encyclopedia="true" skill_template="SkillSet.spy_among_us_quest_easy_template_skills">
+</NPCCharacter><NPCCharacter id="be_dignified_contender_easy_mongol" default_group="Infantry" is_hero="false" is_female="false" age="40" culture="Culture.mongol" name="{=sk64gxdw}رقیب آبرومند" banner_symbol_mesh_name="test_symbol_a" occupation="Soldier" banner_symbol_color="FF000000" level="16" is_hidden_encyclopedia="true" skill_template="SkillSet.spy_among_us_quest_easy_template_skills">
 	<face>
 		<BodyProperties version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
 		<BodyPropertiesMax version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
@@ -601,7 +601,7 @@
 			<equipment slot="Cape" id="Item.be_hun_scarf_short_dyed"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="be_dignified_contender_hard_mongol" default_group="Infantry" is_hero="false" is_female="false" age="40" culture="Culture.mongol" name="{=sk64gxdw}Dignified Contender" banner_symbol_mesh_name="test_symbol_a" occupation="Soldier" banner_symbol_color="FF000000" level="16" is_hidden_encyclopedia="true" skill_template="SkillSet.spy_among_us_quest_hard_template_skills">
+</NPCCharacter><NPCCharacter id="be_dignified_contender_hard_mongol" default_group="Infantry" is_hero="false" is_female="false" age="40" culture="Culture.mongol" name="{=sk64gxdw}رقیب آبرومند" banner_symbol_mesh_name="test_symbol_a" occupation="Soldier" banner_symbol_color="FF000000" level="16" is_hidden_encyclopedia="true" skill_template="SkillSet.spy_among_us_quest_hard_template_skills">
 	<face>
 		<BodyProperties version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
 		<BodyPropertiesMax version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
@@ -639,7 +639,7 @@
 			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="be_dignified_contender_normal_mongol" default_group="Infantry" is_hero="false" is_female="false" age="40" culture="Culture.mongol" name="{=sk64gxdw}Dignified Contender" banner_symbol_mesh_name="test_symbol_a" occupation="Soldier" banner_symbol_color="FF000000" level="16" is_hidden_encyclopedia="true" skill_template="SkillSet.spy_among_us_quest_normal_template_skills">
+</NPCCharacter><NPCCharacter id="be_dignified_contender_normal_mongol" default_group="Infantry" is_hero="false" is_female="false" age="40" culture="Culture.mongol" name="{=sk64gxdw}رقیب آبرومند" banner_symbol_mesh_name="test_symbol_a" occupation="Soldier" banner_symbol_color="FF000000" level="16" is_hidden_encyclopedia="true" skill_template="SkillSet.spy_among_us_quest_normal_template_skills">
 	<face>
 		<BodyProperties version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
 		<BodyPropertiesMax version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
@@ -677,7 +677,7 @@
 			<equipment slot="Cape" id="Item.wrapped_scarf"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="be_dignified_contender_very_hard_mongol" default_group="Infantry" is_hero="false" is_female="false" age="40" culture="Culture.mongol" name="{=sk64gxdw}Dignified Contender" banner_symbol_mesh_name="test_symbol_a" occupation="Soldier" banner_symbol_color="FF000000" level="16" is_hidden_encyclopedia="true" skill_template="SkillSet.spy_among_us_quest_very_hard_template_skills">
+</NPCCharacter><NPCCharacter id="be_dignified_contender_very_hard_mongol" default_group="Infantry" is_hero="false" is_female="false" age="40" culture="Culture.mongol" name="{=sk64gxdw}رقیب آبرومند" banner_symbol_mesh_name="test_symbol_a" occupation="Soldier" banner_symbol_color="FF000000" level="16" is_hidden_encyclopedia="true" skill_template="SkillSet.spy_among_us_quest_very_hard_template_skills">
 	<face>
 		<BodyProperties version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
 		<BodyPropertiesMax version="4" age="50" weight="0.2016" build="0.5" key="0016B40A06FC244396755869794078B38322A5A7B9676A787D8EAA688B99B36401A00614FA3CC2A5000000000000000000000000000000000000000001543145"/>
@@ -715,7 +715,7 @@
 			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="be_poacher_mongol" default_group="Ranged" level="11" name="{=CePmep0z}Poacher" occupation="Bandit" culture="Culture.mongol" skill_template="SkillSet.ranged_skirmisher_level11_template_skills" is_hidden_encyclopedia="true">
+</NPCCharacter><NPCCharacter id="be_poacher_mongol" default_group="Ranged" level="11" name="{=CePmep0z}شکارچی غیرقانونی" occupation="Bandit" culture="Culture.mongol" skill_template="SkillSet.ranged_skirmisher_level11_template_skills" is_hidden_encyclopedia="true">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -750,7 +750,7 @@
 			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="beggar_mongol" default_group="Infantry" name="{=malebeggar}Beggar" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="beggar_mongol" default_group="Infantry" name="{=malebeggar}گدا" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.beggar_mongol"/>
 	</face>
@@ -768,7 +768,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="blacksmith_mongol" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.mongol" name="{=bNnQt4jN}Blacksmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="blacksmith_mongol" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.mongol" name="{=bNnQt4jN}آهنگر" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -792,7 +792,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="caravan_guard_mongol" default_group="Cavalry" level="21" name="{=mongol_npc_caravan_rider}Caravan Guard" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mongol">
+</NPCCharacter><NPCCharacter id="caravan_guard_mongol" default_group="Cavalry" level="21" name="{=mongol_npc_caravan_rider}نگهبان کاروان" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -855,7 +855,7 @@
 			<equipment slot="Cape" id="Item.wrapped_scarf"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="caravan_master_mongol" default_group="Infantry" level="26" name="{=mongol_npc_caravan_master}Caravan Master" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mongol">
+</NPCCharacter><NPCCharacter id="caravan_master_mongol" default_group="Infantry" level="26" name="{=mongol_npc_caravan_master}سرکاروان" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mongol">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -896,7 +896,7 @@
 			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="female_beggar_mongol" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}Beggar" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="female_beggar_mongol" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}گدا" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.female_beggar_mongol"/>
 	</face>
@@ -1232,7 +1232,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="musician_mongol" default_group="Infantry" is_hero="false" name="{=zfCoeglY}Musician" occupation="Musician" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="musician_mongol" default_group="Infantry" is_hero="false" name="{=zfCoeglY}نوازنده" occupation="Musician" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -1260,7 +1260,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="preacher_notary_mongol" default_group="Infantry" name="{=bLMGbLF8}Preacher Notary" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="preacher_notary_mongol" default_group="Infantry" name="{=bLMGbLF8}کاتب واعظ" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -1343,7 +1343,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="prison_guard_mongol" default_group="Infantry" level="4" culture="Culture.mongol" occupation="PrisonGuard" name="{=XgjXfmM1}Prison Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="prison_guard_mongol" default_group="Infantry" level="4" culture="Culture.mongol" occupation="PrisonGuard" name="{=XgjXfmM1}نگهبان زندان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -1372,7 +1372,7 @@
 			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="ransom_broker_mongol" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}Ransom Broker" occupation="RansomBroker" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="ransom_broker_mongol" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}دلال فدیه" occupation="RansomBroker" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -1399,7 +1399,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="rural_notable_notary_mongol" default_group="Infantry" name="{=AlmaRAib}Rural Notable Notary" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="rural_notable_notary_mongol" default_group="Infantry" name="{=AlmaRAib}کاتب بزرگان روستا" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -1482,7 +1482,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="shop_worker_mongol" default_group="Infantry" name="{=275LD0Gh}Shop Worker" occupation="ShopWorker" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="shop_worker_mongol" default_group="Infantry" name="{=275LD0Gh}شاگرد مغازه" occupation="ShopWorker" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
