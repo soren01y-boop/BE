@@ -209,7 +209,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="town_afriqiya_utica" name="{=town_afriqiya_utica}Utica" owner="Faction.clan_cinithi" posX="414.480" posY="742.760" culture="Culture.berber" gate_posX="415.880" gate_posY="739.960" text="{=afriqiya_site_desc_town_afriqiya_utica}">
+<Settlement id="town_afriqiya_utica" name="{=town_afriqiya_utica}اوتیکا" owner="Faction.clan_cinithi" posX="414.480" posY="742.760" culture="Culture.berber" gate_posX="415.880" gate_posY="739.960" text="{=afriqiya_site_desc_town_afriqiya_utica}">
 		<Components>
 			<Town id="town_comp_town_afriqiya_utica" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -244,7 +244,7 @@
 			<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 		</CommonAreas>
 	</Settlement>
-<Settlement id="town_afriqiya_leptis_magna" name="{=town_afriqiya_leptis_magna}Leptis Magna" owner="Faction.clan_macae" posX="534.420" posY="694.790" culture="Culture.berber" gate_posX="535.820" gate_posY="691.990" text="{=afriqiya_site_desc_town_afriqiya_leptis_magna}">
+<Settlement id="town_afriqiya_leptis_magna" name="{=town_afriqiya_leptis_magna}لپتیس ماگنا" owner="Faction.clan_macae" posX="534.420" posY="694.790" culture="Culture.berber" gate_posX="535.820" gate_posY="691.990" text="{=afriqiya_site_desc_town_afriqiya_leptis_magna}">
 		<Components>
 			<Town id="town_comp_town_afriqiya_leptis_magna" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -279,7 +279,7 @@
 			<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 		</CommonAreas>
 	</Settlement>
-<Settlement id="castle_afriqiya_bulla_regia" name="{=castle_afriqiya_bulla_regia}Bulla Regia" owner="Faction.clan_ifriqiya_1" posX="459.010" posY="618.970" culture="Culture.berber" gate_posX="457.605" gate_posY="617.258" text="{=afriqiya_site_desc_castle_afriqiya_bulla_regia}">
+<Settlement id="castle_afriqiya_bulla_regia" name="{=castle_afriqiya_bulla_regia}بولا رگیا" owner="Faction.clan_ifriqiya_1" posX="459.010" posY="618.970" culture="Culture.berber" gate_posX="457.605" gate_posY="617.258" text="{=afriqiya_site_desc_castle_afriqiya_bulla_regia}">
 		<Components>
 			<Town id="castle_comp_castle_afriqiya_bulla_regia" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 				<Buildings>
@@ -303,7 +303,7 @@
 			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 		</Locations>
 	</Settlement>
-<Settlement id="castle_afriqiya_zama" name="{=castle_afriqiya_zama}Zama" owner="Faction.clan_ifriqiya_1" posX="285.020" posY="548.360" culture="Culture.berber" gate_posX="283.615" gate_posY="546.648" text="{=afriqiya_site_desc_castle_afriqiya_zama}">
+<Settlement id="castle_afriqiya_zama" name="{=castle_afriqiya_zama}زاما" owner="Faction.clan_ifriqiya_1" posX="285.020" posY="548.360" culture="Culture.berber" gate_posX="283.615" gate_posY="546.648" text="{=afriqiya_site_desc_castle_afriqiya_zama}">
 		<Components>
 			<Town id="castle_comp_castle_afriqiya_zama" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 				<Buildings>
@@ -327,7 +327,7 @@
 			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 		</Locations>
 	</Settlement>
-<Settlement id="town_afriqiya_hippo_regius" name="{=town_afriqiya_hippo_regius}Hippo Regius" owner="Faction.clan_mauri" posX="200.060" posY="667.190" culture="Culture.berber" gate_posX="201.460" gate_posY="664.390" text="{=afriqiya_site_desc_town_afriqiya_hippo_regius}">
+<Settlement id="town_afriqiya_hippo_regius" name="{=town_afriqiya_hippo_regius}هیپو رگیوس" owner="Faction.clan_mauri" posX="200.060" posY="667.190" culture="Culture.berber" gate_posX="201.460" gate_posY="664.390" text="{=afriqiya_site_desc_town_afriqiya_hippo_regius}">
 		<Components>
 			<Town id="town_comp_town_afriqiya_hippo_regius" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -362,7 +362,7 @@
 			<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 		</CommonAreas>
 	</Settlement>
-<Settlement id="town_afriqiya_cirta" name="{=town_afriqiya_cirta}Cirta" owner="Faction.clan_numidae" posX="105.670" posY="677.750" culture="Culture.berber" gate_posX="107.070" gate_posY="674.950" text="{=afriqiya_site_desc_town_afriqiya_cirta}">
+<Settlement id="town_afriqiya_cirta" name="{=town_afriqiya_cirta}سیرتا" owner="Faction.clan_numidae" posX="105.670" posY="677.750" culture="Culture.berber" gate_posX="107.070" gate_posY="674.950" text="{=afriqiya_site_desc_town_afriqiya_cirta}">
 		<Components>
 			<Town id="town_comp_town_afriqiya_cirta" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -397,7 +397,7 @@
 			<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 		</CommonAreas>
 	</Settlement>
-<Settlement id="castle_afriqiya_theveste" name="{=castle_afriqiya_theveste}Theveste" owner="Faction.clan_numidae" posX="64.850" posY="558.400" culture="Culture.berber" gate_posX="63.445" gate_posY="556.688" text="{=afriqiya_site_desc_castle_afriqiya_theveste}">
+<Settlement id="castle_afriqiya_theveste" name="{=castle_afriqiya_theveste}تِوِسته" owner="Faction.clan_numidae" posX="64.850" posY="558.400" culture="Culture.berber" gate_posX="63.445" gate_posY="556.688" text="{=afriqiya_site_desc_castle_afriqiya_theveste}">
 		<Components>
 			<Town id="castle_comp_castle_afriqiya_theveste" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 				<Buildings>
@@ -421,7 +421,7 @@
 			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 		</Locations>
 	</Settlement>
-<Settlement id="castle_afriqiya_lambaesis" name="{=castle_afriqiya_lambaesis}Lambaesis" owner="Faction.clan_gaetuli" posX="107.640" posY="465.150" culture="Culture.berber" gate_posX="106.235" gate_posY="463.438" text="{=afriqiya_site_desc_castle_afriqiya_lambaesis}">
+<Settlement id="castle_afriqiya_lambaesis" name="{=castle_afriqiya_lambaesis}لامبائسیس" owner="Faction.clan_gaetuli" posX="107.640" posY="465.150" culture="Culture.berber" gate_posX="106.235" gate_posY="463.438" text="{=afriqiya_site_desc_castle_afriqiya_lambaesis}">
 		<Components>
 			<Town id="castle_comp_castle_afriqiya_lambaesis" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 				<Buildings>
@@ -445,7 +445,7 @@
 			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 		</Locations>
 	</Settlement>
-<Settlement id="castle_afriqiya_oea" name="{=castle_afriqiya_oea}Oea / Tripoli" owner="Faction.clan_austuriani" posX="354.760" posY="438.250" culture="Culture.berber" gate_posX="353.355" gate_posY="436.538" text="{=afriqiya_site_desc_castle_afriqiya_oea}">
+<Settlement id="castle_afriqiya_oea" name="{=castle_afriqiya_oea}اوئا / طرابلس" owner="Faction.clan_austuriani" posX="354.760" posY="438.250" culture="Culture.berber" gate_posX="353.355" gate_posY="436.538" text="{=afriqiya_site_desc_castle_afriqiya_oea}">
 		<Components>
 			<Town id="castle_comp_castle_afriqiya_oea" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 				<Buildings>
@@ -469,7 +469,7 @@
 			<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 		</Locations>
 	</Settlement>
-<Settlement id="village_afriqiya_thugga" name="{=village_afriqiya_thugga}Thugga (Dougga)" posX="454.555" posY="774.430" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thugga}">
+<Settlement id="village_afriqiya_thugga" name="{=village_afriqiya_thugga}توگا (دوگا)" posX="454.555" posY="774.430" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thugga}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_thugga" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_africa_carthago" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -482,7 +482,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_thuburbo_maius" name="{=village_afriqiya_thuburbo_maius}Thuburbo Maius" posX="482.846" posY="768.445" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thuburbo_maius}">
+<Settlement id="village_afriqiya_thuburbo_maius" name="{=village_afriqiya_thuburbo_maius}توبوربو ماژوس" posX="482.846" posY="768.445" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thuburbo_maius}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_thuburbo_maius" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_africa_carthago" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -495,7 +495,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_hadrumetum" name="{=village_afriqiya_hadrumetum}Hadrumetum" posX="447.857" posY="817.313" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_hadrumetum}">
+<Settlement id="village_afriqiya_hadrumetum" name="{=village_afriqiya_hadrumetum}هادرومتوم" posX="447.857" posY="817.313" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_hadrumetum}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_hadrumetum" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_africa_carthago" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -508,7 +508,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_thysdrus" name="{=village_afriqiya_thysdrus}Thysdrus" posX="478.000" posY="811.000" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thysdrus}">
+<Settlement id="village_afriqiya_thysdrus" name="{=village_afriqiya_thysdrus}تیسدروم" posX="478.000" posY="811.000" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thysdrus}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_thysdrus" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_africa_carthago" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -521,7 +521,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_sufetula" name="{=village_afriqiya_sufetula}Sufetula" posX="430.997" posY="807.173" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_sufetula}">
+<Settlement id="village_afriqiya_sufetula" name="{=village_afriqiya_sufetula}سوفِتولا" posX="430.997" posY="807.173" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_sufetula}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_sufetula" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_africa_carthago" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -534,7 +534,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_tiddis" name="{=village_afriqiya_tiddis}Tiddis" posX="121.860" posY="648.987" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_tiddis}">
+<Settlement id="village_afriqiya_tiddis" name="{=village_afriqiya_tiddis}تیدیس" posX="121.860" posY="648.987" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_tiddis}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_tiddis" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_afriqiya_cirta" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -547,7 +547,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_ammaedara" name="{=village_afriqiya_ammaedara}Ammaedara" posX="96.850" posY="558.400" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_ammaedara}">
+<Settlement id="village_afriqiya_ammaedara" name="{=village_afriqiya_ammaedara}آمائدارا" posX="96.850" posY="558.400" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_ammaedara}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_ammaedara" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_afriqiya_theveste" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -560,7 +560,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_thagaste" name="{=village_afriqiya_thagaste}Thagaste" posX="182.86" posY="633.93" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thagaste}">
+<Settlement id="village_afriqiya_thagaste" name="{=village_afriqiya_thagaste}تاگاست" posX="182.86" posY="633.93" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thagaste}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_thagaste" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_afriqiya_hippo_regius" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -573,7 +573,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_madauros" name="{=village_afriqiya_madauros}Madauros" posX="232.960" posY="666.050" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_madauros}">
+<Settlement id="village_afriqiya_madauros" name="{=village_afriqiya_madauros}ماداوروس" posX="232.960" posY="666.050" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_madauros}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_madauros" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_afriqiya_hippo_regius" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -586,7 +586,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_thamugadi" name="{=village_afriqiya_thamugadi}Thamugadi" posX="139.640" posY="465.150" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thamugadi}">
+<Settlement id="village_afriqiya_thamugadi" name="{=village_afriqiya_thamugadi}تاموگادی" posX="139.640" posY="465.150" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_thamugadi}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_thamugadi" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_afriqiya_lambaesis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -599,7 +599,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_sabratha" name="{=village_afriqiya_sabratha}Sabratha" posX="318.760" posY="438.250" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_sabratha}">
+<Settlement id="village_afriqiya_sabratha" name="{=village_afriqiya_sabratha}صبراته" posX="318.760" posY="438.250" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_sabratha}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_sabratha" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_afriqiya_oea" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -612,7 +612,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_gholaia" name="{=village_afriqiya_gholaia}Gholaia (Bu Njem)" posX="386.760" posY="438.250" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_gholaia}">
+<Settlement id="village_afriqiya_gholaia" name="{=village_afriqiya_gholaia}غولایا (بو نجیم)" posX="386.760" posY="438.250" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_gholaia}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_gholaia" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_afriqiya_oea" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -625,7 +625,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_ghirza" name="{=village_afriqiya_ghirza}Ghirza" posX="567.500" posY="695.480" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_ghirza}">
+<Settlement id="village_afriqiya_ghirza" name="{=village_afriqiya_ghirza}غیرزا" posX="567.500" posY="695.480" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_ghirza}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_ghirza" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_afriqiya_leptis_magna" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -638,7 +638,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_tacape" name="{=village_afriqiya_tacape}Tacape" posX="535.500" posY="659.480" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_tacape}">
+<Settlement id="village_afriqiya_tacape" name="{=village_afriqiya_tacape}تاکاپه" posX="535.500" posY="659.480" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_tacape}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_tacape" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_afriqiya_leptis_magna" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -651,7 +651,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_gigthis" name="{=village_afriqiya_gigthis}Gigthis" posX="499.500" posY="695.480" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_gigthis}">
+<Settlement id="village_afriqiya_gigthis" name="{=village_afriqiya_gigthis}گیگتیس" posX="499.500" posY="695.480" culture="Culture.berber" text="{=afriqiya_site_desc_village_afriqiya_gigthis}">
 	<Components>
 		<Village id="village_comp_village_afriqiya_gigthis" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_afriqiya_leptis_magna" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1104,7 +1104,7 @@
       <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_mongol_almaliq_01" name="{=Settlements.Settlement.name.village_mongol_almaliq_01}Almaliq West" posX="1610.400" posY="1233.600" culture="Culture.mongol" text="{=Village.description.village_mongol_almaliq_01}A small settlement serving the surrounding countryside near Almaliq.">
+  <Settlement id="village_mongol_almaliq_01" name="{=Settlements.Settlement.name.village_mongol_almaliq_01}Almaliq West" posX="1610.400" posY="1233.600" culture="Culture.mongol" text="{=Village.description.village_mongol_almaliq_01}آبادی کوچکی در زمین‌های کشاورزی پیرامون اَلمالیق.">
     <Components>
       <Village id="village_comp_mongol_almaliq_01" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_mongol_almaliq" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1117,7 +1117,7 @@
       <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_mongol_almaliq_02" name="{=Settlements.Settlement.name.village_mongol_almaliq_02}Almaliq Southwest" posX="1624.417" posY="1212.901" culture="Culture.mongol" text="{=Village.description.village_mongol_almaliq_02}A small settlement serving the surrounding countryside near Almaliq.">
+  <Settlement id="village_mongol_almaliq_02" name="{=Settlements.Settlement.name.village_mongol_almaliq_02}Almaliq Southwest" posX="1624.417" posY="1212.901" culture="Culture.mongol" text="{=Village.description.village_mongol_almaliq_02}آبادی کوچکی در زمین‌های کشاورزی پیرامون اَلمالیق.">
     <Components>
       <Village id="village_comp_mongol_almaliq_02" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_mongol_almaliq" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1130,7 +1130,7 @@
       <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-  <Settlement id="village_mongol_almaliq_03" name="{=Settlements.Settlement.name.village_mongol_almaliq_03}Almaliq Southeast" posX="1647.927" posY="1213.501" culture="Culture.mongol" text="{=Village.description.village_mongol_almaliq_03}A small settlement serving the surrounding countryside near Almaliq.">
+  <Settlement id="village_mongol_almaliq_03" name="{=Settlements.Settlement.name.village_mongol_almaliq_03}Almaliq Southeast" posX="1647.927" posY="1213.501" culture="Culture.mongol" text="{=Village.description.village_mongol_almaliq_03}آبادی کوچکی در زمین‌های کشاورزی پیرامون اَلمالیق.">
     <Components>
       <Village id="village_comp_mongol_almaliq_03" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_mongol_almaliq" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
     </Components>
@@ -1143,7 +1143,7 @@
       <Area type="Bog" name="{=iXA5SttU}باتلاق"/>
     </CommonAreas>
   </Settlement>
-<Settlement id="village_barqa_ammonium_01" name="{=village_name_village_barqa_ammonium_01}Aghurmi" posX="777.846" posY="716.548" culture="Culture.berber" text="{=!}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_barqa_ammonium_01" name="{=village_name_village_barqa_ammonium_01}آغورمی" posX="777.846" posY="716.548" culture="Culture.berber" text="{=!}آبادی‌ای در زمین‌های پیرامون سکونتگاهِ تابع خود.">
 	<Components>
 		<Village id="village_comp_barqa_ammonium_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_africa_ammonium" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
 	</Components>
@@ -1156,7 +1156,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_barqa_ammonium_02" name="{=village_name_village_barqa_ammonium_02}Umm el-Obeid" posX="816.042" posY="676.559" culture="Culture.berber" text="{=!}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_barqa_ammonium_02" name="{=village_name_village_barqa_ammonium_02}امّ‌العبید" posX="816.042" posY="676.559" culture="Culture.berber" text="{=!}آبادی‌ای در زمین‌های پیرامون سکونتگاهِ تابع خود.">
 	<Components>
 		<Village id="village_comp_barqa_ammonium_02" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_africa_ammonium" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
 	</Components>
@@ -1169,7 +1169,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_bulla_regia_01" name="{=village_name_village_afriqiya_bulla_regia_01}Simitthus" posX="486.723" posY="602.970" culture="Culture.berber" text="{=!}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_afriqiya_bulla_regia_01" name="{=village_name_village_afriqiya_bulla_regia_01}سیمیتوس" posX="486.723" posY="602.970" culture="Culture.berber" text="{=!}آبادی‌ای در زمین‌های پیرامون سکونتگاهِ تابع خود.">
 	<Components>
 		<Village id="village_comp_afriqiya_bulla_regia_01" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.castle_afriqiya_bulla_regia" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1182,7 +1182,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_bulla_regia_02" name="{=village_name_village_afriqiya_bulla_regia_02}Chemtou" posX="427.833" posY="636.970" culture="Culture.berber" text="{=!}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_afriqiya_bulla_regia_02" name="{=village_name_village_afriqiya_bulla_regia_02}شمتو" posX="427.833" posY="636.970" culture="Culture.berber" text="{=!}آبادی‌ای در زمین‌های پیرامون سکونتگاهِ تابع خود.">
 	<Components>
 		<Village id="village_comp_afriqiya_bulla_regia_02" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_afriqiya_bulla_regia" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1195,7 +1195,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_zama_01" name="{=village_name_village_afriqiya_zama_01}Maktar" posX="317.020" posY="548.360" culture="Culture.berber" text="{=!}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_afriqiya_zama_01" name="{=village_name_village_afriqiya_zama_01}مکتار" posX="317.020" posY="548.360" culture="Culture.berber" text="{=!}آبادی‌ای در زمین‌های پیرامون سکونتگاهِ تابع خود.">
 	<Components>
 		<Village id="village_comp_afriqiya_zama_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_afriqiya_zama" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1208,7 +1208,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_zama_02" name="{=village_name_village_afriqiya_zama_02}Sicca Veneria" posX="249.020" posY="548.360" culture="Culture.berber" text="{=!}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_afriqiya_zama_02" name="{=village_name_village_afriqiya_zama_02}سیکا ونریا" posX="249.020" posY="548.360" culture="Culture.berber" text="{=!}آبادی‌ای در زمین‌های پیرامون سکونتگاهِ تابع خود.">
 	<Components>
 		<Village id="village_comp_afriqiya_zama_02" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.castle_afriqiya_zama" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1221,7 +1221,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_barqa_paraetonium_01" name="{=village_name_village_barqa_paraetonium_01}Umm er-Rakham" posX="835.094" posY="732.799" culture="Culture.berber" text="{=!}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_barqa_paraetonium_01" name="{=village_name_village_barqa_paraetonium_01}امّ‌الرخم" posX="835.094" posY="732.799" culture="Culture.berber" text="{=!}آبادی‌ای در زمین‌های پیرامون سکونتگاهِ تابع خود.">
 	<Components>
 		<Village id="village_comp_barqa_paraetonium_01" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_ere_paraetonium" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
 	</Components>
@@ -1234,7 +1234,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_barqa_paraetonium_02" name="{=village_name_village_barqa_paraetonium_02}Baqbaq" posX="807.445" posY="735.914" culture="Culture.berber" text="{=!}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_barqa_paraetonium_02" name="{=village_name_village_barqa_paraetonium_02}بقبق" posX="807.445" posY="735.914" culture="Culture.berber" text="{=!}آبادی‌ای در زمین‌های پیرامون سکونتگاهِ تابع خود.">
 	<Components>
 		<Village id="village_comp_barqa_paraetonium_02" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_ere_paraetonium" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
 	</Components>
@@ -1247,7 +1247,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_utica_01" name="{=village_name_village_afriqiya_utica_01}Thuburbo Minus" posX="421.697" posY="711.036" culture="Culture.berber" text="{=!}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_afriqiya_utica_01" name="{=village_name_village_afriqiya_utica_01}توبوربو مینوس" posX="421.697" posY="711.036" culture="Culture.berber" text="{=!}آبادی‌ای در زمین‌های پیرامون سکونتگاهِ تابع خود.">
 	<Components>
 		<Village id="village_comp_afriqiya_utica_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_afriqiya_utica" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1260,7 +1260,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_afriqiya_utica_02" name="{=village_name_village_afriqiya_utica_02}Tunes" posX="384.87" posY="764.16" culture="Culture.berber" text="{=!}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_afriqiya_utica_02" name="{=village_name_village_afriqiya_utica_02}تونس" posX="384.87" posY="764.16" culture="Culture.berber" text="{=!}آبادی‌ای در زمین‌های پیرامون سکونتگاهِ تابع خود.">
 	<Components>
 		<Village id="village_comp_afriqiya_utica_02" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_afriqiya_utica" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1273,7 +1273,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_barqa_ptolemais_01" name="{=village_name_village_barqa_ptolemais_01}Balagrae" posX="709.72" posY="728.79" culture="Culture.berber" text="{=!}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_barqa_ptolemais_01" name="{=village_name_village_barqa_ptolemais_01}بالاگرا" posX="709.72" posY="728.79" culture="Culture.berber" text="{=!}آبادی‌ای در زمین‌های پیرامون سکونتگاهِ تابع خود.">
 	<Components>
 		<Village id="village_comp_barqa_ptolemais_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_ptolemais" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
 	</Components>
@@ -1286,7 +1286,7 @@
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_barqa_ptolemais_02" name="{=village_name_village_barqa_ptolemais_02}Berenice" posX="711.817" posY="746.881" culture="Culture.berber" text="{=!}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_barqa_ptolemais_02" name="{=village_name_village_barqa_ptolemais_02}برنیکه" posX="711.817" posY="746.881" culture="Culture.berber" text="{=!}آبادی‌ای در زمین‌های پیرامون سکونتگاهِ تابع خود.">
 	<Components>
 		<Village id="village_comp_barqa_ptolemais_02" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.town_ere_ptolemais" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
 	</Components>
