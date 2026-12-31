@@ -125,5 +125,145 @@
     <string id="AIInfluence_ApiKey_Hint" text="کلید API سرویس OpenRouter را وارد کنید." />
     <string id="AIInfluence_Group_Prompt" text="تنظیمات پرامپت" />
     <string id="AIInfluence_Settings" text="تنظیمات AI Influence" />
+      <string id="AIInfluence_PromptMaxHistory" text="حداکثر طول تاریخچه گفت‌وگو" />
+    <string id="AIInfluence_PromptMaxHistory_Hint" text="چند پیام آخر همیشه در پرامپت قرار بگیرند (۱ تا ۳۰۰). اگر تاریخچه طولانی‌تر باشد، سامانه RAG بخش‌های مرتبط پیام‌های قدیمی‌تر را اضافه می‌کند (نیازمند بک‌اند Player2)." />
+    <string id="AIInfluence_PromptIncludeEvents" text="گنجاندن رویدادهای اخیر" />
+    <string id="AIInfluence_PromptIncludeEvents_Hint" text="رویدادها (جنگ‌ها، مسابقات و...) را طبق تنظیم «مدت نگهداری رویدادهای اخیر» در پرامپت قرار می‌دهد. خاموش کردنش اندازه پرامپت را کمتر می‌کند." />
+    <string id="AIInfluence_PromptSensitiveTrust" text="آستانه اعتماد برای اطلاعات محرمانه" />
+    <string id="AIInfluence_PromptSensitiveTrust_Hint" text="حداقل سطح اعتماد (۰ تا ۱) برای صحبت درباره موضوعات محرمانه مثل سربازان و نقشه‌ها. هرچه بیشتر باشد، NPC محتاط‌تر می‌شود." />
+    <string id="AIInfluence_PromptSecretTrust" text="آستانه اعتماد برای اطلاعات سری" />
+    <string id="AIInfluence_PromptSecretTrust_Hint" text="حداقل سطح اعتماد (۰ تا ۱) برای فاش کردن رازها، مثل نقاط ضعف و اتحادها. هرچه بیشتر باشد، NPC رازدارتر می‌شود." />
+    <string id="AIInfluence_PromptEnableQuests" text="هوش مصنوعی مأموریت ایجاد کند" />
+    <string id="AIInfluence_PromptEnableQuests_Hint" text="اگر روشن باشد، هوش مصنوعی می‌تواند برای بازیکن مأموریت بسازد و دستورالعمل‌های ساخت، تکمیل و شکست مأموریت را می‌بیند. خاموش کردنش اندازه پرامپت را کاهش می‌دهد." />
+    <string id="AIInfluence_PromptUseAsterisks" text="استفاده از ستاره برای توصیف کنش‌ها" />
+    <string id="AIInfluence_PromptUseAsterisks_Hint" text="به NPC اجازه می‌دهد با *ستاره* کنش‌ها و محیط را توصیف کند (مثلاً *سوار بر اسب به مردی که نزدیک می‌شود نگاه می‌کنم*). اگر خاموش باشد، پاسخ‌ها فقط گفت‌وگو هستند و توصیفی ندارند." />
+    <string id="AIInfluence_EnableConversationGestures" text="ژست و حالت چهره" />
+    <string id="AIInfluence_EnableConversationGestures_Hint" text="NPCها برای هر جمله خودشان حالت چهره و ژست انتخاب می‌کنند (سر تکان دادن، شانه بالا انداختن، توضیح دادن، اشاره کردن، تهدید کردن، سلام کردن و...) و بازی آن را اجرا می‌کند: در گفت‌وگوی روی نقشه، پنجره مکالمه و گفت‌وگوهای شهر و میخانه. حتی بدون صدا هم کار می‌کند. اگر خاموش باشد، این اطلاعات درخواست نمی‌شود و NPCها در حالت عادی می‌ایستند. پیش‌فرض: روشن." />
+    <string id="AIInfluence_PromptLieStrictness" text="سخت‌گیری در تشخیص دروغ" />
+    <string id="AIInfluence_PromptLieStrictness_Hint" text="NPCها با چه سخت‌گیری‌ای دروغ را تشخیص بدهند (۰ تا ۱)؛ مقدار بالاتر یعنی بدگمان‌تر. هر شخصیت ساده‌لوحی مخصوص خودش را دارد که هوش مصنوعی هنگام ساخت شخصیت تعیین می‌کند و سخت‌گیری او را مشخص می‌کند؛ این مقدار فقط تا زمانی اعمال می‌شود که برای شخصیت مقدار اختصاصی وجود نداشته باشد." />
+    <string id="AIInfluence_PromptMinResponseLength" text="حداقل طول پاسخ (پنجره گفت‌وگو)" />
+    <string id="AIInfluence_PromptMinResponseLength_Hint" text="کوتاه‌ترین پاسخی که از هوش مصنوعی برای NPC در پنجره گفت‌وگو و هنگام شروع خودجوش مکالمه درخواست می‌شود (۰ تا ۱۰۰۰ نویسه). نامه‌ها تنظیم جداگانه‌ای دارند: ابتکار عمل NPC ← نامه‌های NPC و درخواست گفت‌وگو." />
+    <string id="AIInfluence_PromptMaxResponseLength" text="حداکثر طول پاسخ (پنجره گفت‌وگو)" />
+    <string id="AIInfluence_PromptMaxResponseLength_Hint" text="بلندترین پاسخی که از هوش مصنوعی برای NPC در پنجره گفت‌وگو و هنگام شروع خودجوش مکالمه درخواست می‌شود (۰ تا ۱۰۰۰ نویسه). نامه‌ها تنظیم جداگانه‌ای دارند. اگر حداقل از حداکثر بیشتر باشد، مقدار حداکثر در نظر گرفته می‌شود." />
+    <string id="AIInfluence_PromptGroupMinResponseLength" text="حداقل طول جمله (گفت‌وگوی گروهی)" />
+    <string id="AIInfluence_PromptGroupMinResponseLength_Hint" text="کوتاه‌ترین جمله‌ای که از هوش مصنوعی در گفت‌وگوهای گروهی درخواست می‌شود؛ چه گفتار صوتی یا STT در گروه باشد و چه پاسخ NPCها به یکدیگر (۰ تا ۳۰۰ نویسه)." />
+    <string id="AIInfluence_PromptGroupMaxResponseLength" text="حداکثر طول جمله (گفت‌وگوی گروهی)" />
+    <string id="AIInfluence_PromptGroupMaxResponseLength_Hint" text="بلندترین جمله‌ای که از هوش مصنوعی در گفت‌وگوهای گروهی درخواست می‌شود؛ چه گفتار صوتی یا STT در گروه باشد و چه پاسخ NPCها به یکدیگر (۰ تا ۳۰۰ نویسه). اگر حداقل از حداکثر بیشتر باشد، مقدار حداکثر اعمال می‌شود." />
+    <string id="AIInfluence_PromptIncludeFriends" text="گنجاندن دوستان NPC" />
+    <string id="AIInfluence_PromptIncludeFriends_Hint" text="فهرست دوستان NPC را در پرامپت قرار می‌دهد. خاموش کردنش اندازه پرامپت را کاهش می‌دهد." />
+    <string id="AIInfluence_PromptMaxFriends" text="حداکثر تعداد دوستان" />
+    <string id="AIInfluence_PromptMaxFriends_Hint" text="بیشترین تعداد دوستان NPC که در پرامپت قرار می‌گیرند (۱ تا ۵۰). اندازه فهرست دوستان را محدود می‌کند." />
+    <string id="AIInfluence_PromptMaxEnemies" text="حداکثر تعداد دشمنان" />
+    <string id="AIInfluence_PromptMaxEnemies_Hint" text="بیشترین تعداد دشمنان NPC که در پرامپت قرار می‌گیرند (۱ تا ۵۰). اندازه فهرست دشمنان را محدود می‌کند." />
+    <string id="AIInfluence_PromptInternalThoughts" text="فعال‌سازی افکار درونی هوش مصنوعی (آزمایشی)" />
+    <string id="AIInfluence_PromptInternalThoughts_Hint" text="قابلیت آزمایشی: هوش مصنوعی پیش از پاسخ دادن، انگیزه‌ها، احساسات و کشمکش‌های درونی شخصیت را تحلیل می‌کند. این کار نقش‌آفرینی عمیق‌تر و ظریف‌تری ایجاد می‌کند، اما ممکن است زمان پاسخ را ۱۰ تا ۳۰ درصد افزایش دهد. افکار درونی هوش مصنوعی برای اشکال‌زدایی در گزارش ثبت می‌شوند، اما به بازیکن نمایش داده نمی‌شوند." />
+    <string id="AIInfluence_UseAdvancedTrust" text="استفاده از سامانه پیشرفته اعتماد" />
+    <string id="AIInfluence_UseAdvancedTrust_Hint" text="محاسبه پیشرفته اعتماد را فعال می‌کند (بر اساس رابطه‌ها، تعامل‌ها، آشنایی و دروغ). اگر خاموش باشد، میزان اعتماد برابر با رابطه است." />
+    <string id="AIInfluence_InteractionTrustBonus" text="پاداش اعتماد برای هر تعامل" />
+    <string id="AIInfluence_InteractionTrustBonus_Hint" text="مقدار اعتمادی که در حالت پیشرفته با هر تعامل با NPC به دست می‌آید (۰٫۰۱ تا ۰٫۰۳)." />
+    <string id="AIInfluence_FamiliarityTrustBonus" text="پاداش اعتماد برای آشنایی" />
+    <string id="AIInfluence_FamiliarityTrustBonus_Hint" text="در حالت پیشرفته، اگر NPC هویت بازیکن را بشناسد، این مقدار به اعتماد اضافه می‌شود (۰٫۰ تا ۰٫۲)." />
+    <string id="AIInfluence_MinLieTrustPenalty" text="حداقل جریمه اعتماد برای دروغ" />
+    <string id="AIInfluence_MinLieTrustPenalty_Hint" text="حداقل میزان کاهش اعتماد هنگام لو رفتن دروغ در حالت پیشرفته (۰٫۰۵ تا ۰٫۱)." />
+    <string id="AIInfluence_MaxLieTrustPenalty" text="حداکثر جریمه اعتماد برای دروغ" />
+    <string id="AIInfluence_MaxLieTrustPenalty_Hint" text="حداکثر میزان کاهش اعتماد هنگام لو رفتن دروغ در حالت پیشرفته (۰٫۱ تا ۰٫۲)." />
+    <string id="AIInfluence_MinLieRelationPenalty" text="حداقل جریمه رابطه برای دروغ" />
+    <string id="AIInfluence_MinLieRelationPenalty_Hint" text="حداقل میزان کاهش رابطه هنگام لو رفتن دروغ (۱ تا ۵)." />
+    <string id="AIInfluence_MaxLieRelationPenalty" text="حداکثر جریمه رابطه برای دروغ" />
+    <string id="AIInfluence_MaxLieRelationPenalty_Hint" text="حداکثر میزان کاهش رابطه هنگام لو رفتن دروغ (۵ تا ۱۰)." />
+    <string id="AIInfluence_AIError" text="{npcName} ساکت مانده و انگار در فکر فرو رفته است. بعداً دوباره امتحان کنید." />
+    <string id="AIInfluence_TextInputTitle" text="گفت‌وگوی AI Influence" />
+    <string id="AIInfluence_TextInputSend" text="گفتن" />
+    <string id="AIInfluence_TextInputCancel" text="لغو" />
+    <string id="AIInfluence_NPCReady" text="{npcName} آماده پاسخ دادن است." />
+    <string id="AIInfluence_CombatError" text="{npcName} برای نبرد آماده می‌شود، اما مشکلی پیش آمده!" />
+    <string id="AIInfluence_ConflictError" text="به نظر می‌رسد {npcName} نگران شده است." />
+    <string id="AIInfluence_RelationImproved" text="رابطه‌ات با {npcName} بهتر شد." />
+    <string id="AIInfluence_RelationWorsened" text="رابطه‌ات با {npcName} بدتر شد." />
+    <string id="AIInfluence_RelationReduced" text="رابطه‌ات با {npcName} به‌خاطر شک به دروغگویی بدتر شد." />
+    <string id="AIInfluence_RelationWorsenedCombat" text="رابطه‌ات با {npcName} به‌خاطر درگیری به‌شدت بدتر شد." />
+    <string id="AIInfluence_NPCRelationImprovedDirected" text="رابطه {npcName} با {otherNpcName} بهتر شد." />
+    <string id="AIInfluence_NPCRelationWorsenedDirected" text="رابطه {npcName} با {otherNpcName} بدتر شد." />
+    <string id="AIInfluence_NPCRelationWorsenedLieDirected" text="رابطه {npcName} با {otherNpcName} به‌خاطر شک به دروغگویی بدتر شد." />
+    <string id="AIInfluence_DefaultResponse" text="الان حرفی برای گفتن ندارم." />
+    <string id="AIInfluence_PlayerStart" text="گفت‌وگو [AI Influence]" />
+    <string id="AIInfluence_NPCResponse" text="گوش می‌کنم." />
+    <string id="AIInfluence_PlayerThink" text="گفت‌وگو" />
+    <string id="AIInfluence_PlayerThinkWithSceneImage" text="گفت‌وگو با ساخت تصویر صحنه" />
+    <string id="AIInfluence_PlayerThinkWithSceneVideo" text="گفت‌وگو با ساخت ویدئوی صحنه" />
+    <string id="AIInfluence_DialogueVideoStarted" text="ویدئوی صحنه در حال ساخته شدن است. ممکن است دو دقیقه یا بیشتر طول بکشد." />
+    <string id="AIInfluence_DialogueVideoFailed" text="ویدئوی صحنه ساخته نشد: {REASON}" />
+    <string id="AIInfluence_TestFollow" text="[آزمایش] دنبال کردن بازیکن" />
+    <string id="AIInfluence_TestStopFollow" text="[آزمایش] توقف دنبال کردن" />
+    <string id="AIInfluence_TestActionResult" text="[آزمایش] فرمان اجرا شد. گزارش‌ها را بررسی کنید." />
+    <string id="AIInfluence_TestFollowFailed" text="[آزمایش] تغییر وضعیت دنبال کردن {NPC_NAME} انجام نشد. گزارش‌ها را بررسی کنید." />
+    <string id="AIInfluence_PlayerExit" text="بازگشت" />
+    <string id="AIInfluence_EndConversation" text="..." />
+    <string id="AIInfluence_NPCProcessing" text="(پیام را بفرستید و منتظر پاسخ NPC بمانید)" />
+    <string id="AIInfluence_PlayerAsk" text="دیدن پاسخ NPC" />
+    <string id="AIInfluence_NPCContinue" text="..." />
+    <string id="HermitEasterEgg_PlayerStart" text="پرسیدن یک سؤال عمیق از گوشه‌نشین [AI Influence]" />
+    <string id="HermitEasterEgg_NPCListening" text="پیرمرد یک چشمش را کمی باز می‌کند. «بگو، ای رهگذر. کوه همه‌چیز را می‌شنود.»" />
+    <string id="HermitEasterEgg_DynamicResponse" text="{DYNAMIC_HERMIT_RESPONSE}" />
+    <string id="HermitEasterEgg_DefaultResponse" text="گوشه‌نشین در سکوت به شما خیره می‌شود." />
+    <string id="HermitEasterEgg_InputTitle" text="حرفت را به گوشه‌نشین بگو:" />
+    <string id="HermitEasterEgg_InputDesc" text="پیرمرد در سکوت منتظر است." />
+    <string id="HermitEasterEgg_PlayerSilent" text="سکوت می‌کنی. باد به‌جای تو پاسخ می‌دهد." />
+    <string id="HermitEasterEgg_AIError" text="صدای گوشه‌نشین در مه کوهستان گم می‌شود. بعداً دوباره امتحان کن." />
+    <string id="HermitEasterEgg_ModDisabled" text="گوشه‌نشین فقط زیر لب وزوز می‌کند و چیزی نمی‌گوید." />
+    <string id="HermitEasterEgg_PlayerAsk" text="دیدن پاسخ گوشه‌نشین" />
+    <string id="HermitEasterEgg_NPCReady" text="گوشه‌نشین آماده پاسخ دادن است." />
+    <string id="AIInfluence_Group_Romance" text="تنظیمات رابطه عاشقانه" />
+    <string id="AIInfluence_FemaleNPCRomanceInitiative" text="پیش‌قدم شدن NPCهای زن در روابط عاشقانه" />
+    <string id="AIInfluence_FemaleNPCRomanceInitiative_Hint" text="احتمال (۰ تا ۱) اینکه NPCهای زن با بازیکن مرد برای شروع رابطه عاشقانه پیش‌قدم شوند." />
+    <string id="AIInfluence_MaleNPCRomanceInitiative" text="پیش‌قدم شدن NPCهای مرد در روابط عاشقانه" />
+    <string id="AIInfluence_MaleNPCRomanceInitiative_Hint" text="احتمال (۰ تا ۱) اینکه NPCهای مرد با بازیکن زن برای شروع رابطه عاشقانه پیش‌قدم شوند." />
+    <string id="AIInfluence_MinRomanceChange" text="حداقل تغییر میزان علاقه عاشقانه" />
+    <string id="AIInfluence_MinRomanceChange_Hint" text="حداقل تغییری که پس از تعامل عاشقانه موفق در میزان علاقه ایجاد می‌شود." />
+    <string id="AIInfluence_MaxRomanceChange" text="حداکثر تغییر میزان علاقه عاشقانه" />
+    <string id="AIInfluence_MaxRomanceChange_Hint" text="حداکثر تغییری که پس از تعامل عاشقانه موفق در میزان علاقه ایجاد می‌شود." />
+    <string id="AIInfluence_RomanceDecayDays" text="روزهای لازم تا کاهش علاقه عاشقانه" />
+    <string id="AIInfluence_RomanceDecayDays_Hint" text="تعداد روزهایی که اگر تعامل عاشقانه‌ای رخ ندهد، پس از آن میزان علاقه شروع به کاهش می‌کند." />
+    <string id="AIInfluence_RomanceDecayAmount" text="مقدار کاهش علاقه عاشقانه" />
+    <string id="AIInfluence_RomanceDecayAmount_Hint" text="تعداد امتیازهایی که پس از پایان دوره انتظار، هر روز از میزان علاقه کم می‌شود." />
+    <string id="AIInfluence_MinRomanceToAcceptMarriage" text="حداقل علاقه برای پذیرفتن ازدواج" />
+    <string id="AIInfluence_MinRomanceToAcceptMarriage_Hint" text="حداقل میزان علاقه عاشقانه (۰ تا ۱۰۰) که NPC برای پذیرفتن پیشنهاد ازدواج بازیکن به آن نیاز دارد. اگر علاقه از این حد کمتر باشد، NPC پیشنهاد را رد می‌کند." />
+    <string id="AIInfluence_AllowRomanceWithMarried" text="اجازه رابطه عاشقانه با افراد متأهل" />
+    <string id="AIInfluence_AllowRomanceWithMarried_Hint" text="اجازه تعامل عاشقانه با شخصیت‌های متأهل را می‌دهد (بازیکن یا NPC می‌تواند متأهل باشد). توجه: ممکن است به خیانت و طلاق منجر شود." />
+    <string id="AIInfluence_IntimacyConceptionChance" text="احتمال بارداری در تعامل صمیمانه" />
+    <string id="AIInfluence_IntimacyConceptionChance_Hint" text="احتمال (۰ تا ۱) باردار شدن در جریان تعامل‌های صمیمانه نقش‌آفرینی. پیش‌فرض: ۰٫۱۵ (۱۵٪)." />
+    <string id="AIInfluence_IntimacyRomanceIncrease" text="افزایش علاقه پس از تعامل صمیمانه" />
+    <string id="AIInfluence_IntimacyRomanceIncrease_Hint" text="تعداد امتیازهایی که پس از تعامل صمیمانه به میزان علاقه اضافه می‌شود. پیش‌فرض: ۱۵٫۰. حداکثر میزان علاقه: ۱۰۰." />
+    <string id="AIInfluence_IntimacyOccurred" text="لحظه‌ای صمیمانه با {npcName} داشتی." />
+    <string id="AIInfluence_DisableVanillaPlayerPregnancy" text="غیرفعال کردن بارداری خودکار زوج بازیکن در بازی اصلی" />
+    <string id="AIInfluence_DisableVanillaPlayerPregnancy_Hint" text="بارداری خودکار روزانه بازیکن و همسرش را، فارغ از جنسیت بازیکن، غیرفعال می‌کند. بارداری از طریق تعامل صمیمانه AI Influence، بارداری‌های فعلی و زوج‌های دیگر NPCها تحت تأثیر قرار نمی‌گیرند. پیش‌فرض: خاموش." />
+    <string id="AIInfluence_PregnancyAwarenessMinDays" text="حداقل روزها تا آگاه شدن از بارداری" />
+    <string id="AIInfluence_PregnancyAwarenessMinDays_Hint" text="حداقل تعداد روزهای داخل بازی پس از بارداری که باید بگذرد تا NPC از بارداری باخبر شود. برای هر بارداری جدید، یک‌بار عددی بین دو حد انتخاب می‌شود. پیش‌فرض: ۷. اگر حدها جابه‌جا وارد شوند، خودکار مرتب می‌شوند." />
+    <string id="AIInfluence_PregnancyAwarenessMaxDays" text="حداکثر روزها تا آگاه شدن از بارداری" />
+    <string id="AIInfluence_PregnancyAwarenessMaxDays_Hint" text="حداکثر تعداد روزهای داخل بازی پس از بارداری که باید بگذرد تا NPC از بارداری باخبر شود. برای هر بارداری جدید، یک‌بار عددی بین دو حد انتخاب می‌شود. پیش‌فرض: ۱۱. اگر حدها جابه‌جا وارد شوند، خودکار مرتب می‌شوند." />
+    <string id="AIInfluence_Group_InfoLogic" text="خبرها و اطلاعات" />
+    <string id="AIInfluence_CompanionAutoRecognize" text="همراهان بازیکن را خودکار می‌شناسند" />
+    <string id="AIInfluence_CompanionAutoRecognize_Hint" text="اگر NPC یکی از همراهان شما باشد، به‌طور خودکار شما را می‌شناسد." />
+    <string id="AIInfluence_KingdomAutoRecognize" text="اعضای پادشاهی بازیکن را خودکار می‌شناسند" />
+    <string id="AIInfluence_KingdomAutoRecognize_Hint" text="اگر فرمانروای پادشاهی باشید، همه NPCهای آن پادشاهی به‌طور خودکار شما را می‌شناسند." />
+    <string id="AIInfluence_ClanTierAutoRecognize" text="شناخت خودکار بر اساس سطح خاندان" />
+    <string id="AIInfluence_ClanTierAutoRecognize_Hint" text="NPCها بر اساس سطح خاندان شما شانس دارند که شما را بشناسند." />
+    <string id="AIInfluence_ClanTierThreshold" text="حداقل سطح خاندان برای شناخته شدن" />
+    <string id="AIInfluence_ClanTierThreshold_Hint" text="حداقل سطح خاندان برای اینکه NPCها شانس شناختن شما را داشته باشند. پیش‌فرض: ۳." />
+    <string id="AIInfluence_ClanTierRecognitionChance" text="شانس شناخته شدن بر اساس سطح خاندان" />
+    <string id="AIInfluence_ClanTierRecognitionChance_Hint" text="احتمال درصدی اینکه NPCها بر اساس سطح خاندان شما را بشناسند. پیش‌فرض: ۲۵٪." />
+    <string id="AIInfluence_RealisticInfoSpread" text="پخش واقع‌گرایانه اطلاعات" />
+    <string id="AIInfluence_RealisticInfoSpread_Hint" text="پخش واقع‌گرایانه اطلاعات را فعال می‌کند: NPCها فقط بر اساس فاصله، جایگاه اجتماعی و رابطه‌ها از رویدادها باخبر می‌شوند. اگر خاموش باشد، رفتار کلاسیک فعال می‌شود و همه NPCها از همه‌چیز خبر دارند." />
+    <string id="AIInfluence_LocalNewsDistance" text="فاصله انتشار خبرهای محلی" />
+    <string id="AIInfluence_LocalNewsDistance_Hint" text="حداکثر فاصله برای رویدادهای محلی (مسابقات، عروسی‌ها و مرگ‌ها). پیش‌فرض: ۱۵ واحد." />
+    <string id="AIInfluence_RegionalNewsDistance" text="فاصله انتشار خبرهای منطقه‌ای" />
+    <string id="AIInfluence_RegionalNewsDistance_Hint" text="حداکثر فاصله برای رویدادهای منطقه‌ای (جنگ‌ها، نبردها و سکونتگاه‌ها). پیش‌فرض: ۵۰ واحد." />
+    <string id="AIInfluence_KingdomNewsDistance" text="فاصله انتشار خبرهای پادشاهی" />
+    <string id="AIInfluence_KingdomNewsDistance_Hint" text="حداکثر فاصله برای رویدادهای مربوط به پادشاهی (قوانین و تصمیم‌های سیاسی). پیش‌فرض: ۱۵۰ واحد." />
+    <string id="AIInfluence_NobleDistanceMultiplier" text="ضریب فاصله برای اشراف‌زادگان" />
+    <string id="AIInfluence_NobleDistanceMultiplier_Hint" text="ضریب فاصله برای اشراف‌زادگان (سطح دسترسی متوسط). پیش‌فرض: ۱٫۵ برابر." />
+    <string id="AIInfluence_RoyalDistanceMultiplier" text="ضریب فاصله برای پادشاهان" />
+    <string id="AIInfluence_RoyalDistanceMultiplier_Hint" text="ضریب فاصله برای پادشاهان و سران خاندان‌ها (سطح دسترسی بالا). پیش‌فرض: ۲ برابر." />
+    <string id="AIInfluence_RelationshipThreshold" text="آستانه رابطه" />
   </strings>
 </base>
