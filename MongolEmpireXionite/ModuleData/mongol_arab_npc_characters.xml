@@ -650,7 +650,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="musician_salihid" default_group="Infantry" is_hero="false" name="{=zfCoeglY}Musician" occupation="Musician" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="musician_salihid" default_group="Infantry" is_hero="false" name="{=zfCoeglY}نوازنده" occupation="Musician" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -678,7 +678,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="preacher_notary_salihid" default_group="Infantry" name="{=bLMGbLF8}Preacher Notary" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="preacher_notary_salihid" default_group="Infantry" name="{=bLMGbLF8}روحانی" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -761,7 +761,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="prison_guard_salihid" default_group="Infantry" level="4" culture="Culture.arab" occupation="PrisonGuard" name="{=XgjXfmM1}Prison Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="prison_guard_salihid" default_group="Infantry" level="4" culture="Culture.arab" occupation="PrisonGuard" name="{=XgjXfmM1}زندانبان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid" />
 	</face>
@@ -790,7 +790,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="ransom_broker_salihid" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}Ransom Broker" occupation="RansomBroker" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="ransom_broker_salihid" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}دلال فدیه" occupation="RansomBroker" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -817,7 +817,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="rural_notable_notary_salihid" default_group="Infantry" name="{=AlmaRAib}Rural Notable Notary" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="rural_notable_notary_salihid" default_group="Infantry" name="{=AlmaRAib}ریش‌سفید روستا" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -900,7 +900,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="shop_worker_salihid" default_group="Infantry" name="{=275LD0Gh}Shop Worker" occupation="ShopWorker" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="shop_worker_salihid" default_group="Infantry" name="{=275LD0Gh}مغازه‌دار" occupation="ShopWorker" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -932,7 +932,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_notable_salihid_0b" name="{=!}{FIRSTNAME} the Broker" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" occupation="Merchant" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_0b" name="{=!}{FIRSTNAME} دلال" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" occupation="Merchant" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_be_persian_fighter" /></face>
 	
@@ -946,7 +946,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_notable_salihid_1" name="{=!}{FIRSTNAME} the Warehouser" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_vlandia_1" occupation="Merchant">
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_1" name="{=!}{FIRSTNAME} انباردار" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_vlandia_1" occupation="Merchant">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_f_be_arabic_woman" /></face>
 	
@@ -960,7 +960,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_notable_salihid_1b" name="{=!}{FIRSTNAME} the Heiress" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_vlandia_1b" occupation="Merchant">
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_1b" name="{=!}{FIRSTNAME} وارث" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_vlandia_1b" occupation="Merchant">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_f_be_persian_woman" /></face>
 	
@@ -975,7 +975,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_notable_salihid_1c" name="{=!}{FIRSTNAME} the Wineseller" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_1c" name="{=!}{FIRSTNAME} شراب‌فروش" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_be_roman_fighter" /></face>
 	
@@ -991,7 +991,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_notable_salihid_2" name="{=!}Puritan male preacher" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_vlandia_2" occupation="Preacher">
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_2" name="{=!}واعظ مرد سخت‌گیر" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_vlandia_2" occupation="Preacher">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid" /></face>
 	
@@ -1005,7 +1005,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_notable_salihid_2b" name="{=!}{FIRSTNAME} the Silkseller" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_2b" name="{=!}{FIRSTNAME} ابریشم‌فروش" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_f_be_roman_woman" /></face>
 	
@@ -1020,7 +1020,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_notable_salihid_3" name="{=!}Rebellious female preacher" voice="earnest" is_template="true" default_group="Infantry" is_female="true" culture="Culture.arab" skill_template="SkillSet.spc_notable_vlandia_3" occupation="Preacher">
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_3" name="{=!}واعظ زن شورشی" voice="earnest" is_template="true" default_group="Infantry" is_female="true" culture="Culture.arab" skill_template="SkillSet.spc_notable_vlandia_3" occupation="Preacher">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid" /></face>
 	
@@ -1034,7 +1034,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_notable_salihid_4" name="{=!}Female preacher" voice="softspoken" is_template="true" default_group="Infantry" is_female="true" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Preacher">
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_4" name="{=!}واعظ زن" voice="softspoken" is_template="true" default_group="Infantry" is_female="true" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Preacher">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_misri_roman" /></face>
 	
@@ -1047,7 +1047,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_notable_salihid_merchant_1" name="{=!}{FIRSTNAME} the Cautious Merchant" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+</NPCCharacter><NPCCharacter id="spc_notable_salihid_merchant_1" name="{=!}{FIRSTNAME} بازرگان محتاط" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran" /></face>
 	
@@ -1059,7 +1059,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_artisan_1" name="{=!}{FIRSTNAME} the Rebellious Artisan" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+</NPCCharacter><NPCCharacter id="spc_salihid_artisan_1" name="{=!}{FIRSTNAME} پیشه‌ور شورشی" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_misri_roman" /></face>
 	
@@ -1073,7 +1073,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_artisan_2" name="{=!}{FIRSTNAME} the Conservative Artisan" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+</NPCCharacter><NPCCharacter id="spc_salihid_artisan_2" name="{=!}{FIRSTNAME} پیشه‌ور سنت‌گرا" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_misri_local" /></face>
 	
@@ -1087,7 +1087,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_artisan_3" name="{=!}{FIRSTNAME} the Devious Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+</NPCCharacter><NPCCharacter id="spc_salihid_artisan_3" name="{=!}{FIRSTNAME} پیشه‌ور حیله‌گر" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_berber_roman" /></face>
 	
@@ -1101,7 +1101,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_gangleader_1" name="{=!}Standard male gang leader" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_gangleader_1" occupation="GangLeader">
+</NPCCharacter><NPCCharacter id="spc_salihid_gangleader_1" name="{=!}سردستهٔ مرد اوباش" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_gangleader_1" occupation="GangLeader">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_berber_local" /></face>
 	
@@ -1113,7 +1113,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_gangleader_2" name="{=!}Female gang leader" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_gangleader_2" occupation="GangLeader">
+</NPCCharacter><NPCCharacter id="spc_salihid_gangleader_2" name="{=!}سردستهٔ زن اوباش" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_gangleader_2" occupation="GangLeader">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_berber_roman" /></face>
 	
@@ -1125,7 +1125,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_gangleader_3" name="{=!}Male gang leader" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_gangleader_3" occupation="GangLeader">
+</NPCCharacter><NPCCharacter id="spc_salihid_gangleader_3" name="{=!}سردستهٔ مرد اوباش" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_gangleader_3" occupation="GangLeader">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_afriqi_roman" /></face>
 	
@@ -1140,7 +1140,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_headman_1" name="{=!}{FIRSTNAME} the Rebellious Headman" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_headman_1" occupation="Headman">
+</NPCCharacter><NPCCharacter id="spc_salihid_headman_1" name="{=!}{FIRSTNAME} کدخدای شورشی" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_headman_1" occupation="Headman">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_be_arabic_fighter" /></face>
 	
@@ -1153,7 +1153,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_headman_2" name="{=!}{FIRSTNAME} the Conservative Headman" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_headman_2" occupation="Headman">
+</NPCCharacter><NPCCharacter id="spc_salihid_headman_2" name="{=!}{FIRSTNAME} کدخدای سنت‌گرا" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_headman_2" occupation="Headman">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_be_persian_fighter" /></face>
 	
@@ -1166,7 +1166,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_headman_3" name="{=!}{FIRSTNAME} the Devious Headman" voice="softspoken" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_headman_3" occupation="Headman">
+</NPCCharacter><NPCCharacter id="spc_salihid_headman_3" name="{=!}{FIRSTNAME} کدخدای حیله‌گر" voice="softspoken" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_vlandia_headman_3" occupation="Headman">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_be_roman_fighter" /></face>
 	
@@ -1242,7 +1242,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_boots" />
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_rural_notable_1" name="{=!}{FIRSTNAME} the Crafty Elder" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="RuralNotable">
+</NPCCharacter><NPCCharacter id="spc_salihid_rural_notable_1" name="{=!}{FIRSTNAME} ریش‌سفید مکار" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="RuralNotable">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_misri_roman" /></face>
 	
@@ -1253,7 +1253,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_salihid_rural_notable_2" name="{=!}{FIRSTNAME} the Proud Elder" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="RuralNotable">
+</NPCCharacter><NPCCharacter id="spc_salihid_rural_notable_2" name="{=!}{FIRSTNAME} ریش‌سفید مغرور" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.arab" skill_template="SkillSet.spc_notable_empire_0" occupation="RuralNotable">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_misri_local" /></face>
 	
@@ -1265,7 +1265,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_0" name="{=XuxARPTM}{FIRSTNAME} Bitterdraught" voice="earnest" age="29" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_0_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_0" name="{=XuxARPTM}{FIRSTNAME} تلخ‌نوش" voice="earnest" age="29" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_0_skills">
 	<face>
 		<BodyProperties version="4" key="0013DC0E400032CF3A38580C9933054AC185AD637554DFA48FA94FB67BD58369009456030974C8950000000000000000000000000000000000000000633C3142" /></face>
 	
@@ -1279,7 +1279,7 @@
 		<EquipmentSet id="arab_wanderer" />
 		<EquipmentSet id="arab_companion" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_1" name="{=ntkipfCV}{FIRSTNAME} the Loud" voice="earnest" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_1_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_1" name="{=ntkipfCV}{FIRSTNAME} پرسر‌وصدا" voice="earnest" age="21" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_1_skills">
 	<face>
 		<BodyProperties version="4" key="0010B80D0F0010837F76648F6799F00379F0866254C690F3C4B64F398C95A03704E776460E70007400000000000000000000000000000000000000003BDC4002" /></face>
 	
@@ -1293,7 +1293,7 @@
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 		<EquipmentSet id="arab_companion" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_10" name="{=6CAbkgS4}{FIRSTNAME} the Wainwright" voice="ironic" age="21" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_10_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_10" name="{=6CAbkgS4}{FIRSTNAME} ارابه‌ساز" voice="ironic" age="21" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_10_skills">
 	<face>
 		<BodyProperties version="4" key="0026B00FD1B41001FE7A58AAB781489029F27B4A857690009D4EBBC47FBDE5AB0090360209B431C20000000000000000000000000000000000000000712C9144" /></face>
 	
@@ -1308,7 +1308,7 @@
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 		<EquipmentSet id="arab_companion" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_2" name="{=7lg12a57}{FIRSTNAME} the Brave" voice="earnest" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_2_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_2" name="{=7lg12a57}{FIRSTNAME} دلیر" voice="earnest" age="18" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_2_skills">
 	<face>
 		<BodyProperties version="4" key="0029600FC0FC12C2C937973875C9BA582748889E22C597B85BA968A29CC31A63030FF63500523A8800000000000000000000000000000000000000001C047044" /></face>
 	
@@ -1321,7 +1321,7 @@
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 		<EquipmentSet id="arab_companion" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_3" name="{=ZCc3VFat}{FIRSTNAME} the Grizzled" voice="curt" age="27" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_3_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_3" name="{=ZCc3VFat}{FIRSTNAME} کارکشته" voice="curt" age="27" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_3_skills">
 	<face>
 		<BodyProperties version="4" key="00265C0540883002288667090F1070FB993B8AB1B9AA805277FF404D84F9A31000EF18020E88F6990E000000000000000000000050F870820000000007E030C2" /></face>
 	
@@ -1334,7 +1334,7 @@
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 		<EquipmentSet id="arab_companion" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_4" name="{=8o5SDCCJ}{FIRSTNAME} the Shark" voice="ironic" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_4_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_4" name="{=8o5SDCCJ}{FIRSTNAME} کوسه" voice="ironic" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_4_skills">
 	<face>
 		<BodyProperties version="4" key="000DC00F002C06088883B389F486AB47BB96B1477C4C69697A92AD668B62778600B786030B5997AA0000000000000000000000000000000000000000416C9102" /></face>
 	
@@ -1348,7 +1348,7 @@
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 		<EquipmentSet id="arab_companion" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_5" name="{=WvwWX4me}{FIRSTNAME} Barrelchest" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_5_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_5" name="{=WvwWX4me}{FIRSTNAME} سینه‌ستبر" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_5_skills">
 	<face>
 		<BodyProperties version="4" key="0029B40FCFE43399089F8C00997FF08A6885A9A3B920B9FF2CC8CFC75A518132004DF60304B9576C0000000000000000000000000000000000000000468C40C4" /></face>
 	
@@ -1362,7 +1362,7 @@
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 		<EquipmentSet id="arab_companion" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_6" name="{=OArAImbM}{FIRSTNAME} of the Hills" voice="curt" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_6_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_6" name="{=OArAImbM}{FIRSTNAME} کوهستانی" voice="curt" age="24" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_6_skills">
 	<face>
 		<BodyProperties version="4" key="0010B00980001A1497466A46CBA4712C38C5B6C82A28688A997ADA8579656ABA00934603093A3755000000000000000000000000000000000000000053242102" /></face>
 	
@@ -1375,7 +1375,7 @@
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 		<EquipmentSet id="arab_companion" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_7" name="{=zoaTZMm7}{FIRSTNAME} the Huntress" voice="ironic" age="21" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_7_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_7" name="{=zoaTZMm7}{FIRSTNAME} شکارچی" voice="ironic" age="21" is_female="true" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_7_skills">
 	<face>
 		<BodyProperties version="4" key="000D68081F002007D96D19A9C67A29C25BA9B1797B558A77299DA1AB8BB64E8A0094F60309A8AEFE0000000000000000000000000000000000000000533C1002" /></face>
 	
@@ -1390,7 +1390,7 @@
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 		<EquipmentSet id="arab_companion" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_8" name="{=hrMatilh}{FIRSTNAME} the Smith" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_female="false" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_8_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_8" name="{=hrMatilh}{FIRSTNAME} آهنگر" voice="softspoken" age="20" default_group="Infantry" is_template="true" is_female="false" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_8_skills">
 	<face>
 		<BodyProperties version="4" key="000B000B40000000700000000006080003000000000000080000000008070000000667A406000000000000000000000000000000000000000000000000F00000" /></face>
 	
@@ -1406,7 +1406,7 @@
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 		<EquipmentSet id="arab_companion" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_9" name="{=7apnGFz7}{FIRSTNAME} the Black" voice="ironic" age="20" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_9_skills">
+</NPCCharacter><NPCCharacter id="spc_wanderer_salihid_9" name="{=7apnGFz7}{FIRSTNAME} سیاه‌پوش" voice="ironic" age="20" default_group="Infantry" is_template="true" is_female="true" is_hero="false" culture="Culture.arab" occupation="Wanderer" skill_template="SkillSet.spc_wanderer_vlandia_9_skills">
 	<face>
 		<BodyProperties version="4" key="0020A00D9400001563A558A937987897796414B9576A739689BE54A7A878622D00547603056879A70000000000000000000000004AFC408600000000209C10C3" /></face>
 	
@@ -1421,7 +1421,7 @@
 		<EquipmentSet id="arab_companion_civ" civilian="true" />
 		<EquipmentSet id="arab_companion" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="tavern_wench_salihid" default_group="Infantry" name="{=z6RMWTaA}Tavern Maid" is_female="true" is_hero="false" occupation="TavernWench" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="tavern_wench_salihid" default_group="Infantry" name="{=z6RMWTaA}خدمتکار میخانه" is_female="true" is_hero="false" occupation="TavernWench" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid" />
 	</face>
@@ -1457,7 +1457,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="taverngamehost_salihid" default_group="Infantry" is_hero="false" name="{=twCIejxn}Game Host" occupation="TavernGameHost" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="taverngamehost_salihid" default_group="Infantry" is_hero="false" name="{=twCIejxn}گردانندهٔ بازی" occupation="TavernGameHost" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -1483,7 +1483,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="tavernkeeper_salihid" default_group="Infantry" is_hero="false" name="{=CsjtWt1g}Tavern Keeper" occupation="Tavernkeeper" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="tavernkeeper_salihid" default_group="Infantry" is_hero="false" name="{=CsjtWt1g}میخانه‌دار" occupation="Tavernkeeper" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -1506,7 +1506,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="tournament_master_salihid" default_group="Infantry" is_hero="false" occupation="ArenaMaster" culture="Culture.arab" name="{=IHKXNP9H}Tournament Master" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="tournament_master_salihid" default_group="Infantry" is_hero="false" occupation="ArenaMaster" culture="Culture.arab" name="{=IHKXNP9H}داور مسابقات" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -1519,7 +1519,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="townsman_child_salihid" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="townsman_child_salihid" name="{=malechild}کودک" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.villager_salihid" />
 	</face>
@@ -1538,7 +1538,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="salihid_bat_template_medium" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="townsman_infant_salihid" name="{=maleinfant}Infant" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="townsman_infant_salihid" name="{=maleinfant}نوزاد" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.villager_salihid" />
 	</face>
@@ -1549,7 +1549,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="salihid_bat_template_medium" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="townsman_salihid" default_group="Infantry" name="{=muu5cofb}Townsman" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="townsman_salihid" default_group="Infantry" name="{=muu5cofb}مرد شهرنشین" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_townsman_salihid" />
 	</face>
@@ -1632,7 +1632,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="townsman_teenager_salihid" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="townsman_teenager_salihid" name="{=maleteenager}نوجوان" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.villager_salihid" />
 	</face>
@@ -1651,7 +1651,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="salihid_bat_template_medium" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="townswoman_child_salihid" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="townswoman_child_salihid" name="{=femalechild}کودک" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.townswoman_salihid" />
 	</face>
@@ -1670,7 +1670,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="salihid_bat_template_medium" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="townswoman_infant_salihid" name="{=femaleinfant}Infant" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="townswoman_infant_salihid" name="{=femaleinfant}نوزاد" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.townswoman_salihid" />
 	</face>
@@ -1681,7 +1681,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="salihid_bat_template_medium" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="townswoman_salihid" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_townswoman}Townswoman" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="townswoman_salihid" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_townswoman}زن شهرنشین" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid" />
 	</face>
@@ -1746,7 +1746,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="townswoman_teenager_salihid" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="townswoman_teenager_salihid" name="{=femaleteenager}نوجوان" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.townswoman_salihid" />
 	</face>
@@ -1765,7 +1765,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="salihid_bat_template_medium" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="veteran_caravan_guard_salihid" default_group="Cavalry" level="26" name="{=arab_npc_veteran_caravan_guard}Veteran Caravan Guard" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.arab">
+</NPCCharacter><NPCCharacter id="veteran_caravan_guard_salihid" default_group="Cavalry" level="26" name="{=arab_npc_veteran_caravan_guard}نگهبان کارکشتهٔ کاروان" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid" />
 	</face>
@@ -1829,7 +1829,7 @@
 		<equipment slot="Horse" id="Item.be_eastern_horse_t2" />
 		<equipment slot="HorseHarness" id="Item.be_sas_saddle_2" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="village_woman_child_salihid" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="village_woman_child_salihid" name="{=femalechild}کودک" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.townswoman_salihid" />
 	</face>
@@ -1844,7 +1844,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="village_woman_salihid" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_peasant_woman}Peasant Woman" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="village_woman_salihid" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_peasant_woman}زن روستایی" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid" />
 	</face>
@@ -1909,7 +1909,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="village_woman_teenager_salihid" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="village_woman_teenager_salihid" name="{=femaleteenager}نوجوان" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.townswoman_salihid" />
 	</face>
@@ -1928,7 +1928,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="villager_child_salihid" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="villager_child_salihid" name="{=malechild}کودک" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.villager_salihid" />
 	</face>
@@ -1943,7 +1943,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="salihid_bat_template_medium" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="villager_salihid" default_group="Infantry" level="1" name="{=arab_npc_peasant}Peasant" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="villager_salihid" default_group="Infantry" level="1" name="{=arab_npc_peasant}روستایی" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -2084,7 +2084,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="villager_teenager_salihid" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="villager_teenager_salihid" name="{=maleteenager}نوجوان" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.villager_salihid" />
 	</face>
@@ -2211,7 +2211,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="weaponsmith_salihid" default_group="Infantry" is_hero="false" occupation="Weaponsmith" culture="Culture.arab" name="{=UaN2lfwi}Weaponsmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="weaponsmith_salihid" default_group="Infantry" is_hero="false" occupation="Weaponsmith" culture="Culture.arab" name="{=UaN2lfwi}اسلحه‌ساز" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -2566,7 +2566,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>	
-	<NPCCharacter id="be_temple_priest_arab" default_group="Infantry" name="{=BETemplePriestName}Priest" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+	<NPCCharacter id="be_temple_priest_arab" default_group="Infantry" name="{=BETemplePriestName}کاهن" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 		</face>
