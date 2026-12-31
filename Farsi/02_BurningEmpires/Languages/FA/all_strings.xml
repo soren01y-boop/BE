@@ -8,7 +8,7 @@
 
         <string id="2k7adlh7" text="در حالی که کمی تجربه کم دارید، پر از انرژی جوانی هستید و کاملا مشتاق برای سال‌های طولانی ماجراجویی پیش‌رو هستید."/>
         <string id="5MxTYApM" text="این سن مناسب برای شروع است، سال‌ها تجربه دارید و به اندازه کافی پیر هستید که مردم به شما احترام بگذارند و زیر پرچم شما جمع شوند."/>
-        <string id="aKaGaOQx" text="{CLAN_LEADER.NAME}{.o} کلان"/>
+        <string id="aKaGaOQx" text="{CLAN_LEADER.NAME}{.o} کلن"/>
         <string id="BE_CC_ParentsWantedTitle" text="والدین شما می‌خواستند شما..."/>
         <string id="BE_CULTURE_VISUAL_MAPPING_MISSING_BODY" text="Burning Empires نتوانست خانواده بصری فرهنگ '{CULTURE_ID}' را تشخیص دهد. جایگزینی بصری برای این فرهنگ غیرفعال شده است؛ شناسه فرهنگ اصلی آن به‌جای استفاده بی‌صدا از یک پس‌زمینه نامرتبطِ امپراتوری به Bannerlord ارسال می‌شود." />
         <string id="BE_CULTURE_VISUAL_MAPPING_MISSING_TITLE" text="نگاشت بصری فرهنگ موجود نیست"/>
@@ -278,9 +278,9 @@
         <string id="BEGovernmentCancel" text="لغو"/>
         <string id="BEGovernmentChangeMainstreamCulture" text="تغییر فرهنگ غالب"/>
         <string id="BEGovernmentChangeStateReligion" text="تغییر مذهب رسمی"/>
-        <string id="BEGovernmentChooseMainstreamCultureDescription" text="یک فرهنگ را برای پیشنهاد انتخاب کنید. این پیشنهاد {INFLUENCE} نفوذ هزینه دارد و توسط کلان‌های اشرافی پادشاهی تصمیم‌گیری می‌شود."/>
+        <string id="BEGovernmentChooseMainstreamCultureDescription" text="یک فرهنگ را برای پیشنهاد انتخاب کنید. این پیشنهاد {INFLUENCE} نفوذ هزینه دارد و توسط کلن‌های اشرافی پادشاهی تصمیم‌گیری می‌شود."/>
         <string id="BEGovernmentChooseMainstreamCultureTitle" text="انتخاب فرهنگ غالب"/>
-        <string id="BEGovernmentChooseStateReligionDescription" text="یک مذهب را برای پیشنهاد انتخاب کنید. این پیشنهاد {INFLUENCE} نفوذ هزینه دارد و توسط کلان‌های اشرافی پادشاهی تصمیم‌گیری می‌شود."/>
+        <string id="BEGovernmentChooseStateReligionDescription" text="یک مذهب را برای پیشنهاد انتخاب کنید. این پیشنهاد {INFLUENCE} نفوذ هزینه دارد و توسط کلن‌های اشرافی پادشاهی تصمیم‌گیری می‌شود."/>
         <string id="BEGovernmentChooseStateReligionTitle" text="انتخاب مذهب رسمی"/>
         <string id="BEGovernmentCultureBreakdown" text="تفکیک فرهنگ"/>
         <string id="BEGovernmentCultureComposition" text="جمعیت فرهنگی داخلی"/>
@@ -422,7 +422,7 @@
         <string id="BEQuestTemplateMissingGiver" text="دهنده مأموریت '{GIVER_ID}' برای مأموریت '{QUEST_ID}' نمی‌توانست بارگذاری شود. ورودی NPCCharacters XML آن را بررسی کنید."/>
         <string id="BEQuestTemplateMissingHeroParameter" text="هدف CaptureHero فاقد پارامتر heroId است."/>
         <string id="BEQuestTemplateMissingSettlementParameter" text="DefeatQuestParty فاقد settlementId برای هدف {OBJECTIVE_ID} است."/>
-        <string id="BEQuestTemplateNoBanditClan" text="هیچ کلان راهزنی برای DefeatQuestParty یافت نشد."/>
+        <string id="BEQuestTemplateNoBanditClan" text="هیچ کلن راهزنی برای DefeatQuestParty یافت نشد."/>
         <string id="BEQuestTemplateNoPoachersVillage" text="هیچ روستای مناسبی برای مأموریت شکارچیان غیرقانونی یافت نشد."/>
         <string id="BEQuestTemplateNotEnoughGold" text="طلا کافی نیست."/>
         <string id="BEQuestTemplateObjectiveComplete" text="هدف کامل شد: {OBJECTIVE}."/>
@@ -508,7 +508,7 @@
         <string id="BEStateCultureDecisionRejectDescription" text="حفظ فرهنگ غالب فعلی."/>
         <string id="BEStateCultureDecisionRejected" text="{KINGDOM} فرهنگ غالب فعلی خود را حفظ کرده است."/>
         <string id="BEStateCultureDecisionSecondaryEffects" text="فرهنگ تأییدشده بلافاصله به فرهنگ غالب معتبر پادشاهی تبدیل می‌شود."/>
-        <string id="BEStateCultureDecisionSupportDescription" text="{PROPOSER} پیشنهاد می‌دهد که {KINGDOM} {CULTURE} را به عنوان فرهنگ غالب خود بپذیرد. کلان‌های اشرافی پادشاهی در مورد این پیشنهاد رأی خواهند داد."/>
+        <string id="BEStateCultureDecisionSupportDescription" text="{PROPOSER} پیشنهاد می‌دهد که {KINGDOM} {CULTURE} را به عنوان فرهنگ غالب خود بپذیرد. کلن‌های اشرافی پادشاهی در مورد این پیشنهاد رأی خواهند داد."/>
         <string id="BEStateCultureDecisionSupportTitle" text="رأی‌گیری در مورد فرهنگ غالب"/>
         <string id="BEStateCultureDecisionTitle" text="تغییر فرهنگ غالب"/>
         <string id="BEStateReligionDecisionApprove" text="تأیید"/>
@@ -520,7 +520,7 @@
         <string id="BEStateReligionDecisionRejectDescription" text="حفظ مذهب رسمی فعلی."/>
         <string id="BEStateReligionDecisionRejected" text="{KINGDOM} مذهب رسمی فعلی خود را حفظ کرده است."/>
         <string id="BEStateReligionDecisionSecondaryEffects" text="وفاداری و امنیت سکونتگاه بلافاصله از مذهب رسمی تازه تأییدشده از طریق مدل موجود پایداری جمعیت استفاده می‌کنند."/>
-        <string id="BEStateReligionDecisionSupportDescription" text="{PROPOSER} پیشنهاد می‌دهد که {KINGDOM} {RELIGION} را به عنوان مذهب رسمی خود بپذیرد. کلان‌های اشرافی پادشاهی در مورد این پیشنهاد رأی خواهند داد."/>
+        <string id="BEStateReligionDecisionSupportDescription" text="{PROPOSER} پیشنهاد می‌دهد که {KINGDOM} {RELIGION} را به عنوان مذهب رسمی خود بپذیرد. کلن‌های اشرافی پادشاهی در مورد این پیشنهاد رأی خواهند داد."/>
         <string id="BEStateReligionDecisionSupportTitle" text="رأی‌گیری در مورد مذهب رسمی"/>
         <string id="BEStateReligionDecisionTitle" text="تغییر مذهب رسمی"/>
         <string id="BETempleAlreadyFollower" text="شما از قبل از این ایمان پیروی می‌کنید."/>
