@@ -341,7 +341,7 @@
      Caliphate (clan_rashidun). Burning Empires declares them as eastroman; these
      overrides re-declare the same ids with culture Arab and the Caliphate as owner.
      Positions, scenes, buildings, prosperity and everything else are untouched. -->
-<Settlement id="town_ere_petra" name="{=Settlements.Settlement.name.town_ere_petra}پترا" owner="Faction.clan_rashidun_zuhra" posX="1009.74" posY="737.81" culture="Culture.arab" gate_posX="1012.103" gate_posY="737.8875" text="{=Petra}شهری در فلسطین">
+<Settlement id="town_ere_petra" name="{=Settlements.Settlement.name.town_ere_petra}پترا" owner="Faction.clan_rashidun_zuhra" posX="1009.74" posY="737.81" culture="Culture.arab" gate_posX="1012.103" gate_posY="737.8875" text="{=Petra}شهری باستانی در جنوب شام">
 	<Components>
 		<Town id="town_comp_ere_petra" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -376,7 +376,7 @@
 		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="town_ere_bostra" name="{=Settlements.Settlement.name.town_ere_bostra}بُصری" owner="Faction.clan_salihid_2" posX="1013.356" posY="787.124" culture="Culture.arab" gate_posX="1013.752" gate_posY="784.2892" text="{=Bostra}شهری در فلسطین">
+<Settlement id="town_ere_bostra" name="{=Settlements.Settlement.name.town_ere_bostra}بُصری" owner="Faction.clan_salihid_2" posX="1013.356" posY="787.124" culture="Culture.arab" gate_posX="1013.752" gate_posY="784.2892" text="{=Bostra}شهری باستانی در حورانِ شام">
 	<Components>
 		<Town id="town_comp_ere_bostra" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
