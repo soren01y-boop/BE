@@ -15,11 +15,11 @@
 	         color="1E3A5F" color2="D9C48A"
 	         culture="Culture.misri"
 	         settlement_banner_mesh="encounter_flag_a" flag_mesh="info_screen_flags_b"
-	         name="{=misr_kingdom.name}Aegyptus"
-	         short_name="{=misr_kingdom.short_name}Aegyptus"
-	         title="{=misr_kingdom.title}Prefecture of Aegyptus"
-	         ruler_title="{=misr_kingdom.ruler_title}Augustal Prefect"
-	         text="{=misr_kingdom.text}The Nile does not rise for a foreign emperor any longer. When the last Roman garrison sailed for Constantinople the great landowners of the valley simply stopped sending the grain fleet, and discovered that no one could make them send it. Now the Prefecture of Aegyptus answers to its own prefect, courts its own bishops, and sells its wheat to whoever pays in gold rather than in promises. The deserts on either side keep it safe; the river keeps it rich.">
+	         name="{=misr_kingdom.name}مصر"
+	         short_name="{=misr_kingdom.short_name}مصر"
+	         title="{=misr_kingdom.title}ولایت مصر"
+	         ruler_title="{=misr_kingdom.ruler_title}فرماندار آگوستالی"
+	         text="{=misr_kingdom.text}نیل دیگر برای امپراتوری بیگانه طغیان نمی‌کند. وقتی آخرین پادگان رومی راهی قسطنطنیه شد، زمین‌داران بزرگ درهٔ نیل هم فرستادن ناوگان غله را متوقف کردند و فهمیدند دیگر کسی نمی‌تواند مجبورشان کند. حالا ولایت مصر فرماندار خودش را دارد، اسقف‌های خودش را برمی‌گزیند و گندمش را به هرکس که طلا بدهد می‌فروشد، نه به کسی که فقط وعده می‌دهد. بیابان‌های دو سوی مصر از آن محافظت می‌کنند و رود نیل ثروتش را تأمین می‌کند.">
 		<relationships>
 			<relationship kingdom="Kingdom.ere_kingdom" value="-1" isAtWar="false"/>
 			<relationship kingdom="Kingdom.barqa_kingdom" value="0" isAtWar="false"/>
