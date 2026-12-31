@@ -478,5 +478,77 @@
     <string id="AIInfluence_ForceCloseDialog" text="بستن اجباری گفت‌وگو" />
     <string id="AIInfluence_ForceCloseDialog_Button" text="رفع گیر کردن گفت‌وگو" />
     <string id="AIInfluence_ForceCloseDialog_Hint" text="گفت‌وگوی فعلی را به‌اجبار تمام می‌کند و قفل NPCها را برمی‌دارد. اگر گفت‌وگو گیر کرد، از این گزینه استفاده کنید." />
+      <string id="AIInfluence_SettlementCombatTavern" text="در میخانه دعوا به پا شده! {npcName} میان میزهای واژگون‌شده وارد درگیری می‌شود!" />
+    <string id="AIInfluence_SettlementCombatVillage" text="در روستای {settlementName} درگیری شده! مردم وحشت‌زده‌اند!" />
+    <string id="AIInfluence_SettlementCombatCastle" text="در قلعه {settlementName} نبردی درگرفته! نگهبانان باخبر خواهند شد!" />
+    <string id="AIInfluence_SettlementCombatTown" text="در شهر {settlementName} نبردی درگرفته! نگهبانان باخبر خواهند شد!" />
+    <string id="AIInfluence_SettlementCombatArena" text="{npcName} شما را در میدان به دوئل دعوت می‌کند!" />
+    <string id="AIInfluence_GuardsArriving" text="نگهبانان به محل درگیری می‌رسند!" />
+    <string id="AIInfluence_LordArriving" text="{lordName} برای کمک به مردم از راه می‌رسد!" />
+    <string id="AIInfluence_PlayerArmyArriving" text="ارتش شما به محل نبرد می‌رسد!" />
+    <string id="AIInfluence_CompanionsJoin" text="همراهانتان به نبرد می‌پیوندند!" />
+    <string id="AIInfluence_VillagersRebel" text="روستاییان علیه مهاجم شورش می‌کنند!" />
+    <string id="AIInfluence_CiviliansIntervene" text="دیگر حاضران هم وارد دعوا می‌شوند!" />
+    <string id="AIInfluence_AdditionalForces" text="نیروهای کمکی از راه می‌رسند!" />
+    <string id="AIInfluence_MarriageProposal" text="{npcName} به شما پیشنهاد ازدواج می‌دهد. قبول می‌کنید؟" />
+    <string id="AIInfluence_Birth_OnlyYouKnowFather" text="فقط شما می‌دانید که پدر فرزندتان {FATHER} است. برای بقیه، هویت پدر فرزند مشخص نشده است." />
+    <string id="AIInfluence_Child_GivenToYou" text="{NPC_NAME} فرزند را به شما می‌سپارد: {CHILD_NAME} از این پس در خاندان شما زندگی می‌کند." />
+    <string id="AIInfluence_Child_TakenFromYou" text="{NPC_NAME} فرزند را با خود می‌برد: {CHILD_NAME} از این پس در خاندان {NPC_NAME} زندگی می‌کند." />
+    <string id="AIInfluence_Child_FatherNamed" text="از این پس همه می‌دانند پدر {CHILD_NAME}، {FATHER_NAME} است." />
+    <string id="AIInfluence_Child_StillbornFatherNamed" text="از این پس همه می‌دانند پدر نوزاد مرده‌ای که {MOTHER_NAME} به دنیا آورد، {FATHER_NAME} است." />
+    <string id="AIInfluence_AnswerMarriageProposal" text="می‌خواهم به پیشنهاد ازدواج شما پاسخ بدهم." />
+    <string id="AIInfluence_MarriageRejected" text="{npcName} پیشنهاد ازدواج را رد کرد." />
+    <string id="AIInfluence_MarriageComplete" text="{npcName} با شما ازدواج می‌کند! تبریک می‌گوییم!" />
+    <string id="AIInfluence_WarDeclared" text="{FACTION_NAME} به رهبری {LEADER_NAME} به شما اعلان جنگ می‌کند!" />
+    <string id="AIInfluence_SettlementCombatStart" text="در {settlementName} درگیری شده! {npcName} برای نبرد آماده می‌شود!" />
+    <string id="AIInfluence_SettlementCombatError" text="شروع نبرد ممکن نیست؛ هیچ مأموریت فعالی وجود ندارد!" />
+    <string id="AIInfluence_SettlementCombatGenericError" text="هنگام شروع نبرد در سکونتگاه مشکلی پیش آمد!" />
+    <string id="AIInfluence_NPCAttacks" text="{npcName} به شما حمله می‌کند!" />
+    <string id="AIInfluence_TavernGuards" text="نگهبانان میخانه از راه رسیدند!" />
+    <string id="AIInfluence_TavernPatrons" text="دیگر مشتریان میخانه هم وارد دعوا می‌شوند!" />
+    <string id="AIInfluence_VillageGuards" text="نگهبانان روستا برای کمک از راه رسیدند!" />
+    <string id="AIInfluence_LordArrives" text="{lordName} برای کمک به مردم {settlementName} از راه می‌رسد!" />
+    <string id="AIInfluence_CityGuards" text="نگهبانان شهر از راه رسیدند!" />
+    <string id="AIInfluence_VillagersRise" text="مردم {settlementName} علیه مهاجم شورش می‌کنند!" />
+    <string id="AIInfluence_AdditionalForcesArrive" text="نیروهای کمکی به {settlementName} می‌رسند!" />
+    <string id="AIInfluence_PlayerArmyArrives" text="ارتش شما به {settlementName} می‌رسد!" />
+    <string id="AIInfluence_CompanionsJoinBattle" text="همراهانتان به نبرد می‌پیوندند!" />
+    <string id="AIInfluence_LocationTavern" text="در میخانه، میان میزهای واژگون‌شده و جام‌های شکسته" />
+    <string id="AIInfluence_LocationVillage" text="در میدان روستا، زیر نگاه مردم وحشت‌زده" />
+    <string id="AIInfluence_LocationCastle" text="در حیاط قلعه، زیر دیوارهای دژ" />
+    <string id="AIInfluence_LocationTown" text="در خیابان‌های شهر، میان دکان‌های بازار" />
+    <string id="AIInfluence_LocationArena" text="در میدان نبرد، روبه‌روی جمعیت پرهیاهو" />
+    <string id="AIInfluence_LocationUnknown" text="در مکانی نامعلوم" />
+    <string id="AIInfluence_Group_Diplomacy" text="دیپلماسی" />
+    <string id="AIInfluence_EnableDiplomacy" text="فعال‌سازی سامانه دیپلماسی" />
+    <string id="AIInfluence_EnableDiplomacy_Hint" text="سامانه دیپلماسی تحت کنترل هوش مصنوعی را فعال می‌کند. با روشن شدن آن، دیپلماسی اصلی بازی (اعلان جنگ و پیمان صلح) غیرفعال و با رویدادهای دیپلماتیک کنترل‌شده توسط هوش مصنوعی جایگزین می‌شود. رویدادهای پویا باید فعال باشند و حالت «فقط گفت‌وگوها» نباید روشن باشد." />
+    <string id="AIInfluence_DiplomacyAIBackend" text="بک‌اند هوش مصنوعی برای دیپلماسی" />
+    <string id="AIInfluence_DiplomacyAIBackend_Hint" text="بک‌اند هوش مصنوعی برای ساخت بیانیه‌های دیپلماتیک را انتخاب کنید. می‌تواند با هوش مصنوعی گفت‌وگوها متفاوت باشد. در Player2، مدل از مسیر «اتصال به هوش مصنوعی ← Player2 ← مدل‌ها بر اساس وظیفه» انتخاب می‌شود." />
+    <string id="AIInfluence_DiplomacyInternalThoughts" text="فعال‌سازی افکار درونی هوش مصنوعی (آزمایشی)" />
+    <string id="AIInfluence_DiplomacyInternalThoughts_Hint" text="قابلیت آزمایشی: اگر روشن باشد، هوش مصنوعی پیش از ساخت بیانیه‌های دیپلماتیک، روند پنهانی از افکار درونی تولید می‌کند. این کار نقش‌آفرینی و منطق راهبردی را بهتر می‌کند، اما توکن بیشتری مصرف می‌کند." />
+    <string id="AIInfluence_StartInPeace" text="شروع کارزار در صلح" />
+    <string id="AIInfluence_StartInPeace_Hint" text="اگر روشن باشد، همه پادشاهی‌ها کارزار را در صلح با یکدیگر آغاز می‌کنند. اعلان جنگ فقط از طریق سامانه دیپلماسی هوش مصنوعی انجام می‌شود." />
+    <string id="AIInfluence_PeaceEstablished" text="در آغاز این کارزار میان همه پادشاهی‌ها صلح برقرار شد." />
+    <string id="AIInfluence_MaxParticipatingKingdoms" text="حداکثر پادشاهی‌های شرکت‌کننده" />
+    <string id="AIInfluence_MaxParticipatingKingdoms_Hint" text="بیشترین تعداد پادشاهی‌هایی که می‌توانند در یک رویداد دیپلماتیک شرکت کنند (بدون احتساب پادشاهی بازیکن). پیش‌فرض: ۴." />
+    <string id="AIInfluence_DiplomacyAiCallSpacingGameHours" text="فاصله زمانی میان بیانیه‌های پادشاهی‌ها (ساعت بازی)" />
+    <string id="AIInfluence_DiplomacyAiCallSpacingGameHours_Hint" text="چند ساعت از زمان بازی باید میان بیانیه‌های خودکار فرمانروایان درباره رویدادهای جهان فاصله باشد؛ یعنی وقتی چند پادشاهی پشت سر هم پاسخ می‌دهند، بین پاسخ هر پادشاهی و بعدی. علاوه بر آن، ۱ تا ۱۲ ساعت هم به‌صورت تصادفی اضافه می‌شود. بازه: ۱۲ تا ۶۴ ساعت. پیش‌فرض: ۲۴." />
+    <string id="AIInfluence_DiplomacyMinLength" text="حداقل طول بیانیه" />
+    <string id="AIInfluence_DiplomacyMinLength_Hint" text="حداقل تعداد نویسه برای بیانیه‌های دیپلماتیک. پیش‌فرض: ۱۰۰." />
+    <string id="AIInfluence_DiplomacyMaxLength" text="حداکثر طول بیانیه" />
+    <string id="AIInfluence_DiplomacyMaxLength_Hint" text="حداکثر تعداد نویسه برای بیانیه‌های دیپلماتیک. پیش‌فرض: ۴۰۰." />
+    <string id="AIInfluence_FatiguePerTroop" text="فرسودگی به‌ازای هر سرباز ازدست‌رفته" />
+    <string id="AIInfluence_FatiguePerTroop_Hint" text="امتیاز فرسودگی که به‌ازای مرگ هر سرباز اضافه می‌شود. با ۱۰۰۰ کشته و مقدار ۰٫۰۰۵، پنج امتیاز اضافه می‌شود. پیش‌فرض: ۰٫۰۰۵." />
+    <string id="AIInfluence_FatiguePerLordKilled" text="فرسودگی به‌ازای کشته شدن لرد" />
+    <string id="AIInfluence_FatiguePerLordKilled_Hint" text="امتیاز فرسودگی که با کشته شدن یک لرد در جنگ اضافه می‌شود. پیش‌فرض: ۵٫۰." />
+    <string id="AIInfluence_FatiguePerLordCaptured" text="فرسودگی به‌ازای اسیر شدن لرد" />
+    <string id="AIInfluence_FatiguePerLordCaptured_Hint" text="امتیاز فرسودگی که با اسیر شدن یک لرد به دست دشمن اضافه می‌شود. پیش‌فرض: ۳٫۰." />
+    <string id="AIInfluence_FatiguePerSettlement" text="فرسودگی به‌ازای ازدست دادن سکونتگاه" />
+    <string id="AIInfluence_FatiguePerSettlement_Hint" text="امتیاز فرسودگی که با تصرف سکونتگاه توسط دشمن اضافه می‌شود. پیش‌فرض: ۱۰٫۰." />
+    <string id="AIInfluence_FatiguePerCaravan" text="فرسودگی به‌ازای نابودی کاروان" />
+    <string id="AIInfluence_FatiguePerCaravan_Hint" text="امتیاز فرسودگی که با نابودی کاروان به دست دشمن اضافه می‌شود. پیش‌فرض: ۲٫۰." />
+    <string id="AIInfluence_SettlementCombatError" text="شروع نبرد ممکن نیست؛ هیچ مأموریت فعالی وجود ندارد!" />
+    <string id="AIInfluence_SettlementCombatGenericError" text="هنگام شروع نبرد در سکونتگاه مشکلی پیش آمد!" />
+    <string id="AIInfluence_PeaceEstablished" text="در آغاز این کارزار میان همه پادشاهی‌ها صلح برقرار شد." />
   </strings>
 </base>
