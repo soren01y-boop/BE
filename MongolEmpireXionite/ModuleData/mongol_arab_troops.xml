@@ -13,7 +13,7 @@
      BodyProperty.fighter_lakhmid_veteran is inherited from Burning Empires
      (it is not in any file we hold; every troop of that reference line uses it). -->
 <NPCCharacters>
-<NPCCharacter id="arab_tribesman" default_group="Infantry" level="6" name="{=arab_tribesman}Arab Tribesman" occupation="Soldier" is_basic_troop="true" culture="Culture.arab">
+<NPCCharacter id="arab_tribesman" default_group="Infantry" level="6" name="{=arab_tribesman}جنگجوی قبیله‌ای عرب" occupation="Soldier" is_basic_troop="true" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -58,7 +58,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_rahinah_recruit" default_group="Infantry" level="11" name="{=arab_rahinah_recruit}Arab Rahinah Recruit" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_rahinah_recruit" default_group="Infantry" level="11" name="{=arab_rahinah_recruit}نیزه‌دار تازه‌کار عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -107,7 +107,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_rahinah_spearman" default_group="Infantry" level="16" name="{=arab_rahinah_spearman}Arab Rahinah Spearman" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_rahinah_spearman" default_group="Infantry" level="16" name="{=arab_rahinah_spearman}نیزه‌دار عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -160,7 +160,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_saniah_spearman" default_group="Infantry" level="21" name="{=arab_saniah_spearman}Arab Saniah Spearman" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_saniah_spearman" default_group="Infantry" level="21" name="{=arab_saniah_spearman}نیزه‌دار ورزیدهٔ عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -211,7 +211,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_saniah_warrior" default_group="Infantry" level="21" name="{=arab_saniah_warrior}Arab Saniah Warrior" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_saniah_warrior" default_group="Infantry" level="21" name="{=arab_saniah_warrior}جنگجوی ورزیدهٔ عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -262,7 +262,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_desert_skirmisher" default_group="Ranged" level="11" name="{=arab_desert_skirmisher}Arab Desert Skirmisher" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_desert_skirmisher" default_group="Ranged" level="11" name="{=arab_desert_skirmisher}جنگجوی سبک‌اسلحهٔ بیابان" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -315,7 +315,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_desert_slinger" default_group="Ranged" level="16" name="{=arab_desert_slinger}Arab Desert Slinger" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_desert_slinger" default_group="Ranged" level="16" name="{=arab_desert_slinger}فلاخن‌انداز بیابان" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -375,7 +375,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_desert_hunter" default_group="Ranged" level="16" name="{=arab_desert_hunter}Arab Desert Hunter" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_desert_hunter" default_group="Ranged" level="16" name="{=arab_desert_hunter}شکارچی بیابان" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -431,7 +431,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_veteran_slinger" default_group="Ranged" level="21" name="{=arab_veteran_slinger}Arab Veteran Slinger" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_veteran_slinger" default_group="Ranged" level="21" name="{=arab_veteran_slinger}فلاخن‌انداز کارکشتهٔ عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -490,7 +490,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_bowman" default_group="Ranged" level="21" name="{=arab_bowman}Arab Bowman" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_bowman" default_group="Ranged" level="21" name="{=arab_bowman}کماندار عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -545,7 +545,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_light_horseman" default_group="Cavalry" level="16" name="{=arab_light_horseman}Arab Light Horseman" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_light_horseman" default_group="Cavalry" level="16" name="{=arab_light_horseman}سوارکار سبک‌اسلحهٔ عرب" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -608,7 +608,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_desert_horseman" default_group="Cavalry" level="21" name="{=arab_desert_horseman}Arab Desert Horseman" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_desert_horseman" default_group="Cavalry" level="21" name="{=arab_desert_horseman}سوارکار بیابان‌گرد عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -670,7 +670,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_camel_warrior" default_group="Cavalry" level="21" name="{=arab_camel_warrior}Arab Camel Warrior" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_camel_warrior" default_group="Cavalry" level="21" name="{=arab_camel_warrior}جنگجوی شترسوار عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -731,7 +731,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_camel_cataphract" default_group="Cavalry" level="26" name="{=arab_camel_cataphract}Arab Camel Cataphract" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_camel_cataphract" default_group="Cavalry" level="26" name="{=arab_camel_cataphract}سواره‌نظام زره‌پوش شترسوار عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -796,7 +796,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_amlah_horseman" default_group="Cavalry" level="26" name="{=arab_amlah_horseman}Arab Amlah Horseman" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_amlah_horseman" default_group="Cavalry" level="26" name="{=arab_amlah_horseman}سوارکار اَملاح عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -865,7 +865,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_militia_spearman" default_group="Infantry" level="11" name="{=arab_militia_spearman}Arab Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
+<NPCCharacter id="arab_militia_spearman" default_group="Infantry" level="11" name="{=arab_militia_spearman}نیزه‌دار مردمی عرب" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -906,7 +906,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_militia_archer" default_group="Ranged" level="11" name="{=arab_militia_archer}Arab Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.arab" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
+<NPCCharacter id="arab_militia_archer" default_group="Ranged" level="11" name="{=arab_militia_archer}کماندار مردمی عرب" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.arab" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -942,7 +942,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_militia_veteran_spearman" default_group="Infantry" level="21" name="{=arab_militia_veteran_spearman}Arab Militia Veteran Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
+<NPCCharacter id="arab_militia_veteran_spearman" default_group="Infantry" level="21" name="{=arab_militia_veteran_spearman}نیزه‌دار کارکشتهٔ مردمی عرب" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -978,7 +978,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_militia_veteran_archer" default_group="Ranged" level="21" name="{=arab_militia_veteran_archer}Arab Militia Veteran Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.arab" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
+<NPCCharacter id="arab_militia_veteran_archer" default_group="Ranged" level="21" name="{=arab_militia_veteran_archer}کماندار کارکشتهٔ مردمی عرب" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.arab" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -1014,7 +1014,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_wadiah_footman" default_group="Infantry" level="11" name="{=arab_wadiah_footman}Arab Wadiah Footman" occupation="Soldier" is_basic_troop="true" culture="Culture.arab">
+<NPCCharacter id="arab_wadiah_footman" default_group="Infantry" level="11" name="{=arab_wadiah_footman}پیاده‌نظام ودیعهٔ عرب" occupation="Soldier" is_basic_troop="true" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -1069,7 +1069,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_wadiah_veteran" default_group="Infantry" level="16" name="{=arab_wadiah_veteran}Arab Wadiah Veteran" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_wadiah_veteran" default_group="Infantry" level="16" name="{=arab_wadiah_veteran}جنگجوی کارکشتهٔ ودیعهٔ عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -1125,7 +1125,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_ashab_horseman" default_group="Cavalry" level="21" name="{=arab_ashab_horseman}Arab Ashab Horseman" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_ashab_horseman" default_group="Cavalry" level="21" name="{=arab_ashab_horseman}سوارکار اشرافی عرب" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -1187,7 +1187,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_ashab_cavalryman" default_group="Cavalry" level="26" name="{=arab_ashab_cavalryman}Arab Ashab Cavalryman" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_ashab_cavalryman" default_group="Cavalry" level="26" name="{=arab_ashab_cavalryman}سواره‌نظام اشرافی عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
@@ -1253,7 +1253,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="arab_ashab_cataphract" default_group="Cavalry" level="31" name="{=arab_ashab_cataphract}Arab Ashab Cataphract" occupation="Soldier" culture="Culture.arab">
+<NPCCharacter id="arab_ashab_cataphract" default_group="Cavalry" level="31" name="{=arab_ashab_cataphract}سواره‌نظام زره‌پوش اشرافی عرب" occupation="Soldier" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_lakhmid_veteran"/>
 	</face>
