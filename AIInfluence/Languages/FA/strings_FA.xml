@@ -666,9 +666,9 @@
     <string id="AIInfluence_TestMessengerInitiative_Hint" text="به‌اجبار یک NPC تصادفی را وادار می‌کند برایتان پیک بفرستد (برای آزمایش)." />
     <string id="AIInfluence_ConversationStartFailed" text="شروع گفت‌وگو انجام نشد" />
     <string id="AIInfluence_MessengerDeparted" text="پیک تعظیم می‌کند و راه بازگشت را در پیش می‌گیرد." />
-    <string id="AIInfluence_NotEnoughGold" text="برای فرستادن پیک طلای کافی ندارید." />
+    <string id="AIInfluence_NotEnoughGold" text="طلای کافی ندارید." />
       <string id="AIInfluence_Cancel" text="لغو" />
-    <string id="AIInfluence_RelationWorsenedTone" text="رابطه‌ات با {npcName} به‌خاطر لحن تهاجمی‌ات بدتر شد." />
+    <string id="AIInfluence_RelationWorsenedTone" text="{npcName} از لحن صحبتت خوشش نمی‌آید." />
     <string id="AIInfluence_NPCSurrender" text="{npcName} برای روبه‌رو نشدن با نیروهای شما تسلیم می‌شود." />
     <string id="AIInfluence_RelationImprovedSurrender" text="رابطه‌ات با {npcName} به‌خاطر تسلیم شدنش بدتر شد." />
     <string id="AIInfluence_PersuasionFailure" text="{npcName} حاضر نیست عقب‌نشینی کند!" />
@@ -689,7 +689,7 @@
     <string id="AIInfluence_STT_StartError" text="شروع STT انجام نشد. مطمئن شوید Player2 اجرا شده است." />
     <string id="AIInfluence_STT_StopError" text="پایان دادن به تشخیص گفتار STT انجام نشد." />
     <string id="AIInfluence_Confirm" text="تأیید" />
-    <string id="AIInfluence_Cancel" text="لغو" />
+    <string id="AIInfluence_Cancel" text="لغو کردن" />
     <string id="AIInfluence_CombatErrorArmy" text="شروع نبرد با {npcName} در ارتش ممکن نیست!" />
     <string id="AIInfluence_CombatErrorGeneric" text="شروع نبرد با {npcName} ممکن نیست!" />
     <string id="AIInfluence_CombatErrorFailed" text="شروع نبرد با {npcName} انجام نشد!" />
@@ -1196,7 +1196,6 @@
     <string id="AIInfluence_DurationDaysMin_Hint" text="حداقل مدت اثرات اقتصادی بر حسب روز. پیش‌فرض: ۷ روز." />
     <string id="AIInfluence_DurationDaysMax" text="حداکثر مدت اثر (روز)" />
     <string id="AIInfluence_DurationDaysMax_Hint" text="حداکثر مدت اثرات اقتصادی بر حسب روز. پیش‌فرض: ۹۰ روز." />
-      <string id="AIInfluence_NotEnoughGold" text="طلای کافی ندارید." />
     <string id="AIInfluence_TalkDisabled" text="گفت‌وگو توسط مود AI Influence غیرفعال شده است" />
     <string id="AIInfluence_NonCombatantWarning" text="{HERO_NAME} جنگجو نیست، اما برای اجرای اقدام «{ACTION}» فرماندهی یک گروه را بر عهده گرفته است. پس از پایان مأموریت، بازی اصلی ممکن است گروه را منحل کند یا فرمانده را تغییر دهد." />
     <string id="AIAction_WaitNearLeaderReplaced" text="{HERO_NAME} دیگر فرمانده گروه نیست. اقدام متوقف شد." />
@@ -1246,7 +1245,7 @@
     <string id="AIInfluence_Disease_TroopsRecovered" text="سربازانتان کاملاً بهبود پیدا کردند." />
     <string id="AIInfluence_LordDeathFromDisease" text="{HERO_NAME} بر اثر {DISEASE_NAME} درگذشت" />
     <string id="AIInfluence_str_died_of_disease" text="{NAME} در روز {DAY_OF_YEAR} از سال {YEAR} بر اثر بیماری {DISEASE_NAME} {?NAME.GENDER}درگذشت{?}درگذشت{\?}." />
-    <string id="AIInfluence_HeroDiedFromDisease" text="{VICTIM.NAME} بر اثر {DISEASE_NAME} درگذشت. خانواده و دوستانش {?VICTIM.GENDER}او را{?}او را{\?} به یاد خواهند داشت." />
+    <string id="AIInfluence_HeroDiedFromDisease" text="{VICTIM.NAME} بر اثر {DISEASE_NAME} درگذشت. {?VICTIM.GENDER}خانواده و دوستانش او را{?}خانواده و دوستانش او را{\?} به یاد خواهند داشت." />
     <string id="AIInfluence_HeroDiedFromDiseaseEnc" text="{VICTIM.LINK} بر اثر {DISEASE_NAME} درگذشت." />
     <string id="AIInfluence_DiseaseObituary" text="{?CHARACTER.GENDER}او{?}او{\?} در سال {YEAR}، در سن {CHARACTER.AGE} سالگی بر اثر {DISEASE_NAME} درگذشت. از {?CHARACTER.GENDER}او{?}او{\?} به‌عنوان {REPUTATION} یاد می‌شد." />
     <string id="AIInfluence_Disease_EventTitle" text=" {NAME}" />
@@ -1304,7 +1303,6 @@
     <string id="AIInfluence_TroopTreatmentCost" text="هزینه درمان: {COST} طلا. طلای شما: {GOLD}" />
     <string id="AIInfluence_TreatAll" text="درمان همه" />
     <string id="AIInfluence_TroopTreatmentStarted" text="درمان سربازان آغاز شد." />
-    <string id="AIInfluence_NotEnoughGold" text="طلای کافی ندارید." />
     <string id="AIInfluence_HerbsUnavailable" text="گیاهان دارویی در این سکونتگاه در دسترس نیستند." />
     <string id="AIInfluence_PreventionTitle" text="پیشگیری" />
     <string id="AIInfluence_PreventionDescription" text="گیاهان دارویی موردنظر برای خرید را انتخاب کنید:" />
@@ -2338,6 +2336,5 @@
       <string id="AIInfluence_LawVeterancyMin" text="شانس سرباز کارکشته شدن شبه‌نظامیان (%): حداقل" />
       <string id="AIInfluence_LawVeterancyMin_Hint" text="کمترین تغییر شانس اینکه شبه‌نظامیان هنگام ظاهر شدن، سربازان کارکشته باشند. قانون اصلی «زمین به سربازان کارکشته» ۱۰٪+ می‌دهد. فقط برای راهنمایی هوش مصنوعی است." />
       <string id="AIInfluence_LawVeterancyMax" text="شانس سرباز کارکشته شدن شبه‌نظامیان (%): حداکثر" />
-      <string id="AIInfluence_HeroDiedFromDisease" text="{VICTIM.NAME} بر اثر {DISEASE_NAME} درگذشت. {?VICTIM.GENDER}خانواده و دوستانش او را{?}خانواده و دوستانش او را{\?} به یاد خواهند داشت." />
   </strings>
 </base>
