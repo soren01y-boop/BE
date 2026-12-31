@@ -952,7 +952,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="town_arab_zafar" name="{=rashidun_name_town_arab_zafar}Zafar (Dhofar)" owner="Faction.clan_rashidun_khazraj" posX="1457.580" posY="540.870" culture="Culture.arab" gate_posX="1458.1310" gate_posY="537.9744" text="{=rashidun_desc_town_arab_zafar}منطقهٔ ظفار در جنوب عمان؛ نشانگر بازی جایگاه تقریبی این ناحیه را نشان می‌دهد.">
+<Settlement id="town_arab_zafar" name="{=rashidun_name_town_arab_zafar}ظفار" owner="Faction.clan_rashidun_khazraj" posX="1457.580" posY="540.870" culture="Culture.arab" gate_posX="1458.1310" gate_posY="537.9744" text="{=rashidun_desc_town_arab_zafar}منطقهٔ ظفار در جنوب عمان؛ نشانگر بازی جایگاه تقریبی این ناحیه را نشان می‌دهد.">
 	<Components>
 		<Town id="town_comp_rashidun_zafar" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -1011,7 +1011,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="village_rashidun_al_kharj_01" name="{=village_name_village_rashidun_al_kharj_01}Dilin" posX="1235.680" posY="581.760" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+<Settlement id="village_rashidun_al_kharj_01" name="{=village_name_village_rashidun_al_kharj_01}دیلین" posX="1235.680" posY="581.760" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_al_kharj_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_al_kharj" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1023,7 +1023,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_al_kharj_02" name="{=village_name_village_rashidun_al_kharj_02}Yabrin" posX="1167.680" posY="581.760" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_al_kharj_02" name="{=village_name_village_rashidun_al_kharj_02}یبرین" posX="1167.680" posY="581.760" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_al_kharj_02" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_arab_al_kharj" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1035,7 +1035,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_fayd_01" name="{=village_name_village_rashidun_fayd_01}Zubala" posX="1162.416" posY="678.047" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_fayd_01" name="{=village_name_village_rashidun_fayd_01}زباله" posX="1162.416" posY="678.047" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_fayd_01" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_arab_fayd" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1047,7 +1047,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_fayd_02" name="{=village_name_village_rashidun_fayd_02}Rabadhah" posX="1228.398" posY="666.412" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_fayd_02" name="{=village_name_village_rashidun_fayd_02}ربذه" posX="1228.398" posY="666.412" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_fayd_02" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_arab_fayd" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1059,7 +1059,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_hajr_yamama_01" name="{=village_name_village_rashidun_hajr_yamama_01}Qaryat al-Faw" posX="1147.029" posY="641.634" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_hajr_yamama_01" name="{=village_name_village_rashidun_hajr_yamama_01}قریه‌الفاو" posX="1147.029" posY="641.634" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_hajr_yamama_01" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_arab_hajr_yamama" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1071,7 +1071,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_hajr_yamama_02" name="{=village_name_village_rashidun_hajr_yamama_02}Jaw al-Yamamah" posX="1184.249" posY="643.754" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_hajr_yamama_02" name="{=village_name_village_rashidun_hajr_yamama_02}جوّ الیمامه" posX="1184.249" posY="643.754" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_hajr_yamama_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_hajr_yamama" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1083,7 +1083,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_julfar_01" name="{=village_name_village_rashidun_julfar_01}Dhayah" posX="1429.151" posY="665.609" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_julfar_01" name="{=village_name_village_rashidun_julfar_01}ضایه" posX="1429.151" posY="665.609" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_julfar_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_julfar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1095,7 +1095,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_julfar_02" name="{=village_name_village_rashidun_julfar_02}Shimal" posX="1414.109" posY="676.564" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_julfar_02" name="{=village_name_village_rashidun_julfar_02}شمال" posX="1414.109" posY="676.564" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_julfar_02" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_arab_julfar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1107,7 +1107,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_marib_01" name="{=village_name_village_rashidun_marib_01}Sirwah" posX="1324.499" posY="450.514" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_marib_01" name="{=village_name_village_rashidun_marib_01}صِروَح" posX="1324.499" posY="450.514" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_marib_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_arab_marib" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1119,7 +1119,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_marib_02" name="{=village_name_village_rashidun_marib_02}Harib" posX="1286.609" posY="531.304" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_marib_02" name="{=village_name_village_rashidun_marib_02}حریب" posX="1286.609" posY="531.304" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_marib_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_marib" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1131,7 +1131,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_nizwa_01" name="{=village_name_village_rashidun_nizwa_01}Bahla" posX="1383.279" posY="574.854" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_nizwa_01" name="{=village_name_village_rashidun_nizwa_01}بهلا" posX="1383.279" posY="574.854" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_nizwa_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_nizwa" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1143,7 +1143,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_nizwa_02" name="{=village_name_village_rashidun_nizwa_02}Manah" posX="1419.370" posY="525.472" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_nizwa_02" name="{=village_name_village_rashidun_nizwa_02}مَناه" posX="1419.370" posY="525.472" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_nizwa_02" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_arab_nizwa" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1155,7 +1155,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_qatif_01" name="{=village_name_village_rashidun_qatif_01}Tarut" posX="1305.769" posY="618.764" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_qatif_01" name="{=village_name_village_rashidun_qatif_01}تاروت" posX="1305.769" posY="618.764" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_qatif_01" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_arab_qatif" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1167,7 +1167,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_qatif_02" name="{=village_name_village_rashidun_qatif_02}Safwa" posX="1255.989" posY="624.664" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_qatif_02" name="{=village_name_village_rashidun_qatif_02}صفوا" posX="1255.989" posY="624.664" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_qatif_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_qatif" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1179,7 +1179,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_tuwam_01" name="{=village_name_village_rashidun_tuwam_01}Jimi" posX="1348.659" posY="538.384" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_tuwam_01" name="{=village_name_village_rashidun_tuwam_01}جیمی" posX="1348.659" posY="538.384" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_tuwam_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_arab_tuwam" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1191,7 +1191,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_tuwam_02" name="{=village_name_village_rashidun_tuwam_02}Hili" posX="1336.769" posY="585.344" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_tuwam_02" name="{=village_name_village_rashidun_tuwam_02}هیلی" posX="1336.769" posY="585.344" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_tuwam_02" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_arab_tuwam" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1203,7 +1203,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_al_aflaj_01" name="{=village_name_village_rashidun_al_aflaj_01}Layla" posX="1229.660" posY="503.103" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_al_aflaj_01" name="{=village_name_village_rashidun_al_aflaj_01}لیلا" posX="1229.660" posY="503.103" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_al_aflaj_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_al_aflaj" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1215,7 +1215,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_al_aflaj_02" name="{=village_name_village_rashidun_al_aflaj_02}Wadi al-Dawasir" posX="1261.769" posY="556.194" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_al_aflaj_02" name="{=village_name_village_rashidun_al_aflaj_02}وادی‌الدواسر" posX="1261.769" posY="556.194" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_al_aflaj_02" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_arab_al_aflaj" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1227,7 +1227,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_al_shihr_01" name="{=village_name_village_rashidun_al_shihr_01}Sayhut" posX="1349.719" posY="504.534" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_al_shihr_01" name="{=village_name_village_rashidun_al_shihr_01}سیحوت" posX="1349.719" posY="504.534" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_al_shihr_01" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_arab_al_shihr" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1239,7 +1239,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_al_shihr_02" name="{=village_name_village_rashidun_al_shihr_02}Qana" posX="1393.709" posY="519.824" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_al_shihr_02" name="{=village_name_village_rashidun_al_shihr_02}قنا" posX="1393.709" posY="519.824" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_al_shihr_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_al_shihr" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1251,7 +1251,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_dibba_01" name="{=village_name_village_rashidun_dibba_01}Kalba" posX="1473.000" posY="618.740" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_dibba_01" name="{=village_name_village_rashidun_dibba_01}کلبا" posX="1473.000" posY="618.740" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_dibba_01" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_arab_dibba" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1263,7 +1263,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_dibba_02" name="{=village_name_village_rashidun_dibba_02}Khor Fakkan" posX="1430.509" posY="589.234" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_dibba_02" name="{=village_name_village_rashidun_dibba_02}خورفکان" posX="1430.509" posY="589.234" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_dibba_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_dibba" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1275,7 +1275,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_hajar_bahrayn_01" name="{=village_name_village_rashidun_hajar_bahrayn_01}Awal" posX="1289.619" posY="688.394" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_hajar_bahrayn_01" name="{=village_name_village_rashidun_hajar_bahrayn_01}اوال" posX="1289.619" posY="688.394" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_hajar_bahrayn_01" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_arab_hajar_bahrayn" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1287,7 +1287,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_hajar_bahrayn_02" name="{=village_name_village_rashidun_hajar_bahrayn_02}Juwatha" posX="1263.949" posY="713.324" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_hajar_bahrayn_02" name="{=village_name_village_rashidun_hajar_bahrayn_02}جواثا" posX="1263.949" posY="713.324" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_hajar_bahrayn_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_hajar_bahrayn" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1299,7 +1299,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_najran_01" name="{=village_name_village_rashidun_najran_01}Bir Hima" posX="1149.5" posY="507.94" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_najran_01" name="{=village_name_village_rashidun_najran_01}بئر حِما" posX="1149.5" posY="507.94" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_najran_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_najran" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1311,7 +1311,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_najran_02" name="{=village_name_village_rashidun_najran_02}Al-Ukhdud" posX="1196.440" posY="520.807" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_najran_02" name="{=village_name_village_rashidun_najran_02}الاخدود" posX="1196.440" posY="520.807" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_najran_02" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_arab_najran" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1323,7 +1323,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_sohar_01" name="{=village_name_village_rashidun_sohar_01}Liwa" posX="1330.749" posY="657.664" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_sohar_01" name="{=village_name_village_rashidun_sohar_01}لیوا" posX="1330.749" posY="657.664" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_sohar_01" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_arab_sohar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1335,7 +1335,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_sohar_02" name="{=village_name_village_rashidun_sohar_02}Barka" posX="1367.009" posY="607.114" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_sohar_02" name="{=village_name_village_rashidun_sohar_02}برکه" posX="1367.009" posY="607.114" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_sohar_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_sohar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1347,7 +1347,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_taif_01" name="{=village_name_village_rashidun_taif_01}Bakkah" posX="1105.132" posY="568.120" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_taif_01" name="{=village_name_village_rashidun_taif_01}بکه" posX="1105.132" posY="568.120" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_taif_01" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_taif" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1359,7 +1359,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_taif_02" name="{=village_name_village_rashidun_taif_02}Mina" posX="1138.267" posY="559.746" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_taif_02" name="{=village_name_village_rashidun_taif_02}مِنا" posX="1138.267" posY="559.746" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_taif_02" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_arab_taif" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1371,7 +1371,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_tharmada_01" name="{=village_name_village_rashidun_tharmada_01}Ushaiger" posX="1224.899" posY="629.694" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_tharmada_01" name="{=village_name_village_rashidun_tharmada_01}اُشَیقِر" posX="1224.899" posY="629.694" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_tharmada_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_arab_tharmada" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1383,7 +1383,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_tharmada_02" name="{=village_name_village_rashidun_tharmada_02}Marat" posX="1236.109" posY="613.724" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_tharmada_02" name="{=village_name_village_rashidun_tharmada_02}مرات" posX="1236.109" posY="613.724" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_tharmada_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_tharmada" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1395,7 +1395,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_zafar_01" name="{=village_name_village_rashidun_zafar_01}Sumhuram" posX="1447.049" posY="532.514" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_zafar_01" name="{=village_name_village_rashidun_zafar_01}سمهرم" posX="1447.049" posY="532.514" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_zafar_01" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_arab_zafar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1407,7 +1407,7 @@
 		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
 		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
-</Settlement><Settlement id="village_rashidun_zafar_02" name="{=village_name_village_rashidun_zafar_02}Mirbat" posX="1465.369" posY="568.434" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
+</Settlement><Settlement id="village_rashidun_zafar_02" name="{=village_name_village_rashidun_zafar_02}مرباط" posX="1465.369" posY="568.434" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_rashidun_zafar_02" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_arab_zafar" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
