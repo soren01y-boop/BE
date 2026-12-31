@@ -362,7 +362,7 @@
         <string id="bc02S4A" text="پنجاه و یکم"/>
         <string id="bDidH1Pu" text="کسی که اون کار رو می‌کنه آدم پستیه، ولی کسی که بهش فخر می‌فروشه از اون هم بدتره."/>
         <string id="bE3LXxhw" text="آره... همه‌اش رو می‌تونم برات تعریف کنم."/>
-        <string id="BEHistoricalWandererRosterErrorBody" text="همراهان تاریخی مورد انتظار: {EXPECTED_COUNT}&amp;#xA;با موفقیت تولیدشده یا از قبل موجود: {GENERATED_COUNT}&amp;#xA;به دلیل خطاها رد‌شده: {FAILED_COUNT}&amp;#xA;&amp;#xA;{ISSUES}&amp;#xA;&amp;#xA;همراهان تاریخی معتبر به طور عادی ساخته شدند. قالب‌های رد‌شده به عنوان کامل علامت‌گذاری نشدند؛ داده‌های آنها را اصلاح کنید و ذخیره را دوباره بارگذاری کنید تا دوباره تلاش شود."/>
+        <string id="BEHistoricalWandererRosterErrorBody" text="همراهان تاریخی مورد انتظار: {EXPECTED_COUNT}&#xA;با موفقیت تولیدشده یا از قبل موجود: {GENERATED_COUNT}&#xA;به دلیل خطاها رد‌شده: {FAILED_COUNT}&#xA;&#xA;{ISSUES}&#xA;&#xA;همراهان تاریخی معتبر به طور عادی ساخته شدند. قالب‌های رد‌شده به عنوان کامل علامت‌گذاری نشدند؛ داده‌های آنها را اصلاح کنید و ذخیره را دوباره بارگذاری کنید تا دوباره تلاش شود."/>
         <string id="BEHistoricalWandererRosterErrorTitle" text="فهرست همراهان تاریخی نمی‌توانست کامل شود"/>
         <string id="BEHistoricalYazdegerdBackstory" text="..."/>
         <string id="BEHistoricalYazdegerdCompany" text="∙بهرام (برادر)"/>
@@ -373,12 +373,12 @@
         <string id="BEHistoricalYazdegerdGoal05" text="ازدواج با شوشاندخت"/>
         <string id="BEHistoricalYazdegerdGoal06" text="پرورش سه پسر: شاپور چهارم، بهرام گور و نرسی"/>
         <string id="BEHistoricalYazdegerdGoal07" text="شاهنشاه شدن"/>
-        <string id="BEHistoricalYazdegerdGoals" text="∙خدمت به امپراتوری ساسانی&amp;#xA; ∙مقاومت در برابر تهاجمات خیونی و هونی&amp;#xA; ∙تصرف بخش شرقی ارمنستان&amp;#xA; ∙حفظ روابط صلح‌آمیز با روم&amp;#xA; ∙ازدواج با شوشاندخت&amp;#xA; ∙پرورش سه پسر: شاپور چهارم، بهرام گور و نرسی&amp;#xA; ∙شاهنشاه شدن"/>
+        <string id="BEHistoricalYazdegerdGoals" text="∙خدمت به امپراتوری ساسانی&#xA; ∙مقاومت در برابر تهاجمات خیونی و هونی&#xA; ∙تصرف بخش شرقی ارمنستان&#xA; ∙حفظ روابط صلح‌آمیز با روم&#xA; ∙ازدواج با شوشاندخت&#xA; ∙پرورش سه پسر: شاپور چهارم، بهرام گور و نرسی&#xA; ∙شاهنشاه شدن"/>
         <string id="BEOrdinalNumber80" text="هشتادم"/>
-        <string id="BEQuestCharacterCancelBody" text="Burning Empires یک مأموریت بومی آسیب‌دیده را قبل از آنکه بتواند شخصیت وظیفه نامعتبری ایجاد کند لغو کرد.&amp;#xA;&amp;#xA;مأموریت: {QUEST_TYPE} ({QUEST_ID})&amp;#xA;سکونتگاه هدف: {SETTLEMENT_ID}&amp;#xA;داده مرتبط: {RELATED_ID}&amp;#xA;دلیل: {REASON}&amp;#xA;&amp;#xA;قالب‌های XML شخصیت-مأموریت BE را بررسی کنید و تأیید کنید که این DLL با Bannerlord 1.4.7 مطابقت دارد."/>
+        <string id="BEQuestCharacterCancelBody" text="Burning Empires یک مأموریت بومی آسیب‌دیده را قبل از آنکه بتواند شخصیت وظیفه نامعتبری ایجاد کند لغو کرد.&#xA;&#xA;مأموریت: {QUEST_TYPE} ({QUEST_ID})&#xA;سکونتگاه هدف: {SETTLEMENT_ID}&#xA;داده مرتبط: {RELATED_ID}&#xA;دلیل: {REASON}&#xA;&#xA;قالب‌های XML شخصیت-مأموریت BE را بررسی کنید و تأیید کنید که این DLL با Bannerlord 1.4.7 مطابقت دارد."/>
         <string id="BEQuestCharacterCancelLog" text="این مأموریت لغو شد زیرا انتخاب شخصیت وظیفه فرهنگی Burning Empires آن نمی‌توانست به طور ایمن بارگذاری شود. دلیل: {REASON}"/>
         <string id="BEQuestCharacterCancelTitle" text="مأموریت لغو شد: داده شخصیت نامعتبر"/>
-        <string id="BEQuestCharacterFallbackBody" text="Burning Empires نتوانست از قالب شخصیت وظیفه انتخاب‌شده از جمعیت استفاده کند، بنابراین این وظیفه جدید از یک جایگزین قالب BE ایمن استفاده کرد.&amp;#xA;&amp;#xA;مأموریت: {QUEST_TYPE} ({QUEST_ID})&amp;#xA;سکونتگاه هدف: {SETTLEMENT_ID}&amp;#xA;قالب درخواستی: {REQUESTED_TEMPLATE_ID}&amp;#xA;قالب انتخاب‌شده: {SELECTED_TEMPLATE_ID}&amp;#xA;دلیل: {REASON}&amp;#xA;&amp;#xA;داده جمعیت سکونتگاه و قالب‌های XML شخصیت-مأموریت be_* منطبق را بررسی کنید."/>
+        <string id="BEQuestCharacterFallbackBody" text="Burning Empires نتوانست از قالب شخصیت وظیفه انتخاب‌شده از جمعیت استفاده کند، بنابراین این وظیفه جدید از یک جایگزین قالب BE ایمن استفاده کرد.&#xA;&#xA;مأموریت: {QUEST_TYPE} ({QUEST_ID})&#xA;سکونتگاه هدف: {SETTLEMENT_ID}&#xA;قالب درخواستی: {REQUESTED_TEMPLATE_ID}&#xA;قالب انتخاب‌شده: {SELECTED_TEMPLATE_ID}&#xA;دلیل: {REASON}&#xA;&#xA;داده جمعیت سکونتگاه و قالب‌های XML شخصیت-مأموریت be_* منطبق را بررسی کنید."/>
         <string id="BEQuestCharacterFallbackTitle" text="جایگزین داده شخصیت مأموریت"/>
         <string id="BEQuestCharacterReasonBehaviorUnavailable" text="رفتار کمپین شخصیت-مأموریت BE برای این کمپین ثبت نشده است."/>
         <string id="BEQuestCharacterReasonMissingSavedSelection" text="مأموریت فعال هیچ انتخاب قالب BE ذخیره‌شده‌ای ندارد. مأموریت‌های فعال ایجادشده قبل از این ویژگی به طور عمدی منتقل نمی‌شوند."/>
