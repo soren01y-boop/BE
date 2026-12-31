@@ -2331,5 +2331,13 @@
     <string id="AIInfluence_HostileInitiativeCooldown_Hint" text="این فاصله انتظار برای لردهای دشمن و گروه‌های بدون لرد مشترک است. تا وقتی این زمان تمام نشده، منوی معمول برخورد باز می‌شود و پاسخ خودکار هوش مصنوعی نمایش داده نمی‌شود." />
     <string id="AIInfluence_HostileInitiativeHeroless" text="گروه‌های بدون لرد هم اول صحبت کنند" />
     <string id="AIInfluence_HostileInitiativeHeroless_Hint" text="اگر خاموش باشد، گروه‌های دشمن بدون لرد (راهزنان، گشت‌ها، کاروان‌ها و روستاییان) دیگر هنگام رسیدن به بازیکن گفت‌وگوی هوش مصنوعی را آغاز نمی‌کنند و منوی معمول برخورد بازی باز می‌شود. روی لردهای دشمن اثری ندارد." />
+      <string id="AIInfluence_LawWorkshopMin" text="تولید کارگاه‌ها (%): حداقل" />
+      <string id="AIInfluence_LawWorkshopMin_Hint" text="کمترین تغییر سرعت تولید کارگاه‌ها در شهرها. در قوانین اصلی بازی: ۱۰٪- تا ۵٪-. فقط برای راهنمایی هوش مصنوعی است." />
+      <string id="AIInfluence_LawWorkshopMax" text="تولید کارگاه‌ها (%): حداکثر" />
+      <string id="AIInfluence_LawWorkshopMax_Hint" text="بیشترین تغییر سرعت تولید کارگاه‌ها. فقط برای راهنمایی هوش مصنوعی است." />
+      <string id="AIInfluence_LawVeterancyMin" text="شانس سرباز کارکشته شدن شبه‌نظامیان (%): حداقل" />
+      <string id="AIInfluence_LawVeterancyMin_Hint" text="کمترین تغییر شانس اینکه شبه‌نظامیان هنگام ظاهر شدن، سربازان کارکشته باشند. قانون اصلی «زمین به سربازان کارکشته» ۱۰٪+ می‌دهد. فقط برای راهنمایی هوش مصنوعی است." />
+      <string id="AIInfluence_LawVeterancyMax" text="شانس سرباز کارکشته شدن شبه‌نظامیان (%): حداکثر" />
+      <string id="AIInfluence_HeroDiedFromDisease" text="{VICTIM.NAME} بر اثر {DISEASE_NAME} درگذشت. {?VICTIM.GENDER}خانواده و دوستانش او را{?}خانواده و دوستانش او را{\?} به یاد خواهند داشت." />
   </strings>
 </base>
