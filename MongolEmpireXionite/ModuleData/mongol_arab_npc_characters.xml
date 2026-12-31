@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<NPCCharacters><NPCCharacter id="armed_trader_salihid" default_group="Ranged" level="16" name="{=arab_npc_armed_trader}Armed Trader" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.arab" is_basic_troop="true">
+<NPCCharacters><NPCCharacter id="armed_trader_salihid" default_group="Ranged" level="16" name="{=arab_npc_armed_trader}بازرگان مسلح" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.arab" is_basic_troop="true">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid" />
 	</face>
@@ -53,7 +53,7 @@
 			<equipment slot="Cape" id="Item.wrapped_scarf" />
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="armorer_salihid" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.arab" name="{=jx8ohENz}Armorer" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="armorer_salihid" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.arab" name="{=jx8ohENz}زره‌ساز" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -72,7 +72,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="artisan_notary_salihid" default_group="Infantry" name="{=ECxiXTbF}Artisan Notary" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="artisan_notary_salihid" default_group="Infantry" name="{=ECxiXTbF}کاتب پیشه‌ور" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -156,7 +156,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="barber_salihid" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" name="{=WH7EGGIg}Barber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="barber_salihid" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.arab" name="{=WH7EGGIg}آرایشگر" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -177,7 +177,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="beggar_salihid" default_group="Infantry" name="{=malebeggar}Beggar" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="beggar_salihid" default_group="Infantry" name="{=malebeggar}گدا" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.beggar" />
 	</face>
@@ -195,7 +195,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="blacksmith_salihid" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.arab" name="{=bNnQt4jN}Blacksmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="blacksmith_salihid" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.arab" name="{=bNnQt4jN}آهنگر" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -219,7 +219,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="caravan_guard_salihid" default_group="Cavalry" level="21" name="{=arab_npc_caravan_guard}Caravan Guard" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.arab">
+</NPCCharacter><NPCCharacter id="caravan_guard_salihid" default_group="Cavalry" level="21" name="{=arab_npc_caravan_guard}نگهبان کاروان" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid" />
 	</face>
@@ -282,7 +282,7 @@
 		<equipment slot="Horse" id="Item.be_eastern_horse_t2" />
 		<equipment slot="HorseHarness" id="Item.light_harness" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="caravan_master_salihid" default_group="Infantry" level="26" name="{=arab_npc_caravan_master}Caravan Master" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.arab">
+</NPCCharacter><NPCCharacter id="caravan_master_salihid" default_group="Infantry" level="26" name="{=arab_npc_caravan_master}سرکاروان" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.arab">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid" />
 	</face>
@@ -323,7 +323,7 @@
 			<equipment slot="Leg" id="Item.be_sas_persian_shoes" />
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="female_beggar_salihid" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}Beggar" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="female_beggar_salihid" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}گدا" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.female_beggar" />
 	</face>
@@ -342,7 +342,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="female_dancer_salihid" default_group="Infantry" name="{=X3KYysuv}Dancer" is_female="true" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="female_dancer_salihid" default_group="Infantry" name="{=X3KYysuv}رقاص" is_female="true" is_hero="false" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_f_townswoman_salihid" />
 	</face>
@@ -358,7 +358,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="gangleader_bodyguard_salihid" default_group="Infantry" name="{=LNNXiPyV}Gang Leader Bodyguard" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
+</NPCCharacter><NPCCharacter id="gangleader_bodyguard_salihid" default_group="Infantry" name="{=LNNXiPyV}محافظ سردستهٔ اوباش" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid" />
 	</face>
@@ -474,7 +474,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" civilian="true" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="guard_salihid" default_group="Infantry" level="4" occupation="Soldier" culture="Culture.arab" name="{=guardnoun}Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+</NPCCharacter><NPCCharacter id="guard_salihid" default_group="Infantry" level="4" occupation="Soldier" culture="Culture.arab" name="{=guardnoun}نگهبان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_fighter_salihid" />
 	</face>
@@ -505,7 +505,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="horseMerchant_salihid" default_group="Infantry" is_hero="false" occupation="HorseTrader" culture="Culture.arab" name="{=79ElOr2x}Horse Trader" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="horseMerchant_salihid" default_group="Infantry" is_hero="false" occupation="HorseTrader" culture="Culture.arab" name="{=79ElOr2x}اسب‌فروش" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -525,7 +525,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="merchant_notary_salihid" default_group="Infantry" name="{=reoVAtrE}Merchant Notary" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="merchant_notary_salihid" default_group="Infantry" name="{=reoVAtrE}کاتب بازرگان" occupation="Townsfolk" culture="Culture.arab" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
@@ -609,7 +609,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="arab_wanderer" />
 	</Equipments>
-</NPCCharacter><NPCCharacter id="merchant_salihid" default_group="Infantry" is_hero="false" occupation="GoodsTrader" culture="Culture.arab" name="{=thbcgVVO}Trader" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="merchant_salihid" default_group="Infantry" is_hero="false" occupation="GoodsTrader" culture="Culture.arab" name="{=thbcgVVO}بازرگان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_arab_m_villager_salihid" />
 	</face>
