@@ -50,7 +50,7 @@
         <string id="BE_MCM_EnableMountStamina" text="فعال‌سازی استقامت مرکب"/>
         <string id="BE_MCM_EnableMountStaminaHint" text="این تنظیم را خاموش کنید تا سیستم استقامت مرکب غیرفعال شود."/>
         <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancy" text="فعال‌سازی بارداری خودکار زوج بازیکن"/>
-        <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancyHint" text="فقط بررسی روزانه خودکار بارداری نسخهٔ پایهٔ بازی برای بازیکن و همسر را کنترل می‌کند. غیرفعال کردن آن بارداری موجود را پایان نمی‌دهد و بارداری ناشی از گفتگوی همسر یا Mod دیگر را مسدود نمی‌کند."/>
+        <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancyHint" text="فقط بررسی روزانه خودکار بارداری نسخهٔ پایهٔ بازی برای بازیکن و همسر را کنترل می‌کند. غیرفعال کردن آن بارداری موجود را پایان نمی‌دهد و بارداری ناشی از گفتگوی همسر یا مود دیگر را مسدود نمی‌کند."/>
         <string id="BE_MCM_FirstMeetingRelations" text="روابط اولین ملاقات مذهبی بر بازیکن اثر می‌گذارد"/>
         <string id="BE_MCM_FirstMeetingRelationsHint" text="اعمال نگرش مذهبی یک NPC وقتی آن NPC برای اولین بار با بازیکن صحبت می‌کند."/>
         <string id="BE_MCM_GovernmentGroup" text="حکومت"/>
@@ -75,7 +75,7 @@
         <string id="BE_MCM_PersonalReligionSecurityMultiplier" text="اثر اعتبار مذهبی شخصی بر امنیت"/>
         <string id="BE_MCM_PersonalReligionSecurityMultiplierHint" text="ضریب برای اثر اعتبار مذهبی مالک و فرماندار بر امنیت سکونتگاه."/>
         <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplier" text="شانس بارداری خودکار زوج بازیکن"/>
-        <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplierHint" text="مقیاس‌دهی به شانس بارداری روزانه نسخهٔ پایهٔ بازی زمانی که مادر در محدوده باروری عادی Burning Empires یعنی 16 تا 45 سال قرار دارد. 100% به معنای شانس نسخهٔ پایهٔ بازی بدون تغییر است، نه بارداری تضمینی هر روز. این تنظیم نمی‌تواند محدوده سن باروری را گسترش دهد. بارداری ناشی از گفتگوی همسر یا Mod دیگر تحت تأثیر قرار نمی‌گیرد."/>
+        <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplierHint" text="مقیاس‌دهی به شانس بارداری روزانه نسخهٔ پایهٔ بازی زمانی که مادر در محدوده باروری عادی Burning Empires یعنی 16 تا 45 سال قرار دارد. 100% به معنای شانس نسخهٔ پایهٔ بازی بدون تغییر است، نه بارداری تضمینی هر روز. این تنظیم نمی‌تواند محدوده سن باروری را گسترش دهد. بارداری ناشی از گفتگوی همسر یا مود دیگر تحت تأثیر قرار نمی‌گیرد."/>
         <string id="BE_MCM_PopulationGrowthRate" text="نرخ رشد جمعیت"/>
         <string id="BE_MCM_PopulationGrowthRateHint" text="ضریب اعمال‌شده به رشد خالص طبیعی جمعیت."/>
         <string id="BE_MCM_PopulationMigrationRate" text="نرخ مهاجرت جمعیت"/>
@@ -111,9 +111,9 @@
         <string id="BE_SecurityReligionRelations" text="روابط مذهبی جمعیت"/>
         <string id="BE_SlaveLaborConstruction" text="کار برده"/>
         <string id="be_temple_tell_me_about_faith" text="درباره {BE_RELIGION_NAME} برایم بگو."/>
-        <string id="BE_TIME_CTRL_SPACE_PATCH_INCOMPATIBLE_MESSAGE" text="وصله تسریع زمان Ctrl+Space در Burning Empires با روش ورودی نقشه Bannerlord 1.4.7 پشتیبانی‌شده مطابقت نداشت. Burning Empires فقط میانبر Ctrl+Space را غیرفعال کرد؛ Space معمولی و سرعت جریان زمان پیکربندی‌شده همچنان در دسترس هستند. جزئیات فنی: {DETAIL} سایر Modهایی که ورودی MapScreen را وصله می‌کنند را غیرفعال کنید یا فایل‌های بازی پشتیبانی‌شده را بازیابی کنید، سپس بازی را دوباره راه‌اندازی کنید."/>
+        <string id="BE_TIME_CTRL_SPACE_PATCH_INCOMPATIBLE_MESSAGE" text="وصله تسریع زمان Ctrl+Space در Burning Empires با روش ورودی نقشه Bannerlord 1.4.7 پشتیبانی‌شده مطابقت نداشت. Burning Empires فقط میانبر Ctrl+Space را غیرفعال کرد؛ Space معمولی و سرعت جریان زمان پیکربندی‌شده همچنان در دسترس هستند. جزئیات فنی: {DETAIL} سایر مودهایی که ورودی MapScreen را وصله می‌کنند را غیرفعال کنید یا فایل‌های بازی پشتیبانی‌شده را بازیابی کنید، سپس بازی را دوباره راه‌اندازی کنید."/>
         <string id="BE_TIME_CTRL_SPACE_PATCH_INCOMPATIBLE_TITLE" text="تسریع Ctrl+Space در Burning Empires در دسترس نیست"/>
-        <string id="BE_TIME_DAYLIGHT_PATCH_INCOMPATIBLE_MESSAGE" text="وصله قفل روشنایی روز Main_map در Burning Empires با روش Bannerlord 1.4.7 پشتیبانی‌شده مطابقت نداشت. Burning Empires فقط قفل روشنایی روز ساعت 09:00 را برای این جلسه غیرفعال کرد؛ پیشرفت عادی زمان فعال باقی می‌ماند. جزئیات فنی: {DETAIL} سایر Modهایی که MapScreen.TickVisuals را وصله می‌کنند را غیرفعال کنید یا فایل‌های بازی پشتیبانی‌شده را بازیابی کنید، سپس بازی را دوباره راه‌اندازی کنید."/>
+        <string id="BE_TIME_DAYLIGHT_PATCH_INCOMPATIBLE_MESSAGE" text="وصله قفل روشنایی روز Main_map در Burning Empires با روش Bannerlord 1.4.7 پشتیبانی‌شده مطابقت نداشت. Burning Empires فقط قفل روشنایی روز ساعت 09:00 را برای این جلسه غیرفعال کرد؛ پیشرفت عادی زمان فعال باقی می‌ماند. جزئیات فنی: {DETAIL} سایر مودهایی که MapScreen.TickVisuals را وصله می‌کنند را غیرفعال کنید یا فایل‌های بازی پشتیبانی‌شده را بازیابی کنید، سپس بازی را دوباره راه‌اندازی کنید."/>
         <string id="BE_TIME_DAYLIGHT_PATCH_INCOMPATIBLE_TITLE" text="قفل روشنایی روز Burning Empires در دسترس نیست"/>
         <string id="BEAgeGroupsTitle" text="گروه‌های سنی"/>
         <string id="BEArianTempleExplanation" text="ما خدای یگانه را می‌پرستیم و مسیح را به‌عنوان پسری که به خواست پدر پدید آمد، گرامی می‌داریم."/>
@@ -470,7 +470,7 @@
         <string id="BERenameSettlementTitle" text="تغییر نام سکونتگاه"/>
         <string id="BERenameSettlementUnauthorized" text="فقط قبیله حاکم سکونتگاه یا فرمانروای پادشاهی آن می‌تواند نام آن را تغییر دهد."/>
         <string id="BESandboxCampaignMenuEntry" text="بازی آزاد           :شعله‌ی امپراتوری‌ها"/>
-        <string id="BESaveBranchCompatibilityBody" text="Burning Empires ذخیره‌های خودکار شاخه‌های خاص را برای این جلسه بازی غیرفعال کرد. چه اتفاقی افتاد: قلاب ذخیره خودکار قفل‌شده با نسخه یا قرارداد UI فهرست ذخیره گم شده، شکست خورده، یا با Mod دیگری تضاد دارد. اجرای هر دو پیاده‌سازی می‌تواند شاخه ذخیره دیگری را بازنویسی کند، فراخوانی ذخیره Bannerlord را دو بار فراخوانی کند، یا یک فهرست ذخیره نامعتبر بسازد. جزئیات فنی: {REASON} برنامه چه کرد: هیچ تلاشی برای بازگشت به جایگاه‌های saveauto1-3 جهانی انجام نشد. اگر تضاد بر SavedGameGroup تأثیر بگذارد، سلسله‌مراتب شاخه BE نیز غیرفعال می‌شود و فهرست ذخیره تخت اصلی حفظ می‌شود. ذخیره دستی، ذخیره سریع، Save As، ذخیره و خروج، و بارگذاری در دسترس باقی می‌مانند. چه باید کرد: این گزارش را نگه دارید، مالک Harmony یا UIExtenderEx فهرست‌شده را با لیست ماژول‌های فعال مقایسه کنید، و Modی را که همان روش ذخیره یا پیش‌ساخته SavedGameGroup را تغییر می‌دهد غیرفعال یا به‌روزرسانی کنید. پس از تغییر لیست ماژول، Bannerlord را دوباره راه‌اندازی کنید."/>
+        <string id="BESaveBranchCompatibilityBody" text="Burning Empires ذخیره‌های خودکار شاخه‌های خاص را برای این جلسه بازی غیرفعال کرد. چه اتفاقی افتاد: قلاب ذخیره خودکار قفل‌شده با نسخه یا قرارداد UI فهرست ذخیره گم شده، شکست خورده، یا با مود دیگری تضاد دارد. اجرای هر دو پیاده‌سازی می‌تواند شاخه ذخیره دیگری را بازنویسی کند، فراخوانی ذخیره Bannerlord را دو بار فراخوانی کند، یا یک فهرست ذخیره نامعتبر بسازد. جزئیات فنی: {REASON} برنامه چه کرد: هیچ تلاشی برای بازگشت به جایگاه‌های saveauto1-3 جهانی انجام نشد. اگر تضاد بر SavedGameGroup تأثیر بگذارد، سلسله‌مراتب شاخه BE نیز غیرفعال می‌شود و فهرست ذخیره تخت اصلی حفظ می‌شود. ذخیره دستی، ذخیره سریع، Save As، ذخیره و خروج، و بارگذاری در دسترس باقی می‌مانند. چه باید کرد: این گزارش را نگه دارید، مالک Harmony یا UIExtenderEx فهرست‌شده را با لیست ماژول‌های فعال مقایسه کنید، و مودی را که همان روش ذخیره یا پیش‌ساخته SavedGameGroup را تغییر می‌دهد غیرفعال یا به‌روزرسانی کنید. پس از تغییر لیست ماژول، Bannerlord را دوباره راه‌اندازی کنید."/>
         <string id="BESaveBranchCompatibilityTitle" text="ذخیره‌های خودکار شاخه غیرفعال شدند"/>
         <string id="BESettlementBaseCapacityLine" text="ظرفیت پایه: {CAPACITY}"/>
         <string id="BESettlementCivilizationBonusHidden" text="پاداش تمدن: {VALUE}"/>
