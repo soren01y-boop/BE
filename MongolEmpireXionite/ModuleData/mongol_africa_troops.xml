@@ -1727,7 +1727,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_desert_hunter" default_group="Ranged" level="16" name="{=afriqi_troop_desert_hunter}Archer" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_desert_hunter" default_group="Ranged" level="16" name="{=afriqi_troop_desert_hunter}کماندار" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1761,7 +1761,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_veteran_slinger" default_group="Ranged" level="21" name="{=afriqi_troop_veteran_slinger}Veteran Sagittarius" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_veteran_slinger" default_group="Ranged" level="21" name="{=afriqi_troop_veteran_slinger}تیرانداز فلاخن‌دار کارکشته" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1794,7 +1794,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_bowman" default_group="Ranged" level="21" name="{=afriqi_troop_bowman}Elite Sagittarius" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_bowman" default_group="Ranged" level="21" name="{=afriqi_troop_bowman}کماندار زبده" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1827,7 +1827,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_light_horseman" default_group="Cavalry" level="16" name="{=afriqi_troop_light_horseman}Eques Recruit" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_light_horseman" default_group="Cavalry" level="16" name="{=afriqi_troop_light_horseman}سواره‌نظام تازه‌کار" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1845,7 +1845,7 @@
 		<upgrade_target id="NPCCharacter.afriqi_camel_warrior" />
 	</upgrade_targets>
 	<Equipments><EquipmentSet id="afriqi_cavalry_light" /></Equipments></NPCCharacter>
-<NPCCharacter id="afriqi_desert_horseman" default_group="Cavalry" level="21" name="{=afriqi_troop_desert_horseman}Veteran Eques" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_desert_horseman" default_group="Cavalry" level="21" name="{=afriqi_troop_desert_horseman}سواره‌نظام کارکشته" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1862,7 +1862,7 @@
 		<upgrade_target id="NPCCharacter.afriqi_amlah_horseman" />
 	</upgrade_targets>
 	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
-<NPCCharacter id="afriqi_camel_warrior" default_group="Cavalry" level="21" name="{=afriqi_troop_camel_warrior}Mounted Sagittarius" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_camel_warrior" default_group="Cavalry" level="21" name="{=afriqi_troop_camel_warrior}کماندار شترسوار" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1895,7 +1895,7 @@
 	<upgrade_targets>
 	</upgrade_targets>
 	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
-<NPCCharacter id="afriqi_amlah_horseman" default_group="Cavalry" level="26" name="{=afriqi_troop_amlah_horseman}Elite Eques" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_amlah_horseman" default_group="Cavalry" level="26" name="{=afriqi_troop_amlah_horseman}سواره‌نظام زبده" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1973,7 +1973,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_wadiah_footman" default_group="Infantry" level="11" name="{=afriqi_troop_wadiah_footman}Carthaginian Footman" occupation="Soldier" is_basic_troop="true" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_wadiah_footman" default_group="Infantry" level="11" name="{=afriqi_troop_wadiah_footman}پیاده‌نظام کارتاژی" occupation="Soldier" is_basic_troop="true" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -2007,7 +2007,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_wadiah_veteran" default_group="Infantry" level="16" name="{=afriqi_troop_wadiah_veteran}Carthaginian Veteran" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_wadiah_veteran" default_group="Infantry" level="16" name="{=afriqi_troop_wadiah_veteran}سرباز کارکشتهٔ کارتاژی" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -2041,7 +2041,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_ashab_horseman" default_group="Cavalry" level="21" name="{=afriqi_troop_ashab_horseman}Noble Eques" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_ashab_horseman" default_group="Cavalry" level="21" name="{=afriqi_troop_ashab_horseman}سواره‌نظام اشرافی" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -2075,7 +2075,7 @@
 		<upgrade_target id="NPCCharacter.afriqi_ashab_cataphract" />
 	</upgrade_targets>
 	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
-<NPCCharacter id="afriqi_ashab_cataphract" default_group="Cavalry" level="31" name="{=afriqi_troop_ashab_cataphract}Carthaginian Cataphract" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_ashab_cataphract" default_group="Cavalry" level="31" name="{=afriqi_troop_ashab_cataphract}سواره‌نظام زره‌پوش کارتاژی" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
