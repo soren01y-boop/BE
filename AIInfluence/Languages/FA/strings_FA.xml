@@ -2173,5 +2173,56 @@
     <string id="AIInfluence_Pickup_Key" text="{KEY} {ACTION}" />
     <string id="AIInfluence_Pickup_NpcTook" text="{NPC_NAME} برداشت: {ITEM}" />
     <string id="AIInfluence_NPCAction_PickUp" text="{NPC_NAME} می‌رود چیزی را بردارد... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+      <string id="AIInfluence_Hosp_HoldOnlyHerb" text="درمان اینجا فقط بیماری را مهار می‌کند؛ برای درمان کامل به {HERB} یا گیاه قوی‌تری نیاز دارید." />
+    <string id="AIInfluence_Hosp_CareCommonNote" text="ضریب بهبودی {BONUS}x · گیاه دارویی معمولی: {COUNT}" />
+    <string id="AIInfluence_Hosp_HospitalValue" text="سطح {LEVEL} · پزشک {SKILL}" />
+    <string id="AIInfluence_Hosp_FactHospital" text="بیمارستان" />
+    <string id="AIInfluence_Hosp_HealerSubDoctor" text="درمان با جوشانده گیاهان دارویی معمولی · پزشکی {SKILL}" />
+    <string id="AIInfluence_HospitalTreatmentCommon" text="درمان بیمارستان با گیاهان دارویی معمولی ـ {COST} {GOLD} (ضریب {BONUS}x)" />
+    <string id="AIInfluence_HospitalMenuLevel" text="بیمارستان: سطح {LEVEL}، پزشک با مهارت پزشکی {SKILL}" />
+    <string id="AIInfluence_PerkBonus_GoodLodgingDoctor" text="پزشک سکونتگاهی که شما را درمان می‌کند، یک سطح بالاتر است (پزشکی ۳۰/۸۰/۱۴۰/۲۰۰)." />
+    <string id="AIInfluence_PerkBonus_CleanInfrastructureDoctor" text="پزشک سکونتگاه تحت کنترل شما یک سطح بالاتر است؛ از پادگان و شبه‌نظامیان بهتر محافظت می‌شود." />
+    <string id="AIInfluence_Bld_HospitalDescHerbs" text="پزشکان، تخت‌های درمان و باغ گیاهان دارویی. سطح بیمارستان پزشک شهر و مقدار و نوع گیاهان شفابخشی را که هر روز آماده می‌کند تعیین می‌کند؛ درمان قوی‌تر فقط با گیاهان قوی‌تر ممکن است." />
+    <string id="AIInfluence_Bld_InfirmaryDescHerbs" text="یک درمانگر آرایشگر و چند تخت درمان. سطح درمانگاه، درمانگر قلعه و مقدار گیاهان شفابخشی را که هر روز آماده می‌کند تعیین می‌کند." />
+    <string id="AIInfluence_Bld_HospitalLevelDoctor" text="پزشک با مهارت پزشکی {DOCTOR}.{newline}گیاه دارویی در روز: {HERBS}.{newline}در پایتخت پادشاهی، مقدار گیاهان دارویی {CAPITAL}٪ بیشتر است." />
+    <string id="AIInfluence_NoCommonHerbsCare" text="اینجا گیاه دارویی معمولی وجود ندارد؛ تا رسیدن محموله تازه، درمان بیمارستانی در دسترس نیست." />
+    <string id="AIInfluence_TreatmentFailedGoldHerbs" text="درمان آغاز نشد: طلا یا گیاه دارویی کافی وجود ندارد." />
+    <string id="AIInfluence_SelectTreatmentDoctor" text="پزشک با مهارت پزشکی {SKILL}. روش درمان را انتخاب کنید:" />
+    <string id="AIInfluence_Bld_InfirmaryLevelDoctor" text="درمانگر با مهارت پزشکی {DOCTOR}.{newline}گیاه دارویی در روز: {HERBS}." />
+    <string id="AIInfluence_Hosp_PartCourse" text="گیاه دارویی برای همه کافی نبود؛ {COUNT} نفر منتظر رسیدن محموله تازه‌اند." />
+    <string id="AIInfluence_EnableWorldActions" text="اجرای اقدام‌های هوش مصنوعی در جهان" />
+    <string id="AIInfluence_EnableWorldActions_Hint" text="آنچه رویدادهای جهان و بیانیه‌های فرمانروایان (از جمله بیانیه‌های شما) درباره‌اش حرف می‌زنند، واقعاً در بازی اتفاق می‌افتد: لردها برای گشت‌زنی می‌روند، ارتش گرد می‌آورند، کاروان‌ها بار جابه‌جا می‌کنند و گروه‌ها در مکان‌های اعلام‌شده مستقر می‌شوند. هم برای رویدادهای پویا و هم برای دیپلماسی کار می‌کند. اگر خاموش باشد، حرف‌ها فقط در حد حرف باقی می‌مانند و اقدام‌های آغازشده جمع می‌شوند: لردها به کارهای قبلی‌شان برمی‌گردند و گروه‌های ساخته‌شده به پادگان‌ها می‌روند." />
+    <string id="AIInfluence_ShowWorldActionMessages" text="اجرای اقدام‌های جهان: نمایش پیام‌ها" />
+    <string id="AIInfluence_ShowWorldActionMessages_Hint" text="در نوار پیام‌ها نشان می‌دهد سامانه چه کاری انجام می‌دهد: چه چیزی و کجا در صحنه قرار گرفته، چه کسانی علامت‌گذاری شده‌اند، کدام مرحله ثبت شده و چه اتفاقی برای گروه افتاده است. پیش‌فرض خاموش است تا نوار پیام‌ها شلوغ نشود؛ نشانگرهای طلایی مأموریت با Alt و شمارنده مراحل حتی بدون این گزینه هم کار می‌کنند. همه جزئیات در logs/stage.txt ثبت می‌شوند." />
+    <string id="AIInfluence_AdvancedQuests" text="مأموریت‌های پیشرفته" />
+    <string id="AIInfluence_AdvancedQuests_Hint" text="روشن: مأموریت هوش مصنوعی در خود بازی اجرا می‌شود. اشیا و محل‌های کار در صحنه‌ها ظاهر می‌شوند (با Alt و نشانگر طلایی مشخص‌اند)، افراد و گروه‌های ذکرشده در مأموریت روی نقشه قرار می‌گیرند و بازی کارهایی را که خودتان انجام می‌دهید ثبت می‌کند؛ هر مرحله شمارنده جداگانه‌ای در دفتر مأموریت دارد. خاموش: مأموریت‌های ساده مثل قبل فقط به شکل متن در دفتر ثبت می‌شوند و طرف گفت‌وگو بر اساس حرف‌هایتان تصمیم می‌گیرد که مأموریت انجام شده یا نه." />
+    <string id="AIInfluence_Player2ModelWorldQuests" text="اقدام‌های جهان: مأموریت‌ها" />
+    <string id="AIInfluence_Player2ModelWorldQuests_Hint" text="مدل Player2 که مأموریت تازه و به‌روزرسانی‌های آن را می‌خواند و تصمیم می‌گیرد کدام بخش از متن در بازی اجرا شود: اشیا و محل‌های کار در صحنه‌ها، افراد، گروه‌ها و شمارنده مراحل. وقتی «مأموریت‌های پیشرفته» روشن باشد کار می‌کند. این یک درخواست کوتاه جداگانه است؛ به مدلی نیاز دارد که دقیقاً از قواعد پیروی کند و JSON ساختاریافته برگرداند. گزینه «(پیش‌فرض برنامه Player2)» انتخاب مدل را به خود برنامه Player2 واگذار می‌کند." />
+    <string id="AIInfluence_Player2ModelWorldEvents" text="اقدام‌های جهان: رویدادها" />
+    <string id="AIInfluence_Player2ModelWorldEvents_Hint" text="مدل Player2 که رویداد تازه جهان را می‌خواند و تصمیم می‌گیرد کدام بخش از آن روی نقشه اتفاق بیفتد: چه کسی به کجا می‌رود، چه چیزی ظاهر می‌شود و بازی چه چیزی را دنبال می‌کند. وقتی «اجرای اقدام‌های هوش مصنوعی در جهان» روشن باشد کار می‌کند. این یک درخواست کوتاه جداگانه است؛ به مدلی نیاز دارد که دقیقاً از قواعد پیروی کند و JSON ساختاریافته برگرداند. گزینه «(پیش‌فرض برنامه Player2)» انتخاب مدل را به خود برنامه Player2 واگذار می‌کند." />
+    <string id="AIInfluence_Player2ModelWorldDiplomacy" text="اقدام‌های جهان: دیپلماسی" />
+    <string id="AIInfluence_Player2ModelWorldDiplomacy_Hint" text="مدل Player2 که بیانیه فرمانروا (و بیانیه شما) را می‌خواند و تصمیم می‌گیرد کدام گفته‌ها درباره سربازان، کاروان‌ها و گشت‌ها روی نقشه اجرا شوند. جنگ، صلح، پیمان‌ها و مالیات همچنان توسط خود سامانه دیپلماسی اجرا می‌شوند. وقتی «اجرای اقدام‌های هوش مصنوعی در جهان» روشن باشد کار می‌کند. این یک درخواست کوتاه جداگانه است؛ به مدلی نیاز دارد که دقیقاً از قواعد پیروی کند و JSON ساختاریافته برگرداند. گزینه «(پیش‌فرض برنامه Player2)» انتخاب مدل را به خود برنامه Player2 واگذار می‌کند." />
+    <string id="AIInfluence_Camp_Title" text="اردوگاه لشکرکشی" />
+    <string id="AIInfluence_Camp_Page" text="می‌توانید لردها را کنار میز اردوگاه گرد هم بیاورید." />
+    <string id="AIInfluence_Camp_Make" text="برپا کردن اردوگاه" />
+    <string id="AIInfluence_Camp_Continue" text="ادامه حرکت" />
+    <string id="AIInfluence_Camp_Hint" text="برای گردآوردن لردها، به میز اردوگاه نزدیک شوید و از آن استفاده کنید." />
+    <string id="AIInfluence_Camp_Call" text="فراخواندن لردها" />
+    <string id="AIInfluence_Camp_Choose" text="چه کسانی را به میز اردوگاه دعوت می‌کنید؟" />
+    <string id="AIInfluence_Camp_Gather" text="گردآوردن" />
+    <string id="AIInfluence_Camp_Busy" text="ابتدا گفت‌وگوی فعلی را با Alt + G پایان دهید." />
+    <string id="AIInfluence_Camp_Empty" text="در حال حاضر کسی در اردوگاه نیست که دعوتش کنید." />
+    <string id="AIInfluence_Camp_Called" text="هم‌صحبت‌هایتان دور شما جمع می‌شوند. برای صحبت کردن Alt + T را بزنید." />
+    <string id="AIInfluence_Camp_Table" text="میز اردوگاه" />
+    <string id="AIInfluence_Camp_DeckTitle" text="روی عرشه کشتی فرماندهی" />
+    <string id="AIInfluence_Camp_DeckPage" text="روی عرشه می‌توانید با لردها و همراهانتان صحبت کنید." />
+    <string id="AIInfluence_Camp_DeckWalk" text="رفتن به عرشه" />
+    <string id="AIInfluence_Camp_DeckContinue" text="ادامه سفر دریایی" />
+    <string id="AIInfluence_WantedGuards" text="نگهبانان، بازیکن تحت تعقیب را می‌شناسند" />
+    <string id="AIInfluence_WantedGuards_Hint" text="نگهبانان ممکن است به‌خاطر جرم‌های قبلی، شما را از چهره بشناسند. اگر مود دیگری مسئول شناسایی است، این گزینه را خاموش کنید. این تنظیم بر واکنش شاهدان، تعقیب آغازشده و مأموریت‌های معمول مخفی‌کاری بازی اصلی اثری ندارد." />
+    <string id="AIInfluence_WantedRange" text="برد شناسایی نگهبانان (متر)" />
+    <string id="AIInfluence_WantedRange_Hint" text="بیشترین فاصله‌ای که نگهبان می‌تواند بازیکن تحت تعقیب را بشناسد. شرایط دید در فاصله نزدیک هم محاسبه می‌شود. پیش‌فرض: ۸ متر." />
+    <string id="AIInfluence_WantedTime" text="مدت لازم برای شناسایی (ثانیه)" />
+    <string id="AIInfluence_WantedTime_Hint" text="حداقل زمانی که نگهبان باید در شرایط دید مناسب شما را زیر نظر داشته باشد. در شرایط دید نامناسب، زمان بیشتری لازم است. اگر از دید خارج شوید، سوءظن کاهش می‌یابد. پیش‌فرض: ۲ ثانیه." />
   </strings>
 </base>
