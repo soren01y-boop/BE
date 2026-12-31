@@ -1451,5 +1451,53 @@
     <string id="AIInfluence_PerkBonus_HelpingHands" text="+۱٪ سرعت درمان بیماری به‌ازای هر ۱۰ جنگجو" />
     <string id="AIInfluence_PerkBonus_BattleHardened" text="سربازانی که از بیماری‌های شدید جان سالم به در ببرند، ۵٪ ایمنی دائمی می‌گیرند" />
     <string id="AIInfluence_PerkBonus_MinisterOfHealth" text="+۰٫۵٪ ایمنی گروه و +۰٫۳٪ سرعت درمان به‌ازای هر امتیاز پزشکی بالاتر از ۲۵۰" />
+      <string id="AIInfluence_PrisonerInfected" text="زندانیان اسیرشده آلوده‌اند: {DISEASE} ({COUNT})" />
+    <string id="AIInfluence_PrisonerDiedDisease" text="{COUNT} زندانی بر اثر {DISEASE} جان باختند." />
+    <string id="AIInfluence_PrisonerRecovered" text="زندانیان از {DISEASE} بهبود یافتند." />
+    <string id="AIInfluence_TreatPrisoners" text="درمان زندانیان ({SICK} بیمار)" />
+    <string id="AIInfluence_TreatPrisonersSimple" text="درمان زندانیان" />
+    <string id="AIInfluence_NoPrisoners" text="هیچ زندانی‌ای ندارید." />
+    <string id="AIInfluence_PrisonersHealthy" text="زندانیانتان سالم‌اند." />
+    <string id="AIInfluence_TreatAllPrisoners" text="همه بیماری‌های زندانیان ({COUNT} نفر)" />
+    <string id="AIInfluence_PrisonerTreatmentTitle" text="درمان زندانیان" />
+    <string id="AIInfluence_SelectPrisonerToTreat" text="افراد موردنظر برای درمان را انتخاب کنید:" />
+    <string id="AIInfluence_PrisonerLordTreatmentTitle" text="درمان لرد اسیر" />
+    <string id="AIInfluence_PrisonerLordTreated" text="زندانی {LORD} در حال درمان است ({METHOD})." />
+    <string id="AIInfluence_PrisonerTreatmentStarted" text="درمان زندانیان آغاز شد ({METHOD})." />
+    <string id="AIInfluence_PrisonerTreatmentMethodDesc" text="درمان {COUNT} زندانی. روش درمان را انتخاب کنید:" />
+    <string id="AIInfluence_DiseaseTooltipPrisoners" text="بیماری‌های زندانیان" />
+    <string id="AIInfluence_DiseaseTooltipPrisonerTroops" text="{RATE}٪ آلوده‌اند ({COUNT}/{TOTAL})" />
+    <string id="AIInfluence_Group_ArenaTraining" text="آموزش سربازان در میدان تمرین" />
+    <string id="AIInfluence_Group_LandlessClanPatrol" text="گشت‌زنی خاندان‌های بی‌زمین" />
+    <string id="AIInfluence_EnableLandlessClanPatrol" text="گشت‌زنی خاندان‌های بی‌زمین" />
+    <string id="AIInfluence_EnableLandlessClanPatrol_Hint" text="هر دو روز بازی، گروه‌های خاندان‌های بی‌زمین، از جمله خاندان بازیکن، یک سکونتگاه نزدیک و غیرمتخاصم به رهبرشان را به‌عنوان پایگاه گشت‌زنی انتخاب می‌کنند. سکونتگاه‌های محاصره‌شده، غارت‌شده یا مورد یورش کنار گذاشته می‌شوند. زمان گشت‌زنی را هوش مصنوعی اصلی بازی تعیین می‌کند؛ ارتش‌ها و فرمان‌های مستقیم همچنان اولویت دارند. خاندان‌هایی که ملک دارند از رفتار عادی بازی استفاده می‌کنند. پیش‌فرض: روشن." />
+    <string id="AIInfluence_EnableArenaTraining" text="فعال‌سازی آموزش سربازان در میدان تمرین" />
+    <string id="AIInfluence_EnableArenaTraining_Hint" text="سامانه آموزش سربازان در میدان تمرین را فعال می‌کند. اگر خاموش باشد، گزینه آن در میدان تمرین شهر نمایش داده نمی‌شود." />
+    <string id="AIInfluence_AllowAiArenaTraining" text="اجازه آموزش سربازان توسط لردهای هوش مصنوعی" />
+    <string id="AIInfluence_AllowAiArenaTraining_Hint" text="به لردهای هوش مصنوعی (خارج از خاندان بازیکن) اجازه می‌دهد وقتی بیش از نیمی از جنگجویانشان رده ۳ یا پایین‌تر دارند، سربازان خود را در میدان تمرین شهرها آموزش دهند. هزینه را ابتدا مربی از طلای خودش می‌پردازد و خاندانش کمبود آن را جبران می‌کند." />
+    <string id="AIInfluence_AllowPlayerClanAiArenaTraining" text="اجازه آموزش سربازان خاندان بازیکن توسط هوش مصنوعی" />
+    <string id="AIInfluence_AllowPlayerClanAiArenaTraining_Hint" text="به گروه‌های خاندان شما که تحت کنترل هوش مصنوعی هستند (همراهان و خویشاوندان) اجازه می‌دهد سربازانشان را خودکار در میدان تمرین شهرها آموزش دهند. هزینه را مربی و خاندان می‌پردازند و در راهنمای روزانه طلا نمایش داده می‌شود. اگر می‌خواهید آموزش سربازان خاندان کاملاً دستی باشد، این گزینه را خاموش کنید." />
+    <string id="AIInfluence_Group_Disease" text="سامانه بیماری‌ها" />
+    <string id="AIInfluence_EnableDiseaseSystem" text="فعال‌سازی سامانه بیماری‌ها" />
+    <string id="AIInfluence_EnableDiseaseSystem_Hint" text="کلید اصلی سامانه بیماری‌هاست. خاموش کردن آن هم بیماری‌های هوش مصنوعی و هم بیماری‌های فصلی و نیز سازوکارهای سرایت و درمان را غیرفعال می‌کند." />
+    <string id="AIInfluence_Group_SeasonalDiseases" text="بیماری‌های فصلی" />
+    <string id="AIInfluence_EnableSeasonalDiseases" text="فعال‌سازی بیماری‌های فصلی" />
+    <string id="AIInfluence_EnableSeasonalDiseases_Hint" text="بیماری‌های فصلی (سرماخوردگی، آنفلوانزا، برونشیت و...) را برای قهرمانان و سربازان، هم روی نقشه و هم در سکونتگاه‌ها، فعال می‌کند. (کدخدایان، بازرگانان و دیگر بزرگان، پادگان و شبه‌نظامیان فقط هنگام همه‌گیری بیمار می‌شوند.) این بیماری‌ها خفیف‌تر از همه‌گیری‌های هوش مصنوعی‌اند و به اقدامات هوش مصنوعی وابسته نیستند." />
+    <string id="AIInfluence_SeasonalDiseaseBaseChance" text="شانس پایه ابتلا (در هر ۶ ساعت)" />
+    <string id="AIInfluence_SeasonalDiseaseBaseChance_Hint" text="شانس پایه ابتلای قهرمان به بیماری فصلی در هر بررسی شش‌ساعته. برای سربازان، این مقدار شانس روزانه هر سرباز است (در هر یک از چهار بررسی، یک‌چهارم شانس محاسبه می‌شود)، بنابراین نسبت بیماران به اندازه گروه بستگی ندارد. فصل، آب‌وهوا و سفر دریایی به این مقدار اضافه می‌شوند؛ در سکونتگاه فقط فصل اثر دارد، چون افراد زیر سقف هستند. پیش‌فرض: ۰٫۱۵٪." />
+    <string id="AIInfluence_SeasonalDiseaseMaxChance" text="حداکثر شانس ابتلا" />
+    <string id="AIInfluence_SeasonalDiseaseMaxChance_Hint" text="سقف شانس نهایی ابتلا در هر بررسی شش‌ساعته پس از محاسبه فصل، آب‌وهوا و سفر دریایی. با شانس ۲٪، در گروهی بدون پزشک حدود یک‌چهارم سربازان بیمار می‌شوند؛ با ۵٪ یا بیشتر، بیشتر آن‌ها بیمار خواهند شد. پیش‌فرض: ۵٪." />
+    <string id="AIInfluence_SeasonalWinterBonus" text="پاداش ابتلا در زمستان" />
+    <string id="AIInfluence_SeasonalWinterBonus_Hint" text="در زمستان به شانس پایه اضافه می‌شود. پیش‌فرض: ۰٫۴٪+." />
+    <string id="AIInfluence_SeasonalAutumnBonus" text="پاداش ابتلا در پاییز" />
+    <string id="AIInfluence_SeasonalAutumnBonus_Hint" text="در پاییز به شانس پایه اضافه می‌شود. پیش‌فرض: ۰٫۲٪+." />
+    <string id="AIInfluence_SeasonalSpringBonus" text="پاداش ابتلا در بهار" />
+    <string id="AIInfluence_SeasonalSpringBonus_Hint" text="در بهار به شانس پایه اضافه می‌شود. پیش‌فرض: ۰٫۱۵٪+." />
+    <string id="AIInfluence_SeasonalSummerBonus" text="پاداش ابتلا در تابستان" />
+    <string id="AIInfluence_SeasonalSummerBonus_Hint" text="در تابستان به شانس پایه اضافه می‌شود. پیش‌فرض: ۰٫۰۵٪+." />
+    <string id="AIInfluence_SeasonalWeatherLightRainBonus" text="پاداش: باران ملایم" />
+    <string id="AIInfluence_SeasonalWeatherLightRainBonus_Hint" text="هنگام باران ملایم به شانس پایه اضافه می‌شود. پیش‌فرض: ۰٫۱٪+." />
+    <string id="AIInfluence_SeasonalWeatherHeavyRainBonus" text="پاداش: باران شدید / توفان" />
+    <string id="AIInfluence_SeasonalWeatherHeavyRainBonus_Hint" text="هنگام باران شدید یا توفان به شانس پایه اضافه می‌شود. پیش‌فرض: ۰٫۲٪+." />
   </strings>
 </base>
