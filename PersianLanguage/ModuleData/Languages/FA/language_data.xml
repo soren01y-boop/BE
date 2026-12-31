@@ -23,7 +23,7 @@
 <LanguageFile xml_path="FA/NavalDLC/std_ship_upgrade_pieces_xml.xml" />
 
 
- <LanguageFile xml_path="FA/Native/fa_functions.xml" />
+ <LanguageFile xml_path="FA/Native/std_functions.xml" />
   <LanguageFile xml_path="FA/Native/std_crafting_pieces_xml.xml" />
   <LanguageFile xml_path="FA/Native/std_global_strings_xml.xml" />
   <LanguageFile xml_path="FA/Native/std_common_strings_xml.xml" />
@@ -49,7 +49,7 @@
   <LanguageFile xml_path="FA/Native/std_TaleWorlds_PlatformService_Epic.xml" />
   <LanguageFile xml_path="FA/Native/std_TaleWorlds_PlatformService_GDK.xml" />
   <LanguageFile xml_path="FA/Native/std_TaleWorlds_PlatformService_PS.xml" />
-  <LanguageFile xml_path="FA/Native/std_photo_mode_strings_xml.xml" />
+  
 
   <LanguageFile xml_path="FA/CustomBattle/std_custom_battle_scenes_xml.xml" />
   <LanguageFile xml_path="FA/CustomBattle/std_custombattlecharacters_xml.xml" />
@@ -75,7 +75,7 @@
   <LanguageFile xml_path="FA/SandBox/std_SandBox_ViewModelCollection.xml" />
   <LanguageFile xml_path="FA/SandBox/std_settlements_xml.xml" />
   <LanguageFile xml_path="FA/SandBox/std_spclans_xml.xml" />
-  <LanguageFile xml_path="FA/SandBox/std_spkingdoms_xml.xml " />
+  <LanguageFile xml_path="FA/SandBox/std_spkingdoms_xml.xml" />
   <LanguageFile xml_path="FA/SandBox/std_spprojects_xml.xml" />
   <LanguageFile xml_path="FA/SandBox/std_spspecialcharacters_xml.xml" />
   <LanguageFile xml_path="FA/SandBox/std_spworkshops_xml.xml" />
@@ -85,11 +85,7 @@
   <LanguageFile xml_path="FA/SandBox/std_voice_strings_xml.xml" />
   <LanguageFile xml_path="FA/SandBox/std_wanderer_strings_xml.xml" />
   <LanguageFile xml_path="FA/SandBox/std_world_lore_strings_xml.xml" />
-  <LanguageFile xml_path="FA/SandBox/Videos/CampaignIntro/campaign_intro_ar.srt" />
-  <LanguageFile xml_path="FA/SandBox/Videos/CampaignOutro/imperial_outro_ar.srt" />
-  <LanguageFile xml_path="FA/SandBox/Videos/CampaignOutro/anti_imperial_outro_ar.srt" />
 
-  <LanguageFile xml_path="FA/SandBoxCore/std_SandBox.xml" />
   <LanguageFile xml_path="FA/SandBoxCore/std_spcultures_xml.xml" />
   <LanguageFile xml_path="FA/SandBoxCore/std_spitems_xml.xml" />
   <LanguageFile xml_path="FA/SandBoxCore/std_spnpccharacters_xml.xml" />
