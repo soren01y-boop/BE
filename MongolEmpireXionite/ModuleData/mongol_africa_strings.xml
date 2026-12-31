@@ -10,30 +10,30 @@
      Berber leaders from this exact century; Theodoros, Sarapion and Horion are ordinary Greek names from the
      Egyptian papyri of the same period. Nobody here is called by a name that did not exist yet.
 --><strings>
-	<string id="mongol_misri_desc" text="The Egyptians of the Nile, whose land fed the great cities of the eastern sea. Alexandria is the western gate, Memphis the old granary, and the Thebaid road reaches deep into the south. River farms, desert roads and the Red Sea ports make Egypt a realm whose wealth and strength begin with the Nile."/>
-	<string id="be_misri" text="Misri"/>
-	<string id="be_misri_desc" text="The Copts of the Nile - the people of Aegyptus, whose land fed Constantinople for three centuries. Alexandria is their gate and Memphis their granary; the desert of the Thebaid their refuge. They kept a faith of their own against the emperor, and when the armies of the Caliphate came up the Delta in the year 18 they had little reason to love the men who taxed them."/>
-	<string id="be_berber" text="Berber"/>
-	<string id="be_berber_desc" text="The free men of the Maghreb - the Mauri, Gaetuli and Garamantes of the mountains and the great desert. Rome held their coast but never their highlands. They fight from the saddle with javelin and short spear, they know every water-hole between the Atlas and the Tripolitanian shore, and they answer to clan and not to emperor. Some kept the old gods, some took the Donatist cross; all of them kept their own law."/>
-	<string id="misr_kingdom_name" text="Misr"/>
-	<string id="misr_kingdom_short" text="Misr"/>
-	<string id="misr_kingdom_title" text="Misr"/>
-	<string id="misr_ruler_title" text="Komes"/>
-	<string id="misr_kingdom_desc" text="Egypt - the gift of the river, the granary of the world. For three centuries the corn of the Nile fed Constantinople, and for three centuries the men who grew it were taxed by an emperor whose creed they had rejected. Alexandria still has the loudest mob in the Mediterranean; the Thebaid still hides its monks in the desert; and the fellah in the field still pays, to whoever holds the dykes. When the army of the Caliphate came up the Delta, the bishop and the landlord found they had less to lose than they had feared."/>
-	<string id="barqa_kingdom_name" text="Barqa"/>
-	<string id="barqa_kingdom_short" text="Barqa"/>
-	<string id="barqa_kingdom_title" text="Barqa"/>
-	<string id="barqa_ruler_title" text="Sheikh"/>
-	<string id="barqa_kingdom_desc" text="The Cyrenaican shore and the desert behind it - the land the Romans called Libya Superior, and never held past the coast road. Ptolemais is a Greek town with a Berber hinterland; the Ammonium oasis answers to no emperor in living memory. The hill clans ride out on horses that cost little and outlast anything bred in a stable. Whoever would rule Barqa must first be invited by the Lawata, and the Lawata have invited few."/>
-	<string id="clan_misr_1_name" text="House of the Delta"/>
-	<string id="clan_misr_1_desc" text="The landed houses of the Delta kept Egypt's granaries and river offices running through changing rulers. Their wealth is wheat, their power is the Nile, and they know every tax-collector who has come upriver."/>
-	<string id="clan_misr_2_name" text="House of the Upper Nile"/>
-	<string id="clan_misr_2_desc" text="The houses of Upper Egypt hold lands from the first cataract to the Fayyum. They control the desert-road trade and the river towns of the Thebaid."/>
-	<string id="clan_barqa_1_name" text="Banu Lawata"/>
-	<string id="clan_barqa_1_desc" text="The Lawata - the great Berber tribe of the Cyrenaican shore, masters of the hill country between the sea and the desert. They were old when Rome was young, they have buried every army that tried to hold the highlands, and they reckon their law by the tribe and not by any book."/>
-	<string id="clan_barqa_2_name" text="Banu Hawwara"/>
-	<string id="clan_barqa_2_desc" text="The Hawwara of the inner desert - herders, raiders and guides, who know every water-hole between the Gulf of Sidra and the oases of the south. A horseman of the Hawwara will outrun anything on two legs or four, and he will not stay to be caught."/>
-	<string id="misr_lord_1_1_name" text="Olympiodoros"/>
+	<string id="mongol_misri_desc" text="مصریانِ کرانهٔ نیل، مردمی هستند که سرزمینشان خوراک شهرهای بزرگ دریای شرقی را فراهم می‌کند. اسکندریه دروازهٔ غربی مصر است، ممفیس انبار غلهٔ کهن آن و جادهٔ تبای تا ژرفای جنوب امتداد دارد. زمین‌های حاصلخیز کنار رود، راه‌های بیابانی و بندرهای دریای سرخ، مصر را به سرزمینی ثروتمند و نیرومند تبدیل کرده‌اند؛ سرزمینی که همه‌چیزش از نیل آغاز می‌شود."/>
+	<string id="be_misri" text="مصری"/>
+	<string id="be_misri_desc" text="قبطی‌های کرانهٔ نیل، مردمان مصرند؛ سرزمینی که سه قرن غلهٔ قسطنطنیه را فراهم می‌کرد. اسکندریه دروازهٔ بازرگانی آن‌هاست و ممفیس انبار غله‌شان؛ بیابان تبای هم پناهگاهشان. آن‌ها در برابر امپراتور، آیین خودشان را حفظ کردند و وقتی سپاهیان خلافت در سال هجدهم هجری به دلتا رسیدند، دلیلی نداشتند از کسانی که از آن‌ها مالیات می‌گرفتند دل خوشی داشته باشند."/>
+	<string id="be_berber" text="بربر"/>
+	<string id="be_berber_desc" text="مردمان آزاد مغرب؛ از موری‌ها و گائتولی‌ها گرفته تا گارامانت‌هایی که در کوهستان‌ها و بیابان پهناور زندگی می‌کنند. روم ساحلشان را در اختیار داشت، اما هیچ‌وقت نتوانست بر بلندی‌های سرزمینشان چیره شود. از روی اسب با زوبین و نیزهٔ کوتاه می‌جنگند، همهٔ چشمه‌ها و آبشخورهای میان اطلس و ساحل طرابلس را می‌شناسند و بیشتر از آن‌که فرمان امپراتور را ببرند، به قبیله‌شان وفادارند. بعضی هنوز خدایان کهن را می‌پرستند و بعضی صلیب دوناتیستی را پذیرفته‌اند؛ اما همه قانون و رسم خودشان را حفظ کرده‌اند."/>
+	<string id="misr_kingdom_name" text="مصر"/>
+	<string id="misr_kingdom_short" text="مصر"/>
+	<string id="misr_kingdom_title" text="مصر"/>
+	<string id="misr_ruler_title" text="کومس"/>
+	<string id="misr_kingdom_desc" text="مصر، بخشش رود و انبار غلهٔ جهان است. سه قرن غلهٔ نیل خوراک قسطنطنیه را فراهم کرد و در تمام این مدت، امپراتوری از کشاورزانی مالیات گرفت که آیینش را نپذیرفته بودند. اسکندریه هنوز پرهیاهوترین شهر مدیترانه است؛ راهبان تبای همچنان در بیابان پناه می‌گیرند و کشاورز مصری هم محصولش را به هرکس که بندهای رود را در اختیار داشته باشد، می‌دهد. وقتی سپاه خلافت به دلتا رسید، اسقف و زمین‌دار فهمیدند چیز زیادی برای از دست دادن ندارند."/>
+	<string id="barqa_kingdom_name" text="برقه"/>
+	<string id="barqa_kingdom_short" text="برقه"/>
+	<string id="barqa_kingdom_title" text="برقه"/>
+	<string id="barqa_ruler_title" text="شیخ"/>
+	<string id="barqa_kingdom_desc" text="کرانه‌های سیرنائیکا و بیابان‌های پشت آن؛ سرزمینی که رومی‌ها آن را لیبی علیا می‌نامیدند، اما هیچ‌وقت نتوانستند فراتر از جادهٔ ساحلی بر آن مسلط شوند. پتولماییس شهری یونانی با سرزمین‌هایی بربرنشین در اطراف آن است و واحهٔ آمونیوم زیر بار فرمان هیچ امپراتوری نمی‌رود. قبیله‌های کوهستانی با اسب‌هایی به میدان می‌آیند که خرج چندانی ندارند و از اسب‌های اصطبل‌پرورده جان‌سخت‌ترند. هرکس بخواهد بر برقه حکومت کند، اول باید از لو‌اته دعوت بگیرد؛ و لو‌اته تا امروز کمتر کسی را دعوت کرده‌اند."/>
+	<string id="clan_misr_1_name" text="خاندان دلتا"/>
+	<string id="clan_misr_1_desc" text="خاندان‌های زمین‌دار دلتا، در روزگار فرمانروایی حاکمان گوناگون، انبارهای غله و اداره‌های رودخانه‌ای مصر را سرپا نگه داشته‌اند. ثروتشان گندم است، قدرتشان از نیل می‌آید و همهٔ مأموران مالیاتی را که از رود بالا آمده‌اند می‌شناسند."/>
+	<string id="clan_misr_2_name" text="خاندان نیل علیا"/>
+	<string id="clan_misr_2_desc" text="خاندان‌های مصر علیا از آبشار نخست نیل تا فیوم زمین‌های گسترده‌ای دارند. آن‌ها بازرگانی در راه‌های بیابانی و شهرهای کنار رود در منطقهٔ تبای را کنترل می‌کنند."/>
+	<string id="clan_barqa_1_name" text="بنی‌لواته"/>
+	<string id="clan_barqa_1_desc" text="لواته، قبیلهٔ بزرگ بربر در کرانهٔ سیرنائیکا و فرمانروای بلندی‌های میان دریا و بیابان‌اند. قدمتشان از روزگار قدرت‌گرفتن روم هم بیشتر است. هر سپاهی که خواسته بلندی‌هایشان را به زور نگه دارد، در این سرزمین از میان رفته؛ چون قانونشان را از رسم قبیله می‌گیرند، نه از نوشته‌های بیگانه."/>
+	<string id="clan_barqa_2_name" text="بنی‌هواره"/>
+	<string id="clan_barqa_2_desc" text="هواره‌های بیابان‌های داخلی؛ دامدار، جنگجو و راهنمای کاروان‌اند و تمام آبشخورهای میان خلیج سدره و واحه‌های جنوبی را می‌شناسند. سوارکار هواره از هر جنبنده‌ای، چه انسان و چه حیوان، تندتر می‌تازد و پیش از آن‌که کسی به او برسد، ناپدید می‌شود."/>
+	<string id="misr_lord_1_1_name" text="المپیودوروس"/>
 	<string id="misr_lady_1_1_name" text="Tsenpetnefer"/>
 	<string id="misr_lord_1_2_name" text="Patermoute"/>
 	<string id="misr_lord_1_3_name" text="Paphnouti"/>
@@ -51,29 +51,29 @@
 	<string id="barqa_lord_2_2_name" text="Ierna"/>
 
 	<!-- troop names -->
-	<string id="misri_fellah" text="Misri Fellah"/>
-	<string id="misri_nile_spearman" text="Nile Spearman"/>
-	<string id="misri_archer" text="Misri Archer"/>
-	<string id="misri_archer_veteran" text="Veteran Nile Archer"/>
-	<string id="misri_palace_guard" text="Palace Guard"/>
-	<string id="misri_militia_spearman" text="Misri Militia Spearman"/>
-	<string id="misri_militia_archer" text="Misri Militia Archer"/>
-	<string id="misri_militia_veteran_spearman" text="Veteran Misri Militia Spearman"/>
-	<string id="misri_militia_veteran_archer" text="Veteran Misri Militia Archer"/>
-	<string id="berber_tribesman" text="Berber Tribesman"/>
-	<string id="berber_javelineer" text="Berber Javelineer"/>
-	<string id="berber_horseman" text="Berber Horseman"/>
-	<string id="berber_noble_horseman" text="Berber Noble Horseman"/>
-	<string id="berber_champion" text="Berber Champion"/>
-	<string id="berber_militia_spearman" text="Berber Militia Spearman"/>
-	<string id="berber_militia_javelineer" text="Berber Militia Javelineer"/>
-	<string id="berber_militia_veteran_spearman" text="Veteran Berber Militia Spearman"/>
-	<string id="berber_militia_veteran_javelineer" text="Veteran Berber Militia Javelineer"/>
+	<string id="misri_fellah" text="کشاورز مصری"/>
+	<string id="misri_nile_spearman" text="نیزه‌دار نیل"/>
+	<string id="misri_archer" text="کماندار مصری"/>
+	<string id="misri_archer_veteran" text="کماندار کارکشتهٔ نیل"/>
+	<string id="misri_palace_guard" text="نگهبان کاخ"/>
+	<string id="misri_militia_spearman" text="نیزه‌دار مردمی مصر"/>
+	<string id="misri_militia_archer" text="کماندار مردمی مصر"/>
+	<string id="misri_militia_veteran_spearman" text="نیزه‌دار کارکشتهٔ مردمی مصر"/>
+	<string id="misri_militia_veteran_archer" text="کماندار کارکشتهٔ مردمی مصر"/>
+	<string id="berber_tribesman" text="جنگجوی قبیله‌ای بربر"/>
+	<string id="berber_javelineer" text="زوبین‌انداز بربر"/>
+	<string id="berber_horseman" text="سوارکار بربر"/>
+	<string id="berber_noble_horseman" text="سوارکار اشراف‌زادهٔ بربر"/>
+	<string id="berber_champion" text="پهلوان بربر"/>
+	<string id="berber_militia_spearman" text="نیزه‌دار مردمی بربر"/>
+	<string id="berber_militia_javelineer" text="زوبین‌انداز مردمی بربر"/>
+	<string id="berber_militia_veteran_spearman" text="نیزه‌دار کارکشتهٔ مردمی بربر"/>
+	<string id="berber_militia_veteran_javelineer" text="زوبین‌انداز کارکشتهٔ مردمی بربر"/>
 	<string id="be_afriqi" text="{=be_afriqi}Ifriqiya"/>
 	<string id="be_afriqi_desc" text="{=be_afriqi_desc}Africa Proconsularis - Carthage and the Medjerda valley"/>
-	<string id="afriqiya_kingdom_name" text="Kingdom of Africa"/>
-	<string id="afriqiya_kingdom_short" text="Africa"/>
-	<string id="afriqiya_kingdom_title" text="Kingdom of Africa"/>
+	<string id="afriqiya_kingdom_name" text="پادشاهی آفریقا"/>
+	<string id="afriqiya_kingdom_short" text="آفریقا"/>
+	<string id="afriqiya_kingdom_title" text="پادشاهی آفریقا"/>
 	<string id="afriqiya_ruler_title" text="{=afriqiya_ruler_title}Rex"/>
 	<string id="afriqiya_kingdom_desc" text="A single playable realm uniting Ifriqiya, Numidia and Tripolitania in this alternate-history campaign; its borders and political coalition are a gameplay design, not a claim of an exact historical state."/>
 	<string id="clan_ifriqiya_1_name" text="{=clan_ifriqiya_1_name}Aurelii"/>
@@ -92,21 +92,21 @@
 	<string id="afr_lord_2_1_name" text="{=afr_lord_2_1_name}Quodvultdeus Cresconius"/>
 	<string id="afr_lord_2_2_name" text="{=afr_lord_2_2_name}Donatus"/>
 	<string id="afr_lady_2_1_name" text="{=afr_lady_2_1_name}Adeodata"/>
-	<string id="misr_kingdom.name" text="Aegyptus"/>
-	<string id="misr_kingdom.short_name" text="Aegyptus"/>
-	<string id="misr_kingdom.title" text="Prefecture of Aegyptus"/>
-	<string id="misr_kingdom.ruler_title" text="Augustal Prefect"/>
-	<string id="misr_kingdom.text" text="The Nile does not rise for a foreign emperor any longer. When the last Roman garrison sailed for Constantinople the great landowners of the valley simply stopped sending the grain fleet, and discovered that no one could make them send it. Now the Prefecture of Aegyptus answers to its own prefect, courts its own bishops, and sells its wheat to whoever pays in gold rather than in promises. The deserts on either side keep it safe; the river keeps it rich."/>
-	<string id="clan_misr_magna_name" text="House of Mareotis"/>
-	<string id="clan_misr_magna_desc" text="The old Egyptian houses of Alexandria hold the Delta estates, the grain fleet and the Great Harbour. Their warehouses, river offices and wheat contracts give them influence from the coast to the Nile towns."/>
-	<string id="clan_misr_heb_name" text="House of the Thebaid"/>
-	<string id="clan_misr_heb_desc" text="The houses of Upper Egypt hold estates from the Fayyum to the first cataract. Their wealth comes from flax, papyrus and river tolls, and they know every village and road along the Nile."/>
-	<string id="clan_misr_syene_name" text="House of Syene"/>
+	<string id="misr_kingdom.name" text="مصر"/>
+	<string id="misr_kingdom.short_name" text="مصر"/>
+	<string id="misr_kingdom.title" text="ولایت مصر"/>
+	<string id="misr_kingdom.ruler_title" text="فرماندار آگوستالی"/>
+	<string id="misr_kingdom.text" text="نیل دیگر برای امپراتوری بیگانه طغیان نمی‌کند. وقتی آخرین پادگان رومی راهی قسطنطنیه شد، زمین‌داران بزرگ درهٔ نیل هم فرستادن ناوگان غله را متوقف کردند و فهمیدند دیگر کسی نمی‌تواند مجبورشان کند. حالا ولایت مصر فرماندار خودش را دارد، اسقف‌های خودش را برمی‌گزیند و گندمش را به هرکس که طلا بدهد می‌فروشد، نه به کسی که فقط وعده می‌دهد. بیابان‌های دو سوی مصر از آن محافظت می‌کنند و رود نیل ثروتش را تأمین می‌کند."/>
+	<string id="clan_misr_magna_name" text="خاندان مارئوتیس"/>
+	<string id="clan_misr_magna_desc" text="خاندان‌های کهن اسکندریه مالک زمین‌های دلتا، ناوگان حمل غله و بندر بزرگ شهرند. انبارها، اداره‌های رودخانه‌ای و قراردادهای خریدوفروش گندم، نفوذشان را از ساحل تا شهرهای کنار نیل گسترش داده است."/>
+	<string id="clan_misr_heb_name" text="خاندان تبای"/>
+	<string id="clan_misr_heb_desc" text="خاندان‌های مصر علیا از فیوم تا آبشار نخست نیل املاک گسترده‌ای دارند. ثروتشان از کشت کتان، تولید پاپیروس و گرفتن عوارض عبور از رودخانه به دست می‌آید و همهٔ روستاها و راه‌های کنار نیل را می‌شناسند."/>
+	<string id="clan_misr_syene_name" text="خاندان اسوان"/>
 	<string id="clan_misr_syene_desc" text="The lords of the first cataract, who hold the last mile of the Nile before the desert swallows it. Half their kin are Nubian, their marriages run upriver past any emperor's reach, and their toll on the granite road is the oldest tax in Egypt."/>
-	<string id="clan_misr_red_name" text="House of Myos Hormos"/>
-	<string id="clan_misr_red_desc" text="The caravan-lords of the Red Sea shore. They do not farm; they move. Frankincense from the south, porphyry from the mountains, Indian cloth through Myos Hormos - none of it reaches the Nile without their leave, and their leave has a price."/>
-	<string id="clan_misr_theb_name" text="House of Hermonthis"/>
-	<string id="clan_misr_theb_desc" text="The lords of the middle Nile and the desert roads behind it. Their castles command the Fayyum approach and the caravan track to the oases; their men are as likely to be desert scouts as river boatmen, and they change sides with the season."/>
+	<string id="clan_misr_red_name" text="خاندان میوس هورموس"/>
+	<string id="clan_misr_red_desc" text="اربابان کاروان‌دار کرانهٔ دریای سرخ‌اند. کشاورزی نمی‌کنند؛ کارشان جابه‌جایی کالاست. کندر جنوب، سنگ پورفیری کوهستان و پارچه‌های هندی از بندر میوس هورموس می‌گذرند. هیچ‌کدام بدون اجازهٔ آن‌ها به نیل نمی‌رسد و این اجازه هم ارزان نیست."/>
+	<string id="clan_misr_theb_name" text="خاندان هرمونتیس"/>
+	<string id="clan_misr_theb_desc" text="اربابان بخش میانی نیل و راه‌های بیابانی پشت آن‌اند. قلعه‌هایشان مسیر ورودی فیوم و راه کاروان‌های واحه‌ها را زیر نظر دارد. افرادشان به همان اندازه که دیده‌بان بیابان‌اند، قایقران رودخانه هم هستند و بسته به شرایط، جانبشان را عوض می‌کنند."/>
 	<string id="AegHeroBio_misr_lord_1_1" text="Augustal Prefect of Aegyptus. He has held the Delta against three imperial envoys and one rival magnate, and he keeps the grain fleet in harbour until the price is right."/>
 	<string id="AegHeroBio_misr_lady_1_1" text="Mistress of the Alexandrian household. She owns half the warehouses on the Great Harbour and knows the weight of every ship that leaves it."/>
 	<string id="AegHeroBio_misr_lord_1_2" text="Commander of the Delta garrisons. He learned war on the Thebaid frontier and has never trusted a man who fights from a horse."/>
