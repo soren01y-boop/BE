@@ -17,10 +17,10 @@
   <string id="be_alanian_steppe_horseman" text="سوارکار استپ آلانی"/>
   <string id="be_bandit_isaurian_boss" text="رهبر ایزوریایی"/>
   <string id="be_bosporan_bowman" text="کماندار بسفری"/>
-  <string id="be_celtic_chieftain" text="سردار سلتی"/>
+  <string id="be_celtic_chieftain" text="سرکرده قبیلهٔ سلتی"/>
   <string id="be_germanic_archer" text="کماندار ژرمنی"/>
   <string id="be_germanic_axeman" text="تبرزن ژرمنی"/>
-  <string id="be_germanic_chieftain" text="سردار ژرمنی"/>
+  <string id="be_germanic_chieftain" text="سرکرده قبیلهٔ ژرمنی"/>
   <string id="be_germanic_degn" text="دگن ژرمنی"/>
   <string id="be_germanic_horseman" text="سوارکار ژرمنی"/>
   <string id="be_germanic_hunter" text="شکارچی ژرمنی"/>
@@ -45,7 +45,7 @@
   <string id="be_nordic_thrall_footman" text="پیاده‌نظام برده نوردیک"/>
   <string id="be_nordic_thrall_huntsman" text="شکارچی برده نوردیک"/>
   <string id="be_nordic_veteran_slinger" text="فلاخن‌انداز کهنه‌کار نوردیک"/>
-  <string id="be_slavic_chieftain" text="سردار اسلاو"/>
+  <string id="be_slavic_chieftain" text="سرکرده قبیلهٔ اسلاو"/>
   <string id="bosporan_bat_template_lady" text="ست نبرد بسفری برای بانو غیررزمی"/>
   <string id="bosporan_bat_template_medium" text="ست‌های نبرد متوسط بسفری"/>
   <string id="burgundian_bat_template_lady" text="ست نبرد بورگوندی برای بانو غیررزمی"/>
@@ -1155,7 +1155,7 @@
         <string id="armed_trader_alanian" text="تاجر مسلح آلانی"/>
         <string id="armed_trader_alemannic" text="تاجر مسلح آلامانی"/>
         <string id="armed_trader_armenian" text="تاجر مسلح ارمنی"/>
-        <string id="armed_trader_bosporan" text="تاجر مسلح بسپوری"/>
+        <string id="armed_trader_bosporan" text="تاجر مسلح بسفری"/>
         <string id="armed_trader_burgundian" text="تاجر مسلح بورگوندی"/>
         <string id="armed_trader_caledonian" text="تاجر مسلح کالدونیایی"/>
         <string id="armed_trader_caucasian" text="تاجر مسلح قفقازی"/>
@@ -1189,7 +1189,7 @@
         <string id="be_alamannic_swordsman" text="شمشیرزن آلامانی"/>
         <string id="be_alamannic_veteran_swordsman" text="شمشیرزن کهنه‌کار آلامانی"/>
         <string id="be_alanian_cataphract_archer" text="کماندار کاتافراکت آلانی"/>
-        <string id="be_alanian_chieftain" text="سردار آلانی"/>
+        <string id="be_alanian_chieftain" text="سرکرده قبیلهٔ آلانی"/>
         <string id="be_alanian_dismounted_guard" text="گارد پیاده آلانی"/>
         <string id="be_alanian_dismounted_warrior" text="جنگجوی پیاده آلانی"/>
         <string id="be_alanian_elite_charger" text="سوارکار تکاور نخبه آلانی"/>
@@ -1215,7 +1215,7 @@
         <string id="be_arabic_bowman" text="کماندار عربی"/>
         <string id="be_arabic_camel_cataphract" text="کاتافراکت شترسوار عربی"/>
         <string id="be_arabic_camel_warrior" text="جنگجوی شترسوار عربی"/>
-        <string id="be_arabic_chieftain" text="سردار عربی"/>
+        <string id="be_arabic_chieftain" text="سرکرده قبیلهٔ عربی"/>
         <string id="be_arabic_desert_horseman" text="سوارکار بیابان عربی"/>
         <string id="be_arabic_desert_hunter" text="شکارچی بیابان عربی"/>
         <string id="be_arabic_desert_skirmisher" text="تکاور بیابان عربی"/>
@@ -1267,28 +1267,28 @@
         <string id="be_bandit_kofyar_clan_warrior" text="جنگجوی کلان کوفیار"/>
         <string id="be_bandit_kofyar_clansman" text="عضو کلان کوفیار"/>
         <string id="be_bandit_kofyar_trained_warrior" text="جنگجوی آموزش‌دیده کوفیار"/>
-        <string id="be_bosporan_archer" text="کماندار بسپوری"/>
-        <string id="be_bosporan_armed_citizen" text="شهروند مسلح بسپوری"/>
-        <string id="be_bosporan_cataphract" text="کاتافراکت بسپوری"/>
-        <string id="be_bosporan_cavalry_archer" text="کماندار سواره بسپوری"/>
-        <string id="be_bosporan_cavalry_guard" text="گارد سواره بسپوری"/>
-        <string id="be_bosporan_cavalryman" text="سوارکار بسپوری"/>
-        <string id="be_bosporan_elite_cataphract" text="کاتافراکت نخبه بسپوری"/>
-        <string id="be_bosporan_heavy_infantryman" text="پیاده‌نظام سنگین بسپوری"/>
-        <string id="be_bosporan_heavy_javelinman" text="زوبین‌انداز سنگین بسپوری"/>
-        <string id="be_bosporan_heavy_retainer" text="ملازم سنگین بسپوری"/>
-        <string id="be_bosporan_heavy_spearman" text="نیزه‌دار سنگین بسپوری"/>
-        <string id="be_bosporan_infantryman" text="پیاده‌نظام بسپوری"/>
-        <string id="be_bosporan_javelinman" text="زوبین‌انداز بسپوری"/>
-        <string id="be_bosporan_militia_archer" text="کماندار شبه‌نظامی بسپوری"/>
-        <string id="be_bosporan_militia_spearman" text="نیزه‌دار شبه‌نظامی بسپوری"/>
-        <string id="be_bosporan_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی بسپوری"/>
-        <string id="be_bosporan_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی بسپوری"/>
-        <string id="be_bosporan_militiaman" text="شبه‌نظامی بسپوری"/>
-        <string id="be_bosporan_mounted_retainer" text="ملازم سواره بسپوری"/>
-        <string id="be_bosporan_noble_retainer" text="ملازم نجیب‌زاده بسپوری"/>
-        <string id="be_bosporan_spearman" text="نیزه‌دار بسپوری"/>
-        <string id="be_bosporant_sergeant" text="گروهبان بسپوری"/>
+        <string id="be_bosporan_archer" text="کماندار بسفری"/>
+        <string id="be_bosporan_armed_citizen" text="شهروند مسلح بسفری"/>
+        <string id="be_bosporan_cataphract" text="کاتافراکت بسفری"/>
+        <string id="be_bosporan_cavalry_archer" text="کماندار سواره بسفری"/>
+        <string id="be_bosporan_cavalry_guard" text="گارد سواره بسفری"/>
+        <string id="be_bosporan_cavalryman" text="سوارکار بسفری"/>
+        <string id="be_bosporan_elite_cataphract" text="کاتافراکت نخبه بسفری"/>
+        <string id="be_bosporan_heavy_infantryman" text="پیاده‌نظام سنگین بسفری"/>
+        <string id="be_bosporan_heavy_javelinman" text="زوبین‌انداز سنگین بسفری"/>
+        <string id="be_bosporan_heavy_retainer" text="ملازم سنگین بسفری"/>
+        <string id="be_bosporan_heavy_spearman" text="نیزه‌دار سنگین بسفری"/>
+        <string id="be_bosporan_infantryman" text="پیاده‌نظام بسفری"/>
+        <string id="be_bosporan_javelinman" text="زوبین‌انداز بسفری"/>
+        <string id="be_bosporan_militia_archer" text="کماندار شبه‌نظامی بسفری"/>
+        <string id="be_bosporan_militia_spearman" text="نیزه‌دار شبه‌نظامی بسفری"/>
+        <string id="be_bosporan_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی بسفری"/>
+        <string id="be_bosporan_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی بسفری"/>
+        <string id="be_bosporan_militiaman" text="شبه‌نظامی بسفری"/>
+        <string id="be_bosporan_mounted_retainer" text="ملازم سواره بسفری"/>
+        <string id="be_bosporan_noble_retainer" text="ملازم نجیب‌زاده بسفری"/>
+        <string id="be_bosporan_spearman" text="نیزه‌دار بسفری"/>
+        <string id="be_bosporant_sergeant" text="گروهبان بسفری"/>
         <string id="be_burgundian_hendinos_guard" text="گارد هندینوس بورگوندی"/>
         <string id="be_burgundian_mounted_guard" text="گارد سواره بورگوندی"/>
         <string id="be_burgundian_mounted_retainer" text="ملازم سواره بورگوندی"/>
@@ -1437,7 +1437,7 @@
         <string id="be_khorasmian_camel_rider" text="شترسوار خوارزمی"/>
         <string id="be_khorasmian_fighter" text="جنگجوی خوارزمی"/>
         <string id="be_khorasmian_veteran" text="کهنه‌کار خوارزمی"/>
-        <string id="be_kurdish_chieftain" text="سردار کرد"/>
+        <string id="be_kurdish_chieftain" text="سرکرده قبیلهٔ کرد"/>
         <string id="be_kushan_archer" text="کماندار کوشانی"/>
         <string id="be_kushan_axeman" text="تبرزن کوشانی"/>
         <string id="be_kushan_chosen_axeman" text="تبرزن برگزیده کوشانی"/>
@@ -1479,7 +1479,7 @@
         <string id="be_mercenary_bucellarius_elite_horseman" text="سوارکار نخبه بوکلاریوس"/>
         <string id="be_mercenary_bucellarius_guard" text="گارد بوکلاریوس"/>
         <string id="be_mercenary_bucellarius_horseman" text="سوارکار بوکلاریوس"/>
-        <string id="be_mercenary_carpian_chieftain" text="سردار کارپی"/>
+        <string id="be_mercenary_carpian_chieftain" text="سرکرده قبیلهٔ کارپی"/>
         <string id="be_mercenary_carpian_comatus" text="کوماتوس کارپی"/>
         <string id="be_mercenary_carpian_falxman" text="فالکس‌زن کارپی"/>
         <string id="be_mercenary_carpian_falxmaster" text="استاد فالکس‌زن کارپی"/>
@@ -1546,7 +1546,7 @@
         <string id="be_salihid_mounted_radif" text="ردیف سواره صالحی"/>
         <string id="be_sarmatian_armoured_lancer" text="نیزه‌دار سواره زره‌پوش سارماتی"/>
         <string id="be_sarmatian_cataphract" text="کاتافراکت سارماتی"/>
-        <string id="be_sarmatian_chieftain" text="سردار سارماتی"/>
+        <string id="be_sarmatian_chieftain" text="سرکرده قبیلهٔ سارماتی"/>
         <string id="be_sarmatian_chosen_raider" text="مهاجم برگزیده سارماتی"/>
         <string id="be_sarmatian_elite_horsemaster" text="استاد سوار نخبه سارماتی"/>
         <string id="be_sarmatian_foot_archer" text="کماندار پیاده سارماتی"/>
@@ -1639,7 +1639,7 @@
         <string id="be_tanukhid_noble_lancer" text="نیزه‌دار سواره نجیب‌زاده تنوخی"/>
         <string id="be_tanukhid_royal_dawsarah" text="دوسره سلطنتی تنوخی"/>
         <string id="be_tanukhid_savage_warrior" text="جنگجوی وحشی تنوخی"/>
-        <string id="be_uar_chieftain" text="سردار اوآر"/>
+        <string id="be_uar_chieftain" text="سرکرده قبیلهٔ اوآر"/>
         <string id="be_vandal_chosen_marauder" text="تاراجگر برگزیده وندالی"/>
         <string id="be_vandal_elite_marauder" text="تاراجگر نخبه وندالی"/>
         <string id="be_vandal_marauder" text="تاراجگر وندالی"/>
@@ -1777,7 +1777,7 @@
         <string id="Canatulachma" text="کاناتولاکما"/>
         <string id="caravan_guard_alanian" text="گارد کاروان آلانی"/>
         <string id="caravan_guard_armenian" text="گارد کاروان ارمنی"/>
-        <string id="caravan_guard_bosporan" text="گارد کاروان بسپوری"/>
+        <string id="caravan_guard_bosporan" text="گارد کاروان بسفری"/>
         <string id="caravan_guard_burgundian" text="گارد کاروان بورگوندی"/>
         <string id="caravan_guard_caledonian" text="گارد کاروان کالدونیایی"/>
         <string id="caravan_guard_caucasian" text="گارد کاروان قفقازی"/>
@@ -1803,7 +1803,7 @@
         <string id="caravan_guard_xionite" text="گارد کاروان خیونی"/>
         <string id="caravan_master_alanian" text="سرکرده کاروان آلانی"/>
         <string id="caravan_master_armenian" text="سرکرده کاروان ارمنی"/>
-        <string id="caravan_master_bosporan" text="سرکرده کاروان بسپوری"/>
+        <string id="caravan_master_bosporan" text="سرکرده کاروان بسفری"/>
         <string id="caravan_master_burgundian" text="سرکرده کاروان بورگوندی"/>
         <string id="caravan_master_caledonian" text="سرکرده کاروان کالدونیایی"/>
         <string id="caravan_master_caucasian" text="سرکرده کاروان قفقازی"/>
@@ -1950,7 +1950,7 @@
         <string id="valentinianus" text="والنتینیانوس اول"/>
         <string id="veteran_caravan_guard_alanian" text="گارد کهنه‌کار کاروان آلانی"/>
         <string id="veteran_caravan_guard_armenian" text="گارد کهنه‌کار کاروان ارمنی"/>
-        <string id="veteran_caravan_guard_bosporan" text="گارد کهنه‌کار کاروان بسپوری"/>
+        <string id="veteran_caravan_guard_bosporan" text="گارد کهنه‌کار کاروان بسفری"/>
         <string id="veteran_caravan_guard_burgundian" text="گارد کهنه‌کار کاروان بورگوندی"/>
         <string id="veteran_caravan_guard_caledonian" text="گارد کهنه‌کار کاروان کالدونیایی"/>
         <string id="veteran_caravan_guard_caucasian" text="گارد کهنه‌کار کاروان قفقازی"/>
@@ -1977,7 +1977,7 @@
         <string id="victorianus" text="ویکتوریانوس"/>
         <string id="village_woman_alanian.name" text="دهقان آلانی"/>
         <string id="village_woman_armenian.name" text="دهقان ارمنی"/>
-        <string id="village_woman_bosporan.name" text="دهقان بسپوری"/>
+        <string id="village_woman_bosporan.name" text="دهقان بسفری"/>
         <string id="village_woman_burgundian.name" text="دهقان بورگوندی"/>
         <string id="village_woman_caledonian.name" text="دهقان کالدونیایی"/>
         <string id="village_woman_caucasian.name" text="دهقان قفقازی"/>
@@ -2004,7 +2004,7 @@
         <string id="villager_alanian.name" text="دهقان آلانی"/>
         <string id="villager_alemannic.name" text="دهقان آلامانی"/>
         <string id="villager_armenian.name" text="دهقان ارمنی"/>
-        <string id="villager_bosporan.name" text="دهقان بسپوری"/>
+        <string id="villager_bosporan.name" text="دهقان بسفری"/>
         <string id="villager_burgundian.name" text="دهقان بورگوندی"/>
         <string id="villager_caledonian.name" text="دهقان کالدونیایی"/>
         <string id="villager_caucasian.name" text="دهقان قفقازی"/>
