@@ -4351,7 +4351,7 @@
 		<EquipmentSet id="mongol_lady_civ" equipmentType="Civilian"/>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="xionite_genealogy_0486_tanukhid_lord_3_1_brother_1" name="{=!}{=Mu’awiyah" age="18" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.tanukhid" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+  <NPCCharacter id="xionite_genealogy_0486_tanukhid_lord_3_1_brother_1" name="{=!}معاویه" age="18" voice="softspoken" default_group="Cavalry" is_hero="true" culture="Culture.tanukhid" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face><face_key_template value="BodyProperty.villager_tanukhid"/></face><skills/>
 	<Traits>
 		<Trait id="BalancedFightingSkills" value="12"/>
