@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Settlements>
-	<Settlement id="town_mapungubwe_hill" name="{=mapungubwe_town_mapungubwe_hill}Mapungubwe Hill" owner="Faction.clan_mapungubwe_1" posX="1114.23" posY="39.3" culture="Culture.mapungubwe" gate_posX="1115.630" gate_posY="36.500" text="{=mapungubwe_desc_town_mapungubwe_hill}The royal hilltop capital in this alternate-history layout, with ritual authority, court access and the main view over the river basin.">
+	<Settlement id="town_mapungubwe_hill" name="{=mapungubwe_town_mapungubwe_hill}تپهٔ ماپونگوبوه" owner="Faction.clan_mapungubwe_1" posX="1114.23" posY="39.3" culture="Culture.mapungubwe" gate_posX="1115.630" gate_posY="36.500" text="{=mapungubwe_desc_town_mapungubwe_hill}پایتخت شاهی بر فراز تپه در این چیدمانِ تاریخ جایگزین؛ مرکز آیین‌های رسمی و دربار که بر سراسر حوضهٔ رودخانه دید دارد.">
 		<Components>
 			<Town id="town_comp_town_mapungubwe_hill" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -35,7 +35,7 @@
 			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="town_mapungubwe_k2" name="{=mapungubwe_town_mapungubwe_k2}Bambandyanalo (K2)" owner="Faction.clan_mapungubwe_2" posX="715.743" posY="47.219" culture="Culture.mapungubwe" gate_posX="717.143" gate_posY="44.419" text="{=mapungubwe_desc_town_mapungubwe_k2}A large farming and exchange center representing the K2 settlement tradition in the campaign.">
+	<Settlement id="town_mapungubwe_k2" name="{=mapungubwe_town_mapungubwe_k2}بامباندیانالو (K2)" owner="Faction.clan_mapungubwe_2" posX="715.743" posY="47.219" culture="Culture.mapungubwe" gate_posX="717.143" gate_posY="44.419" text="{=mapungubwe_desc_town_mapungubwe_k2}مرکز بزرگ کشاورزی و دادوستد که در این کارزار نمایندهٔ سنت سکونتگاهی K2 است.">
 		<Components>
 			<Town id="town_comp_town_mapungubwe_k2" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -70,7 +70,7 @@
 			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="town_mapungubwe_schroda" name="{=mapungubwe_town_mapungubwe_schroda}Schroda" owner="Faction.clan_mapungubwe_3" posX="672.963" posY="214.879" culture="Culture.mapungubwe" gate_posX="674.363" gate_posY="212.079" text="{=mapungubwe_desc_town_mapungubwe_schroda}A western trade and craft center linked in the campaign to older settlement networks and river routes.">
+	<Settlement id="town_mapungubwe_schroda" name="{=mapungubwe_town_mapungubwe_schroda}شرودا" owner="Faction.clan_mapungubwe_3" posX="672.963" posY="214.879" culture="Culture.mapungubwe" gate_posX="674.363" gate_posY="212.079" text="{=mapungubwe_desc_town_mapungubwe_schroda}مرکز بازرگانی و پیشه‌وری در غرب که در این کارزار به شبکه‌های سکونتگاهی کهن‌تر و مسیرهای رودخانه‌ای پیوند دارد.">
 		<Components>
 			<Town id="town_comp_town_mapungubwe_schroda" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -105,7 +105,7 @@
 			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="town_mapungubwe_mapela" name="{=mapungubwe_town_mapungubwe_mapela}Mapela Hill Market" owner="Faction.clan_mapungubwe_6" posX="762.393" posY="165.339" culture="Culture.mapungubwe" gate_posX="763.793" gate_posY="162.539" text="{=mapungubwe_desc_town_mapungubwe_mapela}A fortified hill market that anchors the northern route in this alternate-history setup.">
+	<Settlement id="town_mapungubwe_mapela" name="{=mapungubwe_town_mapungubwe_mapela}بازار تپهٔ ماپلا" owner="Faction.clan_mapungubwe_6" posX="762.393" posY="165.339" culture="Culture.mapungubwe" gate_posX="763.793" gate_posY="162.539" text="{=mapungubwe_desc_town_mapungubwe_mapela}بازاری دژمانند بر فراز تپه که در این روایتِ تاریخ جایگزین، مسیر شمالی را زیر نظر دارد.">
 		<Components>
 			<Town id="town_comp_town_mapungubwe_mapela" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -140,7 +140,7 @@
 			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="town_mapungubwe_shashe" name="{=mapungubwe_town_mapungubwe_shashe}Shashe Ford" owner="Faction.clan_mapungubwe_4" posX="832.643" posY="240.009" culture="Culture.mapungubwe" gate_posX="834.043" gate_posY="237.209" text="{=mapungubwe_desc_town_mapungubwe_shashe}A market town controlling a Shashe crossing and its seasonal transport routes.">
+	<Settlement id="town_mapungubwe_shashe" name="{=mapungubwe_town_mapungubwe_shashe}گذرگاه شاشه" owner="Faction.clan_mapungubwe_4" posX="832.643" posY="240.009" culture="Culture.mapungubwe" gate_posX="834.043" gate_posY="237.209" text="{=mapungubwe_desc_town_mapungubwe_shashe}شهری بازاری که گذرگاه رود شاشه و مسیرهای فصلی جابه‌جایی کالا را کنترل می‌کند.">
 		<Components>
 			<Town id="town_comp_town_mapungubwe_shashe" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -175,7 +175,7 @@
 			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="town_mapungubwe_limpopo" name="{=mapungubwe_town_mapungubwe_limpopo}Great Limpopo Market" owner="Faction.clan_mapungubwe_5" posX="926.963" posY="133.419" culture="Culture.mapungubwe" gate_posX="928.363" gate_posY="130.619" text="{=mapungubwe_desc_town_mapungubwe_limpopo}A major river market where herds, grain, iron goods and long-distance trade meet.">
+	<Settlement id="town_mapungubwe_limpopo" name="{=mapungubwe_town_mapungubwe_limpopo}بازار بزرگ لیمپوپو" owner="Faction.clan_mapungubwe_5" posX="926.963" posY="133.419" culture="Culture.mapungubwe" gate_posX="928.363" gate_posY="130.619" text="{=mapungubwe_desc_town_mapungubwe_limpopo}بازار بزرگ کنار رودخانه که محل دادوستد دام، غله، کالاهای آهنی و تجارت دوربرد است.">
 		<Components>
 			<Town id="town_comp_town_mapungubwe_limpopo" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -210,7 +210,7 @@
 			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="town_mapungubwe_east_market" name="{=mapungubwe_town_mapungubwe_east_market}Eastern River Market" owner="Faction.clan_mapungubwe_5" posX="978.853" posY="95.979" culture="Culture.mapungubwe" gate_posX="980.253" gate_posY="93.179" text="{=mapungubwe_desc_town_mapungubwe_east_market}An eastern exchange town serving caravan traffic and settlements along the river corridor.">
+	<Settlement id="town_mapungubwe_east_market" name="{=mapungubwe_town_mapungubwe_east_market}بازار رودخانهٔ شرقی" owner="Faction.clan_mapungubwe_5" posX="978.853" posY="95.979" culture="Culture.mapungubwe" gate_posX="980.253" gate_posY="93.179" text="{=mapungubwe_desc_town_mapungubwe_east_market}شهری بازرگانی در شرق که به کاروان‌ها و سکونتگاه‌های امتداد مسیر رودخانه خدمات می‌دهد.">
 		<Components>
 			<Town id="town_comp_town_mapungubwe_east_market" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -245,7 +245,7 @@
 			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="castle_mapungubwe_shashe" name="{=mapungubwe_castle_mapungubwe_shashe}Shashe Ford Fort" owner="Faction.clan_mapungubwe_4" posX="988.378" posY="166.167" culture="Culture.mapungubwe" gate_posX="986.973" gate_posY="164.455" text="{=mapungubwe_desc_castle_mapungubwe_shashe}A campaign fort guarding the Shashe crossing; its placement and fortification are game-design choices.">
+	<Settlement id="castle_mapungubwe_shashe" name="{=mapungubwe_castle_mapungubwe_shashe}دژ گذرگاه شاشه" owner="Faction.clan_mapungubwe_4" posX="988.378" posY="166.167" culture="Culture.mapungubwe" gate_posX="986.973" gate_posY="164.455" text="{=mapungubwe_desc_castle_mapungubwe_shashe}دژی در این کارزار که از گذرگاه شاشه پاسداری می‌کند؛ محل قرارگیری و شکل استحکامات آن تصمیمی در طراحی بازی است.">
 		<Components>
 			<Town id="town_comp_castle_mapungubwe_shashe" is_castle="true" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="500">
 				<Buildings>
@@ -269,7 +269,7 @@
 			<Location id="prison" scene_name="empire_dungeon_stealth" />
 		</Locations>
 	</Settlement>
-	<Settlement id="castle_mapungubwe_mapela" name="{=mapungubwe_castle_mapungubwe_mapela}Mapela Ridge Fort" owner="Faction.clan_mapungubwe_6" posX="985.418" posY="239.827" culture="Culture.mapungubwe" gate_posX="984.013" gate_posY="238.115" text="{=mapungubwe_desc_castle_mapungubwe_mapela}A hilltop strongpoint overlooking the Mapela approaches in the campaign map.">
+	<Settlement id="castle_mapungubwe_mapela" name="{=mapungubwe_castle_mapungubwe_mapela}دژ خط‌الرأس ماپلا" owner="Faction.clan_mapungubwe_6" posX="985.418" posY="239.827" culture="Culture.mapungubwe" gate_posX="984.013" gate_posY="238.115" text="{=mapungubwe_desc_castle_mapungubwe_mapela}A hilltop strongpoint overlooking the Mapela approaches in the campaign map.">
 		<Components>
 			<Town id="town_comp_castle_mapungubwe_mapela" is_castle="true" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="500">
 				<Buildings>
