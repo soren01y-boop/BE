@@ -53,7 +53,7 @@
 		<Location id="lordshall" scene_name_1="aserai_castle_keep_a_l1_interior" scene_name_2="aserai_castle_keep_a_l2_interior" scene_name_3="aserai_castle_keep_a_l3_interior"/>
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
-</Settlement><Settlement id="town_arab_dumatha" name="{=rashidun_name_town_arab_dumatha}دومةالجندل" owner="Faction.clan_lakhmid_1" posX="1076.428" posY="738.021" culture="Culture.arab" gate_posX="1074.079" gate_posY="736.2412" text="{=rashidun_desc_town_arab_dumatha}دومةالجندل، واحه و سکونتگاه دژدار منطقهٔ جوف است. نشانگر نقشهٔ کارزار به واحهٔ تاریخی اشاره دارد، اما جای دقیق آن در بازی تقریبی است.">
+</Settlement><Settlement id="town_arab_dumatha" name="{=rashidun_name_town_arab_dumatha}دومة الجندل" owner="Faction.clan_lakhmid_1" posX="1076.428" posY="738.021" culture="Culture.arab" gate_posX="1074.079" gate_posY="736.2412" text="{=rashidun_desc_town_arab_dumatha}دومة الجندل، واحه و سکونتگاه دژدار منطقهٔ جوف است. نشانگر نقشهٔ کارزار به واحهٔ تاریخی اشاره دارد، اما جای دقیق آن در بازی تقریبی است.">
 	<Components>
 		<Town id="town_comp_arab_dumatha" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
