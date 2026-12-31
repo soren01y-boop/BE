@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<NPCCharacters><NPCCharacter id="mongol_padeshah" name="{=mongol_padeshah_name}Temujin" age="39" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord" face_mesh_cache="true">
+<NPCCharacters><NPCCharacter id="mongol_padeshah" name="{=mongol_padeshah_name}تموچین" age="39" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills_ruler" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
 	<skills/>
@@ -18,7 +18,7 @@
 		<EquipmentSet id="mongol_king"/>
 		<EquipmentSet id="mongol_king_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="mongol_padeshah_spouse" name="{=mongol_padeshah_spouse_name}Borte" age="42" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="mongol_padeshah_spouse" name="{=mongol_padeshah_spouse_name}بورته" age="42" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023BC0FD114300D02AD820574C438A4BBE97B7B5466F91F997A9F96824EA58A008B8603087855680000000000000000000000004AFC4086000000002F0C1084"/></face>
 	<skills/>
@@ -31,7 +31,7 @@
 		<EquipmentSet id="mongol_lord"/>
 		<EquipmentSet id="mongol_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="mongol_padeshah_daughter" name="{=mongol_padeshah_daughter_name}Alakhai" age="17" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="mongol_padeshah_daughter" name="{=mongol_padeshah_daughter_name}آلاغای" age="17" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0013B0041100000F94719799B7554A86857236757754477C897446453AAC4867009AA603096682370000000000000000000000004AFC4086000000003B2410C3"/></face>
 	<skills/>
@@ -44,7 +44,7 @@
 		<EquipmentSet id="mongol_lady"/>
 		<EquipmentSet id="mongol_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="mongol_malek" name="{=mongol_malek_name}Dei Sechen" age="68" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="mongol_malek" name="{=mongol_malek_name}دی سچن" age="68" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="001EE80FCB2C00021E967B99BDDA67CAC37A02AEB199E63BDBEAA17A8FB6A3B400C626030C69D73D0000000000000000000000004AFC4086000000002B8C7086"/></face>
 	<skills/>
@@ -63,7 +63,7 @@
 		<EquipmentSet id="mongol_lord"/>
 		<EquipmentSet id="mongol_lord_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="mongol_malek_spouse" name="{=mongol_malek_spouse_name}Chotan" age="64" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="mongol_malek_spouse" name="{=mongol_malek_spouse_name}چوتان" age="64" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0013980B9214000F3B78CCEE7B2757A4B767BED3B7649FB5EF3BCFD9865A78E7008F6603082BECF3000000000000000000000000000000000000000012FC1043"/></face>
 	<skills/>
@@ -76,7 +76,7 @@
 		<EquipmentSet id="mongol_lady"/>
 		<EquipmentSet id="mongol_lady_civ" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="mongol_malek_son" name="{=mongol_malek_son_name}Anchen" age="42" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="mongol_malek_son" name="{=mongol_malek_son_name}آنچن" age="42" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0013880FC02C25D4F87E38AB7B8CE15987667FA985ADE309BDAAAF6F9696A53D0094660309939B573444400000000000000000000000190D0000000063349140"/></face>
 	<skills/>
@@ -96,7 +96,7 @@
 		<EquipmentSet id="mongol_lord_civ" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_ancestor_padeshah_father" name="{=mongol_ancestor_padeshah_father_name}Yesugei" age="47" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+<NPCCharacter id="mongol_ancestor_padeshah_father" name="{=mongol_ancestor_padeshah_father_name}یسوگئی" age="47" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="001EAC0E59B40150475878D78CE8E6796424486799AFD5C7768628B52B485589037FC8350766CA580E000000000000000000000050F870820000000048F82042"/></face>
 	<skills/>
@@ -116,7 +116,7 @@
 		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_ancestor_padeshah_mother" name="{=mongol_ancestor_padeshah_mother_name}Hoelun" age="64" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+<NPCCharacter id="mongol_ancestor_padeshah_mother" name="{=mongol_ancestor_padeshah_mother_name}هوئلون" age="64" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0026F80FD2B4300D970BAB9A9A9F71DDB7F5DA7D4B3ED935D67BC128A06E4648008FE603088AFAFC0000000000000000000000000000000000000000291C4043"/></face>
 	<skills/>
@@ -130,7 +130,7 @@
 		<EquipmentSet id="mongol_lady_civilian" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_padeshah_brother" name="{=mongol_padeshah_brother_name}Qasar" age="40" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+<NPCCharacter id="mongol_padeshah_brother" name="{=mongol_padeshah_brother_name}قاسار" age="40" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face>
 		<BodyProperties version="4" key="001EAF28DE3C5A467137A8F05A0F22780603287896A82814A3AB9B0378A51E2800AF28030A2AFE8400000A000000000000000000000000000000000015542084"/></face>
 	<skills/>
@@ -150,7 +150,7 @@
 		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_padeshah_sister" name="{=mongol_padeshah_sister_name}Temulun" age="31" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
+<NPCCharacter id="mongol_padeshah_sister" name="{=mongol_padeshah_sister_name}تمولون" age="31" voice="softspoken" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord">
 	<face>
 		<BodyProperties version="4" key="001BAF28D43C5A464784D9915A8F2A780603287896A8280A068C702378481E2800AF28030AA9FB6500000A0000000000000000000000000000000000234420C3"/></face>
 	<skills/>
@@ -164,7 +164,7 @@
 		<EquipmentSet id="mongol_lady_civilian" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="be_temple_priest_mongol" default_group="Infantry" name="{=mongol_temple_priest}Kham" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+<NPCCharacter id="be_temple_priest_mongol" default_group="Infantry" name="{=mongol_temple_priest}شامان" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
