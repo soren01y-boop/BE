@@ -24,7 +24,7 @@
   <string id="be_germanic_degn" text="دگن ژرمنی"/>
   <string id="be_germanic_horseman" text="سوارکار ژرمنی"/>
   <string id="be_germanic_hunter" text="شکارچی ژرمنی"/>
-  <string id="be_germanic_hurler" text="پرتاب‌کننده ژرمنی"/>
+  <string id="be_germanic_hurler" text="سنگ‌انداز ژرمنی"/>
   <string id="be_germanic_longspear_footman" text="پیاده‌نظام نیزه‌بلند ژرمنی"/>
   <string id="be_germanic_recruit" text="سرباز تازه‌کار ژرمنی"/>
   <string id="be_germanic_scout" text="پیشاهنگ ژرمنی"/>
@@ -1192,7 +1192,7 @@
         <string id="be_alanian_chieftain" text="سرکرده قبیلهٔ آلانی"/>
         <string id="be_alanian_dismounted_guard" text="گارد پیاده آلانی"/>
         <string id="be_alanian_dismounted_warrior" text="جنگجوی پیاده آلانی"/>
-        <string id="be_alanian_elite_charger" text="سوارکار تکاور نخبه آلانی"/>
+        <string id="be_alanian_elite_charger" text="سوارکار زبده آلانی"/>
         <string id="be_alanian_heavy_cataphract" text="کاتافراکت سنگین آلانی"/>
         <string id="be_alanian_horse_archer" text="کماندار سواره آلانی"/>
         <string id="be_alanian_horse_skirmisher" text="تکاور سواره آلانی"/>
@@ -1204,9 +1204,9 @@
         <string id="be_alanian_outrider" text="سوار پیشرو آلانی"/>
         <string id="be_alanian_royal_cataphract" text="کاتافراکت سلطنتی آلانی"/>
         <string id="be_alanian_steppe_cataphract" text="کاتافراکت استپ آلانی"/>
-        <string id="be_alanian_steppe_charger" text="سوارکار تکاور استپ آلانی"/>
+        <string id="be_alanian_steppe_charger" text="سوارکار استپی آلانی"/>
         <string id="be_alanian_steppe_noble" text="نجیب‌زاده استپ آلانی"/>
-        <string id="be_alanian_trained_charger" text="سوارکار تکاور آموزش‌دیده آلانی"/>
+        <string id="be_alanian_trained_charger" text="سوارکار آموزش‌دیده آلانی"/>
         <string id="be_alanian_tribesman" text="قبیله‌نشین آلانی"/>
         <string id="be_alanian_veteran_horse_archer" text="کماندار سواره کهنه‌کار آلانی"/>
         <string id="be_alanian_veteran_skirmisher" text="تکاور کهنه‌کار آلانی"/>
@@ -1239,7 +1239,7 @@
         <string id="be_armenian_elite_spearman" text="نیزه‌دار نخبه ارمنی"/>
         <string id="be_armenian_footman" text="پیاده‌نظام ارمنی"/>
         <string id="be_armenian_heavy_slinger" text="فلاخن‌انداز سنگین ارمنی"/>
-        <string id="be_armenian_hurler" text="پرتاب‌کننده ارمنی"/>
+        <string id="be_armenian_hurler" text="سنگ‌انداز ارمنی"/>
         <string id="be_armenian_militia_archer" text="کماندار شبه‌نظامی ارمنی"/>
         <string id="be_armenian_militia_spearman" text="نیزه‌دار شبه‌نظامی ارمنی"/>
         <string id="be_armenian_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی ارمنی"/>
@@ -1576,7 +1576,7 @@
         <string id="be_sassanid_darig" text="داریگ ساسانی"/>
         <string id="be_sassanid_grivpan_cataphract" text="کاتافراکت گریوپان ساسانی"/>
         <string id="be_sassanid_gyan_aspar" text="گیان-اسپار ساسانی"/>
-        <string id="be_sassanid_hurler" text="پرتاب‌کننده ساسانی"/>
+        <string id="be_sassanid_hurler" text="سنگ‌انداز ساسانی"/>
         <string id="be_sassanid_immortal" text="جاویدان ساسانی"/>
         <string id="be_sassanid_immortal_cataphract" text="کاتافراکت جاویدان ساسانی"/>
         <string id="be_sassanid_kamandar" text="کماندار ساسانی"/>
@@ -1749,10 +1749,10 @@
         <string id="be_wr_spear_5" text="کونتاریوس پالاتینوس رومی"/>
         <string id="be_xionite_cataphract" text="کاتافراکت خیونی"/>
         <string id="be_xionite_cavalry_archer" text="کماندار سواره خیونی"/>
-        <string id="be_xionite_charger" text="سوارکار تکاور خیونی"/>
+        <string id="be_xionite_charger" text="سوارکار خیونی"/>
         <string id="be_xionite_elite_cataphract" text="کاتافراکت نخبه خیونی"/>
         <string id="be_xionite_elite_cavalry_archer" text="کماندار سواره نخبه خیونی"/>
-        <string id="be_xionite_heavy_charger" text="سوارکار تکاور سنگین خیونی"/>
+        <string id="be_xionite_heavy_charger" text="سوارکار سنگین‌زره خیونی"/>
         <string id="be_xionite_heavy_vanguard" text="پیشقراول سنگین خیونی"/>
         <string id="be_xionite_hunter" text="شکارچی خیونی"/>
         <string id="be_xionite_marauder" text="تاراجگر خیونی"/>
@@ -1760,7 +1760,7 @@
         <string id="be_xionite_militia_spearman" text="نیزه‌دار شبه‌نظامی خیونی"/>
         <string id="be_xionite_militia_veteran_archer" text="کماندار کهنه‌کار شبه‌نظامی خیونی"/>
         <string id="be_xionite_militia_veteran_spearman" text="نیزه‌دار کهنه‌کار شبه‌نظامی خیونی"/>
-        <string id="be_xionite_noble_charger" text="سوارکار تکاور نجیب‌زاده خیونی"/>
+        <string id="be_xionite_noble_charger" text="سوارکار نجیب‌زاده خیونی"/>
         <string id="be_xionite_outrider" text="سوار پیشرو خیونی"/>
         <string id="be_xionite_raider" text="مهاجم خیونی"/>
         <string id="be_xionite_reaver" text="غارتگر خیونی"/>
