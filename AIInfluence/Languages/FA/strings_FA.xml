@@ -918,5 +918,165 @@
     <string id="AIAction_NoShips" text="{HERO_NAME} کشتی ندارد و نمی‌تواند در دریا شما را دنبال کند." />
     <string id="AIInfluence_ReturnToPlayer_Title" text="{HERO_NAME} بازگشت" />
     <string id="AIInfluence_ReturnToPlayer_Message" text="{HERO_NAME} مأموریت شما را انجام داده و می‌خواهد با شما صحبت کند." />
+      <string id="AIInfluence_NPCApproachingHostile" text="{NPC_NAME} با حالتی خصمانه به شما نگاه می‌کند..." />
+    <string id="AIInfluence_HostileApproach" text="*طرف مقابل با حالتی خصمانه به شما نزدیک می‌شود... منتظر بمانید تا شروع به صحبت کند.* (منتظر اعلان بمانید و سپس «دیدن پاسخ NPC» را بزنید)" />
+    <string id="AIInfluence_NPCApproachingNeutral" text="{NPC_NAME} به شما نزدیک می‌شود..." />
+    <string id="AIInfluence_NeutralApproach" text="*لرد به شما نزدیک می‌شود... منتظر بمانید تا شروع به صحبت کند.* (منتظر اعلان بمانید و سپس «دیدن پاسخ» را بزنید)" />
+    <string id="AIInfluence_NPCAction_SettlementCombat" text="NPC پیش از حمله، شرایط را بررسی می‌کند... (گفت‌وگو خودکار بسته می‌شود)" />
+    <string id="AIInfluence_EnableResponseReadySound" text="صدای اعلان پاسخ هوش مصنوعی" />
+    <string id="AIInfluence_EnableResponseReadySound_Hint" text="وقتی پاسخ هوش مصنوعی آماده می‌شود و پیام آماده بودن NPC نمایش داده می‌شود، صدایی پخش می‌کند." />
+    <string id="AIInfluence_NPCAction_Attack" text="NPC برای حمله آماده می‌شود... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_NPCAction_FistFight" text="{NPC_NAME} آستین‌هایش را برای دعوای تن‌به‌تن بالا می‌زند... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_NPCAction_CallHelp" text="{NPC_NAME} درخواست کمک می‌کند... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_NPCAction_Leave" text="{NPC_NAME} می‌رود... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_NPCAction_Navigate" text="{NPC_NAME} شما را نزد کسی می‌برد... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_NPCAction_TalkToNpc" text="{NPC_NAME} می‌رود با کسی صحبت کند... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_NPCAction_Stay" text="{NPC_NAME} همین‌جا منتظر می‌ماند... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_NPCAction_Surrender" text="NPC تصمیم می‌گیرد تسلیم شود... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_NPCAction_Marriage" text="مراسم ازدواج پس از گفت‌وگو برگزار می‌شود... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_NPCAction_Death" text="NPC آخرین لحظات عمرش را می‌گذراند... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_PlayerSurrender" text="شما تسلیم {npcName} شدید... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
+    <string id="AIInfluence_GroupConversation_Hint" text="گفت‌وگوی گروهی: ALT + T ـ صحبت در نزدیکی NPCها؛ ALT + G ـ پایان دادن" />
+    <string id="AIInfluence_GroupConversation_STT_Hint" text="گفت‌وگوی گروهی: نزدیک NPCها کلید {KEY} را نگه دارید و صحبت کنید." />
+    <string id="AIInfluence_GroupConversation_GazeHint" text="گفت‌وگوی گروهی: به NPC نگاه کنید و ALT + T را بزنید تا مخاطب قرار بگیرد؛ ALT + G ـ پایان دادن" />
+    <string id="AIInfluence_GroupConversation_STT_GazeHint" text="گفت‌وگوی گروهی: به NPC نگاه کنید، کلید {KEY} را نگه دارید و صحبت کنید." />
+    <string id="AIInfluence_GroupConversation_SpeakingTo" text="مخاطب: {NPC_NAME}." />
+    <string id="AIInfluence_GroupConversation_TitleTo" text="صحبت با: {NPC_NAME}" />
+    <string id="AIInfluence_GroupConversation_DescriptionTo" text="برای خطاب قرار دادن شخص دیگری، جمله‌تان را با نام او شروع کنید." />
+    <string id="AIGroup_NPC_Joined" text="{NPC_NAME} به گفت‌وگو پیوست." />
+    <string id="AIGroup_No_One_Nearby" text="هیچ‌کس در نزدیکی نیست." />
+    <string id="AIGroup_NPC_Left" text="{NPC_NAME} گفت‌وگو را ترک کرد." />
+    <string id="AIGroup_NPC_Leaves" text="{NPC_NAME} می‌رود." />
+    <string id="AIGroup_NPC_Attacks" text="{NPC_NAME} به شما حمله می‌کند!" />
+    <string id="AIGroup_NPC_Attacks_NPC" text="{ATTACKER_NAME} به {TARGET_NAME} حمله می‌کند!" />
+    <string id="AIGroup_Fight_Brawl" text="{ATTACKER_NAME} و {TARGET_NAME} با هم گلاویز شدند!" />
+    <string id="AIGroup_Fight_BrawlPlayer" text="{NPC_NAME} با مشت به سمت شما حمله می‌کند!" />
+    <string id="AIGroup_Fight_Joins" text="{NPC_NAME} وارد نبرد می‌شود. طرف: {SIDE_NAME}." />
+    <string id="AIGroup_Fight_BrawlWon" text="دعوا تمام شد. برنده: {WINNER_NAME}؛ بازنده: {LOSER_NAME}." />
+    <string id="AIGroup_Fight_BrawlStopped" text="دعوا تمام شد؛ دیگران آن‌ها را از هم جدا کردند." />
+    <string id="AIGroup_Fight_Captured" text="در نبرد بیهوش شدید. نگهبانان شما را گرفتند و به سیاه‌چال {JAIL} انداختند. افرادتان اسیر یا پراکنده شدند." />
+    <string id="AIGroup_Surrender_Captured" text="به نگهبانان تسلیم شدید. شما را به سیاه‌چال {JAIL} بردند. افرادتان اسیر یا پراکنده شدند." />
+    <string id="AIGroup_Detained" text="نگهبانان شما را بازداشت می‌کنند: تسلیم شوید، توضیح بدهید یا مقاومت کنید." />
+    <string id="AIGroup_TakenAway" text="نگهبانان شما را به سیاه‌چال می‌برند." />
+    <string id="AIGroup_Escape_LeftBehind" text="{COUNT} نفر از افرادتان نتوانستند همراه شما فرار کنند و در سیاه‌چال {SETTLEMENT} زندانی شدند." />
+    <string id="AIGroup_Released" text="نگهبانان شما را آزاد می‌کنند." />
+    <string id="AIGroup_Arrest_CannotLeave" text="در بازداشت هستید؛ نمی‌توانید همین‌طور بروید." />
+    <string id="AIGroup_Arrest_CannotLeaveOutside" text="در بازداشت هستید؛ نمی‌توانید همین‌طور بروید. از محدوده نقشه فرار کنید." />
+    <string id="AIGroup_Arrest_CannotEnter" text="در بازداشت هستید؛ نگهبانان اجازه ورود به آنجا را نمی‌دهند." />
+    <string id="AIGroup_Arrest_GuardNear" text="نگهبان پشت سرتان است؛ نمی‌توانید این‌طوری فرار کنید!" />
+    <string id="AIGroup_Arrest_ChasedOut" text="نگهبانان به دنبالتان می‌دوند!" />
+    <string id="AIGroup_Arrest_Escaped" text="وقتی تعقیب‌کننده‌ای در نزدیکی نبود، از دست نگهبانان گریختید و از سکونتگاه {SETTLEMENT} خارج شدید." />
+    <string id="AIGroup_Verdict_Title" text="دادگاه: {JUDGE}" />
+    <string id="AIGroup_Verdict_Crime" text="امتیاز جرم شما نزد جناح {FACTION} به‌اندازه {CRIME} افزایش یافت." />
+    <string id="AIGroup_Verdict_None" text="{JUDGE} شما را تحت پیگرد قرار نمی‌دهد." />
+    <string id="AIInfluence_Letter_InDungeon" text="در سیاه‌چال هستید و نمی‌توانید نامه بنویسید." />
+    <string id="AIInfluence_Letter_InCaptivity" text="در اسارت هستید و نمی‌توانید نامه بنویسید." />
+    <string id="AIGroup_Verdict_Close" text="بستن" />
+    <string id="AIGroup_Verdict_Release" text="از سیاه‌چال آزاد خواهید شد." />
+    <string id="AIGroup_Escape_Chance" text="شب‌هنگام نگهبان پشت در سلولتان چرت می‌زند و چفت قدیمی در زیر دستتان کمی شل می‌شود. می‌توانید برای فرار از سیاه‌چال {JAIL} تلاش کنید. اگر نگهبانان دستگیرتان کنند، دادگاه ({JUDGE}) دوباره محاکمه‌تان می‌کند. پس از این تلاش، {LEFT} فرصت دیگر باقی می‌ماند." />
+    <string id="AIGroup_Escape_Try" text="تلاش برای فرار (شانس {AIGROUP_ESCAPE_ODDS}٪)" />
+    <string id="AIGroup_Escape_Stay" text="ماندن در سلول" />
+    <string id="AIGroup_Escape_Success" text="از کنار نگهبان خواب‌آلود می‌لغزید، از پله‌ها بالا می‌روید و از سیاه‌چال {JAIL} می‌گریزید. تا صبح از دیوارهایش دور شده‌اید، اما دادگاه ({JUDGE}) از فرارتان باخبر خواهد شد." />
+    <string id="AIGroup_Escape_Caught" text="فقط تا پله‌ها می‌رسید که نگهبانان دستگیرتان می‌کنند. شما را کتک می‌زنند و دوباره به سلول سیاه‌چال {JAIL} می‌اندازند. دادگاه ({JUDGE}) به‌خاطر این کار دوباره محاکمه‌تان می‌کند." />
+    <string id="AIGroup_Verdict_Prison" text="برای مدت {DAYS} روز در سیاه‌چال {JAIL} زندانی خواهید شد." />
+    <string id="AIGroup_Verdict_Execution" text="به اعدام محکوم شده‌اید." />
+    <string id="AIGroup_Verdict_TheLord" text="صاحب سکونتگاه" />
+    <string id="AIGroup_Verdict_ReleasedMenu" text="طبق حکم دادگاه ({JUDGE})، نگهبانان در سلول را باز می‌کنند و شما را از سیاه‌چال {JAIL} بیرون می‌برند." />
+    <string id="AIGroup_Sentence_Served" text="دوران زندان شما در سیاه‌چال {JAIL} به پایان رسید ({DAYS} روز). طبق حکم دادگاه ({JUDGE})، نگهبانان در سلول را باز می‌کنند و آزادتان می‌کنند." />
+    <string id="AIGroup_Verdict_ExecutionMenu" text="سپیده‌دم نگهبانان به سراغتان می‌آیند. دادگاه ({JUDGE}) شما را به مرگ محکوم کرده و حکم را در برابر مردم {JAIL} اجرا می‌کند." />
+    <string id="AIGroup_Fight_Carried" text="در نبرد بیهوش شدید، اما افرادتان پیش از دستگیری توسط نگهبانان، شما را از سکونتگاه {SETTLEMENT} بیرون بردند." />
+    <string id="AIGroup_Fight_Escaped" text="از نبرد گریختید و وقتی تعقیب‌کننده‌ای در نزدیکی نبود، از سکونتگاه {SETTLEMENT} خارج شدید." />
+    <string id="AIGroup_Fight_ChasedOut" text="{NPC_NAME} به دنبالتان می‌دود!" />
+    <string id="AIGroup_Fight_ChasedOutMany" text="گروهی از تعقیب‌کنندگان به دنبالتان می‌دوند!" />
+    <string id="AIGroup_Fight_SoldiersWait" text="سربازانتان کنار ایستاده‌اند و دخالت نمی‌کنند. CTRL+X را بزنید تا وارد نبرد شوند." />
+    <string id="AIGroup_Fight_SoldiersIn" text="سربازانتان وارد نبرد می‌شوند!" />
+    <string id="AIGroup_Fight_SoldiersAttacked" text="به سربازانتان حمله شده است؛ آن‌ها وارد نبرد می‌شوند!" />
+    <string id="AIGroup_Village_WhenYouLeave" text="این کار به‌محض خروج شما از روستا انجام می‌شود." />
+    <string id="AIGroup_Fight_Act_Attack" text="{NPC_NAME} حمله می‌کند: {SIDE_NAME}!" />
+    <string id="AIGroup_Fight_Act_Join" text="{NPC_NAME} به طرف دیگر می‌پیوندد: {SIDE_NAME}!" />
+    <string id="AIGroup_Fight_Act_Yield" text="{NPC_NAME} تسلیم می‌شود!" />
+    <string id="AIGroup_Fight_Act_StandDown" text="{NPC_NAME} سلاحش را پایین می‌آورد." />
+    <string id="AIGroup_Fight_Act_Flee" text="{NPC_NAME} فرار می‌کند!" />
+    <string id="AIGroup_Fight_Act_Spare" text="{NPC_NAME} به شما رحم می‌کند." />
+    <string id="AIGroup_Fight_Act_Truce" text="{NPC_NAME} با آتش‌بس موافقت می‌کند: {SIDE_NAME}." />
+    <string id="AIGroup_Fight_TruceOffered" text="{NPC_NAME} به شما پیشنهاد آتش‌بس می‌دهد." />
+    <string id="AIGroup_Fight_Over" text="نبرد تمام شد." />
+    <string id="AIGroup_Fight_SideMilitia" text="شبه‌نظامیان" />
+    <string id="AIGroup_Fight_SideGuard" text="نگهبانان" />
+    <string id="AIGroup_Fight_Steel" text="{NPC_NAME} سلاح می‌کشد؛ دعوا به نبردی تا پای مرگ تبدیل می‌شود!" />
+    <string id="AIGroup_Fight_AlarmVillage" text="{SETTLEMENT}: زنگ خطر به صدا درآمده و روستاییان سلاح برداشته‌اند!" />
+    <string id="AIGroup_Fight_Alarm" text="{SETTLEMENT}: ناقوس خطر به صدا درآمده؛ همه نگهبانان به اینجا می‌آیند!" />
+    <string id="AIGroup_Fight_MilitiaComing" text="{SETTLEMENT}: شبه‌نظامیان صدای درگیری را شنیده‌اند و به اینجا می‌آیند." />
+    <string id="AIGroup_Fight_GuardComing" text="{SETTLEMENT}: نگهبانان صدای درگیری را شنیده‌اند و به اینجا می‌آیند." />
+    <string id="AIGroup_Fight_MilitiaSeparates" text="شبه‌نظامیان برای جدا کردن افراد درگیر وارد می‌شوند!" />
+    <string id="AIGroup_Fight_GuardSeparates" text="نگهبانان برای جدا کردن افراد درگیر وارد می‌شوند!" />
+    <string id="AIGroup_Fight_MilitiaAgainstYou" text="شبه‌نظامیان به شما حمله می‌کنند!" />
+    <string id="AIGroup_Fight_GuardAgainstYou" text="نگهبانان علیه شما وارد عمل می‌شوند!" />
+    <string id="AIGroup_Fight_MilitiaJoins" text="شبه‌نظامیان وارد نبرد می‌شوند!" />
+    <string id="AIGroup_Fight_GuardJoins" text="نگهبانان وارد نبرد می‌شوند!" />
+    <string id="AIGroup_Fight_Retinue" text="{LORD_NAME} همراه افرادش وارد نبرد می‌شود!" />
+    <string id="AIGroup_CallGuards" text="{NPC_NAME} نگهبانان را خبر می‌کند!" />
+    <string id="AIGroup_CallHelp" text="{NPC_NAME} درخواست کمک می‌کند!" />
+    <string id="AIDoor_OpenToPlayer" text="در برای شما باز است: {PLACE} ({NPC_NAME})." />
+    <string id="AIDoor_OpenedByHim" text="{NPC_NAME} در را برایتان باز کرد: {PLACE}" />
+    <string id="AIDoor_OpenedByHer" text="{NPC_NAME} در را برایتان باز کرد: {PLACE}" />
+    <string id="AIInfluence_GroupSelection_Title" text="انتخاب شرکت‌کنندگان" />
+    <string id="AIInfluence_GroupSelection_Description" text="انتخاب کنید کدام NPCها در گفت‌وگوی گروهی شرکت کنند." />
+    <string id="AIInfluence_GroupSelection_Affirmative" text="شروع گفت‌وگو" />
+    <string id="AIInfluence_GroupSelection_Negative" text="لغو" />
+    <string id="AIInfluence_GroupSelection_NoCandidates" text="هیچ‌کس در نزدیکی نیست که بتوانید با او صحبت کنید." />
+    <string id="AIInfluence_GroupConversation_Ended" text="گفت‌وگوی گروهی پایان یافت." />
+    <string id="AIGroup_SettlementCombat_Analyzing" text="در حال بررسی شرایط پیش از نبرد در سکونتگاه... درگیری به‌زودی آغاز می‌شود." />
+    <string id="AIGroup_NPC_Surrenders" text="{NPC_NAME} تسلیم می‌شود!" />
+    <string id="AIGroup_NPC_Proposes_Marriage_ToNpc" text="{PROPOSER_NAME} به {TARGET_NAME} پیشنهاد ازدواج می‌دهد!" />
+    <string id="AIGroup_NPC_Accepts_Marriage_NpcPair" text="{ACCEPTER_NAME} پیشنهاد {PROPOSER_NAME} را می‌پذیرد!" />
+    <string id="AIGroup_NPC_Rejects_Marriage_Npc" text="{NPC_NAME} پیشنهاد {TARGET_NAME} را رد می‌کند." />
+    <string id="AIGroup_Marriage_TwoNPCs" text="{NAME1} و {NAME2} ازدواج کردند!" />
+    <string id="AIGroup_Marriage_AlreadyWed" text="{NAME1} و {NAME2}: یکی از این دو شخصیت از قبل ازدواج کرده است." />
+    <string id="AIGroup_Marriage_CannotPair" text="{NAME1} و {NAME2}: در حال حاضر امکان ازدواجشان وجود ندارد." />
+    <string id="AIGroup_Marriage_Failed" text="{NAME1} و {NAME2}: انجام ازدواج ناموفق بود." />
+    <string id="AIGroup_Navigation_CannotFindHere" text="{NPC_NAME}: نمی‌توانم این شخص را اینجا پیدا کنم." />
+    <string id="AIGroup_Navigation_CannotFindNow" text="{NPC_NAME}: فعلاً نمی‌توانم این شخص را پیدا کنم." />
+    <string id="AIGroup_Navigation_LeadingTo" text="{NPC_NAME} شما را نزد {TARGET_NAME} می‌برد..." />
+    <string id="AIGroup_Navigation_WalkingTo" text="{NPC_NAME} به‌سمت {TARGET_NAME} می‌رود..." />
+    <string id="AIGroup_Navigation_ReturningToPlayer" text="{NPC_NAME} نزد شما برمی‌گردد..." />
+    <string id="AIInfluence_NPCGaveItem" text="{npcName} تعداد {amount} عدد {itemId} به شما داد." />
+    <string id="AIInfluence_NPCTookItem" text="{npcName} تعداد {amount} عدد {itemId} از شما گرفت." />
+    <string id="AIInfluence_ItemTransferFailed" text="انتقال {itemId} انجام نشد: {error}" />
+    <string id="AIInfluence_Category_Military" text="نظامی" />
+    <string id="AIInfluence_Category_Political" text="سیاسی" />
+    <string id="AIInfluence_Category_Economic" text="اقتصادی" />
+    <string id="AIInfluence_Category_Social" text="اجتماعی" />
+    <string id="AIInfluence_Category_Mysterious" text="مرموز" />
+    <string id="AIInfluence_Category_News" text="خبرها" />
+    <string id="AIInfluence_Category_Local" text="محلی" />
+    <string id="AIInfluence_Category_Rumor" text="شایعه" />
+    <string id="AIInfluence_Category_DiseaseOutbreak" text="شیوع بیماری" />
+    <string id="AIInfluence_Category_Other" text="سایر" />
+    <string id="AIInfluence_WorldEventsTitle" text="رویدادهای جهان" />
+    <string id="AIInfluence_CloseButton" text="بستن" />
+    <string id="AIInfluence_WorldEventsButton" text="رویدادهای جهان" />
+    <string id="AIInfluence_DiplomaticStatementButton" text="صدور بیانیه دیپلماتیک" />
+    <string id="AIInfluence_Group_Memory" text="دفتر خاطرات" />
+    <string id="AIInfluence_EnableMemoryBook" text="فعال‌سازی دفتر خاطرات" />
+    <string id="AIInfluence_EnableMemoryBook_Hint" text="از گفت‌وگوها خاطرات تصویری می‌سازد، اعلان نمایش می‌دهد و دفتر خاطرات را باز می‌کند. اگر خاموش باشد، خاطرات جدید ساخته نمی‌شوند و دفتر پنهان می‌ماند. تاریخچه گفت‌وگو در فایل ذخیره کوتاه نمی‌شود؛ RAG زمینه لازم را برای هوش مصنوعی فراهم می‌کند (نیازمند بک‌اند Player2)." />
+    <string id="AIInfluence_MemoryBookButton" text="دفتر خاطرات" />
+    <string id="AIInfluence_MemoryBookMapBarDisabledHint" text="دفتر خاطرات را از تنظیمات مود (MCM) فعال کنید." />
+    <string id="AIInfluence_MemoryBookAIBackend" text="بک‌اند هوش مصنوعی برای دفتر خاطرات" />
+    <string id="AIInfluence_MemoryBookAIBackend_Hint" text="انتخاب کنید کدام بک‌اند هوش مصنوعی خلاصه خاطرات NPCها را بسازد. می‌تواند با بک‌اند گفت‌وگوها متفاوت باشد. در Player2، مدل از مسیر «اتصال به هوش مصنوعی ← Player2 ← مدل‌ها بر اساس وظیفه» انتخاب می‌شود." />
+    <string id="AIInfluence_MemoryMessagesThreshold" text="تعداد پیام‌ها" />
+    <string id="AIInfluence_MemoryMessagesThreshold_Hint" text="چند پیام گفت‌وگوی تازه با NPC باید جمع شود تا یک خاطره تصویری ساخته شود. پیش‌فرض: ۲۰. پیام‌ها از تاریخچه حذف نمی‌شوند. جمله‌های شنیده‌شده‌ای که به‌هم‌ریخته‌اند، حساب نمی‌شوند." />
+    <string id="AIInfluence_MemoryBookOpenKey" text="کلید میانبر دفتر خاطرات" />
+    <string id="AIInfluence_MemoryBookOpenKey_Hint" text="برای باز یا بسته کردن دفتر خاطرات، یکی از کلیدهای F1 تا F12 را انتخاب کنید. برای غیرفعال کردن میانبر، Invalid را انتخاب کنید." />
+    <string id="AIInfluence_MemoryBookScope" text="خاطرات چه کسانی؟" />
+    <string id="AIInfluence_MemoryBookScope_Hint" text="گفت‌وگوهای چه کسانی به خاطرات تبدیل شوند. فقط بازیکن (پیش‌فرض): فقط گفت‌وگوهایی که بازیکن در آن‌ها شرکت داشته؛ NPCهایی که هرگز با بازیکن صحبت نکرده‌اند اصلاً بررسی نمی‌شوند. بازیکن و خانواده: همه گفت‌وگوهای خانواده بازیکن (همسر، فرزندان، والدین، خواهر و برادر و دیگر خویشاوندان) هم بررسی می‌شوند، حتی اگر بازیکن حضور نداشته باشد. همه: همه NPCها و تمام گفت‌وگوهایشان، مثل قبل؛ با تعداد زیاد قهرمانان، حجم خاطرات و درخواست‌های هوش مصنوعی بسیار بالا می‌رود." />
+    <string id="AIInfluence_EnableMemoryBookNotifications" text="اعلان‌های دفتر خاطرات" />
+    <string id="AIInfluence_EnableMemoryBookNotifications_Hint" text="وقتی خاطره تازه‌ای ساخته می‌شود، اعلان‌های سریع و نقشه‌ای نمایش می‌دهد." />
+    <string id="AIInfluence_MemoryBookPort" text="درگاه دفتر خاطرات" />
+    <string id="AIInfluence_MemoryBookPort_Hint" text="درگاه محلی (localhost) برای رابط وب دفتر خاطرات داخل بازی." />
+    <string id="AIInfluence_MemoryBookPageInHistory" text="نمایش آخرین صفحه دفتر در تاریخچه NPC" />
+    <string id="AIInfluence_MemoryBookPageInHistory_Hint" text="هرکسی که در گفت‌وگو شرکت داشته، صفحه دفتر خاطرات را دریافت می‌کند. اگر روشن باشد، صفحه در تاریخچه گفت‌وگوی همه شرکت‌کنندگان هم نمایش داده می‌شود؛ درست در زمان ثبت آن. پیام‌های تازه زیر آن می‌آیند و صفحه همراه پیام‌ها به بالا می‌رود. صفحه تازه جای صفحه قبلی را می‌گیرد. پرامپت‌ها به‌اندازه یک صفحه طولانی‌تر می‌شوند. اگر خاموش باشد، صفحه‌ها در دفتر می‌مانند اما به شخصیت‌ها نشان داده نمی‌شوند (پیش‌فرض: خاموش)." />
+    <string id="AIInfluence_EncyclopediaReligion" text="مذهب:" />
+    <string id="AIInfluence_MemoryBookGenerateImages" text="ساخت تصویر برای دفتر خاطرات (فقط Player2)" />
   </strings>
 </base>
