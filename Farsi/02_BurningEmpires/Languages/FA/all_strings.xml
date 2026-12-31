@@ -20,7 +20,7 @@
         <string id="BE_MCM_AllowKingdomExile" text="اجازه پادشاهی‌های در تبعید"/>
         <string id="BE_MCM_AllowKingdomExileHint" text="پادشاهی‌های بی‌زمین آینده ممکن است در تبعید ادامه دهند تا زمانی که امید بازسازی واقع‌بینانه داشته باشند. تغییر این تنظیم پادشاهی‌هایی که قبلا در تبعید هستند را تغییر نمی‌دهد."/>
         <string id="BE_MCM_AllowRebelKingdoms" text="اجازه تشکیل پادشاهی‌های شورشی"/>
-        <string id="BE_MCM_AllowRebelKingdomsHint" text="اگر قبیله‌ای که شورش کرده، شهرش رو تا پایان دورهٔ معمول ۳۰روزهٔ شورش در Bannerlord حفظ کنه، اجازه بده پادشاهی خودش رو تشکیل بده. خودِ روند شورش شهر تغییری نمی‌کنه."/>
+        <string id="BE_MCM_AllowRebelKingdomsHint" text="اگر کلنی که شورش کرده، شهرش رو تا پایان دورهٔ معمول ۳۰روزهٔ شورش در Bannerlord حفظ کنه، اجازه بده پادشاهی خودش رو تشکیل بده. خودِ روند شورش شهر تغییری نمی‌کنه."/>
         <string id="BE_MCM_ChampionSystemLog" text="گزارش سیستم قهرمانان" />
         <string id="BE_MCM_ChampionSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای بارگذاری داده‌های قهرمانان، ایجاد، جایگاه‌های در انتظار، مالکیت، جانشینی، پیوستن به گروه، آزادسازی، چرخه عمر میخانه و دوئل‌ها." />
         <string id="BE_MCM_ClassMobilityRate" text="نرخ تحرک طبقاتی"/>
@@ -374,14 +374,14 @@
         <string id="BEOlderSaveTitle" text="ذخیره قدیمی‌تر Burning Empires"/>
         <string id="BEPlayerSlaveDispositionConfirm" text="تأیید"/>
         <string id="BEPlayerSlaveDispositionDescription" text="شما {COUNT} برده را در طول حمله اسیر کردید.{NEWLINE}{SUMMARY}{NEWLINE}انتخاب کنید که با آن‌ها چه شود."/>
-        <string id="BEPlayerSlaveDispositionNoFief" text="قبیله شما صاحب هیچ شهر یا قلعه‌ای نیست."/>
+        <string id="BEPlayerSlaveDispositionNoFief" text="کلن شما صاحب هیچ شهر یا قلعه‌ای نیست."/>
         <string id="BEPlayerSlaveDispositionRelease" text="آزاد کردن آن‌ها"/>
         <string id="BEPlayerSlaveDispositionResettle" text="اسکان آن‌ها در یکی از تیول‌های من"/>
         <string id="BEPlayerSlaveDispositionSell" text="فروش آن‌ها"/>
         <string id="BEPlayerSlaveDispositionTitle" text="جمعیت اسیرشده"/>
         <string id="BEPlayerSlaveFiefBack" text="بازگشت"/>
         <string id="BEPlayerSlaveFiefConfirm" text="تأیید"/>
-        <string id="BEPlayerSlaveFiefDescription" text="یک شهر یا قلعه متعلق به قبیله خود را انتخاب کنید."/>
+        <string id="BEPlayerSlaveFiefDescription" text="یک شهر یا قلعه متعلق به کلن خود را انتخاب کنید."/>
         <string id="BEPlayerSlaveFiefOption" text="{SETTLEMENT} ({CAPACITY} ظرفیت باقی‌مانده)"/>
         <string id="BEPlayerSlaveFiefTitle" text="انتخاب مقصد"/>
         <string id="BEPlayerSlaveSoldResult" text="اسیران به قیمت {GOLD} دنار فروخته شدند و در بازارهای برده اطراف پراکنده شدند."/>
@@ -470,7 +470,7 @@
         <string id="BERenameSettlementEmpty" text="یک نام برای سکونتگاه وارد کنید."/>
         <string id="BERenameSettlementOption" text="تغییر نام این سکونتگاه"/>
         <string id="BERenameSettlementTitle" text="تغییر نام سکونتگاه"/>
-        <string id="BERenameSettlementUnauthorized" text="فقط قبیله حاکم سکونتگاه یا فرمانروای پادشاهی آن می‌تواند نام آن را تغییر دهد."/>
+        <string id="BERenameSettlementUnauthorized" text="فقط کلن حاکم سکونتگاه یا فرمانروای پادشاهی آن می‌تواند نام آن را تغییر دهد."/>
         <string id="BESandboxCampaignMenuEntry" text="بازی آزاد           :شعله‌ی امپراتوری‌ها"/>
         <string id="BESaveBranchCompatibilityBody" text="Burning Empires ذخیرهٔ خودکار شاخه‌ای را برای این جلسه غیرفعال کرد. علت: قلاب قفل‌شدهٔ ذخیرهٔ خودکار به‌دلیل ناسازگاری نسخه یا قرارداد رابط کاربریِ فهرست ذخیره، از کار افتاده یا با مود دیگری تداخل دارد. اجرای هم‌زمان هر دو پیاده‌سازی ممکن است شاخهٔ ذخیرهٔ دیگری را بازنویسی کند، عملیات ذخیره در Bannerlord را دوبار اجرا کند یا فهرست ذخیرهٔ نامعتبری بسازد. جزئیات فنی: {REASON} اقدام انجام‌شده: هیچ تلاشی برای بازگرداندن جایگاه‌های عمومی saveauto1-3 انجام نشد. اگر تداخل به SavedGameGroup مربوط باشد، سلسله‌مراتب شاخه‌های BE نیز غیرفعال می‌شود و فهرست اصلی حفظ خواهد شد. ذخیرهٔ دستی، ذخیرهٔ سریع، ذخیره با نام، ذخیره و خروج و بارگذاری همچنان در دسترس‌اند. راهکار: این گزارش را نگه دارید، مودهایی را که از Harmony یا UIExtenderEx استفاده می‌کنند با فهرست ماژول‌های فعال تطبیق دهید و مودی را که همان روش ذخیره یا پیش‌ساختهٔ SavedGameGroup را تغییر می‌دهد، غیرفعال یا به‌روزرسانی کنید. پس از تغییر فهرست ماژول‌ها، Bannerlord را دوباره راه‌اندازی کنید." />
         <string id="BESaveBranchCompatibilityTitle" text="ذخیره‌های خودکار شاخه غیرفعال شدند"/>
@@ -568,7 +568,7 @@
         <string id="CCR_Family_Choice_AThugs" text="اراذل"/>
         <string id="CCR_Family_Choice_Bartisans" text="صنعتگران"/>
         <string id="CCR_Family_Choice_Bbards" text="نوازندگان"/>
-        <string id="CCR_Family_Choice_Bchieftains" text="رؤسای قبیله"/>
+        <string id="CCR_Family_Choice_Bchieftains" text="سرکردگان قبیله"/>
         <string id="CCR_Family_Choice_Bfarmers" text="کشاورزان"/>
         <string id="CCR_Family_Choice_Bforesters" text="جنگلبانان"/>
         <string id="CCR_Family_Choice_Bhealers" text="شفادهندگان"/>
