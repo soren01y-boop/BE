@@ -7089,7 +7089,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_wanderer_mapungubwe_10" name="{=!}{FIRSTNAME} of the salt and ivory road" voice="earnest" age="36" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mapungubwe" occupation="Wanderer" skill_template="SkillSet.ranged_archer_level21_template_skills">
+	<NPCCharacter id="spc_wanderer_mapungubwe_10" name="{=!}{FIRSTNAME} از راه نمک و عاج" voice="earnest" age="36" default_group="Infantry" is_template="true" is_hero="false" culture="Culture.mapungubwe" occupation="Wanderer" skill_template="SkillSet.ranged_archer_level21_template_skills">
 		<face>
 			<BodyProperties version="4" key="0010B00C40B4000F7486B74367355F55959884596895AA41664A9F55BB94303500C576030C89AEC40000000000000000000000004AFC40860000000061949142" />
 		</face>
