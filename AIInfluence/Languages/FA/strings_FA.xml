@@ -1892,5 +1892,165 @@
     <string id="AIInfluence_InformationVisit_Title" text="{HERO_NAME} به دیدنتان آمده است" />
     <string id="AIInfluence_InformationVisit_Message" text="{HERO_NAME} جلوی شما را می‌گیرد تا چیزی به شما بگوید." />
     <string id="AIInfluence_InformationVisit_OK" text="باشه" />
+      <string id="AIInfluence_DeathNews_RulerTitle" text="{KINGDOM}: فرمانروا درگذشت" />
+    <string id="AIInfluence_DeathNews_RulerDescription" text="{RULER} دیگر بر {KINGDOM} فرمان نمی‌راند؛ فرمانروا درگذشته است." />
+    <string id="AIInfluence_DeathNews_RulerElection" text="اشراف فرمانروای تازه‌ای انتخاب می‌کنند." />
+    <string id="AIInfluence_DeathNews_RulerHeir" text="فرمانروای تازه {HEIR} است." />
+    <string id="AIInfluence_Letter_NoticeTitle" text="نامه" />
+    <string id="AIInfluence_Letter_NoticeDescription" text="نامه‌ای از {NPC_NAME}" />
+    <string id="AIInfluence_Letter_Arrived" text="پیک نامه‌ای از {NPC_NAME} به دستتان رساند." />
+    <string id="AIInfluence_Letter_ReplyLabel" text="پاسخ شما" />
+    <string id="AIInfluence_Letter_Send" text="فرستادن پیک · {COST}{GOLD_ICON}" />
+    <string id="AIInfluence_Letter_NoReply" text="بدون پاسخ" />
+    <string id="AIInfluence_Letter_Gold" text="موجودی شما: {GOLD}{GOLD_ICON}" />
+    <string id="AIInfluence_Letter_SenderGone" text="{NPC_NAME} دیگر نمی‌تواند پاسخ شما را دریافت کند." />
+    <string id="AIInfluence_Letter_ClanLeader" text="رئیس خاندان {CLAN}" />
+    <string id="AIInfluence_Letter_ClanMember" text="خاندان {CLAN}" />
+    <string id="AIInfluence_Letter_Placeholder" text="پاسختان را بنویسید..." />
+    <string id="AIInfluence_EnableMenuMusic" text="موسیقی AI Influence" />
+    <string id="AIInfluence_EnableMenuMusic_Hint" text="موسیقی AI Influence را در منوی اصلی و نقشه جهان، از جمله قطعه‌های آماده فرهنگ‌ها و ارتش‌ها، فعال می‌کند. اگر خاموش باشد، موسیقی اصلی بازی پخش می‌شود. روی نقشه، تغییر تنظیم از قطعه بعدی اعمال می‌شود. برای موضوعاتی که جایگزین ندارند، موسیقی اصلی بازی باقی می‌ماند." />
+    <string id="AIInfluence_Group_ResidentFaces" text="چهره ساکنان" />
+    <string id="AIInfluence_EnableUniqueResidentFaces" text="چهره‌های منحصربه‌فرد برای ساکنان" />
+    <string id="AIInfluence_EnableUniqueResidentFaces_Hint" text="به هر روستایی، شهروند، کودک، کارگر میخانه و بازرگان ظاهری مخصوص می‌دهد: شکل صورت، چند ویژگی به‌یادماندنی، قد و اندام ویژه و گاهی جای زخم؛ همچنین تنوع بیشتری از مدل مو و ریش متناسب با فرهنگشان. چهره لردها و همراهان تغییر نمی‌کند. فقط روی کسانی اعمال می‌شود که پس از تغییر تنظیم ظاهر شوند (دوباره وارد سکونتگاه شوید)." />
+    <string id="AIInfluence_ResidentFaceVariety" text="میزان تنوع چهره" />
+    <string id="AIInfluence_ResidentFaceVariety_Hint" text="ساکنان تا چه اندازه از الگوی معمول چهره متفاوت باشند: فرم و اجزای صورت، قد، وزن و اندام، رنگ پوست، مو و چشم و احتمال داشتن جای زخم. مقدار کم آن‌ها را شبیه ظاهر اصلی نگه می‌دارد و مقدار زیاد چهره‌های شاخص‌تر و متفاوت‌تری می‌سازد. برای کودکان همیشه نسخه ملایم‌تری اعمال می‌شود." />
+    <string id="AIInfluence_UniqueFacesForFighters" text="اعمال برای سربازان، نگهبانان و راهزنان هم" />
+    <string id="AIInfluence_UniqueFacesForFighters_Hint" text="چهره‌های منحصربه‌فرد برای جنگجویان عادی، نگهبانان، مزدوران و راهزنان نیز در نبردها و سکونتگاه‌ها فعال می‌شود. مدل مو فقط وقتی تغییر می‌کند که چیزی سر را نپوشانده باشد." />
+    <string id="AIInfluence_EnableUniqueResidentClothes" text="تنوع لباس ساکنان" />
+    <string id="AIInfluence_EnableUniqueResidentClothes_Hint" text="شهروندان و روستاییان از میان لباس‌های روزمره همه مردم عادی فرهنگ خود (پیراهن، لباس، شلوار، شنل و دستکش) پوشش انتخاب می‌کنند، نه فقط چند لباس محدود الگوی خودشان. لباس‌هایی بسیار گران‌تر از دارایی خودشان انتخاب نمی‌شود. سربندها تغییر نمی‌کنند. فقط روی کسانی اعمال می‌شود که پس از تغییر تنظیم ظاهر شوند." />
+    <string id="AIInfluence_ShowDialogNpcStats" text="نمایش رابطه‌ها در پنجره گفت‌وگو" />
+    <string id="AIInfluence_ShowDialogNpcStats_Hint" text="اگر روشن باشد، هنگام گفت‌وگوی هوش مصنوعی، کنار نام NPC در پنجره مکالمه شاخص‌های رابطه، اعتماد و علاقه عاشقانه او به شما و نیز هشدارهای نادر (مثل شک به دروغگویی یا بیماری) نمایش داده می‌شوند. اعداد به‌محض تغییر به‌روز می‌شوند." />
+    <string id="AIInfluence_EnableCharacterArchetypes" text="تیپ‌های شخصیتی NPCها" />
+    <string id="AIInfluence_EnableCharacterArchetypes_Hint" text="اگر روشن باشد، هر NPC یک تیپ شخصیتی از کتابخانه، یک منش (خوش‌قلب / معمولی / بدذات) و میزان تمایل به ناسزاگویی دریافت می‌کند و هوش مصنوعی شخصیت او را بر همین اساس می‌سازد. عادت‌های گفتاری کلید جداگانه‌ای دارند. اگر خاموش باشد، تیپ‌ها استفاده نمی‌شوند و در ویرایشگر محتوا هم پنهان می‌مانند." />
+    <string id="AIInfluence_EnableSpeechHabits" text="عادت‌های گفتاری NPCها" />
+    <string id="AIInfluence_EnableSpeechHabits_Hint" text="اگر روشن باشد، هر NPC یک عادت گفتاری از فهرست جهان می‌گیرد (مثلاً با پرسش به پرسش پاسخ می‌دهد یا همه را با لقب صدا می‌زند) و هوش مصنوعی شیوه حرف زدنش را بر همان اساس می‌سازد. این گزینه مستقل از تیپ شخصیتی کار می‌کند. اگر خاموش باشد، عادت‌ها اختصاص داده نمی‌شوند، استفاده نمی‌شوند و در ویرایشگر محتوا پنهان می‌مانند." />
+    <string id="AIInfluence_EnableReligions" text="باورهای دینی NPCها" />
+    <string id="AIInfluence_EnableReligions_Hint" text="اگر روشن باشد، NPCها باوری از فهرست ادیان جهان و میزان دینداری دریافت می‌کنند و در گفتارشان به باورهای خود اشاره می‌کنند؛ دین آن‌ها در دانشنامه هم نمایش داده می‌شود. اگر خاموش باشد، این اطلاعات استفاده نمی‌شوند و در ویرایشگر محتوا پنهان می‌مانند." />
+    <string id="AIInfluence_DialogStats_Relation" text="رابطه" />
+    <string id="AIInfluence_DialogStats_Trust" text="اعتماد" />
+    <string id="AIInfluence_DialogStats_Romance" text="علاقه عاشقانه" />
+    <string id="AIInfluence_DialogStats_SuspectsLie" text="به دروغگویی شما شک دارد" />
+    <string id="AIInfluence_DialogStats_Sick" text="بیمار است" />
+    <string id="AIInfluence_EnablePlayerLessons" text="درس‌های بازیکن برای هوش مصنوعی" />
+    <string id="AIInfluence_EnablePlayerLessons_Hint" text="گزینه «گزارش اشتباه به هوش مصنوعی» را به پنجره گفت‌وگو اضافه می‌کند. می‌توانید توضیح دهید NPC در جمله‌هایش چه اشتباهی کرده؛ چه در آخرین پاسخ و چه در حرف‌های قبلی، حتی در گفت‌وگوهای گروهی. هوش مصنوعی درخواست را همراه با تاریخچه مکالمه دوباره بررسی می‌کند، اشتباه را پیدا می‌کند و یک درس کوتاه می‌نویسد و آن را با درس‌های مشابه ادغام می‌کند (نتیجه در پنجره‌ای ظاهر می‌شود). درس‌ها (تا سقف تنظیم زیر، پیش‌فرض ۲۰) در هر گفت‌وگو، با هر مدل و در همه کارزارها اضافه می‌شوند. آن‌ها در save_data/player_lessons.txt ذخیره می‌شوند و می‌توانید دستی ویرایششان کنید. هر گزارش یک درخواست اضافی به‌اندازه یک پاسخ معمولی مصرف می‌کند. اگر خاموش باشد، گزینه پنهان می‌شود و درس‌ها استفاده نمی‌شوند." />
+    <string id="AIInfluence_PlayerLessonsLimit" text="درس‌های بازیکن: اندازه فهرست" />
+    <string id="AIInfluence_PlayerLessonsLimit_Hint" text="حداکثر تعداد درس‌ها در فهرست. هر درس به هر گفت‌وگو اضافه می‌شود، بنابراین فهرست بلندتر هر درخواست را کمی بزرگ‌تر می‌کند. اگر عددی کمتر از تعداد درس‌های فعلی وارد کنید، چیزی حذف نمی‌شود؛ فقط سطرهای اول استفاده می‌شوند و با گزارش بعدی، هوش مصنوعی فهرست را به اندازه جدید فشرده می‌کند. پیش‌فرض: ۲۰." />
+    <string id="AIInfluence_PlayerLesson_Button" text="&lt;span style=&quot;Conversation.Persuasion.Negative&quot;&gt;گزارش اشتباه به هوش مصنوعی&lt;/span&gt;" />
+    <string id="AIInfluence_PlayerLesson_Title" text="هوش مصنوعی در جمله‌های {npcName} چه اشتباهی کرد؟" />
+    <string id="AIInfluence_PlayerLesson_HistoryHint" text="هوش مصنوعی تمام تاریخچه گفت‌وگو، از جمله حرف‌های ردوبدل‌شده در گفت‌وگوهای گروهی را می‌بیند." />
+    <string id="AIInfluence_PlayerLesson_Started" text="هوش مصنوعی در حال بررسی گزارش شماست..." />
+    <string id="AIInfluence_PlayerLesson_Recorded" text="درس ثبت‌شده:" />
+    <string id="AIInfluence_PlayerLesson_Unchanged" text="فهرست درس‌ها بدون تغییر باقی ماند." />
+    <string id="AIInfluence_PlayerLesson_Full" text="فهرست درس‌ها پر است. برای خالی کردن جا، یک سطر را از save_data/player_lessons.txt حذف کنید." />
+    <string id="AIInfluence_PlayerLesson_Failed" text="هوش مصنوعی نتوانست گزارش را بررسی کند. دوباره امتحان کنید." />
+    <string id="AIInfluence_PlayerLesson_PopupTitle" text="بررسی گزارش شما" />
+    <string id="AIInfluence_PlayerLesson_Ok" text="فهمیدم" />
+    <string id="AIInfluence_PlayerLesson_YourComplaint" text="گزارش شما:" />
+    <string id="AIInfluence_PlayerLesson_VerdictIgnored" text="نتیجه: هوش مصنوعی اطلاعات لازم را داشت، اما به آن توجه نکرد." />
+    <string id="AIInfluence_PlayerLesson_VerdictMissing" text="نتیجه: این اطلاعات در اختیار هوش مصنوعی نبود؛ بنابراین ثبت درس کمکی نمی‌کند. چیزی ذخیره نشد." />
+    <string id="AIInfluence_PlayerLesson_VerdictPreference" text="نتیجه: هوش مصنوعی دستورها را نقض نکرده بود؛ خواسته شما به‌عنوان یک درس ثبت شد." />
+    <string id="AIInfluence_PlayerLesson_Removed" text="درس‌هایی که جایگزین شدند (ادغام یا بازنویسی):" />
+    <string id="AIInfluence_PlayerLesson_Count" text="تعداد درس‌ها در فهرست: {COUNT} از {LIMIT}." />
+    <string id="AIInfluence_EnableFemaleCycle" text="چرخه قاعدگی زنان" />
+    <string id="AIInfluence_EnableFemaleCycle_Hint" text="هر زن چرخه قاعدگی مخصوص خودش را دارد که بر اساس شخصیتش محاسبه می‌شود. پیش از قاعدگی و هنگام آن، خلق‌وخوی او بدتر می‌شود (بعضی‌ها تقریباً متوجه نمی‌شوند و بعضی دیگر سختی زیادی می‌کشند). روز چرخه نیز بر شانس بارداری اثر می‌گذارد؛ هم در ازدواج‌های بازی اصلی و هم در تعامل‌های صمیمانه AI Influence. پیش‌فرض: روشن." />
+    <string id="AIInfluence_FemaleCycleLengthDays" text="طول چرخه (روز)" />
+    <string id="AIInfluence_FemaleCycleLengthDays_Hint" text="میانگین طول چرخه بر اساس روزهای داخل بازی؛ چرخه هر زن حداکثر دو روز با این مقدار تفاوت دارد. سال بازی ۸۴ روز و هر فصل ۲۱ روز است. پیش‌فرض: ۲۱." />
+    <string id="AIInfluence_MapTalkDeckKey" text="استراحت و قدم زدن روی عرشه" />
+    <string id="AIInfluence_MapTalkDeckKey_Hint" text="روی نقشه جهان، این کلید منوی استراحت در خشکی یا قدم زدن روی عرشه در دریا (War Sails) را باز می‌کند. پیش‌فرض: F10. برای غیرفعال کردن کلید، Invalid را انتخاب کنید." />
+    <string id="AIInfluence_MapTalk_DeckNeedsDlc" text="برای قدم زدن روی عرشه به بسته الحاقی War Sails نیاز دارید." />
+    <string id="AIInfluence_MapTalk_DeckAtSeaOnly" text="فقط در دریا و روی کشتی‌های خودتان می‌توانید روی عرشه قدم بزنید." />
+    <string id="AIInfluence_MapTalk_FollowerDeciding" text="{NAME} در حال تصمیم‌گیری است که وارد نبرد بشود یا نه..." />
+    <string id="AIInfluence_MapTalk_FollowerSays" text="{NAME}: «{LINE}»" />
+    <string id="AIInfluence_MapTalk_FollowerFights" text="{NAME} در کنار شما می‌ایستد." />
+    <string id="AIInfluence_MapTalk_FollowerLeaves" text="{NAME} افرادش را از میدان نبرد دور می‌کند." />
+    <string id="AIGroup_Fight_DuelFriendly" text="{ATTACKER_NAME} و {TARGET_NAME} یک دوئل دوستانه را آغاز می‌کنند!" />
+    <string id="AIGroup_Fight_DuelHostile" text="{ATTACKER_NAME} و {TARGET_NAME} یک دوئل مرگبار را آغاز می‌کنند!" />
+    <string id="AIGroup_Fight_DuelWon" text="دوئل پایان یافت. برنده: {WINNER_NAME}؛ بازنده: {LOSER_NAME}." />
+    <string id="AIInfluence_Action_ReceiveFief" text="{SOURCE} ملکی را از {TARGETS} دریافت می‌کند" />
+    <string id="AIInfluence_KingdomAction_LeaveClan" text="{NPC_NAME} خاندان {CLAN} را ترک می‌کند. دلیل: {REASON}" />
+    <string id="AIInfluence_MarriageError" text="{npcName} در حال حاضر نمی‌تواند ازدواج کند." />
+    <string id="AIInfluence_JoinKingdom_AlreadyRuler" text="فرمانروا نمی‌تواند با این اقدام، پادشاهی خودش را به تابعیت پادشاهی دیگری درآورد." />
+    <string id="AIInfluence_MercenaryLeave_NoAuthority" text="فقط رئیس خاندان مزدور یا فرمانروای پادشاهی استخدام‌کننده می‌تواند خدمت مزدوری را پایان دهد." />
+    <string id="AIInfluence_ServiceAction_TargetNotClanLeader" text="فقط رئیس خاندان می‌تواند چنین تصمیمی را از طرف خاندان بپذیرد یا اجرا کند." />
+    <string id="AIInfluence_VassalLeave_NoAuthority" text="فقط رئیس خاندان تابع یا فرمانروای پادشاهی می‌تواند تابعیت را پایان دهد." />
+    <string id="AIInfluence_VassalLeave_CannotRemoveRulingClan" text="فرمانروا نمی‌تواند با این اقدام خاندان حاکم خودش را بیرون کند." />
+    <string id="AIInfluence_Group_Music" text="موسیقی" />
+    <string id="AIInfluence_DynamicResponse" text="{DYNAMIC_NPC_RESPONSE}" />
+    <string id="AIInfluence_LockedPlaceholder" text="..." />
+    <string id="AIInfluence_Hosp_Back" text="بازگشت" />
+    <string id="AIInfluence_Hosp_BlockedPost" text="دارو پس از دوره درمان هنوز اثر دارد." />
+    <string id="AIInfluence_Hosp_BuyDrink" text="خرید و نوشیدن" />
+    <string id="AIInfluence_Hosp_CareHealerNote" text="مراقبت درمانگر محلی · ضریب {BONUS}x" />
+    <string id="AIInfluence_Hosp_CareHealer" text="جوشانده و مراقبت" />
+    <string id="AIInfluence_Hosp_CareNote" text="سطح {TIER} · ضریب بهبودی {BONUS}x" />
+    <string id="AIInfluence_Hosp_Care" text="درمان بیمارستان" />
+    <string id="AIInfluence_Hosp_Chance" text="احتمال موفقیت روزانه {PERCENT}٪" />
+    <string id="AIInfluence_Hosp_CompanionsHeader" text="همراهان ـ {SICK} بیمار از {TOTAL} نفر" />
+    <string id="AIInfluence_Hosp_CompanionsSick" text="{SICK} بیمار از {TOTAL} نفر" />
+    <string id="AIInfluence_Hosp_Companions" text="همراهان" />
+    <string id="AIInfluence_Hosp_DoneAll" text="درمان آغاز شد: {DONE}." />
+    <string id="AIInfluence_Hosp_DoneNone" text="پول کافی برای درمان ندارید." />
+    <string id="AIInfluence_Hosp_DoneSome" text="درمان آغاز شد: {DONE}؛ برای درمان {POOR} پول کافی نبود." />
+    <string id="AIInfluence_Hosp_EffMorale" text="روحیه {VALUE}" />
+    <string id="AIInfluence_Hosp_EffSkills" text="مهارت‌های رزمی {VALUE}" />
+    <string id="AIInfluence_Hosp_EffDamage" text="آسیب {PERCENT}٪-" />
+    <string id="AIInfluence_Hosp_EffArmor" text="زره {PERCENT}٪-" />
+    <string id="AIInfluence_Hosp_EffSpeed" text="سرعت رزمی {PERCENT}٪-" />
+    <string id="AIInfluence_Hosp_EffAccuracy" text="دقت {PERCENT}٪-" />
+    <string id="AIInfluence_Hosp_EffMapSpeed" text="سرعت روی نقشه {PERCENT}٪-" />
+    <string id="AIInfluence_Hosp_FactGold" text="خزانه شما" />
+    <string id="AIInfluence_Hosp_FactQuarantine" text="قرنطینه" />
+    <string id="AIInfluence_Hosp_FactSeason" text="فصل" />
+    <string id="AIInfluence_Hosp_FactTier" text="سطح درمان" />
+    <string id="AIInfluence_Hosp_FootHint" text="دوره درمان چند روز طول می‌کشد؛ وقتی اثر آن به نصف رسید، می‌توانید دوره تازه‌ای آغاز کنید." />
+    <string id="AIInfluence_Hosp_ForMarked" text="{METHOD} برای افراد انتخاب‌شده ({COUNT})" />
+    <string id="AIInfluence_Hosp_ForRoadTotal" text="{HERB} برای سفر" />
+    <string id="AIInfluence_Hosp_ForRoad" text="ذخیره برای سفر" />
+    <string id="AIInfluence_Hosp_HeadCompanions" text="همراهان: انتخاب افراد برای درمان" />
+    <string id="AIInfluence_Hosp_HeadPrisoners" text="زندانیان: بیماری‌ها" />
+    <string id="AIInfluence_Hosp_HeadTroops" text="سربازان: بیماری‌ها" />
+    <string id="AIInfluence_Hosp_HeadYou" text="بیماری‌های شما" />
+    <string id="AIInfluence_Hosp_HealerSub" text="درمان با جوشانده و مراقبت · سطح درمان {TIER} از ۴" />
+    <string id="AIInfluence_Hosp_HealerTitle" text="درمانگر روستای {SETTLEMENT}" />
+    <string id="AIInfluence_Hosp_Healthy" text="سالم‌اند" />
+    <string id="AIInfluence_Hosp_HerbNote" text="ضریب بهبودی {BONUS}x" />
+    <string id="AIInfluence_Hosp_Leave" text="خروج" />
+    <string id="AIInfluence_Hosp_MarkAll" text="انتخاب همه" />
+    <string id="AIInfluence_Hosp_MarkFirst" text="بیماران را انتخاب کنید" />
+    <string id="AIInfluence_Hosp_MarkNone" text="لغو انتخاب همه" />
+    <string id="AIInfluence_Hosp_MarkSevere" text="فقط موارد شدید" />
+    <string id="AIInfluence_Hosp_Marked" text="{MARKED} از {COUNT} انتخاب شده · {SICK} بیمار از {TOTAL} همراه" />
+    <string id="AIInfluence_Hosp_Method" text="روش درمان" />
+    <string id="AIInfluence_Hosp_ModeRoad" text="برای سفر و محافظت" />
+    <string id="AIInfluence_Hosp_ModeTreat" text="برای درمان" />
+    <string id="AIInfluence_Hosp_NoMethod" text="چیزی برای خرید اینجا وجود ندارد" />
+    <string id="AIInfluence_Hosp_NobodySick" text="هیچ‌کس در اینجا بیمار نیست." />
+    <string id="AIInfluence_Hosp_No" text="خیر" />
+    <string id="AIInfluence_Hosp_PrevActive" text="گیاه دارویی فعال است" />
+    <string id="AIInfluence_Hosp_PrevDesc" text="گیاهان دارویی پیشگیرانه" />
+    <string id="AIInfluence_Hosp_PrevExplainShort" text="گیاه دارویی برای مدت اثر خودش به ایمنی اضافه می‌کند؛ گیاه تازه جای قبلی را می‌گیرد." />
+    <string id="AIInfluence_Hosp_PrevExplain" text="گیاه دارویی برای تمام مدت اثرش به ایمنی شما اضافه می‌کند؛ چه سالم باشید و چه بیمار. گیاه تازه جای گیاه قبلی را می‌گیرد. فقط خودتان آن را می‌نوشید؛ از همراهان و سربازان محافظت نمی‌کند." />
+    <string id="AIInfluence_Hosp_PrevNone" text="در حال حاضر هیچ محافظت گیاهی ندارید." />
+    <string id="AIInfluence_Hosp_PrevNote" text="+{BONUS}٪ ایمنی · {DAYS} روز" />
+    <string id="AIInfluence_Hosp_PrevNow" text="در حال حاضر: {HERB}، +{BONUS}٪ ایمنی، {DAYS} روز باقی‌مانده." />
+    <string id="AIInfluence_Hosp_PrevTitle" text="گیاهان دارویی برای سفر" />
+    <string id="AIInfluence_Hosp_Prevention" text="پیشگیری" />
+    <string id="AIInfluence_Hosp_PrisonersCount" text="{COUNT} زندانی" />
+    <string id="AIInfluence_Hosp_PrisonersNote" text="اگر هزینه نپردازید، هیچ‌کس زندانیان را درمان نمی‌کند." />
+    <string id="AIInfluence_Hosp_Prisoners" text="زندانیان" />
+    <string id="AIInfluence_Hosp_Progress" text="{NAME} · پیشرفت {PERCENT}٪" />
+    <string id="AIInfluence_Hosp_SheetHint" text="بیماران را انتخاب کنید؛ هزینه با انتخاب شما تغییر می‌کند." />
+    <string id="AIInfluence_Hosp_Sick" text="بیماران" />
+    <string id="AIInfluence_Hosp_SoldiersCount" text="{COUNT} سرباز" />
+    <string id="AIInfluence_Hosp_StateDying" text="ممکن است هر روز جان بدهد" />
+    <string id="AIInfluence_Hosp_StateGrows" text="روزانه {PERCENT}٪ پیشرفت می‌کند" />
+    <string id="AIInfluence_Hosp_StateHealing" text="خودبه‌خود بهبود می‌یابد" />
+    <string id="AIInfluence_Hosp_StatePeak" text="تا {DAYS} روز دیگر روند بهبودی آغاز می‌شود" />
+    <string id="AIInfluence_Hosp_StatePost" text="در دوره نقاهت · {DAYS} روز باقی‌مانده" />
+    <string id="AIInfluence_Hosp_StateCourse" text="در حال درمان · {DAYS} روز دیگر" />
+    <string id="AIInfluence_Hosp_StateHeld" text="مهار شده · {DAYS} روز باقی‌مانده" />
+    <string id="AIInfluence_Hosp_BlockedCourseEnd" text="دوره درمان هنوز ادامه دارد؛ پس از پایان دوره و نقاهت می‌توانید درمان تازه‌ای بخرید." />
+    <string id="AIInfluence_Hosp_HoldOnly" text="درمانگر اینجا فقط می‌تواند بیماری را مهار کند؛ برای درمان کامل به بیمارستان سطح {TIER} یا گیاه دارویی به‌اندازه کافی قوی نیاز دارید." />
+    <string id="AIInfluence_Hosp_HerbNoBetter" text="درمانگر اینجا از گیاه دارویی ضعیف‌تر و ارزان‌تر نیست" />
   </strings>
 </base>
