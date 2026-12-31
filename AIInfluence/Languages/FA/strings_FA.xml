@@ -1349,5 +1349,107 @@
     <string id="AIInfluence_DiseaseTooltipTroopsInfected" text="{RATE}٪ از سربازان آلوده‌اند" />
     <string id="AIInfluence_DiseaseTooltipPossibleInfection" text=" [احتمالاً به چیزی آلوده شده است...]" />
     <string id="AIInfluence_DiseaseTooltipTroopDetail" text="{COUNT} نفر ({PROGRESS}٪)" />
+      <string id="AIInfluence_DiseaseSeasonal_CommonCold" text="سرماخوردگی" />
+    <string id="AIInfluence_DiseaseSeasonal_CommonColdDesc" text="تب خفیف، آبریزش بینی و ضعف عمومی؛ ناخوشی معمول یک مسافر." />
+    <string id="AIInfluence_DiseaseSeasonal_HeadCold" text="گرفتگی بینی" />
+    <string id="AIInfluence_DiseaseSeasonal_HeadColdDesc" text="آبریزش بینی، سردرد و خستگی. اغلب در هوای نمناک یا بادخیز رخ می‌دهد." />
+    <string id="AIInfluence_DiseaseSeasonal_SeasonalCough" text="سرفه فصلی" />
+    <string id="AIInfluence_DiseaseSeasonal_SeasonalCoughDesc" text="سرفه خشک یا خلط‌دار همراه با ضعف خفیف." />
+    <string id="AIInfluence_DiseaseSeasonal_SoreThroat" text="گلودرد" />
+    <string id="AIInfluence_DiseaseSeasonal_SoreThroatDesc" text="سوزش گلو و دشواری در بلع؛ اغلب پس از قرار گرفتن در معرض سرما رخ می‌دهد." />
+    <string id="AIInfluence_DiseaseSeasonal_MildFever" text="تب خفیف" />
+    <string id="AIInfluence_DiseaseSeasonal_MildFeverDesc" text="لرز، تب و ضعف. معمولاً پس از چند روز برطرف می‌شود." />
+    <string id="AIInfluence_DiseaseSeasonal_Bronchitis" text="برونشیت" />
+    <string id="AIInfluence_DiseaseSeasonal_BronchitisDesc" text="سرفه، تنگی نفس و خستگی. اغلب در هوای سرد و نمناک ایجاد می‌شود." />
+    <string id="AIInfluence_DiseaseSeasonal_WinterCold" text="سرماخوردگی زمستانی" />
+    <string id="AIInfluence_DiseaseSeasonal_WinterColdDesc" text="سرماخوردگی شدید ناشی از سرمای زمستان؛ باعث لرز، سرفه و ضعف عمومی می‌شود." />
+    <string id="AIInfluence_DiseaseSeasonal_HeatExhaustion" text="گرمازدگی" />
+    <string id="AIInfluence_DiseaseSeasonal_HeatExhaustionDesc" text="ضعف، سرگیجه و سردرد بر اثر ماندن طولانی در گرما." />
+    <string id="AIInfluence_DiseaseSeasonal_SummerFever" text="تب تابستانی" />
+    <string id="AIInfluence_DiseaseSeasonal_SummerFeverDesc" text="تب و ضعف ناشی از گرمای بیش از حد و کم‌آبی بدن." />
+    <string id="AIInfluence_DiseaseSeasonal_AutumnCold" text="سرماخوردگی پاییزی" />
+    <string id="AIInfluence_DiseaseSeasonal_AutumnColdDesc" text="سرماخوردگی خفیف رایج در هوای پاییزی؛ همراه با آبریزش بینی و خستگی." />
+    <string id="AIInfluence_DiseaseSeasonal_SpringCold" text="سرماخوردگی بهاری" />
+    <string id="AIInfluence_DiseaseSeasonal_SpringColdDesc" text="سرماخوردگی خفیف رایج در هوای بهاری؛ همراه با عطسه و خستگی." />
+    <string id="AIInfluence_DiseaseSeasonal_SeasonalMalaise" text="ناخوشی فصلی" />
+    <string id="AIInfluence_DiseaseSeasonal_SeasonalMalaiseDesc" text="ناخوشی خفیفی که با تغییر فصل همراه است." />
+    <string id="AIInfluence_Season_Spring" text="بهار" />
+    <string id="AIInfluence_Season_Summer" text="تابستان" />
+    <string id="AIInfluence_Season_Autumn" text="پاییز" />
+    <string id="AIInfluence_Season_Winter" text="زمستان" />
+    <string id="AIInfluence_Season_Unknown" text="نامشخص" />
+    <string id="AIInfluence_DiseaseRisk_VeryHigh" text="بسیار زیاد" />
+    <string id="AIInfluence_DiseaseRisk_High" text="زیاد" />
+    <string id="AIInfluence_DiseaseRisk_Medium" text="متوسط" />
+    <string id="AIInfluence_DiseaseRisk_Low" text="کم" />
+    <string id="AIInfluence_SeasonRiskFormat" text="فصل: {SEASON} (خطر بیماری: {RISK})" />
+    <string id="AIInfluence_Herb_Common" text="گیاهان دارویی معمولی" />
+    <string id="AIInfluence_Herb_CommonDesc" text="گیاهان دارویی ساده‌ای که در هر منطقه‌ای پیدا می‌شوند و محافظت اندکی در برابر بیماری‌ها فراهم می‌کنند." />
+    <string id="AIInfluence_Herb_Rare" text="گیاهان دارویی کمیاب" />
+    <string id="AIInfluence_Herb_RareDesc" text="گیاهانی که به‌ندرت پیدا می‌شوند. بدن را نیرومند می‌کنند و به مقابله با بیماری‌ها کمک می‌کنند." />
+    <string id="AIInfluence_Herb_Valuable" text="گیاهان دارویی ارزشمند" />
+    <string id="AIInfluence_Herb_ValuableDesc" text="این گیاهان که توسط گیاه‌شناسان باتجربه گردآوری شده‌اند، خواص درمانی نیرومندی دارند." />
+    <string id="AIInfluence_Herb_Exceptional" text="گیاهان دارویی کم‌نظیر" />
+    <string id="AIInfluence_Herb_ExceptionalDesc" text="گیاهانی بسیار کمیاب با خواص ویژه که دستگاه ایمنی را به‌شکل چشمگیری تقویت می‌کنند." />
+    <string id="AIInfluence_Herb_Legendary" text="گیاهان دارویی افسانه‌ای" />
+    <string id="AIInfluence_Herb_LegendaryDesc" text="کمیاب‌ترین گیاهان از سرزمین‌های دوردست. می‌گویند حتی در برابر هولناک‌ترین بیماری‌ها هم محافظت می‌کنند." />
+    <string id="AIInfluence_HerbImmunityHint" text="+{BONUS}٪ ایمنی به‌مدت {DAYS} روز" />
+    <string id="AIInfluence_DeathReasonFromDisease" text="بر اثر {DISEASE_NAME} درگذشت. {DESCRIPTION}" />
+    <string id="AIInfluence_Herb_Strength" text="قدرت" />
+    <string id="AIInfluence_Herb_ImmunityBonus" text="پاداش ایمنی" />
+    <string id="AIInfluence_Herb_Duration" text="مدت اثر" />
+    <string id="AIInfluence_Herb_DurationDays" text="{DAYS} روز" />
+    <string id="AIInfluence_Herb_Cost" text="هزینه" />
+    <string id="AIInfluence_Herb_CostGold" text="{COST} طلا" />
+    <string id="AIInfluence_TreatmentMessage" text="{HERO_NAME} در {SETTLEMENT_NAME} برای درمان {DISEASE_NAME} بستری است." />
+    <string id="AIInfluence_DiseaseGeneric" text="بیماری" />
+    <string id="AIInfluence_Disease_PostTreatment" text="دوره نقاهت پس از درمان" />
+    <string id="AIInfluence_Disease_DaysLeft" text="روز باقی‌مانده" />
+    <string id="AIInfluence_Disease_PerDay" text="روز" />
+    <string id="AIInfluence_PostTreatmentStatus" text="(در دوره نقاهت، {DAYS} روز باقی‌مانده)" />
+    <string id="AIInfluence_NeedsTreatment" text="(نیازمند درمان)" />
+    <string id="AIInfluence_MedTier1" text="ضعیف" />
+    <string id="AIInfluence_MedTier2" text="معمولی" />
+    <string id="AIInfluence_MedTier3" text="پیشرفته" />
+    <string id="AIInfluence_MedTier4" text="عالی" />
+    <string id="AIInfluence_MedicalLevel" text="سطح پزشکی" />
+    <string id="AIInfluence_Disease_ActualPartyPenalties" text="جریمه‌های فعلی گروه ({PERCENT}٪ آلوده)" />
+    <string id="AIInfluence_Disease_ActualNow" text="وضعیت فعلی" />
+    <string id="AIInfluence_SelectTreatmentMethod" text="سطح پزشکی: {TIER_NAME} ({TIER}/4). روش درمان را انتخاب کنید:" />
+    <string id="AIInfluence_SelectCompanionTreatmentDesc" text="روش درمان {NAME} را انتخاب کنید:" />
+    <string id="AIInfluence_TroopTreatmentMethodDesc" text="درمان {COUNT} سرباز. روش درمان را انتخاب کنید:" />
+    <string id="AIInfluence_TreatAllTroops" text="همه بیماری‌ها ({COUNT} سرباز)" />
+    <string id="AIInfluence_DiseaseTreatmentExpense" text="هزینه درمان بیماری‌ها" />
+    <string id="AIInfluence_HospitalTreatment" text="درمان بیمارستانی (سطح {TIER}/4) ـ {COST} {GOLD} (ضریب {BONUS}x)" />
+    <string id="AIInfluence_ChangeTroopTreatment" text="تغییر روش درمان سربازان ({COUNT})" />
+    <string id="AIInfluence_Disease_Soldiers" text="سرباز" />
+    <string id="AIInfluence_SelectCompanionTreatmentDesc" text="روش درمان {NAME} را انتخاب کنید:" />
+    <string id="AIInfluence_TroopTreatmentStartedMethod" text="درمان سربازان آغاز شد ({METHOD})." />
+    <string id="AIInfluence_NoTreatableDiseases" text="هیچ بیماری نیازمند درمان وجود ندارد." />
+    <string id="AIInfluence_TreatAllTroops" text="همه بیماری‌ها ({COUNT} سرباز)" />
+    <string id="AIInfluence_SelectDiseaseGroup" text="انتخاب افراد برای درمان:" />
+    <string id="AIInfluence_Next" text="بعدی" />
+    <string id="AIInfluence_TroopTreatmentMethodDesc" text="درمان {COUNT} سرباز. روش درمان را انتخاب کنید:" />
+    <string id="AIInfluence_PerkBonus_SelfMedication" text="+۱۵٪ سرعت بهبودی از بیماری‌ها (شخصی)" />
+    <string id="AIInfluence_PerkBonus_PreventiveMedicine" text="+۱۰٪ ایمنی در برابر بیماری‌ها (شخصی)" />
+    <string id="AIInfluence_PerkBonus_TriageTent" text="+۲۰٪ اثربخشی درمان بیماری‌ها هنگام توقف گروه" />
+    <string id="AIInfluence_PerkBonus_WalkItOff" text="آستانه بهبودی باقی‌مانده به ۱۰٪ افزایش می‌یابد" />
+    <string id="AIInfluence_PerkBonus_Sledges" text="۳۰٪ کاهش جریمه سرعت نقشه ناشی از بیماری‌ها" />
+    <string id="AIInfluence_PerkBonus_DoctorsOath" text="زندانیان اسیرشده از گروه‌های بیمار ممکن است درمان شوند" />
+    <string id="AIInfluence_PerkBonus_BestMedicine" text="+۱۵٪ سرعت درمان بیماری‌ها وقتی روحیه بالاتر از ۷۰ باشد" />
+    <string id="AIInfluence_PerkBonus_GoodLodging" text="هنگام درمان در سکونتگاه، سطح بیمارستان ۱ واحد بیشتر می‌شود" />
+    <string id="AIInfluence_PerkBonus_SiegeMedic" text="پیشرفت بیماری‌ها هنگام محاصره ۳۰٪ کندتر می‌شود" />
+    <string id="AIInfluence_PerkBonus_Veterinarian" text="۲۵٪ کاهش سرعت گسترش بیماری در گروه" />
+    <string id="AIInfluence_PerkBonus_PristineStreets" text="۲۰٪ کاهش گسترش بیماری در سکونتگاه تحت کنترل" />
+    <string id="AIInfluence_PerkBonus_BushDoctor" text="۲۵٪ کاهش قیمت گیاهان دارویی در نزدیکی سکونتگاه تحت کنترل" />
+    <string id="AIInfluence_PerkBonus_PerfectHealth" text="+۳٪ ایمنی گروه به‌ازای هر نوع غذا" />
+    <string id="AIInfluence_PerkBonus_HealthAdvise" text="سربازان رده ۱ و ۲ بر اثر بیماری نمی‌میرند (به‌جز بیماری‌های سطح ۵)" />
+    <string id="AIInfluence_PerkBonus_PhysicianOfPeople" text="هر روز ۳۰٪ شانس برای بهبود خودبه‌خودی سربازان رده ۱ و ۲ از بیماری‌های شدید (سطح ۳ و ۴)" />
+    <string id="AIInfluence_PerkBonus_CleanInfrastructure" text="+۱ سطح بیمارستان در سکونتگاه‌های تحت کنترل" />
+    <string id="AIInfluence_PerkBonus_CheatDeath" text="قهرمان یک‌بار با رسیدن پیشرفت بیماری به ۱۰۰٪ زنده می‌ماند (پیشرفت به ۵۰٪ بازمی‌گردد)" />
+    <string id="AIInfluence_PerkBonus_FortitudeTonic" text="+۱۰٪ ایمنی در برابر بیماری‌ها برای همه همراهان" />
+    <string id="AIInfluence_PerkBonus_HelpingHands" text="+۱٪ سرعت درمان بیماری به‌ازای هر ۱۰ جنگجو" />
+    <string id="AIInfluence_PerkBonus_BattleHardened" text="سربازانی که از بیماری‌های شدید جان سالم به در ببرند، ۵٪ ایمنی دائمی می‌گیرند" />
+    <string id="AIInfluence_PerkBonus_MinisterOfHealth" text="+۰٫۵٪ ایمنی گروه و +۰٫۳٪ سرعت درمان به‌ازای هر امتیاز پزشکی بالاتر از ۲۵۰" />
   </strings>
 </base>
