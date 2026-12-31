@@ -38,7 +38,7 @@
         <string id="BE_MCM_CultureSecurityMultiplier" text="اثر فرهنگ بر امنیت"/>
         <string id="BE_MCM_CultureSecurityMultiplierHint" text="ضریب برای روابط فرهنگی وزن‌دار جمعیتی در امنیت سکونتگاه."/>
         <string id="BE_MCM_DaylightLockThreshold" text="آستانه قفل روشنایی روز"/>
-        <string id="BE_MCM_DaylightLockThresholdHint" text="قفل کردن روشنایی روز Main_map در ساعت 09:00 زمانی که سرعت زمان مؤثر نهایی به این ضریب برسد. زمان کمپین با سرعت MCM انتخاب‌شده و سرعت عادی یا تند Bannerlord ادامه می‌یابد."/>
+        <string id="BE_MCM_DaylightLockThresholdHint" text="قفل کردن روشنایی روز نقشهٔ اصلی در ساعت 09:00 زمانی که سرعت زمان مؤثر نهایی به این ضریب برسد. زمان کمپین با سرعت MCM انتخاب‌شده و سرعت عادی یا تند Bannerlord ادامه می‌یابد."/>
         <string id="BE_MCM_DebugLogGroup" text="گزارش اشکال‌زدایی"/>
         <string id="BE_MCM_DisplayName" text="Burning Empires"/>
         <string id="BE_MCM_ElephantAIAttackChance" text="شانس حمله هوش مصنوعی فیل"/>
@@ -46,11 +46,11 @@
         <string id="BE_MCM_ElephantRiderCameraDistance" text="فاصله دوربین سوار فیل"/>
         <string id="BE_MCM_ElephantRiderCameraDistanceHint" text="فاصله اضافی دوربین استفاده‌شده زمانی که بازیکن سوار فیل است."/>
         <string id="BE_MCM_EnableCtrlSpaceTimeAcceleration" text="فعال‌سازی تسریع زمان Ctrl+Space"/>
-        <string id="BE_MCM_EnableCtrlSpaceTimeAccelerationHint" text="در Main_map، نگه داشتن Ctrl+Space برای استفاده از ضریب جریان زمان میانبر. رها کردن هر یک از کلیدها بلافاصله ضریب پیکربندی‌شده عادی را بازمی‌گرداند. میانبر حالت توقف، عادی یا تند Bannerlord را تغییر نمی‌دهد."/>
+        <string id="BE_MCM_EnableCtrlSpaceTimeAccelerationHint" text="در نقشهٔ اصلی، نگه داشتن Ctrl+Space برای استفاده از ضریب جریان زمان میانبر. رها کردن هر یک از کلیدها بلافاصله ضریب پیکربندی‌شده عادی را بازمی‌گرداند. میانبر حالت توقف، عادی یا تند Bannerlord را تغییر نمی‌دهد."/>
         <string id="BE_MCM_EnableMountStamina" text="فعال‌سازی استقامت مرکب"/>
         <string id="BE_MCM_EnableMountStaminaHint" text="این تنظیم را خاموش کنید تا سیستم استقامت مرکب غیرفعال شود."/>
         <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancy" text="فعال‌سازی بارداری خودکار زوج بازیکن"/>
-        <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancyHint" text="فقط بررسی روزانه خودکار بارداری vanilla برای بازیکن و همسر را کنترل می‌کند. غیرفعال کردن آن بارداری موجود را پایان نمی‌دهد و بارداری ناشی از گفتگوی همسر یا Mod دیگر را مسدود نمی‌کند."/>
+        <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancyHint" text="فقط بررسی روزانه خودکار بارداری نسخهٔ پایهٔ بازی برای بازیکن و همسر را کنترل می‌کند. غیرفعال کردن آن بارداری موجود را پایان نمی‌دهد و بارداری ناشی از گفتگوی همسر یا Mod دیگر را مسدود نمی‌کند."/>
         <string id="BE_MCM_FirstMeetingRelations" text="روابط اولین ملاقات مذهبی بر بازیکن اثر می‌گذارد"/>
         <string id="BE_MCM_FirstMeetingRelationsHint" text="اعمال نگرش مذهبی یک NPC وقتی آن NPC برای اولین بار با بازیکن صحبت می‌کند."/>
         <string id="BE_MCM_GovernmentGroup" text="حکومت"/>
@@ -59,7 +59,7 @@
         <string id="BE_MCM_HistoricalSimulationGroup" text="شبیه‌سازی تاریخی"/>
         <string id="BE_MCM_LifeGroup" text="زندگی"/>
         <string id="BE_MCM_MusicSystemLog" text="گزارش سیستم موسیقی"/>
-        <string id="BE_MCM_MusicSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای داده‌های موسیقی سفارشی، تطبیق زمینه، انتخاب آهنگ، انتقال کانال و بازگشت به موسیقی vanilla."/>
+        <string id="BE_MCM_MusicSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای داده‌های موسیقی سفارشی، تطبیق زمینه، انتخاب آهنگ، انتقال کانال و بازگشت به موسیقی نسخهٔ پایهٔ بازی."/>
         <string id="BE_MCM_OnlyHistoricalChampions" text="فقط استفاده از چمپیون‌های تاریخی"/>
         <string id="BE_MCM_OnlyHistoricalChampionsHint" text="وقتی فعال باشد، فقط چمپیون‌های تاریخی استفاده می‌شوند؛ پس از مرگ آن‌ها، هیچ چمپیون غیرتاریخی برای جایگزینی آن‌ها تولید نمی‌شود. وقتی غیرفعال باشد، چمپیون‌های تاریخی همچنان ظاهر می‌شوند، اما چمپیون‌های تولیدشده متناسب با فرهنگ، جای خالی‌ها را پس از مرگ پر می‌کنند."/>
         <string id="BE_MCM_OnlyHistoricalCompanions" text="فقط استفاده از همراهان تاریخی"/>
@@ -75,7 +75,7 @@
         <string id="BE_MCM_PersonalReligionSecurityMultiplier" text="اثر اعتبار مذهبی شخصی بر امنیت"/>
         <string id="BE_MCM_PersonalReligionSecurityMultiplierHint" text="ضریب برای اثر اعتبار مذهبی مالک و فرماندار بر امنیت سکونتگاه."/>
         <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplier" text="شانس بارداری خودکار زوج بازیکن"/>
-        <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplierHint" text="مقیاس‌دهی به شانس بارداری روزانه vanilla زمانی که مادر در محدوده باروری عادی Burning Empires یعنی 16 تا 45 سال قرار دارد. 100% به معنای شانس vanilla بدون تغییر است، نه بارداری تضمینی هر روز. این تنظیم نمی‌تواند محدوده سن باروری را گسترش دهد. بارداری ناشی از گفتگوی همسر یا Mod دیگر تحت تأثیر قرار نمی‌گیرد."/>
+        <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplierHint" text="مقیاس‌دهی به شانس بارداری روزانه نسخهٔ پایهٔ بازی زمانی که مادر در محدوده باروری عادی Burning Empires یعنی 16 تا 45 سال قرار دارد. 100% به معنای شانس نسخهٔ پایهٔ بازی بدون تغییر است، نه بارداری تضمینی هر روز. این تنظیم نمی‌تواند محدوده سن باروری را گسترش دهد. بارداری ناشی از گفتگوی همسر یا Mod دیگر تحت تأثیر قرار نمی‌گیرد."/>
         <string id="BE_MCM_PopulationGrowthRate" text="نرخ رشد جمعیت"/>
         <string id="BE_MCM_PopulationGrowthRateHint" text="ضریب اعمال‌شده به رشد خالص طبیعی جمعیت."/>
         <string id="BE_MCM_PopulationMigrationRate" text="نرخ مهاجرت جمعیت"/>
@@ -118,7 +118,7 @@
         <string id="BEAgeGroupsTitle" text="گروه‌های سنی"/>
         <string id="BEArianTempleExplanation" text="ما خدای یگانه را می‌پرستیم و مسیح را به‌عنوان پسری که به خواست پدر پدید آمد، گرامی می‌داریم."/>
         <string id="BEArmorCraftingAbandon" text="رها کردن"/>
-        <string id="BEArmorCraftingAbandonBody" text="این آیتم ناتمام را از بین می‌برد. فقط floor(مواد پیش‌پرداخت × کار باقی‌مانده / کل کار) بازگردانده می‌شود."/>
+        <string id="BEArmorCraftingAbandonBody" text="این آیتم ناتمام را از بین می‌برد. فقط بخش صحیحِ (مواد پیش‌پرداخت × کار باقی‌مانده / کل کار) بازگردانده می‌شود."/>
         <string id="BEArmorCraftingAbandonConfirm" text="رها کردن پروژه"/>
         <string id="BEArmorCraftingAbandonTitle" text="رها کردن {ITEM}؟"/>
         <string id="BEArmorCraftingArmorTab" text="زره"/>
