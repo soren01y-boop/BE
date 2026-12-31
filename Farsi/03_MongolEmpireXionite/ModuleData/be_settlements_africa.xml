@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Settlements>
-<Settlement id="town_ere_alexandria" name="{=Settlements.Settlement.name.town_ere_alexandria}Alexandria" owner="Faction.clan_misr_magna" posX="884.851" posY="737.6" culture="Culture.misri" gate_posX="886.2572" gate_posY="734.1033" text="{=Alexandria}A city in Aegyptus">
+<Settlement id="town_ere_alexandria" name="{=Settlements.Settlement.name.town_ere_alexandria}اسکندریه" owner="Faction.clan_misr_magna" posX="884.851" posY="737.6" culture="Culture.misri" gate_posX="886.2572" gate_posY="734.1033" text="{=Alexandria}شهری در سرزمین مصر">
 	<Components>
 		<Town id="town_comp_ere_alexandria" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -30,12 +30,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچه‌پس‌کوچه"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطه باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="town_ere_ptolemais_hermiou" name="{=Settlements.Settlement.name.town_ere_ptolemais_hermiou}Ptolemais Hermiou" owner="Faction.clan_misr_heb" posX="930.650" posY="639.690" culture="Culture.misri" gate_posX="931.238" gate_posY="636.8886" text="{=Ptolemais Hermiou}A city in Aegyptus">
+<Settlement id="town_ere_ptolemais_hermiou" name="{=Settlements.Settlement.name.town_ere_ptolemais_hermiou}پتولمایس هرمئو" owner="Faction.clan_misr_heb" posX="930.650" posY="639.690" culture="Culture.misri" gate_posX="931.238" gate_posY="636.8886" text="{=Ptolemais Hermiou}شهری در سرزمین مصر">
 	<Components>
 		<Town id="town_comp_ere_ptolemais_hermiou" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -65,12 +65,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچه‌پس‌کوچه"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطه باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="castle_ere_pelusium" name="{=Settlements.Settlement.name.castle_ere_pelusium}Pelusium" owner="Faction.clan_misr_magna" posX="935.926" posY="746.309" culture="Culture.misri" gate_posX="936.2438" gate_posY="743.2829">
+<Settlement id="castle_ere_pelusium" name="{=Settlements.Settlement.name.castle_ere_pelusium}پلوسیوم" owner="Faction.clan_misr_magna" posX="935.926" posY="746.309" culture="Culture.misri" gate_posX="936.2438" gate_posY="743.2829">
 	<Components>
 		<Town id="castle_comp_ere_pelusium" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -94,7 +94,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="castle_ere_oxyrhynchus" name="{=Settlements.Settlement.name.castle_ere_oxyrhynchus}Oxyrhynchus" owner="Faction.clan_misr_theb" posX="900.656" posY="681.435" culture="Culture.misri" gate_posX="898.3444" gate_posY="679.5769">
+<Settlement id="castle_ere_oxyrhynchus" name="{=Settlements.Settlement.name.castle_ere_oxyrhynchus}اکسیرینخوس" owner="Faction.clan_misr_theb" posX="900.656" posY="681.435" culture="Culture.misri" gate_posX="898.3444" gate_posY="679.5769">
 	<Components>
 		<Town id="castle_comp_ere_oxyrhynchus" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -118,7 +118,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="castle_ere_mothis" name="{=Settlements.Settlement.name.castle_ere_mothis}Mothis" owner="Faction.clan_misr_magna" posX="890.836" posY="608.573" culture="Culture.misri" gate_posX="893.3289" gate_posY="606.9663">
+<Settlement id="castle_ere_mothis" name="{=Settlements.Settlement.name.castle_ere_mothis}موتیس" owner="Faction.clan_misr_magna" posX="890.836" posY="608.573" culture="Culture.misri" gate_posX="893.3289" gate_posY="606.9663">
 	<Components>
 		<Town id="castle_comp_ere_mothis" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -142,7 +142,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="castle_ere_syene" name="{=Settlements.Settlement.name.castle_ere_syene}Syene" owner="Faction.clan_misr_syene" posX="993.706" posY="576.153" culture="Culture.misri" gate_posX="995.306" gate_posY="573.553">
+<Settlement id="castle_ere_syene" name="{=Settlements.Settlement.name.castle_ere_syene}سِنه" owner="Faction.clan_misr_syene" posX="993.706" posY="576.153" culture="Culture.misri" gate_posX="995.306" gate_posY="573.553">
 	<Components>
 		<Town id="castle_comp_ere_syene" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -166,7 +166,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="castle_ere_didyme" name="{=Settlements.Settlement.name.castle_ere_didyme}Didyme" owner="Faction.clan_misr_theb" posX="993.136" posY="467.809" culture="Culture.misri" gate_posX="994.736" gate_posY="465.209">
+<Settlement id="castle_ere_didyme" name="{=Settlements.Settlement.name.castle_ere_didyme}دیدیمه" owner="Faction.clan_misr_theb" posX="993.136" posY="467.809" culture="Culture.misri" gate_posX="994.736" gate_posY="465.209">
 	<Components>
 		<Town id="town_comp_ere_didyme" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -196,12 +196,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچه‌پس‌کوچه"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطه باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="castle_ere_philoteras" name="{=Settlements.Settlement.name.castle_ere_philoteras}Philoteras" owner="Faction.clan_misr_red" posX="1004.576" posY="392.243" culture="Culture.misri" gate_posX="1006.176" gate_posY="389.643">
+<Settlement id="castle_ere_philoteras" name="{=Settlements.Settlement.name.castle_ere_philoteras}فیلوتراس" owner="Faction.clan_misr_red" posX="1004.576" posY="392.243" culture="Culture.misri" gate_posX="1006.176" gate_posY="389.643">
 	<Components>
 		<Town id="castle_comp_ere_philoteras" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -225,7 +225,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="town_ere_antinoopolis" name="{=Settlements.Settlement.name.town_ere_antinoopolis}Antinoopolis" owner="Faction.clan_misr_heb" posX="950.830" posY="673.560" culture="Culture.misri" gate_posX="952.430" gate_posY="670.960" text="{=Ptolemais Hermiou}A city in Aegyptus">
+<Settlement id="town_ere_antinoopolis" name="{=Settlements.Settlement.name.town_ere_antinoopolis}آنتینوپولیس" owner="Faction.clan_misr_heb" posX="950.830" posY="673.560" culture="Culture.misri" gate_posX="952.430" gate_posY="670.960" text="{=Ptolemais Hermiou}شهری در سرزمین مصر">
 	<Components>
 		<Town id="town_comp_ere_antinoopolis" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="420">
 			<Buildings>
@@ -255,12 +255,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچه‌پس‌کوچه"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطه باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_raphia" name="{=Settlements.Settlement.name.village_ere_raphia}Raphia" posX="966.400" posY="750.500" culture="Culture.misri" text="{=Raphia}A town in Aegyptus.">
+<Settlement id="village_ere_raphia" name="{=Settlements.Settlement.name.village_ere_raphia}رافیا" posX="966.400" posY="750.500" culture="Culture.misri" text="{=Raphia}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_ere_raphia" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.castle_ere_pelusium" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -268,12 +268,12 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_parva" name="{=Settlements.Settlement.name.village_ere_parva}Parva" posX="868.400" posY="671.700" culture="Culture.misri" text="{=Parva}A town in Aegyptus.">
+<Settlement id="village_ere_parva" name="{=Settlements.Settlement.name.village_ere_parva}پاروا" posX="868.400" posY="671.700" culture="Culture.misri" text="{=Parva}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_ere_parva" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_ere_oxyrhynchus" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -281,12 +281,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_hibis" name="{=Settlements.Settlement.name.village_ere_hibis}Hibis" posX="921.500" posY="617.400" culture="Culture.misri" text="{=Hibis}A town in Aegyptus.">
+<Settlement id="village_ere_hibis" name="{=Settlements.Settlement.name.village_ere_hibis}هیبیس" posX="921.500" posY="617.400" culture="Culture.misri" text="{=Hibis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_ere_hibis" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_ere_mothis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -294,12 +294,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_coptos" name="{=Settlements.Settlement.name.village_ere_coptos}Coptos" posX="986.937" posY="638.711" culture="Culture.misri" text="{=Coptos}A town in Aegyptus.">
+<Settlement id="village_ere_coptos" name="{=Settlements.Settlement.name.village_ere_coptos}کوپتوس" posX="986.937" posY="638.711" culture="Culture.misri" text="{=Coptos}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_ere_coptos" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -307,12 +307,12 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_hermopolis" name="{=Settlements.Settlement.name.village_ere_hermopolis}Hermopolis" posX="907.400" posY="666.200" culture="Culture.misri" text="{=Hermopolis}A town in Aegyptus.">
+<Settlement id="village_ere_hermopolis" name="{=Settlements.Settlement.name.village_ere_hermopolis}هرموپولیس" posX="907.400" posY="666.200" culture="Culture.misri" text="{=Hermopolis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_ere_hermopolis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -320,12 +320,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_lyconpolis" name="{=Settlements.Settlement.name.village_ere_lyconpolis}Lyconpolis" posX="900.926" posY="639.565" culture="Culture.misri" text="{=Lyconpolis}A town in Aegyptus.">
+<Settlement id="village_ere_lyconpolis" name="{=Settlements.Settlement.name.village_ere_lyconpolis}لیکون‌پولیس" posX="900.926" posY="639.565" culture="Culture.misri" text="{=Lyconpolis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_ere_lyconpolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -333,12 +333,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_thebae" name="{=Settlements.Settlement.name.village_ere_thebae}Thebae" posX="955.000" posY="619.500" culture="Culture.misri" text="{=Thebae}A town in Aegyptus.">
+<Settlement id="village_ere_thebae" name="{=Settlements.Settlement.name.village_ere_thebae}تبای" posX="955.000" posY="619.500" culture="Culture.misri" text="{=Thebae}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_ere_thebae" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -346,12 +346,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_memphis" name="{=Settlements.Settlement.name.village_ere_memphis}Memphis" posX="909.700" posY="718.900" culture="Culture.misri" text="{=Memphis}A town in Aegyptus.">
+<Settlement id="village_ere_memphis" name="{=Settlements.Settlement.name.village_ere_memphis}ممفیس" posX="909.700" posY="718.900" culture="Culture.misri" text="{=Memphis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_ere_memphis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -359,12 +359,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_leontopolis" name="{=Settlements.Settlement.name.village_ere_leontopolis}Leontopolis" posX="919.500" posY="738.000" culture="Culture.misri" text="{=Leontopolis}A town in Aegyptus.">
+<Settlement id="village_ere_leontopolis" name="{=Settlements.Settlement.name.village_ere_leontopolis}لئونتوپولیس" posX="919.500" posY="738.000" culture="Culture.misri" text="{=Leontopolis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_ere_leontopolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -372,12 +372,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_nilopolis" name="{=Settlements.Settlement.name.village_ere_nilopolis}Nilopolis" posX="909.600" posY="698.800" culture="Culture.misri" text="{=Nilopolis}A town in Aegyptus.">
+<Settlement id="village_ere_nilopolis" name="{=Settlements.Settlement.name.village_ere_nilopolis}نیلوپولیس" posX="909.600" posY="698.800" culture="Culture.misri" text="{=Nilopolis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_ere_nilopolis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -385,12 +385,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_antiphrae" name="{=Settlements.Settlement.name.village_ere_antiphrae}Antiphrae" posX="884.851" posY="723.600" culture="Culture.misri" text="{=Antiphrae}A town in Aegyptus.">
+<Settlement id="village_ere_antiphrae" name="{=Settlements.Settlement.name.village_ere_antiphrae}آنتیفرای" posX="884.851" posY="723.600" culture="Culture.misri" text="{=Antiphrae}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_ere_antiphrae" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -398,12 +398,12 @@
 		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_naukratis" name="{=Settlements.Settlement.name.village_egy_naukratis}Naukratis" posX="897.465" posY="731.526" culture="Culture.misri" text="{=Naukratis}A town in Aegyptus.">
+<Settlement id="village_egy_naukratis" name="{=Settlements.Settlement.name.village_egy_naukratis}ناوکراتیس" posX="897.465" posY="731.526" culture="Culture.misri" text="{=Naukratis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_naukratis" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -411,12 +411,12 @@
 		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_sais" name="{=Settlements.Settlement.name.village_egy_sais}Sais" posX="854.781" posY="726.655" culture="Culture.misri" text="{=Sais}A town in Aegyptus.">
+<Settlement id="village_egy_sais" name="{=Settlements.Settlement.name.village_egy_sais}سائیس" posX="854.781" posY="726.655" culture="Culture.misri" text="{=Sais}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_sais" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_alexandria" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -424,12 +424,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_bubastis" name="{=Settlements.Settlement.name.village_egy_bubastis}Bubastis" posX="922.277" posY="749.424" culture="Culture.misri" text="{=Bubastis}A town in Aegyptus.">
+<Settlement id="village_egy_bubastis" name="{=Settlements.Settlement.name.village_egy_bubastis}بوباستیس" posX="922.277" posY="749.424" culture="Culture.misri" text="{=Bubastis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_bubastis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_ere_pelusium" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -437,12 +437,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_tanis" name="{=Settlements.Settlement.name.village_egy_tanis}Tanis" posX="949.926" posY="746.309" culture="Culture.misri" text="{=Tanis}A town in Aegyptus.">
+<Settlement id="village_egy_tanis" name="{=Settlements.Settlement.name.village_egy_tanis}تانيس" posX="949.926" posY="746.309" culture="Culture.misri" text="{=Tanis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_tanis" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_ere_pelusium" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -450,12 +450,12 @@
 		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_herakleopolis" name="{=Settlements.Settlement.name.village_egy_herakleopolis}Herakleopolis" posX="876.896" posY="699.283" culture="Culture.misri" text="{=Herakleopolis}A town in Aegyptus.">
+<Settlement id="village_egy_herakleopolis" name="{=Settlements.Settlement.name.village_egy_herakleopolis}هراکلوپولیس" posX="876.896" posY="699.283" culture="Culture.misri" text="{=Herakleopolis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_herakleopolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_ere_oxyrhynchus" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -463,12 +463,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_aphroditopolis" name="{=Settlements.Settlement.name.village_egy_aphroditopolis}Aphroditopolis" posX="916.416" posY="691.535" culture="Culture.misri" text="{=Aphroditopolis}A town in Aegyptus.">
+<Settlement id="village_egy_aphroditopolis" name="{=Settlements.Settlement.name.village_egy_aphroditopolis}آفرودیتوپولیس" posX="916.416" posY="691.535" culture="Culture.misri" text="{=Aphroditopolis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_aphroditopolis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_ere_oxyrhynchus" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -476,12 +476,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_zawty" name="{=Settlements.Settlement.name.village_egy_zawty}Zawty" posX="876.000" posY="651.000" culture="Culture.misri" text="{=Zawty}A town in Aegyptus.">
+<Settlement id="village_egy_zawty" name="{=Settlements.Settlement.name.village_egy_zawty}زاوتی" posX="876.000" posY="651.000" culture="Culture.misri" text="{=Zawty}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_zawty" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_ere_mothis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -489,12 +489,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_trimithis" name="{=Settlements.Settlement.name.village_egy_trimithis}Trimithis" posX="879.216" posY="579.291" culture="Culture.misri" text="{=Trimithis}A town in Aegyptus.">
+<Settlement id="village_egy_trimithis" name="{=Settlements.Settlement.name.village_egy_trimithis}تریمیتیس" posX="879.216" posY="579.291" culture="Culture.misri" text="{=Trimithis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_trimithis" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_ere_mothis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -502,12 +502,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_hermonthis" name="{=Settlements.Settlement.name.village_egy_hermonthis}Hermonthis" posX="945.000" posY="606.000" culture="Culture.misri" text="{=Hermonthis}A town in Aegyptus.">
+<Settlement id="village_egy_hermonthis" name="{=Settlements.Settlement.name.village_egy_hermonthis}هرمونتیس" posX="945.000" posY="606.000" culture="Culture.misri" text="{=Hermonthis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_hermonthis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -515,12 +515,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_abydos" name="{=Settlements.Settlement.name.village_egy_abydos}Abydos" posX="948.000" posY="585.000" culture="Culture.misri" text="{=Abydos}A town in Aegyptus.">
+<Settlement id="village_egy_abydos" name="{=Settlements.Settlement.name.village_egy_abydos}آبیدوس" posX="948.000" posY="585.000" culture="Culture.misri" text="{=Abydos}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_abydos" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.town_ere_ptolemais_hermiou" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -528,12 +528,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_latopolis" name="{=Settlements.Settlement.name.village_egy_latopolis}Latopolis" posX="955.410" posY="558.810" culture="Culture.misri" text="{=Latopolis}A town in Aegyptus.">
+<Settlement id="village_egy_latopolis" name="{=Settlements.Settlement.name.village_egy_latopolis}لاتوپولیس" posX="955.410" posY="558.810" culture="Culture.misri" text="{=Latopolis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_latopolis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_ere_syene" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -541,12 +541,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_apollonopolis" name="{=Settlements.Settlement.name.village_egy_apollonopolis}Apollonopolis" posX="960.000" posY="532.000" culture="Culture.misri" text="{=Apollonopolis}A town in Aegyptus.">
+<Settlement id="village_egy_apollonopolis" name="{=Settlements.Settlement.name.village_egy_apollonopolis}آپولونوپولیس" posX="960.000" posY="532.000" culture="Culture.misri" text="{=Apollonopolis}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_apollonopolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_ere_syene" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -554,12 +554,12 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_ombos" name="{=Settlements.Settlement.name.village_egy_ombos}Ombos" posX="988.540" posY="541.720" culture="Culture.misri" text="{=Ombos}A town in Aegyptus.">
+<Settlement id="village_egy_ombos" name="{=Settlements.Settlement.name.village_egy_ombos}اومبوس" posX="988.540" posY="541.720" culture="Culture.misri" text="{=Ombos}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_ombos" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_ere_syene" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -567,12 +567,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_philae" name="{=Settlements.Settlement.name.village_egy_philae}Philae" posX="923.480" posY="542.780" culture="Culture.misri" text="{=Philae}A town in Aegyptus.">
+<Settlement id="village_egy_philae" name="{=Settlements.Settlement.name.village_egy_philae}فیله" posX="923.480" posY="542.780" culture="Culture.misri" text="{=Philae}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_philae" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_ere_syene" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -580,12 +580,12 @@
 		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_nechesia" name="{=Settlements.Settlement.name.village_egy_nechesia}Nechesia" posX="1144.751" posY="410.806" culture="Culture.misri" text="{=Nechesia}A town in Aegyptus.">
+<Settlement id="village_egy_nechesia" name="{=Settlements.Settlement.name.village_egy_nechesia}نخسیا" posX="1144.751" posY="410.806" culture="Culture.misri" text="{=Nechesia}آبادی‌ای در سرزمین مصر.">
 	<Components>
 		<Village id="village_comp_egy_nechesia" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_ere_philoteras" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -593,12 +593,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="castle_ere_paraetonium" name="{=Settlements.Settlement.name.castle_ere_paraetonium}Paraetonium" owner="Faction.clan_barqa_2" posX="821.445" posY="735.914" culture="Culture.berber" gate_posX="821.2554" gate_posY="732.8772">
+<Settlement id="castle_ere_paraetonium" name="{=Settlements.Settlement.name.castle_ere_paraetonium}پارایتونیوم" owner="Faction.clan_barqa_2" posX="821.445" posY="735.914" culture="Culture.berber" gate_posX="821.2554" gate_posY="732.8772">
 		<Components>
 			<Town id="castle_comp_ere_paraetonium" is_castle="true" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="500">
 				<Buildings>
@@ -622,7 +622,7 @@
 			<Location id="prison" scene_name="empire_dungeon_stealth"/>
 		</Locations>
 	</Settlement>
-<Settlement id="town_ere_ptolemais" name="{=Settlements.Settlement.name.town_ere_ptolemais}Ptolemais" owner="Faction.clan_barqa_1" posX="697.817" posY="746.881" culture="Culture.berber" gate_posX="696.8564" gate_posY="742.7915" text="{=Ptolemais}A city in Libya">
+<Settlement id="town_ere_ptolemais" name="{=Settlements.Settlement.name.town_ere_ptolemais}پتولمایس" owner="Faction.clan_barqa_1" posX="697.817" posY="746.881" culture="Culture.berber" gate_posX="696.8564" gate_posY="742.7915" text="{=Ptolemais}شهری در لیبی">
 		<Components>
 			<Town id="town_comp_ere_ptolemais" is_castle="false" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="420">
 				<Buildings>
@@ -652,12 +652,12 @@
 			<Location id="house_3" scene_name="empire_house_d_interior_house"/>
 		</Locations>
 		<CommonAreas>
-			<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-			<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+			<Area type="Backstreet" name="{=a0MVffcN}کوچه‌پس‌کوچه"/>
+			<Area type="Clearing" name="{=LWHIVshb}محوطه باز"/>
+			<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 		</CommonAreas>
 	</Settlement>
-<Settlement id="castle_africa_ammonium" name="{=Settlements.Settlement.name.castle_africa_ammonium}Ammonium" owner="Faction.clan_barqa_2" posX="788.791" posY="686.478" culture="Culture.berber" gate_posX="787.3865" gate_posY="684.7662">
+<Settlement id="castle_africa_ammonium" name="{=Settlements.Settlement.name.castle_africa_ammonium}آمونیوم" owner="Faction.clan_barqa_2" posX="788.791" posY="686.478" culture="Culture.berber" gate_posX="787.3865" gate_posY="684.7662">
 		<Components>
 			<Town id="castle_comp_africa_ammonium" is_castle="true" background_crop_position="0.0" background_mesh="menu_empire_1" wait_mesh="wait_empire_town" gate_rotation="0.908" prosperity="500">
 				<Buildings>
@@ -681,7 +681,7 @@
 			<Location id="prison" scene_name="empire_dungeon_stealth"/>
 		</Locations>
 	</Settlement>
-<Settlement id="town_africa_carthago" name="{=town_africa_carthago}Carthage" owner="Faction.clan_ifriqiya_1" posX="464.380" posY="805.110" culture="Culture.afriqi" gate_posX="465.780" gate_posY="802.310" text="{=town_africa_carthago_desc}The greatest city of the Latin West after Rome herself - double harbour, grain fleet, and the schools where Augustine learned and Cyprian wrote. Scipio levelled her, Caesar rebuilt her, the Vandals took her, and the emperor has just taken her back. Under the surface the old Punic ditches still run.">
+<Settlement id="town_africa_carthago" name="{=town_africa_carthago}کارتاژ" owner="Faction.clan_ifriqiya_1" posX="464.380" posY="805.110" culture="Culture.afriqi" gate_posX="465.780" gate_posY="802.310" text="{=town_africa_carthago_desc}پس از خودِ روم، بزرگ‌ترین شهر غرب لاتین است؛ با بندری دوقلو، ناوگان حمل غله و مدرسه‌هایی که آگوستین در آن‌ها درس خواند و کیپریان در آن‌ها نوشت. اسکپیون شهر را با خاک یکسان کرد، سزار دوباره ساختش، وندال‌ها آن را گرفتند و امپراتور به‌تازگی بازپسش گرفته است. زیر سطح شهر هنوز آبراهه‌های کهن پونی جریان دارند.">
 		<Components>
 			<Town id="town_comp_africa_carthago" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="780">
 				<Buildings>
@@ -711,9 +711,9 @@
 			<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 		</Locations>
 		<CommonAreas>
-			<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-			<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-			<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+			<Area type="Backstreet" name="{=a0MVffcN}کوچه‌پس‌کوچه"/>
+			<Area type="Clearing" name="{=LWHIVshb}محوطه باز"/>
+			<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 		</CommonAreas>
 	</Settlement>
 	<!-- ═══ v0.42.0 — NEW TOWN AT 1073.078 360.3973 ═══
@@ -733,7 +733,7 @@
 	     ruling clan now clearly holds the most, without moving a single existing castle.
 	     Geographically it is also defensible: the Eastern Desert gold road runs behind the Delta,
 	     which is magna's country, not the Thebaid's. -->
-	<Settlement id="town_egy_berenike_pan" name="{=town_egy_berenike_pan}Berenike Panchrysos" owner="Faction.clan_misr_magna" posX="1053.900" posY="423.590" culture="Culture.misri" gate_posX="1055.500" gate_posY="420.990" text="{=town_egy_berenike_pan_desc}A mining town in the Eastern Desert, four days from the Nile and two from the sea. The Greeks called her Berenike-of-the-All-Gold because the quartz veins in the hills behind her carry gold, and the desert tribes who work them are the only people who know which wadi leads where. She lives on the road between Coptos and Myos Hormos: the caravans stop here for water, and the water is the whole reason she exists.">
+	<Settlement id="town_egy_berenike_pan" name="{=town_egy_berenike_pan}برنیکه پان‌کریسوس" owner="Faction.clan_misr_magna" posX="1053.900" posY="423.590" culture="Culture.misri" gate_posX="1055.500" gate_posY="420.990" text="{=town_egy_berenike_pan_desc}شهری معدنی در صحرای شرقی، چهار روز فاصله از نیل و دو روز تا دریا. یونانی‌ها آن را «برنیکه سراسر زرین» می‌نامیدند؛ چون رگه‌های کوارتز تپه‌های پشت شهر طلا دارند و قبایل بیابان‌گردی که در آن‌ها کار می‌کنند، تنها کسانی‌اند که راه وادی‌ها را می‌شناسند. این شهر در مسیر کوپتوس به میوس هرموس قرار دارد؛ کاروان‌ها برای آب اینجا توقف می‌کنند و تمام دلیل پیدایش شهر همین آب است.">
 	<Components>
 		<Town id="town_comp_egy_berenike_pan" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="310">
 			<Buildings>
@@ -763,12 +763,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچه‌پس‌کوچه"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطه باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-	<Settlement id="town_myos_hormos" name="{=town_myos_hormos}Myos Hormos" owner="Faction.clan_misr_theb" posX="886.850" posY="484.560" culture="Culture.misri" gate_posX="885.250" gate_posY="481.760" text="{=town_myos_hormos_desc}A harbour on the Red Sea shore, where the Eastern Desert comes down to the water in one narrow wadi. Ptolemy's ships sailed from here for Arabia and India with wine and grain and came back with pepper, myrrh and tortoiseshell. The road inland to Coptos is eleven days by camel, and every one of those days is water you must carry. She is a harbour and a customs house and nothing else: no fields, no orchards, only warehouses and the smell of bilge and pepper.">
+	<Settlement id="town_myos_hormos" name="{=town_myos_hormos}میوس هرموس" owner="Faction.clan_misr_theb" posX="886.850" posY="484.560" culture="Culture.misri" gate_posX="885.250" gate_posY="481.760" text="{=town_myos_hormos_desc}بندری در ساحل دریای سرخ، جایی که صحرای شرقی از میان یک وادی باریک به آب می‌رسد. کشتی‌های بطلمیوس از اینجا با شراب و غله راهی عربستان و هند می‌شدند و با فلفل، مُرّ و لاک‌پشت‌لاک برمی‌گشتند. مسیر زمینی تا کوپتوس با شتر یازده روز طول می‌کشد و در تمام این مسیر باید آب را همراه خود ببری. اینجا فقط بندر و گمرک است؛ نه مزرعه‌ای دارد و نه باغی، فقط انبارها و بوی آب مانده کشتی و فلفل.">
 	<Components>
 		<Town id="town_comp_myos_hormos" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="260">
 			<Buildings>
@@ -798,12 +798,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچه‌پس‌کوچه"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطه باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="town_egy_bahariya" name="{=egy_name_town_egy_bahariya}Psobthis" owner="Faction.clan_misr_theb" posX="808.490" posY="615.360" culture="Culture.misri" gate_posX="810.090" gate_posY="612.760" text="{=egy_desc_town_egy_bahariya}A market settlement on the Egyptian western-desert caravan routes.">
+<Settlement id="town_egy_bahariya" name="{=egy_name_town_egy_bahariya}پسوبتیس" owner="Faction.clan_misr_theb" posX="808.490" posY="615.360" culture="Culture.misri" gate_posX="810.090" gate_posY="612.760" text="{=egy_desc_town_egy_bahariya}آبادی بازاری در مسیر کاروان‌های صحرای غربی مصر.">
 	<Components>
 		<Town id="town_comp_town_egy_bahariya" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="310">
 			<Buildings>
@@ -833,12 +833,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچه‌پس‌کوچه"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطه باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-	<Settlement id="town_egy_marmarica" name="{=egy_name_town_egy_marmarica}Marmarica" owner="Faction.clan_misr_magna" posX="747.360" posY="674.270" culture="Culture.misri" gate_posX="748.960" gate_posY="671.670" text="{=egy_desc_town_egy_marmarica}A market settlement on the Egyptian western-desert caravan routes.">
+	<Settlement id="town_egy_marmarica" name="{=egy_name_town_egy_marmarica}مارماریكا" owner="Faction.clan_misr_magna" posX="747.360" posY="674.270" culture="Culture.misri" gate_posX="748.960" gate_posY="671.670" text="{=egy_desc_town_egy_marmarica}آبادی بازاری در مسیر کاروان‌های صحرای غربی مصر.">
 	<Components>
 		<Town id="town_comp_town_egy_marmarica" is_castle="false" background_crop_position="0.0" background_mesh="menu_aserai_2" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="310">
 			<Buildings>
@@ -868,12 +868,12 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچه‌پس‌کوچه"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطه باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-	<Settlement id="castle_egy_farafra" name="{=egy_name_castle_egy_farafra}Farafra" owner="Faction.clan_misr_theb" posX="731.150" posY="558.390" culture="Culture.misri" gate_posX="732.750" gate_posY="555.790">
+	<Settlement id="castle_egy_farafra" name="{=egy_name_castle_egy_farafra}فرافرا" owner="Faction.clan_misr_theb" posX="731.150" posY="558.390" culture="Culture.misri" gate_posX="732.750" gate_posY="555.790">
 	<Components>
 		<Town id="castle_comp_castle_egy_farafra" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -897,7 +897,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="castle_egy_trimithis" name="{=egy_name_castle_egy_trimithis}Trimithis" owner="Faction.clan_misr_syene" posX="720.540" posY="489.150" culture="Culture.misri" gate_posX="722.140" gate_posY="486.550">
+<Settlement id="castle_egy_trimithis" name="{=egy_name_castle_egy_trimithis}تریمیتیس" owner="Faction.clan_misr_syene" posX="720.540" posY="489.150" culture="Culture.misri" gate_posX="722.140" gate_posY="486.550">
 	<Components>
 		<Town id="castle_comp_castle_egy_trimithis" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -921,7 +921,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="castle_egy_kysis" name="{=egy_name_castle_egy_kysis}Kysis" owner="Faction.clan_misr_red" posX="754.476" posY="418.233" culture="Culture.misri" gate_posX="756.076" gate_posY="415.633">
+<Settlement id="castle_egy_kysis" name="{=egy_name_castle_egy_kysis}کیسیس" owner="Faction.clan_misr_red" posX="754.476" posY="418.233" culture="Culture.misri" gate_posX="756.076" gate_posY="415.633">
 	<Components>
 		<Town id="castle_comp_castle_egy_kysis" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -945,7 +945,7 @@
 		<Location id="prison" scene_name="aserai_dungeon_stealth"/>
 	</Locations>
 </Settlement>
-<Settlement id="village_egy_pselkis" name="{=egy_name_village_egy_pselkis}Pselkis" posX="1018.263" posY="489.229" culture="Culture.misri" text="{=fa_mx_more_e9da72df82269026add3}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_pselkis" name="{=egy_name_village_egy_pselkis}پسِلکیس" posX="1018.263" posY="489.229" culture="Culture.misri" text="{=fa_mx_more_e9da72df82269026add3}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_pselkis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_ere_didyme" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -953,12 +953,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_talmis" name="{=egy_name_village_egy_talmis}Talmis" posX="977.750" posY="496.373" culture="Culture.misri" text="{=fa_mx_more_702ad0c412c76a33d293}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_talmis" name="{=egy_name_village_egy_talmis}تالمیس" posX="977.750" posY="496.373" culture="Culture.misri" text="{=fa_mx_more_702ad0c412c76a33d293}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_talmis" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.castle_ere_didyme" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -966,12 +966,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_premnis" name="{=egy_name_village_egy_premnis}Premnis" posX="962.236" posY="463.103" culture="Culture.misri" text="{=fa_mx_more_ef2091edf3aaa7cdec03}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_premnis" name="{=egy_name_village_egy_premnis}پرمنیس" posX="962.236" posY="463.103" culture="Culture.misri" text="{=fa_mx_more_ef2091edf3aaa7cdec03}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_premnis" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_ere_didyme" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -979,12 +979,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_sikait" name="{=egy_name_village_egy_sikait}Sikait" posX="1026.999" posY="433.619" culture="Culture.misri" text="{=fa_mx_more_3de4f308b6ba2c3aefd2}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_sikait" name="{=egy_name_village_egy_sikait}سیکایت" posX="1026.999" posY="433.619" culture="Culture.misri" text="{=fa_mx_more_3de4f308b6ba2c3aefd2}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_sikait" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_egy_berenike_pan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -992,12 +992,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_wadi_gemal" name="{=egy_name_village_egy_wadi_gemal}Wadi Gemal" posX="1059.807" posY="455.214" culture="Culture.misri" text="{=fa_mx_more_cc0d2425fd6ad09827f1}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_wadi_gemal" name="{=egy_name_village_egy_wadi_gemal}وادی جمال" posX="1059.807" posY="455.214" culture="Culture.misri" text="{=fa_mx_more_cc0d2425fd6ad09827f1}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_wadi_gemal" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_egy_berenike_pan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1005,12 +1005,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_kalalat" name="{=egy_name_village_egy_kalalat}Kalalat" posX="1066.563" posY="389.871" culture="Culture.misri" text="{=fa_mx_more_08de65d3a3e434e4227e}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_kalalat" name="{=egy_name_village_egy_kalalat}کلالات" posX="1066.563" posY="389.871" culture="Culture.misri" text="{=fa_mx_more_08de65d3a3e434e4227e}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_kalalat" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_egy_berenike_pan" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1018,12 +1018,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_leukos_limen" name="{=egy_name_village_egy_leukos_limen}Leukos Limen" posX="915.881" posY="497.691" culture="Culture.misri" text="{=fa_mx_more_ce459c5fc3a45f627c55}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_leukos_limen" name="{=egy_name_village_egy_leukos_limen}لوکوس لیمن" posX="915.881" posY="497.691" culture="Culture.misri" text="{=fa_mx_more_ce459c5fc3a45f627c55}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_leukos_limen" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.town_myos_hormos" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1031,12 +1031,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_kainopolis" name="{=egy_name_village_egy_kainopolis}Kainopolis" posX="844.291" posY="526.641" culture="Culture.misri" text="{=fa_mx_more_63327107fde529eb015b}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_kainopolis" name="{=egy_name_village_egy_kainopolis}کاین‌پولیس" posX="844.291" posY="526.641" culture="Culture.misri" text="{=fa_mx_more_63327107fde529eb015b}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_kainopolis" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_myos_hormos" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1044,12 +1044,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_aphrodites_oros" name="{=egy_name_village_egy_aphrodites_oros}Aphrodites Orous" posX="892.441" posY="455.061" culture="Culture.misri" text="{=fa_mx_more_289acb8fc86b519896e1}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_aphrodites_oros" name="{=egy_name_village_egy_aphrodites_oros}آفرودیتس اوروس" posX="892.441" posY="455.061" culture="Culture.misri" text="{=fa_mx_more_289acb8fc86b519896e1}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_aphrodites_oros" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_myos_hormos" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1057,12 +1057,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_abushaar" name="{=egy_name_village_egy_abushaar}Abu Sha’ar" posX="1004.250" posY="360.730" culture="Culture.misri" text="{=fa_mx_more_86185e071e9cbf29c7d7}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_abushaar" name="{=egy_name_village_egy_abushaar}ابوشَعر" posX="1004.250" posY="360.730" culture="Culture.misri" text="{=fa_mx_more_86185e071e9cbf29c7d7}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_abushaar" village_type="VillageType.fisherman" hearth="1000" bound="Settlement.castle_ere_philoteras" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1070,12 +1070,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_apollonos_hydreuma" name="{=egy_name_village_egy_apollonos_hydreuma}Apollonos Hydreuma" posX="968.250" posY="392.730" culture="Culture.misri" text="{=fa_mx_more_9ad73eda59f16d4e1c50}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_apollonos_hydreuma" name="{=egy_name_village_egy_apollonos_hydreuma}آپولونوس هیدروئوما" posX="968.250" posY="392.730" culture="Culture.misri" text="{=fa_mx_more_9ad73eda59f16d4e1c50}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_apollonos_hydreuma" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.castle_ere_philoteras" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1083,12 +1083,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_bawiti" name="{=egy_name_village_egy_bawiti}Bawiti" posX="814.487" posY="584.106" culture="Culture.misri" text="{=fa_mx_more_695a5d00ba000cf4b1ba}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_bawiti" name="{=egy_name_village_egy_bawiti}باویتی" posX="814.487" posY="584.106" culture="Culture.misri" text="{=fa_mx_more_695a5d00ba000cf4b1ba}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_bawiti" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_egy_bahariya" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1096,12 +1096,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_miqisba" name="{=egy_name_village_egy_miqisba}Qasr el-Miqisba" posX="776.930" posY="615.620" culture="Culture.misri" text="{=fa_mx_more_45184d4e4579b5f33976}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_miqisba" name="{=egy_name_village_egy_miqisba}قصر المقیسبه" posX="776.930" posY="615.620" culture="Culture.misri" text="{=fa_mx_more_45184d4e4579b5f33976}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_miqisba" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_egy_bahariya" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1109,12 +1109,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_antipyrgon" name="{=egy_name_village_egy_antipyrgon}Antipyrgon" posX="711.957" posY="669.429" culture="Culture.misri" text="{=fa_mx_more_77383abd41980d62dc32}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_antipyrgon" name="{=egy_name_village_egy_antipyrgon}آنتیپیرگون" posX="711.957" posY="669.429" culture="Culture.misri" text="{=fa_mx_more_77383abd41980d62dc32}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_antipyrgon" village_type="VillageType.desert_horse_ranch" hearth="1000" bound="Settlement.town_egy_marmarica" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1122,12 +1122,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_zygra" name="{=egy_name_village_egy_zygra}Zygra" posX="741.159" posY="640.227" culture="Culture.misri" text="{=fa_mx_more_78d97683ae27567a49c4}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_zygra" name="{=egy_name_village_egy_zygra}زیگرا" posX="741.159" posY="640.227" culture="Culture.misri" text="{=fa_mx_more_78d97683ae27567a49c4}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_zygra" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_egy_marmarica" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1135,12 +1135,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_ain_dalla" name="{=egy_name_village_egy_ain_dalla}Ayn Dalla" posX="731.150" posY="590.390" culture="Culture.misri" text="{=fa_mx_more_49f9f76ce34afa0c64cc}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_ain_dalla" name="{=egy_name_village_egy_ain_dalla}عین داله" posX="731.150" posY="590.390" culture="Culture.misri" text="{=fa_mx_more_49f9f76ce34afa0c64cc}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_ain_dalla" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_egy_farafra" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1148,12 +1148,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_qasr_farafra" name="{=egy_name_village_egy_qasr_farafra}Qasr Farafra" posX="764.979" posY="546.077" culture="Culture.misri" text="{=fa_mx_more_9a3ab6f85fe58eee741e}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_qasr_farafra" name="{=egy_name_village_egy_qasr_farafra}قصر فرافرا" posX="764.979" posY="546.077" culture="Culture.misri" text="{=fa_mx_more_9a3ab6f85fe58eee741e}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_qasr_farafra" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_egy_farafra" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1161,12 +1161,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_kellis" name="{=egy_name_village_egy_kellis}Kellis" posX="691.751" posY="479.351" culture="Culture.misri" text="{=fa_mx_more_ca8f9d77bb8d8131f546}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_kellis" name="{=egy_name_village_egy_kellis}کلیس" posX="691.751" posY="479.351" culture="Culture.misri" text="{=fa_mx_more_ca8f9d77bb8d8131f546}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_kellis" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_egy_trimithis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1174,12 +1174,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_mut_dakhla" name="{=egy_name_village_egy_mut_dakhla}Mut" posX="760.551" posY="504.291" culture="Culture.misri" text="{=fa_mx_more_b6f8e69efc60e835c6a2}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_mut_dakhla" name="{=egy_name_village_egy_mut_dakhla}مط" posX="760.551" posY="504.291" culture="Culture.misri" text="{=fa_mx_more_b6f8e69efc60e835c6a2}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_mut_dakhla" village_type="VillageType.olive_trees" hearth="1000" bound="Settlement.castle_egy_trimithis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1187,12 +1187,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_ghuweita" name="{=egy_name_village_egy_ghuweita}Qasr el-Ghuweita" posX="837.951" posY="405.151" culture="Culture.misri" text="{=fa_mx_more_99f3420278d963466d67}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_ghuweita" name="{=egy_name_village_egy_ghuweita}قصر الغویطه" posX="837.951" posY="405.151" culture="Culture.misri" text="{=fa_mx_more_99f3420278d963466d67}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_ghuweita" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.castle_egy_kysis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1200,12 +1200,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_manawir" name="{=egy_name_village_egy_manawir}Ayn Manawir" posX="699.411" posY="412.771" culture="Culture.misri" text="{=fa_mx_more_f40d290e419e9e0ed155}A village serving the Egyptian settlement and nearby caravan routes.">
+<Settlement id="village_egy_manawir" name="{=egy_name_village_egy_manawir}عین مناویر" posX="699.411" posY="412.771" culture="Culture.misri" text="{=fa_mx_more_f40d290e419e9e0ed155}روستایی در خدمت سکونتگاه مصری و مسیرهای کاروانی اطراف.">
 	<Components>
 		<Village id="village_comp_egy_manawir" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_egy_kysis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1213,12 +1213,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_antinoopolis_01" name="{=village_name_village_egy_antinoopolis_01}Deir el-Bersha" posX="963.821" posY="664.691" culture="Culture.misri" text="{=fa_mx_more_01e1caceea6bd8107f65}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_egy_antinoopolis_01" name="{=village_name_village_egy_antinoopolis_01}دیر البرشا" posX="963.821" posY="664.691" culture="Culture.misri" text="{=fa_mx_more_01e1caceea6bd8107f65}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_egy_antinoopolis_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_ere_antinoopolis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1226,12 +1226,12 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_egy_antinoopolis_02" name="{=village_name_village_egy_antinoopolis_02}Tihna" posX="974.631" posY="653.541" culture="Culture.misri" text="{=fa_mx_more_8c8a3273a53fa8837576}A village in the lands surrounding its bound settlement.">
+<Settlement id="village_egy_antinoopolis_02" name="{=village_name_village_egy_antinoopolis_02}طِحنه" posX="974.631" posY="653.541" culture="Culture.misri" text="{=fa_mx_more_8c8a3273a53fa8837576}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
 		<Village id="village_comp_egy_antinoopolis_02" village_type="VillageType.flax_plant" hearth="1000" bound="Settlement.town_ere_antinoopolis" background_crop_position="0.0" background_mesh="menu_aserai_village_2" wait_mesh="wait_aserai_village" castle_background_mesh="gui_bg_castle_aserai"/>
 	</Components>
@@ -1239,9 +1239,9 @@
 		<Location id="village_center" scene_name="aserai_village_d" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}مرتع"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه‌زار"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
 </Settlements>
