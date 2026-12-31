@@ -496,7 +496,7 @@
 			<EquipmentSet id="misri_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="misr_lord_4_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_4_1_name}Sarabammon" age="47" voice="softspoken" default_group="Ranged" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="misr_lord_4_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_4_1_name}سارابامون" age="47" voice="softspoken" default_group="Ranged" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="0010300A4000034F3A86A2D35201EA9984DB83042155C50F79CC99317EA1511900A526030AD5AB64000000000000000000000000000000000000000043547042" /></face>
 		<skills />
@@ -511,7 +511,7 @@
 			<EquipmentSet id="misri_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="misr_lady_4_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lady_4_1_name}Taloušēm" age="35" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="misr_lady_4_1" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lady_4_1_name}تالوشم" age="35" voice="earnest" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="0013C40A540000029987DDA6A4A42696279C74B7BC195B84C6A99A75607B8A750098660309888386000000000000000000000000000000000000000069242083" /></face>
 		<skills />
@@ -526,7 +526,7 @@
 			<EquipmentSet id="misri_lady_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="misr_lord_4_2" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_4_2_name}Pamin" age="38" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="misr_lord_4_2" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_4_2_name}پامین" age="38" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="0023D80D0EFC3A16F999F5577F6FFB0B90B9FAC56923C00F6C7D9FF8A715BCAD0086F6030865AC6B00000000000000000000000000000000000000001EFC40C6" /></face>
 		<skills />
@@ -541,7 +541,7 @@
 			<EquipmentSet id="misri_lord_civ" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="misr_lord_4_3" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_4_3_name}Pambō" age="29" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
+	<NPCCharacter id="misr_lord_4_3" skill_template="SkillSet.spc_tactician_skills" name="{=misr_lord_4_3_name}پامبو" age="29" voice="ironic" default_group="Infantry" is_hero="true" culture="Culture.misri" occupation="Lord" face_mesh_cache="true">
 		<face>
 		<BodyProperties version="4" key="0020B80E4EB43014C9AB5D5876A8B0A79C983C8CE900E489C7F5B77C798AA6BD00A776030A8437FB0000000000000000000000004AFC4086000000005B445105" /></face>
 		<skills />
