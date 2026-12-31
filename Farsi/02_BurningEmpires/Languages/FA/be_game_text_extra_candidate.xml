@@ -440,5 +440,10 @@
     <string id="str_player_mother_name.tanukhid" text="راضیه"/>
     <string id="str_player_mother_name.vandal" text="نرتوز"/>
     <string id="str_player_mother_name.xionite" text="آیدانا"/>
+    <string id="BEArmorCraftingAssignedProjectHint" text="به پروژهٔ ساخت زره اختصاص داده شده: {ITEM}"/>
+    <string id="BEHistoricalHermitName" text="آنمیوس"/>
+    <string id="BEHistoricalPreviewCameraErrorTitle" text="خطای سازگاری دوربین پیش‌نمایش کارزار تاریخی"/>
+    <string id="BEHistoricalPreviewCameraErrorBody" text="کارزار تاریخی نتوانست امکان زوم دوربین پیش‌نمایش شخصیت با چرخ ماوس را فعال کند.&#xA;&#xA;این خطا یعنی چه؟&#xA;مدل شخصیت همچنان در دسترس است، اما پل سازگاری‌ای که فاصلهٔ واقعی دوربین سه‌بعدی Tableau را تغییر می‌دهد، نتوانسته به فیلدهای CharacterTableau در Bannerlord وصل شود.&#xA;&#xA;چرا این اتفاق افتاد؟&#xA;این نسخه انتظار دارد ساختار CharacterTableau مربوط به Bannerlord 1.4.7 را پیدا کند. نسخهٔ متفاوتی از بازی یا اسمبلی ناسازگار رابط کاربری ممکن است نام فیلدهای خصوصی موردنیاز را تغییر داده یا جایگزین کرده باشد. جزئیات فنی: {TECHNICAL_REASON}&#xA;&#xA;برنامه چه کاری انجام داد؟&#xA;برای جلوگیری از نوشتن ناامن از طریق بازتاب (Reflection)، زوم با چرخ ماوس در این نوبت غیرفعال شد. انتخاب شخصیت، چرخاندن با دکمهٔ چپ، حرکت عمودی با دکمهٔ وسط و شروع کارزار همچنان در دسترس‌اند.&#xA;&#xA;چه کار باید بکنی؟&#xA;مطمئن شو Bannerlord نسخهٔ 1.4.7 و پیش‌نیازهای رسمی موردنیاز نصب شده‌اند. اگر نسخه‌ها درست‌اند، این پیام کامل و گزارش کارزار تاریخی را برای mumahutuo بفرست تا پل سازگاری به‌روزرسانی شود. برای رفع این خطا، فایل be_historical_campaign.json را ویرایش نکن."/>
+    <string id="be_temple_tell_me_about_faith" text="دربارهٔ دین {BE_RELIGION_NAME} برام بگو."/>
   </strings>
 </base>
