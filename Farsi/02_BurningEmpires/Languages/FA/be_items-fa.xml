@@ -460,9 +460,9 @@
         <string id="be_hun_cape_levente_b1" text="شنل تیره رنگ‌شده با خز هونی"/>
         <string id="be_hun_cape_levente_b2" text="شنل رنگ‌شده هونی"/>
         <string id="be_hun_horse_harness_fur" text="یراق اسب با پوست هونی"/>
-        <string id="be_hun_horse_harness_leather" text="زین چرمی هونی"/>
-        <string id="be_hun_horse_harness_light" text="زین سبک هونی"/>
-        <string id="be_hun_horse_harness_medium" text="یراق اسب چرمی هونی"/>
+        <string id="be_hun_horse_harness_leather" text="زین چرمی"/>
+        <string id="be_hun_horse_harness_light" text="زین سبک"/>
+        <string id="be_hun_horse_harness_medium" text="یراق چرمی اسب"/>
         <string id="be_hun_horse_harness_noble" text="یراق اسب نجیب‌زاده هونی"/>
         <string id="be_hun_horse_t1" text="اسب هونی{@Plural}اسب‌های هونی{\@}"/>
         <string id="be_hun_horse_t2" text="اسب جنگی هونی{@Plural}اسب‌های جنگی هونی{\@}"/>
@@ -590,7 +590,7 @@
         <string id="be_pelerina_dac_c1" text="شنل آبی نقش‌دار ژرمنی"/>
         <string id="be_pelerina_dac_dyed" text="شنل رنگ‌شده ژرمنی"/>
         <string id="be_pictish_hood_a" text="کلاه چرمی رنگ‌شده سلتی با حاشیه"/>
-        <string id="be_pictish_hood_a2" text="کلاه چرمی رنگ‌شده ژرمنی"/>
+        <string id="be_pictish_hood_a2" text="سرپوش چرمی رنگ‌شده"/>
         <string id="be_pictish_hood_b" text="کلاه چرمی رنگ‌شده سلتی با حاشیه"/>
         <string id="be_plain_dress" text="لباس ساده ژرمنی"/>
         <string id="be_plumbata" text="دارت‌های پلومباتا رومی"/>
@@ -654,7 +654,7 @@
         <string id="be_roman_horse_harness_bronze" text="زره اسب برنزی رومی"/>
         <string id="be_roman_horse_harness_bronze_chest" text="زره سینه اسب برنزی رومی"/>
         <string id="be_roman_horse_harness_chest" text="زره سینه اسب رومی"/>
-        <string id="be_roman_horse_harness_heavy_blue" text="یراق نجیب‌زاده رومی با برزنت آبی"/>
+        <string id="be_roman_horse_harness_heavy_blue" text="یراق رومی با پوشش آبی"/>
         <string id="be_roman_horse_harness_heavy_red" text="یراق نجیب‌زاده رومی با برزنت قرمز"/>
         <string id="be_roman_horse_harness_light_blue" text="یراق اسب رومی با برزنت آبی"/>
         <string id="be_roman_horse_harness_light_red" text="یراق اسب رومی با برزنت قرمز"/>
@@ -834,7 +834,7 @@
         <string id="be_sas_round_shield_2_painted" text="سپر گرد شیر شرقی"/>
         <string id="be_sas_saddle_1" text="زین سبک شرقی"/>
         <string id="be_sas_saddle_2" text="زین شرقی"/>
-        <string id="be_sas_saddle_3" text="یراق نجیب‌زاده شرقی"/>
+        <string id="be_sas_saddle_3" text="یراق اشرافی شرقی"/>
         <string id="be_sas_shapur_ii_crown" text="تاج سلطنتی شرقی"/>
         <string id="be_sas_shapur_ii_crown_hair_a" text="تاج سلطنتی شرقی با آرایش مو"/>
         <string id="be_sas_shapur_ii_crown_hair_b" text="'تاج شاپور دوم'"/>
@@ -868,9 +868,9 @@
         <string id="be_sassanid_felt_hat_gold_white" text="کلاه سفید شرقی با دیسک‌های طلایی"/>
         <string id="be_sassanid_mask_face" text="اسپانگن‌هلم نقاب‌دار شرقی"/>
         <string id="be_sassanid_mask_face_crown" text="تاج جنگی سلطنتی شرقی"/>
-        <string id="be_sassanid_nobel_felt_hat_1" text="کلاه بلند نجیب‌زاده شرقی"/>
-        <string id="be_sassanid_nobel_felt_hat_1_dyed" text="کلاه بلند نجیب‌زاده رنگ‌شده شرقی"/>
-        <string id="be_sassanid_nobel_felt_hat_1_white" text="کلاه بلند نجیب‌زاده سفید شرقی"/>
+        <string id="be_sassanid_nobel_felt_hat_1" text="کلاه بلند شرقی"/>
+        <string id="be_sassanid_nobel_felt_hat_1_dyed" text="کلاه بلند رنگ‌شده شرقی"/>
+        <string id="be_sassanid_nobel_felt_hat_1_white" text="کلاه بلند سفید شرقی"/>
         <string id="be_sassanid_tunic_1" text="تونیک بلند سفید شرقی"/>
         <string id="be_sassanid_tunic_1_dyed1" text="تونیک بلند رنگ‌شده شرقی"/>
         <string id="be_sassanid_tunic_2" text="ژاکت کوتاه سفید شرقی"/>
@@ -899,7 +899,7 @@
         <string id="be_segmentata_armor" text="زره سگمنتاتای قدیمی رومی"/>
         <string id="be_shield_colored" text="سپر رنگ‌آمیزی‌شده"/>
         <string id="be_shield_colored_small" text="سپر کوچک رنگ‌آمیزی‌شده"/>
-        <string id="be_shield_leather_simple" text="سپر چرمی کوچک"/>
+        <string id="be_shield_leather_simple" text="سپر چرمی"/>
         <string id="be_shield_round" text="سپر گرد مرغوب"/>
         <string id="be_shield_small_wood" text="سپر چوبی کوچک"/>
         <string id="be_shield_wood" text="سپر چوبی"/>
@@ -989,7 +989,7 @@
         <string id="be_unique_sword_shamshir" text="'شمشیر زمردنگار'"/>
         <string id="be_unique_torc_felices" text="'طوق فلیسس'"/>
         <string id="be_unique_torc_gutani" text="'گوتانیووی هایلاگ'"/>
-        <string id="be_wicker_shield" text="سپر حصیری بزرگ"/>
+        <string id="be_wicker_shield" text="سپر حصیری"/>
         <string id="be_woman_dress" text="لباس پیش‌بنددار رومی"/>
         <string id="cla_scythian_shield_small_a" text="سپر حصیری سارماتی"/>
         <string id="ELsDFwAD" text="شراب{@Plural}خمره‌های شراب{\@}"/>
@@ -1021,8 +1021,8 @@
         <string id="thorsberg_shield_small_4" text="سپر گرد کوچک رنگ‌آمیزی‌شده ژرمنی"/>
         <string id="thorsberg_shield_small_5" text="سپر گرد کوچک رنگ‌آمیزی‌شده ژرمنی"/>
         <string id="thorsberg_shield_small_wood" text="سپر گرد کوچک چوبی ژرمنی"/>
-        <string id="thorsberg_shield_white" text="سپر گرد کوچک سفید ژرمنی"/>
-        <string id="thorsberg_shield_white_old" text="سپر گرد کوچک سفید قدیمی ژرمنی"/>
+        <string id="thorsberg_shield_white" text="سپر گرد سفید ژرمنی"/>
+        <string id="thorsberg_shield_white_old" text="سپر گرد سفید قدیمی ژرمنی"/>
         <string id="thorsberg_shield_wood" text="سپر گرد چوبی ژرمنی"/>
     </strings>
 </base>
