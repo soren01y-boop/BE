@@ -317,7 +317,7 @@
 			<Location id="prison" scene_name="empire_dungeon_stealth" />
 		</Locations>
 	</Settlement>
-	<Settlement id="village_mapungubwe_01" name="{=mapungubwe_village_mapungubwe_01}پای تپه" posX="1086.788" posY="81.067" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_01}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_01" name="{=mapungubwe_village_mapungubwe_01}پای تپه" posX="1086.788" posY="81.067" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_01}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_01" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mapungubwe_hill" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -330,7 +330,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_02" name="{=mapungubwe_village_mapungubwe_02}کرانهٔ رُسی" posX="1106.995" posY="16.975" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_02}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_02" name="{=mapungubwe_village_mapungubwe_02}کرانهٔ رُسی" posX="1106.995" posY="16.975" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_02}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_02" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_mapungubwe_hill" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -343,7 +343,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_03" name="{=mapungubwe_village_mapungubwe_03}چراگاه بالادست" posX="1157.163" posY="32.532" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_03}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_03" name="{=mapungubwe_village_mapungubwe_03}چراگاه بالادست" posX="1157.163" posY="32.532" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_03}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_03" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_mapungubwe_hill" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -356,7 +356,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_04" name="{=mapungubwe_village_mapungubwe_04}کشتزار غلهٔ K2" posX="717.468" posY="101.719" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_04}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_04" name="{=mapungubwe_village_mapungubwe_04}کشتزار غلهٔ K2" posX="717.468" posY="101.719" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_04}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_04" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mapungubwe_k2" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -369,7 +369,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_05" name="{=mapungubwe_village_mapungubwe_05}اردوگاه دامداران" posX="658.528" posY="122.617" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_05}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_05" name="{=mapungubwe_village_mapungubwe_05}اردوگاه دامداران" posX="658.528" posY="122.617" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_05}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_05" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_mapungubwe_k2" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -382,7 +382,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_06" name="{=mapungubwe_village_mapungubwe_06}باغ‌های شمالی K2" posX="692.225" posY="41.405" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_06}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_06" name="{=mapungubwe_village_mapungubwe_06}باغ‌های شمالی K2" posX="692.225" posY="41.405" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_06}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_06" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_mapungubwe_k2" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -395,7 +395,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_07" name="{=mapungubwe_village_mapungubwe_07}نیزار شرودا" posX="602.933" posY="214.932" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_07}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_07" name="{=mapungubwe_village_mapungubwe_07}نیزار شرودا" posX="602.933" posY="214.932" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_07}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_07" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mapungubwe_schroda" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -408,7 +408,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_08" name="{=mapungubwe_village_mapungubwe_08}گذرگاه کهن" posX="684.278" posY="194.249" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_08}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_08" name="{=mapungubwe_village_mapungubwe_08}گذرگاه کهن" posX="684.278" posY="194.249" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_08}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_08" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_mapungubwe_schroda" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -421,7 +421,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_09" name="{=mapungubwe_village_mapungubwe_09}تراس ارزن‌کاری" posX="640.388" posY="261.267" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_09}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_09" name="{=mapungubwe_village_mapungubwe_09}تراس ارزن‌کاری" posX="640.388" posY="261.267" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_09}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_09" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_mapungubwe_schroda" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -434,7 +434,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_10" name="{=mapungubwe_village_mapungubwe_10}تراس شرقی" posX="773.705" posY="122.555" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_10}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_10" name="{=mapungubwe_village_mapungubwe_10}تراس شرقی" posX="773.705" posY="122.555" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_10}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_10" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mapungubwe_mapela" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -447,7 +447,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_11" name="{=mapungubwe_village_mapungubwe_11}آبادی آهنگران" posX="811.853" posY="114.282" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_11}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_11" name="{=mapungubwe_village_mapungubwe_11}آبادی آهنگران" posX="811.853" posY="114.282" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_11}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_11" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_mapungubwe_mapela" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -460,7 +460,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_12" name="{=mapungubwe_village_mapungubwe_12}باغ‌های خط‌الرأس" posX="819.588" posY="150.099" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_12}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_12" name="{=mapungubwe_village_mapungubwe_12}باغ‌های خط‌الرأس" posX="819.588" posY="150.099" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_12}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_12" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_mapungubwe_mapela" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -473,7 +473,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_13" name="{=mapungubwe_village_mapungubwe_13}گذرگاه بالادست شاشه" posX="892.798" posY="242.587" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_13}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_13" name="{=mapungubwe_village_mapungubwe_13}گذرگاه بالادست شاشه" posX="892.798" posY="242.587" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_13}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_13" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mapungubwe_shashe" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -486,7 +486,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_14" name="{=mapungubwe_village_mapungubwe_14}خط‌الرأس ارزن‌کاری" posX="877.115" posY="196.085" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_14}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_14" name="{=mapungubwe_village_mapungubwe_14}خط‌الرأس ارزن‌کاری" posX="877.115" posY="196.085" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_14}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_14" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_mapungubwe_shashe" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -499,7 +499,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_15" name="{=mapungubwe_village_mapungubwe_15}خم رودخانه" posX="843.783" posY="209.512" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_15}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_15" name="{=mapungubwe_village_mapungubwe_15}خم رودخانه" posX="843.783" posY="209.512" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_15}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_15" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_mapungubwe_shashe" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -512,7 +512,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_16" name="{=mapungubwe_village_mapungubwe_16}کرانهٔ شرقی لیمپوپو" posX="878.208" posY="146.909" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_16}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_16" name="{=mapungubwe_village_mapungubwe_16}کرانهٔ شرقی لیمپوپو" posX="878.208" posY="146.909" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_16}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_16" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mapungubwe_limpopo" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -525,7 +525,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_17" name="{=mapungubwe_village_mapungubwe_17}اردوگاه گذرگاه آبی" posX="939.758" posY="118.427" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_17}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_17" name="{=mapungubwe_village_mapungubwe_17}اردوگاه گذرگاه آبی" posX="939.758" posY="118.427" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_17}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_17" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_mapungubwe_limpopo" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -538,7 +538,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_18" name="{=mapungubwe_village_mapungubwe_18}مزارع دشت سیلابی" posX="934.465" posY="154.425" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_18}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_18" name="{=mapungubwe_village_mapungubwe_18}مزارع دشت سیلابی" posX="934.465" posY="154.425" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_18}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_18" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_mapungubwe_limpopo" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -551,7 +551,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_19" name="{=mapungubwe_village_mapungubwe_19}بیشهٔ بازار شرقی" posX="1009.233" posY="55.822" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_19}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_19" name="{=mapungubwe_village_mapungubwe_19}بیشهٔ بازار شرقی" posX="1009.233" posY="55.822" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_19}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_19" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.town_mapungubwe_east_market" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -564,7 +564,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_20" name="{=mapungubwe_village_mapungubwe_20}راه نمک" posX="1012.248" posY="105.199" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_20}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_20" name="{=mapungubwe_village_mapungubwe_20}راه نمک" posX="1012.248" posY="105.199" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_20}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_20" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.town_mapungubwe_east_market" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -577,7 +577,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_21" name="{=mapungubwe_village_mapungubwe_21}باغ‌های مرزی" posX="938.308" posY="101.267" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_21}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_21" name="{=mapungubwe_village_mapungubwe_21}باغ‌های مرزی" posX="938.308" posY="101.267" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_21}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_21" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.town_mapungubwe_east_market" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -590,7 +590,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_22" name="{=mapungubwe_village_mapungubwe_22}دیده‌بانی شمال شاشه" posX="1029.195" posY="157.005" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_22}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_22" name="{=mapungubwe_village_mapungubwe_22}دیده‌بانی شمال شاشه" posX="1029.195" posY="157.005" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_22}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_22" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_mapungubwe_shashe" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -603,7 +603,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_23" name="{=mapungubwe_village_mapungubwe_23}انبار غلهٔ گذرگاه" posX="1026.223" posY="186.362" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_23}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_23" name="{=mapungubwe_village_mapungubwe_23}انبار غلهٔ گذرگاه" posX="1026.223" posY="186.362" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_23}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_23" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_mapungubwe_shashe" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -616,7 +616,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_24" name="{=mapungubwe_village_mapungubwe_24}گله‌گاه کرانهٔ رود" posX="1054.948" posY="166.819" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_24}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_24" name="{=mapungubwe_village_mapungubwe_24}گله‌گاه کرانهٔ رود" posX="1054.948" posY="166.819" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_24}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_24" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_mapungubwe_shashe" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -629,7 +629,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_25" name="{=mapungubwe_village_mapungubwe_25}دامنهٔ جنوبی ماپلا" posX="923.878" posY="273.517" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_25}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_25" name="{=mapungubwe_village_mapungubwe_25}دامنهٔ جنوبی ماپلا" posX="923.878" posY="273.517" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_25}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_25" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_mapungubwe_mapela" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -642,7 +642,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_26" name="{=mapungubwe_village_mapungubwe_26}آبادی خط‌الرأس سنگی" posX="1028.935" posY="234.615" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_26}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_26" name="{=mapungubwe_village_mapungubwe_26}آبادی خط‌الرأس سنگی" posX="1028.935" posY="234.615" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_26}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_26" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_mapungubwe_mapela" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -655,7 +655,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_27" name="{=mapungubwe_village_mapungubwe_27}باغ بالادست" posX="979.203" posY="215.122" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_27}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_27" name="{=mapungubwe_village_mapungubwe_27}باغ بالادست" posX="979.203" posY="215.122" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_27}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_27" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_mapungubwe_mapela" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -668,7 +668,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_28" name="{=mapungubwe_village_mapungubwe_28}باغ دروازهٔ رودخانه" posX="796.748" posY="69.859" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_28}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_28" name="{=mapungubwe_village_mapungubwe_28}باغ دروازهٔ رودخانه" posX="796.748" posY="69.859" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_28}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_28" village_type="VillageType.wheat_farm" hearth="1000" bound="Settlement.castle_mapungubwe_limpopo" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -681,7 +681,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_29" name="{=mapungubwe_village_mapungubwe_29}اردوگاه جادهٔ شاهی" posX="827.038" posY="28.187" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_29}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_29" name="{=mapungubwe_village_mapungubwe_29}اردوگاه جادهٔ شاهی" posX="827.038" posY="28.187" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_29}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_29" village_type="VillageType.sheep_farm" hearth="1000" bound="Settlement.castle_mapungubwe_limpopo" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
@@ -694,7 +694,7 @@
 			<Area type="Bog" name="{=iXA5SttU}باتلاق" />
 		</CommonAreas>
 	</Settlement>
-	<Settlement id="village_mapungubwe_30" name="{=mapungubwe_village_mapungubwe_30}کشتزارهای دروازهٔ شرقی" posX="782.125" posY="46.525" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_30}A herding and seasonal-pasture hamlet serving the nearby market; this is a campaign abstraction.">
+	<Settlement id="village_mapungubwe_30" name="{=mapungubwe_village_mapungubwe_30}کشتزارهای دروازهٔ شرقی" posX="782.125" posY="46.525" culture="Culture.mapungubwe" text="{=mapungubwe_desc_village_mapungubwe_30}آبادی کوچکی از دامداران که در فصل‌های مختلف از چراگاه‌های اطراف استفاده می‌کنند و نیازهای بازار نزدیک را تأمین می‌کنند؛ این سکونتگاه بازنمایی ساده‌شده‌ای برای کارزار بازی است.">
 		<Components>
 			<Village id="village_comp_village_mapungubwe_30" village_type="VillageType.date_farm" hearth="1000" bound="Settlement.castle_mapungubwe_limpopo" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire" />
 		</Components>
