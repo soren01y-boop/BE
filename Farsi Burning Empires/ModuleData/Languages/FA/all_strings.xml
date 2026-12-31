@@ -6,7 +6,7 @@
     <strings>
         <string id="2k7adlh7" text="در حالی که کمی تجربه کم دارید، پر از انرژی جوانی هستید و کاملا مشتاق برای سال‌های طولانی ماجراجویی پیش‌رو هستید." />
         <string id="5MxTYApM" text="این سن مناسب برای شروع است، سال‌ها تجربه دارید و به اندازه کافی پیر هستید که مردم به شما احترام بگذارند و زیر پرچم شما جمع شوند." />
-        <string id="aKaGaOQx" text="{CLAN_LEADER.NAME}{.o} کلان" />
+        <string id="aKaGaOQx" text="{CLAN_LEADER.NAME}{.o} خاندان" />
         <string id="BE_CC_ParentsWantedTitle" text="والدین شما می‌خواستند شما..." />
         <string id="BE_CULTURE_VISUAL_MAPPING_MISSING_BODY" text="Burning Empires نتوانست خانواده بصری فرهنگ '{CULTURE_ID}' را تشخیص دهد. جایگزینی بصری برای این فرهنگ غیرفعال شده است؛ شناسه فرهنگ اصلی آن به‌جای استفاده بی‌صدا از یک پس‌زمینه نامرتبط Empire به Bannerlord ارسال می‌شود." />
         <string id="BE_CULTURE_VISUAL_MAPPING_MISSING_TITLE" text="نگاشت بصری فرهنگ موجود نیست" />
@@ -18,12 +18,12 @@
         <string id="BE_MCM_AllowKingdomExile" text="اجازه پادشاهی‌های در تبعید" />
         <string id="BE_MCM_AllowKingdomExileHint" text="پادشاهی‌های بی‌زمین آینده ممکن است در تبعید ادامه دهند تا زمانی که امید بازسازی واقع‌بینانه داشته باشند. تغییر این تنظیم پادشاهی‌هایی که قبلا در تبعید هستند را تغییر نمی‌دهد." />
         <string id="BE_MCM_AllowRebelKingdoms" text="اجازه تشکیل پادشاهی‌های شورشی" />
-        <string id="BE_MCM_AllowRebelKingdomsHint" text="وقتی یک قبیله شورشی شهر از دوره 30 روزه شورش عادی Bannerlord جان سالم به در ببرد، اجازه دهید پادشاهی تأسیس کند. خود شورش شهر تغییر نمی‌کند." />
+        <string id="BE_MCM_AllowRebelKingdomsHint" text="اگر یک خاندان شورشی بتواند دورهٔ عادی ۳۰روزهٔ شورش در Bannerlord را پشت سر بگذارد، اجازه دهید پادشاهی خودش را تشکیل دهد. وضعیت شورش شهر تغییری نمی‌کند." />
         <string id="BE_MCM_ChampionSystemLog" text="گزارش سیستم Champion" />
         <string id="BE_MCM_ChampionSystemLogHint" text="خروجی تشخیص‌های زمان اجرا برای بارگذاری داده‌های Champion، ایجاد، جایگاه‌های در انتظار، مالکیت، جانشینی، پیوستن به گروه، آزادسازی، چرخه عمر میخانه و دوئل‌ها." />
         <string id="BE_MCM_ClassMobilityRate" text="نرخ تحرک طبقاتی" />
         <string id="BE_MCM_ClassMobilityRateHint" text="ضریب اعمال‌شده به جابجایی تدریجی بین طبقات جمعیتی." />
-        <string id="BE_MCM_CombatGroup" text="Combat/{=BE_MCM_MountStaminaGroup}استقامت مرکب" />
+        <string id="BE_MCM_CombatGroup" text="نبرد/{=BE_MCM_MountStaminaGroup}استقامت مرکب" />
         <string id="BE_MCM_CreateNewCampaignLog" text="ایجاد گزارش کمپین جدید" />
         <string id="BE_MCM_CreateNewCampaignLogHint" text="خروجی گزارش هنگام ایجاد یک کمپین جدید" />
         <string id="BE_MCM_CtrlSpaceTimeAccelerationMultiplier" text="سرعت تسریع زمان Ctrl+Space" />
@@ -38,7 +38,7 @@
         <string id="BE_MCM_CultureSecurityMultiplier" text="اثر فرهنگ بر امنیت" />
         <string id="BE_MCM_CultureSecurityMultiplierHint" text="ضریب برای روابط فرهنگی وزن‌دار جمعیتی در امنیت سکونتگاه." />
         <string id="BE_MCM_DaylightLockThreshold" text="آستانه قفل روشنایی روز" />
-        <string id="BE_MCM_DaylightLockThresholdHint" text="قفل کردن روشنایی روز Main_map در ساعت 09:00 زمانی که سرعت زمان مؤثر نهایی به این ضریب برسد. زمان کمپین با سرعت MCM انتخاب‌شده و سرعت عادی یا تند Bannerlord ادامه می‌یابد." />
+        <string id="BE_MCM_DaylightLockThresholdHint" text="وقتی سرعت نهایی زمان به این ضریب برسد، روشنایی روزِ نقشهٔ اصلی را روی ساعت ۹ صبح ثابت نگه می‌دارد. زمان کارزار همچنان با سرعت انتخاب‌شده در MCM و سرعت عادی یا تند Bannerlord پیش می‌رود." />
         <string id="BE_MCM_DebugLogGroup" text="گزارش اشکال‌زدایی" />
         <string id="BE_MCM_DisplayName" text="Burning Empires" />
         <string id="BE_MCM_ElephantAIAttackChance" text="شانس حمله AI فیل" />
@@ -46,11 +46,11 @@
         <string id="BE_MCM_ElephantRiderCameraDistance" text="فاصله دوربین سوار فیل" />
         <string id="BE_MCM_ElephantRiderCameraDistanceHint" text="فاصله اضافی دوربین استفاده‌شده زمانی که بازیکن سوار فیل است." />
         <string id="BE_MCM_EnableCtrlSpaceTimeAcceleration" text="فعال‌سازی تسریع زمان Ctrl+Space" />
-        <string id="BE_MCM_EnableCtrlSpaceTimeAccelerationHint" text="در Main_map، نگه داشتن Ctrl+Space برای استفاده از ضریب جریان زمان میانبر. رها کردن هر یک از کلیدها بلافاصله ضریب پیکربندی‌شده عادی را بازمی‌گرداند. میانبر حالت توقف، عادی یا تند Bannerlord را تغییر نمی‌دهد." />
+        <string id="BE_MCM_EnableCtrlSpaceTimeAccelerationHint" text="در نقشهٔ اصلی، با نگه داشتن Ctrl+Space از ضریب سرعت زمانِ میانبر استفاده می‌شود. با رها کردن هرکدام از کلیدها، سرعت عادیِ تنظیم‌شده فوراً برمی‌گردد. این میانبر حالت توقف، عادی یا تند Bannerlord را تغییر نمی‌دهد." />
         <string id="BE_MCM_EnableMountStamina" text="فعال‌سازی استقامت مرکب" />
         <string id="BE_MCM_EnableMountStaminaHint" text="این تنظیم را خاموش کنید تا سیستم استقامت مرکب غیرفعال شود." />
         <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancy" text="فعال‌سازی بارداری خودکار زوج بازیکن" />
-        <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancyHint" text="فقط بررسی روزانه خودکار بارداری vanilla برای بازیکن و همسر را کنترل می‌کند. غیرفعال کردن آن بارداری موجود را پایان نمی‌دهد و بارداری ناشی از گفتگوی همسر یا Mod دیگر را مسدود نمی‌کند." />
+        <string id="BE_MCM_EnablePlayerCoupleAutomaticPregnancyHint" text="فقط بررسی روزانهٔ خودکار بارداری در نسخهٔ پایهٔ بازی را برای بازیکن و همسرش کنترل می‌کند. غیرفعال‌کردنش بارداری‌های فعلی را متوقف نمی‌کند و جلوی بارداری ناشی از گفت‌وگوی همسر یا مودهای دیگر را هم نمی‌گیرد." />
         <string id="BE_MCM_FirstMeetingRelations" text="روابط اولین ملاقات مذهبی بر بازیکن اثر می‌گذارد" />
         <string id="BE_MCM_FirstMeetingRelationsHint" text="اعمال نگرش مذهبی یک NPC وقتی آن NPC برای اولین بار با بازیکن صحبت می‌کند." />
         <string id="BE_MCM_GovernmentGroup" text="حکومت" />
@@ -75,7 +75,7 @@
         <string id="BE_MCM_PersonalReligionSecurityMultiplier" text="اثر اعتبار مذهبی شخصی بر امنیت" />
         <string id="BE_MCM_PersonalReligionSecurityMultiplierHint" text="ضریب برای اثر اعتبار مذهبی مالک و فرماندار بر امنیت سکونتگاه." />
         <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplier" text="شانس بارداری خودکار زوج بازیکن" />
-        <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplierHint" text="مقیاس‌دهی به شانس بارداری روزانه vanilla زمانی که مادر در محدوده باروری عادی Burning Empires یعنی 16 تا 45 سال قرار دارد. 100% به معنای شانس vanilla بدون تغییر است، نه بارداری تضمینی هر روز. این تنظیم نمی‌تواند محدوده سن باروری را گسترش دهد. بارداری ناشی از گفتگوی همسر یا Mod دیگر تحت تأثیر قرار نمی‌گیرد." />
+        <string id="BE_MCM_PlayerCouplePregnancyChanceMultiplierHint" text="شانس روزانهٔ بارداری در نسخهٔ پایهٔ بازی را زمانی تنظیم می‌کند که مادر در بازهٔ باروری عادی Burning Empires، یعنی ۱۶ تا ۴۵ سال، باشد. ۱۰۰٪ یعنی همان شانس اصلی بازی، نه بارداری قطعی در هر روز. این گزینه بازهٔ سنی باروری را گسترش نمی‌دهد و روی بارداری ناشی از گفت‌وگوی همسر یا مودهای دیگر اثری ندارد." />
         <string id="BE_MCM_PopulationGrowthRate" text="نرخ رشد جمعیت" />
         <string id="BE_MCM_PopulationGrowthRateHint" text="ضریب اعمال‌شده به رشد خالص طبیعی جمعیت." />
         <string id="BE_MCM_PopulationMigrationRate" text="نرخ مهاجرت جمعیت" />
