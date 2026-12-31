@@ -834,7 +834,7 @@
 		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="castle_arab_nizwa" name="{=rashidun_name_castle_arab_nizwa}Nizwa" owner="Faction.clan_lakhmid_2" posX="1396.230" posY="553.050" culture="Culture.arab" gate_posX="1395.5490" gate_posY="555.1571">
+<Settlement id="castle_arab_nizwa" name="{=rashidun_name_castle_arab_nizwa}نزوی" owner="Faction.clan_lakhmid_2" posX="1396.230" posY="553.050" culture="Culture.arab" gate_posX="1395.5490" gate_posY="555.1571">
 	<Components>
 		<Town id="castle_comp_rashidun_nizwa" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -928,7 +928,7 @@
 		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="castle_arab_marib" name="{=rashidun_name_castle_arab_marib}Marib" owner="Faction.clan_rashidun" posX="1295.853" posY="486.054" culture="Culture.arab" gate_posX="1295.1720" gate_posY="488.1611">
+<Settlement id="castle_arab_marib" name="{=rashidun_name_castle_arab_marib}مأرب" owner="Faction.clan_rashidun" posX="1295.853" posY="486.054" culture="Culture.arab" gate_posX="1295.1720" gate_posY="488.1611">
 	<Components>
 		<Town id="castle_comp_rashidun_marib" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
@@ -987,7 +987,7 @@
 		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="castle_arab_julfar" name="{=rashidun_name_castle_arab_julfar}Julfar" owner="Faction.clan_rashidun_makhzum" posX="1401.943" posY="653.954" culture="Culture.arab" gate_posX="1401.2620" gate_posY="656.0611">
+<Settlement id="castle_arab_julfar" name="{=rashidun_name_castle_arab_julfar}جلفار" owner="Faction.clan_rashidun_makhzum" posX="1401.943" posY="653.954" culture="Culture.arab" gate_posX="1401.2620" gate_posY="656.0611">
 	<Components>
 		<Town id="castle_comp_rashidun_julfar" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
