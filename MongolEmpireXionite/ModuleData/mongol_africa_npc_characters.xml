@@ -594,7 +594,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="musician_misri" default_group="Infantry" is_hero="false" name="{=zfCoeglY}Musician" occupation="Musician" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="musician_misri" default_group="Infantry" is_hero="false" name="{=zfCoeglY}نوازنده" occupation="Musician" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_roman" />
 		</face>
@@ -623,7 +623,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="preacher_notary_misri" default_group="Infantry" name="{=bLMGbLF8}Preacher Notary" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="preacher_notary_misri" default_group="Infantry" name="{=bLMGbLF8}کاتب واعظ" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_deep" />
 		</face>
@@ -707,7 +707,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="prison_guard_misri" default_group="Infantry" level="4" culture="Culture.misri" occupation="PrisonGuard" name="{=XgjXfmM1}Prison Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="prison_guard_misri" default_group="Infantry" level="4" culture="Culture.misri" occupation="PrisonGuard" name="{=XgjXfmM1}نگهبان زندان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_roman" />
 		</face>
@@ -735,7 +735,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="ransom_broker_misri" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}Ransom Broker" occupation="RansomBroker" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="ransom_broker_misri" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}دلال فدیه" occupation="RansomBroker" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_local" />
 		</face>
@@ -763,7 +763,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="rural_notable_notary_misri" default_group="Infantry" name="{=AlmaRAib}Rural Notable Notary" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="rural_notable_notary_misri" default_group="Infantry" name="{=AlmaRAib}کاتب بزرگان روستا" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_deep" />
 		</face>
@@ -847,7 +847,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="shop_worker_misri" default_group="Infantry" name="{=275LD0Gh}Shop Worker" occupation="ShopWorker" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="shop_worker_misri" default_group="Infantry" name="{=275LD0Gh}شاگرد مغازه" occupation="ShopWorker" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_local" />
 		</face>
@@ -880,7 +880,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_misri_0b" name="{=!}{FIRSTNAME} the Broker" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" occupation="Merchant" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="spc_notable_misri_0b" name="{=!}{FIRSTNAME} دلال" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" occupation="Merchant" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_berber_local" />
 		</face>
@@ -894,7 +894,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_misri_1" name="{=!}{FIRSTNAME} the Warehouser" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_vlandia_1" occupation="Merchant">
+	<NPCCharacter id="spc_notable_misri_1" name="{=!}{FIRSTNAME} انباردار" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_vlandia_1" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_f_townswoman_berber_deep" />
 		</face>
@@ -908,7 +908,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_misri_1b" name="{=!}{FIRSTNAME} the Heiress" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_vlandia_1b" occupation="Merchant">
+	<NPCCharacter id="spc_notable_misri_1b" name="{=!}{FIRSTNAME} وارث" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_vlandia_1b" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_f_townswoman_afriqi_roman" />
 		</face>
@@ -923,7 +923,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_misri_1c" name="{=!}{FIRSTNAME} the Wineseller" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<NPCCharacter id="spc_notable_misri_1c" name="{=!}{FIRSTNAME} شراب‌فروش" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_berber_deep" />
 		</face>
@@ -939,7 +939,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_misri_2" name="{=!}Puritan male preacher" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_vlandia_2" occupation="Preacher">
+	<NPCCharacter id="spc_notable_misri_2" name="{=!}واعظ مرد سخت‌گیر" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_vlandia_2" occupation="Preacher">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_afriqi_roman" />
 		</face>
@@ -953,7 +953,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_misri_2b" name="{=!}{FIRSTNAME} the Silkseller" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<NPCCharacter id="spc_notable_misri_2b" name="{=!}{FIRSTNAME} ابریشم‌فروش" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_f_townswoman_afriqi_local" />
 		</face>
@@ -968,7 +968,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_misri_3" name="{=!}Rebellious female preacher" voice="earnest" is_template="true" default_group="Infantry" is_female="true" culture="Culture.misri" skill_template="SkillSet.spc_notable_vlandia_3" occupation="Preacher">
+	<NPCCharacter id="spc_notable_misri_3" name="{=!}واعظ زن شورشی" voice="earnest" is_template="true" default_group="Infantry" is_female="true" culture="Culture.misri" skill_template="SkillSet.spc_notable_vlandia_3" occupation="Preacher">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_f_townswoman_afriqi_deep" />
 		</face>
@@ -982,7 +982,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_misri_4" name="{=!}Female preacher" voice="softspoken" is_template="true" default_group="Infantry" is_female="true" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Preacher">
+	<NPCCharacter id="spc_notable_misri_4" name="{=!}واعظ زن" voice="softspoken" is_template="true" default_group="Infantry" is_female="true" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Preacher">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_f_be_arabic_woman" />
 		</face>
@@ -995,7 +995,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_misri_merchant_1" name="{=!}{FIRSTNAME} the Cautious Merchant" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<NPCCharacter id="spc_notable_misri_merchant_1" name="{=!}{FIRSTNAME} بازرگان محتاط" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_afriqi_local" />
 		</face>
@@ -1008,7 +1008,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_misri_artisan_1" name="{=!}{FIRSTNAME} the Rebellious Artisan" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<NPCCharacter id="spc_misri_artisan_1" name="{=!}{FIRSTNAME} پیشه‌ور شورشی" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_afriqi_deep" />
 		</face>
@@ -1023,7 +1023,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_misri_artisan_2" name="{=!}{FIRSTNAME} the Conservative Artisan" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<NPCCharacter id="spc_misri_artisan_2" name="{=!}{FIRSTNAME} پیشه‌ور سنت‌گرا" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_be_arabic_fighter" />
 		</face>
@@ -1038,7 +1038,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_misri_artisan_3" name="{=!}{FIRSTNAME} the Devious Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<NPCCharacter id="spc_misri_artisan_3" name="{=!}{FIRSTNAME} پیشه‌ور حیله‌گر" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_be_persian_fighter" />
 		</face>
@@ -1053,7 +1053,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_misri_gangleader_1" name="{=!}Standard male gang leader" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_vlandia_gangleader_1" occupation="GangLeader">
+	<NPCCharacter id="spc_misri_gangleader_1" name="{=!}سردستهٔ معمولی اوباش" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.misri" skill_template="SkillSet.spc_vlandia_gangleader_1" occupation="GangLeader">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_be_roman_fighter" />
 		</face>
@@ -1066,7 +1066,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_misri_gangleader_2" name="{=!}Female gang leader" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.misri" skill_template="SkillSet.spc_vlandia_gangleader_2" occupation="GangLeader">
+	<NPCCharacter id="spc_misri_gangleader_2" name="{=!}سردستهٔ زن اوباش" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.misri" skill_template="SkillSet.spc_vlandia_gangleader_2" occupation="GangLeader">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_f_be_persian_woman" />
 		</face>
@@ -1079,7 +1079,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_misri_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_misri_gangleader_3" name="{=!}Male gang leader" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.misri" skill_template="SkillSet.spc_vlandia_gangleader_3" occupation="GangLeader">
+	<NPCCharacter id="spc_misri_gangleader_3" name="{=!}سردستهٔ مرد اوباش" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.misri" skill_template="SkillSet.spc_vlandia_gangleader_3" occupation="GangLeader">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_f_be_roman_woman" />
 		</face>
@@ -2535,7 +2535,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="musician_berber" default_group="Infantry" is_hero="false" name="{=zfCoeglY}Musician" occupation="Musician" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="musician_berber" default_group="Infantry" is_hero="false" name="{=zfCoeglY}نوازنده" occupation="Musician" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_local" />
 		</face>
@@ -2564,7 +2564,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="preacher_notary_berber" default_group="Infantry" name="{=bLMGbLF8}Preacher Notary" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="preacher_notary_berber" default_group="Infantry" name="{=bLMGbLF8}کاتب واعظ" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_local" />
 		</face>
@@ -2648,7 +2648,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="prison_guard_berber" default_group="Infantry" level="4" culture="Culture.berber" occupation="PrisonGuard" name="{=XgjXfmM1}Prison Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="prison_guard_berber" default_group="Infantry" level="4" culture="Culture.berber" occupation="PrisonGuard" name="{=XgjXfmM1}نگهبان زندان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" />
 		</face>
@@ -2676,7 +2676,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="ransom_broker_berber" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}Ransom Broker" occupation="RansomBroker" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="ransom_broker_berber" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}دلال فدیه" occupation="RansomBroker" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_local" />
 		</face>
@@ -2704,7 +2704,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="rural_notable_notary_berber" default_group="Infantry" name="{=AlmaRAib}Rural Notable Notary" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="rural_notable_notary_berber" default_group="Infantry" name="{=AlmaRAib}کاتب بزرگان روستا" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_local" />
 		</face>
@@ -2788,7 +2788,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="shop_worker_berber" default_group="Infantry" name="{=275LD0Gh}Shop Worker" occupation="ShopWorker" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="shop_worker_berber" default_group="Infantry" name="{=275LD0Gh}شاگرد مغازه" occupation="ShopWorker" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_deep" />
 		</face>
@@ -2821,7 +2821,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_berber_0b" name="{=!}{FIRSTNAME} the Broker" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" occupation="Merchant" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="spc_notable_berber_0b" name="{=!}{FIRSTNAME} دلال" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" occupation="Merchant" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_afriqi_deep" />
 		</face>
@@ -2835,7 +2835,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_berber_1" name="{=!}{FIRSTNAME} the Warehouser" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_vlandia_1" occupation="Merchant">
+	<NPCCharacter id="spc_notable_berber_1" name="{=!}{FIRSTNAME} انباردار" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_vlandia_1" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_afriqi_roman" />
 		</face>
@@ -2849,7 +2849,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_berber_1b" name="{=!}{FIRSTNAME} the Heiress" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_vlandia_1b" occupation="Merchant">
+	<NPCCharacter id="spc_notable_berber_1b" name="{=!}{FIRSTNAME} وارث" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_vlandia_1b" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_afriqi_local" />
 		</face>
@@ -2864,7 +2864,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_berber_1c" name="{=!}{FIRSTNAME} the Wineseller" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<NPCCharacter id="spc_notable_berber_1c" name="{=!}{FIRSTNAME} شراب‌فروش" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_misri_roman" />
 		</face>
@@ -2880,7 +2880,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_berber_2" name="{=!}Puritan male preacher" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_vlandia_2" occupation="Preacher">
+	<NPCCharacter id="spc_notable_berber_2" name="{=!}واعظ مرد سخت‌گیر" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_vlandia_2" occupation="Preacher">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_misri_local" />
 		</face>
@@ -2894,7 +2894,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_berber_2b" name="{=!}{FIRSTNAME} the Silkseller" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<NPCCharacter id="spc_notable_berber_2b" name="{=!}{FIRSTNAME} ابریشم‌فروش" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_afriqi_deep" />
 		</face>
@@ -2909,7 +2909,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_berber_3" name="{=!}Rebellious female preacher" voice="earnest" is_template="true" default_group="Infantry" is_female="true" culture="Culture.berber" skill_template="SkillSet.spc_notable_vlandia_3" occupation="Preacher">
+	<NPCCharacter id="spc_notable_berber_3" name="{=!}واعظ زن شورشی" voice="earnest" is_template="true" default_group="Infantry" is_female="true" culture="Culture.berber" skill_template="SkillSet.spc_notable_vlandia_3" occupation="Preacher">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_misri_roman" />
 		</face>
@@ -2923,7 +2923,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_berber_4" name="{=!}Female preacher" voice="softspoken" is_template="true" default_group="Infantry" is_female="true" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Preacher">
+	<NPCCharacter id="spc_notable_berber_4" name="{=!}واعظ زن" voice="softspoken" is_template="true" default_group="Infantry" is_female="true" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Preacher">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_misri_local" />
 		</face>
@@ -2936,7 +2936,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_berber_merchant_1" name="{=!}{FIRSTNAME} the Cautious Merchant" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<NPCCharacter id="spc_notable_berber_merchant_1" name="{=!}{FIRSTNAME} بازرگان محتاط" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_misri_deep" />
 		</face>
@@ -2949,7 +2949,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_berber_artisan_1" name="{=!}{FIRSTNAME} the Rebellious Artisan" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<NPCCharacter id="spc_berber_artisan_1" name="{=!}{FIRSTNAME} پیشه‌ور شورشی" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_be_roman_fighter" />
 		</face>
@@ -2964,7 +2964,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_berber_artisan_2" name="{=!}{FIRSTNAME} the Conservative Artisan" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<NPCCharacter id="spc_berber_artisan_2" name="{=!}{FIRSTNAME} پیشه‌ور سنت‌گرا" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_be_arabic_fighter" />
 		</face>
@@ -2979,7 +2979,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_berber_artisan_3" name="{=!}{FIRSTNAME} the Devious Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<NPCCharacter id="spc_berber_artisan_3" name="{=!}{FIRSTNAME} پیشه‌ور حیله‌گر" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_be_persian_fighter" />
 		</face>
@@ -2994,7 +2994,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_berber_gangleader_1" name="{=!}Standard male gang leader" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_vlandia_gangleader_1" occupation="GangLeader">
+	<NPCCharacter id="spc_berber_gangleader_1" name="{=!}سردستهٔ معمولی اوباش" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.berber" skill_template="SkillSet.spc_vlandia_gangleader_1" occupation="GangLeader">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_salihid" />
 		</face>
@@ -3007,7 +3007,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_berber_gangleader_2" name="{=!}Female gang leader" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.berber" skill_template="SkillSet.spc_vlandia_gangleader_2" occupation="GangLeader">
+	<NPCCharacter id="spc_berber_gangleader_2" name="{=!}سردستهٔ زن اوباش" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.berber" skill_template="SkillSet.spc_vlandia_gangleader_2" occupation="GangLeader">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_misri_deep" />
 		</face>
@@ -3020,7 +3020,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_berber_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_berber_gangleader_3" name="{=!}Male gang leader" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.berber" skill_template="SkillSet.spc_vlandia_gangleader_3" occupation="GangLeader">
+	<NPCCharacter id="spc_berber_gangleader_3" name="{=!}سردستهٔ مرد اوباش" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.berber" skill_template="SkillSet.spc_vlandia_gangleader_3" occupation="GangLeader">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_f_be_roman_woman" />
 		</face>
@@ -5261,7 +5261,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="musician_afriqi" default_group="Infantry" is_hero="false" name="{=zfCoeglY}Musician" occupation="Musician" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="musician_afriqi" default_group="Infantry" is_hero="false" name="{=zfCoeglY}نوازنده" occupation="Musician" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman" />
 		</face>
@@ -5290,7 +5290,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="preacher_notary_afriqi" default_group="Infantry" name="{=bLMGbLF8}Preacher Notary" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="preacher_notary_afriqi" default_group="Infantry" name="{=bLMGbLF8}کاتب واعظ" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local" />
 		</face>
@@ -5374,7 +5374,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="prison_guard_afriqi" default_group="Infantry" level="4" culture="Culture.afriqi" occupation="PrisonGuard" name="{=XgjXfmM1}Prison Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="prison_guard_afriqi" default_group="Infantry" level="4" culture="Culture.afriqi" occupation="PrisonGuard" name="{=XgjXfmM1}نگهبان زندان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_roman" />
 		</face>
@@ -5402,7 +5402,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="ransom_broker_afriqi" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}Ransom Broker" occupation="RansomBroker" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="ransom_broker_afriqi" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}دلال فدیه" occupation="RansomBroker" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman" />
 		</face>
@@ -5430,7 +5430,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="rural_notable_notary_afriqi" default_group="Infantry" name="{=AlmaRAib}Rural Notable Notary" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="rural_notable_notary_afriqi" default_group="Infantry" name="{=AlmaRAib}کاتب بزرگان روستا" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman" />
 		</face>
@@ -5514,7 +5514,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="shop_worker_afriqi" default_group="Infantry" name="{=275LD0Gh}Shop Worker" occupation="ShopWorker" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="shop_worker_afriqi" default_group="Infantry" name="{=275LD0Gh}شاگرد مغازه" occupation="ShopWorker" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local" />
 		</face>
@@ -5547,7 +5547,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_afriqi_artisan_1" name="{=!}{FIRSTNAME} the Rebellious Artisan" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<NPCCharacter id="spc_afriqi_artisan_1" name="{=!}{FIRSTNAME} پیشه‌ور شورشی" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 		<face>
 			<face_key_template value="BodyProperty.fighter_misri_deep" />
 		</face>
@@ -5562,7 +5562,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_afriqi_artisan_2" name="{=!}{FIRSTNAME} the Conservative Artisan" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<NPCCharacter id="spc_afriqi_artisan_2" name="{=!}{FIRSTNAME} پیشه‌ور سنت‌گرا" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 		<face>
 			<face_key_template value="BodyProperty.fighter_berber_roman" />
 		</face>
@@ -5577,7 +5577,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_afriqi_artisan_3" name="{=!}{FIRSTNAME} the Devious Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<NPCCharacter id="spc_afriqi_artisan_3" name="{=!}{FIRSTNAME} پیشه‌ور حیله‌گر" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 		<face>
 			<face_key_template value="BodyProperty.fighter_berber_local" />
 		</face>
@@ -5592,7 +5592,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_afriqi_gangleader_1" name="{=!}Standard male gang leader" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_vlandia_gangleader_1" occupation="GangLeader">
+	<NPCCharacter id="spc_afriqi_gangleader_1" name="{=!}سردستهٔ معمولی اوباش" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_vlandia_gangleader_1" occupation="GangLeader">
 		<face>
 			<face_key_template value="BodyProperty.fighter_berber_deep" />
 		</face>
@@ -5605,7 +5605,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_afriqi_gangleader_2" name="{=!}Female gang leader" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.afriqi" skill_template="SkillSet.spc_vlandia_gangleader_2" occupation="GangLeader">
+	<NPCCharacter id="spc_afriqi_gangleader_2" name="{=!}سردستهٔ زن اوباش" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.afriqi" skill_template="SkillSet.spc_vlandia_gangleader_2" occupation="GangLeader">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_misri_roman" />
 		</face>
@@ -5618,7 +5618,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_afriqi_gangleader_3" name="{=!}Male gang leader" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.afriqi" skill_template="SkillSet.spc_vlandia_gangleader_3" occupation="GangLeader">
+	<NPCCharacter id="spc_afriqi_gangleader_3" name="{=!}سردستهٔ مرد اوباش" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.afriqi" skill_template="SkillSet.spc_vlandia_gangleader_3" occupation="GangLeader">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_misri_local" />
 		</face>
@@ -5701,7 +5701,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_afriqi_0b" name="{=!}{FIRSTNAME} the Broker" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" occupation="Merchant" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="spc_notable_afriqi_0b" name="{=!}{FIRSTNAME} دلال" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" occupation="Merchant" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_roman" />
 		</face>
@@ -5715,7 +5715,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_afriqi_1" name="{=!}{FIRSTNAME} the Warehouser" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_vlandia_1" occupation="Merchant">
+	<NPCCharacter id="spc_notable_afriqi_1" name="{=!}{FIRSTNAME} انباردار" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_vlandia_1" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_misri_deep" />
 		</face>
@@ -5729,7 +5729,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_afriqi_1b" name="{=!}{FIRSTNAME} the Heiress" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_vlandia_1b" occupation="Merchant">
+	<NPCCharacter id="spc_notable_afriqi_1b" name="{=!}{FIRSTNAME} وارث" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_vlandia_1b" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_berber_roman" />
 		</face>
@@ -5744,7 +5744,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_afriqi_1c" name="{=!}{FIRSTNAME} the Wineseller" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<NPCCharacter id="spc_notable_afriqi_1c" name="{=!}{FIRSTNAME} شراب‌فروش" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_local" />
 		</face>
@@ -5760,7 +5760,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_afriqi_2" name="{=!}Puritan male preacher" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_vlandia_2" occupation="Preacher">
+	<NPCCharacter id="spc_notable_afriqi_2" name="{=!}واعظ مرد سخت‌گیر" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_vlandia_2" occupation="Preacher">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_deep" />
 		</face>
@@ -5774,7 +5774,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_afriqi_2b" name="{=!}{FIRSTNAME} the Silkseller" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<NPCCharacter id="spc_notable_afriqi_2b" name="{=!}{FIRSTNAME} ابریشم‌فروش" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_berber_local" />
 		</face>
@@ -5789,7 +5789,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_afriqi_3" name="{=!}Rebellious female preacher" voice="earnest" is_template="true" default_group="Infantry" is_female="true" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_vlandia_3" occupation="Preacher">
+	<NPCCharacter id="spc_notable_afriqi_3" name="{=!}واعظ زن شورشی" voice="earnest" is_template="true" default_group="Infantry" is_female="true" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_vlandia_3" occupation="Preacher">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_berber_deep" />
 		</face>
@@ -5803,7 +5803,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_afriqi_4" name="{=!}Female preacher" voice="softspoken" is_template="true" default_group="Infantry" is_female="true" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Preacher">
+	<NPCCharacter id="spc_notable_afriqi_4" name="{=!}واعظ زن" voice="softspoken" is_template="true" default_group="Infantry" is_female="true" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Preacher">
 		<face>
 			<face_key_template value="BodyProperty.be_roman_woman" />
 		</face>
@@ -5816,7 +5816,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_afriqi_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_afriqi_merchant_1" name="{=!}{FIRSTNAME} the Cautious Merchant" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<NPCCharacter id="spc_notable_afriqi_merchant_1" name="{=!}{FIRSTNAME} بازرگان محتاط" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.afriqi" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.fighter_misri_roman" />
 		</face>
@@ -7102,7 +7102,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_mapungubwe_merchant_1" name="{=!}{FIRSTNAME} the Cautious Merchant" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<NPCCharacter id="spc_notable_mapungubwe_merchant_1" name="{=!}{FIRSTNAME} بازرگان محتاط" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_misri_roman" />
 		</face>
@@ -7115,7 +7115,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_mapungubwe_0b" name="{=!}{FIRSTNAME} the Broker" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" occupation="Merchant" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="spc_notable_mapungubwe_0b" name="{=!}{FIRSTNAME} دلال" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" occupation="Merchant" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_roman" />
 		</face>
@@ -7129,7 +7129,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_mapungubwe_1" name="{=!}{FIRSTNAME} the Warehouser" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_vlandia_1" occupation="Merchant">
+	<NPCCharacter id="spc_notable_mapungubwe_1" name="{=!}{FIRSTNAME} انباردار" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_vlandia_1" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_f_townswoman_misri_deep" />
 		</face>
@@ -7143,7 +7143,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_mapungubwe_1b" name="{=!}{FIRSTNAME} the Heiress" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_vlandia_1b" occupation="Merchant">
+	<NPCCharacter id="spc_notable_mapungubwe_1b" name="{=!}{FIRSTNAME} وارث" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_vlandia_1b" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_f_townswoman_berber_roman" />
 		</face>
@@ -7158,7 +7158,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_mapungubwe_1c" name="{=!}{FIRSTNAME} the Wineseller" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<NPCCharacter id="spc_notable_mapungubwe_1c" name="{=!}{FIRSTNAME} شراب‌فروش" is_template="true" voice="ironic" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_local" />
 		</face>
@@ -7174,7 +7174,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_mapungubwe_2" name="{=!}Puritan male preacher" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_vlandia_2" occupation="Preacher">
+	<NPCCharacter id="spc_notable_mapungubwe_2" name="{=!}واعظ مرد سخت‌گیر" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_vlandia_2" occupation="Preacher">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_deep" />
 		</face>
@@ -7188,7 +7188,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_mapungubwe_2b" name="{=!}{FIRSTNAME} the Silkseller" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
+	<NPCCharacter id="spc_notable_mapungubwe_2b" name="{=!}{FIRSTNAME} ابریشم‌فروش" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Merchant">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_f_townswoman_berber_local" />
 		</face>
@@ -7203,7 +7203,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_mapungubwe_3" name="{=!}Rebellious female preacher" voice="earnest" is_template="true" default_group="Infantry" is_female="true" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_vlandia_3" occupation="Preacher">
+	<NPCCharacter id="spc_notable_mapungubwe_3" name="{=!}واعظ زن شورشی" voice="earnest" is_template="true" default_group="Infantry" is_female="true" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_vlandia_3" occupation="Preacher">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_f_townswoman_berber_deep" />
 		</face>
@@ -7217,7 +7217,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_notable_mapungubwe_4" name="{=!}Female preacher" voice="softspoken" is_template="true" default_group="Infantry" is_female="true" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Preacher">
+	<NPCCharacter id="spc_notable_mapungubwe_4" name="{=!}واعظ زن" voice="softspoken" is_template="true" default_group="Infantry" is_female="true" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Preacher">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_f_be_roman_woman" />
 		</face>
@@ -7230,7 +7230,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_mapungubwe_gangleader_1" name="{=!}Standard male gang leader" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_vlandia_gangleader_1" occupation="GangLeader">
+	<NPCCharacter id="spc_mapungubwe_gangleader_1" name="{=!}سردستهٔ معمولی اوباش" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_vlandia_gangleader_1" occupation="GangLeader">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_berber_deep" />
 		</face>
@@ -7243,7 +7243,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_mapungubwe_gangleader_2" name="{=!}Female gang leader" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.mapungubwe" skill_template="SkillSet.spc_vlandia_gangleader_2" occupation="GangLeader">
+	<NPCCharacter id="spc_mapungubwe_gangleader_2" name="{=!}سردستهٔ زن اوباش" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.mapungubwe" skill_template="SkillSet.spc_vlandia_gangleader_2" occupation="GangLeader">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_f_townswoman_misri_roman" />
 		</face>
@@ -7256,7 +7256,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_mapungubwe_gangleader_3" name="{=!}Male gang leader" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.mapungubwe" skill_template="SkillSet.spc_vlandia_gangleader_3" occupation="GangLeader">
+	<NPCCharacter id="spc_mapungubwe_gangleader_3" name="{=!}سردستهٔ مرد اوباش" voice="ironic" is_template="true" default_group="Infantry" is_female="true" culture="Culture.mapungubwe" skill_template="SkillSet.spc_vlandia_gangleader_3" occupation="GangLeader">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_f_townswoman_misri_local" />
 		</face>
@@ -7272,7 +7272,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_mapungubwe_artisan_1" name="{=!}{FIRSTNAME} the Rebellious Artisan" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<NPCCharacter id="spc_mapungubwe_artisan_1" name="{=!}{FIRSTNAME} پیشه‌ور شورشی" voice="earnest" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_misri_deep" />
 		</face>
@@ -7287,7 +7287,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_mapungubwe_artisan_2" name="{=!}{FIRSTNAME} the Conservative Artisan" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<NPCCharacter id="spc_mapungubwe_artisan_2" name="{=!}{FIRSTNAME} پیشه‌ور سنت‌گرا" voice="curt" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_berber_roman" />
 		</face>
@@ -7302,7 +7302,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" civilian="true" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="spc_mapungubwe_artisan_3" name="{=!}{FIRSTNAME} the Devious Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
+	<NPCCharacter id="spc_mapungubwe_artisan_3" name="{=!}{FIRSTNAME} پیشه‌ور حیله‌گر" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mapungubwe" skill_template="SkillSet.spc_notable_empire_0" occupation="Artisan">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_berber_local" />
 		</face>
@@ -7834,7 +7834,7 @@
 			<equipment slot="HorseHarness" id="Item.be_sas_saddle_2" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="prison_guard_mapungubwe" default_group="Infantry" level="4" culture="Culture.mapungubwe" occupation="PrisonGuard" name="{=XgjXfmM1}Prison Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="prison_guard_mapungubwe" default_group="Infantry" level="4" culture="Culture.mapungubwe" occupation="PrisonGuard" name="{=XgjXfmM1}نگهبان زندان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_roman" />
 		</face>
@@ -8304,7 +8304,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="ransom_broker_mapungubwe" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}Ransom Broker" occupation="RansomBroker" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="ransom_broker_mapungubwe" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}دلال فدیه" occupation="RansomBroker" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_roman" />
 		</face>
@@ -8580,7 +8580,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="preacher_notary_mapungubwe" default_group="Infantry" name="{=bLMGbLF8}Preacher Notary" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="preacher_notary_mapungubwe" default_group="Infantry" name="{=bLMGbLF8}کاتب واعظ" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_local" />
 		</face>
@@ -8664,7 +8664,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="rural_notable_notary_mapungubwe" default_group="Infantry" name="{=AlmaRAib}Rural Notable Notary" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="rural_notable_notary_mapungubwe" default_group="Infantry" name="{=AlmaRAib}کاتب بزرگان روستا" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_roman" />
 		</face>
@@ -8748,7 +8748,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="shop_worker_mapungubwe" default_group="Infantry" name="{=275LD0Gh}Shop Worker" occupation="ShopWorker" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="shop_worker_mapungubwe" default_group="Infantry" name="{=275LD0Gh}شاگرد مغازه" occupation="ShopWorker" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_local" />
 		</face>
@@ -8832,7 +8832,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" />
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="musician_mapungubwe" default_group="Infantry" is_hero="false" name="{=zfCoeglY}Musician" occupation="Musician" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="musician_mapungubwe" default_group="Infantry" is_hero="false" name="{=zfCoeglY}نوازنده" occupation="Musician" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_roman" />
 		</face>
