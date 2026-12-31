@@ -931,7 +931,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="fighter_mongol" default_group="Infantry" level="1" name="{=!}Silent Duelist" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
+</NPCCharacter><NPCCharacter id="fighter_mongol" default_group="Infantry" level="1" name="{=!}دوئل‌زن خاموش" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_template="true">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -940,7 +940,7 @@
 	<Equipments>
 		<EquipmentSet id="mongol_lord_battle_0"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="gangleader_bodyguard_mongol" default_group="Infantry" name="{=LNNXiPyV}Gang Leader Bodyguard" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
+</NPCCharacter><NPCCharacter id="gangleader_bodyguard_mongol" default_group="Infantry" name="{=LNNXiPyV}محافظ رئیس باند" occupation="Townsfolk" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -1017,7 +1017,7 @@
 			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="gear_dummy_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}Practice Post" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_obsolete="true">
+</NPCCharacter><NPCCharacter id="gear_dummy_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}محل تمرین" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_obsolete="true">
 	<face>
 		<face_key_template value="BodyProperty.guard"/>
 	</face>
@@ -1032,7 +1032,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="gear_practice_dummy_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}Practice Post" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="gear_practice_dummy_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}محل تمرین" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.guard"/>
 	</face>
@@ -1922,7 +1922,7 @@
 			<equipment slot="Cape" id="Item.be_hun_cape_levente_b2"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="village_woman_child_mongol" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="village_woman_child_mongol" name="{=femalechild}کودک" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.townswoman_mongol"/>
 	</face>
@@ -1937,7 +1937,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="village_woman_infant_mongol" name="{=femaleinfant}Infant" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="village_woman_infant_mongol" name="{=femaleinfant}نوزاد" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.townswoman_mongol"/>
 	</face>
@@ -1948,7 +1948,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="village_woman_teenager_mongol" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="village_woman_teenager_mongol" name="{=femaleteenager}نوجوان" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.townswoman_mongol"/>
 	</face>
@@ -2032,7 +2032,7 @@
 			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="villager_child_mongol" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="villager_child_mongol" name="{=malechild}کودک" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -2047,7 +2047,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_battle_0"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="villager_infant_mongol" name="{=maleinfant}Infant" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="villager_infant_mongol" name="{=maleinfant}نوزاد" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -2058,7 +2058,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_battle_0"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="villager_teenager_mongol" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="villager_teenager_mongol" name="{=maleteenager}نوجوان" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mongol" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/>
 	</face>
@@ -2218,7 +2218,7 @@
 			<equipment slot="Leg" id="Item.be_hunshoe_2"/>
 		</EquipmentRoster>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="weapon_practice_stage_1_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}Training Post" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="weapon_practice_stage_1_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}میدان آموزش" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.guard"/>
 	</face>
@@ -2255,7 +2255,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="weapon_practice_stage_2_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}Training Post" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="weapon_practice_stage_2_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}میدان آموزش" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.guard"/>
 	</face>
@@ -2291,7 +2291,7 @@
 		</EquipmentRoster>
 		<EquipmentSet id="mongol_lord_civilian" civilian="true"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="weapon_practice_stage_3_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}Training Post" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+</NPCCharacter><NPCCharacter id="weapon_practice_stage_3_mongol" default_group="Infantry" is_hero="false" occupation="Special" culture="Culture.mongol" name="{=!}میدان آموزش" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.guard"/>
 	</face>
@@ -2523,7 +2523,7 @@
 	<Equipments>
 		<EquipmentSet id="npc_female_notable_civilian_template_mongol"/>
 	</Equipments>
-</NPCCharacter><NPCCharacter id="spc_notable_mongol_merchant_1" name="{=!}{FIRSTNAME} the Merchant" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
+</NPCCharacter><NPCCharacter id="spc_notable_mongol_merchant_1" name="{=!}{FIRSTNAME} بازرگان" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
 	<face>
 		<face_key_template value="BodyProperty.be_persian_fighter"/></face>
 	<Traits>
@@ -2535,7 +2535,7 @@
 		<EquipmentSet id="npc_merchant_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_notable_mongol_0b" name="{=!}{FIRSTNAME} the Merchant" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
+<NPCCharacter id="spc_notable_mongol_0b" name="{=!}{FIRSTNAME} بازرگان" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
 	<face>
 		<face_key_template value="BodyProperty.be_roman_fighter"/></face>
 	<Traits>
@@ -2547,7 +2547,7 @@
 		<EquipmentSet id="npc_merchant_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_notable_mongol_1" name="{=!}{FIRSTNAME} the Merchant" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
+<NPCCharacter id="spc_notable_mongol_1" name="{=!}{FIRSTNAME} بازرگان" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
 	<face>
 		<face_key_template value="BodyProperty.townswoman_mongol"/></face>
 	<Traits>
@@ -2559,7 +2559,7 @@
 		<EquipmentSet id="npc_female_notable_civilian_template_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_notable_mongol_1b" name="{=!}{FIRSTNAME} the Merchant" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
+<NPCCharacter id="spc_notable_mongol_1b" name="{=!}{FIRSTNAME} بازرگان" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
 	<face>
 		<face_key_template value="BodyProperty.be_mongol_woman"/></face>
 	<Traits>
@@ -2571,7 +2571,7 @@
 		<EquipmentSet id="npc_female_notable_civilian_template_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_notable_mongol_1c" name="{=!}{FIRSTNAME} the Merchant" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
+<NPCCharacter id="spc_notable_mongol_1c" name="{=!}{FIRSTNAME} بازرگان" voice="ironic" is_template="true" is_female="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Merchant">
 	<face>
 		<face_key_template value="BodyProperty.female_beggar_mongol"/></face>
 	<Traits>
@@ -2583,7 +2583,7 @@
 		<EquipmentSet id="npc_female_notable_civilian_template_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_notable_mongol_2" name="{=!}{FIRSTNAME} the Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
+<NPCCharacter id="spc_notable_mongol_2" name="{=!}{FIRSTNAME} پیشه‌ور" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
 	<face>
 		<face_key_template value="BodyProperty.villager_mongol"/></face>
 	<Traits>
@@ -2595,7 +2595,7 @@
 		<EquipmentSet id="npc_artisan_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_notable_mongol_2b" name="{=!}{FIRSTNAME} the Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
+<NPCCharacter id="spc_notable_mongol_2b" name="{=!}{FIRSTNAME} پیشه‌ور" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
 	<face>
 		<face_key_template value="BodyProperty.townsman_mongol"/></face>
 	<Traits>
@@ -2607,7 +2607,7 @@
 		<EquipmentSet id="npc_artisan_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_notable_mongol_3" name="{=!}{FIRSTNAME} the Kham" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Preacher">
+<NPCCharacter id="spc_notable_mongol_3" name="{=!}{FIRSTNAME} خان" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Preacher">
 	<face>
 		<face_key_template value="BodyProperty.beggar_mongol"/></face>
 	<Traits>
@@ -2619,7 +2619,7 @@
 		<EquipmentSet id="npc_preacher_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_mongol_mongol_4" name="{=!}{FIRSTNAME} the Brigand Chief" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="GangLeader">
+<NPCCharacter id="spc_mongol_mongol_4" name="{=!}{FIRSTNAME} سردستهٔ راهزنان" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="GangLeader">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol"/></face>
 	<Traits>
@@ -2631,7 +2631,7 @@
 		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_mongol_gangleader_1" name="{=!}{FIRSTNAME} the Brigand Chief" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="GangLeader">
+<NPCCharacter id="spc_mongol_gangleader_1" name="{=!}{FIRSTNAME} سردستهٔ راهزنان" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="GangLeader">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol_veteran"/></face>
 	<Traits>
@@ -2643,7 +2643,7 @@
 		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_mongol_gangleader_2" name="{=!}{FIRSTNAME} the Brigand Chief" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="GangLeader">
+<NPCCharacter id="spc_mongol_gangleader_2" name="{=!}{FIRSTNAME} سردستهٔ راهزنان" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="GangLeader">
 	<face>
 		<face_key_template value="BodyProperty.fighter_mongol_noble"/></face>
 	<Traits>
@@ -2655,7 +2655,7 @@
 		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_mongol_gangleader_3" name="{=!}{FIRSTNAME} the Brigand Chief" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="GangLeader">
+<NPCCharacter id="spc_mongol_gangleader_3" name="{=!}{FIRSTNAME} سردستهٔ راهزنان" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="GangLeader">
 	<face>
 		<face_key_template value="BodyProperty.be_mongol_man"/></face>
 	<Traits>
@@ -2667,7 +2667,7 @@
 		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_mongol_artisan_1" name="{=!}{FIRSTNAME} the Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
+<NPCCharacter id="spc_mongol_artisan_1" name="{=!}{FIRSTNAME} پیشه‌ور" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
 	<face>
 		<face_key_template value="BodyProperty.fighter_salihid"/></face>
 	<Traits>
@@ -2679,7 +2679,7 @@
 		<EquipmentSet id="npc_artisan_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_mongol_artisan_2" name="{=!}{FIRSTNAME} the Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
+<NPCCharacter id="spc_mongol_artisan_2" name="{=!}{FIRSTNAME} پیشه‌ور" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
 	<face>
 		<face_key_template value="BodyProperty.fighter_lakhmid_veteran"/></face>
 	<Traits>
@@ -2691,7 +2691,7 @@
 		<EquipmentSet id="npc_artisan_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_mongol_artisan_3" name="{=!}{FIRSTNAME} the Artisan" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
+<NPCCharacter id="spc_mongol_artisan_3" name="{=!}{FIRSTNAME} پیشه‌ور" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Artisan">
 	<face>
 		<face_key_template value="BodyProperty.be_arabic_fighter"/></face>
 	<Traits>
@@ -2703,7 +2703,7 @@
 		<EquipmentSet id="npc_artisan_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_mongol_rural_notable_1" name="{=!}{FIRSTNAME} the Herdsman" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="RuralNotable">
+<NPCCharacter id="spc_mongol_rural_notable_1" name="{=!}{FIRSTNAME} دامدار" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="RuralNotable">
 	<face>
 		<face_key_template value="BodyProperty.be_persian_fighter"/></face>
 	<Traits>
@@ -2715,7 +2715,7 @@
 		<EquipmentSet id="npc_gentry_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_mongol_rural_notable_2" name="{=!}{FIRSTNAME} the Herdsman" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="RuralNotable">
+<NPCCharacter id="spc_mongol_rural_notable_2" name="{=!}{FIRSTNAME} دامدار" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="RuralNotable">
 	<face>
 		<face_key_template value="BodyProperty.be_roman_fighter"/></face>
 	<Traits>
@@ -2727,7 +2727,7 @@
 		<EquipmentSet id="npc_gentry_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_mongol_headman_1" name="{=!}{FIRSTNAME} the Headman" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Headman">
+<NPCCharacter id="spc_mongol_headman_1" name="{=!}{FIRSTNAME} کدخدا" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Headman">
 	<face>
 		<face_key_template value="BodyProperty.villager_mongol"/></face>
 	<Traits>
@@ -2739,7 +2739,7 @@
 		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_mongol_headman_2" name="{=!}{FIRSTNAME} the Headman" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Headman">
+<NPCCharacter id="spc_mongol_headman_2" name="{=!}{FIRSTNAME} کدخدا" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Headman">
 	<face>
 		<face_key_template value="BodyProperty.townsman_mongol"/></face>
 	<Traits>
@@ -2751,7 +2751,7 @@
 		<EquipmentSet id="npc_wanderer_equipment_mongol" civilian="true"/>
 	</Equipments>
 </NPCCharacter>
-<NPCCharacter id="spc_mongol_headman_3" name="{=!}{FIRSTNAME} the Headman" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Headman">
+<NPCCharacter id="spc_mongol_headman_3" name="{=!}{FIRSTNAME} کدخدا" voice="ironic" is_template="true" default_group="Infantry" is_hero="false" culture="Culture.mongol" occupation="Headman">
 	<face>
 		<face_key_template value="BodyProperty.beggar_mongol"/></face>
 	<Traits>
@@ -3156,7 +3156,7 @@
 	</Traits>
 	<Equipments>
 		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
-</NPCCharacter><NPCCharacter id="mongol_suldus_chimbay" name="{=mongol_suldus_chimbay_name}Chimbay" age="40" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="mongol_suldus_chimbay" name="{=mongol_suldus_chimbay_name}چیمبای" age="40" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="001EAF28DE3C5A467137A8F05A0F22780603287896A82814A3AB9B0378A51E2800AF28030A2AFE8400000A000000000000000000000000000000000015542084"/></face>
 	<skills/>
@@ -3174,7 +3174,7 @@
 	<Equipments>
 		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_suldus_qadaan" name="{=mongol_suldus_qadaan_name}Qa’daan" age="36" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+<NPCCharacter id="mongol_suldus_qadaan" name="{=mongol_suldus_qadaan_name}قادان" age="36" voice="curt" default_group="Cavalry" is_hero="true" is_female="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0023BC0FD114300D02AD820574C438A4BBE97B7B5466F91F997A9F96824EA58A008B8603087855680000000000000000000000004AFC4086000000002F0C1084"/></face>
 	<skills/>
@@ -3185,7 +3185,7 @@
 	</Traits>
 	<Equipments>
 		<EquipmentSet id="mongol_lady"/><EquipmentSet id="mongol_lady_civ" civilian="true"/></Equipments>
-</NPCCharacter><NPCCharacter id="mongol_jalair_muqali" name="{=mongol_jalair_muqali_name}Muqali" age="36" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="mongol_jalair_muqali" name="{=mongol_jalair_muqali_name}موَقَلی" age="36" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
 	<skills/>
@@ -3202,7 +3202,7 @@
 	</Traits>
 	<Equipments>
 		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
-</NPCCharacter><NPCCharacter id="mongol_arulad_boorchu" name="{=mongol_arulad_boorchu_name}Bo’orchu" age="45" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="mongol_arulad_boorchu" name="{=mongol_arulad_boorchu_name}بوئورچو" age="45" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
 	<skills/>
@@ -3219,7 +3219,7 @@
 	</Traits>
 	<Equipments>
 		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
-</NPCCharacter><NPCCharacter id="mongol_suldus_chilaun" name="{=mongol_suldus_chilaun_name}Chilaun" age="38" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="mongol_suldus_chilaun" name="{=mongol_suldus_chilaun_name}چیلاون" age="38" voice="curt" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="001EAF28DE3C5A467137A8F05A0F22780603287896A82814A3AB9B0378A51E2800AF28030A2AFE8400000A000000000000000000000000000000000015542084"/></face>
 	<skills/>
@@ -3237,7 +3237,7 @@
 	<Equipments>
 		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
 </NPCCharacter>
-<NPCCharacter id="mongol_besud_jebe" name="{=mongol_besud_jebe_name}Jebe (Jirqoadai)" age="33" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+<NPCCharacter id="mongol_besud_jebe" name="{=mongol_besud_jebe_name}جبه (جیرقوادی)" age="33" voice="earnest" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="001EE80FCB2C00021E967B99BDDA67CAC37A02AEB199E63BDBEAA17A8FB6A3B400C626030C69D73D0000000000000000000000004AFC4086000000002B8C7086"/></face>
 	<skills/>
@@ -3254,7 +3254,7 @@
 	</Traits>
 	<Equipments>
 		<EquipmentSet id="mongol_lord"/><EquipmentSet id="mongol_lord_civ" civilian="true"/></Equipments>
-</NPCCharacter><NPCCharacter id="norge_harald_fairhair" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=norge_hero_norge_harald_fairhair_name}Harald Fairhair" age="43" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="norge_harald_fairhair" skill_template="SkillSet.spc_tactician_skills_ruler" name="{=norge_hero_norge_harald_fairhair_name}هارالد موی‌زیبا" age="43" voice="softspoken" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0000040812B404CAF818CDADB5DA868C59ACAD4589D0FF002A7CA5674996A7CB00FEF6030FBDFBCE000000000000000000000000000000000000000033F49004"/>
 	</face>
@@ -3288,7 +3288,7 @@
 		</EquipmentRoster>
 	</Equipments>
 </NPCCharacter>
-  <NPCCharacter id="norge_ulf_hrafnsson" skill_template="SkillSet.spc_tactician_skills" name="{=norge_hero_norge_ulf_hrafnsson_name}Ulf Hrafnsson" age="39" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord" face_mesh_cache="true">
+  <NPCCharacter id="norge_ulf_hrafnsson" skill_template="SkillSet.spc_tactician_skills" name="{=norge_hero_norge_ulf_hrafnsson_name}اولف هرافنسون" age="39" voice="earnest" default_group="Infantry" is_hero="true" culture="Culture.nordic" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0008C002800014C1578692635887345FF1AF54649A5C47476686D6677276DEE800CAA6030C998799000000000000000000000000000000000000000057846082"/>
 	</face>
