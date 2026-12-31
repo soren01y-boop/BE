@@ -2052,5 +2052,126 @@
     <string id="AIInfluence_Hosp_BlockedCourseEnd" text="دوره درمان هنوز ادامه دارد؛ پس از پایان دوره و نقاهت می‌توانید درمان تازه‌ای بخرید." />
     <string id="AIInfluence_Hosp_HoldOnly" text="درمانگر اینجا فقط می‌تواند بیماری را مهار کند؛ برای درمان کامل به بیمارستان سطح {TIER} یا گیاه دارویی به‌اندازه کافی قوی نیاز دارید." />
     <string id="AIInfluence_Hosp_HerbNoBetter" text="درمانگر اینجا از گیاه دارویی ضعیف‌تر و ارزان‌تر نیست" />
+      <string id="AIInfluence_Bld_Hospital" text="بیمارستان" />
+    <string id="AIInfluence_Bld_HospitalDesc" text="درمانگران، تخت‌های درمان و باغ گیاهان دارویی. سطح آن کیفیت درمان شهر را تعیین می‌کند و هر روز گیاهان شفابخش آماده می‌سازد." />
+    <string id="AIInfluence_Bld_Infirmary" text="درمانگاه" />
+    <string id="AIInfluence_Bld_InfirmaryDesc" text="یک درمانگر آرایشگر و چند تخت درمان. سطح آن کیفیت درمان قلعه را تعیین می‌کند و هر روز مقدار کمی گیاه دارویی آماده می‌سازد." />
+    <string id="AIInfluence_Bld_HospitalLevel" text="سطح درمان {LEVEL}، درمانگر با مهارت پزشکی {DOCTOR}.{newline}گیاه دارویی در روز: {HERBS}." />
+    <string id="AIInfluence_Hosp_CareShort" text="بدون گیاه دارویی معمولی: یک سطح پایین‌تر" />
+    <string id="AIInfluence_Hosp_HerbStock" text="{NOTE} · موجودی: {COUNT}" />
+    <string id="AIInfluence_Hosp_HerbLessThanBundle" text="کمتر از یک دسته: برای محافظت یک دسته کامل لازم است" />
+    <string id="AIInfluence_Hosp_HerbWaitTown" text="در انتظار بارگیری ({TOWN})" />
+    <string id="AIInfluence_Hosp_HerbOnlyTowns" text="فقط در شهرها و قلعه‌ها فروخته می‌شود" />
+    <string id="AIInfluence_Hosp_HerbOut" text="تمام شده · حدود {DAYS} روز دیگر می‌رسد" />
+    <string id="AIInfluence_Hosp_HerbCapital" text="فقط در پایتختی که بیمارستان سطح ۳ دارد" />
+    <string id="AIInfluence_Hosp_HerbMadeBy" text="تولید بیمارستان سطح {LEVEL}" />
+    <string id="AIInfluence_Hosp_HerbsRanOut" text="{HERB} تمام شد؛ {COUNT} نفر بدون درمان ماندند." />
+    <string id="AIInfluence_Disease_Course" text="دوره درمان" />
+    <string id="AIInfluence_Disease_CourseHolds" text="دوره‌ای که فقط بیماری را مهار می‌کند" />
+    <string id="AIInfluence_Hosp_Surgeon" text="درمانگر گروه: {NAME} · پزشکی {SKILL}" />
+    <string id="AIInfluence_Hosp_TierValue" text="{NAME} · سطح {TIER} از ۴" />
+    <string id="AIInfluence_Hosp_Tier" text="سطح {TIER}: {COUNT}" />
+    <string id="AIInfluence_Hosp_Title" text="بیمارستان: {SETTLEMENT}" />
+    <string id="AIInfluence_Hosp_TotalFor" text="مجموع برای {COUNT} نفر" />
+    <string id="AIInfluence_Hosp_Total" text="مجموع" />
+    <string id="AIInfluence_Hosp_TreatMarked" text="درمان افراد انتخاب‌شده" />
+    <string id="AIInfluence_Hosp_Treat" text="درمان" />
+    <string id="AIInfluence_Hosp_TroopsSick" text="{SICK} بیمار از {TOTAL} نفر" />
+    <string id="AIInfluence_Hosp_Troops" text="سربازان" />
+    <string id="AIInfluence_Hosp_WhatToBuy" text="چه چیزی بخرید" />
+    <string id="AIInfluence_Hosp_WhomToTreat" text="چه کسانی درمان شوند" />
+    <string id="AIInfluence_Hosp_WorstChance" text="کمترین شانس موفقیت روزانه: {PERCENT}٪" />
+    <string id="AIInfluence_Hosp_Yes" text="بله" />
+    <string id="AIInfluence_Hosp_YourParty" text="گروه شما" />
+    <string id="AIInfluence_Hosp_You" text="شما" />
+    <string id="AIInfluence_Hosp_SeasonValue" text="{SEASON} · خطر {RISK}" />
+    <string id="AIInfluence_Hosp_NoCompanions" text="همراهی در نزدیکی نیست" />
+    <string id="AIInfluence_Hosp_NoTroops" text="سربازی وجود ندارد" />
+    <string id="AIInfluence_Hosp_NoPrisoners" text="زندانی‌ای وجود ندارد" />
+    <string id="AIInfluence_Hosp_PrevShort" text="+{BONUS}٪ برای {DAYS} روز" />
+    <string id="AIInfluence_Hosp_SeasonLine" text="فصل: {SEASON} · خطر بیماری: {RISK}" />
+    <string id="AIInfluence_Item_Rose" text="گل سرخ{@Plural}گل‌های سرخ{\@}" />
+    <string id="AIInfluence_Item_Rose_Wilting" text="گل سرخ پژمرده‌شونده{@Plural}گل‌های سرخ پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_Rose_Wilted" text="گل سرخ پژمرده{@Plural}گل‌های سرخ پژمرده{\@}" />
+    <string id="AIInfluence_Item_RoseBouquet" text="دسته‌گل سرخ{@Plural}دسته‌گل‌های سرخ{\@}" />
+    <string id="AIInfluence_Item_RoseBouquet_Wilting" text="دسته‌گل سرخ پژمرده‌شونده{@Plural}دسته‌گل‌های سرخ پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_RoseBouquet_Wilted" text="دسته‌گل سرخ پژمرده{@Plural}دسته‌گل‌های سرخ پژمرده{\@}" />
+    <string id="AIInfluence_Bouquet_Make" text="بستن دسته‌گل: {COUNT} شاخه ← ۱ دسته‌گل (Shift: پنج دسته‌گل، Ctrl: هرچندتا که می‌شود)" />
+    <string id="AIInfluence_Bouquet_NotEnough" text="برای دسته‌گل به {COUNT} شاخه با تازگی یکسان نیاز دارید؛ موجودی: {HAVE}" />
+    <string id="AIInfluence_Bouquet_Button" text="دسته‌گل" />
+    <string id="AIInfluence_Item_Dandelion" text="قاصدک{@Plural}قاصدک‌ها{\@}" />
+    <string id="AIInfluence_Item_Dandelion_Wilting" text="قاصدک پژمرده‌شونده{@Plural}قاصدک‌های پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_Dandelion_Wilted" text="قاصدک پژمرده{@Plural}قاصدک‌های پژمرده{\@}" />
+    <string id="AIInfluence_Item_DandelionBouquet" text="دسته‌گل قاصدک{@Plural}دسته‌گل‌های قاصدک{\@}" />
+    <string id="AIInfluence_Item_DandelionBouquet_Wilting" text="دسته‌گل قاصدک پژمرده‌شونده{@Plural}دسته‌گل‌های قاصدک پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_DandelionBouquet_Wilted" text="دسته‌گل قاصدک پژمرده{@Plural}دسته‌گل‌های قاصدک پژمرده{\@}" />
+    <string id="AIInfluence_Item_Daisy" text="گل مینا{@Plural}گل‌های مینا{\@}" />
+    <string id="AIInfluence_Item_Daisy_Wilting" text="گل مینای پژمرده‌شونده{@Plural}گل‌های مینای پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_Daisy_Wilted" text="گل مینای پژمرده{@Plural}گل‌های مینای پژمرده{\@}" />
+    <string id="AIInfluence_Item_DaisyBouquet" text="دسته‌گل مینا{@Plural}دسته‌گل‌های مینا{\@}" />
+    <string id="AIInfluence_Item_DaisyBouquet_Wilting" text="دسته‌گل مینای پژمرده‌شونده{@Plural}دسته‌گل‌های مینای پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_DaisyBouquet_Wilted" text="دسته‌گل مینای پژمرده{@Plural}دسته‌گل‌های مینای پژمرده{\@}" />
+    <string id="AIInfluence_Item_Cornflower" text="گل گندم‌گون{@Plural}گل‌های گندم‌گون{\@}" />
+    <string id="AIInfluence_Item_Cornflower_Wilting" text="گل گندم‌گون پژمرده‌شونده{@Plural}گل‌های گندم‌گون پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_Cornflower_Wilted" text="گل گندم‌گون پژمرده{@Plural}گل‌های گندم‌گون پژمرده{\@}" />
+    <string id="AIInfluence_Item_CornflowerBouquet" text="دسته‌گل گندم‌گون{@Plural}دسته‌گل‌های گندم‌گون{\@}" />
+    <string id="AIInfluence_Item_CornflowerBouquet_Wilting" text="دسته‌گل گندم‌گون پژمرده‌شونده{@Plural}دسته‌گل‌های گندم‌گون پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_CornflowerBouquet_Wilted" text="دسته‌گل گندم‌گون پژمرده{@Plural}دسته‌گل‌های گندم‌گون پژمرده{\@}" />
+    <string id="AIInfluence_Item_Poppy" text="شقایق وحشی{@Plural}شقایق‌های وحشی{\@}" />
+    <string id="AIInfluence_Item_Poppy_Wilting" text="شقایق وحشی پژمرده‌شونده{@Plural}شقایق‌های وحشی پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_Poppy_Wilted" text="شقایق وحشی پژمرده{@Plural}شقایق‌های وحشی پژمرده{\@}" />
+    <string id="AIInfluence_Item_PoppyBouquet" text="دسته‌گل شقایق{@Plural}دسته‌گل‌های شقایق{\@}" />
+    <string id="AIInfluence_Item_PoppyBouquet_Wilting" text="دسته‌گل شقایق پژمرده‌شونده{@Plural}دسته‌گل‌های شقایق پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_PoppyBouquet_Wilted" text="دسته‌گل شقایق پژمرده{@Plural}دسته‌گل‌های شقایق پژمرده{\@}" />
+    <string id="AIInfluence_Item_Heather" text="شاخه خلنگ{@Plural}شاخه‌های خلنگ{\@}" />
+    <string id="AIInfluence_Item_Heather_Wilting" text="شاخه خلنگ پژمرده‌شونده{@Plural}شاخه‌های خلنگ پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_Heather_Wilted" text="شاخه خشک خلنگ{@Plural}شاخه‌های خشک خلنگ{\@}" />
+    <string id="AIInfluence_Item_HeatherBouquet" text="دسته خلنگ{@Plural}دسته‌های خلنگ{\@}" />
+    <string id="AIInfluence_Item_HeatherBouquet_Wilting" text="دسته خلنگ پژمرده‌شونده{@Plural}دسته‌های خلنگ پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_HeatherBouquet_Wilted" text="دسته خشک خلنگ{@Plural}دسته‌های خشک خلنگ{\@}" />
+    <string id="AIInfluence_Item_SteppeTulip" text="لاله دشتی{@Plural}لاله‌های دشتی{\@}" />
+    <string id="AIInfluence_Item_SteppeTulip_Wilting" text="لاله دشتی پژمرده‌شونده{@Plural}لاله‌های دشتی پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_SteppeTulip_Wilted" text="لاله دشتی پژمرده{@Plural}لاله‌های دشتی پژمرده{\@}" />
+    <string id="AIInfluence_Item_SteppeTulipBouquet" text="دسته‌گل لاله{@Plural}دسته‌گل‌های لاله{\@}" />
+    <string id="AIInfluence_Item_SteppeTulipBouquet_Wilting" text="دسته‌گل لاله پژمرده‌شونده{@Plural}دسته‌گل‌های لاله پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_SteppeTulipBouquet_Wilted" text="دسته‌گل لاله پژمرده{@Plural}دسته‌گل‌های لاله پژمرده{\@}" />
+    <string id="AIInfluence_Item_BlueIris" text="زنبق آبی{@Plural}زنبق‌های آبی{\@}" />
+    <string id="AIInfluence_Item_BlueIris_Wilting" text="زنبق آبی پژمرده‌شونده{@Plural}زنبق‌های آبی پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_BlueIris_Wilted" text="زنبق آبی پژمرده{@Plural}زنبق‌های آبی پژمرده{\@}" />
+    <string id="AIInfluence_Item_BlueIrisBouquet" text="دسته‌گل زنبق{@Plural}دسته‌گل‌های زنبق{\@}" />
+    <string id="AIInfluence_Item_BlueIrisBouquet_Wilting" text="دسته‌گل زنبق پژمرده‌شونده{@Plural}دسته‌گل‌های زنبق پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_BlueIrisBouquet_Wilted" text="دسته‌گل زنبق پژمرده{@Plural}دسته‌گل‌های زنبق پژمرده{\@}" />
+    <string id="AIInfluence_Item_WhiteLily" text="سوسن سفید{@Plural}سوسن‌های سفید{\@}" />
+    <string id="AIInfluence_Item_WhiteLily_Wilting" text="سوسن سفید پژمرده‌شونده{@Plural}سوسن‌های سفید پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_WhiteLily_Wilted" text="سوسن سفید پژمرده{@Plural}سوسن‌های سفید پژمرده{\@}" />
+    <string id="AIInfluence_Item_WhiteLilyBouquet" text="دسته‌گل سوسن{@Plural}دسته‌گل‌های سوسن{\@}" />
+    <string id="AIInfluence_Item_WhiteLilyBouquet_Wilting" text="دسته‌گل سوسن پژمرده‌شونده{@Plural}دسته‌گل‌های سوسن پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_WhiteLilyBouquet_Wilted" text="دسته‌گل سوسن پژمرده{@Plural}دسته‌گل‌های سوسن پژمرده{\@}" />
+    <string id="AIInfluence_Item_BlueRose" text="گل سرخ آبی{@Plural}گل‌های سرخ آبی{\@}" />
+    <string id="AIInfluence_Item_BlueRose_Wilting" text="گل سرخ آبی پژمرده‌شونده{@Plural}گل‌های سرخ آبی پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_BlueRose_Wilted" text="گل سرخ آبی پژمرده{@Plural}گل‌های سرخ آبی پژمرده{\@}" />
+    <string id="AIInfluence_Item_BlueRoseBouquet" text="دسته‌گل سرخ آبی{@Plural}دسته‌گل‌های سرخ آبی{\@}" />
+    <string id="AIInfluence_Item_BlueRoseBouquet_Wilting" text="دسته‌گل سرخ آبی پژمرده‌شونده{@Plural}دسته‌گل‌های سرخ آبی پژمرده‌شونده{\@}" />
+    <string id="AIInfluence_Item_BlueRoseBouquet_Wilted" text="دسته‌گل سرخ آبی پژمرده{@Plural}دسته‌گل‌های سرخ آبی پژمرده{\@}" />
+    <string id="AIInfluence_Category_Flowers" text="گل‌ها{@Plural}گل‌ها{\@}" />
+    <string id="AIInfluence_Pickup_Poppy" text="شقایق سرخ" />
+    <string id="AIInfluence_Pickup_Poppy_Desc" text="شقایق سرخ و درخشانی که از میان علف‌ها چیده شده؛ گلبرگ‌هایش مثل ابریشم نازک‌اند و زود می‌ریزند." />
+    <string id="AIInfluence_Pickup_Daisy" text="گل مینای صحرایی" />
+    <string id="AIInfluence_Pickup_Daisy_Desc" text="گل مینای سفید صحرایی با مرکز زرد که از میان علف‌ها چیده شده است." />
+    <string id="AIInfluence_Pickup_Buttercup" text="گل آلاله" />
+    <string id="AIInfluence_Pickup_Buttercup_Desc" text="چند گل آلاله زرد کوچک با ساقه‌های باریک که از میان علف‌ها چیده شده‌اند." />
+    <string id="AIInfluence_Pickup_Meadow" text="گل‌های چمنی" />
+    <string id="AIInfluence_Pickup_Meadow_Desc" text="مشت کوچکی از گل‌های گوناگون چمنزار؛ گل‌های آبی، سفید و زرد." />
+    <string id="AIInfluence_Pickup_Clover" text="شبدر سرخ" />
+    <string id="AIInfluence_Pickup_Clover_Desc" text="گل‌توپی گرد و سرخ‌صورتی شبدر که بوی عسل می‌دهد." />
+    <string id="AIInfluence_Pickup_Lavender" text="شاخه اسطوخودوس" />
+    <string id="AIInfluence_Pickup_Lavender_Desc" text="شاخه‌ای از اسطوخودوس بنفش‌رنگ که بویش مدت‌ها روی انگشتان می‌ماند." />
+    <string id="AIInfluence_Pickup_Garden" text="گل باغچه" />
+    <string id="AIInfluence_Pickup_Garden_Desc" text="گلی که از گلدان کسی در شهر چیده شده است؛ با دقت پرورش یافته، البته نه به دست شما." />
+    <string id="AIInfluence_Pickup_Pick" text="چیدن" />
+    <string id="AIInfluence_Pickup_Gather" text="جمع‌آوری" />
+    <string id="AIInfluence_Pickup_Key" text="{KEY} {ACTION}" />
+    <string id="AIInfluence_Pickup_NpcTook" text="{NPC_NAME} برداشت: {ITEM}" />
+    <string id="AIInfluence_NPCAction_PickUp" text="{NPC_NAME} می‌رود چیزی را بردارد... (پاسخ را بخوانید یا گوش کنید و برای ادامه کلیک کنید)" />
   </strings>
 </base>
