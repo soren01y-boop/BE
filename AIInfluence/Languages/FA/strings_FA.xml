@@ -1732,5 +1732,61 @@
     <string id="AIInfluence_LawHearthMin_Hint" text="کمترین تغییر روزانه جمعیت روستاها. قانون اصلی «حق چرا» مقدار ۰٫۲۵- می‌دهد. فقط برای راهنمایی هوش مصنوعی است." />
     <string id="AIInfluence_LawHearthMax" text="جمعیت روستاها در روز: حداکثر" />
     <string id="AIInfluence_LawHearthMax_Hint" text="بیشترین تغییر روزانه جمعیت روستاها. فقط برای راهنمایی هوش مصنوعی است." />
+      <string id="AIInfluence_LawVeterancyMax_Hint" text="بیشترین تغییر شانس تبدیل شبه‌نظامیان به سربازان کارکشته. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawConstructionMin" text="سرعت ساخت‌وساز (%): حداقل" />
+    <string id="AIInfluence_LawConstructionMin_Hint" text="کمترین تغییر سرعت ساخت‌وساز در شهرها و قلعه‌ها. قانون اصلی «منشورهای قلعه» هزینه ساخت‌وساز قلعه‌ها را ۲۰٪ کاهش می‌دهد (حدود ۲۵٪ افزایش سرعت). فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawConstructionMax" text="سرعت ساخت‌وساز (%): حداکثر" />
+    <string id="AIInfluence_LawConstructionMax_Hint" text="بیشترین تغییر سرعت ساخت‌وساز. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawInfluenceMin" text="نفوذ خاندان در روز: حداقل" />
+    <string id="AIInfluence_LawInfluenceMin_Hint" text="کمترین تغییر روزانه نفوذ خاندان. در قوانین اصلی بازی: ۱- تا ۳+ (مقدار ۳+ فقط برای خاندان فرمانرواست). فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawInfluenceMax" text="نفوذ خاندان در روز: حداکثر" />
+    <string id="AIInfluence_LawInfluenceMax_Hint" text="بیشترین تغییر روزانه نفوذ خاندان. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawPartySizeMin" text="اندازه گروه: حداقل" />
+    <string id="AIInfluence_LawPartySizeMin_Hint" text="کمترین تغییر در سقف تعداد سربازان گروه لردها. قوانین اصلی بازی ۴۰+ برای خاندان‌های بزرگ و ۶۰+ برای فرمانروا می‌دهند. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawPartySizeMax" text="اندازه گروه: حداکثر" />
+    <string id="AIInfluence_LawPartySizeMax_Hint" text="بیشترین تغییر در سقف تعداد سربازان گروه لردها. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawWagesMin" text="دستمزد سربازان (%): حداقل" />
+    <string id="AIInfluence_LawWagesMin_Hint" text="کمترین تغییر دستمزد سربازان در گروه لردها. قانون اصلی «تاج‌های جنگی» ۱۰٪+ می‌دهد. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawWagesMax" text="دستمزد سربازان (%): حداکثر" />
+    <string id="AIInfluence_LawWagesMax_Hint" text="بیشترین تغییر دستمزد سربازان. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawMoraleMin" text="روحیه گروه: حداقل" />
+    <string id="AIInfluence_LawMoraleMin_Hint" text="کمترین تغییر روحیه گروه لردها (قوانین اصلی بازی روی آن اثری ندارند؛ مهارت‌ها حدود ۵ تا ۱۵ امتیاز اضافه می‌کنند). فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawMoraleMax" text="روحیه گروه: حداکثر" />
+    <string id="AIInfluence_LawMoraleMax_Hint" text="بیشترین تغییر روحیه گروه لردها. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawRecruitMin" text="نرخ جذب سرباز تازه‌نفس (%): حداقل" />
+    <string id="AIInfluence_LawRecruitMin_Hint" text="کمترین تغییر سرعت ظاهر شدن سربازان تازه‌نفس برای اشراف. قانون اصلی «کانتون‌ها» ۲۰٪+ می‌دهد. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawRecruitMax" text="نرخ جذب سرباز تازه‌نفس (%): حداکثر" />
+    <string id="AIInfluence_LawRecruitMax_Hint" text="بیشترین تغییر سرعت ظاهر شدن سربازان تازه‌نفس. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawArmyCostMin" text="هزینه نفوذ برای تشکیل ارتش (%): حداقل" />
+    <string id="AIInfluence_LawArmyCostMin_Hint" text="کمترین تغییر هزینه نفوذ برای فراخواندن گروه‌ها به ارتش. در قوانین اصلی بازی: ۳۰٪- تا ۲۰٪+. مقدار منفی یعنی تشکیل ارتش ارزان‌تر می‌شود. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawArmyCostMax" text="هزینه نفوذ برای تشکیل ارتش (%): حداکثر" />
+    <string id="AIInfluence_LawArmyCostMax_Hint" text="بیشترین تغییر هزینه نفوذ برای تشکیل ارتش. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawEffect_Loyalty" text="وفاداری: روزانه {VALUE}" />
+    <string id="AIInfluence_LawEffect_Prosperity" text="رونق: روزانه {VALUE}" />
+    <string id="AIInfluence_LawEffect_Security" text="امنیت: روزانه {VALUE}" />
+    <string id="AIInfluence_LawEffect_Militia" text="شبه‌نظامیان: روزانه {VALUE}" />
+    <string id="AIInfluence_LawEffect_Food" text="آذوقه: روزانه {VALUE}" />
+    <string id="AIInfluence_LawEffect_Hearth" text="جمعیت روستا: روزانه {VALUE}" />
+    <string id="AIInfluence_LawEffect_Workshop" text="تولید کارگاه‌ها: {VALUE}٪" />
+    <string id="AIInfluence_LawEffect_Veterancy" text="شبه‌نظامیان کارکشته: {VALUE}٪" />
+    <string id="AIInfluence_LawEffect_Construction" text="سرعت ساخت‌وساز: {VALUE}٪" />
+    <string id="AIInfluence_LawEffect_Influence" text="نفوذ: روزانه {VALUE}" />
+    <string id="AIInfluence_LawEffect_PartySize" text="اندازه گروه: {VALUE}" />
+    <string id="AIInfluence_LawEffect_Wages" text="دستمزد سربازان: {VALUE}٪" />
+    <string id="AIInfluence_LawEffect_Morale" text="روحیه گروه: {VALUE}" />
+    <string id="AIInfluence_LawEffect_Recruitment" text="جذب سرباز تازه‌نفس: {VALUE}٪" />
+    <string id="AIInfluence_LawEffect_ArmyCost" text="هزینه نفوذ ارتش: {VALUE}٪" />
+    <string id="AIInfluence_LawTarget_Ruler" text="فقط فرمانروا" />
+    <string id="AIInfluence_LawTarget_RulerFiefs" text="املاک خاندان فرمانروا" />
+    <string id="AIInfluence_LawTarget_RulerClan" text="خاندان فرمانروا" />
+    <string id="AIInfluence_LawTarget_OtherFiefs" text="املاک خاندان‌های دیگر" />
+    <string id="AIInfluence_LawTarget_OtherClans" text="همه خاندان‌ها به‌جز خاندان فرمانروا" />
+    <string id="AIInfluence_LawTarget_Tier" text="خاندان‌های سطح {TIER} به بالا" />
+    <string id="AIInfluence_LawUnnamed" text="فرمان سلطنتی" />
+    <string id="AIInfluence_Law_Repealed" text="{SOURCE} قانون «{NAME}» را لغو می‌کند" />
+    <string id="AIInfluence_Law_Created" text="{SOURCE} قانون تازه‌ای به نام «{NAME}» وضع می‌کند" />
+    <string id="AIInfluence_Law_Enacted" text="{SOURCE} قانون «{NAME}» را می‌پذیرد" />
+    <string id="AIInfluence_Law_Pending" text="{SOURCE}: قانون در حال آماده‌سازی است..." />
+    <string id="AIInfluence_LawPolicyHint" text="این قانون با فرمان فرمانروا وضع شده است. فقط فرمانروا می‌تواند آن را با یک بیانیه دیپلماتیک لغو کند." />
   </strings>
 </base>
