@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+    <tags>
+        <tag language="English" />
+    </tags>
+    <strings>
+        <string id="CESETTINGS0085" text="تصاویر" />
+        <string id="CESETTINGS0086" text="پس‌زمینه‌های دلخواه" />
+        <string id="CESETTINGS0087" text="روشن یا خاموش کردن پس‌زمینه‌های دلخواه. (اگر پس‌زمینه‌های پیش‌فرض جایگزین شده باشند، این گزینه کمکی نمی‌کند)" />
+        <string id="CESETTINGS0088" text="تصادفی" />
+        <string id="CESETTINGS0089" text="رویدادهای مربوط به " />
+        <string id="CESETTINGS0090" text="پرچم‌های دلخواه مربوط به " />
+        <string id="CESETTINGS0091" text="فعال‌سازی پرچم‌های دلخواه" />
+        <string id="CESETTINGS0092" text="حالت توسعه‌دهنده" />
+        <string id="CESETTINGS0093" text="بارداری" />
+        <string id="CESETTINGS0094" text="تجهیزات" />
+        <string id="CESETTINGS0095" text="سایر" />
+        <string id="CESETTINGS0096" text="رویدادها" />
+        <string id="CESETTINGS0097" text="فرار" />
+        <string id="CESETTINGS0098" text="اسیر" />
+        <string id="CESETTINGS0099" text="اسیرکننده" />
+        <string id="CESETTINGS1000" text="فعال بودن رویدادهای اسیر" />
+        <string id="CESETTINGS1001" text="فعال بودن رویدادهای اسیرکننده" />
+        <string id="CESETTINGS1002" text="فاصله زمانی بین رویدادها در گروه در حال سفر" />
+        <string id="CESETTINGS1003" text="رویدادها هر چند وقت یک‌بار در یک گروه معمولی رخ بدهند؟ (فاصله بر اساس زمان بازی)" />
+        <string id="CESETTINGS1004" text="فاصله زمانی بین رویدادها در سکونتگاه" />
+        <string id="CESETTINGS1005" text="رویدادها هر چند وقت یک‌بار در سکونتگاه‌ها رخ بدهند؟ (روی روسپی‌گری هم اثر دارد؛ فاصله بر اساس زمان بازی)" />
+        <string id="CESETTINGS1006" text="فاصله زمانی بین رویدادها در گروه یک لرد" />
+        <string id="CESETTINGS1007" text="رویدادها هر چند وقت یک‌بار در گروه یک لرد رخ بدهند؟ (فاصله بر اساس زمان بازی)" />
+        <string id="CESETTINGS1008" text="فاصله زمانی بین رویدادها هنگام اسیرکننده بودن" />
+        <string id="CESETTINGS1009" text="وقتی اسیرکننده هستید، رویدادها هر چند وقت یک‌بار رخ بدهند؟ (فاصله بر اساس زمان بازی)" />
+        <string id="CESETTINGS1010" text="اعلان‌های نقشه برای رویدادها" />
+        <string id="CESETTINGS1011" text="تعیین می‌کند رویدادهای اسیرکننده و تصادفی به شکل اعلان روی نقشه نمایش داده شوند یا نه." />
+        <string id="CESETTINGS1012" text="فعال بودن رویدادهای تصادفی" />
+        <string id="CESETTINGS1013" text="رویدادهای تصادفی به اسیر بودن کسی نیاز ندارند." />
+        <string id="CESETTINGS1014" text="نسبت رویدادهای تصادفی" />
+        <string id="CESETTINGS1015" text="اگر در گروهتان اسیر داشته باشید، رویدادهای تصادفی با چه نسبتی به‌جای رویدادهای اسیرکننده رخ بدهند؟" />
+        <string id="CESETTINGS1016" text="بافت اعلان‌ها" />
+        <string id="CESETTINGS1017" text="بافت‌های پیش‌فرض اعلان‌ها با بافت‌های دلخواه جایگزین می‌شوند." />
+        <string id="CESETTINGS1018" text="تجهیزات اسیران (اسیرکننده)" />
+        <string id="CESETTINGS1019" text="قهرمانان اسیری که تجهیزاتشان گرفته شده، بعد از فرار دوباره تجهیزاتشان را پس می‌گیرند." />
+        <string id="CESETTINGS1020" text="رفتار تغییریافته فرار زندانیان" />
+        <string id="CESETTINGS1021" text="برای فرار زندانیان از رفتار تغییریافته بازی استفاده کن. اگر با مودهایی که رفتار زندانیان را تغییر می‌دهند ناسازگاری دارد، این گزینه را خاموش کن." />
+        <string id="CESETTINGS1022" text="کاهش یا افزایش سطح خاندان" />   
+        <string id="CESETTINGS1023" text="حفظ یا افزایش سطح خاندان" />   
+        <string id="CESETTINGS1024" text="انتخاب میزان شهرت" />
+        <string id="CESETTINGS1025" text="انتخاب می‌کند شهرت کاهش یا افزایش پیدا کند یا نه. می‌توان حداقل سطح فعلی خاندان را حفظ کرد، اجازه کاهش داد یا تغییر شهرت را غیرفعال کرد." />
+        <string id="CESETTINGS1026" text="رفتار پیش‌فرض بازی برای فروش خودکار اسیران" />
+        <string id="CESETTINGS1027" text="اجازه می‌دهد بازی از رفتار پیش‌فرض خودش برای فروش خودکار اسیران استفاده کند. به گزینه «رفتار تغییریافته فرار زندانیان» بستگی دارد." />
+        <string id="CESETTINGS1028" text="رویدادهای عمومی" />
+        <string id="CESETTINGS1029" text="رویدادهایی که برچسب عمومی دارند فعال باشند؟" />
+        <string id="CESETTINGS1030" text="محتوای غیرجنسی" />
+        <string id="CESETTINGS1031" text="رویدادهای غیرجنسی فعال باشند؟" />
+        <string id="CESETTINGS1032" text="محتوای جنسی" />
+        <string id="CESETTINGS1033" text="رویدادهای جنسی فعال باشند؟" />
+        <string id="CESETTINGS1034" text="رویدادهای روسپی‌گری" />
+        <string id="CESETTINGS1035" text="رویدادهای روسپی‌گری فعال باشند؟ این گزینه روی روسپی‌خانه هم اثر دارد." />
+        <string id="CESETTINGS1036" text="رویدادهای سلطه زنان" />
+        <string id="CESETTINGS1037" text="رویدادهای سلطه زنان فعال باشند؟" />
+        <string id="CESETTINGS1040" text="رویدادهای عاشقانه" />
+        <string id="CESETTINGS1041" text="رویدادهای عاشقانه فعال باشند؟" />
+        <string id="CESETTINGS1042" text="رویدادهای برده‌داری" />
+        <string id="CESETTINGS1043" text="رویدادهای برده‌داری فعال باشند؟" />
+        <string id="CESETTINGS1044" text="تجهیزات دزدیده‌شده" />
+        <string id="CESETTINGS1045" text="آیا اسیرکننده تجهیزات بازیکن را بگیرد؟" />
+        <string id="CESETTINGS1046" text="مأموریت پس‌گرفتن تجهیزات دزدیده‌شده" />
+        <string id="CESETTINGS1047" text="آیا برای پس‌گرفتن تجهیزات دزدیده‌شده مأموریتی فعال شود؟" />
+        <string id="CESETTINGS1048" text="مدت مأموریت پس‌گرفتن تجهیزات" />
+        <string id="CESETTINGS1049" text="مأموریت پس‌گرفتن تجهیزات دزدیده‌شده چقدر طول بکشد؟" />
+        <string id="CESETTINGS1050" text="شانس پیدا شدن تجهیزات دزدیده‌شده" />
+        <string id="CESETTINGS1051" text="احتمال اینکه کسی تجهیزات دزدیده‌شده‌تان را پیدا کند." />
+        <string id="CESETTINGS1052" text="شانس دریافت لباس بهتر" />
+        <string id="CESETTINGS1053" text="احتمال دریافت لباس بهتر (بر اساس فرهنگ اسیرکننده تعیین می‌شود)." />
+        <string id="CESETTINGS1054" text="شانس دریافت سلاح" />
+        <string id="CESETTINGS1055" text="احتمال اینکه یک سلاح به شما داده شود." />
+        <string id="CESETTINGS1056" text="شانس دریافت سلاح بهتر" />
+        <string id="CESETTINGS1057" text="احتمال اینکه سلاح بهتری به شما داده شود." />
+        <string id="CESETTINGS1058" text="محاسبه مهارت سلاح (بدون در نظر گرفتن شانس)" />
+        <string id="CESETTINGS1059" text="مهارت‌های یک‌دستی، دودستی و نیزه‌داری برای تعیین دریافت سلاح بهتر محاسبه می‌شوند؛ شانس در این محاسبه دخالتی ندارد." />
+        <string id="CESETTINGS1060" text="شانس دریافت سلاح دوربرد" />
+        <string id="CESETTINGS1061" text="احتمال اینکه سلاح دوربرد بهتری دریافت کنید." />
+        <string id="CESETTINGS1062" text="محاسبه سلاح دوربرد (بدون در نظر گرفتن شانس)" />
+        <string id="CESETTINGS1063" text="مهارت‌های تیراندازی با کمان، کمان زنبورکی و پرتاب برای تعیین دریافت سلاح یک‌دستی محاسبه می‌شوند؛ شانس در این محاسبه دخالتی ندارد." />
+        <string id="CESETTINGS1064" text="شانس دریافت اسب" />
+        <string id="CESETTINGS1065" text="احتمال اینکه اسبی دریافت کنید." />
+        <string id="CESETTINGS1066" text="محاسبه مهارت سواری (بدون در نظر گرفتن شانس)" />
+        <string id="CESETTINGS1067" text="مهارت سواری تعیین می‌کند اسب دریافت می‌کنید یا نه؛ شانس در این محاسبه دخالتی ندارد." />
+        <string id="CESETTINGS1068" text="شانس بارداری" />
+        <string id="CESETTINGS1069" text="احتمال باردار شدن؛ این گزینه تنظیمات چند رویداد را نادیده می‌گیرد." />
+        <string id="CESETTINGS1070" text="محاسبه جذابیت (بدون در نظر گرفتن شانس)" />
+        <string id="CESETTINGS1071" text="امتیازهای سلامت کامل، شکم‌پرستی و سرزندگی، همراه با سطح جذابیت، شانس بارداری را تعیین می‌کنند؛ شانس جداگانه نادیده گرفته می‌شود." />
+        <string id="CESETTINGS1072" text="استفاده از تعدیل‌کننده‌های بارداری" />
+        <string id="CESETTINGS1073" text="تعدیل‌کننده‌های بارداری رویدادها را علاوه بر شانس یا محاسبه فعلی اعمال کن." />
+        <string id="CESETTINGS1074" text="مدت بارداری به روز" />
+        <string id="CESETTINGS1075" text="بارداری چند روز طول بکشد؟" />
+        <string id="CESETTINGS1076" text="فعال‌سازی بارداری" />
+        <string id="CESETTINGS1077" text="اجازه می‌دهد مود باعث بارداری شود." />
+        <string id="CESETTINGS1078" text="پیام‌های بارداری" />
+        <string id="CESETTINGS1079" text="نمایش پیام‌های روزانه بارداری توسط Captivity Events." />
+        <string id="CESETTINGS1080" text="زمان شروع شکار پس از بارگذاری مأموریت" />
+        <string id="CESETTINGS1081" text="چند ثانیه تا شروع شکار صبر شود؟" />
+        <string id="CESETTINGS1082" text="حداکثر تعداد زندانیانی که برای شکار ظاهر می‌شوند" />
+        <string id="CESETTINGS1083" text="تعداد زندانیانی که برای شکار ظاهر می‌شوند" />
+        <string id="CESETTINGS1084" text="حداقل شهرت (در حالت کاهش یا افزایش سطح خاندان)" />
+        <string id="CESETTINGS1085" text="شهرت فقط تا این مقدار می‌تواند کاهش پیدا کند. این گزینه زمانی فعال است که انتخاب سطح خاندان روی کاهش یا افزایش باشد." />
+        <string id="CESETTINGS1086" text="غیرفعال کردن تغییرات قهرمان از طریق Harmony (سازگاری)" />
+        <string id="CESETTINGS1087" text="برای سازگاری با مودهایی که وضعیت همسر قهرمانان را تغییر می‌دهند، Harmony را غیرفعال می‌کند (باعث می‌شود همسران سابق ظاهر شوند)." />
+        <string id="CESETTINGS1088" text="فعال‌سازی گزارش‌گیری (باعث کند شدن بازی می‌شود)" />
+        <string id="CESETTINGS1089" text="ثبت رویدادها (حالت اشکال‌زدایی)" />
+        <string id="CESETTINGS1090" text="لباس" />
+        <string id="CESETTINGS1091" text="سلاح‌ها" />
+        <string id="CESETTINGS1092" text="اسب" />
+        <string id="CESETTINGS1093" text="مأموریت" /> 
+        <string id="CESETTINGS1094" text="اجازه فرار هنگام شکار" /> 
+        <string id="CESETTINGS1095" text="اگر زندانیان در جریان شکار کشته یا زخمی نشوند، می‌توانند فرار کنند." /> 
+        <string id="CESETTINGS1096" text="گفت‌وگوی زندانی" />
+        <string id="CESETTINGS1097" text="منوی پیش‌فرض گفت‌وگو با زندانی را جایگزین می‌کند." />
+        <string id="CESETTINGS1098" text="شانس روزانه فرار قهرمان زندانی (گروه)" />
+        <string id="CESETTINGS1099" text="شانس روزانه فرار قهرمان زندانی از گروه بازیکن" />
+        <string id="CESETTINGS1100" text="شانس روزانه فرار قهرمان زندانی (سکونتگاه)" />
+        <string id="CESETTINGS1101" text="شانس روزانه فرار قهرمان زندانی از سکونتگاه‌های بازیکن" />
+        <string id="CESETTINGS1102" text="شانس روزانه فرار قهرمان زندانی (سایر)" />
+        <string id="CESETTINGS1103" text="شانس روزانه فرار قهرمان زندانی از منابع غیر وابسته به بازیکن" />
+        <string id="CESETTINGS1104" text="شانس فرار زندانی عادی (گروه)" />
+        <string id="CESETTINGS1105" text="شانس فرار زندانی عادی از گروه بازیکن؛ فقط وقتی فعال است که تعداد زندانیان از حد مجاز بیشتر باشد." />
+        <string id="CESETTINGS1106" text="شانس فرار زندانی عادی (سکونتگاه)" />
+        <string id="CESETTINGS1107" text="شانس فرار زندانی عادی از سکونتگاه‌های بازیکن؛ فقط وقتی فعال است که تعداد زندانیان از حد مجاز بیشتر باشد." />
+        <string id="CESETTINGS1108" text="شانس فرار زندانی عادی (سایر)" />
+        <string id="CESETTINGS1109" text="شانس فرار زندانی عادی از منابع غیر وابسته به بازیکن؛ فقط وقتی فعال است که تعداد زندانیان از حد مجاز بیشتر باشد." />
+        <string id="CESETTINGS1110" text="سامانه پیش‌فرض بازی برای زندانیان مازاد" />
+        <string id="CESETTINGS1111" text="رفتار پیش‌فرض بازی را برای زندانیان بیش از حد مجاز فعال می‌کند؛ شانس فرار ساعتی بر اساس احتمال پیش‌فرض ۱۰٪ یا بیشتر محاسبه می‌شود." />
+        <string id="CESETTINGS1112" text="تغییر لباس زندانیان روسپی‌خانه (قهرمانان)" />
+        <string id="CESETTINGS1113" text="لباس زندانیان روسپی‌خانه را با فرهنگ سکونتگاه هماهنگ می‌کند." />
+        <string id="CESETTINGS1114" text="برای بازیکن غیرفعال" />
+        <string id="CESETTINGS1115" text="خاموش" />
+        <string id="CESETTINGS1116" text="روشن" />
+        <string id="CESETTINGS1117" text="همه" />
+        <string id="CESETTINGS1118" text="زن" />
+        <string id="CESETTINGS1119" text="مرد" />
+        <string id="CESETTINGS1120" text="جنسیت زندانیان مجاز در روسپی‌خانه" />
+        <string id="CESETTINGS1121" text="تعیین می‌کند زندانیان با چه جنسیتی اجازه ورود به روسپی‌خانه را دارند." />
+        <string id="CESETTINGS1122" text="سایر رویدادها" />
+        <string id="CESETTINGS1123" text="رویداد" />
+        <string id="CESETTINGS1124" text="فاصله زمانی دلخواه رویداد" />
+        <string id="CESETTINGS1125" text="تصویر دلخواه رویداد" />
+        <string id="CESETTINGS1126" text="پیش‌فرض: " />
+        <string id="CESETTINGS1127" text="شکار" />
+        <string id="CESETTINGS1128" text="روسپی‌خانه" />
+        <string id="CESETTINGS1129" text="اعلان‌ها" />
+
+        <string id="CESETTINGS1130" text="عادی" />
+        <string id="CESETTINGS1131" text="قهرمان" />
+        <string id="CESETTINGS1132" text="فرار زندانی (گروه)" />
+        <string id="CESETTINGS1133" text="فرار زندانی (سکونتگاه)" />
+        <string id="CESETTINGS1134" text="فرار زندانی (سایر)" />
+        <string id="CESETTINGS1135" text="شانس فرار زندانی" />
+        <string id="CESETTINGS1136" text="جایگزینی شانس فرار پیش‌فرض" />
+        <string id="CESETTINGS1137" text="شانس فرار بین ۰ تا ۱۰۰" />
+        <string id="CESETTINGS1138" text="شانس فرار زندانی عادی (روسپی‌خانه)" />
+        <string id="CESETTINGS1139" text="شانس فرار قهرمان زندانی (روسپی‌خانه)" />
+        <string id="CESETTINGS1140" text="رویدادهای اسیر مربوط به زمانی هستند که بازیکن خودش اسیر شده است." />
+        <string id="CESETTINGS1141" text="رویدادهای اسیرکننده زمانی رخ می‌دهند که بازیکن در حالی که اسیرانی همراه دارد، فرماندهی یک گروه را بر عهده دارد." />
+
+        <string id="CESETTINGS1142" text="تعداد تصاویر پیش‌بارگذاری‌شده" />
+        <string id="CESETTINGS1143" text="چند تصویر پیش‌بارگذاری شود؟ (مصرف حافظه را افزایش می‌دهد)" />
+        <string id="CESETTINGS1144" text="فعال‌سازی حوادث" />
+        <string id="CESETTINGS1145" text="همه حوادث، از جمله حوادث پیش‌فرض بازی را فعال یا غیرفعال می‌کند." />
+    </strings>
+</base>
