@@ -2224,5 +2224,112 @@
     <string id="AIInfluence_WantedRange_Hint" text="بیشترین فاصله‌ای که نگهبان می‌تواند بازیکن تحت تعقیب را بشناسد. شرایط دید در فاصله نزدیک هم محاسبه می‌شود. پیش‌فرض: ۸ متر." />
     <string id="AIInfluence_WantedTime" text="مدت لازم برای شناسایی (ثانیه)" />
     <string id="AIInfluence_WantedTime_Hint" text="حداقل زمانی که نگهبان باید در شرایط دید مناسب شما را زیر نظر داشته باشد. در شرایط دید نامناسب، زمان بیشتری لازم است. اگر از دید خارج شوید، سوءظن کاهش می‌یابد. پیش‌فرض: ۲ ثانیه." />
+      <string id="AIInfluence_ClearAllNPCEvents" text="پاک کردن همه رویدادهای NPCها" />
+    <string id="AIInfluence_ClearAllNPCEvents_Hint" text="همه رویدادهای NPCها (RecentEvents) را در کارزار فعلی پاک می‌کند. تاریخچه رویدادها حذف می‌شود، اما داده‌های گفت‌وگو و زمینه شخصیت‌ها باقی می‌مانند." />
+    <string id="AIInfluence_LoadAllNPCs" text="بارگذاری همه NPCها در حافظه" />
+    <string id="AIInfluence_LoadAllNPCs_Hint" text="همه زمینه‌های NPCها را از فایل‌های JSON به حافظه بازی بارگذاری می‌کند. برای بازیابی داده‌ها پس از خرابی یا به‌روزرسانی اجباری زمینه‌ها مفید است." />
+    <string id="AIInfluence_EraseSpecificNPC" text="پاک کردن یک NPC مشخص" />
+    <string id="AIInfluence_EraseSpecificNPC_Hint" text="پنجره‌ای باز می‌کند تا یک NPC را انتخاب و داده‌هایش را برای همیشه از حافظه و فایل‌های ذخیره‌شده حذف کنید. این کار برگشت‌پذیر نیست!" />
+    <string id="AIInfluence_EnableDeadNPCCleanup" text="فعال‌سازی پاک‌سازی NPCهای مرده" />
+    <string id="AIInfluence_EnableDeadNPCCleanup_Hint" text="داده‌های NPCهای مرده را خودکار از حافظه حذف و فایل‌های JSON آن‌ها را پاک می‌کند. اگر خاموش باشد، داده‌های NPCهای مرده حفظ می‌شوند. این کار سامانه را مرتب نگه می‌دارد و از پر شدن حافظه جلوگیری می‌کند." />
+    <string id="AIInfluence_MinPositiveRelationChange" text="حداقل افزایش رابطه" />
+    <string id="AIInfluence_MinPositiveRelationChange_Hint" text="حداقل افزایش رابطه پس از تعامل موفق با NPC." />
+    <string id="AIInfluence_MaxPositiveRelationChange" text="حداکثر افزایش رابطه" />
+    <string id="AIInfluence_MaxPositiveRelationChange_Hint" text="حداکثر افزایش رابطه پس از تعامل موفق با NPC." />
+    <string id="AIInfluence_MinNegativeRelationChange" text="حداقل کاهش رابطه" />
+    <string id="AIInfluence_MinNegativeRelationChange_Hint" text="حداقل کاهش رابطه پس از تعامل ناموفق با NPC." />
+    <string id="AIInfluence_MaxNegativeRelationChange" text="حداکثر کاهش رابطه" />
+    <string id="AIInfluence_MaxNegativeRelationChange_Hint" text="حداکثر کاهش رابطه پس از تعامل ناموفق با NPC." />
+    <string id="AIInfluence_Group_AIBackend" text="بک‌اند هوش مصنوعی" />
+    <string id="AIInfluence_AIBackend" text="بک‌اند هوش مصنوعی" />
+    <string id="AIInfluence_AIBackend_Hint" text="بک‌اند هوش مصنوعی مورد استفاده در مود را انتخاب کنید." />
+    <string id="AIInfluence_EnableStreamingResponses" text="پاسخ‌های جریانی هوش مصنوعی" />
+    <string id="AIInfluence_EnableStreamingResponses_Hint" text="پاسخ هوش مصنوعی را هم‌زمان با نوشتن آن بخوانید، نه پس از رسیدن آخرین نویسه. در گفت‌وگوهای گروهی NPCها در مأموریت، جمله به بخش‌های کوچک و جمله‌به‌جمله پخش می‌شود؛ بنابراین کلمات اول زودتر شنیده می‌شوند. اگر خاموش باشد، NPC پس از دریافت پاسخ، تمام جمله را یک‌جا می‌گوید. در پنجره گفت‌وگو، پاسخ همیشه کامل پخش می‌شود. اگر بک‌اند از انتقال جریانی پشتیبانی نکند، جمله باز هم یک‌جا پخش خواهد شد." />
+    <string id="AIInfluence_Player2Temperature" text="دمای مدل Player2" />
+    <string id="AIInfluence_Player2Temperature_Hint" text="دمای نمونه‌گیری مدل زبانی برای تکمیل چت در Player2؛ مقدار ۰ یعنی پاسخ قابل‌پیش‌بینی و مقدار ۲ یعنی خلاقانه. گام تغییر: ۰٫۱." />
+    <string id="AIInfluence_Group_Player2Models" text="مدل‌ها بر اساس وظیفه" />
+    <string id="AIInfluence_RefreshPlayer2Models" text="به‌روزرسانی فهرست مدل‌های Player2" />
+    <string id="AIInfluence_RefreshPlayer2Models_Button" text="به‌روزرسانی مدل‌ها" />
+    <string id="AIInfluence_RefreshPlayer2Models_Hint" text="فهرست مدل‌های در دسترس را از Player2 برای همه فهرست‌های زیر دریافت می‌کند. Player2 باید در حال اجرا باشد. پس از بارگذاری، تنظیمات مود را ببندید و دوباره باز کنید تا فهرست‌های به‌روز را ببینید." />
+    <string id="AIInfluence_Player2Model" text="قهرمانان" />
+    <string id="AIInfluence_Player2Model_Hint" text="مدل Player2 برای قهرمانان: لردها، بانوان، همراهان و بزرگان؛ هم در پنجره گفت‌وگو و هم در صحنه‌ها. قهرمانان پرامپت کامل دریافت می‌کنند. گزینه «(پیش‌فرض برنامه Player2)» مدل مشخصی انتخاب نمی‌کند؛ برنامه Player2 تصمیم می‌گیرد. انتخاب مدل را همیشه می‌توان در خود برنامه Player2 تغییر داد." />
+    <string id="AIInfluence_Player2ModelTownsfolk" text="غیرقهرمانان نزدیک بازیکن" />
+    <string id="AIInfluence_Player2ModelTownsfolk_Hint" text="مدل Player2 برای افراد غیرقهرمان (روستاییان، شهروندان، نگهبانان، سربازان و گروه‌های بدون قهرمان) در نزدیکی بازیکن؛ وقتی با بازیکن در صحنه، با صدا یا در پنجره گفت‌وگو صحبت می‌کنند یا آن‌قدر نزدیک‌اند که بازیکن گفت‌وگویشان را می‌شنود. پرامپت آن‌ها از پرامپت قهرمانان کوتاه‌تر است و قوانین یکسانی دارند؛ بنابراین استفاده از یک مدل برای همه باعث می‌شود این قوانین در حافظه موقت مدل باقی بمانند. پیش‌فرض: Gemini 3.1 Flash Lite. گزینه «(پیش‌فرض برنامه Player2)» انتخاب مدل را به خود برنامه واگذار می‌کند." />
+    <string id="AIInfluence_Player2ModelBackgroundTalk" text="غیرقهرمانان دور از بازیکن" />
+    <string id="AIInfluence_Player2ModelBackgroundTalk_Hint" text="مدل Player2 برای گفت‌وگوی غیرقهرمانان با یکدیگر در فاصله‌ای که بازیکن صدایشان را نمی‌شنود (جمله‌هایشان پخش صوتی نمی‌شود). تعداد این جمله‌ها زیاد است و کسی آن‌ها را نمی‌شنود؛ بنابراین مدلی ارزان‌تر و سریع‌تر مناسب است. پیش‌فرض: DeepSeek V4.1 Flash. گزینه «(پیش‌فرض برنامه Player2)» انتخاب مدل را به خود برنامه واگذار می‌کند." />
+    <string id="AIInfluence_Player2ModelDynamicEvents" text="رویدادها" />
+    <string id="AIInfluence_Player2ModelDynamicEvents_Hint" text="مدل Player2 برای رویدادهای پویای جهان و صدور حکم صاحب سکونتگاه پس از درگیری یا بازداشت. فقط وقتی کار می‌کند که «بک‌اند هوش مصنوعی برای رویدادها» روی Player2 باشد. گزینه «(پیش‌فرض برنامه Player2)» انتخاب مدل را به خود برنامه واگذار می‌کند." />
+    <string id="AIInfluence_Player2ModelUniqueCharacters" text="شخصیت‌های منحصربه‌فرد" />
+    <string id="AIInfluence_Player2ModelUniqueCharacters_Hint" text="مدل Player2 که شخصیت‌های منحصربه‌فرد هوش مصنوعی را می‌سازد. فقط وقتی کار می‌کند که «بک‌اند هوش مصنوعی برای شخصیت‌های منحصربه‌فرد» روی Player2 باشد. گزینه «(پیش‌فرض برنامه Player2)» انتخاب مدل را به خود برنامه واگذار می‌کند." />
+    <string id="AIInfluence_Player2ModelDiplomacy" text="دیپلماسی" />
+    <string id="AIInfluence_Player2ModelDiplomacy_Hint" text="مدل Player2 برای دیپلماسی: بیانیه فرمانروایان، بررسی بیانیه‌های بازیکن و قوانین پادشاهی‌ها. فقط وقتی کار می‌کند که «بک‌اند هوش مصنوعی برای دیپلماسی» روی Player2 باشد. گزینه «(پیش‌فرض برنامه Player2)» انتخاب مدل را به خود برنامه واگذار می‌کند." />
+    <string id="AIInfluence_Player2ModelBattleTactics" text="تاکتیک‌های نبرد" />
+    <string id="AIInfluence_Player2ModelBattleTactics_Hint" text="مدل Player2 برای تاکتیک‌های نبرد. فقط وقتی کار می‌کند که «بک‌اند هوش مصنوعی برای تاکتیک‌های رزمی» روی Player2 باشد. گزینه «(پیش‌فرض برنامه Player2)» انتخاب مدل را به خود برنامه واگذار می‌کند." />
+    <string id="AIInfluence_Player2ModelMemoryBook" text="دفتر خاطرات" />
+    <string id="AIInfluence_Player2ModelMemoryBook_Hint" text="مدل Player2 که خاطرات دفتر خاطرات را می‌نویسد. فقط وقتی کار می‌کند که «بک‌اند هوش مصنوعی برای دفتر خاطرات» روی Player2 باشد. گزینه «(پیش‌فرض برنامه Player2)» انتخاب مدل را به خود برنامه واگذار می‌کند." />
+    <string id="AIInfluence_Player2ModelLetters" text="نامه‌های NPCها" />
+    <string id="AIInfluence_Player2ModelLetters_Hint" text="مدل Player2 برای نامه‌هایی که NPCها با پیک می‌فرستند و پاسخ آن‌ها به نامه‌های شما. گزینه «(پیش‌فرض برنامه Player2)» انتخاب مدل را به خود برنامه واگذار می‌کند." />
+    <string id="AIInfluence_Player2ModelInitiative" text="ابتکار عمل NPC" />
+    <string id="AIInfluence_Player2ModelInitiative_Hint" text="مدل Player2 برای ابتکار عمل NPCها: لرد خودش تصمیم می‌گیرد روی نقشه به شما نزدیک شود؛ چه دوستانه و چه خصمانه. گزینه «(پیش‌فرض برنامه Player2)» انتخاب مدل را به خود برنامه واگذار می‌کند." />
+    <string id="AIInfluence_Player2ModelSceneFights" text="درگیری‌های خیابانی" />
+    <string id="AIInfluence_P2_BackendCheckTimerStarted" text="[P2_TRACKER] زمان‌سنج بررسی بک‌اند به‌صورت سراسری آغاز شد." />
+    <string id="AIInfluence_P2_BackendAutoReverted" text="بک‌اند به‌طور خودکار به Player2 بازگردانده شد (شرط‌ها: {HOURS_PLAYED}/۲ ساعت، {INTERACTIONS}/۳۰ تعامل)." />
+    <string id="AIInfluence_P2_BackendLocked" text="تغییر بک‌اند Player2 قفل شده است!\n\nپیشرفت فعلی:\n- زمان بازی: {HOURS_PLAYED}/۲٫۰ ساعت (باقی‌مانده: {HOURS_REMAINING} ساعت)\n- تعامل‌ها: {INTERACTIONS}/۳۰ (باقی‌مانده: {INTERACTIONS_REMAINING})\n\nبرای باز شدن قفل بک‌اندهای دیگر، باید هر دو شرط را برآورده کنید.\n\nآمار هر روز در نیمه‌شب بازنشانی می‌شود." />
+    <string id="AIInfluence_P2_BackendLockedTitle" text="بک‌اند قفل شده است" />
+    <string id="AIInfluence_P2_BackendLockedAcknowledge" text="باشه" />
+    <string id="AIInfluence_P2_RequirementsNotMet" text="بک‌اند روی Player2 تنظیم شد. شرط‌ها: {HOURS_PLAYED}/۲ ساعت، {INTERACTIONS}/۳۰ تعامل." />
+    <string id="AIInfluence_P2_DailyReset" text="روز تازه‌ای آغاز شد! آمار بازنشانی شد.\n\nبک‌اند به‌اجبار روی Player2 تنظیم شد.\n\nشرط‌های روزانه برای باز شدن قفل بک‌اندهای دیگر:\n- ۲ ساعت بازی کنید\n- ۳۰ تعامل با هوش مصنوعی انجام دهید\n\nآمار هر روز در نیمه‌شب بازنشانی می‌شود." />
+    <string id="AIInfluence_P2_DailyResetTitle" text="بازنشانی روزانه" />
+    <string id="AIInfluence_P2_DailyResetAcknowledge" text="باشه" />
+    <string id="AIInfluence_P2_UnlockMessage" text="تبریک! همه شرط‌های Player2 را برآورده کردید!\n\nزمان بازی: {HOURS_PLAYED} ساعت (موردنیاز: ۲٫۰ ساعت)\nتعامل‌ها: {INTERACTIONS} (موردنیاز: ۳۰)\n\nحالا می‌توانید در تنظیمات مود، بک‌اند را به هر گزینه دیگری تغییر دهید.\n\nتوجه: آمار هر روز در نیمه‌شب بازنشانی می‌شود و بک‌اند دوباره روی Player2 قفل خواهد شد." />
+    <string id="AIInfluence_P2_UnlockTitle" text="قفل بک‌اند باز شد!" />
+    <string id="AIInfluence_P2_UnlockAcknowledge" text="عالیه!" />
+    <string id="AIInfluence_P2_DataSaveError" text="خطا هنگام ذخیره داده‌های Player2: {ERROR}" />
+    <string id="AIInfluence_AllianceSystemDisabled" text="سامانه اتحادها غیرفعال است. برای استفاده از اتحادها، دیپلماسی را در تنظیمات مود فعال کنید." />
+    <string id="AIInfluence_MercenaryHire_ClanTierTooLow" text="{NPC_NAME} می‌خواست شما را به‌عنوان مزدور استخدام کند، اما سطح خاندان شما خیلی پایین است (سطح موردنیاز: {TIER})." />
+    <string id="AIInfluence_MercenaryHire_AlreadyVassal" text="{NPC_NAME} می‌خواست شما را به‌عنوان مزدور استخدام کند، اما شما از قبل تابع پادشاهی دیگری هستید." />
+    <string id="AIInfluence_MercenaryJoinFailed" text="پیوستن به‌عنوان مزدور به‌دلیل خطای فنی انجام نشد." />
+    <string id="AIInfluence_VassalOffer_ClanTierTooLow" text="{NPC_NAME} می‌خواست شما را تابع خود کند، اما سطح خاندان شما خیلی پایین است (سطح موردنیاز: {TIER})." />
+    <string id="AIInfluence_VassalOffer_DefectProposal" text="{NPC_NAME} از شما می‌خواهد به پادشاهی خود خیانت کنید و تابع {KINGDOM} شوید! این تصمیم مهمی است. دلیل: {REASON}" />
+    <string id="AIInfluence_VassalJoinFailed" text="پذیرفتن تابعیت به‌دلیل خطای فنی انجام نشد." />
+    <string id="AIInfluence_MercenaryDismiss_NotOurMercenary" text="{NPC_NAME} تلاش کرد خدمت مزدوری شما را پایان دهد، اما شما مزدور آن‌ها نیستید." />
+    <string id="AIInfluence_MercenaryLeaveFailed" text="ترک خدمت مزدوری به‌دلیل خطای فنی انجام نشد." />
+    <string id="AIInfluence_VassalDismiss_NotOurVassal" text="{NPC_NAME} تلاش کرد شما را از سوگند تابعیت آزاد کند، اما شما تابع آن‌ها نیستید." />
+    <string id="AIInfluence_VassalLeaveFailed" text="پایان دادن به تابعیت به‌دلیل خطای فنی انجام نشد." />
+    <string id="AIInfluence_JoinClan_NotEligible" text="{NPC_NAME} تلاش کرد به خاندان شما بپیوندد، اما شرایط لازم را ندارد (باید لرد باشد و مزدور نباشد)." />
+    <string id="AIInfluence_JoinClanFailed" text="پیوستن به خاندان شما به‌دلیل خطای فنی انجام نشد." />
+    <string id="AIInfluence_JoinKingdom_PlayerNotLeader" text="{NPC_NAME} می‌خواست به پادشاهی شما بپیوندد، اما شما فرمانروای پادشاهی نیستید." />
+    <string id="AIInfluence_JoinKingdom_NotClanLeader" text="{NPC_NAME} رئیس خاندان نیست و نمی‌تواند خاندانش را به پادشاهی شما ملحق کند." />
+    <string id="AIInfluence_JoinKingdom_IsKingdomLeader" text="{NPC_NAME} فرمانروای یک پادشاهی است و نمی‌تواند به‌عنوان تابع به پادشاهی شما بپیوندد." />
+    <string id="AIInfluence_JoinKingdomFailed" text="پیوستن به پادشاهی شما به‌دلیل خطای فنی انجام نشد." />
+    <string id="AIInfluence_HireMercClan_PlayerNotLeader" text="{NPC_NAME} می‌خواست پیشنهاد مزدوری شما را بپذیرد، اما شما فرمانروای پادشاهی نیستید." />
+    <string id="AIInfluence_HireMercClan_NotClanLeader" text="{NPC_NAME} رئیس خاندان نیست و نمی‌توان خاندانش را به‌عنوان مزدور استخدام کرد." />
+    <string id="AIInfluence_HireMercClan_IsKingdomLeader" text="{NPC_NAME} فرمانروای یک پادشاهی است و نمی‌توان او را به‌عنوان مزدور استخدام کرد." />
+    <string id="AIInfluence_HireMercClan_NotMinorFaction" text="خاندان {NPC_NAME} یک خاندان مزدور نیست (باید عضو یک جناح کوچک باشد)." />
+    <string id="AIInfluence_HireMercenariesFailed" text="استخدام مزدوران به‌دلیل خطای فنی انجام نشد." />
+    <string id="AIInfluence_KickFromClan_NotCompanion" text="{NPC_NAME} تلاش کرد خاندان شما را ترک کند، اما همراه شما نیست." />
+    <string id="AIInfluence_LeaveClan_LeaderMustKick" text="رئیس خاندان نمی‌تواند با leave_clan خارج شود؛ برای اخراج همراه از kick_clan استفاده کنید." />
+    <string id="AIInfluence_LeaveClanFailed" text="ترک خاندان به‌دلیل خطای فنی انجام نشد." />
+    <string id="AIInfluence_KickClan_NotClanLeader" text="فقط رئیس خاندان می‌تواند همراهان را از خاندان خودش بیرون کند." />
+    <string id="AIInfluence_KickClan_MissingTarget" text="اخراج انجام نشد: شناسه target_hero برای همراه موردنظر مشخص نشده است." />
+    <string id="AIInfluence_KickClan_TargetNotCompanion" text="{LEADER} تلاش کرد {TARGET} را از خاندان {CLAN} بیرون کند، اما او همراه این خاندان نیست." />
+    <string id="AIInfluence_KickClanFailed" text="اخراج از خاندان به‌دلیل خطای فنی انجام نشد." />
+    <string id="AIInfluence_DismissNPCMerc_PlayerNotLeader" text="{NPC_NAME} می‌خواست خدمت مزدوری را ترک کند، اما شما فرمانروای پادشاهی نیستید." />
+    <string id="AIInfluence_DismissNPCMerc_NotOurMercenary" text="خاندان {NPC_NAME} در پادشاهی شما مزدور نیست." />
+    <string id="AIInfluence_ReleaseNPCVassal_PlayerNotLeader" text="{NPC_NAME} می‌خواست تابعیت را ترک کند، اما شما فرمانروای پادشاهی نیستید." />
+    <string id="AIInfluence_ReleaseNPCVassal_NotOurVassal" text="خاندان {NPC_NAME} تابع شما نیست." />
+    <string id="AIInfluence_SimpleDefendersArrived" text="مدافعان محلی برای کمک از راه رسیدند!" />
+    <string id="AIInfluence_MilitiaArrived" text="شبه‌نظامیان برای کمک از راه رسیدند!" />
+    <string id="AIInfluence_GuardsArrived" text="گارد ویژه برای دفاع از سکونتگاه از راه رسید!" />
+    <string id="AIInfluence_NPCInitiativeMapBaseChance" text="شانس پایه نزدیک شدن روی نقشه (%)" />
+    <string id="AIInfluence_NPCInitiativeMapBaseChance_Hint" text="شانس پایه اینکه یک لرد قابل مشاهده روی نقشه جهان تصمیم بگیرد به بازیکن نزدیک شود (هر ۵ ساعت بررسی می‌شود). پیش‌فرض: ۲٪." />
+    <string id="AIInfluence_EnableNPCMapInitiative" text="فعال‌سازی ابتکار عمل NPC روی نقشه" />
+    <string id="AIInfluence_EnableNPCMapInitiative_Hint" text="به لردها اجازه می‌دهد روی نقشه جهان به بازیکن نزدیک شوند؛ چه دوستانه و چه خصمانه." />
+    <string id="AIInfluence_EnableHostileInitiative" text="فعال‌سازی ابتکار عمل خصمانه" />
+    <string id="AIInfluence_EnableHostileInitiative_Hint" text="به لردهای دشمن اجازه می‌دهد وقتی روی نقشه بازیکن را تعقیب و به او می‌رسند، خودشان گفت‌وگو را آغاز کنند." />
+    <string id="AIInfluence_HostileInitiativeCooldown" text="فاصله انتظار میان برخوردهای خصمانه (روز)" />
+    <string id="AIInfluence_HostileInitiativeCooldown_Hint" text="این فاصله انتظار برای لردهای دشمن و گروه‌های بدون لرد مشترک است. تا وقتی این زمان تمام نشده، منوی معمول برخورد باز می‌شود و پاسخ خودکار هوش مصنوعی نمایش داده نمی‌شود." />
+    <string id="AIInfluence_HostileInitiativeHeroless" text="گروه‌های بدون لرد هم اول صحبت کنند" />
+    <string id="AIInfluence_HostileInitiativeHeroless_Hint" text="اگر خاموش باشد، گروه‌های دشمن بدون لرد (راهزنان، گشت‌ها، کاروان‌ها و روستاییان) دیگر هنگام رسیدن به بازیکن گفت‌وگوی هوش مصنوعی را آغاز نمی‌کنند و منوی معمول برخورد بازی باز می‌شود. روی لردهای دشمن اثری ندارد." />
   </strings>
 </base>
