@@ -1670,5 +1670,67 @@
     <string id="AIInfluence_EnableBattleTactics_Hint" text="کلید اصلی این بخش. رهبران نبرد برای فرماندهی نیروها از مدل زبانی بزرگ (LLM) استفاده می‌کنند. بازیکن تا وقتی زنده است با Alt+B فرمان می‌دهد؛ اگر کشته شود، همراه هوش مصنوعی فرماندهی را بر عهده می‌گیرد. رهبر دشمن همیشه از هوش مصنوعی استفاده می‌کند. برای محاصره‌ها و نبردهای داخل سکونتگاه (Settlement Combat) اعمال نمی‌شود." />
     <string id="AIInfluence_BattleTacticsAIBackend" text="بک‌اند هوش مصنوعی برای تاکتیک‌های رزمی" />
     <string id="AIInfluence_BattleTacticsAIBackend_Hint" text="انتخاب کنید کدام بک‌اند هوش مصنوعی فرمان‌های رزمی را صادر و دستورهای بازیکن را تفسیر کند. ممکن است با بک‌اند گفت‌وگوها متفاوت باشد. در Player2، مدل از مسیر «اتصال به هوش مصنوعی ← Player2 ← مدل‌ها بر اساس وظیفه» انتخاب می‌شود." />
+      <string id="AIInfluence_BattleTacticsInterval" text="فاصله تصمیم‌گیری هوش مصنوعی (ثانیه)" />
+    <string id="AIInfluence_BattleTacticsInterval_Hint" text="فاصله زمانی تصمیم‌های برنامه‌ریزی‌شده: ۳۰ تا ۳۰۰ ثانیه، پیش‌فرض ۱۲۰ ثانیه، با در نظر گرفتن صف درخواست‌های مشترک. تغییرات نبرد و فرمان‌های فرماندهان متحد باعث بررسی زودتر می‌شوند: برای هر افسر حداکثر هر ۱۵ ثانیه یک‌بار، با فاصله ۲ ثانیه میان ارسال‌ها و حداکثر دو درخواست هم‌زمان." />
+    <string id="AIInfluence_BattleTacticsPlayerInput" text="اجازه ورود فرمان متنی توسط بازیکن" />
+    <string id="AIInfluence_BattleTacticsPlayerInput_Hint" text="به بازیکن اجازه می‌دهد هنگام نبرد با زبان طبیعی فرمان وارد کند (Alt+B). هوش مصنوعی فرمان را تفسیر می‌کند و به آرایش‌های نظامی شما دستور می‌دهد." />
+    <string id="AIInfluence_BattleTacticsAllyCommanders" text="فرماندهان هوش مصنوعی برای آرایش‌ها (متحدان)" />
+    <string id="AIInfluence_BattleTacticsAllyCommanders_Hint" text="کاپیتان‌های منصوب‌شده فقط آرایش خودشان را به‌طور مستقل کنترل می‌کنند. فرمان مستقیم بازیکن تا ۳۰ ثانیه اولویت دارد؛ کنترل دستی تا زمان واگذاری فرماندهی حفظ می‌شود. برای هر کاپیتان درخواست هوش مصنوعی جداگانه ایجاد می‌شود." />
+    <string id="AIInfluence_BattleTacticsEnemyCommanders" text="فرماندهان هوش مصنوعی برای آرایش‌ها (دشمنان)" />
+    <string id="AIInfluence_BattleTacticsEnemyCommanders_Hint" text="قهرمانان دشمن که به‌عنوان کاپیتان آرایش‌ها منصوب شده‌اند، با استفاده از LLM آرایش‌های خود را مستقل کنترل می‌کنند. برای هر کاپیتان درخواست‌های اضافی LLM ایجاد می‌شود." />
+    <string id="AIInfluence_BattleTacticsShowOrders" text="نمایش فرمان‌های هوش مصنوعی در چت" />
+    <string id="AIInfluence_BattleTacticsShowOrders_Hint" text="فریادهای رزمی و فرمان‌های فرماندهان هوش مصنوعی را هنگام نبرد در گزارش پیام‌ها نمایش می‌دهد." />
+    <string id="AIInfluence_BattleTacticsSpeechRadius" text="برد شنیده شدن فریادهای رزمی (متر)" />
+    <string id="AIInfluence_BattleTacticsSpeechRadius_Hint" text="برای دیدن نوشته بالای سر فرمانده و شنیدن صدایش باید چقدر به او نزدیک باشید. سخنان نیروهای خودی همیشه در گزارش پیام‌ها ثبت می‌شود؛ دشمن فقط در همین فاصله دیده و شنیده می‌شود." />
+    <string id="AIInfluence_BattleTacticsVoiceOrders" text="پخش صوتی فریادهای رزمی" />
+    <string id="AIInfluence_BattleTacticsVoiceOrders_Hint" text="فرماندهان و کاپیتان‌ها در محدوده شنیداری، فریادهای خود را با صدا بیان می‌کنند. TTS باید فعال باشد." />
+    <string id="AIInfluence_BattleTacticsMyCaptainsOwnInitiative" text="کاپیتان‌های من بدون فرمان من اقدام کنند" />
+    <string id="AIInfluence_BattleTacticsMyCaptainsOwnInitiative_Hint" text="خاموش: کاپیتان گروه شما منتظر می‌ماند تا با نام صدایش کنید (Alt+B یا فرمان صوتی) یا گروه را به او بسپارید (F6)؛ سپس فرمان شما را اجرا می‌کند. روشن: کاپیتان‌ها از آغاز نبرد بر اساس تشخیص خود گروهشان را هدایت می‌کنند. گزینه «فرماندهان هوش مصنوعی برای آرایش‌ها (متحدان)» باید فعال باشد." />
+    <string id="AIInfluence_BattleTacticsDirectOrderHold" text="مدت سکوت کاپیتان پس از فرمان مستقیم من (ثانیه)" />
+    <string id="AIInfluence_BattleTacticsDirectOrderHold_Hint" text="پس از اینکه با کلیدهای فرمان، دستور مستقیمی به گروه دادید، کاپیتان برای این مدت گروه را تغییر نمی‌دهد. مقدار ۰ یعنی تا وقتی دوباره گروه را به او واگذار نکنید (با F6 یا فرمان صوتی) دخالت نمی‌کند." />
+    <string id="AIInfluence_BattleTacticsLogToDynamicEvents" text="ثبت فرمان‌های رزمی در رویدادهای پویا" />
+    <string id="AIInfluence_BattleTacticsLogToDynamicEvents_Hint" text="اگر روشن باشد، فریادهای رزمی و فرمان‌های فرماندهان و بازیکن در تاریخچه گفت‌وگوی NPCها ذخیره می‌شوند و ممکن است سامانه رویدادهای پویا از آن‌ها استفاده کند. برای جلوگیری از ورود نبرد به تولید رویدادهای جهان، خاموشش کنید." />
+    <string id="AIInfluence_KingdomTaxMinPercent" text="مالیات پادشاهی: حداقل پیشنهادی به هوش مصنوعی (%)" />
+    <string id="AIInfluence_KingdomTaxMinPercent_Hint" text="حد پایین بازه معمول مالیات پادشاهی که در پرامپت‌های دیپلماسی به هوش مصنوعی نشان داده می‌شود (فقط پیشنهاد است؛ بازی هر نرخ ۰ تا ۱۰۰ را می‌پذیرد). پیش‌فرض: ۰." />
+    <string id="AIInfluence_KingdomTaxMaxPercent" text="مالیات پادشاهی: حداکثر پیشنهادی به هوش مصنوعی (%)" />
+    <string id="AIInfluence_KingdomTaxMaxPercent_Hint" text="حد بالای بازه معمول مالیات پادشاهی که در پرامپت‌های دیپلماسی به هوش مصنوعی نشان داده می‌شود (فقط پیشنهاد است؛ بازی هر نرخ ۰ تا ۱۰۰ را می‌پذیرد). پیش‌فرض: ۳۰." />
+    <string id="AIInfluence_KingdomTaxIncome" text="مالیات پادشاهی" />
+    <string id="AIInfluence_KingdomTaxPressureProsperity" text="مالیات" />
+    <string id="AIInfluence_KingdomTaxPressureLoyalty" text="مالیات" />
+    <string id="AIInfluence_KingdomTaxPressureHearth" text="مالیات" />
+    <string id="AIInfluence_KingdomTaxGoldTooltip" text="سیاست مالیاتی پادشاهی" />
+    <string id="AIInfluence_Action_SetKingdomTax" text="{SOURCE}: مالیات پادشاهی {PERCENT}٪ ـ {SCOPE}" />
+    <string id="AIInfluence_Action_SetKingdomTaxSingle" text="{SOURCE}: مالیات پادشاهی {PERCENT}٪ ـ {SETTLEMENT}" />
+    <string id="AIInfluence_KingdomBaseTaxPercent" text="مالیات پادشاهی: نرخ پایه (%)" />
+    <string id="AIInfluence_KingdomBaseTaxPercent_Hint" text="مالیات پادشاهی سهمی از درآمد ملک است (مالیات شهر یا قلعه، عوارض تجارت و درآمد روستاها) که خاندان مالک هر روز به خاندان فرمانروا می‌پردازد. هر پادشاهی با این نرخ آغاز می‌کند و تا زمانی که فرمانروا فرمان مالیاتی صادر نکند، همین نرخ برقرار است. فرمانروا می‌تواند مالیات کل پادشاهی، همه شهرها، قلعه‌ها یا روستاها، یا یک سکونتگاه مشخص را افزایش یا کاهش دهد (از ۰ تا ۱۰۰٪). با نرخ پایه، مردم فشاری احساس نمی‌کنند؛ نرخ بالاتر رونق، وفاداری و جمعیت روستاها را کاهش می‌دهد و نرخ پایین‌تر باعث رشد آن‌ها می‌شود. املاک خاندان فرمانروا مالیات نمی‌پردازند. پیش‌فرض: ۱۰." />
+    <string id="AIInfluence_KingdomTaxPaid" text="مالیات پادشاهی" />
+    <string id="AIInfluence_KingdomTaxReceived" text="مالیات دریافتی از تابعان" />
+    <string id="AIInfluence_Group_Laws" text="قوانین" />
+    <string id="AIInfluence_EnableKingdomLaws" text="اجازه ساخت قانون به فرمانروایان" />
+    <string id="AIInfluence_EnableKingdomLaws_Hint" text="فرمانروا می‌تواند در بیانیه دیپلماتیک قانونی اعلام کند: یکی از قوانین اصلی بازی را بپذیرد، قانون تازه‌ای با پاداش‌ها و جریمه‌های دلخواه بسازد یا قانون فعلی را لغو کند. ساخت قانون یک درخواست جداگانه از هوش مصنوعی است. اگر خاموش باشد، قوانین در پرامپت‌ها مطرح نمی‌شوند، هیچ قانونی اعمال نمی‌شود و قوانین ساخته‌شده قبلی هم بی‌اثر خواهند شد." />
+    <string id="AIInfluence_LawLoyaltyMin" text="وفاداری روزانه: حداقل" />
+    <string id="AIInfluence_LawLoyaltyMin_Hint" text="کمترین تغییری که قانون ساخته‌شده می‌تواند هر روز در وفاداری شهرها و قلعه‌ها ایجاد کند. در قوانین اصلی بازی: ۱- تا ۲+. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawLoyaltyMax" text="وفاداری روزانه: حداکثر" />
+    <string id="AIInfluence_LawLoyaltyMax_Hint" text="بیشترین تغییر روزانه وفاداری. در قوانین اصلی بازی: ۱- تا ۲+. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawProsperityMin" text="رونق روزانه: حداقل" />
+    <string id="AIInfluence_LawProsperityMin_Hint" text="کمترین تغییر روزانه رونق شهرها و قلعه‌ها. در قوانین اصلی بازی: ۱- تا ۱+. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawProsperityMax" text="رونق روزانه: حداکثر" />
+    <string id="AIInfluence_LawProsperityMax_Hint" text="بیشترین تغییر روزانه رونق. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawSecurityMin" text="امنیت روزانه: حداقل" />
+    <string id="AIInfluence_LawSecurityMin_Hint" text="کمترین تغییر روزانه امنیت شهرها و قلعه‌ها. در قوانین اصلی بازی: ۰٫۲- تا ۱+. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawSecurityMax" text="امنیت روزانه: حداکثر" />
+    <string id="AIInfluence_LawSecurityMax_Hint" text="بیشترین تغییر روزانه امنیت. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawMilitiaMin" text="شبه‌نظامیان روزانه: حداقل" />
+    <string id="AIInfluence_LawMilitiaMin_Hint" text="کمترین تغییر روزانه تعداد شبه‌نظامیان در شهرها، قلعه‌ها و روستاها. در قوانین اصلی بازی: ۱- تا ۱+. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawMilitiaMax" text="شبه‌نظامیان روزانه: حداکثر" />
+    <string id="AIInfluence_LawMilitiaMax_Hint" text="بیشترین تغییر روزانه تعداد شبه‌نظامیان. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawFoodMin" text="آذوقه روزانه: حداقل" />
+    <string id="AIInfluence_LawFoodMin_Hint" text="کمترین تغییر روزانه ذخیره آذوقه شهرها و قلعه‌ها. قانون اصلی «حق شکار» مقدار ۲+ می‌دهد. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawFoodMax" text="آذوقه روزانه: حداکثر" />
+    <string id="AIInfluence_LawFoodMax_Hint" text="بیشترین تغییر روزانه ذخیره آذوقه. قانون اصلی «حق شکار» مقدار ۲+ می‌دهد. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawHearthMin" text="جمعیت روستاها در روز: حداقل" />
+    <string id="AIInfluence_LawHearthMin_Hint" text="کمترین تغییر روزانه جمعیت روستاها. قانون اصلی «حق چرا» مقدار ۰٫۲۵- می‌دهد. فقط برای راهنمایی هوش مصنوعی است." />
+    <string id="AIInfluence_LawHearthMax" text="جمعیت روستاها در روز: حداکثر" />
+    <string id="AIInfluence_LawHearthMax_Hint" text="بیشترین تغییر روزانه جمعیت روستاها. فقط برای راهنمایی هوش مصنوعی است." />
   </strings>
 </base>
