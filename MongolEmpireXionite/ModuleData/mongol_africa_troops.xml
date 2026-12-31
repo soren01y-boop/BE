@@ -3,7 +3,7 @@
 
 	
 	
-	<NPCCharacter id="misri_tribesman" default_group="Infantry" level="6" name="{=misri_troop_tribesman}Nile Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.misri">
+	<NPCCharacter id="misri_tribesman" default_group="Infantry" level="6" name="{=misri_troop_tribesman}سرباز تازه‌کار نیل" occupation="Soldier" is_basic_troop="true" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -37,7 +37,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_rahinah_recruit" default_group="Infantry" level="11" name="{=misri_troop_rahinah_recruit}Nile Spearman" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_rahinah_recruit" default_group="Infantry" level="11" name="{=misri_troop_rahinah_recruit}نیزه‌دار نیل" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -72,7 +72,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_rahinah_spearman" default_group="Infantry" level="16" name="{=misri_troop_rahinah_spearman}Veteran Spearman" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_rahinah_spearman" default_group="Infantry" level="16" name="{=misri_troop_rahinah_spearman}نیزه‌دار کارکشته" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -107,7 +107,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_saniah_spearman" default_group="Infantry" level="21" name="{=misri_troop_saniah_spearman}Palace Spearman" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_saniah_spearman" default_group="Infantry" level="21" name="{=misri_troop_saniah_spearman}نیزه‌دار کاخ" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -134,7 +134,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_saniah_warrior" default_group="Infantry" level="21" name="{=misri_troop_saniah_warrior}Palace Guard" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_saniah_warrior" default_group="Infantry" level="21" name="{=misri_troop_saniah_warrior}نگهبان کاخ" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -161,7 +161,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_desert_skirmisher" default_group="Ranged" level="11" name="{=misri_troop_desert_skirmisher}Nile Archer" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_desert_skirmisher" default_group="Ranged" level="11" name="{=misri_troop_desert_skirmisher}کماندار نیل" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -195,7 +195,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_desert_slinger" default_group="Ranged" level="16" name="{=misri_troop_desert_slinger}Slinger" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_desert_slinger" default_group="Ranged" level="16" name="{=misri_troop_desert_slinger}فلاخن‌انداز" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -229,7 +229,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_desert_hunter" default_group="Ranged" level="16" name="{=misri_troop_desert_hunter}Bowman" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_desert_hunter" default_group="Ranged" level="16" name="{=misri_troop_desert_hunter}کماندار" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -263,7 +263,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_veteran_slinger" default_group="Ranged" level="21" name="{=misri_troop_veteran_slinger}Veteran Slinger" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_veteran_slinger" default_group="Ranged" level="21" name="{=misri_troop_veteran_slinger}فلاخن‌انداز کارکشته" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -296,7 +296,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_bowman" default_group="Ranged" level="21" name="{=misri_troop_bowman}Nile Marksman" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_bowman" default_group="Ranged" level="21" name="{=misri_troop_bowman}تیرانداز ماهر نیل" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -329,7 +329,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_light_horseman" default_group="Cavalry" level="16" name="{=misri_troop_light_horseman}Camel Rider" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_light_horseman" default_group="Cavalry" level="16" name="{=misri_troop_light_horseman}شترسوار" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -371,7 +371,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_desert_horseman" default_group="Cavalry" level="21" name="{=misri_troop_desert_horseman}Camel Lancer" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_desert_horseman" default_group="Cavalry" level="21" name="{=misri_troop_desert_horseman}نیزه‌دار شترسوار" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -401,7 +401,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_camel_warrior" default_group="Cavalry" level="21" name="{=misri_troop_camel_warrior}Camel Archer" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_camel_warrior" default_group="Cavalry" level="21" name="{=misri_troop_camel_warrior}کماندار شترسوار" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -431,7 +431,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_camel_cataphract" default_group="Cavalry" level="26" name="{=misri_troop_camel_cataphract}Camel Cataphract" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_camel_cataphract" default_group="Cavalry" level="26" name="{=misri_troop_camel_cataphract}سواره‌نظام زره‌پوش شترسوار" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -471,7 +471,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_amlah_horseman" default_group="Cavalry" level="26" name="{=misri_troop_amlah_horseman}Desert Horseman" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_amlah_horseman" default_group="Cavalry" level="26" name="{=misri_troop_amlah_horseman}سوارکار بیابان‌گرد" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -511,7 +511,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_militia_spearman" default_group="Infantry" level="11" name="{=misri_troop_militia_spearman}Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
+<NPCCharacter id="misri_militia_spearman" default_group="Infantry" level="11" name="{=misri_troop_militia_spearman}نیزه‌دار مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills />
@@ -527,7 +527,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_militia_archer" default_group="Ranged" level="11" name="{=misri_troop_militia_archer}Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
+<NPCCharacter id="misri_militia_archer" default_group="Ranged" level="11" name="{=misri_troop_militia_archer}کماندار مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills />
@@ -543,7 +543,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_militia_veteran_spearman" default_group="Infantry" level="21" name="{=misri_troop_militia_veteran_spearman}Veteran Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
+<NPCCharacter id="misri_militia_veteran_spearman" default_group="Infantry" level="21" name="{=misri_troop_militia_veteran_spearman}نیزه‌دار کارکشتهٔ مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills />
@@ -558,7 +558,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_militia_veteran_archer" default_group="Ranged" level="21" name="{=misri_troop_militia_veteran_archer}Veteran Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
+<NPCCharacter id="misri_militia_veteran_archer" default_group="Ranged" level="21" name="{=misri_troop_militia_veteran_archer}کماندار کارکشتهٔ مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills />
@@ -573,7 +573,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_wadiah_footman" default_group="Infantry" level="11" name="{=misri_troop_wadiah_footman}Delta Footman" occupation="Soldier" is_basic_troop="true" culture="Culture.misri">
+<NPCCharacter id="misri_wadiah_footman" default_group="Infantry" level="11" name="{=misri_troop_wadiah_footman}پیاده‌نظام دلتا" occupation="Soldier" is_basic_troop="true" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -607,7 +607,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_wadiah_veteran" default_group="Infantry" level="16" name="{=misri_troop_wadiah_veteran}Delta Veteran" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_wadiah_veteran" default_group="Infantry" level="16" name="{=misri_troop_wadiah_veteran}جنگجوی کارکشتهٔ دلتا" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -641,7 +641,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_ashab_horseman" default_group="Cavalry" level="21" name="{=misri_troop_ashab_horseman}Noble Horseman" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_ashab_horseman" default_group="Cavalry" level="21" name="{=misri_troop_ashab_horseman}سوارکار اشرافی" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -671,7 +671,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_ashab_cavalryman" default_group="Cavalry" level="26" name="{=misri_troop_ashab_cavalryman}Noble Cavalryman" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_ashab_cavalryman" default_group="Cavalry" level="26" name="{=misri_troop_ashab_cavalryman}سواره‌نظام اشرافی" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -712,7 +712,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="misri_ashab_cataphract" default_group="Cavalry" level="31" name="{=misri_troop_ashab_cataphract}Royal Cataphract" occupation="Soldier" culture="Culture.misri">
+<NPCCharacter id="misri_ashab_cataphract" default_group="Cavalry" level="31" name="{=misri_troop_ashab_cataphract}سواره‌نظام زره‌پوش شاهی" occupation="Soldier" culture="Culture.misri">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_local" /></face>
 	<skills>
@@ -740,7 +740,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_tribesman" default_group="Infantry" level="6" name="{=berber_troop_tribesman}Berber Tribesman" occupation="Soldier" is_basic_troop="true" culture="Culture.berber">
+<NPCCharacter id="berber_tribesman" default_group="Infantry" level="6" name="{=berber_troop_tribesman}جنگجوی قبیله‌ای بربر" occupation="Soldier" is_basic_troop="true" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -773,7 +773,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_rahinah_recruit" default_group="Infantry" level="11" name="{=berber_troop_rahinah_recruit}Spear Recruit" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_rahinah_recruit" default_group="Infantry" level="11" name="{=berber_troop_rahinah_recruit}نیزه‌دار تازه‌کار" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -806,7 +806,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_rahinah_spearman" default_group="Infantry" level="16" name="{=berber_troop_rahinah_spearman}Veteran Spearman" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_rahinah_spearman" default_group="Infantry" level="16" name="{=berber_troop_rahinah_spearman}نیزه‌دار کارکشته" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -839,7 +839,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_saniah_spearman" default_group="Infantry" level="21" name="{=berber_troop_saniah_spearman}Tribal Guard" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_saniah_spearman" default_group="Infantry" level="21" name="{=berber_troop_saniah_spearman}نگهبان قبیله" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -870,7 +870,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_saniah_warrior" default_group="Infantry" level="21" name="{=berber_troop_saniah_warrior}Highland Guard" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_saniah_warrior" default_group="Infantry" level="21" name="{=berber_troop_saniah_warrior}نگهبان کوهستان" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -901,7 +901,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_desert_skirmisher" default_group="Ranged" level="11" name="{=berber_troop_desert_skirmisher}Javelin Scout" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_desert_skirmisher" default_group="Ranged" level="11" name="{=berber_troop_desert_skirmisher}دیده‌بان زوبین‌انداز" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -937,7 +937,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_desert_slinger" default_group="Ranged" level="16" name="{=berber_troop_desert_slinger}Javelin Thrower" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_desert_slinger" default_group="Ranged" level="16" name="{=berber_troop_desert_slinger}زوبین‌انداز" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -972,7 +972,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_desert_hunter" default_group="Ranged" level="16" name="{=berber_troop_desert_hunter}Javelin Hunter" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_desert_hunter" default_group="Ranged" level="16" name="{=berber_troop_desert_hunter}شکارچی زوبین‌انداز" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1007,7 +1007,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_veteran_slinger" default_group="Ranged" level="21" name="{=berber_troop_veteran_slinger}Veteran Javelineer" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_veteran_slinger" default_group="Ranged" level="21" name="{=berber_troop_veteran_slinger}زوبین‌انداز کارکشته" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1041,7 +1041,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_bowman" default_group="Ranged" level="21" name="{=berber_troop_bowman}Tribal Bowman" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_bowman" default_group="Ranged" level="21" name="{=berber_troop_bowman}کماندار قبیله" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1075,7 +1075,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_light_horseman" default_group="Cavalry" level="16" name="{=berber_troop_light_horseman}Berber Horseman" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_light_horseman" default_group="Cavalry" level="16" name="{=berber_troop_light_horseman}سوارکار بربر" upgrade_requires="ItemCategory.horse" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1119,7 +1119,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_desert_horseman" default_group="Cavalry" level="21" name="{=berber_troop_desert_horseman}Desert Horseman" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_desert_horseman" default_group="Cavalry" level="21" name="{=berber_troop_desert_horseman}سوارکار بیابان‌گرد" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1162,7 +1162,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_camel_warrior" default_group="Cavalry" level="21" name="{=berber_troop_camel_warrior}Mounted Javelineer" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_camel_warrior" default_group="Cavalry" level="21" name="{=berber_troop_camel_warrior}زوبین‌انداز سواره" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1205,7 +1205,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_camel_cataphract" default_group="Cavalry" level="26" name="{=berber_troop_camel_cataphract}Heavy Cataphract" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_camel_cataphract" default_group="Cavalry" level="26" name="{=berber_troop_camel_cataphract}سواره‌نظام زره‌پوش سنگین" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1236,7 +1236,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_amlah_horseman" default_group="Cavalry" level="26" name="{=berber_troop_amlah_horseman}Noble Horseman" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_amlah_horseman" default_group="Cavalry" level="26" name="{=berber_troop_amlah_horseman}سوارکار اشرافی" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1267,7 +1267,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_militia_spearman" default_group="Infantry" level="11" name="{=berber_troop_militia_spearman}Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
+<NPCCharacter id="berber_militia_spearman" default_group="Infantry" level="11" name="{=berber_troop_militia_spearman}نیزه‌دار مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills />
@@ -1284,7 +1284,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_militia_archer" default_group="Ranged" level="11" name="{=berber_troop_militia_archer}Militia Javelineer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
+<NPCCharacter id="berber_militia_archer" default_group="Ranged" level="11" name="{=berber_troop_militia_archer}زوبین‌انداز مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills />
@@ -1301,7 +1301,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_militia_veteran_spearman" default_group="Infantry" level="21" name="{=berber_troop_militia_veteran_spearman}Veteran Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
+<NPCCharacter id="berber_militia_veteran_spearman" default_group="Infantry" level="21" name="{=berber_troop_militia_veteran_spearman}نیزه‌دار کارکشتهٔ مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills />
@@ -1317,7 +1317,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_militia_veteran_archer" default_group="Ranged" level="21" name="{=berber_troop_militia_veteran_archer}Veteran Militia Javelineer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
+<NPCCharacter id="berber_militia_veteran_archer" default_group="Ranged" level="21" name="{=berber_troop_militia_veteran_archer}زوبین‌انداز کارکشتهٔ مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills />
@@ -1333,7 +1333,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_wadiah_footman" default_group="Infantry" level="11" name="{=berber_troop_wadiah_footman}Tribal Footman" occupation="Soldier" is_basic_troop="true" culture="Culture.berber">
+<NPCCharacter id="berber_wadiah_footman" default_group="Infantry" level="11" name="{=berber_troop_wadiah_footman}پیاده‌نظام قبیله" occupation="Soldier" is_basic_troop="true" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1365,7 +1365,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_wadiah_veteran" default_group="Infantry" level="16" name="{=berber_troop_wadiah_veteran}Tribal Veteran" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_wadiah_veteran" default_group="Infantry" level="16" name="{=berber_troop_wadiah_veteran}جنگجوی کارکشتهٔ قبیله" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1397,7 +1397,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_ashab_horseman" default_group="Cavalry" level="21" name="{=berber_troop_ashab_horseman}Noble Horseman" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_ashab_horseman" default_group="Cavalry" level="21" name="{=berber_troop_ashab_horseman}سوارکار اشرافی" upgrade_requires="ItemCategory.war_horse" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1440,7 +1440,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_ashab_cavalryman" default_group="Cavalry" level="26" name="{=berber_troop_ashab_cavalryman}Noble Cavalryman" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_ashab_cavalryman" default_group="Cavalry" level="26" name="{=berber_troop_ashab_cavalryman}سواره‌نظام اشرافی" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1472,7 +1472,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="berber_ashab_cataphract" default_group="Cavalry" level="31" name="{=berber_troop_ashab_cataphract}Tribal Champion" occupation="Soldier" culture="Culture.berber">
+<NPCCharacter id="berber_ashab_cataphract" default_group="Cavalry" level="31" name="{=berber_troop_ashab_cataphract}پهلوان قبیله" occupation="Soldier" culture="Culture.berber">
 	<face>
 		<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local" /></face>
 	<skills>
@@ -1501,7 +1501,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_tribesman" default_group="Infantry" level="6" name="{=afriqi_troop_tribesman}Colonus Recruit" occupation="Soldier" is_basic_troop="true" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_tribesman" default_group="Infantry" level="6" name="{=afriqi_troop_tribesman}کشاورز تازه‌سرباز" occupation="Soldier" is_basic_troop="true" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1535,7 +1535,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_rahinah_recruit" default_group="Infantry" level="11" name="{=afriqi_troop_rahinah_recruit}Auxiliary Spearman" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_rahinah_recruit" default_group="Infantry" level="11" name="{=afriqi_troop_rahinah_recruit}نیزه‌دار کمکی" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1570,7 +1570,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_rahinah_spearman" default_group="Infantry" level="16" name="{=afriqi_troop_rahinah_spearman}Veteran Legionary" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_rahinah_spearman" default_group="Infantry" level="16" name="{=afriqi_troop_rahinah_spearman}لژیونر کارکشته" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1605,7 +1605,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_saniah_spearman" default_group="Infantry" level="21" name="{=afriqi_troop_saniah_spearman}Elite Spearman" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_saniah_spearman" default_group="Infantry" level="21" name="{=afriqi_troop_saniah_spearman}نیزه‌دار زبده" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1632,7 +1632,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_saniah_warrior" default_group="Infantry" level="21" name="{=afriqi_troop_saniah_warrior}Palace Guard" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_saniah_warrior" default_group="Infantry" level="21" name="{=afriqi_troop_saniah_warrior}نگهبان کاخ" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1659,7 +1659,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_desert_skirmisher" default_group="Ranged" level="11" name="{=afriqi_troop_desert_skirmisher}Sagittarius Recruit" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_desert_skirmisher" default_group="Ranged" level="11" name="{=afriqi_troop_desert_skirmisher}کماندار تازه‌کار" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1693,7 +1693,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_desert_slinger" default_group="Ranged" level="16" name="{=afriqi_troop_desert_slinger}Slinger" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_desert_slinger" default_group="Ranged" level="16" name="{=afriqi_troop_desert_slinger}فلاخن‌انداز" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1879,7 +1879,7 @@
 		<upgrade_target id="NPCCharacter.afriqi_camel_cataphract" />
 	</upgrade_targets>
 	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
-<NPCCharacter id="afriqi_camel_cataphract" default_group="Cavalry" level="26" name="{=afriqi_troop_camel_cataphract}Heavy Cataphract" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_camel_cataphract" default_group="Cavalry" level="26" name="{=afriqi_troop_camel_cataphract}سواره‌نظام زره‌پوش سنگین" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
@@ -1911,7 +1911,7 @@
 	<upgrade_targets>
 	</upgrade_targets>
 	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
-<NPCCharacter id="afriqi_militia_spearman" default_group="Infantry" level="11" name="{=afriqi_troop_militia_spearman}Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
+<NPCCharacter id="afriqi_militia_spearman" default_group="Infantry" level="11" name="{=afriqi_troop_militia_spearman}نیزه‌دار مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level11_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills />
@@ -1927,7 +1927,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_militia_archer" default_group="Ranged" level="11" name="{=afriqi_troop_militia_archer}Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
+<NPCCharacter id="afriqi_militia_archer" default_group="Ranged" level="11" name="{=afriqi_troop_militia_archer}کماندار مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.ranged_skirmisher_level11_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills />
@@ -1943,7 +1943,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_militia_veteran_spearman" default_group="Infantry" level="21" name="{=afriqi_troop_militia_veteran_spearman}Veteran Militia Spearman" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
+<NPCCharacter id="afriqi_militia_veteran_spearman" default_group="Infantry" level="21" name="{=afriqi_troop_militia_veteran_spearman}نیزه‌دار کارکشتهٔ مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level21_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills />
@@ -1958,7 +1958,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-<NPCCharacter id="afriqi_militia_veteran_archer" default_group="Ranged" level="21" name="{=afriqi_troop_militia_veteran_archer}Veteran Militia Archer" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
+<NPCCharacter id="afriqi_militia_veteran_archer" default_group="Ranged" level="21" name="{=afriqi_troop_militia_veteran_archer}کماندار کارکشتهٔ مردمی" occupation="Soldier" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.ranged_skirmisher_level21_template_skills">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills />
@@ -2058,7 +2058,7 @@
 		<upgrade_target id="NPCCharacter.afriqi_ashab_cavalryman" />
 	</upgrade_targets>
 	<Equipments><EquipmentSet id="afriqi_cavalry_veteran" /></Equipments></NPCCharacter>
-<NPCCharacter id="afriqi_ashab_cavalryman" default_group="Cavalry" level="26" name="{=afriqi_troop_ashab_cavalryman}Noble Cavalryman" occupation="Soldier" culture="Culture.afriqi">
+<NPCCharacter id="afriqi_ashab_cavalryman" default_group="Cavalry" level="26" name="{=afriqi_troop_ashab_cavalryman}سواره‌نظام اشرافی" occupation="Soldier" culture="Culture.afriqi">
 	<face>
 		<face_key_template value="BodyProperty.fighter_afriqi_local" /></face>
 	<skills>
