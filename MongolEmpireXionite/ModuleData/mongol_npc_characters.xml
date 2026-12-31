@@ -3185,7 +3185,7 @@
 	</Traits>
 	<Equipments>
 		<EquipmentSet id="mongol_lady"/><EquipmentSet id="mongol_lady_civ" civilian="true"/></Equipments>
-</NPCCharacter><NPCCharacter id="mongol_jalair_muqali" name="{=mongol_jalair_muqali_name}موَقَلی" age="36" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
+</NPCCharacter><NPCCharacter id="mongol_jalair_muqali" name="{=mongol_jalair_muqali_name}موقلی" age="36" voice="ironic" default_group="Cavalry" is_hero="true" culture="Culture.mongol" skill_template="SkillSet.spc_tactician_skills" occupation="Lord" face_mesh_cache="true">
 	<face>
 		<BodyProperties version="4" key="0018AC0E5700208ACFFA6D6A698B59DD87869ABDF07CC60A8A696D7AA5866883009B6603099C799C0000000000000000000000004AFC40860000000047344042"/></face>
 	<skills/>
