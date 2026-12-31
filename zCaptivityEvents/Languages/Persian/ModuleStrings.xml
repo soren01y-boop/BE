@@ -19,8 +19,8 @@
     <string id="CEEVENTS1050" text="دستیار روسپی‌خانه" />
     <string id="CEEVENTS1051" text="بی‌خیال." />
     <string id="CEEVENTS1052" text="با من می‌آیی." />
-    <string id="CEEVENTS1053" text="بله، اومدی سرورم؟ [ib:confident][rb:very_positive]" />
-    <string id="CEEVENTS1054" text="بله، سرورم؟ [ib:confident2][rb:positive]" />
+    <string id="CEEVENTS1053" text="بله، اومدی، {?PLAYER.GENDER}بانوی من{?}سرورم{\?}! [ib:confident][rb:very_positive]" />
+    <string id="CEEVENTS1054" text="بله، {?PLAYER.GENDER}بانوی من{?}سرورم{\?}? [ib:confident2][rb:positive]" />
     <string id="CEEVENTS1055" text="بله؟ [ib:weary][rb:unsure]" />
     <string id="CEEVENTS1056" text="من بردهٔ تو نیستم! [ib:aggressive][rb:very_negative]" />
     <string id="CEEVENTS1057" text="چی می‌خوای؟ [ib:nervous][rb:very_negative]" />
@@ -35,14 +35,14 @@
     <string id="CEEVENTS1068" text="دنبالشون بیفتید!" />
     <string id="CEEVENTS1069" text="بذارید کمی جلو بیفتن، بعد تعقیب رو شروع می‌کنیم." />
     <string id="CEEVENTS1070" text="باشه. [ib:weary][rb:unsure]" />
-    <string id="CEEVENTS1071" text="بله، سرورم. [ib:confident2][rb:positive]" />
+    <string id="CEEVENTS1071" text="بله، {?PLAYER.GENDER}بانوی من{?}سرورم{\?}. [ib:confident2][rb:positive]" />
     <string id="CEEVENTS1072" text="چی؟! [ib:aggressive][rb:very_negative]" />
     <string id="CEEVENTS1073" text="بالاخره! [ib:confident][rb:very_positive]" />
     <string id="CEEVENTS1074" text="به‌موقع نتونستی تجهیزاتت رو پس بگیری." />
     <string id="CEEVENTS1075" text="نتونستی تجهیزاتت رو پس بگیری." />
     <string id="CEEVENTS1076" text="تجهیزاتت رو از {QUEST_GIVER.LINK} پس گرفتی." />
-    <string id="CEEVENTS1077" text="{QUEST_GIVER.LINK} از {QUEST_SETTLEMENT.LINK} تجهیزاتت رو پیدا کرده؛ باید بری سراغش. وگرنه اون‌ها رو می‌فروشه." />
-    <string id="CEEVENTS1078" text="بفرمایید، سرورم." />
+    <string id="CEEVENTS1077" text="{QUEST_GIVER.LINK} از {QUEST_SETTLEMENT.LINK} تجهیزاتت رو پیدا کرده؛ باید {?QUEST_GIVER.GENDER}بری سراغش{?}بری سراغش{\?}. وگرنه اون‌ها رو می‌فروشه." />
+    <string id="CEEVENTS1078" text="بفرمایید، {?PLAYER.GENDER}بانوی من{?}سرورم{\?}." />
     <string id="CEEVENTS1079" text="اومدی تجهیزاتت رو پس بگیری؟" />
     <string id="CEEVENTS1080" text="جدی می‌گم." />
     <string id="CEEVENTS1081" text="تجهیزات گمشده در روستای {ISSUE_SETTLEMENT} پیدا شد" />
@@ -84,7 +84,7 @@
     <string id="CEEVENTS1125" text="{HERO} اون‌قدرها هم ازت متنفر نیست." />
     <string id="CEEVENTS1126" text="{HERO} اون‌قدرها هم ازت خوشش نمیاد." />
     <string id="CEEVENTS1127" text="{HERO} {AMOUNT} زندانی رو کشته." />
-    <string id="CEEVENTS1128" text="{HERO} در مهارت {SKILL}، {SKILL_AMOUNT} سطح {?NEGATIVE}از دست داده{?}به دست آورده{\?} و حالا سطح مهارتش {TOTAL_AMOUNT} است." />
+    <string id="CEEVENTS1128" text="{HERO} در مهارت {SKILL}، {?NEGATIVE}{SKILL_AMOUNT} سطح از دست داده{?}{SKILL_AMOUNT} سطح به دست آورده{\?} و حالا مهارتش {TOTAL_AMOUNT} است. {?PLURAL}سطح‌ها{?}سطح{\?}" />
     <string id="CEEVENTS1129" text="{HERO} مهارت {SKILL} رو به سطح اول برگردونده." />
     <string id="CEEVENTS1130" text="{HERO} دیگه شغل {OCCUPATION} رو نداره." />
     <string id="CEEVENTS1131" text="{HERO} حالا شغل {OCCUPATION} رو داره." />
