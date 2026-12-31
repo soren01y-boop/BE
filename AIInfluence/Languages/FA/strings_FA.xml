@@ -265,5 +265,127 @@
     <string id="AIInfluence_RoyalDistanceMultiplier" text="ضریب فاصله برای پادشاهان" />
     <string id="AIInfluence_RoyalDistanceMultiplier_Hint" text="ضریب فاصله برای پادشاهان و سران خاندان‌ها (سطح دسترسی بالا). پیش‌فرض: ۲ برابر." />
     <string id="AIInfluence_RelationshipThreshold" text="آستانه رابطه" />
+      <string id="AIInfluence_RelationshipThreshold_Hint" text="حداقل میزان رابطه برای اینکه NPCها، بدون توجه به فاصله، از رویدادهای شخصی باخبر شوند. پیش‌فرض: ۲۰ امتیاز." />
+    <string id="AIInfluence_EnableSocialFiltering" text="فعال‌سازی فیلتر اجتماعی" />
+    <string id="AIInfluence_EnableSocialFiltering_Hint" text="فیلتر بر اساس طبقه اجتماعی را فعال می‌کند: مردم عادی از رویدادهای سیاسی باخبر نمی‌شوند و اشراف‌زادگان دسترسی بیشتری به اطلاعات دارند." />
+    <string id="AIInfluence_EnableRelationshipOverride" text="فعال‌سازی اولویت رابطه‌ها" />
+    <string id="AIInfluence_EnableRelationshipOverride_Hint" text="به دوستان و دشمنان نزدیک اجازه می‌دهد بدون توجه به فاصله و جایگاه اجتماعی از رویدادها باخبر شوند." />
+    <string id="AIInfluence_EnableFactionOverride" text="فعال‌سازی اولویت جناح" />
+    <string id="AIInfluence_EnableFactionOverride_Hint" text="اعضای یک جناح همیشه از رویدادهای مربوط به جناح خود، مثل جنگ‌ها و نبردها، باخبر می‌شوند." />
+    <string id="AIInfluence_EnableDetailedLogging" text="فعال‌سازی گزارش‌گیری دقیق اطلاعات" />
+    <string id="AIInfluence_EnableDetailedLogging_Hint" text="جزئیات اینکه چه کسی از کدام رویداد و به چه دلیلی باخبر می‌شود را ثبت می‌کند. برای اشکال‌زدایی سامانه پخش خبر مفید است." />
+    <string id="AIInfluence_NewsDelayHours" text="تأخیر خبر به‌ازای هر واحد فاصله (ساعت)" />
+    <string id="AIInfluence_NewsDelayHours_Hint" text="مدت تأخیر بر حسب ساعت به‌ازای هر واحد فاصله برای انتشار خبرها. مقدار بیشتر باعث کندتر شدن انتشار خبر می‌شود. پیش‌فرض: ۲ ساعت برای هر واحد فاصله." />
+    <string id="AIInfluence_RecentEventsLifetimeDays" text="مدت نگهداری رویدادهای اخیر (روز)" />
+    <string id="AIInfluence_RecentEventsLifetimeDays_Hint" text="رویدادها چند روز در حافظه NPC باقی بمانند و بعد خودکار پاک شوند. مقدار کمتر عملکرد را بهتر می‌کند. پیش‌فرض: ۳۰ روز." />
+    <string id="AIInfluence_MaxRecentEvents" text="حداکثر رویدادهای اخیر برای هر NPC" />
+    <string id="AIInfluence_MaxRecentEvents_Hint" text="بیشترین تعداد رویدادهای اخیری که برای هر NPC ذخیره می‌شود. رویدادهای قدیمی‌تر حذف می‌شوند. مقدار کمتر عملکرد را بهتر می‌کند. پیش‌فرض: ۵۰ رویداد." />
+    <string id="AIInfluence_Group_NPCManagement" text="مدیریت NPCها" />
+    <string id="AIInfluence_ClearAllNPCs" text="پاک کردن داده‌های NPCهای کارزار فعلی" />
+    <string id="AIInfluence_ClearAllNPCs_Hint" text="هشدار: همه داده‌های گفت‌وگو و زمینه‌های NPCها را فقط در کارزار فعلی برای همیشه پاک می‌کند. کارزارهای دیگر دست‌نخورده می‌مانند. این کار برگشت‌پذیر نیست! برای اجرا، مقدار را روی true بگذارید و تنظیمات را ذخیره کنید." />
+    <string id="AIInfluence_ResetUserEdits" text="بازنشانی تغییرات دستی دانش" />
+    <string id="AIInfluence_ResetUserEdits_Hint" text="همه نشانگرهای تغییر دستی KnownSecrets و KnownInfo را در کارزار فعلی بازنشانی می‌کند تا سامانه دوباره بتواند آن‌ها را خودکار تولید کند. دانش موجود پاک نمی‌شود، اما سامانه اجازه پیدا می‌کند آن را تغییر دهد." />
+    <string id="AIInfluence_Group_DynamicEvents" text="رویدادهای پویا" />
+    <string id="AIInfluence_EnableDynamicEvents" text="فعال‌سازی رویدادهای پویا" />
+    <string id="AIInfluence_EnableDynamicEvents_Hint" text="ساخت رویدادهای پویا بر اساس تحلیل گفت‌وگوها را روشن یا خاموش می‌کند." />
+    <string id="AIInfluence_DynamicEventsInternalThoughts" text="فعال‌سازی افکار درونی هوش مصنوعی (آزمایشی)" />
+    <string id="AIInfluence_DynamicEventsInternalThoughts_Hint" text="قابلیت آزمایشی: اگر روشن باشد، هوش مصنوعی پیش از ساخت رویدادها یک روند پنهان از افکار درونی تولید می‌کند. این کار منطق و انسجام را بهتر می‌کند، اما توکن بیشتری مصرف می‌کند." />
+    <string id="AIInfluence_GenerateDynamicEventImages" text="ساخت تصویر برای رویدادها" />
+    <string id="AIInfluence_GenerateDynamicEventImages_Hint" text="برای هر رویداد جدید جهان، از طریق Player2 تصویر می‌سازد و آن را در پنجره رویدادهای جهان نمایش می‌دهد. از اعتبار ساخت تصویر Player2 استفاده می‌کند." />
+    <string id="AIInfluence_DynamicEventsAIBackend" text="بک‌اند هوش مصنوعی برای رویدادها" />
+    <string id="AIInfluence_DynamicEventsAIBackend_Hint" text="بک‌اند هوش مصنوعی مورد استفاده برای ساخت رویدادهای پویا را انتخاب کنید. این گزینه می‌تواند با هوش مصنوعی گفت‌وگوها متفاوت باشد. در Player2، مدل از مسیر «اتصال به هوش مصنوعی ← Player2 ← مدل‌ها بر اساس وظیفه» انتخاب می‌شود." />
+    <string id="AIInfluence_DynamicEventsInterval" text="فاصله ساخت رویدادها (روز)" />
+    <string id="AIInfluence_DynamicEventsInterval_Hint" text="هوش مصنوعی هر چند روز داخل بازی رویدادهای تازه بسازد؟ پیش‌فرض: ۱۴ روز." />
+    <string id="AIInfluence_DynamicEventsMinLength" text="حداقل طول توضیح رویداد" />
+    <string id="AIInfluence_DynamicEventsMinLength_Hint" text="حداقل تعداد نویسه برای توضیح رویدادها. پیش‌فرض: ۵۰." />
+    <string id="AIInfluence_DynamicEventsMaxLength" text="حداکثر طول توضیح رویداد" />
+    <string id="AIInfluence_DynamicEventsMaxLength_Hint" text="حداکثر تعداد نویسه برای توضیح رویدادها. پیش‌فرض: ۵۰۰." />
+    <string id="AIInfluence_DynamicEventsLifespan" text="مدت نمایش رویدادها (روز)" />
+    <string id="AIInfluence_DynamicEventsLifespan_Hint" text="رویداد چند روز داخل بازی در پرامپت‌های هوش مصنوعی، گفت‌وگوهای NPCها و رابط رویدادهای جهان نمایش داده شود و سپس پنهان شود. رویدادهای پنهان حذف نمی‌شوند و برای سابقه دیپلماتیک (دلایل جنگ‌ها، آتش‌بس‌ها و ادعاهای فرمانروایان) در فایل ذخیره باقی می‌مانند. پیش‌فرض: ۱۰۰ روز." />
+    <string id="AIInfluence_EnableMilitaryEvents" text="فعال‌سازی رویدادهای نظامی" />
+    <string id="AIInfluence_EnableMilitaryEvents_Hint" text="ساخت رویدادهای نظامی، مثل نبردها، جنگ‌ها و محاصره‌ها را فعال می‌کند." />
+    <string id="AIInfluence_MilitaryEventsChance" text="شانس رویدادهای نظامی (%)" />
+    <string id="AIInfluence_MilitaryEventsChance_Hint" text="احتمال ساخت رویدادهای نظامی در صورت فعال بودن. پیش‌فرض: ۲۰٪." />
+    <string id="AIInfluence_EnablePoliticalEvents" text="فعال‌سازی رویدادهای سیاسی" />
+    <string id="AIInfluence_EnablePoliticalEvents_Hint" text="ساخت رویدادهای سیاسی، مثل دیپلماسی، جانشینی تاج‌وتخت و دسیسه‌ها را فعال می‌کند." />
+    <string id="AIInfluence_PoliticalEventsChance" text="شانس رویدادهای سیاسی (%)" />
+    <string id="AIInfluence_PoliticalEventsChance_Hint" text="احتمال ساخت رویدادهای سیاسی در صورت فعال بودن. پیش‌فرض: ۲۰٪." />
+    <string id="AIInfluence_EnableEconomicEvents" text="فعال‌سازی رویدادهای اقتصادی" />
+    <string id="AIInfluence_EnableEconomicEvents_Hint" text="ساخت رویدادهای اقتصادی، مثل تجارت، منابع و رونق را فعال می‌کند." />
+    <string id="AIInfluence_EconomicEventsChance" text="شانس رویدادهای اقتصادی (%)" />
+    <string id="AIInfluence_EconomicEventsChance_Hint" text="احتمال ساخت رویدادهای اقتصادی در صورت فعال بودن. پیش‌فرض: ۲۰٪." />
+    <string id="AIInfluence_EnableSocialEvents" text="فعال‌سازی رویدادهای اجتماعی" />
+    <string id="AIInfluence_EnableSocialEvents_Hint" text="ساخت رویدادهای اجتماعی، مثل ازدواج‌ها، جشنواره‌ها و رویدادهای فرهنگی را فعال می‌کند." />
+    <string id="AIInfluence_SocialEventsChance" text="شانس رویدادهای اجتماعی (%)" />
+    <string id="AIInfluence_SocialEventsChance_Hint" text="احتمال ساخت رویدادهای اجتماعی در صورت فعال بودن. پیش‌فرض: ۲۰٪." />
+    <string id="AIInfluence_EnableMysteriousEvents" text="فعال‌سازی رویدادهای مرموز" />
+    <string id="AIInfluence_EnableMysteriousEvents_Hint" text="ساخت رویدادهای مرموز، مثل پدیده‌های فراطبیعی و اتفاقات توضیح‌ناپذیر را فعال می‌کند." />
+    <string id="AIInfluence_MysteriousEventsChance" text="شانس رویدادهای مرموز (%)" />
+    <string id="AIInfluence_MysteriousEventsChance_Hint" text="احتمال ساخت رویدادهای مرموز در صورت فعال بودن. پیش‌فرض: ۲۰٪." />
+    <string id="AIInfluence_MaxDynamicEvents" text="حداکثر تعداد رویدادهای پویا" />
+    <string id="AIInfluence_MaxDynamicEvents_Hint" text="بیشترین تعداد رویدادهای پویایی که می‌توانند هم‌زمان فعال باشند." />
+    <string id="AIInfluence_DynamicEventCreationInterval" text="فاصله ساخت رویدادها (روز)" />
+    <string id="AIInfluence_DynamicEventCreationInterval_Hint" text="هر چند روز یک‌بار گفت‌وگوها تحلیل شوند و رویدادهای پویای تازه ساخته شوند." />
+    <string id="AIInfluence_DynamicEventLifetime" text="مدت فعال ماندن رویدادها (روز)" />
+    <string id="AIInfluence_DynamicEventLifetime_Hint" text="رویدادهای پویا چند روز فعال بمانند و سپس خودکار حذف شوند." />
+    <string id="AIInfluence_MaxDialogueMessages" text="حداکثر تعداد پیام‌های گفت‌وگو" />
+    <string id="AIInfluence_MaxDialogueMessages_Hint" text="بیشترین تعداد پیام‌های اخیر گفت‌وگو که در تحلیل گنجانده می‌شوند. فقط جدیدترین پیام‌ها تا این سقف تحلیل خواهند شد." />
+    <string id="AIInfluence_MinEventImportance" text="حداقل اهمیت رویداد" />
+    <string id="AIInfluence_MinEventImportance_Hint" text="حداقل میزان اهمیت (۱ تا ۱۰) برای ساخت رویداد پویا از یک گفت‌وگو. مقدار بالاتر یعنی فقط گفت‌وگوهای مهم‌تر به رویداد تبدیل می‌شوند." />
+    <string id="AIInfluence_EnableEventSpreading" text="فعال‌سازی انتشار رویدادها" />
+    <string id="AIInfluence_EnableEventSpreading_Hint" text="انتشار رویدادهای پویا میان NPCهای دیگر را روشن یا خاموش می‌کند. اگر فعال باشد، رویدادهای حاصل از تحلیل گفت‌وگوها بر اساس سطح دسترسی اطلاعاتی به NPCهای مرتبط منتقل می‌شوند." />
+    <string id="AIInfluence_MaxEventsPerNPC" text="حداکثر رویداد برای هر NPC" />
+    <string id="AIInfluence_MaxEventsPerNPC_Hint" text="بیشترین تعداد رویدادهایی که برای هر NPC ذخیره می‌شوند." />
+    <string id="AIInfluence_ForceEventAnalysis" text="اجرای اجباری تحلیل رویدادها" />
+    <string id="AIInfluence_ForceEventAnalysis_Hint" text="تحلیل گفت‌وگوهای اخیر را برای ساخت رویدادهای پویا به‌اجبار اجرا می‌کند. همه گفت‌وگوهای NPCها بررسی می‌شوند و بر اساس تنظیمات فعلی، رویداد ساخته می‌شود." />
+    <string id="AIInfluence_ForceEventSpreading" text="اجرای اجباری انتشار رویدادها" />
+    <string id="AIInfluence_ForceEventSpreading_Hint" text="همه رویدادهای پویای فعال را بدون توجه به تأخیرهای زمانی، فوراً میان NPCها منتشر می‌کند. همه رویدادهای در انتظار بلافاصله با NPCهای مرتبط به اشتراک گذاشته می‌شوند." />
+    <string id="AIInfluence_ViewActiveEvents" text="نمایش رویدادهای فعال" />
+    <string id="AIInfluence_ViewActiveEvents_Hint" text="همه رویدادهای پویای فعال فعلی را همراه با جزئیات در پیام‌های داخل بازی نمایش می‌دهد." />
+    <string id="AIInfluence_ClearAllDynamicEvents" text="پاک کردن همه رویدادهای پویا" />
+    <string id="AIInfluence_ClearAllDynamicEvents_Hint" text="همه رویدادهای پویا و سامانه دیپلماسی را کاملاً پاک می‌کند: رویدادهای فعال، ادعاهای برنامه‌ریزی‌شده، تحلیل‌ها و صف رویدادها حذف می‌شوند و داده‌های مرتبط از NPCها پاک می‌شود. این کار برگشت‌پذیر نیست!" />
+    <string id="AIInfluence_UseWorldEventsWebUi" text="استفاده از رابط وب برای رویدادهای جهان" />
+    <string id="AIInfluence_UseWorldEventsWebUi_Hint" text="گزارش رویدادهای جهان را به‌جای پنجره داخل بازی در رابط مرورگری باز می‌کند. اگر خاموش باشد، همان پنجره معمولی نمایش داده می‌شود. در حالت تمام‌صفحه انحصاری کار نمی‌کند." />
+    <string id="AIInfluence_WorldEventsPort" text="درگاه رابط وب رویدادهای جهان" />
+    <string id="AIInfluence_WorldEventsPort_Hint" text="درگاه localhost که رابط وب رویدادهای جهان از آن استفاده می‌کند." />
+    <string id="AIInfluence_ForceGenerateEvent" text="ساخت اجباری رویدادها" />
+    <string id="AIInfluence_ForceGenerateEvent_Hint" text="ساخت رویدادهای پویا را فوراً بر اساس وضعیت فعلی جهان و گفت‌وگوها اجرا می‌کند." />
+    <string id="AIInfluence_Group_UniqueAiCharacters" text="شخصیت‌های منحصربه‌فرد هوش مصنوعی" />
+    <string id="AIInfluence_UniqueAiCharactersAIBackend" text="بک‌اند هوش مصنوعی برای شخصیت‌های منحصربه‌فرد" />
+    <string id="AIInfluence_UniqueAiCharactersAIBackend_Hint" text="بک‌اند هوش مصنوعی برای ساخت NPCهای منحصربه‌فرد را انتخاب کنید. می‌تواند با هوش مصنوعی گفت‌وگوها متفاوت باشد. در Player2، مدل از مسیر «اتصال به هوش مصنوعی ← Player2 ← مدل‌ها بر اساس وظیفه» انتخاب می‌شود." />
+    <string id="AIInfluence_EnableUniqueAiCharacters" text="فعال‌سازی شخصیت‌های منحصربه‌فرد هوش مصنوعی" />
+    <string id="AIInfluence_EnableUniqueAiCharacters_Hint" text="هر از گاهی از هوش مصنوعی می‌خواهد یک NPC منحصربه‌فرد با نقش، ویژگی‌ها و مهارت‌های مخصوص خودش در نزدیکی بازیکن (در محدوده ظاهر شدن) ایجاد کند." />
+    <string id="AIInfluence_UniqueAiCharactersIntervalDays" text="فاصله ساخت شخصیت (روز)" />
+    <string id="AIInfluence_UniqueAiCharactersIntervalDays_Hint" text="شخصیت منحصربه‌فرد هوش مصنوعی هر چند روز داخل بازی ساخته شود؟ بازه: ۳ تا ۶۰. پیش‌فرض: ۱۰ روز." />
+    <string id="AIInfluence_PurgeUniqueAiCharacters" text="حذف همه شخصیت‌های ساخته‌شده" />
+    <string id="AIInfluence_PurgeUniqueAiCharacters_Button" text="حذف همه" />
+    <string id="AIInfluence_PurgeUniqueAiCharacters_Hint" text="دکمه ایمنی: همه NPCهای منحصربه‌فرد ساخته‌شده توسط AI Influence را برای همیشه از کارزار فعلی حذف می‌کند؛ خود شخصیت از بازی، زمینه هوش مصنوعی و فایل ذخیره‌اش پاک می‌شوند. این کار برگشت‌پذیر نیست." />
+    <string id="AIInfluence_PurgeUniqueAiCharacters_NoCampaign" text="این کار فقط در یک کارزار فعال در دسترس است." />
+    <string id="AIInfluence_PurgeUniqueAiCharacters_None" text="در کارزار فعلی هیچ شخصیت منحصربه‌فرد هوش مصنوعی ساخته نشده است." />
+    <string id="AIInfluence_PurgeUniqueAiCharacters_ConfirmTitle" text="حذف همه شخصیت‌های منحصربه‌فرد هوش مصنوعی" />
+    <string id="AIInfluence_PurgeUniqueAiCharacters_ConfirmDesc" text="همه {COUNT} شخصیت منحصربه‌فردی را که AI Influence ساخته، برای همیشه از این کارزار حذف می‌کنید؟ آن‌ها همراه با داده‌های ذخیره‌شده‌شان از بازی پاک می‌شوند. این کار برگشت‌پذیر نیست!" />
+    <string id="AIInfluence_PurgeUniqueAiCharacters_ConfirmYes" text="بله، همه را حذف کن" />
+    <string id="AIInfluence_PurgeUniqueAiCharacters_ConfirmCancel" text="لغو" />
+    <string id="AIInfluence_PurgeUniqueAiCharacters_Done" text="تعداد شخصیت‌های منحصربه‌فرد هوش مصنوعی حذف‌شده از کارزار: {COUNT}." />
+    <string id="AIInfluence_NPC_Erase_No_NPCs_Found" text="هیچ NPC آماده‌سازی‌شده‌ای پیدا نشد. هنوز هیچ NPCای ساخته نشده است." />
+    <string id="AIInfluence_NPC_Erase_Select_Title" text="انتخاب NPC برای حذف" />
+    <string id="AIInfluence_NPC_Erase_Select_Description" text="NPCای را انتخاب کنید که می‌خواهید برای همیشه از حافظه و فایل‌های ذخیره‌شده پاک شود. این کار برگشت‌پذیر نیست!" />
+    <string id="AIInfluence_NPC_Erase_Available_NPCs" text="NPCهای موجود (در مجموع {COUNT}):" />
+    <string id="AIInfluence_NPC_Erase_Page_Title" text="انتخاب NPC برای حذف (صفحه {PAGE}/{TOTAL})" />
+    <string id="AIInfluence_NPC_Erase_Select_NPC_Button" text="انتخاب NPC" />
+    <string id="AIInfluence_NPC_Erase_Next_Page_Button" text="صفحه بعد" />
+    <string id="AIInfluence_NPC_Erase_Previous_Page_Button" text="صفحه قبل" />
+    <string id="AIInfluence_NPC_Erase_Cancel_Button" text="لغو" />
+    <string id="AIInfluence_NPC_Erase_Enter_Number_Title" text="وارد کردن شماره NPC" />
+    <string id="AIInfluence_NPC_Erase_Enter_Number_Description" text="شماره NPCای را که می‌خواهید حذف کنید وارد کنید (۱ تا {COUNT}):" />
+    <string id="AIInfluence_NPC_Erase_Erase_Button" text="حذف" />
+    <string id="AIInfluence_NPC_Erase_Confirm_Title" text="تأیید حذف NPC" />
+    <string id="AIInfluence_NPC_Erase_Confirm_Description" text="مطمئنید می‌خواهید {NAME} را برای همیشه حذف کنید؟ این NPC به‌طور کامل از بازی پاک می‌شود. این کار برگشت‌پذیر نیست!" />
+    <string id="AIInfluence_NPC_Erase_Confirm_Yes_Button" text="بله، حذف کن" />
+    <string id="AIInfluence_NPC_Erase_Confirm_Cancel_Button" text="لغو" />
+    <string id="AIInfluence_NPC_Erase_Success_Message" text="{NAME} با موفقیت از حافظه و فایل‌های ذخیره‌شده حذف شد." />
+    <string id="AIInfluence_NPC_Erase_Failed_Message" text="حذف {NAME} انجام نشد. برای جزئیات، گزارش‌ها را بررسی کنید." />
+    <string id="AIInfluence_NPC_Erase_Invalid_Number_Message" text="شماره NPC نامعتبر است. عددی بین ۱ تا {COUNT} وارد کنید." />
+    <string id="AIInfluence_NPC_Erase_Error_Message" text="خطا هنگام نمایش پنجره انتخاب NPC: {ERROR}" />
   </strings>
 </base>
