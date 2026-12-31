@@ -387,5 +387,96 @@
     <string id="AIInfluence_NPC_Erase_Failed_Message" text="حذف {NAME} انجام نشد. برای جزئیات، گزارش‌ها را بررسی کنید." />
     <string id="AIInfluence_NPC_Erase_Invalid_Number_Message" text="شماره NPC نامعتبر است. عددی بین ۱ تا {COUNT} وارد کنید." />
     <string id="AIInfluence_NPC_Erase_Error_Message" text="خطا هنگام نمایش پنجره انتخاب NPC: {ERROR}" />
+      <string id="AIInfluence_Player2ModelSceneFights_Hint" text="مدل Player2 برای جمله‌های کوتاه در درگیری‌های خیابانی و تصمیم‌گیری درباره اینکه هرکس طرف چه کسی را بگیرد. گزینه «(پیش‌فرض برنامه Player2)» مدل مشخصی انتخاب نمی‌کند؛ خود برنامه Player2 تصمیم می‌گیرد." />
+    <string id="AIInfluence_Player2ModelCharacterDevelopment" text="رشد شخصیت" />
+    <string id="AIInfluence_Player2ModelCharacterDevelopment_Hint" text="مدل Player2 که پس از رویدادهای مهم، ویژگی‌های شخصیتی افراد را تغییر می‌دهد. گزینه «(پیش‌فرض برنامه Player2)» مدل مشخصی انتخاب نمی‌کند؛ خود برنامه Player2 تصمیم می‌گیرد." />
+    <string id="AIInfluence_Player2ModelContentEditor" text="ویرایشگر محتوا" />
+    <string id="AIInfluence_Player2ModelContentEditor_Hint" text="مدل Player2 برای تولید محتوای هوش مصنوعی در ویرایشگر محتوا؛ مثل جهان، خانواده‌ها و شخصیت‌های NPC. گزینه «(پیش‌فرض برنامه Player2)» مدل مشخصی انتخاب نمی‌کند." />
+    <string id="AIInfluence_Player2ModelPlayerLessons" text="درس‌های بازیکن" />
+    <string id="AIInfluence_Player2ModelPlayerLessons_Hint" text="مدل Player2 که بازخورد شما («گزارش اشتباه به هوش مصنوعی») را بررسی می‌کند و فهرست درس‌ها را بازنویسی می‌کند. گزینه «(پیش‌فرض برنامه Player2)» مدل مشخصی انتخاب نمی‌کند." />
+    <string id="AIInfluence_Player2ModelActions" text="اقدام‌ها" />
+    <string id="AIInfluence_Player2ModelActions_Hint" text="این مدل Player2 برای اجرای اقدام‌ها استفاده می‌شود: تصمیم شخصیت را به فرمان‌های داخل بازی تبدیل می‌کند (سفر، انتقال و تصمیم‌های پادشاهی). پیش‌فرض: GPT 5.6 Luna. گزینه «(پیش‌فرض برنامه Player2)» مدل مشخصی انتخاب نمی‌کند." />
+    <string id="AIInfluence_Player2ModelDiplomacyActions" text="اقدام‌های دیپلماتیک" />
+    <string id="AIInfluence_Player2ModelDiplomacyActions_Hint" text="این مدل Player2 برای اقدام‌های دیپلماتیک استفاده می‌شود: تصمیمی را که فرمانروا در بیانیه اعلام کرده به فرمان‌های داخل بازی تبدیل می‌کند (جنگ، صلح، اتحاد، خراج، سرزمین و مالیات). فقط وقتی فراخوانی می‌شود که فرمانروا اعلام کند بیانیه نتیجه عملی دارد. تنها در صورتی کار می‌کند که بک‌اند دیپلماسی روی Player2 باشد. پیش‌فرض: GPT 5.6 Luna." />
+    <string id="AIInfluence_Player2ModelQuests" text="مأموریت‌ها" />
+    <string id="AIInfluence_Player2ModelQuests_Hint" text="این مدل Player2 برای ساخت مأموریت استفاده می‌شود؛ وقتی شخصیت به بازیکن کاری می‌سپارد، مأموریت را طراحی می‌کند. پیش‌فرض: GPT 5.6 Luna." />
+    <string id="AIInfluence_Player2PatronModelsDropped" text="Player2: مدل‌های {MODELS} فقط برای حامیان Player2 در دسترس‌اند. وظایفی که از آن‌ها استفاده می‌کردند، حالا با مدل پیش‌فرض برنامه Player2 اجرا می‌شوند." />
+    <string id="AIInfluence_EnableTTSAnimations" text="فعال‌سازی انیمیشن TTS (هماهنگی لب‌ها)" />
+    <string id="AIInfluence_EnableTTSAnimations_Hint" text="هنگام پخش TTS، حرکت لب‌ها را با صدا هماهنگ می‌کند. اگر خاموش باشد، فقط صدا پخش می‌شود و دهان حرکت نمی‌کند. ژست‌ها و حالت چهره جداگانه و از تنظیمات پرامپت فعال می‌شوند." />
+    <string id="AIInfluence_EnableSTT" text="فعال‌سازی STT (تبدیل گفتار به متن)" />
+    <string id="AIInfluence_EnableSTT_Hint" text="تشخیص گفتار از طریق Player2 را فعال می‌کند. هنگام صحبت، کلید تعیین‌شده را نگه دارید و برای تشخیص گفتار رهایش کنید." />
+    <string id="AIInfluence_STTHoldKey" text="کلید نگه‌داشتن برای STT" />
+    <string id="AIInfluence_STTHoldKey_Hint" text="هنگام صحبت این کلید را نگه دارید. با رها کردن آن، ضبط متوقف می‌شود و متن تشخیص‌داده‌شده وارد یا ارسال می‌شود." />
+    <string id="AIInfluence_Group_AIConnection" text="اتصال به هوش مصنوعی" />
+    <string id="AIInfluence_Group_Voice" text="صدا و گفتار" />
+    <string id="AIInfluence_Group_STT" text="تشخیص گفتار (STT)" />
+    <string id="AIInfluence_Group_Dialogue" text="گفت‌وگوها" />
+    <string id="AIInfluence_Group_PromptContent" text="محتوای پرامپت" />
+    <string id="AIInfluence_Group_TrustLies" text="اعتماد و دروغ" />
+    <string id="AIInfluence_Group_AdvancedTrust" text="سامانه پیشرفته اعتماد" />
+    <string id="AIInfluence_Group_RelationChanges" text="تغییر رابطه‌ها" />
+    <string id="AIInfluence_Group_Recognition" text="شناخت بازیکن" />
+    <string id="AIInfluence_Group_DialogueVideo" text="ویدئو در گفت‌وگو (Player2)" />
+    <string id="AIInfluence_DialogueVideoResolution" text="کیفیت ویدئو" />
+    <string id="AIInfluence_DialogueVideoResolution_Hint" text="وضوح ویدئو برای گزینه «گفت‌وگو با ساخت ویدئو». کیفیت ۴۸۰p برای پنجره صحنه کافی و ارزان‌تر است؛ ۷۲۰p واضح‌تر است. ساخت ویدئو از اعتبار Player2 استفاده می‌کند: اول تصویر صحنه از مدل تصویر انتخاب‌شده درخواست می‌شود و بعد به تولیدکننده ویدئو فرستاده می‌شود. این کار ممکن است دو دقیقه یا بیشتر طول بکشد." />
+    <string id="AIInfluence_DialogueVideoDuration" text="مدت ویدئو" />
+    <string id="AIInfluence_DialogueVideoDuration_Hint" text="مدت ویدئوی صحنه بر حسب ثانیه (۵ تا ۳۰). هرچه طولانی‌تر باشد، هزینه و زمان ساخت بیشتر می‌شود. ساخت ویدئو از اعتبار Player2 استفاده می‌کند: ابتدا تصویر صحنه ساخته می‌شود و سپس به تولیدکننده ویدئو داده می‌شود. ممکن است دو دقیقه یا بیشتر طول بکشد." />
+    <string id="AIInfluence_DialogueVideoAudio" text="صدای ویدئو" />
+    <string id="AIInfluence_DialogueVideoAudio_Hint" text="از Player2 بخواهید ویدئو را همراه با صدا بسازد و صدا را هم‌زمان با ویدئو پخش کند. ویدئوی دارای صدا ممکن است اعتبار بیشتری مصرف کند. صدا از طریق ویندوز پخش می‌شود و صدای بازی روی آن اثری ندارد." />
+    <string id="AIInfluence_Group_MemoryRag" text="حافظه و RAG" />
+    <string id="AIInfluence_Group_AmbientConversations" text="گفت‌وگوهای خودجوش NPCها" />
+    <string id="AIInfluence_Group_MapInitiative" text="ابتکار عمل روی نقشه" />
+    <string id="AIInfluence_Group_HostileInitiative" text="ابتکار عمل خصمانه" />
+    <string id="AIInfluence_Group_Messengers" text="نامه‌های شما به NPCها" />
+    <string id="AIInfluence_Group_NpcLetters" text="نامه‌های NPCها و درخواست گفت‌وگو" />
+    <string id="AIInfluence_Group_Intimacy" text="صمیمیت و بارداری" />
+    <string id="AIInfluence_Group_NewsDistance" text="محدوده انتشار خبر" />
+    <string id="AIInfluence_Group_SocialFilters" text="فیلترهای اجتماعی" />
+    <string id="AIInfluence_Group_InfoExchange" text="تبادل اطلاعات میان NPCها" />
+    <string id="AIInfluence_Group_EventTypes" text="انواع رویداد" />
+    <string id="AIInfluence_Group_WarFatigue" text="فرسودگی جنگ" />
+    <string id="AIInfluence_Group_Maintenance" text="نگهداری و داده‌ها" />
+    <string id="AIInfluence_OpenRouterModel" text="مدل OpenRouter" />
+    <string id="AIInfluence_OpenRouterModel_Hint" text="مدل هوش مصنوعی برای گفت‌وگوها (مثلاً gpt-3.5-turbo یا gpt-4)." />
+    <string id="AIInfluence_TestOpenRouter" text="آزمایش اتصال به OpenRouter" />
+    <string id="AIInfluence_TestOpenRouter_Hint" text="اتصال به OpenRouter را آزمایش می‌کند. نتیجه در پیام‌های بازی نمایش داده می‌شود." />
+    <string id="AIInfluence_DeepSeekModel" text="مدل DeepSeek" />
+    <string id="AIInfluence_DeepSeekModel_Hint" text="نام مدل DeepSeek (مثلاً deepseek-chat)." />
+    <string id="AIInfluence_DeepSeekApiKey" text="کلید API سرویس DeepSeek" />
+    <string id="AIInfluence_DeepSeekApiKey_Hint" text="کلید API شما برای DeepSeek (فقط در صورت استفاده از DeepSeek لازم است)." />
+    <string id="AIInfluence_TestDeepSeek" text="آزمایش اتصال به DeepSeek" />
+    <string id="AIInfluence_TestDeepSeek_Hint" text="اتصال به DeepSeek را آزمایش می‌کند. نتیجه در پیام‌های بازی نمایش داده می‌شود." />
+    <string id="AIInfluence_TestPlayer2" text="آزمایش اتصال به Player2" />
+    <string id="AIInfluence_TestPlayer2_Hint" text="اتصال به Player2 را آزمایش می‌کند. نتیجه در پیام‌های بازی نمایش داده می‌شود." />
+    <string id="AIInfluence_DownloadPlayer2" text="دریافت Player2" />
+    <string id="AIInfluence_DownloadPlayer2_Button" text="باز کردن وب‌سایت Player2" />
+    <string id="AIInfluence_DownloadPlayer2_Hint" text="Player2 را دریافت کنید (API رایگان هوش مصنوعی)." />
+    <string id="AIInfluence_OllamaModel" text="مدل Ollama" />
+    <string id="AIInfluence_OllamaModel_Hint" text="نام مدل Ollama (مثلاً llama2، mistral یا codellama)." />
+    <string id="AIInfluence_TestOllama" text="آزمایش اتصال به Ollama" />
+    <string id="AIInfluence_TestOllama_Hint" text="اتصال به Ollama را آزمایش می‌کند. نتیجه در پیام‌های بازی نمایش داده می‌شود." />
+    <string id="AIInfluence_TestKoboldCpp" text="آزمایش اتصال به KoboldCpp" />
+    <string id="AIInfluence_TestKoboldCpp_Hint" text="اتصال به KoboldCpp را آزمایش می‌کند. نتیجه در پیام‌های بازی نمایش داده می‌شود." />
+    <string id="AIInfluence_EnableTTS" text="فعال‌سازی TTS (خواندن متن با صدا)" />
+    <string id="AIInfluence_EnableTTS_Hint" text="پاسخ‌های NPCها را با صدا می‌خواند. صداها بر اساس جنسیت به‌طور خودکار اختصاص داده می‌شوند." />
+    <string id="AIInfluence_TTSSpeed" text="سرعت TTS" />
+    <string id="AIInfluence_TTSSpeed_Hint" text="سرعت خواندن متن با صدا (از ۰٫۲۵ تا ۴٫۰)." />
+    <string id="AIInfluence_TTSVolume" text="بلندی صدای TTS" />
+    <string id="AIInfluence_TTSVolume_Hint" text="ضریب بلندی صدا (۰٫۱ کم، ۱٫۰ معمولی، ۳٫۰ بسیار بلند). تقویت صدا هنگام رمزگذاری صوت اعمال می‌شود." />
+    <string id="AIInfluence_ExportTTSVoices" text="خروجی گرفتن از صداهای موجود" />
+    <string id="AIInfluence_ExportTTSVoices_Button" text="خروجی گرفتن از صداها" />
+    <string id="AIInfluence_ExportTTSVoices_Hint" text="فهرست صداهای موجود TTS را در یک فایل متنی داخل پوشه مود ذخیره می‌کند. با استفاده از این فهرست می‌توانید صداها را دستی در فایل‌های json مربوط به NPCها تعیین کنید." />
+    <string id="AIInfluence_OpenLogsFolder" text="باز کردن پوشه گزارش‌ها" />
+    <string id="AIInfluence_OpenLogsFolder_Button" text="باز کردن پوشه گزارش‌ها" />
+    <string id="AIInfluence_OpenLogsFolder_Hint" text="پوشه گزارش‌های مود را در Windows Explorer باز می‌کند." />
+    <string id="AIInfluence_EnableSpatialVoice" text="صدای سه‌بعدی (OpenAL)" />
+    <string id="AIInfluence_EnableSpatialVoice_Hint" text="صدا از محل ایستادن گوینده پخش می‌شود: از نزدیک بلندتر است، فراتر از محدوده شنود به گوش نمی‌رسد و نسبت به دوربین جهت‌گیری دارد. فایل soft_oal.dll (نسخه Win64 از OpenAL Soft) باید کنار AIInfluence.dll باشد؛ بدون آن صدا مثل قبل بدون موقعیت مکانی پخش می‌شود، چون موتور بازی نمی‌تواند فایل‌های صوتی خارجی را در فضا جای‌گذاری کند." />
+    <string id="AIInfluence_SpatialVoiceHeadphones" text="صدای سه‌بعدی: حالت هدفون" />
+    <string id="AIInfluence_SpatialVoiceHeadphones_Hint" text="OpenAL صدا را برای هدفون تنظیم می‌کند (HRTF) تا حس ارتفاع و شنیدن صدا از پشت ایجاد شود. برای بلندگوها خاموش بماند. پس از راه‌اندازی دوباره بازی اعمال می‌شود، چون دستگاه صوتی فقط یک‌بار در هر نشست باز می‌شود." />
+    <string id="AIInfluence_OverheardLifespan" text="مدت نگهداری حرف‌های شنیده‌شده (روز)" />
+    <string id="AIInfluence_OverheardLifespan_Hint" text="حرفی که NPCها می‌شنوند چند روز داخل بازی در تاریخچه‌شان باقی بماند و سپس حذف شود. درست پیش از ارسال پرامپت بررسی می‌شود (وقتی بازیکن با NPC حرف می‌زند یا NPC خودش شروع به صحبت می‌کند). پیش‌فرض: ۱۵. مقدار ۰ یعنی حذف نشود." />
+    <string id="AIInfluence_ForceCloseDialog" text="بستن اجباری گفت‌وگو" />
+    <string id="AIInfluence_ForceCloseDialog_Button" text="رفع گیر کردن گفت‌وگو" />
+    <string id="AIInfluence_ForceCloseDialog_Hint" text="گفت‌وگوی فعلی را به‌اجبار تمام می‌کند و قفل NPCها را برمی‌دارد. اگر گفت‌وگو گیر کرد، از این گزینه استفاده کنید." />
   </strings>
 </base>
