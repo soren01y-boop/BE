@@ -1556,5 +1556,28 @@
     <string id="AIInfluence_DiseaseMaxMoralePenalty_Hint" text="بیشترین جریمه مجاز روحیه برای بیماری‌های هوش مصنوعی. مقدار ۳۰- یعنی هیچ بیماری نمی‌تواند بیش از ۳۰ امتیاز از روحیه کم کند. پیش‌فرض: ۳۰-." />
     <string id="AIInfluence_DiseaseMaxPhysicalSkillPenalty" text="حداکثر جریمه مهارت‌های جسمانی" />
     <string id="AIInfluence_DiseaseMaxPhysicalSkillPenalty_Hint" text="بیشترین جریمه مجاز برای مهارت‌های جسمانی در بیماری‌های هوش مصنوعی. روی همه مهارت‌های رزمی اعمال می‌شود. پیش‌فرض: ۳۰-." />
+      <string id="AIInfluence_EnableDiseaseOutbreakEvents" text="فعال‌سازی رویدادهای همه‌گیری بیماری" />
+    <string id="AIInfluence_EnableDiseaseOutbreakEvents_Hint" text="ساخت رویدادهای همه‌گیری بیماری، مثل اپیدمی‌ها، طاعون و عفونت‌ها را فعال می‌کند." />
+    <string id="AIInfluence_DiseaseOutbreakEventsChance" text="شانس همه‌گیری بیماری (%)" />
+    <string id="AIInfluence_DiseaseOutbreakEventsChance_Hint" text="احتمال ساخت رویداد همه‌گیری بیماری در صورت فعال بودن این گزینه. پیش‌فرض: ۱۰٪." />
+    <string id="AIInfluence_EnableNPCLastMessageHistory" text="نمایش آخرین پیام NPC در گفت‌وگو" />
+    <string id="AIInfluence_EnableNPCLastMessageHistory_Hint" text="اگر روشن باشد، آخرین پیام NPC در پنجره ورود متن نمایش داده می‌شود تا گفت‌وگوی قبلی را به یاد بیاورید." />
+    <string id="AIInfluence_EnableAmbientNpcConversationTTS" text="فعال‌سازی TTS برای گفت‌وگوهای پس‌زمینه NPCها" />
+    <string id="AIInfluence_EnableAmbientNpcConversationTTS_Hint" text="اگر TTS سراسری روشن باشد، به گفت‌وگوهای پس‌زمینه NPC با NPC هم اجازه می‌دهد از صدا استفاده کنند." />
+    <string id="AIInfluence_EnableConversationOverheadText" text="نمایش متن گفت‌وگو بالای سر شخصیت‌ها" />
+    <string id="AIInfluence_EnableConversationOverheadText_Hint" text="جمله‌های گفت‌وگوهای گروهی، NPC با NPC و گفت‌وگوهای پس‌زمینه را وقتی بازیکن به‌اندازه کافی نزدیک است، بالای سر شخصیت‌ها نمایش می‌دهد." />
+    <string id="AIInfluence_ShowNpcThinkingIndicator" text="نمایش نشانگر آماده‌سازی پاسخ NPC" />
+    <string id="AIInfluence_ShowNpcThinkingIndicator_Hint" text="وقتی هوش مصنوعی در حال نوشتن جمله NPC در حلقه گفت‌وگوست، کادری با نقطه‌های متحرک بالای سر او ظاهر می‌شود تا معلوم باشد چه کسی می‌خواهد صحبت کند. همراه با گزینه «نمایش متن گفت‌وگو بالای سر شخصیت‌ها» کار می‌کند." />
+    <string id="AIInfluence_ConversationHearingRadius" text="شعاع شنیدن گفت‌وگو" />
+    <string id="AIInfluence_ConversationHearingRadius_Hint" text="حداکثر فاصله‌ای که گفتار معمولی شنیده می‌شود؛ هم برای شما (صدا، متن بالای سر و اعلان‌های محلی) و هم برای NPCهایی که به گفت‌وگوی دیگران گوش می‌دهند. نجوا از یک‌چهارم این فاصله و فریاد از دو برابر آن شنیده می‌شود؛ دیوارها صدا را تضعیف می‌کنند. بیرون از این محدوده، NPCها از پرامپت‌های کوتاه بدون TTS استفاده می‌کنند. پیش‌فرض: ۱۰." />
+    <string id="AIInfluence_ConversationOverheadTextRadius" text="شعاع نمایش متن بالای سر" />
+    <string id="AIInfluence_ConversationOverheadTextRadius_Hint" text="حداکثر فاصله از بازیکن که متن گفت‌وگو بالای سر شخصیت‌ها دیده می‌شود. پیش‌فرض: ۵." />
+    <string id="AIInfluence_AmbientNpcConversationChance" text="شانس گفت‌وگوی پس‌زمینه" />
+    <string id="AIInfluence_AmbientNpcConversationChance_Hint" text="احتمال اینکه هر بار بررسی گفت‌وگوهای پس‌زمینه، در صورت وجود دو NPC مناسب، گفت‌وگویی میان آن‌ها آغاز شود. پیش‌فرض: ۰٫۲۰." />
+    <string id="AIInfluence_RenownGain" text="شهرت خاندان به‌اندازه {renown} افزایش یافت." />
+    <string id="AIInfluence_QuestGiverDied" text="مأموریت شکست خورد: مأموریت‌دهنده کشته شد." />
+    <string id="AIInfluence_ArenaTrainTroops" text="آموزش سربازان در میدان تمرین" />
+    <string id="AIInfluence_ArenaTrainMyTroops" text="آموزش جنگجویان من" />
+    <string id="AIInfluence_ArenaTrainCompanion" text="آموزش سربازان همراه" />
   </strings>
 </base>
