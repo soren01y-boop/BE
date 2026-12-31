@@ -83,9 +83,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_amata" name="{=Settlements.Settlement.name.village_arab_amata}آماتا" posX="1032.379" posY="767.228" culture="Culture.arab" text="{=Amata}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -95,9 +95,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_bete" name="{=Settlements.Settlement.name.village_arab_bete}بِته" posX="1095.703" posY="729.776" culture="Culture.arab" text="{=Bete}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -107,9 +107,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_gabare" name="{=Settlements.Settlement.name.village_arab_gabare}گاباره" posX="1084.453" posY="790.834" culture="Culture.arab" text="{=Gabare}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -119,9 +119,9 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_modiana" name="{=Settlements.Settlement.name.village_arab_modiana}مودیانا" posX="1013.047" posY="674.695" culture="Culture.arab" text="{=Modiana}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -131,9 +131,9 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_obora" name="{=Settlements.Settlement.name.village_arab_obora}اوبورا" posX="1053.218" posY="732.968" culture="Culture.arab" text="{=Obora}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -143,9 +143,9 @@
 		<Location id="village_center" scene_name="aserai_village_m" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_ostama" name="{=Settlements.Settlement.name.village_arab_ostama}اوستاما" posX="1022.174" posY="703.491" culture="Culture.arab" text="{=Ostama}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -155,9 +155,9 @@
 		<Location id="village_center" scene_name="aserai_village_j" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_sevia" name="{=Settlements.Settlement.name.village_arab_sevia}سویا" posX="1094.444" posY="761.282" culture="Culture.arab" text="{=Sevia}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -167,9 +167,9 @@
 		<Location id="village_center" scene_name="aserai_village_k" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_thapaua" name="{=Settlements.Settlement.name.village_arab_thapaua}تاپائوا" posX="1074.183" posY="703.791" culture="Culture.arab" text="{=Thapaua}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -179,9 +179,9 @@
 		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="town_arab_hira" name="{=Settlements.Settlement.name.town_arab_hira}حیره" owner="Faction.clan_lakhmid_2" posX="1174.941" posY="788.26" culture="Culture.arab" gate_posX="1175.492" gate_posY="785.3644" text="{=town_arab_hira_desc}پایتخت کهن لخمیان در کنار فرات؛ شهری با ساختمان‌های خشتی و نخلستان‌ها که زندگی‌اش به راه‌های کاروانی بیابان وابسته بود.">
 	<Components>
@@ -213,9 +213,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement><Settlement id="castle_arab_balsara" name="{=rashidun_name_castle_arab_balsara}بصره" owner="Faction.clan_rashidun_sahm" posX="1245.89" posY="774.247" culture="Culture.arab" gate_posX="1243.691" gate_posY="773.987" text="{=rashidun_desc_castle_arab_balsara}بصره، سکونتگاه نظامی‌ای که در روزگار خلافت عمر بنیاد گذاشته شد. این مدخلِ قلعه‌مانند برای حفظ یک پایگاه راهبردی در گیم‌پلی نگه داشته شده و شناسهٔ داخلی آن تغییر نکرده است.">
 	<Components>
@@ -271,9 +271,9 @@
 		<Location id="village_center" scene_name="aserai_village_k" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_idirara" owner="Faction.clan_rashidun_harith" name="{=Settlements.Settlement.name.village_arab_idirara}ایدیرارا" posX="1134.001" posY="824.682" culture="Culture.arab" text="{=Idirara}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -283,9 +283,9 @@
 		<Location id="village_center" scene_name="be_arab_village_zenobia" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_larsa" owner="Faction.clan_rashidun_zuhra" name="{=Settlements.Settlement.name.village_arab_larsa}لارسا" posX="1212.76" posY="776.351" culture="Culture.arab" text="{=Larsa}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -295,9 +295,9 @@
 		<Location id="village_center" scene_name="aserai_village_g" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_rheganna" owner="Faction.clan_rashidun_aws" name="{=Settlements.Settlement.name.village_arab_rheganna}رگانّا" posX="1132.433" posY="790.529" culture="Culture.arab" text="{=Rheganna}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -307,9 +307,9 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_satula" owner="Faction.clan_rashidun_khazraj" name="{=Settlements.Settlement.name.village_arab_satula}ساتولا" posX="1218.293" posY="730.425" culture="Culture.arab" text="{=Satula}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -319,9 +319,9 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_arab_themna" owner="Faction.clan_lakhmid_1" name="{=Settlements.Settlement.name.village_arab_themna}تِمنا" posX="1143.739" posY="762.801" culture="Culture.arab" text="{=Themna}آبادی‌ای در سرزمین عربستان.">
 	<Components>
@@ -331,9 +331,9 @@
 		<Location id="village_center" scene_name="aserai_village_b" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
 
@@ -371,9 +371,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="town_ere_bostra" name="{=Settlements.Settlement.name.town_ere_bostra}بُصری" owner="Faction.clan_salihid_2" posX="1013.356" posY="787.124" culture="Culture.arab" gate_posX="1013.752" gate_posY="784.2892" text="{=Bostra}شهری در فلسطین">
@@ -406,9 +406,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="village_ere_aelana" owner="Faction.clan_rashidun" name="{=rashidun_name_village_ere_aelana}ایله" posX="990.655" posY="719.887" culture="Culture.arab" text="{=rashidun_desc_village_ere_aelana}ایله (آیلانا)، بندر دریای سرخ در ابتدای خلیج عقبه.">
@@ -419,9 +419,9 @@
 		<Location id="village_center" scene_name="aserai_village_l" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="village_ere_aelia" owner="Faction.clan_salihid_1" name="{=rashidun_name_village_ere_aelia}بیت‌المقدس" posX="985.436" posY="770.713" culture="Culture.arab" text="{=rashidun_desc_village_ere_aelia}بیت‌المقدس (ایلیا / القدس)، شهری که در سال ۶۳۷ میلادی به خلیفه عمر تسلیم شد.">
@@ -432,9 +432,9 @@
 		<Location id="village_center" scene_name="empire_village_004" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="village_ere_areopolis" owner="Faction.clan_rashidun" name="{=Settlements.Settlement.name.village_ere_areopolis}آرئوپولیس" posX="1007.114" posY="760.353" culture="Culture.arab" text="{=Areopolis}آبادی‌ای در فلسطین.">
@@ -445,9 +445,9 @@
 		<Location id="village_center" scene_name="aserai_village_e" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="village_ere_damascus" owner="Faction.clan_salihid_2" name="{=Settlements.Settlement.name.village_ere_damascus}دمشق" posX="1008.731" posY="812.731" culture="Culture.arab" text="{=Damascus}آبادی‌ای در فلسطین.">
@@ -458,12 +458,12 @@
 		<Location id="village_center" scene_name="empire_village_004" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
-<Settlement id="village_ere_mampsis" owner="Faction.clan_rashidun" name="{=Settlements.Settlement.name.village_ere_mampsis}ممپسيس" posX="985.425" posY="741.24" culture="Culture.arab" text="{=Mampsis}آبادی‌ای در فلسطین.">
+<Settlement id="village_ere_mampsis" owner="Faction.clan_rashidun" name="{=Settlements.Settlement.name.village_ere_mampsis}ممپسیس" posX="985.425" posY="741.24" culture="Culture.arab" text="{=Mampsis}آبادی‌ای در فلسطین.">
 	<Components>
 		<Village id="village_comp_ere_mampsis" village_type="VillageType.clay_mine" hearth="1000" bound="Settlement.town_ere_petra" background_crop_position="0.0" background_mesh="gui_bg_village_empire" wait_mesh="wait_empire_village" castle_background_mesh="gui_bg_castle_empire"/>
 	</Components>
@@ -471,9 +471,9 @@
 		<Location id="village_center" scene_name="aserai_village_j" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="village_ere_tripolis" owner="Faction.clan_rashidun" name="{=rashidun_name_village_ere_tripolis}طرابلس" posX="991.663" posY="826.278" culture="Culture.arab" text="{=rashidun_desc_village_ere_tripolis}طرابلس فینیقیه (تریپولیس)، سکونتگاهی ساحلی در سرزمین شام.">
@@ -484,9 +484,9 @@
 		<Location id="village_center" scene_name="empire_village_003" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="village_ere_tyrus" owner="Faction.clan_rashidun_sahm" name="{=rashidun_name_village_ere_tyrus}صور" posX="983.334" posY="799.945" culture="Culture.arab" text="{=rashidun_desc_village_ere_tyrus}صور (تیرُس باستان)، شهری ساحلی در سرزمین شام.">
@@ -497,9 +497,9 @@
 		<Location id="village_center" scene_name="empire_village_003" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement>
 
@@ -534,9 +534,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="castle_arab_hajr_yamama" name="{=rashidun_name_castle_arab_hajr_yamama}حَجر یمامه" owner="Faction.clan_rashidun" posX="1167.183" posY="618.314" culture="Culture.arab" gate_posX="1166.5020" gate_posY="620.4211">
@@ -593,9 +593,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="castle_arab_al_kharj" name="{=rashidun_name_castle_arab_al_kharj}خرج" owner="Faction.clan_rashidun" posX="1203.680" posY="581.760" culture="Culture.arab" gate_posX="1202.9990" gate_posY="583.8671">
@@ -652,9 +652,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="castle_arab_fayd" name="{=rashidun_name_castle_arab_fayd}فید" owner="Faction.clan_rashidun" posX="1194.073" posY="670.504" culture="Culture.arab" gate_posX="1193.3920" gate_posY="672.6111">
@@ -711,9 +711,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="castle_arab_qatif" name="{=rashidun_name_castle_arab_qatif}قطیف" owner="Faction.clan_rashidun_zuhra" posX="1280.253" posY="605.004" culture="Culture.arab" gate_posX="1279.5720" gate_posY="607.1111">
@@ -770,9 +770,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="castle_arab_tuwam" name="{=rashidun_name_castle_arab_tuwam}توام" owner="Faction.clan_rashidun_makhzum" posX="1315.770" posY="561.550" culture="Culture.arab" gate_posX="1315.0890" gate_posY="563.6571">
@@ -829,9 +829,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="castle_arab_nizwa" name="{=rashidun_name_castle_arab_nizwa}Nizwa" owner="Faction.clan_lakhmid_2" posX="1396.230" posY="553.050" culture="Culture.arab" gate_posX="1395.5490" gate_posY="555.1571">
@@ -888,9 +888,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="town_arab_dibba" name="{=rashidun_name_town_arab_dibba}دبا" owner="Faction.clan_rashidun_aws" posX="1436.910" posY="617.140" culture="Culture.arab" gate_posX="1437.4610" gate_posY="614.2444" text="{=rashidun_desc_town_arab_dibba}دبا، بازاری پیشااسلامی و بندری در آغاز دورهٔ اسلامی که با درگیری‌های دوران رِدّه پیوند دارد.">
@@ -923,9 +923,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="castle_arab_marib" name="{=rashidun_name_castle_arab_marib}Marib" owner="Faction.clan_rashidun" posX="1295.853" posY="486.054" culture="Culture.arab" gate_posX="1295.1720" gate_posY="488.1611">
@@ -982,9 +982,9 @@
 		<Location id="house_3" scene_name="arabian_house_new_a_interior_a_house"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Backstreet" name="{=a0MVffcN}Backstreet"/>
-		<Area type="Clearing" name="{=LWHIVshb}Clearing"/>
-		<Area type="Waterfront" name="{=Rr1cy5Sk}Waterfront"/>
+		<Area type="Backstreet" name="{=a0MVffcN}کوچهٔ پشتی"/>
+		<Area type="Clearing" name="{=LWHIVshb}محوطهٔ باز"/>
+		<Area type="Waterfront" name="{=Rr1cy5Sk}کنار آب"/>
 	</CommonAreas>
 </Settlement>
 <Settlement id="castle_arab_julfar" name="{=rashidun_name_castle_arab_julfar}Julfar" owner="Faction.clan_rashidun_makhzum" posX="1401.943" posY="653.954" culture="Culture.arab" gate_posX="1401.2620" gate_posY="656.0611">
@@ -1019,9 +1019,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_al_kharj_02" name="{=village_name_village_rashidun_al_kharj_02}Yabrin" posX="1167.680" posY="581.760" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1031,9 +1031,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_fayd_01" name="{=village_name_village_rashidun_fayd_01}Zubala" posX="1162.416" posY="678.047" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1043,9 +1043,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_fayd_02" name="{=village_name_village_rashidun_fayd_02}Rabadhah" posX="1228.398" posY="666.412" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1055,9 +1055,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_hajr_yamama_01" name="{=village_name_village_rashidun_hajr_yamama_01}Qaryat al-Faw" posX="1147.029" posY="641.634" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1067,9 +1067,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_hajr_yamama_02" name="{=village_name_village_rashidun_hajr_yamama_02}Jaw al-Yamamah" posX="1184.249" posY="643.754" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1079,9 +1079,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_julfar_01" name="{=village_name_village_rashidun_julfar_01}Dhayah" posX="1429.151" posY="665.609" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1091,9 +1091,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_julfar_02" name="{=village_name_village_rashidun_julfar_02}Shimal" posX="1414.109" posY="676.564" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1103,9 +1103,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_marib_01" name="{=village_name_village_rashidun_marib_01}Sirwah" posX="1324.499" posY="450.514" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1115,9 +1115,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_marib_02" name="{=village_name_village_rashidun_marib_02}Harib" posX="1286.609" posY="531.304" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1127,9 +1127,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_nizwa_01" name="{=village_name_village_rashidun_nizwa_01}Bahla" posX="1383.279" posY="574.854" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1139,9 +1139,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_nizwa_02" name="{=village_name_village_rashidun_nizwa_02}Manah" posX="1419.370" posY="525.472" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1151,9 +1151,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_qatif_01" name="{=village_name_village_rashidun_qatif_01}Tarut" posX="1305.769" posY="618.764" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1163,9 +1163,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_qatif_02" name="{=village_name_village_rashidun_qatif_02}Safwa" posX="1255.989" posY="624.664" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1175,9 +1175,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_tuwam_01" name="{=village_name_village_rashidun_tuwam_01}Jimi" posX="1348.659" posY="538.384" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1187,9 +1187,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_tuwam_02" name="{=village_name_village_rashidun_tuwam_02}Hili" posX="1336.769" posY="585.344" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1199,9 +1199,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_al_aflaj_01" name="{=village_name_village_rashidun_al_aflaj_01}Layla" posX="1229.660" posY="503.103" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1211,9 +1211,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_al_aflaj_02" name="{=village_name_village_rashidun_al_aflaj_02}Wadi al-Dawasir" posX="1261.769" posY="556.194" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1223,9 +1223,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_al_shihr_01" name="{=village_name_village_rashidun_al_shihr_01}Sayhut" posX="1349.719" posY="504.534" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1235,9 +1235,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_al_shihr_02" name="{=village_name_village_rashidun_al_shihr_02}Qana" posX="1393.709" posY="519.824" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1247,9 +1247,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_dibba_01" name="{=village_name_village_rashidun_dibba_01}Kalba" posX="1473.000" posY="618.740" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1259,9 +1259,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_dibba_02" name="{=village_name_village_rashidun_dibba_02}Khor Fakkan" posX="1430.509" posY="589.234" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1271,9 +1271,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_hajar_bahrayn_01" name="{=village_name_village_rashidun_hajar_bahrayn_01}Awal" posX="1289.619" posY="688.394" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1283,9 +1283,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_hajar_bahrayn_02" name="{=village_name_village_rashidun_hajar_bahrayn_02}Juwatha" posX="1263.949" posY="713.324" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1295,9 +1295,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_najran_01" name="{=village_name_village_rashidun_najran_01}Bir Hima" posX="1149.5" posY="507.94" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1307,9 +1307,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_najran_02" name="{=village_name_village_rashidun_najran_02}Al-Ukhdud" posX="1196.440" posY="520.807" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1319,9 +1319,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_sohar_01" name="{=village_name_village_rashidun_sohar_01}Liwa" posX="1330.749" posY="657.664" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1331,9 +1331,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_sohar_02" name="{=village_name_village_rashidun_sohar_02}Barka" posX="1367.009" posY="607.114" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1343,9 +1343,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_taif_01" name="{=village_name_village_rashidun_taif_01}Bakkah" posX="1105.132" posY="568.120" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1355,9 +1355,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_taif_02" name="{=village_name_village_rashidun_taif_02}Mina" posX="1138.267" posY="559.746" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1367,9 +1367,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_tharmada_01" name="{=village_name_village_rashidun_tharmada_01}Ushaiger" posX="1224.899" posY="629.694" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1379,9 +1379,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_tharmada_02" name="{=village_name_village_rashidun_tharmada_02}Marat" posX="1236.109" posY="613.724" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1391,9 +1391,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_zafar_01" name="{=village_name_village_rashidun_zafar_01}Sumhuram" posX="1447.049" posY="532.514" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1403,9 +1403,9 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement><Settlement id="village_rashidun_zafar_02" name="{=village_name_village_rashidun_zafar_02}Mirbat" posX="1465.369" posY="568.434" culture="Culture.arab" text="{=!}روستایی در زمین‌های پیرامون سکونتگاه وابسته به آن.">
 	<Components>
@@ -1415,8 +1415,8 @@
 		<Location id="village_center" scene_name="aserai_village_c" max_prosperity="1000"/>
 	</Locations>
 	<CommonAreas>
-		<Area type="Pasture" name="{=fOUsLdZR}Pasture"/>
-		<Area type="Thicket" name="{=66Mzk0NZ}Thicket"/>
-		<Area type="Bog" name="{=iXA5SttU}Bog"/>
+		<Area type="Pasture" name="{=fOUsLdZR}چراگاه"/>
+		<Area type="Thicket" name="{=66Mzk0NZ}بیشه"/>
+		<Area type="Bog" name="{=iXA5SttU}باتلاق"/>
 	</CommonAreas>
 </Settlement></Settlements>
