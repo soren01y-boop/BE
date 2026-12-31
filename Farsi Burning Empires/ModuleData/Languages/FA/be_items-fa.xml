@@ -1,1027 +1,1028 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <base type="string">
     <tags>
-        <tag language="Farsi" />
+        <tag language="Farsi"/>
     </tags>
     <strings>
-        <string id="1CPdu9K0" text="سنگ پرتابی سنگین" />
-        <string id="be_alan_helm" text="کلاه‌خود قدیمی لایه‌لایه سرمتی" />
-        <string id="be_alan_helm2" text="کلاه‌خود لایه‌لایه سرمتی" />
-        <string id="be_arab_round_shield" text="سپر چرمی شرقی" />
-        <string id="be_arabaian_wicker_shield" text="سپر حصیری شش‌ضلعی شرقی" />
-        <string id="be_arabaian_wicker_shield_umbo" text="سپر حصیری شش‌ضلعی شرقی با برجستگی" />
-        <string id="be_arabian_ghutrah_a" text="غتره رنگ‌شده شرقی" />
-        <string id="be_arabian_ghutrah_b" text="غتره رنگ‌شده شرقی" />
-        <string id="be_arabian_skirt_scarf" text="لنگ سفید شرقی" />
-        <string id="be_arabian_skirt_scarf_dyed" text="لنگ رنگ‌شده شرقی" />
-        <string id="be_arabian_skirt_shirt_a" text="پیراهن رنگ‌شده شرقی با لنگ" />
-        <string id="be_arabian_skirt_shirt_b" text="پیراهن رنگ‌شده شرقی با لنگ" />
-        <string id="be_arabian_skirt_shirt_c" text="پیراهن سفید شرقی با لنگ" />
-        <string id="be_arcuballista_a" text="کمان‌زن" />
-        <string id="be_arrows_1" text="تیرهای شکار" />
-        <string id="be_arrows_2" text="تیرهای بادکین" />
-        <string id="be_arrows_3" text="تیرهای دندانه‌دار" />
-        <string id="be_arrows_4" text="تیرهای نافذ" />
-        <string id="be_arrows_5" text="تیرهای سنگین" />
-        <string id="be_arrows_blunt" text="تیرهای کند" />
-        <string id="be_aserai_female_civil_a" text="لباس شرقی" />
-        <string id="be_aserai_female_civil_b" text="لباس دوخته‌شده شرقی" />
-        <string id="be_aserai_robe_c_chain" text="ردا روی پیراهن زره شرقی" />
-        <string id="be_aserai_scale_armor_b" text="زره فلس‌دار بدون آستین سرمتی" />
-        <string id="be_aserai_tunic_waistcoat" text="لباس تجملی شرقی" />
-        <string id="be_aserai_tunic_waistcoat_white" text="لباس تجملی سفید شرقی" />
-        <string id="be_augs_cheek2" text="کلاه‌خود برنزی ژرمنی" />
-        <string id="be_augsburg_1_helmet" text="کلاه‌خود برنزی آگسبورگ ۱ ژرمنی" />
-        <string id="be_augsburg_1_helmet_iron" text="کلاه‌خود قدیمی آگسبورگ ۱ ژرمنی" />
-        <string id="be_augsburg_1_helmet_iron_masked" text="کلاه‌خود ماسک‌دار آگسبورگ ۱ ژرمنی" />
-        <string id="be_augsburg_1_helmet_steel" text="کلاه‌خود آگسبورگ ۱ ژرمنی" />
-        <string id="be_augsburg_2_helmet" text="کلاه‌خود برنزی آگسبورگ ژرمنی" />
-        <string id="be_augsburg_2_helmet_boar" text="کلاه‌خود آگسبورگ ۲ با تاج گراز ژرمنی" />
-        <string id="be_augsburg_2_helmet_gold" text="کلاه‌خود زراندود آگسبورگ ژرمنی" />
-        <string id="be_augsburg_2_helmet_iron" text="کلاه‌خود آهنی آگسبورگ ژرمنی" />
-        <string id="be_bandit_cap" text="کلاه راهزن ژرمنی" />
-        <string id="be_battania_dress_a" text="لباس تارتان سلتی" />
-        <string id="be_battania_dress_c" text="لباس جنگلی سلتی" />
-        <string id="be_battania_simple_spangenhelm" text="کلاه‌خود جمجمه‌ای سلتی" />
-        <string id="be_battanian_skull_cap" text="کلاه‌خود جمجمه‌ای ژرمنی" />
-        <string id="be_beadurof_shield_1" text="سپر بیضی قرمز رومی" />
-        <string id="be_beadurof_shield_3" text="سپر بیضی آبی رومی" />
-        <string id="be_beadurof_shield_4" text="سپر بیضی سفید رومی" />
-        <string id="be_berkasovo_2_helmet" text="کلاه‌خود برنزی برکاسوو ژرمنی" />
-        <string id="be_berkasovo_2_helmet_cap" text="کلاه برکاسوو ۲ ژرمنی" />
-        <string id="be_berkasovo_2_helmet_feather" text="کلاه برکاسوو ۲ ژرمنی" />
-        <string id="be_berkasovo_2_helmet_gold" text="کلاه‌خود زراندود برکاسوو ژرمنی" />
-        <string id="be_berkasovo_2_helmet_iron" text="کلاه‌خود آهنی برکاسوو ژرمنی" />
-        <string id="be_bolt_a" text="تیرکمان‌های کمان‌زن" />
-        <string id="be_bracelet_bronze" text="دستبند برنزی" />
-        <string id="be_bracelet_gold" text="دستبند طلایی" />
-        <string id="be_bracelet_iron" text="دستبند آهنی" />
-        <string id="be_bracelet_silver" text="دستبند نقره‌ای" />
-        <string id="be_breda" text="کلاه‌خود نوک‌تیز سرمتی" />
-        <string id="be_breda_aventail" text="کلاه‌خود نوک‌تیز سرمتی با محافظ گردن" />
-        <string id="be_breda_closed" text="کلاه‌خود نوک‌تیز بسته سرمتی" />
-        <string id="be_breda_iron" text="کلاه‌خود نوک‌تیز سرمتی" />
-        <string id="be_breda_iron_aventail" text="کلاه‌خود نوک‌تیز سرمتی با محافظ گردن" />
-        <string id="be_breda_iron_closed" text="کلاه‌خود نوک‌تیز بسته سرمتی" />
-        <string id="be_camel_scale_armor_bronze" text="زره شتر برنزی شرقی" />
-        <string id="be_camel_scale_armor_half_bronze" text="نیم‌زره شتر برنزی شرقی" />
-        <string id="be_camel_scale_armor_half_iron" text="نیم‌زره شتر آهنی شرقی" />
-        <string id="be_camel_scale_armor_iron" text="زره شتر آهنی شرقی" />
-        <string id="be_campagimanica_1" text="کفش کمپاگی با محافظ صفحه‌ای ژرمنی" />
-        <string id="be_cape_a1a" text="شنل سلطنتی قرمز رومی" />
-        <string id="be_cape_bear" text="پوست خرس ژرمنی" />
-        <string id="be_cape_celtic_a" text="شنل تارتان بزرگ سلتی" />
-        <string id="be_cape_celtic_a2" text="شنل تارتان بزرگ سلتی" />
-        <string id="be_cape_celtic_a3" text="شنل تارتان بزرگ سلتی" />
-        <string id="be_cape_celtic_a4" text="شنل تارتان بزرگ سلتی" />
-        <string id="be_cape_celtic_b" text="شنل تارتان باریک سلتی" />
-        <string id="be_cape_celtic_c" text="شنل تارتان باریک سلتی" />
-        <string id="be_cape_celtic_dyed" text="شنل تارتان رنگ‌شده سلتی" />
-        <string id="be_cape_celtic_dyed1" text="شنل تارتان رنگ‌شده سلتی" />
-        <string id="be_cape_frilled_brown" text="شنل چیندار قهوه‌ای رومی" />
-        <string id="be_cape_frilled_dyed" text="شنل چیندار رنگ‌شده رومی" />
-        <string id="be_cape_frilled_white" text="شنل چیندار سفید رومی" />
-        <string id="be_caucasian_armour_mail" text="زره زنجیری آستین‌کوتاه شرقی" />
-        <string id="be_caucasian_armour_mail_decorated" text="زره زنجیری آستین‌کوتاه تزئین‌شده شرقی" />
-        <string id="be_caucasian_dura_mail_coif" text="کلاه زنجیری شرقی" />
-        <string id="be_caucasian_dura_mail_coif_short" text="کلاه زنجیری کوتاه شرقی" />
-        <string id="be_caucasian_dura_phrygian_cap" text="کلاه فریجی خاکستری شرقی" />
-        <string id="be_caucasian_dura_phrygian_cap_dyed" text="کلاه فریجی رنگ‌شده شرقی" />
-        <string id="be_caucasian_dura_phrygian_cap_dyed1" text="کلاه فریجی رنگ‌شده شرقی" />
-        <string id="be_caucasian_dura_phrygian_cap_green" text="کلاه فریجی سبز شرقی" />
-        <string id="be_caucasian_dura_phrygian_cap_white" text="کلاه فریجی سفید شرقی" />
-        <string id="be_caucasian_dura_scale_coif" text="کلاه فلس‌دار شرقی" />
-        <string id="be_caucasian_dura_scale_coif_bronze" text="کلاه فلس‌دار برنزی شرقی" />
-        <string id="be_caucasian_scale_armour_bronze" text="زره فلس‌دار برنزی شرقی" />
-        <string id="be_caucasian_scale_armour_decor" text="زره فلس‌دار تزئین‌شده شرقی" />
-        <string id="be_caucasian_scale_armour_mail" text="زره فلس‌دار آهنی شرقی" />
-        <string id="be_caucasian_scale_armour_tunic" text="زره فلس‌دار با تن‌پوش شرقی" />
-        <string id="be_caucasian_spangenhelm" text="کلاه‌خود اسپانگن‌هلم با محافظ بینی شرقی" />
-        <string id="be_caucasian_spangenhelm_cap" text="کلاه اسپانگن‌هلم با محافظ بینی شرقی" />
-        <string id="be_caucasian_spangenhelm_cap_iron" text="کلاه اسپانگن‌هلم آهنی با محافظ بینی شرقی" />
-        <string id="be_caucasian_spangenhelm_iron_cheek" text="کلاه‌خود اسپانگن‌هلم آهنی با محافظ بینی شرقی" />
-        <string id="be_celt_tunic_cc" text="تن‌پوش تارتان قهوه‌ای سلتی" />
-        <string id="be_celt_tunic_cc1" text="تن‌پوش تارتان سلتی" />
-        <string id="be_celt_tunic_cc2" text="تن‌پوش سبز سلتی" />
-        <string id="be_celtic_axe_1" text="تبر کوچک سلتی" />
-        <string id="be_celtic_axe_2" text="تبر سلتی" />
-        <string id="be_celtic_axe_3" text="تبر مرغوب سلتی" />
-        <string id="be_celtic_dagger_1" text="خنجر سلتی" />
-        <string id="be_celtic_horse_t1" text="پونی سلتی{@Plural}پونی‌های سلتی{\@}" />
-        <string id="be_celtic_horse_t2" text="اسب کوچک سلتی{@Plural}اسب‌های کوچک سلتی{\@}" />
-        <string id="be_celtic_horse_t3" text="اسب نجیب‌زاده سلتی{@Plural}اسب‌های نجیب‌زاده سلتی{\@}" />
-        <string id="be_celtic_javelin_1" text="نیزه‌های پرتابی سبک سلتی" />
-        <string id="be_celtic_javelin_2" text="نیزه‌های پرتابی سبک مرغوب سلتی" />
-        <string id="be_celtic_mace_2h_1" text="چماق دو دستی خاردار سلتی" />
-        <string id="be_celtic_mail_a" text="زره زنجیری آستین‌کوتاه سلتی" />
-        <string id="be_celtic_mail_a_dyed" text="زره زنجیری آستین‌کوتاه سلتی با تن‌پوش رنگ‌شده" />
-        <string id="be_celtic_sash_lose" text="شال قرمز شل سلتی" />
-        <string id="be_celtic_sash_lose_a" text="شال قرمز سلتی با زره" />
-        <string id="be_celtic_sash_lose_a_dyed" text="شال رنگ‌شده سلتی با زره" />
-        <string id="be_celtic_sash_lose_b" text="شال سبز سلتی با چرم" />
-        <string id="be_celtic_sash_lose_b_dyed" text="شال رنگ‌شده سلتی با چرم" />
-        <string id="be_celtic_sash_lose_dyed" text="شال شل رنگ‌شده سلتی" />
-        <string id="be_celtic_semispatha_1" text="نیم‌اسپاتا سلتی" />
-        <string id="be_celtic_short_mail_a" text="زره زنجیری بدون آستین سلتی" />
-        <string id="be_celtic_short_mail_a_dyed" text="زره زنجیری بدون آستین سلتی با تن‌پوش رنگ‌شده" />
-        <string id="be_celtic_spatha_1" text="اسپاتا ساده سلتی" />
-        <string id="be_celtic_spatha_2" text="اسپاتا سلتی" />
-        <string id="be_celtic_spatha_3" text="اسپاتا مرغوب سلتی" />
-        <string id="be_celtic_spear_1" text="نیزه کوتاه سلتی" />
-        <string id="be_celtic_spear_2" text="نیزه سلتی" />
-        <string id="be_celtic_spear_3" text="نیزه مرغوب سلتی" />
-        <string id="be_celtic_throwing_axe" text="تبر پرتابی سلتی" />
-        <string id="be_celtic_tunic_a" text="تن‌پوش تارتان کوتاه آبی سلتی" />
-        <string id="be_celtic_tunic_a1" text="تن‌پوش تارتان کوتاه قرمز سلتی" />
-        <string id="be_celtic_tunic_a2" text="تن‌پوش تارتان کوتاه زرد-قرمز سلتی" />
-        <string id="be_celtic_tunic_a_dyed" text="تن‌پوش تارتان کوتاه رنگ‌شده سلتی" />
-        <string id="be_celtic_tunic_a_dyed1" text="تن‌پوش تارتان کوتاه رنگ‌شده سلتی" />
-        <string id="be_celtic_tunic_b" text="تن‌پوش تارتان بسته سبز سلتی" />
-        <string id="be_celtic_tunic_b1" text="تن‌پوش تارتان بسته زرد سلتی" />
-        <string id="be_celtic_tunic_b2" text="تن‌پوش تارتان بسته آبی سلتی" />
-        <string id="be_celtic_tunic_b_dyed" text="تن‌پوش تارتان رنگ‌شده سلتی" />
-        <string id="be_celtic_tunic_b_dyed1" text="تن‌پوش تارتان رنگ‌شده سلتی" />
-        <string id="be_chainmail_short_slevs_a" text="زره زنجیری سلتی" />
-        <string id="be_chainmail_short_slevs_a1" text="زره زنجیری بدون آستین سلتی" />
-        <string id="be_chainmail_short_slevs_a2" text="زره زنجیری آستین‌کوتاه سلتی" />
-        <string id="be_christies_bronze" text="کلاه‌خود سنگین تزئین‌شده خط‌دار ژرمنی" />
-        <string id="be_christies_feather" text="کلاه خط‌دار با پر ژرمنی" />
-        <string id="be_christies_feather_2" text="کلاه خط‌دار با پر ژرمنی" />
-        <string id="be_christies_gold" text="کلاه‌خود سنگین زراندود خط‌دار ژرمنی" />
-        <string id="be_christies_iron" text="کلاه‌خود سنگین خط‌دار ژرمنی" />
-        <string id="be_cjiaba_gommern_shield" text="سپر گومرن ژرمنی" />
-        <string id="be_cjiaba_gommern_shield_colored" text="سپر رنگ‌آمیزی‌شده گومرن ژرمنی" />
-        <string id="be_cjiaba_gommern_shield_colored2" text="سپر رنگ‌آمیزی‌شده گومرن ژرمنی" />
-        <string id="be_cjiaba_hun_armor" text="زره زنجیری هونی روی قافتان نجیب‌زاده" />
-        <string id="be_cjiaba_hun_armor_fur" text="زره زنجیری هونی روی قافتان" />
-        <string id="be_cjiaba_hun_boots1" text="چکمه بلند چرمی هونی" />
-        <string id="be_cjiaba_hun_boots1_black" text="چکمه بلند مشکی هونی" />
-        <string id="be_cjiaba_hun_boots2" text="چکمه چرمی نجیب‌زاده هونی" />
-        <string id="be_cjiaba_hun_boots2_dark" text="چکمه چرمی تیره نجیب‌زاده هونی" />
-        <string id="be_cjiaba_hun_hat" text="کلاه بلند هونی" />
-        <string id="be_cjiaba_hun_hat_fur" text="کلاه بلند خزدار هونی" />
-        <string id="be_cjiaba_hun_hat_fur_tied" text="کلاه خز تیره بسته هونی" />
-        <string id="be_cjiaba_hun_hat_fur_tied2" text="کلاه خز قهوه‌ای بسته هونی" />
-        <string id="be_cjiaba_hun_hat_tied" text="کلاه بسته هونی" />
-        <string id="be_cjiaba_hun_helmet_fur_tied" text="کلاه‌خود صفحه‌ای با خز هونی" />
-        <string id="be_cjiaba_hun_helmet_fur_tied2" text="کلاه‌خود صفحه‌ای با خز هونی" />
-        <string id="be_cjiaba_hun_kaftan" text="قافتان ضخیم نجیب‌زاده هونی" />
-        <string id="be_cjiaba_hun_kaftan2" text="قافتان ضخیم نجیب‌زاده هونی" />
-        <string id="be_cjiaba_hun_kaftan_fur" text="قافتان ضخیم رنگ‌شده با خز هونی" />
-        <string id="be_cjiaba_hun_kaftan_fur2" text="قافتان ضخیم با خز هونی" />
-        <string id="be_cjiaba_hun_kalkhni_fur_tied" text="کلاه‌خود صفحه‌ای با خز هونی" />
-        <string id="be_cjiaba_hunn_helm1" text="کلاه‌خود صفحه‌ای هونی" />
-        <string id="be_cjiaba_hunn_helm2" text="کلاه‌خود صفحه‌ای با پوشش گردن هونی" />
-        <string id="be_cjiaba_hunn_helm3" text="کلاه‌خود صفحه‌ای صاف هونی" />
-        <string id="be_cjiaba_hunn_helm4" text="کلاه‌خود صفحه‌ای صاف با پوشش گردن هونی" />
-        <string id="be_cjiaba_hunn_helm5" text="کلاه‌خود صفحه‌ای نوک‌تیز هونی" />
-        <string id="be_cjiaba_hunn_helm6" text="کلاه‌خود صفحه‌ای نوک‌تیز با پوشش گردن هونی" />
-        <string id="be_cjiaba_roman_subarmalis_a" text="زیرزره ضخیم رنگ‌شده رومی" />
-        <string id="be_cjiaba_roman_subarmalis_b" text="زیرزره ضخیم رنگ‌شده رومی" />
-        <string id="be_cjiaba_sarmat_kaftan1" text="قافتان تزئین‌شده رنگ‌شده سرمتی" />
-        <string id="be_cjiaba_sarmat_kaftan2" text="قافتان رنگ‌شده سرمتی" />
-        <string id="be_cjiaba_sarmatian_armor" text="زره فلس‌دار بدون آستین سرمتی" />
-        <string id="be_cjiaba_sarmatian_armor2" text="زره فلس‌دار بلند سرمتی" />
-        <string id="be_cjiaba_sarmatian_armor2_bronze" text="زره فلس‌دار بلند برنزی سرمتی" />
-        <string id="be_cjiaba_sarmatian_armor_bronze" text="زره فلس‌دار بدون آستین برنزی سرمتی" />
-        <string id="be_cjiaba_sarmatian_boots" text="چکمه چرمی قهوه‌ای سرمتی" />
-        <string id="be_cjiaba_sarmatian_boots2" text="چکمه چرمی سرمتی" />
-        <string id="be_cjiaba_sarmatian_hat" text="کلاه سرمتی" />
-        <string id="be_cjiaba_sarmatian_hat2" text="کلاه سرمتی" />
-        <string id="be_cjiaba_sarmatian_kaftan_thick" text="قافتان ضخیم سرمتی" />
-        <string id="be_cjiaba_sarmatian_kaftan_thick_dyed" text="قافتان ضخیم رنگ‌شده سرمتی" />
-        <string id="be_composite_bow_1" text="کمان ترکیبی کوتاه" />
-        <string id="be_composite_bow_2" text="کمان ترکیبی" />
-        <string id="be_composite_bow_3" text="کمان ترکیبی سنگین" />
-        <string id="be_concesti" text="کلاه‌خود قدیمی کونسستی ژرمنی" />
-        <string id="be_concesti_b" text="کلاه‌خود کونسستی ژرمنی" />
-        <string id="be_concesti_b_feathers" text="کلاه‌خود کونسستی با پر ژرمنی" />
-        <string id="be_concesti_c" text="کلاه‌خود آهنی کونسستی ژرمنی" />
-        <string id="be_concesti_cap" text="کلاه کونسستی ژرمنی" />
-        <string id="be_concesti_iron" text="کلاه‌خود آهنی قدیمی کونسستی ژرمنی" />
-        <string id="be_corset_dress" text="لباس رومی" />
-        <string id="be_dac_nord_shield_e" text="سپر ایلروپ قرمز ژرمنی" />
-        <string id="be_dac_nord_shield_f" text="سپر ایلروپ رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="be_dacian_hat_a" text="کلاه آبی ژرمنی" />
-        <string id="be_dacian_hat_a1" text="کلاه قرمز ژرمنی" />
-        <string id="be_dacian_hat_b" text="کلاه سفید ژرمنی" />
-        <string id="be_dacian_hat_b1" text="کلاه مشکی ژرمنی" />
-        <string id="be_dacian_hat_c" text="کلاه سبز ژرمنی" />
-        <string id="be_dacian_hat_c1" text="کلاه سفید ژرمنی" />
-        <string id="be_dacian_hat_dyed" text="کلاه رنگ‌شده ژرمنی" />
-        <string id="be_dacian_hat_dyed1" text="کلاه رنگ‌شده ژرمنی" />
-        <string id="be_desert_cap" text="کلاه صحرایی شرقی" />
-        <string id="be_desert_headdress" text="سرپوش صحرایی شرقی" />
-        <string id="be_desert_headdress_white" text="سرپوش سفید شرقی" />
-        <string id="be_deurne_a_helmet" text="کلاه‌خود تزئین‌شده دورن ژرمنی" />
-        <string id="be_deurne_a_helmet_iron" text="کلاه‌خود آهنی تزئین‌شده دورن ژرمنی" />
-        <string id="be_deurne_helmet" text="کلاه‌خود دورن ژرمنی" />
-        <string id="be_deurne_helmet_cap" text="کلاه دورن ژرمنی" />
-        <string id="be_deurne_helmet_feather_a" text="کلاه‌خود برنزی دورن با پر ژرمنی" />
-        <string id="be_deurne_helmet_feather_b" text="کلاه‌خود آهنی دورن با پر ژرمنی" />
-        <string id="be_deurne_helmet_iron" text="کلاه‌خود آهنی دورن ژرمنی" />
-        <string id="be_dura" text="سپر بیضی رومی با برجستگی آهنی" />
-        <string id="be_dura_bronze" text="سپر بیضی رومی با برجستگی برنزی" />
-        <string id="be_dz_armenian_tunic_1" text="تن‌پوش رنگ‌شده شرقی" />
-        <string id="be_dz_armenian_tunic_1_white" text="تن‌پوش سفید شرقی" />
-        <string id="be_dz_armenian_tunic_2" text="تن‌پوش قهوه‌ای با راه‌راه شرقی" />
-        <string id="be_dz_armenian_tunic_2_brown" text="تن‌پوش قهوه‌ای شرقی" />
-        <string id="be_dz_armenian_tunic_3" text="تن‌پوش رنگ‌شده با راه‌راه شرقی" />
-        <string id="be_dz_armenian_tunic_3_white" text="تن‌پوش با راه‌راه شرقی" />
-        <string id="be_dz_roman_calcei" text="کفش شرقی" />
-        <string id="be_dz_sogdian_armor_a" text="زره زنجیری با ژاکت آبی شرقی" />
-        <string id="be_dz_sogdian_armor_b" text="زره زنجیری با ژاکت قرمز شرقی" />
-        <string id="be_eastern_2h_axe_1" text="تبر پهن ته‌دار شرقی" />
-        <string id="be_eastern_2h_axe_2" text="تبر پهن شرقی" />
-        <string id="be_eastern_2h_axe_3" text="تبر آهنی بلند شرقی" />
-        <string id="be_eastern_axe_1" text="تبر کوچک شرقی" />
-        <string id="be_eastern_axe_2" text="تبر شرقی" />
-        <string id="be_eastern_axe_3" text="تبر مرغوب شرقی" />
-        <string id="be_eastern_axe_4" text="تبر ریش‌دار شرقی" />
-        <string id="be_eastern_axe_5" text="تبر ریش‌دار بلند شرقی" />
-        <string id="be_eastern_bow_1" text="کمان ترکیبی" />
-        <string id="be_eastern_bow_2" text="کمان ترکیبی سوری" />
-        <string id="be_eastern_camel_black" text="شتر مشکی شرقی{@Plural}شترهای مشکی{\@}" />
-        <string id="be_eastern_camel_t1" text="شتر شرقی{@Plural}شترهای شرقی{\@}" />
-        <string id="be_eastern_camel_t2" text="شتر جنگی شرقی{@Plural}شترهای جنگی شرقی{\@}" />
-        <string id="be_eastern_camel_white" text="شتر سفید شرقی{@Plural}شترهای سفید{\@}" />
-        <string id="be_eastern_curved_blade" text="تیغه خمیده شرقی" />
-        <string id="be_eastern_dagger_1" text="خنجر شرقی" />
-        <string id="be_eastern_glaive_1" text="نیزه بلند شرقی" />
-        <string id="be_eastern_horse_t1" text="اسب شرقی{@Plural}اسب‌های شرقی{\@}" />
-        <string id="be_eastern_horse_t2" text="اسب جنگی شرقی{@Plural}اسب‌های جنگی شرقی{\@}" />
-        <string id="be_eastern_horse_t3" text="اسب نجیب‌زاده شرقی{@Plural}اسب‌های نجیب‌زاده شرقی{\@}" />
-        <string id="be_eastern_javelin_1" text="نیزه‌های پرتابی سبک شرقی" />
-        <string id="be_eastern_javelin_2" text="نیزه‌های پرتابی سبک مرغوب شرقی" />
-        <string id="be_eastern_khanda" text="خندا شرقی" />
-        <string id="be_eastern_lance_1" text="نیزه سواره شرقی" />
-        <string id="be_eastern_lance_2" text="نیزه کاتافراکت شرقی" />
-        <string id="be_eastern_lance_3" text="نیزه فیل شرقی" />
-        <string id="be_eastern_mace_1" text="گرز شرقی" />
-        <string id="be_eastern_mace_2" text="گرز ستاره‌ای شرقی" />
-        <string id="be_eastern_semispatha_1" text="نیم‌اسپاتا شرقی" />
-        <string id="be_eastern_spatha_1" text="اسپاتا ساده شرقی" />
-        <string id="be_eastern_spatha_2" text="اسپاتا شرقی" />
-        <string id="be_eastern_spatha_3" text="اسپاتا مرغوب شرقی" />
-        <string id="be_eastern_spear_1" text="نیزه کوتاه شرقی" />
-        <string id="be_eastern_spear_2" text="نیزه شرقی" />
-        <string id="be_eastern_spear_3" text="نیزه مرغوب شرقی" />
-        <string id="be_eastern_throwing_spear_1" text="نیزه پرتابی بلند شرقی" />
-        <string id="be_eastern_twohander_1" text="شمشیر دو دستی شرقی" />
-        <string id="be_elitecav" text="کلاه‌خود نخبه رومی" />
-        <string id="be_elitecav_simple" text="کلاه‌خود نخبه رومی" />
-        <string id="be_empire_battle_crown_north" text="کلاه‌خود پرپوش غربی رومی" />
-        <string id="be_empire_battle_crown_west" text="کلاه‌خود پرپوش شرقی رومی" />
-        <string id="be_empire_dress" text="لباس بانوان رومی" />
-        <string id="be_empire_dress_b" text="لباس ساده رومی" />
-        <string id="be_empire_lord_helmet_g" text="کلاه‌خود جواهرنشان ژرمنی" />
-        <string id="be_footmans_wicker_shield" text="سپر حصیری بزرگ شرقی" />
-        <string id="be_fur_coat_over_tunic" text="پالتو خز ژرمنی" />
-        <string id="be_fur_skirt" text="شلوار خزدار ژرمنی" />
-        <string id="be_fur_skirt_with_tunic" text="تن‌پوش خزدار ژرمنی" />
-        <string id="be_fur_waistcoat_over_tunic" text="تن‌پوش با پالتو خز ژرمنی" />
-        <string id="be_gar_shield_10_quinta_macedonica" text="سپر بیضی رومی کوینتا مقدونیکا" />
-        <string id="be_gar_shield_11_secunda_britannica" text="سپر بیضی رومی سکوندا بریتانیکا" />
-        <string id="be_gar_shield_12_septimani_seniores" text="سپر بیضی رومی سپتیمانی سنیورس" />
-        <string id="be_gar_shield_13_victores" text="سپر بیضی رومی ویکتورس" />
-        <string id="be_gar_shield_14_cornuti_seniores" text="سپر بیضی رومی کورنوتی سنیورس" />
-        <string id="be_gar_shield_15_constantici" text="سپر بیضی رومی کنستانتیسی" />
-        <string id="be_gar_shield_16_Ioviani_seniores" text="سپر بیضی رومی یوویانی سنیورس" />
-        <string id="be_gar_shield_17_tertiani" text="سپر بیضی رومی ترتیانی" />
-        <string id="be_gar_shield_18_lauriacenses" text="سپر بیضی رومی لائوریاسنسس" />
-        <string id="be_gar_shield_19_honoriani_marcomanni" text="سپر بیضی رومی هونوریانی مارکومانی" />
-        <string id="be_gar_shield_2_chirho_red" text="سپر بیضی رومی با خی رو" />
-        <string id="be_gar_shield_3_chirho_white" text="سپر بیضی رومی با خی رو" />
-        <string id="be_gar_shield_4_fortenses" text="سپر بیضی رومی فورتنسیس" />
-        <string id="be_gar_shield_5_herculiani_seniores" text="سپر بیضی رومی هرکولیانی سنیورس" />
-        <string id="be_gar_shield_6_martenses_seniores" text="سپر بیضی رومی مارتنسیس سنیورس" />
-        <string id="be_gar_shield_7_moesiaci_seniores" text="سپر بیضی رومی موئسیاسی سنیورس" />
-        <string id="be_gar_shield_8_grati" text="سپر بیضی رومی گرتی" />
-        <string id="be_gar_shield_9_praesichantes" text="سپر بیضی رومی پراسیچانتس" />
-        <string id="be_gar_shield_amazon_blue" text="سپر آمازون آبی رومی" />
-        <string id="be_gar_shield_amazon_red" text="سپر آمازون قرمز رومی" />
-        <string id="be_gar_shield_banner" text="سپر بیضی رنگ‌آمیزی‌شده رومی" />
-        <string id="be_gar_shield_batavi_iuniores" text="سپر بیضی رومی باتاوی یونیورس" />
-        <string id="be_gar_shield_constantini_seniores" text="سپر بیضی رومی کنستانتینی سنیورس" />
-        <string id="be_gar_shield_decima_gemina" text="سپر بیضی رومی دسیما ژمینا" />
-        <string id="be_gar_shield_exculcatores_iuniores" text="سپر بیضی رومی اکسکولکاتورس یونیورس" />
-        <string id="be_gar_shield_ioviani_iuniores" text="سپر بیضی رومی یوویانی یونیورس" />
-        <string id="be_gar_shield_matiarii_seniores" text="سپر بیضی رومی ماتیری سنیورس" />
-        <string id="be_gar_shield_prima_flavia_gemina" text="سپر بیضی رومی پریما فلاویا ژمینا" />
-        <string id="be_gar_shield_septima_gemina" text="سپر بیضی رومی سپتیما ژمینا" />
-        <string id="be_garrett_parma_leather_1" text="پارمولا قرمز رومی" />
-        <string id="be_garrett_parma_leather_2" text="پارمولا سبز رومی" />
-        <string id="be_garrett_parma_leather_3" text="پارمولا رنگ‌آمیزی‌شده رومی" />
-        <string id="be_generic_club_1" text="چماق موقتی" />
-        <string id="be_generic_club_2" text="چماق چوبی" />
-        <string id="be_generic_club_3" text="چماق سنگین خام" />
-        <string id="be_generic_club_4" text="چماق گره‌دار" />
-        <string id="be_generic_club_5" text="چماق خاردار" />
-        <string id="be_generic_club_6" text="چماق سنگین" />
-        <string id="be_germ_augsberg_cheeks" text="کلاه‌خود ژرمنی" />
-        <string id="be_germ_augsberg_nada" text="کلاه‌خود جمجمه‌ای ژرمنی" />
-        <string id="be_germ_augsberg_nose_cheek" text="کلاه‌خود با گراز ژرمنی" />
-        <string id="be_germ_augsbergbare" text="کلاه‌خود جمجمه‌ای با محافظ بینی ژرمنی" />
-        <string id="be_germ_body_mail_blue" text="زره زنجیری آستین‌کوتاه با تن‌پوش آبی ژرمنی" />
-        <string id="be_germ_body_mail_dyed" text="زره زنجیری آستین‌کوتاه با تن‌پوش رنگ‌شده ژرمنی" />
-        <string id="be_germ_body_mail_dyed2" text="زره زنجیری آستین‌کوتاه با تن‌پوش رنگ‌شده ژرمنی" />
-        <string id="be_germ_body_mail_green" text="زره زنجیری آستین‌کوتاه با تن‌پوش سبز ژرمنی" />
-        <string id="be_germ_body_mail_long_gray" text="زره زنجیری تقویت‌شده با تن‌پوش رنگ‌شده ژرمنی" />
-        <string id="be_germ_body_mail_long_noble" text="زره زنجیری نجیب‌زاده با تن‌پوش رنگ‌شده ژرمنی" />
-        <string id="be_germ_body_mail_red" text="زره زنجیری آستین‌کوتاه با تن‌پوش قرمز ژرمنی" />
-        <string id="be_germ_fern_b" text="کلاه جمجمه‌ای فرن‌پاس با پر ژرمنی" />
-        <string id="be_germ_fern_c" text="کلاه جمجمه‌ای فرن‌پاس با محافظ بینی ژرمنی" />
-        <string id="be_germ_fern_d" text="کلاه جمجمه‌ای فرن‌پاس تقویت‌شده ژرمنی" />
-        <string id="be_germ_fern_e" text="کلاه‌خود فرن‌پاس با دم اسب کوچک ژرمنی" />
-        <string id="be_germ_leathercap" text="کلاه چرمی ژرمنی" />
-        <string id="be_germ_leathercap2" text="کلاه چرمی قهوه‌ای ژرمنی" />
-        <string id="be_germ_leathercap3" text="کلاه چرمی قهوه‌ای تیره ژرمنی" />
-        <string id="be_germ_tun_stripeblue" text="تن‌پوش شطرنجی ژرمنی" />
-        <string id="be_germ_tun_stripered" text="تن‌پوش راه‌راه ژرمنی" />
-        <string id="be_german_2h_axe_1" text="تبر بزرگ ژرمنی" />
-        <string id="be_german_2h_mace_1" text="چماق دو دستی خاردار ژرمنی" />
-        <string id="be_german_angon_1" text="آنگون پرتابی ژرمنی" />
-        <string id="be_german_axe_1" text="تبر کوچک ژرمنی" />
-        <string id="be_german_axe_2" text="تبر ژرمنی" />
-        <string id="be_german_axe_3" text="تبر مرغوب ژرمنی" />
-        <string id="be_german_axe_4" text="تبر فرانسیسکا ژرمنی" />
-        <string id="be_german_bluedot" text="تن‌پوش نقطه‌آبی ژرمنی" />
-        <string id="be_german_campagi" text="کمپاگی ژرمنی" />
-        <string id="be_german_campagi_legwrapbrown" text="ساق‌پیچ قهوه‌ای کمپاگی ژرمنی" />
-        <string id="be_german_campagi_orange" text="ساق‌پیچ نارنجی کمپاگی ژرمنی" />
-        <string id="be_german_campagi_red" text="کمپاگی قرمز ژرمنی" />
-        <string id="be_german_dagger_1" text="خنجر ژرمنی" />
-        <string id="be_german_dagger_2" text="سیکس ژرمنی" />
-        <string id="be_german_doubletunic_1" text="تن‌پوش لایه‌لایه ژرمنی" />
-        <string id="be_german_doubletunic_1_dyed" text="تن‌پوش لایه‌لایه رنگ‌شده ژرمنی" />
-        <string id="be_german_face_mask" text="کلاه‌خود ماسک‌دار تزئین‌شده ژرمنی" />
-        <string id="be_german_face_mask_iron" text="کلاه‌خود ماسک‌دار ژرمنی" />
-        <string id="be_german_falx" text="فالکس ژرمنی" />
-        <string id="be_german_fernpass_bronze_tail" text="کلاه‌خود فرن‌پاس زراندود ژرمنی" />
-        <string id="be_german_fernpass_iron" text="کلاه‌خود فرن‌پاس ژرمنی" />
-        <string id="be_german_fernpass_iron_tail" text="کلاه‌خود فرن‌پاس با موی اسب ژرمنی" />
-        <string id="be_german_heddern_nocheeks" text="کلاه‌خود قدیمی ژرمنی" />
-        <string id="be_german_hood_a" text="سرپوش رنگ‌شده ژرمنی" />
-        <string id="be_german_hood_b" text="سرپوش رنگ‌شده ژرمنی" />
-        <string id="be_german_horse_harness_heavy" text="یراق اسب نجیب‌زاده ژرمنی" />
-        <string id="be_german_horse_harness_light" text="یراق اسب ژرمنی" />
-        <string id="be_german_horse_harness_medium" text="یراق اسب چرمی ژرمنی" />
-        <string id="be_german_horse_t1" text="اسب ژرمنی{@Plural}اسب‌های ژرمنی{\@}" />
-        <string id="be_german_horse_t2" text="اسب جنگی ژرمنی{@Plural}اسب‌های جنگی ژرمنی{\@}" />
-        <string id="be_german_horse_t3" text="اسب نجیب‌زاده ژرمنی{@Plural}اسب‌های نجیب‌زاده ژرمنی{\@}" />
-        <string id="be_german_javelin_1" text="نیزه‌های پرتابی سبک ژرمنی" />
-        <string id="be_german_javelin_2" text="نیزه‌های پرتابی سبک مرغوب ژرمنی" />
-        <string id="be_german_lance_1" text="نیزه سواره ژرمنی" />
-        <string id="be_german_lengeneer_orange" text="لگنیر ژرمنی" />
-        <string id="be_german_maille_beater" text="زره زنجیری بدون آستین تزئین‌شده آبی ژرمنی" />
-        <string id="be_german_maille_beater_brown" text="زره زنجیری بدون آستین قهوه‌ای ژرمنی" />
-        <string id="be_german_maille_beater_dyed" text="زره زنجیری بدون آستین ژرمنی" />
-        <string id="be_german_maille_beater_dyed2" text="زره زنجیری بدون آستین تزئین‌شده ژرمنی" />
-        <string id="be_german_maille_beater_green" text="زره زنجیری بدون آستین سبز ژرمنی" />
-        <string id="be_german_maille_beater_red" text="زره زنجیری بدون آستین تزئین‌شده قرمز ژرمنی" />
-        <string id="be_german_maille_long" text="زره زنجیری بلند تزئین‌شده با تن‌پوش قرمز ژرمنی" />
-        <string id="be_german_maille_long_2_dyed" text="زره زنجیری بلند با تن‌پوش رنگ‌شده ژرمنی" />
-        <string id="be_german_maille_long_3_dyed" text="زره زنجیری بلند تزئین‌شده با تن‌پوش رنگ‌شده ژرمنی" />
-        <string id="be_german_maille_long_blue" text="زره زنجیری بلند تزئین‌شده با تن‌پوش آبی ژرمنی" />
-        <string id="be_german_maille_long_green" text="زره زنجیری بلند تزئین‌شده با تن‌پوش سبز ژرمنی" />
-        <string id="be_german_maille_long_lightblue" text="زره زنجیری بلند با تن‌پوش آبی ژرمنی" />
-        <string id="be_german_maille_long_lightbrown" text="زره زنجیری بلند با تن‌پوش قهوه‌ای ژرمنی" />
-        <string id="be_german_maille_long_orange" text="زره زنجیری بلند تزئین‌شده با تن‌پوش نارنجی ژرمنی" />
-        <string id="be_german_maille_long_yellow" text="زره زنجیری بلند با تن‌پوش زرد ژرمنی" />
-        <string id="be_german_pike_1" text="نیزه بلند ژرمنی" />
-        <string id="be_german_ranja" text="'رانجا'" />
-        <string id="be_german_semispatha_1" text="نیم‌اسپاتا ژرمنی" />
-        <string id="be_german_sica" text="سیکا ژرمنی" />
-        <string id="be_german_spatha_1" text="اسپاتا ساده ژرمنی" />
-        <string id="be_german_spatha_2" text="اسپاتا ژرمنی" />
-        <string id="be_german_spatha_3" text="اسپاتا نجیب‌زاده ژرمنی" />
-        <string id="be_german_spatha_feltwell" text="اسپاتا فلتول ژرمنی" />
-        <string id="be_german_spatha_nydam" text="اسپاتا نیدام ژرمنی" />
-        <string id="be_german_spatha_vimose" text="اسپاتا ویموس ژرمنی" />
-        <string id="be_german_spear_1" text="نیزه کوتاه ژرمنی" />
-        <string id="be_german_spear_2" text="نیزه ژرمنی" />
-        <string id="be_german_spear_3" text="نیزه مرغوب ژرمنی" />
-        <string id="be_german_thick_dyed_cape" text="شنل ضخیم رنگ‌شده ژرمنی" />
-        <string id="be_german_throwing_axe_1" text="تبر پرتابی ژرمنی" />
-        <string id="be_german_throwing_axe_2" text="فرانسیسکا ژرمنی" />
-        <string id="be_german_tiroshoe_legwrap_brown" text="ساق‌پیچ قهوه‌ای ژرمنی" />
-        <string id="be_german_tunic_1" text="تن‌پوش شطرنجی سبز ژرمنی" />
-        <string id="be_german_tunic_1_blue" text="تن‌پوش شطرنجی آبی ژرمنی" />
-        <string id="be_german_tunic_1_brown" text="تن‌پوش شطرنجی قهوه‌ای ژرمنی" />
-        <string id="be_german_tunic_1_dyed" text="تن‌پوش شطرنجی رنگ‌شده ژرمنی" />
-        <string id="be_german_tunic_1_dyed2" text="تن‌پوش شطرنجی رنگ‌شده ژرمنی" />
-        <string id="be_german_tunic_1_red" text="تن‌پوش شطرنجی قرمز ژرمنی" />
-        <string id="be_german_tunic_2" text="تن‌پوش آبی ژرمنی" />
-        <string id="be_german_tunic_2_brown" text="تن‌پوش قهوه‌ای ژرمنی" />
-        <string id="be_german_tunic_2_dyed" text="تن‌پوش رنگ‌شده ژرمنی" />
-        <string id="be_german_tunic_2_dyed2" text="تن‌پوش رنگ‌شده ژرمنی" />
-        <string id="be_german_tunic_2_green" text="تن‌پوش سبز ژرمنی" />
-        <string id="be_german_tunic_2_orange" text="تن‌پوش نارنجی ژرمنی" />
-        <string id="be_german_tunic_2_red" text="تن‌پوش قرمز ژرمنی" />
-        <string id="be_german_tunic_2_yellow" text="تن‌پوش زرد ژرمنی" />
-        <string id="be_germandecor2" text="تن‌پوش رنگ‌شده تزئین‌شده ژرمنی" />
-        <string id="be_germandecor3" text="تن‌پوش رنگ‌شده تزئین‌شده ژرمنی" />
-        <string id="be_germandecor4" text="تن‌پوش رنگ‌شده تزئین‌شده ژرمنی" />
-        <string id="be_germandecor_1" text="تن‌پوش رنگ‌شده تزئین‌شده ژرمنی" />
-        <string id="be_germanic_cap_a" text="کلاه نسجی رنگ‌شده ژرمنی" />
-        <string id="be_germanic_cap_a_brown" text="کلاه نسجی ژرمنی" />
-        <string id="be_germanic_cap_b" text="کلاه نسجی رنگ‌شده ژرمنی" />
-        <string id="be_germanic_cap_c" text="کلاه نسجی تزئین‌شده ژرمنی" />
-        <string id="be_germanic_cap_d" text="کلاه نسجی قرمز ژرمنی" />
-        <string id="be_ghor_el_haditha_helmet" text="کلاه‌خود حادثه رومی" />
-        <string id="be_goth_cape_levente_a2" text="شنل قرمز ژرمنی" />
-        <string id="be_goth_cape_levente_b2" text="شنل رنگ‌شده ژرمنی" />
-        <string id="be_half_scale_barding" text="نیم‌زره اسب سلطنتی رومی" />
-        <string id="be_helm_cape_wolf_black" text="پوست گرگ مشکی ژرمنی" />
-        <string id="be_helm_cape_wolf_brown" text="پوست گرگ قهوه‌ای ژرمنی" />
-        <string id="be_helm_cape_wolf_gray" text="پوست گرگ خاکستری ژرمنی" />
-        <string id="be_helm_cape_wolf_white" text="پوست گرگ سفید ژرمنی" />
-        <string id="be_hemp_tunic" text="تن‌پوش کنفی ژرمنی" />
-        <string id="be_heteny_a" text="کلاه‌خود هتنی ژرمنی" />
-        <string id="be_horse_armor_a" text="نیم‌زره اسب کاتافراکت سرمتی" />
-        <string id="be_horse_armor_b" text="زره اسب سنگین کاتافراکت سرمتی" />
-        <string id="be_horse_ippa" text="'ایپا'" />
-        <string id="be_hun_beater_3" text="ژاکت خز بدون آستین هونی" />
-        <string id="be_hun_beater_4" text="ژاکت بدون آستین هونی" />
-        <string id="be_hun_beater_dark_3" text="ژاکت خز مشکی بدون آستین هونی" />
-        <string id="be_hun_bow_1" text="کمان شکار هونی" />
-        <string id="be_hun_bow_2" text="کمان ترکیبی هونی" />
-        <string id="be_hun_bow_3" text="کمان جنگی هونی" />
-        <string id="be_hun_bow_4" text="کمان نجیب‌زاده هونی" />
-        <string id="be_hun_cap" text="کلاه استپی هونی" />
-        <string id="be_hun_cap_1" text="کلاه استپی هونی" />
-        <string id="be_hun_cap_2" text="کلاه استپی برگشته هونی" />
-        <string id="be_hun_cap_3" text="کلاه استپی برگشته هونی" />
-        <string id="be_hun_cape_levente_a" text="شنل قرمز با خز هونی" />
-        <string id="be_hun_cape_levente_a1" text="شنل مشکی با خز هونی" />
-        <string id="be_hun_cape_levente_a2" text="شنل قرمز هونی" />
-        <string id="be_hun_cape_levente_b" text="شنل رنگ‌شده با خز هونی" />
-        <string id="be_hun_cape_levente_b1" text="شنل تیره رنگ‌شده با خز هونی" />
-        <string id="be_hun_cape_levente_b2" text="شنل رنگ‌شده هونی" />
-        <string id="be_hun_horse_harness_fur" text="یراق اسب با پوست هونی" />
-        <string id="be_hun_horse_harness_leather" text="زین چرمی هونی" />
-        <string id="be_hun_horse_harness_light" text="زین سبک هونی" />
-        <string id="be_hun_horse_harness_medium" text="یراق اسب چرمی هونی" />
-        <string id="be_hun_horse_harness_noble" text="یراق اسب نجیب‌زاده هونی" />
-        <string id="be_hun_horse_t1" text="اسب هونی{@Plural}اسب‌های هونی{\@}" />
-        <string id="be_hun_horse_t2" text="اسب جنگی هونی{@Plural}اسب‌های جنگی هونی{\@}" />
-        <string id="be_hun_horse_t3" text="اسب نجیب‌زاده هونی{@Plural}اسب‌های نجیب‌زاده هونی{\@}" />
-        <string id="be_hun_scarf_short_brown" text="شال کوتاه قهوه‌ای هونی" />
-        <string id="be_hun_scarf_short_dyed" text="شال کوتاه رنگ‌شده هونی" />
-        <string id="be_hun_sleeved_1" text="ژاکت آستین‌دار هونی" />
-        <string id="be_hun_sleeved_2" text="ژاکت خز قهوه‌ای هونی" />
-        <string id="be_hun_sleeved_dark" text="ژاکت آستین‌دار تیره هونی" />
-        <string id="be_hun_sleeved_dark_2" text="ژاکت خز مشکی هونی" />
-        <string id="be_hunic_chainmail_a" text="زره زنجیری هونی" />
-        <string id="be_hunic_helmet" text="کلاه‌خود نواری پرپوش هونی" />
-        <string id="be_hunic_helmet_bronze" text="کلاه‌خود نواری برنزی شرقی" />
-        <string id="be_hunic_helmet_iron" text="کلاه‌خود نواری آهنی شرقی" />
-        <string id="be_hunic_lamelar_a" text="زره صفحه‌ای آهنی هونی" />
-        <string id="be_hunic_lamelar_b" text="زره صفحه‌ای نقش‌دار هونی" />
-        <string id="be_hunic_lamelar_c" text="زره صفحه‌ای با تمغا هونی" />
-        <string id="be_hunic_lamelar_leather" text="زره صفحه‌ای چرمی هونی" />
-        <string id="be_hunic_lamelar_leather_b" text="زره صفحه‌ای چرمی تیره هونی" />
-        <string id="be_hunic_leather_a9" text="زره فلس‌دار چرمی هونی" />
-        <string id="be_hunnic_axe_1" text="تبر کوچک هونی" />
-        <string id="be_hunnic_axe_2" text="تبر هونی" />
-        <string id="be_hunnic_axe_3" text="تبر مرغوب هونی" />
-        <string id="be_hunnic_dagger_1" text="خنجر هونی" />
-        <string id="be_hunnic_lance_1" text="نیزه سواره هونی" />
-        <string id="be_hunnic_lance_2" text="نیزه نخبه هونی" />
-        <string id="be_hunnic_lance_3" text="نیزه کاتافراکت هونی" />
-        <string id="be_hunnic_semispatha_1" text="نیمه‌اسپاتا هونی" />
-        <string id="be_hunnic_spatha_1" text="اسپاتای ساده هونی" />
-        <string id="be_hunnic_spatha_2" text="اسپاتای هونی" />
-        <string id="be_hunnic_spatha_3" text="اسپاتای مرغوب هونی" />
-        <string id="be_hunnic_spatha_abrau" text="اسپاتای آبراو-جورسو هونی" />
-        <string id="be_hunnic_spatha_kruglitsa" text="شمشیر کروگلیتسا هونی" />
-        <string id="be_hunnic_spear_1" text="نیزه کوتاه هونی" />
-        <string id="be_hunnic_spear_2" text="نیزه هونی" />
-        <string id="be_hunnic_spear_3" text="نیزه مرغوب هونی" />
-        <string id="be_hunshoe_1" text="چکمه چرمی قرمز هونی" />
-        <string id="be_hunshoe_2" text="چکمه چرمی قهوه‌ای هونی" />
-        <string id="be_hunshoe_3" text="چکمه چرمی هونی" />
-        <string id="be_imperial_scale_barding" text="برگستوان کاتافراکت سلطنتی رومی" />
-        <string id="be_jarak" text="کلاهخود جاراک ژرمنی" />
-        <string id="be_kalkhni_a" text="کلاهخود هونی با گوش‌ها" />
-        <string id="be_kalkhni_b" text="کلاهخود هونی با محافظ گونه" />
-        <string id="be_khalkini" text="کلاهخود هونی با دم‌اسب قهوه‌ای" />
-        <string id="be_khalkini_dark" text="کلاهخود هونی با دم‌اسب سیاه" />
-        <string id="be_khalkini_gold" text="کلاهخود هونی تزئین‌شده با دم‌اسب" />
-        <string id="be_khuzait_dress" text="لباس استپ هونی" />
-        <string id="be_khuzait_dress_b" text="لباس خز هونی" />
-        <string id="be_kishpek" text="کلاهخود صفحه‌ای تزئین‌شده سارماتی" />
-        <string id="be_kishpek_helmet" text="کلاهخود صفحه‌ای سارماتی با محافظ گونه" />
-        <string id="be_kishpek_scaled" text="کلاهخود صفحه‌ای پولک‌دار سارماتی" />
-        <string id="be_kishpek_simple" text="کلاهخود صفحه‌ای ساده سارماتی" />
-        <string id="be_kizil_armour" text="زره بلند برنزی هونی" />
-        <string id="be_kizil_armour_iron" text="زره بلند آهنی هونی" />
-        <string id="be_kizil_armour_neck" text="زره بلند برنزی هونی با یقه" />
-        <string id="be_kizil_armour_neck_full" text="زره بلند سنگین هونی با یقه" />
-        <string id="be_kizil_armour_neck_iron" text="زره بلند آهنی هونی با یقه" />
-        <string id="be_kizil_armour_vest" text="جلیقه برنزی هونی" />
-        <string id="be_kizil_armour_vest_iron" text="جلیقه آهنی هونی" />
-        <string id="be_kizil_lamellar_helmet" text="کلاهخود صفحه‌ای هونی" />
-        <string id="be_kizil_lamellar_helmet_crest" text="کلاهخود صفحه‌ای هونی با روبان" />
-        <string id="be_kizil_lamellar_helmet_crest_gold" text="کلاهخود صفحه‌ای برنزی هونی با روبان" />
-        <string id="be_kizil_lamellar_helmet_crest_sun" text="کلاهخود صفحه‌ای نجیب‌زاده هونی با تاج" />
-        <string id="be_kizil_lamellar_helmet_crest_sun_gold" text="کلاهخود صفحه‌ای سلطنتی هونی با تاج" />
-        <string id="be_kizil_lamellar_helmet_gold" text="کلاهخود صفحه‌ای برنزی هونی" />
-        <string id="be_koblenz1" text="کلاهخود کوبلنتس ژرمنی" />
-        <string id="be_koblenz2" text="کلاهخود برنزی کوبلنتس ژرمنی" />
-        <string id="be_koblenz_feathers" text="کلاهک کلاهخود کوبلنتس ژرمنی با پر" />
-        <string id="be_kurskhelm_lev" text="کلاهخود صفحه‌ای نجیب‌زاده هونی با زره زنجیری" />
-        <string id="be_kurskhelm_lev_2" text="کلاهخود صفحه‌ای آهنی هونی با زره زنجیری" />
-        <string id="be_kushan_gambeson_armor" text="گامبسون رنگ‌شده شرقی" />
-        <string id="be_kushan_gambeson_scale" text="زره پولکی شرقی با گامبسون" />
-        <string id="be_kushan_gambeson_sleeved" text="گامبسون آستین‌دار قهوه‌ای شرقی" />
-        <string id="be_kushan_gambeson_sleeved2" text="گامبسون آستین‌دار رنگ‌شده شرقی" />
-        <string id="be_lamellar_harness_half_hun" text="نیم‌برگستوان هونی" />
-        <string id="be_lamellar_harness_half_hun_bronze" text="نیم‌برگستوان برنزی هونی" />
-        <string id="be_lamellar_harness_hun" text="برگستوان صفحه‌ای آهنی هونی" />
-        <string id="be_lamellar_harness_hun_bronze" text="برگستوان صفحه‌ای برنزی هونی" />
-        <string id="be_lamellar_scorilo_a" text="زره صفحه‌ای تزئین‌شده هونی با بازوبند" />
-        <string id="be_lamellar_scorilo_b" text="زره صفحه‌ای هونی با بازوبند" />
-        <string id="be_lamellar_scorilo_c" text="زره صفحه‌ای هونی" />
-        <string id="be_lamellar_scorilo_d" text="زره صفحه‌ای هونی با سرشانه" />
-        <string id="be_lamellar_scorilo_heavy" text="زره صفحه‌ای سلطنتی هونی" />
-        <string id="be_lamellar_scorilo_heavy_b" text="زره صفحه‌ای سنگین تزئین‌شده هونی" />
-        <string id="be_layered_robe" text="ردای چندلایه شرقی" />
-        <string id="be_long_bow_1" text="کمان ساده خودکمان" />
-        <string id="be_long_bow_2" text="کمان جنگلی" />
-        <string id="be_long_bow_3" text="کمان بلند" />
-        <string id="be_long_bow_4" text="کمان بلند قوی" />
-        <string id="be_lorica_squamata_bronze" text="اسکواماتای برنزی سنگین رومی" />
-        <string id="be_lorica_squamata_metal" text="اسکواماتای فولادی سنگین رومی" />
-        <string id="be_mail_shirt" text="پیراهن زره زنجیری ژرمنی" />
-        <string id="be_martiobarbuli" text="دارت‌های پلومباتا بلند رومی" />
-        <string id="be_merchants_hat" text="کلاه ساده پانونیایی رومی" />
-        <string id="be_mongol_kaftan_a" text="قفطان قهوه‌ای هونی" />
-        <string id="be_mongol_kaftan_a1" text="قفطان قهوه‌ای تیره هونی" />
-        <string id="be_mongol_kaftan_a2" text="قفطان رنگ‌شده هونی" />
-        <string id="be_mongol_kaftan_a3" text="قفطان سیاه هونی" />
-        <string id="be_mongolian_fur_hat" text="کلاه خز هونی" />
-        <string id="be_mongolian_fur_hat1" text="کلاه خز هونی" />
-        <string id="be_mongolian_fur_hat2" text="کلاه خز هونی" />
-        <string id="be_mongolian_fur_hat3" text="کلاه خز هونی" />
-        <string id="be_noble_woman_dress" text="لباس نجیب‌زاده رومی" />
-        <string id="be_northern_round_shield" text="سپر گرد" />
-        <string id="be_oval_bronze" text="سپر بیضی" />
-        <string id="be_oval_shield_iron" text="سپر بیضی" />
-        <string id="be_oval_shield_noble" text="سپر بیضی نخبه" />
-        <string id="be_paenula_roman_brown" text="پائنولای قهوه‌ای رومی" />
-        <string id="be_paenula_roman_dyed" text="پائنولای رنگ‌شده رومی" />
-        <string id="be_paenula_roman_white" text="پائنولای سفید رومی" />
-        <string id="be_palmyra_linothorax_armor_a" text="زره برنزی پالمیرایی شرقی" />
-        <string id="be_palmyra_linothorax_armor_b" text="زره آهنی پالمیرایی شرقی" />
-        <string id="be_palmyra_robe_cloak" text="توگای رنگ‌شده شرقی" />
-        <string id="be_palmyra_robe_cloak_white" text="توگای سفید شرقی" />
-        <string id="be_palmyra_robe_tunic_a" text="ردای بلند رنگ‌شده شرقی" />
-        <string id="be_palmyra_robe_tunic_b" text="ردای بلند رنگ‌شده شرقی" />
-        <string id="be_palmyra_robe_tunic_c" text="ردای بلند سفید شرقی" />
-        <string id="be_palmyra_robe_tunic_nobel_a" text="ردای تزئین‌شده آبی شرقی" />
-        <string id="be_palmyra_robe_tunic_nobel_b" text="ردای تزئین‌شده قرمز شرقی" />
-        <string id="be_pelerina_dac_a" text="شنل قرمز ژرمنی" />
-        <string id="be_pelerina_dac_a1" text="شنل خز ژرمنی" />
-        <string id="be_pelerina_dac_b" text="شنل سفید ژرمنی" />
-        <string id="be_pelerina_dac_b1" text="شنل نقش‌دار ژرمنی" />
-        <string id="be_pelerina_dac_c" text="شنل سیاه ژرمنی" />
-        <string id="be_pelerina_dac_c1" text="شنل آبی نقش‌دار ژرمنی" />
-        <string id="be_pelerina_dac_dyed" text="شنل رنگ‌شده ژرمنی" />
-        <string id="be_pictish_hood_a" text="کلاه چرمی رنگ‌شده سلتی با حاشیه" />
-        <string id="be_pictish_hood_a2" text="کلاه چرمی رنگ‌شده ژرمنی" />
-        <string id="be_pictish_hood_b" text="کلاه چرمی رنگ‌شده سلتی با حاشیه" />
-        <string id="be_plain_dress" text="لباس ساده ژرمنی" />
-        <string id="be_plumbata" text="دارت‌های پلومباتا رومی" />
-        <string id="be_plumbata_heavy" text="دارت‌های پلومباتا سنگین رومی" />
-        <string id="be_roman_armor_mail_greaves" text="زره زنجیری آستین‌کوتاه رومی با شلوار آبی" />
-        <string id="be_roman_armor_mail_greaves_dark" text="زره زنجیری آستین‌کوتاه رومی با شلوار قهوه‌ای" />
-        <string id="be_roman_armor_mail_shins" text="زره زنجیری آستین‌کوتاه رومی با شلوار سبز" />
-        <string id="be_roman_armor_mail_sleeved" text="زره زنجیری آستین‌دار رومی" />
-        <string id="be_roman_armor_mail_sleeved_dyed" text="زره زنجیری آستین‌دار رومی با تونیک رنگ‌شده" />
-        <string id="be_roman_armor_squamata_full_gold" text="اسکواماتای کاتافراکت برنزی رومی" />
-        <string id="be_roman_armor_squamata_full_gray" text="اسکواماتای کاتافراکت فولادی رومی" />
-        <string id="be_roman_axe_2" text="تبر رومی" />
-        <string id="be_roman_cloak_black" text="شنل سیاه رومی" />
-        <string id="be_roman_cloak_blue" text="شنل آبی رومی" />
-        <string id="be_roman_cloak_brown" text="شنل قهوه‌ای رومی" />
-        <string id="be_roman_cloak_dyed" text="شنل رنگ‌شده رومی" />
-        <string id="be_roman_cloak_dyed2" text="شنل رنگ‌شده رومی" />
-        <string id="be_roman_cloak_green" text="شنل سبز رومی" />
-        <string id="be_roman_cloak_purple" text="شنل ارغوانی تزئین‌شده رومی" />
-        <string id="be_roman_cloak_red" text="شنل قرمز رومی" />
-        <string id="be_roman_cloak_royal_dyed" text="شنل سلطنتی رنگ‌شده رومی" />
-        <string id="be_roman_cloak_royal_dyed2" text="شنل سلطنتی رنگ‌شده رومی" />
-        <string id="be_roman_cloak_scarlet" text="شنل قرمز مخملی تزئین‌شده رومی" />
-        <string id="be_roman_cloak_white" text="شنل سفید تزئین‌شده رومی" />
-        <string id="be_roman_cloak_yellow" text="شنل زرد رومی" />
-        <string id="be_roman_dagger_1" text="خنجر رومی" />
-        <string id="be_roman_draco_1" text="دراکوی رومی" />
-        <string id="be_roman_gladius" text="گلادیوس قدیمی رومی" />
-        <string id="be_roman_hat_pannonian_1" text="کلاه پانونیایی رومی" />
-        <string id="be_roman_hat_pannonian_1_black" text="کلاه پانونیایی سیاه رومی" />
-        <string id="be_roman_hat_pannonian_2" text="کلاه پانونیایی بلند رومی" />
-        <string id="be_roman_hat_pannonian_2_black" text="کلاه پانونیایی بلند رومی" />
-        <string id="be_roman_helm_berkasovo" text="کلاهخود برکاسووو رومی" />
-        <string id="be_roman_helm_budapest" text="کلاهخود بوداپست رومی" />
-        <string id="be_roman_helm_budapest_lord" text="کلاهخود بوداپست رومی با پر" />
-        <string id="be_roman_helm_budapest_lord_black" text="کلاهخود بوداپست رومی با پر سیاه" />
-        <string id="be_roman_helm_budapest_lord_white" text="کلاهخود بوداپست رومی با پر سفید" />
-        <string id="be_roman_helm_florence" text="کلاهخود فلورانس رومی" />
-        <string id="be_roman_helm_iatrus_crest" text="کلاهخود یاتروس رومی با پر قرمز" />
-        <string id="be_roman_helm_iatrus_crest_iron" text="کلاهخود آهنی یاتروس رومی با پر قرمز" />
-        <string id="be_roman_helm_iatrus_iatrus_simple" text="کلاهخود یاتروس رومی" />
-        <string id="be_roman_helm_iatrus_simple_bronze" text="کلاهخود برنزی یاتروس رومی" />
-        <string id="be_roman_helm_intercisa_a" text="کلاهخود اینترکیزا A رومی" />
-        <string id="be_roman_helm_intercisa_a_gold" text="کلاهخود برنزی اینترکیزا رومی" />
-        <string id="be_roman_helm_intercisa_b" text="کلاهخود اینترکیزا B رومی" />
-        <string id="be_roman_helm_intercisa_crest_brass_hair" text="اینترکیزا تاج‌دار برنجی رومی با پر" />
-        <string id="be_roman_helm_intercisa_crest_iron_hair" text="اینترکیزا تاج‌دار آهنی رومی با پر" />
-        <string id="be_roman_helm_intercisa_crest_masked" text="اینترکیزا نقاب‌دار رومی با پر" />
-        <string id="be_roman_helm_intercisa_fin_brass" text="کلاهخود اینترکیزا تاج‌دار برنجی رومی" />
-        <string id="be_roman_helm_intercisa_fin_iron_a" text="کلاهخود اینترکیزا A تاج‌دار آهنی رومی" />
-        <string id="be_roman_helm_intercisa_fin_iron_b" text="کلاهخود اینترکیزا B تاج‌دار آهنی رومی" />
-        <string id="be_roman_helm_intercisa_fin_steel" text="کلاهخود اینترکیزا تاج‌دار فولادی رومی" />
-        <string id="be_roman_helm_intercisa_ii" text="کلاهخود اینترکیزا II رومی" />
-        <string id="be_roman_helm_intercisa_ii_gold" text="کلاهخود طلایی اینترکیزا II رومی" />
-        <string id="be_roman_helm_intercisa_weasel" text="اینترکیزا ژرمنی با خز راسو" />
-        <string id="be_roman_helm_intercisa_wolf" text="اینترکیزا ژرمنی با خز گرگ" />
-        <string id="be_roman_helm_ridge" text="کلاهخود تیغه‌دار ژرمنی" />
-        <string id="be_roman_helmet_a_fur_a" text="کلاه‌کاسه‌ای سارماتی با خز" />
-        <string id="be_roman_helmet_cap" text="کلاه‌کاسه‌ای رومی" />
-        <string id="be_roman_horse_harness" text="زره اسب رومی" />
-        <string id="be_roman_horse_harness_bronze" text="زره اسب برنزی رومی" />
-        <string id="be_roman_horse_harness_bronze_chest" text="زره سینه اسب برنزی رومی" />
-        <string id="be_roman_horse_harness_chest" text="زره سینه اسب رومی" />
-        <string id="be_roman_horse_harness_heavy_blue" text="یراق نجیب‌زاده رومی با برزنت آبی" />
-        <string id="be_roman_horse_harness_heavy_red" text="یراق نجیب‌زاده رومی با برزنت قرمز" />
-        <string id="be_roman_horse_harness_light_blue" text="یراق اسب رومی با برزنت آبی" />
-        <string id="be_roman_horse_harness_light_red" text="یراق اسب رومی با برزنت قرمز" />
-        <string id="be_roman_horse_t1" text="کابالوس رومی{@Plural}اسب‌های رومی{\@}" />
-        <string id="be_roman_horse_t2" text="اکوس رومی{@Plural}اسب‌های رومی{\@}" />
-        <string id="be_roman_horse_t3" text="دکستراریوس رومی{@Plural}اسب‌های جنگی رومی{\@}" />
-        <string id="be_roman_javelin_1" text="زوبین‌های سبک رومی" />
-        <string id="be_roman_javelin_2" text="زوبین‌های سبک مرغوب رومی" />
-        <string id="be_roman_lance_1" text="نیزه سواره رومی" />
-        <string id="be_roman_lance_2" text="نیزه کاتافراکت رومی" />
-        <string id="be_roman_mace" text="گرز رومی" />
-        <string id="be_roman_mail_short_dyed" text="زره زنجیری آستین‌کوتاه رومی با تونیک رنگ‌شده" />
-        <string id="be_roman_mail_short_dyed2" text="زره زنجیری آستین‌کوتاه رومی با تونیک رنگ‌شده" />
-        <string id="be_roman_manica_gold" text="مانیکای برنزی رومی" />
-        <string id="be_roman_manica_iron" text="مانیکای آهنی رومی" />
-        <string id="be_roman_miles_darkredt_bluep" text="سوبارمالیس سفید بدون آستین رومی با تونیک قرمز" />
-        <string id="be_roman_miles_darkredt_bluep_brown" text="سوبارمالیس قهوه‌ای بدون آستین رومی با تونیک قرمز" />
-        <string id="be_roman_miles_darkredt_bluep_gray" text="سوبارمالیس خاکستری بدون آستین رومی با تونیک قرمز" />
-        <string id="be_roman_pfrondorf_gulag" text="کلاهخود نقاب‌دار نجیب‌زاده رومی" />
-        <string id="be_roman_scarf_long_red" text="شال قرمز رومی" />
-        <string id="be_roman_scarf_short_brown" text="شال کوتاه قهوه‌ای رومی" />
-        <string id="be_roman_scarf_short_dyed" text="شال کوتاه رنگ‌شده رومی" />
-        <string id="be_roman_scarf_short_white" text="شال کوتاه سفید رومی" />
-        <string id="be_roman_semispatha_1" text="نیمه‌اسپاتا رومی" />
-        <string id="be_roman_shield_jannis" text="سپر گرد نخبه رومی" />
-        <string id="be_roman_shield_round" text="سپر گرد رومی" />
-        <string id="be_roman_shield_small" text="سپر کوچک رومی" />
-        <string id="be_roman_shield_vandal" text="سپر افسر فودراتی رومی" />
-        <string id="be_roman_shoes" text="کفش قهوه‌ای رومی" />
-        <string id="be_roman_shoes_black" text="کفش سیاه رومی" />
-        <string id="be_roman_spatha_1" text="اسپاتای ساده رومی" />
-        <string id="be_roman_spatha_2" text="اسپاتای رومی" />
-        <string id="be_roman_spatha_3" text="اسپاتای نجیب‌زاده رومی" />
-        <string id="be_roman_spatha_blunt" text="اسپاتای تمرینی" />
-        <string id="be_roman_spear_1" text="نیزه کوتاه رومی" />
-        <string id="be_roman_spear_2" text="نیزه رومی" />
-        <string id="be_roman_spear_3" text="نیزه مرغوب رومی" />
-        <string id="be_roman_squamata_coptic_whitestraps" text="اسکواماتای فولادی رومی" />
-        <string id="be_roman_squamata_noptyerges" text="اسکواماتای آهنی رومی" />
-        <string id="be_roman_squamata_noptyerges_dyed" text="اسکواماتای آهنی رومی با تونیک رنگ‌شده" />
-        <string id="be_roman_squamata_noptyerges_gold" text="اسکواماتای برنزی رومی" />
-        <string id="be_roman_squamata_noptyerges_gold_dyed" text="اسکواماتای برنزی رومی با تونیک رنگ‌شده" />
-        <string id="be_roman_squamata_squamata_elite_steel" text="اسکواماتای فولادی نجیب‌زاده رومی" />
-        <string id="be_roman_squamata_squamata_elite_stillicho" text="اسکواماتای طلایی نجیب‌زاده رومی" />
-        <string id="be_roman_squamata_undecor" text="اسکواماتای آهنی رومی با پتریژ" />
-        <string id="be_roman_subarmalis_sleeved_bluesub" text="سوبارمالیس آستین‌دار آبی رومی" />
-        <string id="be_roman_subarmalis_sleeved_brownsub" text="سوبارمالیس آستین‌دار قهوه‌ای رومی" />
-        <string id="be_roman_subarmalis_sleeved_dyed" text="سوبارمالیس آستین‌دار رنگ‌شده رومی" />
-        <string id="be_roman_subarmalis_sleeved_greenpant" text="سوبارمالیس آستین‌دار سفید رومی" />
-        <string id="be_roman_subarmalis_sleeved_redsub" text="سوبارمالیس آستین‌دار قرمز رومی" />
-        <string id="be_roman_subarmalis_sleeveless_dyed" text="سوبارمالیس بدون آستین رومی با تونیک رنگ‌شده" />
-        <string id="be_roman_tunic_miles_low" text="تونیک رومی با سوبارمالیس سفید" />
-        <string id="be_roman_tunic_miles_low_red" text="تونیک رومی با سوبارمالیس قرمز" />
-        <string id="be_roman_tunic_tiro_dyed" text="تونیک رنگ‌شده رومی" />
-        <string id="be_roman_tunic_tiro_dyed2" text="تونیک رنگ‌شده رومی" />
-        <string id="be_roman_tunic_tiro_low" text="تونیک قرمز رومی" />
-        <string id="be_roman_tunic_tiro_low_blue" text="تونیک آبی رومی" />
-        <string id="be_roman_tunic_tiro_low_darkred" text="تونیک قرمز تیره رومی" />
-        <string id="be_roman_tunic_tiro_low_green" text="تونیک سبز رومی" />
-        <string id="be_roman_tunic_tiro_low_grey" text="تونیک خاکستری رومی" />
-        <string id="be_roman_tunic_tiro_low_orange" text="تونیک نارنجی رومی" />
-        <string id="be_roman_tunic_tiro_low_yellow" text="تونیک زرد رومی" />
-        <string id="be_roman_vexillum_east" text="وکسیلوم شرقی رومی" />
-        <string id="be_roman_vexillum_west" text="وکسیلوم غربی رومی" />
-        <string id="be_romantorc_gold" text="طوق طلایی" />
-        <string id="be_rome_helm_intercisa_cj_brass" text="کلاهخود برنزی اینترکیزا رومی" />
-        <string id="be_rome_helm_intercisa_cj_brass_crest" text="کلاهخود برنزی اینترکیزا رومی با تاج" />
-        <string id="be_rome_helm_intercisa_cj_iron" text="کلاهخود اینترکیزا رومی" />
-        <string id="be_rome_helm_intercisa_cj_iron_crest" text="کلاهخود اینترکیزا رومی با تاج" />
-        <string id="be_rome_helm_intercisa_cj_masked_brass" text="کلاهخود نقاب‌دار برنزی رومی" />
-        <string id="be_rome_helm_intercisa_cj_masked_brass_crest" text="کلاهخود نقاب‌دار برنزی رومی با تاج" />
-        <string id="be_rome_helm_intercisa_cj_masked_iron" text="کلاهخود نقاب‌دار رومی" />
-        <string id="be_rome_helm_intercisa_cj_masked_iron_crest" text="کلاهخود نقاب‌دار رومی با تاج" />
-        <string id="be_rome_helm_neiderbeiber_brass" text="کلاهخود نیدربایبر برنجی رومی" />
-        <string id="be_rome_helm_niederbieber_iron" text="کلاهخود نیدربایبر آهنی رومی" />
-        <string id="be_rome_helm_niederbieber_mix" text="کلاهخود نیدربایبر گران‌قیمت رومی" />
-        <string id="be_rome_muscles" text="ماسکولاتا رومی با پتریژ سفید" />
-        <string id="be_rome_muscles_blue" text="ماسکولاتا رومی با پتریژ آبی" />
-        <string id="be_rome_muscles_purple" text="ماسکولاتای سلطنتی رومی با پتریژ ارغوانی" />
-        <string id="be_rome_muscles_red" text="ماسکولاتا رومی با پتریژ قرمز" />
-        <string id="be_rome_muscles_yellow" text="ماسکولاتا رومی با پتریژ زرد" />
-        <string id="be_rome_weapon_ejsbol_sarry_spatha" text="اسپاتای اجسبول-ساری رومی" />
-        <string id="be_rome_weapon_podlodow_spatha" text="اسپاتای پودلودو رومی" />
-        <string id="be_romecoptic_1" text="تونیک قبطی قرمز مخملی ساده رومی" />
-        <string id="be_romecoptic_2" text="تونیک قبطی قرمز ساده رومی" />
-        <string id="be_romecoptic_3" text="تونیک قبطی سفید ساده رومی" />
-        <string id="be_romecoptic_4" text="تونیک قبطی آبی ساده رومی" />
-        <string id="be_romecoptic_5" text="تونیک قبطی سبز ساده رومی" />
-        <string id="be_romecoptic_6" text="تونیک قبطی سیاه ساده رومی" />
-        <string id="be_romecoptic_7" text="تونیک قبطی نارنجی ساده رومی" />
-        <string id="be_romecoptic_dyed_1" text="تونیک قبطی ساده رنگ‌شده رومی" />
-        <string id="be_romecoptic_dyed_2" text="تونیک قبطی ساده رنگ‌شده رومی" />
-        <string id="be_romecoptic_dyed_3" text="تونیک قبطی ساده رنگ‌شده رومی" />
-        <string id="be_romecoptic_dyed_4" text="تونیک قبطی ساده رنگ‌شده رومی" />
-        <string id="be_romecoptic_dyed_5" text="تونیک قبطی ساده رنگ‌شده رومی" />
-        <string id="be_romecoptic_dyed_6" text="تونیک قبطی ساده رنگ‌شده رومی" />
-        <string id="be_romecoptic_dyed_7" text="تونیک قبطی ساده رنگ‌شده رومی" />
-        <string id="be_roughhide_cap" text="کلاه چرمی زبر ژرمنی" />
-        <string id="be_rozhdestvensky_cap" text="کلاه‌کاسه‌ای صفحه‌ای هونی با کلاه خز" />
-        <string id="be_rozhdestvensky_hair" text="کلاه‌کاسه‌ای صفحه‌ای هونی با موی اسب" />
-        <string id="be_rozhdestvensky_helmet" text="کلاه‌کاسه‌ای صفحه‌ای هونی" />
-        <string id="be_safran_cloak_a" text="شنل راه‌راه سبز ژرمنی" />
-        <string id="be_safran_cloak_a_blue" text="شنل راه‌راه آبی ژرمنی" />
-        <string id="be_safran_cloak_a_brown" text="شنل راه‌راه قهوه‌ای ژرمنی" />
-        <string id="be_safran_cloak_a_dyed" text="شنل راه‌راه رنگ‌شده ژرمنی" />
-        <string id="be_safran_cloak_a_red" text="شنل راه‌راه قرمز ژرمنی" />
-        <string id="be_safran_cloak_a_white" text="شنل راه‌راه سفید ژرمنی" />
-        <string id="be_safran_cloak_a_yellow" text="شنل راه‌راه زرد ژرمنی" />
-        <string id="be_safran_cloak_b_blue" text="شنل آبی ژرمنی" />
-        <string id="be_safran_cloak_b_brown" text="شنل قهوه‌ای ژرمنی" />
-        <string id="be_safran_cloak_b_green" text="شنل سبز ژرمنی" />
-        <string id="be_safran_cloak_b_red" text="شنل قرمز ژرمنی" />
-        <string id="be_safran_cloak_b_yellow" text="شنل زرد ژرمنی" />
-        <string id="be_sarmatian_axe_1" text="تبر کوچک سارماتی" />
-        <string id="be_sarmatian_axe_2" text="تبر سارماتی" />
-        <string id="be_sarmatian_axe_3" text="تبر مرغوب سارماتی" />
-        <string id="be_sarmatian_dagger_1" text="خنجر سارماتی" />
-        <string id="be_sarmatian_horse_t1" text="اسب سارماتی{@Plural}اسب‌های سارماتی{\@}" />
-        <string id="be_sarmatian_horse_t2" text="اسب جنگی سارماتی{@Plural}اسب‌های جنگی سارماتی{\@}" />
-        <string id="be_sarmatian_horse_t3" text="اسب نجیب‌زاده سارماتی{@Plural}اسب‌های نجیب‌زادهٔ سارماتی{\@}" />
-        <string id="be_sarmatian_javelin_1" text="زوبین‌های سبک سارماتی" />
-        <string id="be_sarmatian_javelin_2" text="زوبین‌های سبک مرغوب سارماتی" />
-        <string id="be_sarmatian_kaftan_a" text="تونیک سارماتی با قفطان" />
-        <string id="be_sarmatian_lamellar_cap" text="کلاهک کلاهخود صفحه‌ای سارماتی با پولک" />
-        <string id="be_sarmatian_lamellar_helmet" text="کلاهخود صفحه‌ای سارماتی با پولک" />
-        <string id="be_sarmatian_lance_1" text="نیزه سواره سارماتی" />
-        <string id="be_sarmatian_lance_2" text="نیزه کاتافراکت سارماتی" />
-        <string id="be_sarmatian_semispatha_1" text="نیمه‌اسپاتا سارماتی" />
-        <string id="be_sarmatian_spatha_1" text="اسپاتای ساده سارماتی" />
-        <string id="be_sarmatian_spatha_2" text="اسپاتای سارماتی" />
-        <string id="be_sarmatian_spatha_3" text="اسپاتای مرغوب سارماتی" />
-        <string id="be_sarmatian_spatha_kamyshevskaya" text="شمشیر کامیشفکایا سارماتی" />
-        <string id="be_sarmatian_spear_1" text="نیزه کوتاه سارماتی" />
-        <string id="be_sarmatian_spear_2" text="نیزه سارماتی" />
-        <string id="be_sarmatian_spear_3" text="نیزه مرغوب سارماتی" />
-        <string id="be_sarmatian_swordspear_1" text="نیزه‌شمشیر سارماتی" />
-        <string id="be_sarmatian_tunic_a" text="تونیک رنگ‌شده سارماتی" />
-        <string id="be_sarmatian_tunic_b" text="تونیک تزئین‌شده رنگ‌شده سارماتی" />
-        <string id="be_sas_cataphract_scale_armour_chain" text="زره کاتافراکت شرقی" />
-        <string id="be_sas_cataphract_scale_armour_chain2" text="زره پولکی شرقی" />
-        <string id="be_sas_cataphract_scale_armour_lamellar" text="زره کاتافراکت ورقه‌ای شرقی" />
-        <string id="be_sas_cloak_1" text="شنل نجیب‌زاده قرمز شرقی" />
-        <string id="be_sas_cloak_1_dyed" text="شنل رنگ‌شده شرقی" />
-        <string id="be_sas_cloak_2" text="شنل نجیب‌زاده قرمز شرقی" />
-        <string id="be_sas_cloak_2_dyed" text="شنل رنگ‌شده شرقی" />
-        <string id="be_sas_cloak_3" text="روبان دوگانه قرمز شرقی" />
-        <string id="be_sas_cloak_3_dyed" text="روبان دوگانه رنگ‌شده شرقی" />
-        <string id="be_sas_dura_chainmail_armour" text="زره زنجیری شرقی با تونیک رنگ‌شده" />
-        <string id="be_sas_dura_chainmail_armour_harness" text="زره زنجیری شرقی با یراق" />
-        <string id="be_sas_dura_chainmail_armour_harness_noble" text="زره زنجیری نجیب‌زاده شرقی با یراق" />
-        <string id="be_sas_dura_chainmail_armour_noble" text="زره زنجیری نجیب‌زاده شرقی با تونیک رنگ‌شده" />
-        <string id="be_sas_dura_ridge_helmet_2" text="کلاهخود تیغه‌دار شرقی با کلاه زره زنجیری" />
-        <string id="be_sas_dura_ridge_helmet_mail_2" text="کلاهخود تیغه‌دار شرقی با نقاب زره زنجیری" />
-        <string id="be_sas_fabric_horse_armour" text="برگستوان پارچه‌ای ارغوانی شرقی" />
-        <string id="be_sas_fabric_horse_armour2" text="برگستوان پارچه‌ای قرمز شرقی" />
-        <string id="be_sas_fabric_noptrn_horse_armour" text="برگستوان پارچه‌ای ساده شرقی" />
-        <string id="be_sas_horse_scale_cataphract" text="برگستوان پولکی کامل شرقی" />
-        <string id="be_sas_horse_scale_cataphract_bronze" text="برگستوان پولکی کامل برنزی شرقی" />
-        <string id="be_sas_horse_scale_cataphract_chest" text="برگستوان پولکی شرقی" />
-        <string id="be_sas_horse_scale_cataphract_chest_bronze" text="برگستوان پولکی برنزی شرقی" />
-        <string id="be_sas_horse_scale_cataphract_chest_bronze_simple" text="برگستوان سینه پولکی برنزی شرقی" />
-        <string id="be_sas_horse_scale_cataphract_chest_simple" text="برگستوان سینه پولکی شرقی" />
-        <string id="be_sas_leather_mail_armour" text="گلوبای قرمز شرقی با زره زنجیری" />
-        <string id="be_sas_leather_mail_armour2" text="گلوبای زرد شرقی با زره زنجیری" />
-        <string id="be_sas_manica_bronze" text="مانیکای برنزی شرقی" />
-        <string id="be_sas_manica_half_bronze" text="بازوبند برنزی شرقی" />
-        <string id="be_sas_manica_half_iron" text="بازوبند آهنی شرقی" />
-        <string id="be_sas_manica_half_steel" text="بازوبند فولادی شرقی" />
-        <string id="be_sas_manica_iron" text="مانیکای آهنی شرقی" />
-        <string id="be_sas_manica_steel" text="مانیکای فولادی شرقی" />
-        <string id="be_sas_muscle_armour_lamellar" text="زره صفحه‌ای نخبه شرقی" />
-        <string id="be_sas_persian_shoes" text="کفش قهوه‌ای شرقی" />
-        <string id="be_sas_persian_shoes_dark" text="کفش قهوه‌ای تیره شرقی" />
-        <string id="be_sas_round_shield_1" text="سپر گرد نخبه شرقی" />
-        <string id="be_sas_round_shield_1_painted" text="سپر گرد شرقی" />
-        <string id="be_sas_round_shield_2" text="سپر گرد شیر شرقی" />
-        <string id="be_sas_round_shield_2_painted" text="سپر گرد شیر شرقی" />
-        <string id="be_sas_saddle_1" text="زین سبک شرقی" />
-        <string id="be_sas_saddle_2" text="زین شرقی" />
-        <string id="be_sas_saddle_3" text="یراق نجیب‌زاده شرقی" />
-        <string id="be_sas_shapur_ii_crown" text="تاج سلطنتی شرقی" />
-        <string id="be_sas_shapur_ii_crown_hair_a" text="تاج سلطنتی شرقی با آرایش مو" />
-        <string id="be_sas_shapur_ii_crown_hair_b" text="'تاج شاپور دوم'" />
-        <string id="be_sas_spangenhelm_1" text="اسپانگن‌هلم شرقی" />
-        <string id="be_sas_spangenhelm_1_mail" text="اسپانگن‌هلم شرقی با کلاه زره زنجیری" />
-        <string id="be_sas_spangenhelm_2" text="اسپانگن‌هلم تزئین‌شده شرقی" />
-        <string id="be_sas_spangenhelm_2_2" text="اسپانگن‌هلم سلطنتی شرقی" />
-        <string id="be_sas_spangenhelm_2_elite" text="اسپانگن‌هلم نخبه شرقی با نقاب زره زنجیری" />
-        <string id="be_sas_spangenhelm_2_elite2" text="اسپانگن‌هلم سلطنتی شرقی با نقاب زره زنجیری" />
-        <string id="be_sas_spangenhelm_2_mask" text="اسپانگن‌هلم تزئین‌شده شرقی با نقاب زره زنجیری" />
-        <string id="be_sas_spangenhelm_2_mask2" text="اسپانگن‌هلم نجیب‌زاده شرقی با نقاب زره زنجیری" />
-        <string id="be_sas_spangenhelm_3" text="اسپانگن‌هلم بلند شرقی" />
-        <string id="be_sas_spangenhelm_3_mail" text="اسپانگن‌هلم بلند شرقی با کلاه زره زنجیری" />
-        <string id="be_sas_tang_sarvak_armour_chain" text="زره صفحه‌ای شرقی" />
-        <string id="be_sas_tang_sarvak_armour_lamellar" text="زره صفحه‌ای ورقه‌ای شرقی" />
-        <string id="be_sas_tang_sarvak_armour_lamellar_bronze" text="زره صفحه‌ای ورقه‌ای برنزی شرقی" />
-        <string id="be_sash_celt" text="شال تارتان قهوه‌ای سلتی" />
-        <string id="be_sash_celt1" text="شال تارتان قرمز سلتی" />
-        <string id="be_sash_celt2" text="شال تارتان آبی سلتی" />
-        <string id="be_sassanid_1_felt_hat" text="کلاه نمدی بلند شرقی" />
-        <string id="be_sassanid_1_felt_hat_dyed" text="کلاه نمدی بلند رنگ‌شده شرقی" />
-        <string id="be_sassanid_2_b_felt_hat" text="کلاه مادی شرقی" />
-        <string id="be_sassanid_2_b_felt_hat_dyed" text="کلاه مادی رنگ‌شده شرقی" />
-        <string id="be_sassanid_2_felt_hat" text="کلاه مادی راه‌راه شرقی" />
-        <string id="be_sassanid_2_felt_hat_dyed" text="کلاه مادی راه‌راه رنگ‌شده شرقی" />
-        <string id="be_sassanid_3_felt_hat" text="کلاه نمدی گرد شرقی" />
-        <string id="be_sassanid_3_felt_hat_dyed" text="کلاه نمدی گرد رنگ‌شده شرقی" />
-        <string id="be_sassanid_bow_1" text="کمان ترکیبی شرقی" />
-        <string id="be_sassanid_bow_2" text="کمان جنگی شرقی" />
-        <string id="be_sassanid_felt_hat_gold" text="کلاه بلند شرقی با دیسک‌های طلایی" />
-        <string id="be_sassanid_felt_hat_gold_white" text="کلاه سفید شرقی با دیسک‌های طلایی" />
-        <string id="be_sassanid_mask_face" text="اسپانگن‌هلم نقاب‌دار شرقی" />
-        <string id="be_sassanid_mask_face_crown" text="تاج جنگی سلطنتی شرقی" />
-        <string id="be_sassanid_nobel_felt_hat_1" text="کلاه بلند نجیب‌زاده شرقی" />
-        <string id="be_sassanid_nobel_felt_hat_1_dyed" text="کلاه بلند نجیب‌زاده رنگ‌شده شرقی" />
-        <string id="be_sassanid_nobel_felt_hat_1_white" text="کلاه بلند نجیب‌زاده سفید شرقی" />
-        <string id="be_sassanid_tunic_1" text="تونیک بلند سفید شرقی" />
-        <string id="be_sassanid_tunic_1_dyed1" text="تونیک بلند رنگ‌شده شرقی" />
-        <string id="be_sassanid_tunic_2" text="ژاکت کوتاه سفید شرقی" />
-        <string id="be_sassanid_tunic_2_dyed1" text="ژاکت کوتاه رنگ‌شده شرقی" />
-        <string id="be_sassanid_tunic_2_dyed2" text="تونیک بلند رنگ‌شده شرقی" />
-        <string id="be_sassanid_tunic_cloak" text="ژاکت بلند شرقی" />
-        <string id="be_sassanid_tunic_cloak_dyed1" text="ژاکت بلند رنگ‌شده شرقی" />
-        <string id="be_sassanid_tunic_cloak_dyed2" text="ژاکت بلند رنگ‌شده شرقی" />
-        <string id="be_sassanid_tunic_cloak_noble" text="ژاکت بلند قرمز نجیب‌زاده شرقی" />
-        <string id="be_sassanid_tunic_cloak_noble2" text="ژاکت بلند آبی نجیب‌زاده شرقی" />
-        <string id="be_sassanid_wicker_shield_1" text="سپر برجی حصیری شرقی" />
-        <string id="be_sassanid_wicker_shield_2" text="سپر برجی حصیری شرقی" />
-        <string id="be_sassanid_wicker_shield_3" text="سپر برجی حصیری شرقی" />
-        <string id="be_sassanid_wicker_shield_small" text="سپر حصیری شرقی" />
-        <string id="be_savage_armor" text="شلوار برزرکر ژرمنی" />
-        <string id="be_schyth_armor" text="سینه‌پوش پولکی سارماتی" />
-        <string id="be_schyth_boot" text="چکمه ساده سارماتی" />
-        <string id="be_schytian_hat_b" text="کلاه استپ سفید سارماتی" />
-        <string id="be_schytian_hat_bb" text="کلاه استپ تیره سارماتی" />
-        <string id="be_scythian_hat_a" text="کلاه استپ قهوه‌ای سارماتی" />
-        <string id="be_scythian_hat_a1" text="کلاه استپ سفید سارماتی" />
-        <string id="be_scythian_hat_aa" text="کلاه استپ خاکستری سارماتی" />
-        <string id="be_scythian_hat_aa1" text="کلاه استپ سبز سارماتی" />
-        <string id="be_scythian_hat_aaa" text="کلاه استپ قرمز تزئین‌شده سارماتی" />
-        <string id="be_scythian_hat_aaa1" text="کلاه استپ تزئین‌شده سارماتی" />
-        <string id="be_segmentata_armor" text="زره سگمنتاتای قدیمی رومی" />
-        <string id="be_shield_colored" text="سپر رنگ‌آمیزی‌شده" />
-        <string id="be_shield_colored_small" text="سپر کوچک رنگ‌آمیزی‌شده" />
-        <string id="be_shield_leather_simple" text="سپر چرمی کوچک" />
-        <string id="be_shield_round" text="سپر گرد مرغوب" />
-        <string id="be_shield_small_wood" text="سپر چوبی کوچک" />
-        <string id="be_shield_wood" text="سپر چوبی" />
-        <string id="be_short_bow_1" text="کمان کوتاه" />
-        <string id="be_short_bow_2" text="کمان شکار کوتاه" />
-        <string id="be_short_bow_3" text="کمان کوتاه مرغوب" />
-        <string id="be_slav_axe_1" text="تبر کوچک اسلاوی" />
-        <string id="be_slav_axe_2" text="تبر اسلاوی" />
-        <string id="be_slav_axe_3" text="تبر مرغوب اسلاوی" />
-        <string id="be_slav_javelin_1" text="زوبین‌های سبک اسلاوی" />
-        <string id="be_slav_javelin_2" text="زوبین‌های سبک مرغوب اسلاوی" />
-        <string id="be_slav_lance_1" text="نیزه سواره اسلاوی" />
-        <string id="be_slav_semispatha_1" text="نیمه‌اسپاتا اسلاوی" />
-        <string id="be_slav_spatha_1" text="اسپاتای ساده اسلاوی" />
-        <string id="be_slav_spatha_2" text="اسپاتای اسلاوی" />
-        <string id="be_slav_spatha_3" text="اسپاتای نجیب‌زاده اسلاوی" />
-        <string id="be_slav_spear_1" text="نیزه کوتاه اسلاوی" />
-        <string id="be_slav_spear_2" text="نیزه اسلاوی" />
-        <string id="be_slav_spear_3" text="نیزه مرغوب اسلاوی" />
-        <string id="be_slavic_chainmail_long_sleeves" text="زره زنجیری آستین‌بلند اسلاوی" />
-        <string id="be_slavic_chainmail_long_sleeves_b" text="زره زنجیری آستین‌بلند اسلاوی" />
-        <string id="be_slavic_chainmail_sleeveless" text="زره زنجیری بدون آستین اسلاوی" />
-        <string id="be_slavic_tunic_a" text="تونیک ساده اسلاوی" />
-        <string id="be_slavic_tunic_a1" text="تونیک تزئین‌شده اسلاوی" />
-        <string id="be_slavic_tunic_b" text="تونیک ساده اسلاوی" />
-        <string id="be_slavic_tunic_b1" text="تونیک تزئین‌شده اسلاوی" />
-        <string id="be_slavic_tunic_c" text="تونیک تزئین‌شده قرمز اسلاوی" />
-        <string id="be_slavic_tunic_d" text="تونیک تزئین‌شده سفید اسلاوی" />
-        <string id="be_slavic_tunic_fur" text="ژاکت خز سیاه اسلاوی" />
-        <string id="be_slavic_tunic_fur2" text="ژاکت خز قهوه‌ای اسلاوی" />
-        <string id="be_sling_1" text="فلاخن" />
-        <string id="be_sling_2" text="فلاخن بهبودیافته" />
-        <string id="be_sling_3" text="فلاخن تقویت‌شده" />
-        <string id="be_sling_stones" text="گلوله‌های سنگی فلاخن" />
-        <string id="be_sling_stones_2" text="گلوله‌های فلاخن تراشیده" />
-        <string id="be_sling_stones_3" text="گلوله‌های سربی فلاخن" />
-        <string id="be_sogdian_charsadda_helmet" text="کلاهخود پولکی صفحه‌ای شرقی" />
-        <string id="be_sogdian_charsadda_helmet_aventail" text="کلاهخود پولکی شرقی با محافظ گردن" />
-        <string id="be_sogdian_charsadda_helmet_cheeks" text="کلاهخود پولکی شرقی با محافظ گونه" />
-        <string id="be_steppe_armor" text="قفطان استپ رنگ‌شده سارماتی" />
-        <string id="be_steppe_dress" text="لباس نجیب‌زاده هونی" />
-        <string id="be_steppe_half_barding" text="نیم‌برگستوان صفحه‌ای هونی" />
-        <string id="be_studded_steppe_barding" text="برگستوان صفحه‌ای هونی" />
-        <string id="be_suvorov_helmet" text="کلاهخود سووروف اسلاوی" />
-        <string id="be_suvorov_helmet_cap" text="کلاهک کلاهخود سووروف اسلاوی" />
-        <string id="be_tarasovo_a" text="کلاهخود شرقی" />
-        <string id="be_tarasovo_a_cap" text="کلاهک کلاهخود شرقی" />
-        <string id="be_tarasovo_dec" text="کلاهخود تزئین‌شده شرقی" />
-        <string id="be_tarasovo_dec_bronze" text="کلاهخود برنزی شرقی" />
-        <string id="be_tartan_skirt" text="شلوار تارتان ژرمنی" />
-        <string id="be_thorsberg_safran_a" text="تونیک نجیب‌زاده رنگ‌شده ژرمنی" />
-        <string id="be_thorsberg_safran_b" text="تونیک نجیب‌زاده رنگ‌شده ژرمنی" />
-        <string id="be_throwing_club" text="چماق پرتابی" />
-        <string id="be_tied_cloth_tunic" text="تونیک بسته‌شده ژرمنی" />
-        <string id="be_tim_2023_heavy_ridge_helm1" text="کلاهخود تیغه‌دار سلتی" />
-        <string id="be_tim_2023_heavy_ridge_helm2" text="کلاهخود تیغه‌دار برنزی سلتی" />
-        <string id="be_tim_2023_heavy_ridge_helm3" text="کلاهخود تیغه‌دار تزئین‌شده سلتی" />
-        <string id="be_tim_2023_heavy_ridge_helm_cap" text="کلاه‌کاسه‌ای کلاهخود تیغه‌دار سلتی" />
-        <string id="be_torque_gold" text="طوق طلایی" />
-        <string id="be_tsaritsyno_helmet" text="کلاهخود تساریتسینو اسلاوی" />
-        <string id="be_tsaritsyno_helmet_cap" text="کلاهک کلاهخود تساریتسینو اسلاوی" />
-        <string id="be_tundra_tunic" text="تونیک کمربنددار ژرمنی" />
-        <string id="be_tunic_with_rolled_cloth" text="تونیک ژرمنی با پارچه پیچیده" />
-        <string id="be_turaeovo" text="کلاهخود نواری قدیمی هونی" />
-        <string id="be_turk_coat_model_1" text="قفطان قهوه‌ای روشن هونی" />
-        <string id="be_turk_coat_model_2" text="قفطان رنگ‌شده روشن هونی" />
-        <string id="be_turk_coat_model_3" text="قفطان گل‌دار هونی" />
-        <string id="be_turk_coat_model_4" text="قفطان نقش‌دار هونی" />
-        <string id="be_turk_coat_model_5" text="قفطان زرد تزئین‌شده هونی" />
-        <string id="be_turk_coat_model_6" text="قفطان قرمز تزئین‌شده هونی" />
-        <string id="be_unique_camel_marmaros" text="'مارماروس'" />
-        <string id="be_unique_crown_yazdegerd" text="'تاج یزدگرد'" />
-        <string id="be_unique_horse_babylonius" text="'بابیلونیوس'" />
-        <string id="be_unique_horse_chermak" text="'چرماک دزی'" />
-        <string id="be_unique_horse_samawat" text="'سماوات'" />
-        <string id="be_unique_horse_tulpar" text="'تولپار'" />
-        <string id="be_unique_shield_stilicho" text="'سپر پدر'" />
-        <string id="be_unique_spear_ascalon" text="'آسکالون'" />
-        <string id="be_unique_spear_gaebolga" text="'گه بولگا'" />
-        <string id="be_unique_spear_olyndicus" text="'نیزه اولیندیکوس'" />
-        <string id="be_unique_sword_balmung" text="'بالمونگ'" />
-        <string id="be_unique_sword_blutgang" text="'بلوتگانگ'" />
-        <string id="be_unique_sword_caladbolg" text="'کالادبولگ'" />
-        <string id="be_unique_sword_caliburnus" text="'کالیبورنوس'" />
-        <string id="be_unique_sword_of_mars" text="'شمشیر مریخ'" />
-        <string id="be_unique_sword_of_mars_rusty" text="'شمشیر مریخ'" />
-        <string id="be_unique_sword_shamshir" text="'شمشیر زمردنگار'" />
-        <string id="be_unique_torc_felices" text="'طوق فلیسس'" />
-        <string id="be_unique_torc_gutani" text="'گوتانیووی هایلاگ'" />
-        <string id="be_wicker_shield" text="سپر حصیری بزرگ" />
-        <string id="be_woman_dress" text="لباس پیش‌بنددار رومی" />
-        <string id="cla_scythian_shield_small_a" text="سپر حصیری سارماتی" />
-        <string id="ELsDFwAD" text="شراب{@Plural}خمره‌های شراب{\@}" />
-        <string id="HP1G2325" text="نیزه نفت" />
-        <string id="HP1G238l" text="دیگ نفت" />
-        <string id="HP1GzM8l" text="دیگ آتش بزرگ" />
-        <string id="tarasovsky_782_helmet" text="کلاهخود تاراسوف اسلاوی" />
-        <string id="tarasovsky_782_helmet_cap" text="کلاهک کلاهخود تاراسوف اسلاوی" />
-        <string id="thorsberg_shield_colored" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_decor_red" text="سپر گرد ژرمنی با نقش قرمز" />
-        <string id="thorsberg_shield_germanic_10" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_11" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_12" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_13" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_14" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_15" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_16" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_3" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_4" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_5" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_6" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_7" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_8" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_germanic_9" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_nydam" text="سپر گرد ژرمنی با نقش دایره‌ای" />
-        <string id="thorsberg_shield_small_1" text="سپر گرد کوچک رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_small_2" text="سپر گرد کوچک رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_small_3" text="سپر گرد کوچک رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_small_4" text="سپر گرد کوچک رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_small_5" text="سپر گرد کوچک رنگ‌آمیزی‌شده ژرمنی" />
-        <string id="thorsberg_shield_small_wood" text="سپر گرد کوچک چوبی ژرمنی" />
-        <string id="thorsberg_shield_white" text="سپر گرد کوچک سفید ژرمنی" />
-        <string id="thorsberg_shield_white_old" text="سپر گرد کوچک سفید قدیمی ژرمنی" />
-        <string id="thorsberg_shield_wood" text="سپر گرد چوبی ژرمنی" />
-    </strings>
+        <string id="1CPdu9K0" text="سنگ پرتابی سنگین"/>
+        <string id="be_alan_helm" text="کلاه‌خود قدیمی لایه‌لایه سرمتی"/>
+        <string id="be_alan_helm2" text="کلاه‌خود لایه‌لایه سرمتی"/>
+        <string id="be_arab_round_shield" text="سپر چرمی شرقی"/>
+        <string id="be_arabaian_wicker_shield" text="سپر حصیری شش‌ضلعی شرقی"/>
+        <string id="be_arabaian_wicker_shield_umbo" text="سپر حصیری شش‌ضلعی شرقی با برجستگی"/>
+        <string id="be_arabian_ghutrah_a" text="غتره رنگ‌شده شرقی"/>
+        <string id="be_arabian_ghutrah_b" text="غتره رنگ‌شده شرقی"/>
+        <string id="be_arabian_skirt_scarf" text="لنگ سفید شرقی"/>
+        <string id="be_arabian_skirt_scarf_dyed" text="لنگ رنگ‌شده شرقی"/>
+        <string id="be_arabian_skirt_shirt_a" text="پیراهن رنگ‌شده شرقی با لنگ"/>
+        <string id="be_arabian_skirt_shirt_b" text="پیراهن رنگ‌شده شرقی با لنگ"/>
+        <string id="be_arabian_skirt_shirt_c" text="پیراهن سفید شرقی با لنگ"/>
+        <string id="be_arcuballista_a" text="کمان‌زن"/>
+        <string id="be_arrows_1" text="تیرهای شکار"/>
+        <string id="be_arrows_2" text="تیرهای بادکین"/>
+        <string id="be_arrows_3" text="تیرهای دندانه‌دار"/>
+        <string id="be_arrows_4" text="تیرهای نافذ"/>
+        <string id="be_arrows_5" text="تیرهای سنگین"/>
+        <string id="be_arrows_blunt" text="تیرهای کند"/>
+        <string id="be_aserai_female_civil_a" text="لباس شرقی"/>
+        <string id="be_aserai_female_civil_b" text="لباس دوخته‌شده شرقی"/>
+        <string id="be_aserai_robe_c_chain" text="ردا روی پیراهن زره شرقی"/>
+        <string id="be_aserai_scale_armor_b" text="زره فلس‌دار بدون آستین سرمتی"/>
+        <string id="be_aserai_tunic_waistcoat" text="لباس تجملی شرقی"/>
+        <string id="be_aserai_tunic_waistcoat_white" text="لباس تجملی سفید شرقی"/>
+        <string id="be_augs_cheek2" text="کلاه‌خود برنزی ژرمنی"/>
+        <string id="be_augsburg_1_helmet" text="کلاه‌خود برنزی آگسبورگ ۱ ژرمنی"/>
+        <string id="be_augsburg_1_helmet_iron" text="کلاه‌خود قدیمی آگسبورگ ۱ ژرمنی"/>
+        <string id="be_augsburg_1_helmet_iron_masked" text="کلاه‌خود ماسک‌دار آگسبورگ ۱ ژرمنی"/>
+        <string id="be_augsburg_1_helmet_steel" text="کلاه‌خود آگسبورگ ۱ ژرمنی"/>
+        <string id="be_augsburg_2_helmet" text="کلاه‌خود برنزی آگسبورگ ژرمنی"/>
+        <string id="be_augsburg_2_helmet_boar" text="کلاه‌خود آگسبورگ ۲ با تاج گراز ژرمنی"/>
+        <string id="be_augsburg_2_helmet_gold" text="کلاه‌خود زراندود آگسبورگ ژرمنی"/>
+        <string id="be_augsburg_2_helmet_iron" text="کلاه‌خود آهنی آگسبورگ ژرمنی"/>
+        <string id="be_bandit_cap" text="کلاه راهزن ژرمنی"/>
+        <string id="be_battania_dress_a" text="لباس تارتان سلتی"/>
+        <string id="be_battania_dress_c" text="لباس جنگلی سلتی"/>
+        <string id="be_battania_simple_spangenhelm" text="کلاه‌خود جمجمه‌ای سلتی"/>
+        <string id="be_battanian_skull_cap" text="کلاه‌خود جمجمه‌ای ژرمنی"/>
+        <string id="be_beadurof_shield_1" text="سپر بیضی قرمز رومی"/>
+        <string id="be_beadurof_shield_3" text="سپر بیضی آبی رومی"/>
+        <string id="be_beadurof_shield_4" text="سپر بیضی سفید رومی"/>
+        <string id="be_berkasovo_2_helmet" text="کلاه‌خود برنزی برکاسوو ژرمنی"/>
+        <string id="be_berkasovo_2_helmet_cap" text="کلاه برکاسوو ۲ ژرمنی"/>
+        <string id="be_berkasovo_2_helmet_feather" text="کلاه برکاسوو ۲ ژرمنی"/>
+        <string id="be_berkasovo_2_helmet_gold" text="کلاه‌خود زراندود برکاسوو ژرمنی"/>
+        <string id="be_berkasovo_2_helmet_iron" text="کلاه‌خود آهنی برکاسوو ژرمنی"/>
+        <string id="be_bolt_a" text="تیرکمان‌های کمان‌زن"/>
+        <string id="be_bracelet_bronze" text="دستبند برنزی"/>
+        <string id="be_bracelet_gold" text="دستبند طلایی"/>
+        <string id="be_bracelet_iron" text="دستبند آهنی"/>
+        <string id="be_bracelet_silver" text="دستبند نقره‌ای"/>
+        <string id="be_breda" text="کلاه‌خود نوک‌تیز سرمتی"/>
+        <string id="be_breda_aventail" text="کلاه‌خود نوک‌تیز سرمتی با محافظ گردن"/>
+        <string id="be_breda_closed" text="کلاه‌خود نوک‌تیز بسته سرمتی"/>
+        <string id="be_breda_iron" text="کلاه‌خود نوک‌تیز سرمتی"/>
+        <string id="be_breda_iron_aventail" text="کلاه‌خود نوک‌تیز سرمتی با محافظ گردن"/>
+        <string id="be_breda_iron_closed" text="کلاه‌خود نوک‌تیز بسته سرمتی"/>
+        <string id="be_camel_scale_armor_bronze" text="زره شتر برنزی شرقی"/>
+        <string id="be_camel_scale_armor_half_bronze" text="نیم‌زره شتر برنزی شرقی"/>
+        <string id="be_camel_scale_armor_half_iron" text="نیم‌زره شتر آهنی شرقی"/>
+        <string id="be_camel_scale_armor_iron" text="زره شتر آهنی شرقی"/>
+        <string id="be_campagimanica_1" text="کفش کمپاگی با محافظ صفحه‌ای ژرمنی"/>
+        <string id="be_cape_a1a" text="شنل سلطنتی قرمز رومی"/>
+        <string id="be_cape_bear" text="پوست خرس ژرمنی"/>
+        <string id="be_cape_celtic_a" text="شنل تارتان بزرگ سلتی"/>
+        <string id="be_cape_celtic_a2" text="شنل تارتان بزرگ سلتی"/>
+        <string id="be_cape_celtic_a3" text="شنل تارتان بزرگ سلتی"/>
+        <string id="be_cape_celtic_a4" text="شنل تارتان بزرگ سلتی"/>
+        <string id="be_cape_celtic_b" text="شنل تارتان باریک سلتی"/>
+        <string id="be_cape_celtic_c" text="شنل تارتان باریک سلتی"/>
+        <string id="be_cape_celtic_dyed" text="شنل تارتان رنگ‌شده سلتی"/>
+        <string id="be_cape_celtic_dyed1" text="شنل تارتان رنگ‌شده سلتی"/>
+        <string id="be_cape_frilled_brown" text="شنل چیندار قهوه‌ای رومی"/>
+        <string id="be_cape_frilled_dyed" text="شنل چیندار رنگ‌شده رومی"/>
+        <string id="be_cape_frilled_white" text="شنل چیندار سفید رومی"/>
+        <string id="be_caucasian_armour_mail" text="زره زنجیری آستین‌کوتاه شرقی"/>
+        <string id="be_caucasian_armour_mail_decorated" text="زره زنجیری آستین‌کوتاه تزئین‌شده شرقی"/>
+        <string id="be_caucasian_dura_mail_coif" text="کلاه زنجیری شرقی"/>
+        <string id="be_caucasian_dura_mail_coif_short" text="کلاه زنجیری کوتاه شرقی"/>
+        <string id="be_caucasian_dura_phrygian_cap" text="کلاه فریجی خاکستری شرقی"/>
+        <string id="be_caucasian_dura_phrygian_cap_dyed" text="کلاه فریجی رنگ‌شده شرقی"/>
+        <string id="be_caucasian_dura_phrygian_cap_dyed1" text="کلاه فریجی رنگ‌شده شرقی"/>
+        <string id="be_caucasian_dura_phrygian_cap_green" text="کلاه فریجی سبز شرقی"/>
+        <string id="be_caucasian_dura_phrygian_cap_white" text="کلاه فریجی سفید شرقی"/>
+        <string id="be_caucasian_dura_scale_coif" text="کلاه فلس‌دار شرقی"/>
+        <string id="be_caucasian_dura_scale_coif_bronze" text="کلاه فلس‌دار برنزی شرقی"/>
+        <string id="be_caucasian_scale_armour_bronze" text="زره فلس‌دار برنزی شرقی"/>
+        <string id="be_caucasian_scale_armour_decor" text="زره فلس‌دار تزئین‌شده شرقی"/>
+        <string id="be_caucasian_scale_armour_mail" text="زره فلس‌دار آهنی شرقی"/>
+        <string id="be_caucasian_scale_armour_tunic" text="زره فلس‌دار با تن‌پوش شرقی"/>
+        <string id="be_caucasian_spangenhelm" text="کلاه‌خود اسپانگن‌هلم با محافظ بینی شرقی"/>
+        <string id="be_caucasian_spangenhelm_cap" text="کلاه اسپانگن‌هلم با محافظ بینی شرقی"/>
+        <string id="be_caucasian_spangenhelm_cap_iron" text="کلاه اسپانگن‌هلم آهنی با محافظ بینی شرقی"/>
+        <string id="be_caucasian_spangenhelm_iron_cheek" text="کلاه‌خود اسپانگن‌هلم آهنی با محافظ بینی شرقی"/>
+        <string id="be_celt_tunic_cc" text="تن‌پوش تارتان قهوه‌ای سلتی"/>
+        <string id="be_celt_tunic_cc1" text="تن‌پوش تارتان سلتی"/>
+        <string id="be_celt_tunic_cc2" text="تن‌پوش سبز سلتی"/>
+        <string id="be_celtic_axe_1" text="تبر کوچک سلتی"/>
+        <string id="be_celtic_axe_2" text="تبر سلتی"/>
+        <string id="be_celtic_axe_3" text="تبر مرغوب سلتی"/>
+        <string id="be_celtic_dagger_1" text="خنجر سلتی"/>
+        <string id="be_celtic_horse_t1" text="پونی سلتی{@Plural}پونی‌های سلتی{\@}"/>
+        <string id="be_celtic_horse_t2" text="اسب کوچک سلتی{@Plural}اسب‌های کوچک سلتی{\@}"/>
+        <string id="be_celtic_horse_t3" text="اسب نجیب‌زاده سلتی{@Plural}اسب‌های نجیب‌زاده سلتی{\@}"/>
+        <string id="be_celtic_javelin_1" text="نیزه‌های پرتابی سبک سلتی"/>
+        <string id="be_celtic_javelin_2" text="نیزه‌های پرتابی سبک مرغوب سلتی"/>
+        <string id="be_celtic_mace_2h_1" text="چماق دو دستی خاردار سلتی"/>
+        <string id="be_celtic_mail_a" text="زره زنجیری آستین‌کوتاه سلتی"/>
+        <string id="be_celtic_mail_a_dyed" text="زره زنجیری آستین‌کوتاه سلتی با تن‌پوش رنگ‌شده"/>
+        <string id="be_celtic_sash_lose" text="شال قرمز شل سلتی"/>
+        <string id="be_celtic_sash_lose_a" text="شال قرمز سلتی با زره"/>
+        <string id="be_celtic_sash_lose_a_dyed" text="شال رنگ‌شده سلتی با زره"/>
+        <string id="be_celtic_sash_lose_b" text="شال سبز سلتی با چرم"/>
+        <string id="be_celtic_sash_lose_b_dyed" text="شال رنگ‌شده سلتی با چرم"/>
+        <string id="be_celtic_sash_lose_dyed" text="شال شل رنگ‌شده سلتی"/>
+        <string id="be_celtic_semispatha_1" text="نیم‌اسپاتا سلتی"/>
+        <string id="be_celtic_short_mail_a" text="زره زنجیری بدون آستین سلتی"/>
+        <string id="be_celtic_short_mail_a_dyed" text="زره زنجیری بدون آستین سلتی با تن‌پوش رنگ‌شده"/>
+        <string id="be_celtic_spatha_1" text="اسپاتا ساده سلتی"/>
+        <string id="be_celtic_spatha_2" text="اسپاتا سلتی"/>
+        <string id="be_celtic_spatha_3" text="اسپاتا مرغوب سلتی"/>
+        <string id="be_celtic_spear_1" text="نیزه کوتاه سلتی"/>
+        <string id="be_celtic_spear_2" text="نیزه سلتی"/>
+        <string id="be_celtic_spear_3" text="نیزه مرغوب سلتی"/>
+        <string id="be_celtic_throwing_axe" text="تبر پرتابی سلتی"/>
+        <string id="be_celtic_tunic_a" text="تن‌پوش تارتان کوتاه آبی سلتی"/>
+        <string id="be_celtic_tunic_a1" text="تن‌پوش تارتان کوتاه قرمز سلتی"/>
+        <string id="be_celtic_tunic_a2" text="تن‌پوش تارتان کوتاه زرد-قرمز سلتی"/>
+        <string id="be_celtic_tunic_a_dyed" text="تن‌پوش تارتان کوتاه رنگ‌شده سلتی"/>
+        <string id="be_celtic_tunic_a_dyed1" text="تن‌پوش تارتان کوتاه رنگ‌شده سلتی"/>
+        <string id="be_celtic_tunic_b" text="تن‌پوش تارتان بسته سبز سلتی"/>
+        <string id="be_celtic_tunic_b1" text="تن‌پوش تارتان بسته زرد سلتی"/>
+        <string id="be_celtic_tunic_b2" text="تن‌پوش تارتان بسته آبی سلتی"/>
+        <string id="be_celtic_tunic_b_dyed" text="تن‌پوش تارتان رنگ‌شده سلتی"/>
+        <string id="be_celtic_tunic_b_dyed1" text="تن‌پوش تارتان رنگ‌شده سلتی"/>
+        <string id="be_chainmail_short_slevs_a" text="زره زنجیری سلتی"/>
+        <string id="be_chainmail_short_slevs_a1" text="زره زنجیری بدون آستین سلتی"/>
+        <string id="be_chainmail_short_slevs_a2" text="زره زنجیری آستین‌کوتاه سلتی"/>
+        <string id="be_christies_bronze" text="کلاه‌خود سنگین تزئین‌شده خط‌دار ژرمنی"/>
+        <string id="be_christies_feather" text="کلاه خط‌دار با پر ژرمنی"/>
+        <string id="be_christies_feather_2" text="کلاه خط‌دار با پر ژرمنی"/>
+        <string id="be_christies_gold" text="کلاه‌خود سنگین زراندود خط‌دار ژرمنی"/>
+        <string id="be_christies_iron" text="کلاه‌خود سنگین خط‌دار ژرمنی"/>
+        <string id="be_cjiaba_gommern_shield" text="سپر گومرن ژرمنی"/>
+        <string id="be_cjiaba_gommern_shield_colored" text="سپر رنگ‌آمیزی‌شده گومرن ژرمنی"/>
+        <string id="be_cjiaba_gommern_shield_colored2" text="سپر رنگ‌آمیزی‌شده گومرن ژرمنی"/>
+        <string id="be_cjiaba_hun_armor" text="زره زنجیری هونی روی قافتان نجیب‌زاده"/>
+        <string id="be_cjiaba_hun_armor_fur" text="زره زنجیری هونی روی قافتان"/>
+        <string id="be_cjiaba_hun_boots1" text="چکمه بلند چرمی هونی"/>
+        <string id="be_cjiaba_hun_boots1_black" text="چکمه بلند مشکی هونی"/>
+        <string id="be_cjiaba_hun_boots2" text="چکمه چرمی نجیب‌زاده هونی"/>
+        <string id="be_cjiaba_hun_boots2_dark" text="چکمه چرمی تیره نجیب‌زاده هونی"/>
+        <string id="be_cjiaba_hun_hat" text="کلاه بلند هونی"/>
+        <string id="be_cjiaba_hun_hat_fur" text="کلاه بلند خزدار هونی"/>
+        <string id="be_cjiaba_hun_hat_fur_tied" text="کلاه خز تیره بسته هونی"/>
+        <string id="be_cjiaba_hun_hat_fur_tied2" text="کلاه خز قهوه‌ای بسته هونی"/>
+        <string id="be_cjiaba_hun_hat_tied" text="کلاه بسته هونی"/>
+        <string id="be_cjiaba_hun_helmet_fur_tied" text="کلاه‌خود صفحه‌ای با خز هونی"/>
+        <string id="be_cjiaba_hun_helmet_fur_tied2" text="کلاه‌خود صفحه‌ای با خز هونی"/>
+        <string id="be_cjiaba_hun_kaftan" text="قافتان ضخیم نجیب‌زاده هونی"/>
+        <string id="be_cjiaba_hun_kaftan2" text="قافتان ضخیم نجیب‌زاده هونی"/>
+        <string id="be_cjiaba_hun_kaftan_fur" text="قافتان ضخیم رنگ‌شده با خز هونی"/>
+        <string id="be_cjiaba_hun_kaftan_fur2" text="قافتان ضخیم با خز هونی"/>
+        <string id="be_cjiaba_hun_kalkhni_fur_tied" text="کلاه‌خود صفحه‌ای با خز هونی"/>
+        <string id="be_cjiaba_hunn_helm1" text="کلاه‌خود صفحه‌ای هونی"/>
+        <string id="be_cjiaba_hunn_helm2" text="کلاه‌خود صفحه‌ای با پوشش گردن هونی"/>
+        <string id="be_cjiaba_hunn_helm3" text="کلاه‌خود صفحه‌ای صاف هونی"/>
+        <string id="be_cjiaba_hunn_helm4" text="کلاه‌خود صفحه‌ای صاف با پوشش گردن هونی"/>
+        <string id="be_cjiaba_hunn_helm5" text="کلاه‌خود صفحه‌ای نوک‌تیز هونی"/>
+        <string id="be_cjiaba_hunn_helm6" text="کلاه‌خود صفحه‌ای نوک‌تیز با پوشش گردن هونی"/>
+        <string id="be_cjiaba_roman_subarmalis_a" text="زیرزره ضخیم رنگ‌شده رومی"/>
+        <string id="be_cjiaba_roman_subarmalis_b" text="زیرزره ضخیم رنگ‌شده رومی"/>
+        <string id="be_cjiaba_sarmat_kaftan1" text="قافتان تزئین‌شده رنگ‌شده سرمتی"/>
+        <string id="be_cjiaba_sarmat_kaftan2" text="قافتان رنگ‌شده سرمتی"/>
+        <string id="be_cjiaba_sarmatian_armor" text="زره فلس‌دار بدون آستین سرمتی"/>
+        <string id="be_cjiaba_sarmatian_armor2" text="زره فلس‌دار بلند سرمتی"/>
+        <string id="be_cjiaba_sarmatian_armor2_bronze" text="زره فلس‌دار بلند برنزی سرمتی"/>
+        <string id="be_cjiaba_sarmatian_armor_bronze" text="زره فلس‌دار بدون آستین برنزی سرمتی"/>
+        <string id="be_cjiaba_sarmatian_boots" text="چکمه چرمی قهوه‌ای سرمتی"/>
+        <string id="be_cjiaba_sarmatian_boots2" text="چکمه چرمی سرمتی"/>
+        <string id="be_cjiaba_sarmatian_hat" text="کلاه سرمتی"/>
+        <string id="be_cjiaba_sarmatian_hat2" text="کلاه سرمتی"/>
+        <string id="be_cjiaba_sarmatian_kaftan_thick" text="قافتان ضخیم سرمتی"/>
+        <string id="be_cjiaba_sarmatian_kaftan_thick_dyed" text="قافتان ضخیم رنگ‌شده سرمتی"/>
+        <string id="be_composite_bow_1" text="کمان ترکیبی کوتاه"/>
+        <string id="be_composite_bow_2" text="کمان ترکیبی"/>
+        <string id="be_composite_bow_3" text="کمان ترکیبی سنگین"/>
+        <string id="be_concesti" text="کلاه‌خود قدیمی کونسستی ژرمنی"/>
+        <string id="be_concesti_b" text="کلاه‌خود کونسستی ژرمنی"/>
+        <string id="be_concesti_b_feathers" text="کلاه‌خود کونسستی با پر ژرمنی"/>
+        <string id="be_concesti_c" text="کلاه‌خود آهنی کونسستی ژرمنی"/>
+        <string id="be_concesti_cap" text="کلاه کونسستی ژرمنی"/>
+        <string id="be_concesti_iron" text="کلاه‌خود آهنی قدیمی کونسستی ژرمنی"/>
+        <string id="be_corset_dress" text="لباس رومی"/>
+        <string id="be_dac_nord_shield_e" text="سپر ایلروپ قرمز ژرمنی"/>
+        <string id="be_dac_nord_shield_f" text="سپر ایلروپ رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="be_dacian_hat_a" text="کلاه آبی ژرمنی"/>
+        <string id="be_dacian_hat_a1" text="کلاه قرمز ژرمنی"/>
+        <string id="be_dacian_hat_b" text="کلاه سفید ژرمنی"/>
+        <string id="be_dacian_hat_b1" text="کلاه مشکی ژرمنی"/>
+        <string id="be_dacian_hat_c" text="کلاه سبز ژرمنی"/>
+        <string id="be_dacian_hat_c1" text="کلاه سفید ژرمنی"/>
+        <string id="be_dacian_hat_dyed" text="کلاه رنگ‌شده ژرمنی"/>
+        <string id="be_dacian_hat_dyed1" text="کلاه رنگ‌شده ژرمنی"/>
+        <string id="be_desert_cap" text="کلاه صحرایی شرقی"/>
+        <string id="be_desert_headdress" text="سرپوش صحرایی شرقی"/>
+        <string id="be_desert_headdress_white" text="سرپوش سفید شرقی"/>
+        <string id="be_deurne_a_helmet" text="کلاه‌خود تزئین‌شده دورن ژرمنی"/>
+        <string id="be_deurne_a_helmet_iron" text="کلاه‌خود آهنی تزئین‌شده دورن ژرمنی"/>
+        <string id="be_deurne_helmet" text="کلاه‌خود دورن ژرمنی"/>
+        <string id="be_deurne_helmet_cap" text="کلاه دورن ژرمنی"/>
+        <string id="be_deurne_helmet_feather_a" text="کلاه‌خود برنزی دورن با پر ژرمنی"/>
+        <string id="be_deurne_helmet_feather_b" text="کلاه‌خود آهنی دورن با پر ژرمنی"/>
+        <string id="be_deurne_helmet_iron" text="کلاه‌خود آهنی دورن ژرمنی"/>
+        <string id="be_dura" text="سپر بیضی رومی با برجستگی آهنی"/>
+        <string id="be_dura_bronze" text="سپر بیضی رومی با برجستگی برنزی"/>
+        <string id="be_dz_armenian_tunic_1" text="تن‌پوش رنگ‌شده شرقی"/>
+        <string id="be_dz_armenian_tunic_1_white" text="تن‌پوش سفید شرقی"/>
+        <string id="be_dz_armenian_tunic_2" text="تن‌پوش قهوه‌ای با راه‌راه شرقی"/>
+        <string id="be_dz_armenian_tunic_2_brown" text="تن‌پوش قهوه‌ای شرقی"/>
+        <string id="be_dz_armenian_tunic_3" text="تن‌پوش رنگ‌شده با راه‌راه شرقی"/>
+        <string id="be_dz_armenian_tunic_3_white" text="تن‌پوش با راه‌راه شرقی"/>
+        <string id="be_dz_roman_calcei" text="کفش شرقی"/>
+        <string id="be_dz_sogdian_armor_a" text="زره زنجیری با ژاکت آبی شرقی"/>
+        <string id="be_dz_sogdian_armor_b" text="زره زنجیری با ژاکت قرمز شرقی"/>
+        <string id="be_eastern_2h_axe_1" text="تبر پهن ته‌دار شرقی"/>
+        <string id="be_eastern_2h_axe_2" text="تبر پهن شرقی"/>
+        <string id="be_eastern_2h_axe_3" text="تبر آهنی بلند شرقی"/>
+        <string id="be_eastern_axe_1" text="تبر کوچک شرقی"/>
+        <string id="be_eastern_axe_2" text="تبر شرقی"/>
+        <string id="be_eastern_axe_3" text="تبر مرغوب شرقی"/>
+        <string id="be_eastern_axe_4" text="تبر ریش‌دار شرقی"/>
+        <string id="be_eastern_axe_5" text="تبر ریش‌دار بلند شرقی"/>
+        <string id="be_eastern_bow_1" text="کمان ترکیبی"/>
+        <string id="be_eastern_bow_2" text="کمان ترکیبی سوری"/>
+        <string id="be_eastern_camel_black" text="شتر مشکی شرقی{@Plural}شترهای مشکی{\@}"/>
+        <string id="be_eastern_camel_t1" text="شتر شرقی{@Plural}شترهای شرقی{\@}"/>
+        <string id="be_eastern_camel_t2" text="شتر جنگی شرقی{@Plural}شترهای جنگی شرقی{\@}"/>
+        <string id="be_eastern_camel_white" text="شتر سفید شرقی{@Plural}شترهای سفید{\@}"/>
+        <string id="be_eastern_curved_blade" text="تیغه خمیده شرقی"/>
+        <string id="be_eastern_dagger_1" text="خنجر شرقی"/>
+        <string id="be_eastern_glaive_1" text="نیزه بلند شرقی"/>
+        <string id="be_eastern_horse_t1" text="اسب شرقی{@Plural}اسب‌های شرقی{\@}"/>
+        <string id="be_eastern_horse_t2" text="اسب جنگی شرقی{@Plural}اسب‌های جنگی شرقی{\@}"/>
+        <string id="be_eastern_horse_t3" text="اسب نجیب‌زاده شرقی{@Plural}اسب‌های نجیب‌زاده شرقی{\@}"/>
+        <string id="be_eastern_javelin_1" text="نیزه‌های پرتابی سبک شرقی"/>
+        <string id="be_eastern_javelin_2" text="نیزه‌های پرتابی سبک مرغوب شرقی"/>
+        <string id="be_eastern_khanda" text="خندا شرقی"/>
+        <string id="be_eastern_lance_1" text="نیزه سواره شرقی"/>
+        <string id="be_eastern_lance_2" text="نیزه کاتافراکت شرقی"/>
+        <string id="be_eastern_lance_3" text="نیزه فیل شرقی"/>
+        <string id="be_eastern_mace_1" text="گرز شرقی"/>
+        <string id="be_eastern_mace_2" text="گرز ستاره‌ای شرقی"/>
+        <string id="be_eastern_semispatha_1" text="نیم‌اسپاتا شرقی"/>
+        <string id="be_eastern_spatha_1" text="اسپاتا ساده شرقی"/>
+        <string id="be_eastern_spatha_2" text="اسپاتا شرقی"/>
+        <string id="be_eastern_spatha_3" text="اسپاتا مرغوب شرقی"/>
+        <string id="be_eastern_spear_1" text="نیزه کوتاه شرقی"/>
+        <string id="be_eastern_spear_2" text="نیزه شرقی"/>
+        <string id="be_eastern_spear_3" text="نیزه مرغوب شرقی"/>
+        <string id="be_eastern_throwing_spear_1" text="نیزه پرتابی بلند شرقی"/>
+        <string id="be_eastern_twohander_1" text="شمشیر دو دستی شرقی"/>
+        <string id="be_elitecav" text="کلاه‌خود نخبه رومی"/>
+        <string id="be_elitecav_simple" text="کلاه‌خود نخبه رومی"/>
+        <string id="be_empire_battle_crown_north" text="کلاه‌خود پرپوش غربی رومی"/>
+        <string id="be_empire_battle_crown_west" text="کلاه‌خود پرپوش شرقی رومی"/>
+        <string id="be_empire_dress" text="لباس بانوان رومی"/>
+        <string id="be_empire_dress_b" text="لباس ساده رومی"/>
+        <string id="be_empire_lord_helmet_g" text="کلاه‌خود جواهرنشان ژرمنی"/>
+        <string id="be_footmans_wicker_shield" text="سپر حصیری بزرگ شرقی"/>
+        <string id="be_fur_coat_over_tunic" text="پالتو خز ژرمنی"/>
+        <string id="be_fur_skirt" text="شلوار خزدار ژرمنی"/>
+        <string id="be_fur_skirt_with_tunic" text="تن‌پوش خزدار ژرمنی"/>
+        <string id="be_fur_waistcoat_over_tunic" text="تن‌پوش با پالتو خز ژرمنی"/>
+        <string id="be_gar_shield_10_quinta_macedonica" text="سپر بیضی رومی کوینتا مقدونیکا"/>
+        <string id="be_gar_shield_11_secunda_britannica" text="سپر بیضی رومی سکوندا بریتانیکا"/>
+        <string id="be_gar_shield_12_septimani_seniores" text="سپر بیضی رومی سپتیمانی سنیورس"/>
+        <string id="be_gar_shield_13_victores" text="سپر بیضی رومی ویکتورس"/>
+        <string id="be_gar_shield_14_cornuti_seniores" text="سپر بیضی رومی کورنوتی سنیورس"/>
+        <string id="be_gar_shield_15_constantici" text="سپر بیضی رومی کنستانتیسی"/>
+        <string id="be_gar_shield_16_Ioviani_seniores" text="سپر بیضی رومی یوویانی سنیورس"/>
+        <string id="be_gar_shield_17_tertiani" text="سپر بیضی رومی ترتیانی"/>
+        <string id="be_gar_shield_18_lauriacenses" text="سپر بیضی رومی لائوریاسنسس"/>
+        <string id="be_gar_shield_19_honoriani_marcomanni" text="سپر بیضی رومی هونوریانی مارکومانی"/>
+        <string id="be_gar_shield_2_chirho_red" text="سپر بیضی رومی با خی رو"/>
+        <string id="be_gar_shield_3_chirho_white" text="سپر بیضی رومی با خی رو"/>
+        <string id="be_gar_shield_4_fortenses" text="سپر بیضی رومی فورتنسیس"/>
+        <string id="be_gar_shield_5_herculiani_seniores" text="سپر بیضی رومی هرکولیانی سنیورس"/>
+        <string id="be_gar_shield_6_martenses_seniores" text="سپر بیضی رومی مارتنسیس سنیورس"/>
+        <string id="be_gar_shield_7_moesiaci_seniores" text="سپر بیضی رومی موئسیاسی سنیورس"/>
+        <string id="be_gar_shield_8_grati" text="سپر بیضی رومی گرتی"/>
+        <string id="be_gar_shield_9_praesichantes" text="سپر بیضی رومی پراسیچانتس"/>
+        <string id="be_gar_shield_amazon_blue" text="سپر آمازون آبی رومی"/>
+        <string id="be_gar_shield_amazon_red" text="سپر آمازون قرمز رومی"/>
+        <string id="be_gar_shield_banner" text="سپر بیضی رنگ‌آمیزی‌شده رومی"/>
+        <string id="be_gar_shield_batavi_iuniores" text="سپر بیضی رومی باتاوی یونیورس"/>
+        <string id="be_gar_shield_constantini_seniores" text="سپر بیضی رومی کنستانتینی سنیورس"/>
+        <string id="be_gar_shield_decima_gemina" text="سپر بیضی رومی دسیما گمینا"/>
+        <string id="be_gar_shield_exculcatores_iuniores" text="سپر بیضی رومی اکسکولکاتورس یونیورس"/>
+        <string id="be_gar_shield_ioviani_iuniores" text="سپر بیضی رومی یوویانی یونیورس"/>
+        <string id="be_gar_shield_matiarii_seniores" text="سپر بیضی رومی ماتیری سنیورس"/>
+        <string id="be_gar_shield_prima_flavia_gemina" text="سپر بیضی رومی پریما فلاویا گمینا"/>
+        <string id="be_gar_shield_septima_gemina" text="سپر بیضی رومی سپتیما گمینا"/>
+        <string id="be_garrett_parma_leather_1" text="پارمولا قرمز رومی"/>
+        <string id="be_garrett_parma_leather_2" text="پارمولا سبز رومی"/>
+        <string id="be_garrett_parma_leather_3" text="پارمولا رنگ‌آمیزی‌شده رومی"/>
+        <string id="be_generic_club_1" text="چماق موقتی"/>
+        <string id="be_generic_club_2" text="چماق چوبی"/>
+        <string id="be_generic_club_3" text="چماق سنگین خام"/>
+        <string id="be_generic_club_4" text="چماق گره‌دار"/>
+        <string id="be_generic_club_5" text="چماق خاردار"/>
+        <string id="be_generic_club_6" text="چماق سنگین"/>
+        <string id="be_germ_augsberg_cheeks" text="کلاه‌خود ژرمنی"/>
+        <string id="be_germ_augsberg_nada" text="کلاه‌خود جمجمه‌ای ژرمنی"/>
+        <string id="be_germ_augsberg_nose_cheek" text="کلاه‌خود با گراز ژرمنی"/>
+        <string id="be_germ_augsbergbare" text="کلاه‌خود جمجمه‌ای با محافظ بینی ژرمنی"/>
+        <string id="be_germ_body_mail_blue" text="زره زنجیری آستین‌کوتاه با تن‌پوش آبی ژرمنی"/>
+        <string id="be_germ_body_mail_dyed" text="زره زنجیری آستین‌کوتاه با تن‌پوش رنگ‌شده ژرمنی"/>
+        <string id="be_germ_body_mail_dyed2" text="زره زنجیری آستین‌کوتاه با تن‌پوش رنگ‌شده ژرمنی"/>
+        <string id="be_germ_body_mail_green" text="زره زنجیری آستین‌کوتاه با تن‌پوش سبز ژرمنی"/>
+        <string id="be_germ_body_mail_long_gray" text="زره زنجیری تقویت‌شده با تن‌پوش رنگ‌شده ژرمنی"/>
+        <string id="be_germ_body_mail_long_noble" text="زره زنجیری نجیب‌زاده با تن‌پوش رنگ‌شده ژرمنی"/>
+        <string id="be_germ_body_mail_red" text="زره زنجیری آستین‌کوتاه با تن‌پوش قرمز ژرمنی"/>
+        <string id="be_germ_fern_b" text="کلاه جمجمه‌ای فرن‌پاس با پر ژرمنی"/>
+        <string id="be_germ_fern_c" text="کلاه جمجمه‌ای فرن‌پاس با محافظ بینی ژرمنی"/>
+        <string id="be_germ_fern_d" text="کلاه جمجمه‌ای فرن‌پاس تقویت‌شده ژرمنی"/>
+        <string id="be_germ_fern_e" text="کلاه‌خود فرن‌پاس با دم اسب کوچک ژرمنی"/>
+        <string id="be_germ_leathercap" text="کلاه چرمی ژرمنی"/>
+        <string id="be_germ_leathercap2" text="کلاه چرمی قهوه‌ای ژرمنی"/>
+        <string id="be_germ_leathercap3" text="کلاه چرمی قهوه‌ای تیره ژرمنی"/>
+        <string id="be_germ_tun_stripeblue" text="تن‌پوش شطرنجی ژرمنی"/>
+        <string id="be_germ_tun_stripered" text="تن‌پوش راه‌راه ژرمنی"/>
+        <string id="be_german_2h_axe_1" text="تبر بزرگ ژرمنی"/>
+        <string id="be_german_2h_mace_1" text="چماق دو دستی خاردار ژرمنی"/>
+        <string id="be_german_angon_1" text="آنگون پرتابی ژرمنی"/>
+        <string id="be_german_axe_1" text="تبر کوچک ژرمنی"/>
+        <string id="be_german_axe_2" text="تبر ژرمنی"/>
+        <string id="be_german_axe_3" text="تبر مرغوب ژرمنی"/>
+        <string id="be_german_axe_4" text="تبر فرانسیسکا ژرمنی"/>
+        <string id="be_german_bluedot" text="تن‌پوش نقطه‌آبی ژرمنی"/>
+        <string id="be_german_campagi" text="کمپاگی ژرمنی"/>
+        <string id="be_german_campagi_legwrapbrown" text="ساق‌پیچ قهوه‌ای کمپاگی ژرمنی"/>
+        <string id="be_german_campagi_orange" text="ساق‌پیچ نارنجی کمپاگی ژرمنی"/>
+        <string id="be_german_campagi_red" text="کمپاگی قرمز ژرمنی"/>
+        <string id="be_german_dagger_1" text="خنجر ژرمنی"/>
+        <string id="be_german_dagger_2" text="سیکس ژرمنی"/>
+        <string id="be_german_doubletunic_1" text="تن‌پوش لایه‌لایه ژرمنی"/>
+        <string id="be_german_doubletunic_1_dyed" text="تن‌پوش لایه‌لایه رنگ‌شده ژرمنی"/>
+        <string id="be_german_face_mask" text="کلاه‌خود ماسک‌دار تزئین‌شده ژرمنی"/>
+        <string id="be_german_face_mask_iron" text="کلاه‌خود ماسک‌دار ژرمنی"/>
+        <string id="be_german_falx" text="فالکس ژرمنی"/>
+        <string id="be_german_fernpass_bronze_tail" text="کلاه‌خود فرن‌پاس زراندود ژرمنی"/>
+        <string id="be_german_fernpass_iron" text="کلاه‌خود فرن‌پاس ژرمنی"/>
+        <string id="be_german_fernpass_iron_tail" text="کلاه‌خود فرن‌پاس با موی اسب ژرمنی"/>
+        <string id="be_german_heddern_nocheeks" text="کلاه‌خود قدیمی ژرمنی"/>
+        <string id="be_german_hood_a" text="سرپوش رنگ‌شده ژرمنی"/>
+        <string id="be_german_hood_b" text="سرپوش رنگ‌شده ژرمنی"/>
+        <string id="be_german_horse_harness_heavy" text="یراق اسب نجیب‌زاده ژرمنی"/>
+        <string id="be_german_horse_harness_light" text="یراق اسب ژرمنی"/>
+        <string id="be_german_horse_harness_medium" text="یراق اسب چرمی ژرمنی"/>
+        <string id="be_german_horse_t1" text="اسب ژرمنی{@Plural}اسب‌های ژرمنی{\@}"/>
+        <string id="be_german_horse_t2" text="اسب جنگی ژرمنی{@Plural}اسب‌های جنگی ژرمنی{\@}"/>
+        <string id="be_german_horse_t3" text="اسب نجیب‌زاده ژرمنی{@Plural}اسب‌های نجیب‌زاده ژرمنی{\@}"/>
+        <string id="be_german_javelin_1" text="نیزه‌های پرتابی سبک ژرمنی"/>
+        <string id="be_german_javelin_2" text="نیزه‌های پرتابی سبک مرغوب ژرمنی"/>
+        <string id="be_german_lance_1" text="نیزه سواره ژرمنی"/>
+        <string id="be_german_lengeneer_orange" text="لگنیر ژرمنی"/>
+        <string id="be_german_maille_beater" text="زره زنجیری بدون آستین تزئین‌شده آبی ژرمنی"/>
+        <string id="be_german_maille_beater_brown" text="زره زنجیری بدون آستین قهوه‌ای ژرمنی"/>
+        <string id="be_german_maille_beater_dyed" text="زره زنجیری بدون آستین ژرمنی"/>
+        <string id="be_german_maille_beater_dyed2" text="زره زنجیری بدون آستین تزئین‌شده ژرمنی"/>
+        <string id="be_german_maille_beater_green" text="زره زنجیری بدون آستین سبز ژرمنی"/>
+        <string id="be_german_maille_beater_red" text="زره زنجیری بدون آستین تزئین‌شده قرمز ژرمنی"/>
+        <string id="be_german_maille_long" text="زره زنجیری بلند تزئین‌شده با تن‌پوش قرمز ژرمنی"/>
+        <string id="be_german_maille_long_2_dyed" text="زره زنجیری بلند با تن‌پوش رنگ‌شده ژرمنی"/>
+        <string id="be_german_maille_long_3_dyed" text="زره زنجیری بلند تزئین‌شده با تن‌پوش رنگ‌شده ژرمنی"/>
+        <string id="be_german_maille_long_blue" text="زره زنجیری بلند تزئین‌شده با تن‌پوش آبی ژرمنی"/>
+        <string id="be_german_maille_long_green" text="زره زنجیری بلند تزئین‌شده با تن‌پوش سبز ژرمنی"/>
+        <string id="be_german_maille_long_lightblue" text="زره زنجیری بلند با تن‌پوش آبی ژرمنی"/>
+        <string id="be_german_maille_long_lightbrown" text="زره زنجیری بلند با تن‌پوش قهوه‌ای ژرمنی"/>
+        <string id="be_german_maille_long_orange" text="زره زنجیری بلند تزئین‌شده با تن‌پوش نارنجی ژرمنی"/>
+        <string id="be_german_maille_long_yellow" text="زره زنجیری بلند با تن‌پوش زرد ژرمنی"/>
+        <string id="be_german_pike_1" text="نیزه بلند ژرمنی"/>
+        <string id="be_german_ranja" text="'رانجا'"/>
+        <string id="be_german_semispatha_1" text="نیم‌اسپاتا ژرمنی"/>
+        <string id="be_german_sica" text="سیکا ژرمنی"/>
+        <string id="be_german_spatha_1" text="اسپاتا ساده ژرمنی"/>
+        <string id="be_german_spatha_2" text="اسپاتا ژرمنی"/>
+        <string id="be_german_spatha_3" text="اسپاتا نجیب‌زاده ژرمنی"/>
+        <string id="be_german_spatha_feltwell" text="اسپاتا فلتول ژرمنی"/>
+        <string id="be_german_spatha_nydam" text="اسپاتا نیدام ژرمنی"/>
+        <string id="be_german_spatha_vimose" text="اسپاتا ویموس ژرمنی"/>
+        <string id="be_german_spear_1" text="نیزه کوتاه ژرمنی"/>
+        <string id="be_german_spear_2" text="نیزه ژرمنی"/>
+        <string id="be_german_spear_3" text="نیزه مرغوب ژرمنی"/>
+        <string id="be_german_thick_dyed_cape" text="شنل ضخیم رنگ‌شده ژرمنی"/>
+        <string id="be_german_throwing_axe_1" text="تبر پرتابی ژرمنی"/>
+        <string id="be_german_throwing_axe_2" text="فرانسیسکا ژرمنی"/>
+        <string id="be_german_tiroshoe_legwrap_brown" text="ساق‌پیچ قهوه‌ای ژرمنی"/>
+        <string id="be_german_tunic_1" text="تن‌پوش شطرنجی سبز ژرمنی"/>
+        <string id="be_german_tunic_1_blue" text="تن‌پوش شطرنجی آبی ژرمنی"/>
+        <string id="be_german_tunic_1_brown" text="تن‌پوش شطرنجی قهوه‌ای ژرمنی"/>
+        <string id="be_german_tunic_1_dyed" text="تن‌پوش شطرنجی رنگ‌شده ژرمنی"/>
+        <string id="be_german_tunic_1_dyed2" text="تن‌پوش شطرنجی رنگ‌شده ژرمنی"/>
+        <string id="be_german_tunic_1_red" text="تن‌پوش شطرنجی قرمز ژرمنی"/>
+        <string id="be_german_tunic_2" text="تن‌پوش آبی ژرمنی"/>
+        <string id="be_german_tunic_2_brown" text="تن‌پوش قهوه‌ای ژرمنی"/>
+        <string id="be_german_tunic_2_dyed" text="تن‌پوش رنگ‌شده ژرمنی"/>
+        <string id="be_german_tunic_2_dyed2" text="تن‌پوش رنگ‌شده ژرمنی"/>
+        <string id="be_german_tunic_2_green" text="تن‌پوش سبز ژرمنی"/>
+        <string id="be_german_tunic_2_orange" text="تن‌پوش نارنجی ژرمنی"/>
+        <string id="be_german_tunic_2_red" text="تن‌پوش قرمز ژرمنی"/>
+        <string id="be_german_tunic_2_yellow" text="تن‌پوش زرد ژرمنی"/>
+        <string id="be_germandecor2" text="تن‌پوش رنگ‌شده تزئین‌شده ژرمنی"/>
+        <string id="be_germandecor3" text="تن‌پوش رنگ‌شده تزئین‌شده ژرمنی"/>
+        <string id="be_germandecor4" text="تن‌پوش رنگ‌شده تزئین‌شده ژرمنی"/>
+        <string id="be_germandecor_1" text="تن‌پوش رنگ‌شده تزئین‌شده ژرمنی"/>
+        <string id="be_germanic_cap_a" text="کلاه نسجی رنگ‌شده ژرمنی"/>
+        <string id="be_germanic_cap_a_brown" text="کلاه نسجی ژرمنی"/>
+        <string id="be_germanic_cap_b" text="کلاه نسجی رنگ‌شده ژرمنی"/>
+        <string id="be_germanic_cap_c" text="کلاه نسجی تزئین‌شده ژرمنی"/>
+        <string id="be_germanic_cap_d" text="کلاه نسجی قرمز ژرمنی"/>
+        <string id="be_ghor_el_haditha_helmet" text="کلاه‌خود حادثه رومی"/>
+        <string id="be_goth_cape_levente_a2" text="شنل قرمز ژرمنی"/>
+        <string id="be_goth_cape_levente_b2" text="شنل رنگ‌شده ژرمنی"/>
+        <string id="be_half_scale_barding" text="نیم‌زره اسب سلطنتی رومی"/>
+        <string id="be_helm_cape_wolf_black" text="پوست گرگ مشکی ژرمنی"/>
+        <string id="be_helm_cape_wolf_brown" text="پوست گرگ قهوه‌ای ژرمنی"/>
+        <string id="be_helm_cape_wolf_gray" text="پوست گرگ خاکستری ژرمنی"/>
+        <string id="be_helm_cape_wolf_white" text="پوست گرگ سفید ژرمنی"/>
+        <string id="be_hemp_tunic" text="تن‌پوش کنفی ژرمنی"/>
+        <string id="be_heteny_a" text="کلاه‌خود هتنی ژرمنی"/>
+        <string id="be_horse_armor_a" text="نیم‌زره اسب کاتافراکت سرمتی"/>
+        <string id="be_horse_armor_b" text="زره اسب سنگین کاتافراکت سرمتی"/>
+        <string id="be_horse_ippa" text="'ایپا'"/>
+        <string id="be_hun_beater_3" text="ژاکت خز بدون آستین هونی"/>
+        <string id="be_hun_beater_4" text="ژاکت بدون آستین هونی"/>
+        <string id="be_hun_beater_dark_3" text="ژاکت خز مشکی بدون آستین هونی"/>
+        <string id="be_hun_bow_1" text="کمان شکار هونی"/>
+        <string id="be_hun_bow_2" text="کمان ترکیبی هونی"/>
+        <string id="be_hun_bow_3" text="کمان جنگی هونی"/>
+        <string id="be_hun_bow_4" text="کمان نجیب‌زاده هونی"/>
+        <string id="be_hun_cap" text="کلاه استپی هونی"/>
+        <string id="be_hun_cap_1" text="کلاه استپی هونی"/>
+        <string id="be_hun_cap_2" text="کلاه استپی برگشته هونی"/>
+        <string id="be_hun_cap_3" text="کلاه استپی برگشته هونی"/>
+        <string id="be_hun_cape_levente_a" text="شنل قرمز با خز هونی"/>
+        <string id="be_hun_cape_levente_a1" text="شنل مشکی با خز هونی"/>
+        <string id="be_hun_cape_levente_a2" text="شنل قرمز هونی"/>
+        <string id="be_hun_cape_levente_b" text="شنل رنگ‌شده با خز هونی"/>
+        <string id="be_hun_cape_levente_b1" text="شنل تیره رنگ‌شده با خز هونی"/>
+        <string id="be_hun_cape_levente_b2" text="شنل رنگ‌شده هونی"/>
+        <string id="be_hun_horse_harness_fur" text="یراق اسب با پوست هونی"/>
+        <string id="be_hun_horse_harness_leather" text="زین چرمی هونی"/>
+        <string id="be_hun_horse_harness_light" text="زین سبک هونی"/>
+        <string id="be_hun_horse_harness_medium" text="یراق اسب چرمی هونی"/>
+        <string id="be_hun_horse_harness_noble" text="یراق اسب نجیب‌زاده هونی"/>
+        <string id="be_hun_horse_t1" text="اسب هونی{@Plural}اسب‌های هونی{\@}"/>
+        <string id="be_hun_horse_t2" text="اسب جنگی هونی{@Plural}اسب‌های جنگی هونی{\@}"/>
+        <string id="be_hun_horse_t3" text="اسب نجیب‌زاده هونی{@Plural}اسب‌های نجیب‌زاده هونی{\@}"/>
+        <string id="be_hun_scarf_short_brown" text="شال کوتاه قهوه‌ای هونی"/>
+        <string id="be_hun_scarf_short_dyed" text="شال کوتاه رنگ‌شده هونی"/>
+        <string id="be_hun_sleeved_1" text="ژاکت آستین‌دار هونی"/>
+        <string id="be_hun_sleeved_2" text="ژاکت خز قهوه‌ای هونی"/>
+        <string id="be_hun_sleeved_dark" text="ژاکت آستین‌دار تیره هونی"/>
+        <string id="be_hun_sleeved_dark_2" text="ژاکت خز مشکی هونی"/>
+        <string id="be_hunic_chainmail_a" text="زره زنجیری هونی"/>
+        <string id="be_hunic_helmet" text="کلاه‌خود نواری پرپوش هونی"/>
+        <string id="be_hunic_helmet_bronze" text="کلاه‌خود نواری برنزی شرقی"/>
+        <string id="be_hunic_helmet_iron" text="کلاه‌خود نواری آهنی شرقی"/>
+        <string id="be_hunic_lamelar_a" text="زره صفحه‌ای آهنی هونی"/>
+        <string id="be_hunic_lamelar_b" text="زره صفحه‌ای نقش‌دار هونی"/>
+        <string id="be_hunic_lamelar_c" text="زره صفحه‌ای با تمغا هونی"/>
+        <string id="be_hunic_lamelar_leather" text="زره صفحه‌ای چرمی هونی"/>
+        <string id="be_hunic_lamelar_leather_b" text="زره صفحه‌ای چرمی تیره هونی"/>
+        <string id="be_hunic_leather_a9" text="زره فلس‌دار چرمی هونی"/>
+        <string id="be_hunnic_axe_1" text="تبر کوچک هونی"/>
+        <string id="be_hunnic_axe_2" text="تبر هونی"/>
+        <string id="be_hunnic_axe_3" text="تبر مرغوب هونی"/>
+        <string id="be_hunnic_dagger_1" text="خنجر هونی"/>
+        <string id="be_hunnic_lance_1" text="نیزه سواره هونی"/>
+        <string id="be_hunnic_lance_2" text="نیزه نخبه هونی"/>
+        <string id="be_hunnic_lance_3" text="نیزه کاتافراکت هونی"/>
+        <string id="be_hunnic_semispatha_1" text="نیمه‌اسپاتا هونی"/>
+        <string id="be_hunnic_spatha_1" text="اسپاتای ساده هونی"/>
+        <string id="be_hunnic_spatha_2" text="اسپاتای هونی"/>
+        <string id="be_hunnic_spatha_3" text="اسپاتای مرغوب هونی"/>
+        <string id="be_hunnic_spatha_abrau" text="اسپاتای آبراو-جورسو هونی"/>
+        <string id="be_hunnic_spatha_kruglitsa" text="شمشیر کروگلیتسا هونی"/>
+        <string id="be_hunnic_spear_1" text="نیزه کوتاه هونی"/>
+        <string id="be_hunnic_spear_2" text="نیزه هونی"/>
+        <string id="be_hunnic_spear_3" text="نیزه مرغوب هونی"/>
+        <string id="be_hunshoe_1" text="چکمه چرمی قرمز هونی"/>
+        <string id="be_hunshoe_2" text="چکمه چرمی قهوه‌ای هونی"/>
+        <string id="be_hunshoe_3" text="چکمه چرمی هونی"/>
+        <string id="be_imperial_scale_barding" text="برگستوان کاتافراکت سلطنتی رومی"/>
+        <string id="be_jarak" text="کلاهخود جاراک ژرمنی"/>
+        <string id="be_kalkhni_a" text="کلاهخود هونی با گوش‌ها"/>
+        <string id="be_kalkhni_b" text="کلاهخود هونی با محافظ گونه"/>
+        <string id="be_khalkini" text="کلاهخود هونی با دم‌اسب قهوه‌ای"/>
+        <string id="be_khalkini_dark" text="کلاهخود هونی با دم‌اسب سیاه"/>
+        <string id="be_khalkini_gold" text="کلاهخود هونی تزئین‌شده با دم‌اسب"/>
+        <string id="be_khuzait_dress" text="لباس استپ هونی"/>
+        <string id="be_khuzait_dress_b" text="لباس خز هونی"/>
+        <string id="be_kishpek" text="کلاهخود صفحه‌ای تزئین‌شده سارماتی"/>
+        <string id="be_kishpek_helmet" text="کلاهخود صفحه‌ای سارماتی با محافظ گونه"/>
+        <string id="be_kishpek_scaled" text="کلاهخود صفحه‌ای پولک‌دار سارماتی"/>
+        <string id="be_kishpek_simple" text="کلاهخود صفحه‌ای ساده سارماتی"/>
+        <string id="be_kizil_armour" text="زره بلند برنزی هونی"/>
+        <string id="be_kizil_armour_iron" text="زره بلند آهنی هونی"/>
+        <string id="be_kizil_armour_neck" text="زره بلند برنزی هونی با یقه"/>
+        <string id="be_kizil_armour_neck_full" text="زره بلند سنگین هونی با یقه"/>
+        <string id="be_kizil_armour_neck_iron" text="زره بلند آهنی هونی با یقه"/>
+        <string id="be_kizil_armour_vest" text="جلیقه برنزی هونی"/>
+        <string id="be_kizil_armour_vest_iron" text="جلیقه آهنی هونی"/>
+        <string id="be_kizil_lamellar_helmet" text="کلاهخود صفحه‌ای هونی"/>
+        <string id="be_kizil_lamellar_helmet_crest" text="کلاهخود صفحه‌ای هونی با روبان"/>
+        <string id="be_kizil_lamellar_helmet_crest_gold" text="کلاهخود صفحه‌ای برنزی هونی با روبان"/>
+        <string id="be_kizil_lamellar_helmet_crest_sun" text="کلاهخود صفحه‌ای نجیب‌زاده هونی با تاج"/>
+        <string id="be_kizil_lamellar_helmet_crest_sun_gold" text="کلاهخود صفحه‌ای سلطنتی هونی با تاج"/>
+        <string id="be_kizil_lamellar_helmet_gold" text="کلاهخود صفحه‌ای برنزی هونی"/>
+        <string id="be_koblenz1" text="کلاهخود کوبلنتس ژرمنی"/>
+        <string id="be_koblenz2" text="کلاهخود برنزی کوبلنتس ژرمنی"/>
+        <string id="be_koblenz_feathers" text="کلاهک کلاهخود کوبلنتس ژرمنی با پر"/>
+        <string id="be_kurskhelm_lev" text="کلاهخود صفحه‌ای نجیب‌زاده هونی با زره زنجیری"/>
+        <string id="be_kurskhelm_lev_2" text="کلاهخود صفحه‌ای آهنی هونی با زره زنجیری"/>
+        <string id="be_kushan_gambeson_armor" text="گامبسون رنگ‌شده شرقی"/>
+        <string id="be_kushan_gambeson_scale" text="زره پولکی شرقی با گامبسون"/>
+        <string id="be_kushan_gambeson_sleeved" text="گامبسون آستین‌دار قهوه‌ای شرقی"/>
+        <string id="be_kushan_gambeson_sleeved2" text="گامبسون آستین‌دار رنگ‌شده شرقی"/>
+        <string id="be_lamellar_harness_half_hun" text="نیم‌برگستوان هونی"/>
+        <string id="be_lamellar_harness_half_hun_bronze" text="نیم‌برگستوان برنزی هونی"/>
+        <string id="be_lamellar_harness_hun" text="برگستوان صفحه‌ای آهنی هونی"/>
+        <string id="be_lamellar_harness_hun_bronze" text="برگستوان صفحه‌ای برنزی هونی"/>
+        <string id="be_lamellar_scorilo_a" text="زره صفحه‌ای تزئین‌شده هونی با بازوبند"/>
+        <string id="be_lamellar_scorilo_b" text="زره صفحه‌ای هونی با بازوبند"/>
+        <string id="be_lamellar_scorilo_c" text="زره صفحه‌ای هونی"/>
+        <string id="be_lamellar_scorilo_d" text="زره صفحه‌ای هونی با سرشانه"/>
+        <string id="be_lamellar_scorilo_heavy" text="زره صفحه‌ای سلطنتی هونی"/>
+        <string id="be_lamellar_scorilo_heavy_b" text="زره صفحه‌ای سنگین تزئین‌شده هونی"/>
+        <string id="be_layered_robe" text="ردای چندلایه شرقی"/>
+        <string id="be_long_bow_1" text="کمان ساده خودکمان"/>
+        <string id="be_long_bow_2" text="کمان جنگلی"/>
+        <string id="be_long_bow_3" text="کمان بلند"/>
+        <string id="be_long_bow_4" text="کمان بلند قوی"/>
+        <string id="be_lorica_squamata_bronze" text="اسکواماتای برنزی سنگین رومی"/>
+        <string id="be_lorica_squamata_metal" text="اسکواماتای فولادی سنگین رومی"/>
+        <string id="be_mail_shirt" text="پیراهن زره زنجیری ژرمنی"/>
+        <string id="be_martiobarbuli" text="دارت‌های پلومباتا بلند رومی"/>
+        <string id="be_merchants_hat" text="کلاه ساده پانونیایی رومی"/>
+        <string id="be_mongol_kaftan_a" text="قفطان قهوه‌ای هونی"/>
+        <string id="be_mongol_kaftan_a1" text="قفطان قهوه‌ای تیره هونی"/>
+        <string id="be_mongol_kaftan_a2" text="قفطان رنگ‌شده هونی"/>
+        <string id="be_mongol_kaftan_a3" text="قفطان سیاه هونی"/>
+        <string id="be_mongolian_fur_hat" text="کلاه خز هونی"/>
+        <string id="be_mongolian_fur_hat1" text="کلاه خز هونی"/>
+        <string id="be_mongolian_fur_hat2" text="کلاه خز هونی"/>
+        <string id="be_mongolian_fur_hat3" text="کلاه خز هونی"/>
+        <string id="be_noble_woman_dress" text="لباس نجیب‌زاده رومی"/>
+        <string id="be_northern_round_shield" text="سپر گرد"/>
+        <string id="be_oval_bronze" text="سپر بیضی"/>
+        <string id="be_oval_shield_iron" text="سپر بیضی"/>
+        <string id="be_oval_shield_noble" text="سپر بیضی نخبه"/>
+        <string id="be_paenula_roman_brown" text="پائنولای قهوه‌ای رومی"/>
+        <string id="be_paenula_roman_dyed" text="پائنولای رنگ‌شده رومی"/>
+        <string id="be_paenula_roman_white" text="پائنولای سفید رومی"/>
+        <string id="be_palmyra_linothorax_armor_a" text="زره برنزی پالمیرایی شرقی"/>
+        <string id="be_palmyra_linothorax_armor_b" text="زره آهنی پالمیرایی شرقی"/>
+        <string id="be_palmyra_robe_cloak" text="توگای رنگ‌شده شرقی"/>
+        <string id="be_palmyra_robe_cloak_white" text="توگای سفید شرقی"/>
+        <string id="be_palmyra_robe_tunic_a" text="ردای بلند رنگ‌شده شرقی"/>
+        <string id="be_palmyra_robe_tunic_b" text="ردای بلند رنگ‌شده شرقی"/>
+        <string id="be_palmyra_robe_tunic_c" text="ردای بلند سفید شرقی"/>
+        <string id="be_palmyra_robe_tunic_nobel_a" text="ردای تزئین‌شده آبی شرقی"/>
+        <string id="be_palmyra_robe_tunic_nobel_b" text="ردای تزئین‌شده قرمز شرقی"/>
+        <string id="be_pelerina_dac_a" text="شنل قرمز ژرمنی"/>
+        <string id="be_pelerina_dac_a1" text="شنل خز ژرمنی"/>
+        <string id="be_pelerina_dac_b" text="شنل سفید ژرمنی"/>
+        <string id="be_pelerina_dac_b1" text="شنل نقش‌دار ژرمنی"/>
+        <string id="be_pelerina_dac_c" text="شنل سیاه ژرمنی"/>
+        <string id="be_pelerina_dac_c1" text="شنل آبی نقش‌دار ژرمنی"/>
+        <string id="be_pelerina_dac_dyed" text="شنل رنگ‌شده ژرمنی"/>
+        <string id="be_pictish_hood_a" text="کلاه چرمی رنگ‌شده سلتی با حاشیه"/>
+        <string id="be_pictish_hood_a2" text="کلاه چرمی رنگ‌شده ژرمنی"/>
+        <string id="be_pictish_hood_b" text="کلاه چرمی رنگ‌شده سلتی با حاشیه"/>
+        <string id="be_plain_dress" text="لباس ساده ژرمنی"/>
+        <string id="be_plumbata" text="دارت‌های پلومباتا رومی"/>
+        <string id="be_plumbata_heavy" text="دارت‌های پلومباتا سنگین رومی"/>
+        <string id="be_roman_armor_mail_greaves" text="زره زنجیری آستین‌کوتاه رومی با شلوار آبی"/>
+        <string id="be_roman_armor_mail_greaves_dark" text="زره زنجیری آستین‌کوتاه رومی با شلوار قهوه‌ای"/>
+        <string id="be_roman_armor_mail_shins" text="زره زنجیری آستین‌کوتاه رومی با شلوار سبز"/>
+        <string id="be_roman_armor_mail_sleeved" text="زره زنجیری آستین‌دار رومی"/>
+        <string id="be_roman_armor_mail_sleeved_dyed" text="زره زنجیری آستین‌دار رومی با تونیک رنگ‌شده"/>
+        <string id="be_roman_armor_squamata_full_gold" text="اسکواماتای کاتافراکت برنزی رومی"/>
+        <string id="be_roman_armor_squamata_full_gray" text="اسکواماتای کاتافراکت فولادی رومی"/>
+        <string id="be_roman_axe_2" text="تبر رومی"/>
+        <string id="be_roman_cloak_black" text="شنل سیاه رومی"/>
+        <string id="be_roman_cloak_blue" text="شنل آبی رومی"/>
+        <string id="be_roman_cloak_brown" text="شنل قهوه‌ای رومی"/>
+        <string id="be_roman_cloak_dyed" text="شنل رنگ‌شده رومی"/>
+        <string id="be_roman_cloak_dyed2" text="شنل رنگ‌شده رومی"/>
+        <string id="be_roman_cloak_green" text="شنل سبز رومی"/>
+        <string id="be_roman_cloak_purple" text="شنل ارغوانی تزئین‌شده رومی"/>
+        <string id="be_roman_cloak_red" text="شنل قرمز رومی"/>
+        <string id="be_roman_cloak_royal_dyed" text="شنل سلطنتی رنگ‌شده رومی"/>
+        <string id="be_roman_cloak_royal_dyed2" text="شنل سلطنتی رنگ‌شده رومی"/>
+        <string id="be_roman_cloak_scarlet" text="شنل قرمز مخملی تزئین‌شده رومی"/>
+        <string id="be_roman_cloak_white" text="شنل سفید تزئین‌شده رومی"/>
+        <string id="be_roman_cloak_yellow" text="شنل زرد رومی"/>
+        <string id="be_roman_dagger_1" text="خنجر رومی"/>
+        <string id="be_roman_draco_1" text="دراکوی رومی"/>
+        <string id="be_roman_gladius" text="گلادیوس قدیمی رومی"/>
+        <string id="be_roman_hat_pannonian_1" text="کلاه پانونیایی رومی"/>
+        <string id="be_roman_hat_pannonian_1_black" text="کلاه پانونیایی سیاه رومی"/>
+        <string id="be_roman_hat_pannonian_2" text="کلاه پانونیایی بلند رومی"/>
+        <string id="be_roman_hat_pannonian_2_black" text="کلاه پانونیایی بلند رومی"/>
+        <string id="be_roman_helm_berkasovo" text="کلاهخود برکاسووو رومی"/>
+        <string id="be_roman_helm_budapest" text="کلاهخود بوداپست رومی"/>
+        <string id="be_roman_helm_budapest_lord" text="کلاهخود بوداپست رومی با پر"/>
+        <string id="be_roman_helm_budapest_lord_black" text="کلاهخود بوداپست رومی با پر سیاه"/>
+        <string id="be_roman_helm_budapest_lord_white" text="کلاهخود بوداپست رومی با پر سفید"/>
+        <string id="be_roman_helm_florence" text="کلاهخود فلورانس رومی"/>
+        <string id="be_roman_helm_iatrus_crest" text="کلاهخود یاتروس رومی با پر قرمز"/>
+        <string id="be_roman_helm_iatrus_crest_iron" text="کلاهخود آهنی یاتروس رومی با پر قرمز"/>
+        <string id="be_roman_helm_iatrus_iatrus_simple" text="کلاهخود یاتروس رومی"/>
+        <string id="be_roman_helm_iatrus_simple_bronze" text="کلاهخود برنزی یاتروس رومی"/>
+        <string id="be_roman_helm_intercisa_a" text="کلاهخود اینترکیزا A رومی"/>
+        <string id="be_roman_helm_intercisa_a_gold" text="کلاهخود برنزی اینترکیزا رومی"/>
+        <string id="be_roman_helm_intercisa_b" text="کلاهخود اینترکیزا B رومی"/>
+        <string id="be_roman_helm_intercisa_crest_brass_hair" text="اینترکیزا تاج‌دار برنجی رومی با پر"/>
+        <string id="be_roman_helm_intercisa_crest_iron_hair" text="اینترکیزا تاج‌دار آهنی رومی با پر"/>
+        <string id="be_roman_helm_intercisa_crest_masked" text="اینترکیزا نقاب‌دار رومی با پر"/>
+        <string id="be_roman_helm_intercisa_fin_brass" text="کلاهخود اینترکیزا تاج‌دار برنجی رومی"/>
+        <string id="be_roman_helm_intercisa_fin_iron_a" text="کلاهخود اینترکیزا A تاج‌دار آهنی رومی"/>
+        <string id="be_roman_helm_intercisa_fin_iron_b" text="کلاهخود اینترکیزا B تاج‌دار آهنی رومی"/>
+        <string id="be_roman_helm_intercisa_fin_steel" text="کلاهخود اینترکیزا تاج‌دار فولادی رومی"/>
+        <string id="be_roman_helm_intercisa_ii" text="کلاهخود اینترکیزا II رومی"/>
+        <string id="be_roman_helm_intercisa_ii_gold" text="کلاهخود طلایی اینترکیزا II رومی"/>
+        <string id="be_roman_helm_intercisa_weasel" text="اینترکیزا ژرمنی با خز راسو"/>
+        <string id="be_roman_helm_intercisa_wolf" text="اینترکیزا ژرمنی با خز گرگ"/>
+        <string id="be_roman_helm_ridge" text="کلاهخود تیغه‌دار ژرمنی"/>
+        <string id="be_roman_helmet_a_fur_a" text="کلاه‌کاسه‌ای سارماتی با خز"/>
+        <string id="be_roman_helmet_cap" text="کلاه‌کاسه‌ای رومی"/>
+        <string id="be_roman_horse_harness" text="زره اسب رومی"/>
+        <string id="be_roman_horse_harness_bronze" text="زره اسب برنزی رومی"/>
+        <string id="be_roman_horse_harness_bronze_chest" text="زره سینه اسب برنزی رومی"/>
+        <string id="be_roman_horse_harness_chest" text="زره سینه اسب رومی"/>
+        <string id="be_roman_horse_harness_heavy_blue" text="یراق نجیب‌زاده رومی با برزنت آبی"/>
+        <string id="be_roman_horse_harness_heavy_red" text="یراق نجیب‌زاده رومی با برزنت قرمز"/>
+        <string id="be_roman_horse_harness_light_blue" text="یراق اسب رومی با برزنت آبی"/>
+        <string id="be_roman_horse_harness_light_red" text="یراق اسب رومی با برزنت قرمز"/>
+        <string id="be_roman_horse_t1" text="کابالوس رومی{@Plural}کابالوس‌های رومی{\@}"/>
+        <string id="be_roman_horse_t2" text="اکوس رومی{@Plural}اکوس‌های رومی{\@}"/>
+        <string id="be_roman_horse_t3" text="دکستراریوس رومی{@Plural}دکستراریوس‌های رومی{\@}"/>
+        <string id="be_roman_javelin_1" text="زوبین‌های سبک رومی"/>
+        <string id="be_roman_javelin_2" text="زوبین‌های سبک مرغوب رومی"/>
+        <string id="be_roman_lance_1" text="نیزه سواره رومی"/>
+        <string id="be_roman_lance_2" text="نیزه کاتافراکت رومی"/>
+        <string id="be_roman_mace" text="گرز رومی"/>
+        <string id="be_roman_mail_short_dyed" text="زره زنجیری آستین‌کوتاه رومی با تونیک رنگ‌شده"/>
+        <string id="be_roman_mail_short_dyed2" text="زره زنجیری آستین‌کوتاه رومی با تونیک رنگ‌شده"/>
+        <string id="be_roman_manica_gold" text="مانیکای برنزی رومی"/>
+        <string id="be_roman_manica_iron" text="مانیکای آهنی رومی"/>
+        <string id="be_roman_miles_darkredt_bluep" text="سوبارمالیس سفید بدون آستین رومی با تونیک قرمز"/>
+        <string id="be_roman_miles_darkredt_bluep_brown" text="سوبارمالیس قهوه‌ای بدون آستین رومی با تونیک قرمز"/>
+        <string id="be_roman_miles_darkredt_bluep_gray" text="سوبارمالیس خاکستری بدون آستین رومی با تونیک قرمز"/>
+        <string id="be_roman_pfrondorf_gulag" text="کلاهخود نقاب‌دار نجیب‌زاده رومی"/>
+        <string id="be_roman_scarf_long_red" text="شال قرمز رومی"/>
+        <string id="be_roman_scarf_short_brown" text="شال کوتاه قهوه‌ای رومی"/>
+        <string id="be_roman_scarf_short_dyed" text="شال کوتاه رنگ‌شده رومی"/>
+        <string id="be_roman_scarf_short_white" text="شال کوتاه سفید رومی"/>
+        <string id="be_roman_semispatha_1" text="نیمه‌اسپاتا رومی"/>
+        <string id="be_roman_shield_jannis" text="سپر گرد نخبه رومی"/>
+        <string id="be_roman_shield_round" text="سپر گرد رومی"/>
+        <string id="be_roman_shield_small" text="سپر کوچک رومی"/>
+        <string id="be_roman_shield_vandal" text="سپر افسر فودراتی رومی"/>
+        <string id="be_roman_shoes" text="کفش قهوه‌ای رومی"/>
+        <string id="be_roman_shoes_black" text="کفش سیاه رومی"/>
+        <string id="be_roman_spatha_1" text="اسپاتای ساده رومی"/>
+        <string id="be_roman_spatha_2" text="اسپاتای رومی"/>
+        <string id="be_roman_spatha_3" text="اسپاتای نجیب‌زاده رومی"/>
+        <string id="be_roman_spatha_blunt" text="اسپاتای تمرینی"/>
+        <string id="be_roman_spear_1" text="نیزه کوتاه رومی"/>
+        <string id="be_roman_spear_2" text="نیزه رومی"/>
+        <string id="be_roman_spear_3" text="نیزه مرغوب رومی"/>
+        <string id="be_roman_squamata_coptic_whitestraps" text="اسکواماتای فولادی رومی"/>
+        <string id="be_roman_squamata_noptyerges" text="اسکواماتای آهنی رومی"/>
+        <string id="be_roman_squamata_noptyerges_dyed" text="اسکواماتای آهنی رومی با تونیک رنگ‌شده"/>
+        <string id="be_roman_squamata_noptyerges_gold" text="اسکواماتای برنزی رومی"/>
+        <string id="be_roman_squamata_noptyerges_gold_dyed" text="اسکواماتای برنزی رومی با تونیک رنگ‌شده"/>
+        <string id="be_roman_squamata_squamata_elite_steel" text="اسکواماتای فولادی نجیب‌زاده رومی"/>
+        <string id="be_roman_squamata_squamata_elite_stillicho" text="اسکواماتای طلایی نجیب‌زاده رومی"/>
+        <string id="be_roman_squamata_undecor" text="اسکواماتای آهنی رومی با پتریژ"/>
+        <string id="be_roman_subarmalis_sleeved_bluesub" text="سوبارمالیس آستین‌دار آبی رومی"/>
+        <string id="be_roman_subarmalis_sleeved_brownsub" text="سوبارمالیس آستین‌دار قهوه‌ای رومی"/>
+        <string id="be_roman_subarmalis_sleeved_dyed" text="سوبارمالیس آستین‌دار رنگ‌شده رومی"/>
+        <string id="be_roman_subarmalis_sleeved_greenpant" text="سوبارمالیس آستین‌دار سفید رومی"/>
+        <string id="be_roman_subarmalis_sleeved_redsub" text="سوبارمالیس آستین‌دار قرمز رومی"/>
+        <string id="be_roman_subarmalis_sleeveless_dyed" text="سوبارمالیس بدون آستین رومی با تونیک رنگ‌شده"/>
+        <string id="be_roman_tunic_miles_low" text="تونیک رومی با سوبارمالیس سفید"/>
+        <string id="be_roman_tunic_miles_low_red" text="تونیک رومی با سوبارمالیس قرمز"/>
+        <string id="be_roman_tunic_tiro_dyed" text="تونیک رنگ‌شده رومی"/>
+        <string id="be_roman_tunic_tiro_dyed2" text="تونیک رنگ‌شده رومی"/>
+        <string id="be_roman_tunic_tiro_low" text="تونیک قرمز رومی"/>
+        <string id="be_roman_tunic_tiro_low_blue" text="تونیک آبی رومی"/>
+        <string id="be_roman_tunic_tiro_low_darkred" text="تونیک قرمز تیره رومی"/>
+        <string id="be_roman_tunic_tiro_low_green" text="تونیک سبز رومی"/>
+        <string id="be_roman_tunic_tiro_low_grey" text="تونیک خاکستری رومی"/>
+        <string id="be_roman_tunic_tiro_low_orange" text="تونیک نارنجی رومی"/>
+        <string id="be_roman_tunic_tiro_low_yellow" text="تونیک زرد رومی"/>
+        <string id="be_roman_vexillum_east" text="وکسیلوم شرقی رومی"/>
+        <string id="be_roman_vexillum_west" text="وکسیلوم غربی رومی"/>
+        <string id="be_romantorc_gold" text="طوق طلایی"/>
+        <string id="be_rome_helm_intercisa_cj_brass" text="کلاهخود برنزی اینترکیزا رومی"/>
+        <string id="be_rome_helm_intercisa_cj_brass_crest" text="کلاهخود برنزی اینترکیزا رومی با تاج"/>
+        <string id="be_rome_helm_intercisa_cj_iron" text="کلاهخود اینترکیزا رومی"/>
+        <string id="be_rome_helm_intercisa_cj_iron_crest" text="کلاهخود اینترکیزا رومی با تاج"/>
+        <string id="be_rome_helm_intercisa_cj_masked_brass" text="کلاهخود نقاب‌دار برنزی رومی"/>
+        <string id="be_rome_helm_intercisa_cj_masked_brass_crest" text="کلاهخود نقاب‌دار برنزی رومی با تاج"/>
+        <string id="be_rome_helm_intercisa_cj_masked_iron" text="کلاهخود نقاب‌دار رومی"/>
+        <string id="be_rome_helm_intercisa_cj_masked_iron_crest" text="کلاهخود نقاب‌دار رومی با تاج"/>
+        <string id="be_rome_helm_neiderbeiber_brass" text="کلاهخود نیدربایبر برنجی رومی"/>
+        <string id="be_rome_helm_niederbieber_iron" text="کلاهخود نیدربایبر آهنی رومی"/>
+        <string id="be_rome_helm_niederbieber_mix" text="کلاهخود نیدربایبر گران‌قیمت رومی"/>
+        <string id="be_rome_muscles" text="ماسکولاتا رومی با پتریژ سفید"/>
+        <string id="be_rome_muscles_blue" text="ماسکولاتا رومی با پتریژ آبی"/>
+        <string id="be_rome_muscles_purple" text="ماسکولاتای سلطنتی رومی با پتریژ ارغوانی"/>
+        <string id="be_rome_muscles_red" text="ماسکولاتا رومی با پتریژ قرمز"/>
+        <string id="be_rome_muscles_yellow" text="ماسکولاتا رومی با پتریژ زرد"/>
+        <string id="be_rome_weapon_ejsbol_sarry_spatha" text="اسپاتای اجسبول-ساری رومی"/>
+        <string id="be_rome_weapon_podlodow_spatha" text="اسپاتای پودلودو رومی"/>
+        <string id="be_romecoptic_1" text="تونیک قبطی قرمز مخملی ساده رومی"/>
+        <string id="be_romecoptic_2" text="تونیک قبطی قرمز ساده رومی"/>
+        <string id="be_romecoptic_3" text="تونیک قبطی سفید ساده رومی"/>
+        <string id="be_romecoptic_4" text="تونیک قبطی آبی ساده رومی"/>
+        <string id="be_romecoptic_5" text="تونیک قبطی سبز ساده رومی"/>
+        <string id="be_romecoptic_6" text="تونیک قبطی سیاه ساده رومی"/>
+        <string id="be_romecoptic_7" text="تونیک قبطی نارنجی ساده رومی"/>
+        <string id="be_romecoptic_dyed_1" text="تونیک قبطی ساده رنگ‌شده رومی"/>
+        <string id="be_romecoptic_dyed_2" text="تونیک قبطی ساده رنگ‌شده رومی"/>
+        <string id="be_romecoptic_dyed_3" text="تونیک قبطی ساده رنگ‌شده رومی"/>
+        <string id="be_romecoptic_dyed_4" text="تونیک قبطی ساده رنگ‌شده رومی"/>
+        <string id="be_romecoptic_dyed_5" text="تونیک قبطی ساده رنگ‌شده رومی"/>
+        <string id="be_romecoptic_dyed_6" text="تونیک قبطی ساده رنگ‌شده رومی"/>
+        <string id="be_romecoptic_dyed_7" text="تونیک قبطی ساده رنگ‌شده رومی"/>
+        <string id="be_roughhide_cap" text="کلاه چرمی زبر ژرمنی"/>
+        <string id="be_rozhdestvensky_cap" text="کلاه‌کاسه‌ای صفحه‌ای هونی با کلاه خز"/>
+        <string id="be_rozhdestvensky_hair" text="کلاه‌کاسه‌ای صفحه‌ای هونی با موی اسب"/>
+        <string id="be_rozhdestvensky_helmet" text="کلاه‌کاسه‌ای صفحه‌ای هونی"/>
+        <string id="be_safran_cloak_a" text="شنل راه‌راه سبز ژرمنی"/>
+        <string id="be_safran_cloak_a_blue" text="شنل راه‌راه آبی ژرمنی"/>
+        <string id="be_safran_cloak_a_brown" text="شنل راه‌راه قهوه‌ای ژرمنی"/>
+        <string id="be_safran_cloak_a_dyed" text="شنل راه‌راه رنگ‌شده ژرمنی"/>
+        <string id="be_safran_cloak_a_red" text="شنل راه‌راه قرمز ژرمنی"/>
+        <string id="be_safran_cloak_a_white" text="شنل راه‌راه سفید ژرمنی"/>
+        <string id="be_safran_cloak_a_yellow" text="شنل راه‌راه زرد ژرمنی"/>
+        <string id="be_safran_cloak_b_blue" text="شنل آبی ژرمنی"/>
+        <string id="be_safran_cloak_b_brown" text="شنل قهوه‌ای ژرمنی"/>
+        <string id="be_safran_cloak_b_green" text="شنل سبز ژرمنی"/>
+        <string id="be_safran_cloak_b_red" text="شنل قرمز ژرمنی"/>
+        <string id="be_safran_cloak_b_yellow" text="شنل زرد ژرمنی"/>
+        <string id="be_sarmatian_axe_1" text="تبر کوچک سارماتی"/>
+        <string id="be_sarmatian_axe_2" text="تبر سارماتی"/>
+        <string id="be_sarmatian_axe_3" text="تبر مرغوب سارماتی"/>
+        <string id="be_sarmatian_dagger_1" text="خنجر سارماتی"/>
+        <string id="be_sarmatian_horse_t1" text="اسب سارماتی{@Plural}اسب‌های سارماتی{\@}"/>
+        <string id="be_sarmatian_horse_t2" text="اسب جنگی سارماتی{@Plural}اسب‌های جنگی سارماتی{\@}"/>
+        <string id="be_sarmatian_horse_t3" text="اسب نجیب‌زاده سارماتی{@Plural}اسب‌های نجیب‌زادگان سارماتی{\@}"/>
+        <string id="be_sarmatian_javelin_1" text="زوبین‌های سبک سارماتی"/>
+        <string id="be_sarmatian_javelin_2" text="زوبین‌های سبک مرغوب سارماتی"/>
+        <string id="be_sarmatian_kaftan_a" text="تونیک سارماتی با قفطان"/>
+        <string id="be_sarmatian_lamellar_cap" text="کلاهک کلاهخود صفحه‌ای سارماتی با پولک"/>
+        <string id="be_sarmatian_lamellar_helmet" text="کلاهخود صفحه‌ای سارماتی با پولک"/>
+        <string id="be_sarmatian_lance_1" text="نیزه سواره سارماتی"/>
+        <string id="be_sarmatian_lance_2" text="نیزه کاتافراکت سارماتی"/>
+        <string id="be_sarmatian_semispatha_1" text="نیمه‌اسپاتا سارماتی"/>
+        <string id="be_sarmatian_spatha_1" text="اسپاتای ساده سارماتی"/>
+        <string id="be_sarmatian_spatha_2" text="اسپاتای سارماتی"/>
+        <string id="be_sarmatian_spatha_3" text="اسپاتای مرغوب سارماتی"/>
+        <string id="be_sarmatian_spatha_kamyshevskaya" text="شمشیر کامیشفکایا سارماتی"/>
+        <string id="be_sarmatian_spear_1" text="نیزه کوتاه سارماتی"/>
+        <string id="be_sarmatian_spear_2" text="نیزه سارماتی"/>
+        <string id="be_sarmatian_spear_3" text="نیزه مرغوب سارماتی"/>
+        <string id="be_sarmatian_swordspear_1" text="نیزه‌شمشیر سارماتی"/>
+        <string id="be_sarmatian_tunic_a" text="تونیک رنگ‌شده سارماتی"/>
+        <string id="be_sarmatian_tunic_b" text="تونیک تزئین‌شده رنگ‌شده سارماتی"/>
+        <string id="be_sas_cataphract_scale_armour_chain" text="زره کاتافراکت شرقی"/>
+        <string id="be_sas_cataphract_scale_armour_chain2" text="زره پولکی شرقی"/>
+        <string id="be_sas_cataphract_scale_armour_lamellar" text="زره کاتافراکت ورقه‌ای شرقی"/>
+        <string id="be_sas_cloak_1" text="شنل نجیب‌زاده قرمز شرقی"/>
+        <string id="be_sas_cloak_1_dyed" text="شنل رنگ‌شده شرقی"/>
+        <string id="be_sas_cloak_2" text="شنل نجیب‌زاده قرمز شرقی"/>
+        <string id="be_sas_cloak_2_dyed" text="شنل رنگ‌شده شرقی"/>
+        <string id="be_sas_cloak_3" text="روبان دوگانه قرمز شرقی"/>
+        <string id="be_sas_cloak_3_dyed" text="روبان دوگانه رنگ‌شده شرقی"/>
+        <string id="be_sas_dura_chainmail_armour" text="زره زنجیری شرقی با تونیک رنگ‌شده"/>
+        <string id="be_sas_dura_chainmail_armour_harness" text="زره زنجیری شرقی با یراق"/>
+        <string id="be_sas_dura_chainmail_armour_harness_noble" text="زره زنجیری نجیب‌زاده شرقی با یراق"/>
+        <string id="be_sas_dura_chainmail_armour_noble" text="زره زنجیری نجیب‌زاده شرقی با تونیک رنگ‌شده"/>
+        <string id="be_sas_dura_ridge_helmet_2" text="کلاهخود تیغه‌دار شرقی با کلاه زره زنجیری"/>
+        <string id="be_sas_dura_ridge_helmet_mail_2" text="کلاهخود تیغه‌دار شرقی با نقاب زره زنجیری"/>
+        <string id="be_sas_fabric_horse_armour" text="برگستوان پارچه‌ای ارغوانی شرقی"/>
+        <string id="be_sas_fabric_horse_armour2" text="برگستوان پارچه‌ای قرمز شرقی"/>
+        <string id="be_sas_fabric_noptrn_horse_armour" text="برگستوان پارچه‌ای ساده شرقی"/>
+        <string id="be_sas_horse_scale_cataphract" text="برگستوان پولکی کامل شرقی"/>
+        <string id="be_sas_horse_scale_cataphract_bronze" text="برگستوان پولکی کامل برنزی شرقی"/>
+        <string id="be_sas_horse_scale_cataphract_chest" text="برگستوان پولکی شرقی"/>
+        <string id="be_sas_horse_scale_cataphract_chest_bronze" text="برگستوان پولکی برنزی شرقی"/>
+        <string id="be_sas_horse_scale_cataphract_chest_bronze_simple" text="برگستوان سینه پولکی برنزی شرقی"/>
+        <string id="be_sas_horse_scale_cataphract_chest_simple" text="برگستوان سینه پولکی شرقی"/>
+        <string id="be_sas_leather_mail_armour" text="گلوبای قرمز شرقی با زره زنجیری"/>
+        <string id="be_sas_leather_mail_armour2" text="گلوبای زرد شرقی با زره زنجیری"/>
+        <string id="be_sas_manica_bronze" text="مانیکای برنزی شرقی"/>
+        <string id="be_sas_manica_half_bronze" text="بازوبند برنزی شرقی"/>
+        <string id="be_sas_manica_half_iron" text="بازوبند آهنی شرقی"/>
+        <string id="be_sas_manica_half_steel" text="بازوبند فولادی شرقی"/>
+        <string id="be_sas_manica_iron" text="مانیکای آهنی شرقی"/>
+        <string id="be_sas_manica_steel" text="مانیکای فولادی شرقی"/>
+        <string id="be_sas_muscle_armour_lamellar" text="زره صفحه‌ای نخبه شرقی"/>
+        <string id="be_sas_persian_shoes" text="کفش قهوه‌ای شرقی"/>
+        <string id="be_sas_persian_shoes_dark" text="کفش قهوه‌ای تیره شرقی"/>
+        <string id="be_sas_round_shield_1" text="سپر گرد نخبه شرقی"/>
+        <string id="be_sas_round_shield_1_painted" text="سپر گرد شرقی"/>
+        <string id="be_sas_round_shield_2" text="سپر گرد شیر شرقی"/>
+        <string id="be_sas_round_shield_2_painted" text="سپر گرد شیر شرقی"/>
+        <string id="be_sas_saddle_1" text="زین سبک شرقی"/>
+        <string id="be_sas_saddle_2" text="زین شرقی"/>
+        <string id="be_sas_saddle_3" text="یراق نجیب‌زاده شرقی"/>
+        <string id="be_sas_shapur_ii_crown" text="تاج سلطنتی شرقی"/>
+        <string id="be_sas_shapur_ii_crown_hair_a" text="تاج سلطنتی شرقی با آرایش مو"/>
+        <string id="be_sas_shapur_ii_crown_hair_b" text="'تاج شاپور دوم'"/>
+        <string id="be_sas_spangenhelm_1" text="اسپانگن‌هلم شرقی"/>
+        <string id="be_sas_spangenhelm_1_mail" text="اسپانگن‌هلم شرقی با کلاه زره زنجیری"/>
+        <string id="be_sas_spangenhelm_2" text="اسپانگن‌هلم تزئین‌شده شرقی"/>
+        <string id="be_sas_spangenhelm_2_2" text="اسپانگن‌هلم سلطنتی شرقی"/>
+        <string id="be_sas_spangenhelm_2_elite" text="اسپانگن‌هلم نخبه شرقی با نقاب زره زنجیری"/>
+        <string id="be_sas_spangenhelm_2_elite2" text="اسپانگن‌هلم سلطنتی شرقی با نقاب زره زنجیری"/>
+        <string id="be_sas_spangenhelm_2_mask" text="اسپانگن‌هلم تزئین‌شده شرقی با نقاب زره زنجیری"/>
+        <string id="be_sas_spangenhelm_2_mask2" text="اسپانگن‌هلم نجیب‌زاده شرقی با نقاب زره زنجیری"/>
+        <string id="be_sas_spangenhelm_3" text="اسپانگن‌هلم بلند شرقی"/>
+        <string id="be_sas_spangenhelm_3_mail" text="اسپانگن‌هلم بلند شرقی با کلاه زره زنجیری"/>
+        <string id="be_sas_tang_sarvak_armour_chain" text="زره صفحه‌ای شرقی"/>
+        <string id="be_sas_tang_sarvak_armour_lamellar" text="زره صفحه‌ای ورقه‌ای شرقی"/>
+        <string id="be_sas_tang_sarvak_armour_lamellar_bronze" text="زره صفحه‌ای ورقه‌ای برنزی شرقی"/>
+        <string id="be_sash_celt" text="شال تارتان قهوه‌ای سلتی"/>
+        <string id="be_sash_celt1" text="شال تارتان قرمز سلتی"/>
+        <string id="be_sash_celt2" text="شال تارتان آبی سلتی"/>
+        <string id="be_sassanid_1_felt_hat" text="کلاه نمدی بلند شرقی"/>
+        <string id="be_sassanid_1_felt_hat_dyed" text="کلاه نمدی بلند رنگ‌شده شرقی"/>
+        <string id="be_sassanid_2_b_felt_hat" text="کلاه مادی شرقی"/>
+        <string id="be_sassanid_2_b_felt_hat_dyed" text="کلاه مادی رنگ‌شده شرقی"/>
+        <string id="be_sassanid_2_felt_hat" text="کلاه مادی راه‌راه شرقی"/>
+        <string id="be_sassanid_2_felt_hat_dyed" text="کلاه مادی راه‌راه رنگ‌شده شرقی"/>
+        <string id="be_sassanid_3_felt_hat" text="کلاه نمدی گرد شرقی"/>
+        <string id="be_sassanid_3_felt_hat_dyed" text="کلاه نمدی گرد رنگ‌شده شرقی"/>
+        <string id="be_sassanid_bow_1" text="کمان ترکیبی شرقی"/>
+        <string id="be_sassanid_bow_2" text="کمان جنگی شرقی"/>
+        <string id="be_sassanid_felt_hat_gold" text="کلاه بلند شرقی با دیسک‌های طلایی"/>
+        <string id="be_sassanid_felt_hat_gold_white" text="کلاه سفید شرقی با دیسک‌های طلایی"/>
+        <string id="be_sassanid_mask_face" text="اسپانگن‌هلم نقاب‌دار شرقی"/>
+        <string id="be_sassanid_mask_face_crown" text="تاج جنگی سلطنتی شرقی"/>
+        <string id="be_sassanid_nobel_felt_hat_1" text="کلاه بلند نجیب‌زاده شرقی"/>
+        <string id="be_sassanid_nobel_felt_hat_1_dyed" text="کلاه بلند نجیب‌زاده رنگ‌شده شرقی"/>
+        <string id="be_sassanid_nobel_felt_hat_1_white" text="کلاه بلند نجیب‌زاده سفید شرقی"/>
+        <string id="be_sassanid_tunic_1" text="تونیک بلند سفید شرقی"/>
+        <string id="be_sassanid_tunic_1_dyed1" text="تونیک بلند رنگ‌شده شرقی"/>
+        <string id="be_sassanid_tunic_2" text="ژاکت کوتاه سفید شرقی"/>
+        <string id="be_sassanid_tunic_2_dyed1" text="ژاکت کوتاه رنگ‌شده شرقی"/>
+        <string id="be_sassanid_tunic_2_dyed2" text="تونیک بلند رنگ‌شده شرقی"/>
+        <string id="be_sassanid_tunic_cloak" text="ژاکت بلند شرقی"/>
+        <string id="be_sassanid_tunic_cloak_dyed1" text="ژاکت بلند رنگ‌شده شرقی"/>
+        <string id="be_sassanid_tunic_cloak_dyed2" text="ژاکت بلند رنگ‌شده شرقی"/>
+        <string id="be_sassanid_tunic_cloak_noble" text="ژاکت بلند قرمز نجیب‌زاده شرقی"/>
+        <string id="be_sassanid_tunic_cloak_noble2" text="ژاکت بلند آبی نجیب‌زاده شرقی"/>
+        <string id="be_sassanid_wicker_shield_1" text="سپر برجی حصیری شرقی"/>
+        <string id="be_sassanid_wicker_shield_2" text="سپر برجی حصیری شرقی"/>
+        <string id="be_sassanid_wicker_shield_3" text="سپر برجی حصیری شرقی"/>
+        <string id="be_sassanid_wicker_shield_small" text="سپر حصیری شرقی"/>
+        <string id="be_savage_armor" text="شلوار برزرکر ژرمنی"/>
+        <string id="be_schyth_armor" text="سینه‌پوش پولکی سارماتی"/>
+        <string id="be_schyth_boot" text="چکمه ساده سارماتی"/>
+        <string id="be_schytian_hat_b" text="کلاه استپ سفید سارماتی"/>
+        <string id="be_schytian_hat_bb" text="کلاه استپ تیره سارماتی"/>
+        <string id="be_scythian_hat_a" text="کلاه استپ قهوه‌ای سارماتی"/>
+        <string id="be_scythian_hat_a1" text="کلاه استپ سفید سارماتی"/>
+        <string id="be_scythian_hat_aa" text="کلاه استپ خاکستری سارماتی"/>
+        <string id="be_scythian_hat_aa1" text="کلاه استپ سبز سارماتی"/>
+        <string id="be_scythian_hat_aaa" text="کلاه استپ قرمز تزئین‌شده سارماتی"/>
+        <string id="be_scythian_hat_aaa1" text="کلاه استپ تزئین‌شده سارماتی"/>
+        <string id="be_segmentata_armor" text="زره سگمنتاتای قدیمی رومی"/>
+        <string id="be_shield_colored" text="سپر رنگ‌آمیزی‌شده"/>
+        <string id="be_shield_colored_small" text="سپر کوچک رنگ‌آمیزی‌شده"/>
+        <string id="be_shield_leather_simple" text="سپر چرمی کوچک"/>
+        <string id="be_shield_round" text="سپر گرد مرغوب"/>
+        <string id="be_shield_small_wood" text="سپر چوبی کوچک"/>
+        <string id="be_shield_wood" text="سپر چوبی"/>
+        <string id="be_short_bow_1" text="کمان کوتاه"/>
+        <string id="be_short_bow_2" text="کمان شکار کوتاه"/>
+        <string id="be_short_bow_3" text="کمان کوتاه مرغوب"/>
+        <string id="be_slav_axe_1" text="تبر کوچک اسلاوی"/>
+        <string id="be_slav_axe_2" text="تبر اسلاوی"/>
+        <string id="be_slav_axe_3" text="تبر مرغوب اسلاوی"/>
+        <string id="be_slav_javelin_1" text="زوبین‌های سبک اسلاوی"/>
+        <string id="be_slav_javelin_2" text="زوبین‌های سبک مرغوب اسلاوی"/>
+        <string id="be_slav_lance_1" text="نیزه سواره اسلاوی"/>
+        <string id="be_slav_semispatha_1" text="نیمه‌اسپاتا اسلاوی"/>
+        <string id="be_slav_spatha_1" text="اسپاتای ساده اسلاوی"/>
+        <string id="be_slav_spatha_2" text="اسپاتای اسلاوی"/>
+        <string id="be_slav_spatha_3" text="اسپاتای نجیب‌زاده اسلاوی"/>
+        <string id="be_slav_spear_1" text="نیزه کوتاه اسلاوی"/>
+        <string id="be_slav_spear_2" text="نیزه اسلاوی"/>
+        <string id="be_slav_spear_3" text="نیزه مرغوب اسلاوی"/>
+        <string id="be_slavic_chainmail_long_sleeves" text="زره زنجیری آستین‌بلند اسلاوی"/>
+        <string id="be_slavic_chainmail_long_sleeves_b" text="زره زنجیری آستین‌بلند اسلاوی"/>
+        <string id="be_slavic_chainmail_sleeveless" text="زره زنجیری بدون آستین اسلاوی"/>
+        <string id="be_slavic_tunic_a" text="تونیک ساده اسلاوی"/>
+        <string id="be_slavic_tunic_a1" text="تونیک تزئین‌شده اسلاوی"/>
+        <string id="be_slavic_tunic_b" text="تونیک ساده اسلاوی"/>
+        <string id="be_slavic_tunic_b1" text="تونیک تزئین‌شده اسلاوی"/>
+        <string id="be_slavic_tunic_c" text="تونیک تزئین‌شده قرمز اسلاوی"/>
+        <string id="be_slavic_tunic_d" text="تونیک تزئین‌شده سفید اسلاوی"/>
+        <string id="be_slavic_tunic_fur" text="ژاکت خز سیاه اسلاوی"/>
+        <string id="be_slavic_tunic_fur2" text="ژاکت خز قهوه‌ای اسلاوی"/>
+        <string id="be_sling_1" text="فلاخن"/>
+        <string id="be_sling_2" text="فلاخن بهبودیافته"/>
+        <string id="be_sling_3" text="فلاخن تقویت‌شده"/>
+        <string id="be_sling_stones" text="گلوله‌های سنگی فلاخن"/>
+        <string id="be_sling_stones_2" text="گلوله‌های فلاخن تراشیده"/>
+        <string id="be_sling_stones_3" text="گلوله‌های سربی فلاخن"/>
+        <string id="be_sogdian_charsadda_helmet" text="کلاهخود پولکی صفحه‌ای شرقی"/>
+        <string id="be_sogdian_charsadda_helmet_aventail" text="کلاهخود پولکی شرقی با محافظ گردن"/>
+        <string id="be_sogdian_charsadda_helmet_cheeks" text="کلاهخود پولکی شرقی با محافظ گونه"/>
+        <string id="be_steppe_armor" text="قفطان استپ رنگ‌شده سارماتی"/>
+        <string id="be_steppe_dress" text="لباس نجیب‌زاده هونی"/>
+        <string id="be_steppe_half_barding" text="نیم‌برگستوان صفحه‌ای هونی"/>
+        <string id="be_studded_steppe_barding" text="برگستوان صفحه‌ای هونی"/>
+        <string id="be_suvorov_helmet" text="کلاهخود سووروف اسلاوی"/>
+        <string id="be_suvorov_helmet_cap" text="کلاهک کلاهخود سووروف اسلاوی"/>
+        <string id="be_tarasovo_a" text="کلاهخود شرقی"/>
+        <string id="be_tarasovo_a_cap" text="کلاهک کلاهخود شرقی"/>
+        <string id="be_tarasovo_dec" text="کلاهخود تزئین‌شده شرقی"/>
+        <string id="be_tarasovo_dec_bronze" text="کلاهخود برنزی شرقی"/>
+        <string id="be_tartan_skirt" text="شلوار تارتان ژرمنی"/>
+        <string id="be_thorsberg_safran_a" text="تونیک نجیب‌زاده رنگ‌شده ژرمنی"/>
+        <string id="be_thorsberg_safran_b" text="تونیک نجیب‌زاده رنگ‌شده ژرمنی"/>
+        <string id="be_throwing_club" text="چماق پرتابی"/>
+        <string id="be_tied_cloth_tunic" text="تونیک بسته‌شده ژرمنی"/>
+        <string id="be_tim_2023_heavy_ridge_helm1" text="کلاهخود تیغه‌دار سلتی"/>
+        <string id="be_tim_2023_heavy_ridge_helm2" text="کلاهخود تیغه‌دار برنزی سلتی"/>
+        <string id="be_tim_2023_heavy_ridge_helm3" text="کلاهخود تیغه‌دار تزئین‌شده سلتی"/>
+        <string id="be_tim_2023_heavy_ridge_helm_cap" text="کلاه‌کاسه‌ای کلاهخود تیغه‌دار سلتی"/>
+        <string id="be_torque_gold" text="طوق طلایی"/>
+        <string id="be_tsaritsyno_helmet" text="کلاهخود تساریتسینو اسلاوی"/>
+        <string id="be_tsaritsyno_helmet_cap" text="کلاهک کلاهخود تساریتسینو اسلاوی"/>
+        <string id="be_tundra_tunic" text="تونیک کمربنددار ژرمنی"/>
+        <string id="be_tunic_with_rolled_cloth" text="تونیک ژرمنی با پارچه پیچیده"/>
+        <string id="be_turaeovo" text="کلاهخود نواری قدیمی هونی"/>
+        <string id="be_turk_coat_model_1" text="قفطان قهوه‌ای روشن هونی"/>
+        <string id="be_turk_coat_model_2" text="قفطان رنگ‌شده روشن هونی"/>
+        <string id="be_turk_coat_model_3" text="قفطان گل‌دار هونی"/>
+        <string id="be_turk_coat_model_4" text="قفطان نقش‌دار هونی"/>
+        <string id="be_turk_coat_model_5" text="قفطان زرد تزئین‌شده هونی"/>
+        <string id="be_turk_coat_model_6" text="قفطان قرمز تزئین‌شده هونی"/>
+        <string id="be_unique_camel_marmaros" text="'مارماروس'"/>
+        <string id="be_unique_crown_yazdegerd" text="'تاج یزدگرد'"/>
+        <string id="be_unique_horse_babylonius" text="'بابیلونیوس'"/>
+        <string id="be_unique_horse_chermak" text="'چرماک دزی'"/>
+        <string id="be_unique_horse_samawat" text="'سماوات'"/>
+        <string id="be_unique_horse_tulpar" text="'تولپار'"/>
+        <string id="be_unique_shield_stilicho" text="'سپر پدر'"/>
+        <string id="be_unique_spear_ascalon" text="'آسکالون'"/>
+        <string id="be_unique_spear_gaebolga" text="'گه بولگا'"/>
+        <string id="be_unique_spear_olyndicus" text="'نیزه اولیندیکوس'"/>
+        <string id="be_unique_sword_balmung" text="'بالمونگ'"/>
+        <string id="be_unique_sword_blutgang" text="'بلوتگانگ'"/>
+        <string id="be_unique_sword_caladbolg" text="'کالادبولگ'"/>
+        <string id="be_unique_sword_caliburnus" text="'کالیبورنوس'"/>
+        <string id="be_unique_sword_of_mars" text="'شمشیر مریخ'"/>
+        <string id="be_unique_sword_of_mars_rusty" text="'شمشیر مریخ'"/>
+        <string id="be_unique_sword_shamshir" text="'شمشیر زمردنگار'"/>
+        <string id="be_unique_torc_felices" text="'طوق فلیسس'"/>
+        <string id="be_unique_torc_gutani" text="'گوتانیووی هایلاگ'"/>
+        <string id="be_wicker_shield" text="سپر حصیری بزرگ"/>
+        <string id="be_woman_dress" text="لباس پیش‌بنددار رومی"/>
+        <string id="cla_scythian_shield_small_a" text="سپر حصیری سارماتی"/>
+        <string id="ELsDFwAD" text="شراب{@Plural}خمره‌های شراب{\@}"/>
+        <string id="HP1G2325" text="نیزه نفت"/>
+        <string id="HP1G238l" text="دیگ نفت"/>
+        <string id="HP1GzM8l" text="دیگ آتش بزرگ"/>
+        <string id="tarasovsky_782_helmet" text="کلاهخود تاراسوف اسلاوی"/>
+        <string id="tarasovsky_782_helmet_cap" text="کلاهک کلاهخود تاراسوف اسلاوی"/>
+        <string id="thorsberg_shield_colored" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_decor_red" text="سپر گرد ژرمنی با نقش قرمز"/>
+        <string id="thorsberg_shield_germanic_10" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_11" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_12" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_13" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_14" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_15" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_16" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_3" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_4" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_5" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_6" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_7" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_8" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_germanic_9" text="سپر گرد رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_nydam" text="سپر گرد ژرمنی با نقش دایره‌ای"/>
+        <string id="thorsberg_shield_small_1" text="سپر گرد کوچک رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_small_2" text="سپر گرد کوچک رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_small_3" text="سپر گرد کوچک رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_small_4" text="سپر گرد کوچک رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_small_5" text="سپر گرد کوچک رنگ‌آمیزی‌شده ژرمنی"/>
+        <string id="thorsberg_shield_small_wood" text="سپر گرد کوچک چوبی ژرمنی"/>
+        <string id="thorsberg_shield_white" text="سپر گرد کوچک سفید ژرمنی"/>
+        <string id="thorsberg_shield_white_old" text="سپر گرد کوچک سفید قدیمی ژرمنی"/>
+        <string id="thorsberg_shield_wood" text="سپر گرد چوبی ژرمنی"/>
+        <string id="BEArmorCraftingWipProxy" text="زرهِ در دست ساخت" />
+</strings>
 </base>
