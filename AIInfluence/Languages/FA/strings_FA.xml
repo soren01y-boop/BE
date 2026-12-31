@@ -1311,5 +1311,43 @@
     <string id="AIInfluence_Buy" text="خرید" />
     <string id="AIInfluence_HerbImmunityUsed" text="از {HERB_NAME} استفاده کردید. پاداش ایمنی: +{BONUS}٪" />
     <string id="AIInfluence_DiseasesCount" text=" ({COUNT} بیماری)" />
+      <string id="AIInfluence_QuarantineRemove" text="لغو قرنطینه" />
+    <string id="AIInfluence_QuarantineRemoveHint" text="باز کردن سکونتگاه برای بازدید" />
+    <string id="AIInfluence_QuarantineSetButtonTown" text="قرنطینه کردن شهر" />
+    <string id="AIInfluence_QuarantineSetButtonCastle" text="قرنطینه کردن قلعه" />
+    <string id="AIInfluence_QuarantineSetButtonVillage" text="قرنطینه کردن روستا" />
+    <string id="AIInfluence_QuarantineSetButtonHint" text="بستن سکونتگاه تا زمان لغو دستی قرنطینه" />
+    <string id="AIInfluence_QuarantineSetManual" text="قرنطینه در {SETTLEMENT_NAME} برقرار شد. هر زمان خواستید آن را لغو کنید." />
+    <string id="AIInfluence_QuarantineTitle" text="مدیریت قرنطینه" />
+    <string id="AIInfluence_QuarantineNoDisease" text="در این سکونتگاه بیماری فعالی وجود ندارد. نیازی به قرنطینه نیست." />
+    <string id="AIInfluence_QuarantineSettlement" text="سکونتگاه: {NAME}" />
+    <string id="AIInfluence_QuarantineActiveDiseases" text="بیماری‌های فعال" />
+    <string id="AIInfluence_QuarantineOnSettlement" text=" (قرنطینه‌شده)" />
+    <string id="AIInfluence_QuarantineDaysLeft" text="روزهای باقی‌مانده: {DAYS}" />
+    <string id="AIInfluence_NoActiveDiseases" text="هیچ بیماری فعالی وجود ندارد." />
+    <string id="AIInfluence_QuarantineEffects" text="اثرات قرنطینه" />
+    <string id="AIInfluence_QuarantineEffect1" text="جلوگیری از گسترش بیماری" />
+    <string id="AIInfluence_QuarantineEffect2" text="جلوگیری از آغاز همه‌گیری" />
+    <string id="AIInfluence_QuarantineEffect3" text="محدود کردن تجارت و رفت‌وآمد" />
+    <string id="AIInfluence_QuarantineRemoved" text="قرنطینه در {SETTLEMENT_NAME} لغو شد." />
+    <string id="AIInfluence_QuarantineExitBlocked" text="سکونتگاه در قرنطینه است. نمی‌توانید از آن خارج شوید." />
+    <string id="AIInfluence_QuarantineExitBlockedInfected" text="آلوده هستید و نمی‌توانید سکونتگاه قرنطینه‌شده را ترک کنید." />
+    <string id="AIInfluence_QuarantineEntryBlocked" text="{SETTLEMENT} قرنطینه شده است. اجازه ورود ندارید." />
+    <string id="AIInfluence_QuarantineEntryBlockedGeneric" text="سکونتگاه قرنطینه شده است. اجازه ورود ندارید." />
+    <string id="AIInfluence_QuarantineEntryTitle" text="قرنطینه" />
+    <string id="AIInfluence_QuarantineEntryOK" text="فهمیدم" />
+    <string id="AIInfluence_QuarantineLeave" text="رفتن" />
+    <string id="AIInfluence_QuarantineRestricted" text="به‌دلیل قرنطینه بسته است." />
+    <string id="AIInfluence_QuarantineVisitBlocked" text="سکونتگاه در قرنطینه است. نمی‌توانید از آن بازدید کنید." />
+    <string id="AIInfluence_QuarantineCastleEntryDenied" text="گروهبان نگهبانان شما را جلوی دروازه متوقف می‌کند. «{?PLAYER.GENDER}بانوی من{?}سرورم{\?}، {SETTLEMENT_NAME} به فرمان {LORD.LINK} قرنطینه شده است. تا زمان لغو قرنطینه هیچ‌کس اجازه ورود یا خروج ندارد. لطفاً از اینجا دور شوید.»" />
+    <string id="AIInfluence_QuarantineCastleEntryDeniedGeneric" text="نگهبانان راهتان را سد می‌کنند. قلعه قرنطینه شده و اجازه ورود ندارید." />
+    <string id="AIInfluence_QuarantineSetNoDiseaseHint" text="هیچ بیماری فعالی وجود ندارد؛ قرنطینه جریمه‌های اقتصادی سنگینی به‌دنبال خواهد داشت." />
+    <string id="AIInfluence_QuarantineNoDiseaseWarning" text="هشدار: بیماری فعالی وجود ندارد؛ جریمه‌های قرنطینه دو برابر خواهند شد!" />
+    <string id="AIInfluence_QuarantinePenaltyReason" text="قرنطینه" />
+    <string id="AIInfluence_DiseaseTooltipHeader" text="بیماری" />
+    <string id="AIInfluence_DiseaseTooltipTroops" text="سربازان" />
+    <string id="AIInfluence_DiseaseTooltipTroopsInfected" text="{RATE}٪ از سربازان آلوده‌اند" />
+    <string id="AIInfluence_DiseaseTooltipPossibleInfection" text=" [احتمالاً به چیزی آلوده شده است...]" />
+    <string id="AIInfluence_DiseaseTooltipTroopDetail" text="{COUNT} نفر ({PROGRESS}٪)" />
   </strings>
 </base>
