@@ -1121,7 +1121,7 @@
     <string id="str_religion_description.SteppeShamanism" text="شمنیسم استپ، آیین کهن مردمان علفزارهای پهناور است. شمن‌ها برای آسمان نیایشگاه نمی‌سازند؛ آن‌ها با طبل، پیکره‌های نمدی و استخوان نیاکان میان اردوگاه‌ها سفر می‌کنند و پیام ارواحی را می‌رسانند که باور دارند در رودها، کوه‌ها و بادها ساکن‌اند. تنگری‌باوری به آسمان آبی جاودانهٔ بالای سر احترام می‌گذارد؛ شمنیسم نیز با نیروهای نهفته در جهان پیرامون سروکار دارد."/>
     <string id="str_religion_name.ShasheLimpopoSacredTradition" text="سنت مقدس شاشه–لیمپوپو"/>
     <string id="str_religion_name.SteppeShamanism" text="شمنیسم استپ"/>
-    <string id="town_africa_carthago" text="کارتاژ"/>
+    <string id="town_africa_carthago" text="{=town_africa_carthago}کارتاژ"/>
     <string id="town_afriqiya_cirta" text="سیرتا"/>
     <string id="town_afriqiya_hippo_regius" text="هیپو رگیوس"/>
     <string id="town_afriqiya_leptis_magna" text="لپتیس ماگنا"/>
@@ -1132,7 +1132,7 @@
     <string id="town_mongol_samarkand" text="سمرقند"/>
     <string id="town_mongol_sighnaq" text="سیغناق"/>
     <string id="town_mongol_yarkand" text="یارکند"/>
-    <string id="town_myos_hormos" text="میوس هورموس"/>
+    <string id="town_myos_hormos" text="{=town_myos_hormos}میوس هورموس"/>
     <string id="village_afriqiya_ammaedara" text="آمائدارا"/>
     <string id="village_afriqiya_ghirza" text="گیرزا"/>
     <string id="village_afriqiya_gholaia" text="گولایا (بونجم)"/>
