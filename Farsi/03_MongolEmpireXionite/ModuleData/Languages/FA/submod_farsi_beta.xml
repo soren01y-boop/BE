@@ -99,7 +99,7 @@
     <string id="afriqiya_leader_austuriani_bio" text="شخصیت خیالی کارزار که برای خاندان ائتلاف آستوریانی ساخته شده؛ ادعا نمی‌شه این شخص از نظر تاریخی مستند باشه."/>
     <string id="afriqiya_leader_austuriani_name" text="کابائون"/>
     <string id="afriqiya_leader_cinithi_bio" text="شخصیت خیالی کارزار که برای خاندان کینیتی ساخته شده؛ ادعا نمی‌شه این شخص از نظر تاریخی مستند باشه."/>
-    <string id="afriqiya_leader_cinithi_name" text="یولیوس کینیتیوس"/>
+    <string id="afriqiya_leader_cinithi_name" text="یولیوس چینیتیوس"/>
     <string id="afriqiya_leader_gaetuli_bio" text="شخصیت خیالی کارزار که برای خاندان گایتولی ساخته شده؛ ادعا نمی‌شه این شخص از نظر تاریخی مستند باشه."/>
     <string id="afriqiya_leader_gaetuli_name" text="آفر یوگور"/>
     <string id="afriqiya_leader_macae_bio" text="شخصیت خیالی کارزار که برای خاندان ماکایِ کینیپس ساخته شده؛ ادعا نمی‌شه این شخص از نظر تاریخی مستند باشه."/>
@@ -1597,12 +1597,12 @@
     <string id="clan_barqa_1_desc" text="لاواته‌ها، قبیلهٔ بزرگ بربرِ کرانهٔ سیرنائیکا و فرمانروایان سرزمین‌های تپه‌ای میان دریا و بیابان‌اند. آنان پیش از جوانی روم نیز کهن بودند، هر سپاهی را که کوشید بلندی‌ها را نگه دارد به خاک سپردند و قانونشان را از قبیله می‌گیرند، نه از کتابی مکتوب."/>
     <string id="clan_barqa_2_name" text="بنو هوّاره"/>
     <string id="clan_barqa_2_desc" text="هوّاره‌های بیابان درونی، دامدار، راهزن و راهنمای کاروان‌اند و همهٔ آبشخورهای میان خلیج سدره و واحه‌های جنوب را می‌شناسند. سوارکار هوّاره از هر جنبندهٔ دوپا یا چهارپا پیشی می‌گیرد و برای گرفتار شدن هم نمی‌ایستد."/>
-    <string id="misr_lord_1_1_name" text="اولیمپیودوروس"/>
-    <string id="misr_lady_1_1_name" text="تسنپتنفر"/>
+    <string id="misr_lord_1_1_name" text="پاهور"/>
+    <string id="misr_lady_1_1_name" text="تسن‌پت‌نفر"/>
     <string id="misr_lord_1_2_name" text="پاترموت"/>
     <string id="misr_lord_1_3_name" text="پافنوتی"/>
     <string id="misr_lady_1_2_name" text="مارتا"/>
-    <string id="misr_lord_2_1_name" text="پاچومیوس"/>
+    <string id="misr_lord_2_1_name" text="پاخومیوس"/>
     <string id="misr_lady_2_1_name" text="تاموته"/>
     <string id="misr_lord_2_2_name" text="شنوده"/>
     <string id="barqa_lord_1_1_name" text="یاوداسِ لاواته"/>
@@ -1610,7 +1610,7 @@
     <string id="barqa_lord_1_2_name" text="آنتالاس"/>
     <string id="barqa_lord_1_3_name" text="کارکاسان"/>
     <string id="barqa_lady_1_2_name" text="تیزیری"/>
-    <string id="barqa_lord_2_1_name" text="ماستیِ هوّاره"/>
+    <string id="barqa_lord_2_1_name" text="ماستیسِ هوّاره"/>
     <string id="barqa_lady_2_1_name" text="دیهیا"/>
     <string id="barqa_lord_2_2_name" text="ایرنا"/>
     <string id="misri_fellah" text="دهقان مصری"/>
@@ -1638,14 +1638,14 @@
         <string id="town_africa_carthago_desc" text="بزرگ‌ترین شهر غرب لاتین پس از خودِ روم؛ با بندری دوگانه، ناوگان غله و مدرسه‌هایی که آگوستین در آن‌ها آموخت و کیپریان در آن‌ها نوشت. اسکیپیون آن را با خاک یکسان کرد، سزار بازسازی‌اش کرد، وندال‌ها آن را گرفتند و امپراتور به‌تازگی دوباره بازپسش گرفته است. در زیر سطح شهر، خندق‌های کهن پونی هنوز امتداد دارند."/>
     <string id="castle_africa_carthago" text="{=castle_africa_carthago}دژ بورسا در کارتاژ"/>
     <string id="castle_africa_carthago_desc" text="{=castle_africa_carthago_desc}دژِ فراز بندرگاه دوقلو"/>
-    <string id="afr_lord_1_1_name" text="{=afr_lord_1_1_name}لوکیوس اورلیوس فورتوناتوس"/>
-    <string id="afr_lord_1_2_name" text="{=afr_lord_1_2_name}کرسکونیوس"/>
-    <string id="afr_lord_1_3_name" text="{=afr_lord_1_3_name}ساتورنینوس فلیکس"/>
-    <string id="afr_lady_1_1_name" text="{=afr_lady_1_1_name}فورتوناتا"/>
-    <string id="afr_lady_1_2_name" text="{=afr_lady_1_2_name}سیپریانا"/>
-    <string id="afr_lord_2_1_name" text="{=afr_lord_2_1_name}کودوولتدئوس کرسکونیوس"/>
-    <string id="afr_lord_2_2_name" text="{=afr_lord_2_2_name}دوناتوس"/>
-    <string id="afr_lady_2_1_name" text="{=afr_lady_2_1_name}آدئوداتا"/>
+    <string id="afr_lord_1_1_name" text="تاکفاریناس"/>
+    <string id="afr_lord_1_2_name" text="کرسکونیوس"/>
+    <string id="afr_lord_1_3_name" text="فیرموس"/>
+    <string id="afr_lady_1_1_name" text="فورتوناتا"/>
+    <string id="afr_lady_1_2_name" text="سیپریانا"/>
+    <string id="afr_lord_2_1_name" text="گیلدو"/>
+    <string id="afr_lord_2_2_name" text="دوناتوس"/>
+    <string id="afr_lady_2_1_name" text="آدئوداتا"/>
     <string id="AegHeroBio_misr_lord_1_1" text="کومسِ آگوستالِ آیگیپتوس. او دلتا را در برابر سه فرستادهٔ امپراتور و یک زمین‌دار رقیب حفظ کرده و ناوگان غله را تا زمانی که بهای مناسبی پیشنهاد شود در بندر نگه می‌دارد."/>
     <string id="AegHeroBio_misr_lady_1_1" text="بانوی خاندان اسکندریه. نیمی از انبارهای بندرگاه بزرگ از آنِ اوست و وزن هر کشتی‌ای را که از آنجا بیرون می‌رود می‌داند."/>
     <string id="AegHeroBio_misr_lord_1_2" text="فرمانده پادگان‌های دلتا. او جنگ را در مرزهای تِبِس آموخته و هرگز به مردی که سواره می‌جنگد اعتماد نکرده است."/>
@@ -1655,13 +1655,13 @@
     <string id="AegHeroBio_misr_lord_2_1" text="لورد تِبِس. او زمین‌هایی از فیوم تا آبشار نیل در اختیار دارد و همهٔ گذرگاه‌های رود، روستاها و انبارهای مسیر را می‌شناسد."/>
     <string id="AegHeroBio_misr_lady_2_1" text="بانوی پتولماییس هِرمیو. قراردادهای کتان او نیمی از قسطنطنیه را می‌پوشاند و حتی یک‌بار هم قیمتش را پایین نیاورده است."/>
     <string id="AegHeroBio_misr_lord_2_2" text="فرستاده و مأمور مالیاتی تِبِس. می‌داند کدام روستاها توان پرداخت دارند، کدام فقط وعده می‌دهند و کدام را باید با نشان دادن سرباز سرِ جای خود نشاند."/>
-    <string id="misr_lord_2_3_name" text="اسقف تئوفیلوس"/>
+    <string id="misr_lord_2_3_name" text="پاخوم"/>
     <string id="AegHeroBio_misr_lord_2_3" text="مقام ارشد نیل علیا. او در به قدرت رسیدن والی نقش داشت و از آن زمان در هر ضیافتی بدهی‌اش را به یاد او آورده است."/>
     <string id="misr_lord_2_4_name" text="هوروس"/>
     <string id="AegHeroBio_misr_lord_2_4" text="بزرگ‌زادهٔ جوان مصری که به اسب‌های بیابانی و بدهی‌های کاروانی علاقه دارد."/>
     <string id="misr_lord_3_1_name" text="سیلکو"/>
     <string id="AegHeroBio_misr_lord_3_1" text="لورد سی‌اِنِه. او با مأموران مالیاتی، ناخدایان رود و بازرگانان جنوب چانه می‌زند و نقشه‌هایش را از همهٔ رقیبان پنهان نگه می‌دارد."/>
-    <string id="misr_lady_3_1_name" text="ناسالسا"/>
+    <string id="misr_lady_3_1_name" text="تایسی"/>
     <string id="AegHeroBio_misr_lady_3_1" text="بانوی آبشار نیل. پیوندهای زناشویی خاندانش از مسیر رود به آن‌سوی اسوان می‌رسد؛ تا پادشاهی‌ای که هیچ امپراتوری هرگز بر آن فرمان نرانده است."/>
     <string id="misr_lord_3_2_name" text="پاخوم"/>
     <string id="AegHeroBio_misr_lord_3_2" text="فرمانده جادهٔ گرانیت. از هر قایق و گاری گاوکش عوارض می‌گیرد و می‌تواند وزن یک تخته‌سنگ گرانیتی را از صدایش تشخیص دهد."/>
@@ -1669,17 +1669,17 @@
     <string id="AegHeroBio_misr_lord_3_3" text="خویشاوندی از خاندان‌های سرورِ آبشار نیل که به دیده‌بانی جنوب گمارده شده است."/>
     <string id="misr_lord_4_1_name" text="سارابامون"/>
     <string id="AegHeroBio_misr_lord_4_1" text="لورد فیلوتراس. او یازده بار از بیابان شرقی گذشته و دو برادرش را در آنجا از دست داده است؛ هر چاه میان نیل و دریا را از مزهٔ آبش می‌شناسد."/>
-    <string id="misr_lady_4_1_name" text="برنیکه"/>
+    <string id="misr_lady_4_1_name" text="تالوشم"/>
     <string id="AegHeroBio_misr_lady_4_1" text="بانوی کرانهٔ دریای سرخ. دفتر حساب کاروان‌ها را نگه می‌دارد و سه راهنما را که قصد فریبش را داشتند به خاک سپرده است."/>
-    <string id="misr_lord_4_2_name" text="نومنیوس"/>
+    <string id="misr_lord_4_2_name" text="پامین"/>
     <string id="AegHeroBio_misr_lord_4_2" text="سرور راه‌های بیابانی. چاه‌های دیدیمه از آنِ اوست و آب را چهار برابر بهای گندم می‌فروشد."/>
-    <string id="misr_lord_4_3_name" text="ابگر"/>
+    <string id="misr_lord_4_3_name" text="پامبو"/>
     <string id="AegHeroBio_misr_lord_4_3" text="ناخدای کاروان در جادهٔ دریای سرخ؛ نیمی بازرگان و نیمی راهزن."/>
-    <string id="misr_lord_5_1_name" text="اورلیوس نمسیانوس"/>
+    <string id="misr_lord_5_1_name" text="پانا"/>
     <string id="AegHeroBio_misr_lord_5_1" text="لورد اکسیرینخوس. او راه فیوم و جاده‌های بیابانی آن‌سوتر را در اختیار دارد و وفاداری‌اش فقط یک بار فروخته شده است؛ به بالاترین پیشنهاددهنده."/>
-    <string id="misr_lady_5_1_name" text="سراپیاس"/>
+    <string id="misr_lady_5_1_name" text="تاسونی"/>
     <string id="AegHeroBio_misr_lady_5_1" text="بانوی نیل میانی. او کارگاه‌های پاپیروس خاندان و تجارت پنهانیِ خرید سکوت بیابان را اداره می‌کند."/>
-    <string id="misr_lord_5_2_name" text="بساس"/>
+    <string id="misr_lord_5_2_name" text="پانائو"/>
     <string id="AegHeroBio_misr_lord_5_2" text="دیدبان بیابان که تنها با شناختن جای چاه‌ها به مقام لوردی رسید."/>
     <string id="misr_lord_5_3_name" text="پانینه"/>
     <string id="AegHeroBio_misr_lord_5_3" text="پسر کوچک‌تر خاندان که نگهبانی بی‌اجر و دشوار از مسیر کاروان به او سپرده شده است."/>
