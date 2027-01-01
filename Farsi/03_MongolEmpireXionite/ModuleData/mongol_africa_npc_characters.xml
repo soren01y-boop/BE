@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <NPCCharacters>
-	<NPCCharacter id="armed_trader_misri" default_group="Ranged" level="16" name="{=arab_npc_armed_trader}Armed Trader" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.misri" is_basic_troop="true">
+	<NPCCharacter id="armed_trader_misri" default_group="Ranged" level="16" name="{=arab_npc_armed_trader}تاجر مسلح" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.misri" is_basic_troop="true">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_roman"/>
 		</face>
@@ -55,7 +55,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="armorer_misri" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.misri" name="{=jx8ohENz}Armorer" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="armorer_misri" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.misri" name="{=jx8ohENz}زره‌ساز" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_roman"/>
 		</face>
@@ -75,7 +75,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="artisan_notary_misri" default_group="Infantry" name="{=ECxiXTbF}Artisan Notary" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="artisan_notary_misri" default_group="Infantry" name="{=ECxiXTbF}کاتب پیشه‌ور" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_local"/>
 		</face>
@@ -160,7 +160,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="barber_misri" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" name="{=WH7EGGIg}Barber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="barber_misri" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" name="{=WH7EGGIg}سلمانی" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_deep"/>
 		</face>
@@ -182,7 +182,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="beggar_misri" default_group="Infantry" name="{=malebeggar}Beggar" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="beggar_misri" default_group="Infantry" name="{=malebeggar}گدا" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_roman"/>
 		</face>
@@ -201,7 +201,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="blacksmith_misri" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.misri" name="{=bNnQt4jN}Blacksmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="blacksmith_misri" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.misri" name="{=bNnQt4jN}آهنگر" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_roman"/>
 		</face>
@@ -226,7 +226,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="caravan_guard_misri" default_group="Cavalry" level="21" name="{=arab_npc_caravan_guard}Caravan Guard" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.misri">
+	<NPCCharacter id="caravan_guard_misri" default_group="Cavalry" level="21" name="{=arab_npc_caravan_guard}نگهبان کاروان" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.misri">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_roman"/>
 		</face>
@@ -290,7 +290,7 @@
 			<equipment slot="HorseHarness" id="Item.light_harness"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="caravan_master_misri" default_group="Infantry" level="26" name="{=arab_npc_caravan_master}Caravan Master" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.misri">
+	<NPCCharacter id="caravan_master_misri" default_group="Infantry" level="26" name="{=arab_npc_caravan_master}سرپرست کاروان" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.misri">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_roman"/>
 		</face>
@@ -332,7 +332,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="female_beggar_misri" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}Beggar" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="female_beggar_misri" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}گدا" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_f_townswoman_misri_roman"/>
 		</face>
@@ -351,7 +351,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="female_dancer_misri" default_group="Infantry" name="{=X3KYysuv}Dancer" is_female="true" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="female_dancer_misri" default_group="Infantry" name="{=X3KYysuv}رقصنده" is_female="true" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_f_townswoman_misri_local"/>
 		</face>
@@ -368,7 +368,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="gangleader_bodyguard_misri" default_group="Infantry" name="{=LNNXiPyV}Gang Leader Bodyguard" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
+	<NPCCharacter id="gangleader_bodyguard_misri" default_group="Infantry" name="{=LNNXiPyV}محافظ سرکردهٔ باند" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_deep"/>
 		</face>
@@ -446,7 +446,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="horseMerchant_misri" default_group="Infantry" is_hero="false" occupation="HorseTrader" culture="Culture.misri" name="{=79ElOr2x}Horse Trader" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="horseMerchant_misri" default_group="Infantry" is_hero="false" occupation="HorseTrader" culture="Culture.misri" name="{=79ElOr2x}اسب‌فروش" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_roman"/>
 		</face>
@@ -467,7 +467,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="merchant_notary_misri" default_group="Infantry" name="{=reoVAtrE}Merchant Notary" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="merchant_notary_misri" default_group="Infantry" name="{=reoVAtrE}کاتب بازرگان" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_local"/>
 		</face>
@@ -552,7 +552,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="merchant_misri" default_group="Infantry" is_hero="false" occupation="GoodsTrader" culture="Culture.misri" name="{=thbcgVVO}Trader" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="merchant_misri" default_group="Infantry" is_hero="false" occupation="GoodsTrader" culture="Culture.misri" name="{=thbcgVVO}بازرگان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_deep"/>
 		</face>
@@ -594,7 +594,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="musician_misri" default_group="Infantry" is_hero="false" name="{=zfCoeglY}Musician" occupation="Musician" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="musician_misri" default_group="Infantry" is_hero="false" name="{=zfCoeglY}نوازنده" occupation="Musician" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_roman"/>
 		</face>
@@ -623,7 +623,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="preacher_notary_misri" default_group="Infantry" name="{=bLMGbLF8}Preacher Notary" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="preacher_notary_misri" default_group="Infantry" name="{=bLMGbLF8}کاتب واعظ" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_deep"/>
 		</face>
@@ -707,7 +707,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="prison_guard_misri" default_group="Infantry" level="4" culture="Culture.misri" occupation="PrisonGuard" name="{=XgjXfmM1}Prison Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="prison_guard_misri" default_group="Infantry" level="4" culture="Culture.misri" occupation="PrisonGuard" name="{=XgjXfmM1}زندانبان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_roman"/>
 		</face>
@@ -735,7 +735,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="ransom_broker_misri" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}Ransom Broker" occupation="RansomBroker" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="ransom_broker_misri" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}کارگزار فدیه" occupation="RansomBroker" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_local"/>
 		</face>
@@ -763,7 +763,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="rural_notable_notary_misri" default_group="Infantry" name="{=AlmaRAib}Rural Notable Notary" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="rural_notable_notary_misri" default_group="Infantry" name="{=AlmaRAib}کاتب بزرگان روستا" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_deep"/>
 		</face>
@@ -847,7 +847,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="shop_worker_misri" default_group="Infantry" name="{=275LD0Gh}Shop Worker" occupation="ShopWorker" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="shop_worker_misri" default_group="Infantry" name="{=275LD0Gh}مغازه‌دار" occupation="ShopWorker" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_local"/>
 		</face>
@@ -1162,7 +1162,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="tavern_wench_misri" default_group="Infantry" name="{=z6RMWTaA}Tavern Maid" is_female="true" is_hero="false" occupation="TavernWench" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="tavern_wench_misri" default_group="Infantry" name="{=z6RMWTaA}خدمتکار میخانه" is_female="true" is_hero="false" occupation="TavernWench" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_f_townswoman_misri_local"/>
 		</face>
@@ -1199,7 +1199,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="taverngamehost_misri" default_group="Infantry" is_hero="false" name="{=twCIejxn}Game Host" occupation="TavernGameHost" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="taverngamehost_misri" default_group="Infantry" is_hero="false" name="{=twCIejxn}گردانندهٔ بازی" occupation="TavernGameHost" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_local"/>
 		</face>
@@ -1226,7 +1226,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="tavernkeeper_misri" default_group="Infantry" is_hero="false" name="{=CsjtWt1g}Tavern Keeper" occupation="Tavernkeeper" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="tavernkeeper_misri" default_group="Infantry" is_hero="false" name="{=CsjtWt1g}میخانه‌دار" occupation="Tavernkeeper" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_deep"/>
 		</face>
@@ -1250,7 +1250,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="tournament_master_misri" default_group="Infantry" is_hero="false" occupation="ArenaMaster" culture="Culture.misri" name="{=IHKXNP9H}Tournament Master" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="tournament_master_misri" default_group="Infantry" is_hero="false" occupation="ArenaMaster" culture="Culture.misri" name="{=IHKXNP9H}استاد مسابقات" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_roman"/>
 		</face>
@@ -1264,7 +1264,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_child_misri" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_child_misri" name="{=malechild}کودک" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_misri_local"/>
 		</face>
@@ -1284,7 +1284,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_infant_misri" name="{=maleinfant}Infant" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_infant_misri" name="{=maleinfant}نوزاد" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_misri_roman"/>
 		</face>
@@ -1296,7 +1296,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_misri" default_group="Infantry" name="{=muu5cofb}Townsman" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_misri" default_group="Infantry" name="{=muu5cofb}مرد شهرنشین" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_townsman_misri_deep"/>
 		</face>
@@ -1380,7 +1380,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_teenager_misri" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_teenager_misri" name="{=maleteenager}نوجوان" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_misri_roman"/>
 		</face>
@@ -1400,7 +1400,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_child_misri" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_child_misri" name="{=femalechild}کودک" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_misri_roman"/>
 		</face>
@@ -1420,7 +1420,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_infant_misri" name="{=femaleinfant}Infant" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_infant_misri" name="{=femaleinfant}نوزاد" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_misri_local"/>
 		</face>
@@ -1432,7 +1432,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_misri" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_townswoman}Townswoman" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_misri" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_townswoman}زن شهرنشین" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_f_townswoman_misri_local"/>
 		</face>
@@ -1498,7 +1498,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_teenager_misri" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_teenager_misri" name="{=femaleteenager}نوجوان" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_misri_local"/>
 		</face>
@@ -1518,7 +1518,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="veteran_caravan_guard_misri" default_group="Cavalry" level="26" name="{=arab_npc_veteran_caravan_guard}Veteran Caravan Guard" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.misri">
+	<NPCCharacter id="veteran_caravan_guard_misri" default_group="Cavalry" level="26" name="{=arab_npc_veteran_caravan_guard}نگهبان کهنه‌کار کاروان" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.misri">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_fighter_misri_roman"/>
 		</face>
@@ -1583,7 +1583,7 @@
 			<equipment slot="HorseHarness" id="Item.be_sas_saddle_2"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="village_woman_child_misri" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="village_woman_child_misri" name="{=femalechild}کودک" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_misri_local"/>
 		</face>
@@ -1599,7 +1599,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="village_woman_misri" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_peasant_woman}Peasant Woman" occupation="Villager" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="village_woman_misri" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_peasant_woman}زن روستایی" occupation="Villager" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_f_townswoman_misri_local"/>
 		</face>
@@ -1665,7 +1665,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="village_woman_teenager_misri" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="village_woman_teenager_misri" name="{=femaleteenager}نوجوان" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_misri_deep"/>
 		</face>
@@ -1685,7 +1685,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="villager_child_misri" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="villager_child_misri" name="{=malechild}کودک" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_misri_local"/>
 		</face>
@@ -1701,7 +1701,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="villager_misri" default_group="Infantry" level="1" name="{=arab_npc_peasant}Peasant" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="villager_misri" default_group="Infantry" level="1" name="{=arab_npc_peasant}روستایی" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_local"/>
 		</face>
@@ -1843,7 +1843,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="villager_teenager_misri" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="villager_teenager_misri" name="{=maleteenager}نوجوان" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_misri_deep"/>
 		</face>
@@ -1863,7 +1863,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="weaponsmith_misri" default_group="Infantry" is_hero="false" occupation="Weaponsmith" culture="Culture.misri" name="{=UaN2lfwi}Weaponsmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="weaponsmith_misri" default_group="Infantry" is_hero="false" occupation="Weaponsmith" culture="Culture.misri" name="{=UaN2lfwi}اسلحه‌ساز" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_local"/>
 		</face>
@@ -1888,7 +1888,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="be_temple_priest_misri" default_group="Infantry" name="{=BETemplePriestName}Priest" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+	<NPCCharacter id="be_temple_priest_misri" default_group="Infantry" name="{=BETemplePriestName}کشیش" occupation="Townsfolk" culture="Culture.misri" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_misri_m_villager_misri_deep"/>
 		</face>
@@ -1941,7 +1941,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_misri_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="armed_trader_berber" default_group="Ranged" level="16" name="{=arab_npc_armed_trader}Armed Trader" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.berber" is_basic_troop="true">
+	<NPCCharacter id="armed_trader_berber" default_group="Ranged" level="16" name="{=arab_npc_armed_trader}تاجر مسلح" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.berber" is_basic_troop="true">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_roman"/>
 		</face>
@@ -1996,7 +1996,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="armorer_berber" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.berber" name="{=jx8ohENz}Armorer" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="armorer_berber" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.berber" name="{=jx8ohENz}زره‌ساز" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_local"/>
 		</face>
@@ -2016,7 +2016,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="artisan_notary_berber" default_group="Infantry" name="{=ECxiXTbF}Artisan Notary" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="artisan_notary_berber" default_group="Infantry" name="{=ECxiXTbF}کاتب پیشه‌ور" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_roman"/>
 		</face>
@@ -2101,7 +2101,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="barber_berber" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" name="{=WH7EGGIg}Barber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="barber_berber" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" name="{=WH7EGGIg}سلمانی" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_roman"/>
 		</face>
@@ -2123,7 +2123,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="beggar_berber" default_group="Infantry" name="{=malebeggar}Beggar" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="beggar_berber" default_group="Infantry" name="{=malebeggar}گدا" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_roman"/>
 		</face>
@@ -2142,7 +2142,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="blacksmith_berber" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.berber" name="{=bNnQt4jN}Blacksmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="blacksmith_berber" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.berber" name="{=bNnQt4jN}آهنگر" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_roman"/>
 		</face>
@@ -2167,7 +2167,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="caravan_guard_berber" default_group="Cavalry" level="21" name="{=arab_npc_caravan_guard}Caravan Guard" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.berber">
+	<NPCCharacter id="caravan_guard_berber" default_group="Cavalry" level="21" name="{=arab_npc_caravan_guard}نگهبان کاروان" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.berber">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_roman"/>
 		</face>
@@ -2231,7 +2231,7 @@
 			<equipment slot="HorseHarness" id="Item.light_harness"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="caravan_master_berber" default_group="Infantry" level="26" name="{=arab_npc_caravan_master}Caravan Master" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.berber">
+	<NPCCharacter id="caravan_master_berber" default_group="Infantry" level="26" name="{=arab_npc_caravan_master}سرپرست کاروان" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.berber">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_deep"/>
 		</face>
@@ -2273,7 +2273,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="female_beggar_berber" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}Beggar" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="female_beggar_berber" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}گدا" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_berber_roman"/>
 		</face>
@@ -2292,7 +2292,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="female_dancer_berber" default_group="Infantry" name="{=X3KYysuv}Dancer" is_female="true" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="female_dancer_berber" default_group="Infantry" name="{=X3KYysuv}رقصنده" is_female="true" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_berber_roman"/>
 		</face>
@@ -2309,7 +2309,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="gangleader_bodyguard_berber" default_group="Infantry" name="{=LNNXiPyV}Gang Leader Bodyguard" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
+	<NPCCharacter id="gangleader_bodyguard_berber" default_group="Infantry" name="{=LNNXiPyV}محافظ سرکردهٔ باند" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_roman"/>
 		</face>
@@ -2387,7 +2387,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="horseMerchant_berber" default_group="Infantry" is_hero="false" occupation="HorseTrader" culture="Culture.berber" name="{=79ElOr2x}Horse Trader" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="horseMerchant_berber" default_group="Infantry" is_hero="false" occupation="HorseTrader" culture="Culture.berber" name="{=79ElOr2x}اسب‌فروش" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_local"/>
 		</face>
@@ -2408,7 +2408,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="merchant_notary_berber" default_group="Infantry" name="{=reoVAtrE}Merchant Notary" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="merchant_notary_berber" default_group="Infantry" name="{=reoVAtrE}کاتب بازرگان" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_deep"/>
 		</face>
@@ -2493,7 +2493,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="merchant_berber" default_group="Infantry" is_hero="false" occupation="GoodsTrader" culture="Culture.berber" name="{=thbcgVVO}Trader" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="merchant_berber" default_group="Infantry" is_hero="false" occupation="GoodsTrader" culture="Culture.berber" name="{=thbcgVVO}بازرگان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_local"/>
 		</face>
@@ -2535,7 +2535,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="musician_berber" default_group="Infantry" is_hero="false" name="{=zfCoeglY}Musician" occupation="Musician" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="musician_berber" default_group="Infantry" is_hero="false" name="{=zfCoeglY}نوازنده" occupation="Musician" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_local"/>
 		</face>
@@ -2564,7 +2564,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="preacher_notary_berber" default_group="Infantry" name="{=bLMGbLF8}Preacher Notary" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="preacher_notary_berber" default_group="Infantry" name="{=bLMGbLF8}کاتب واعظ" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_local"/>
 		</face>
@@ -2648,7 +2648,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="prison_guard_berber" default_group="Infantry" level="4" culture="Culture.berber" occupation="PrisonGuard" name="{=XgjXfmM1}Prison Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="prison_guard_berber" default_group="Infantry" level="4" culture="Culture.berber" occupation="PrisonGuard" name="{=XgjXfmM1}زندانبان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local"/>
 		</face>
@@ -2676,7 +2676,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="ransom_broker_berber" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}Ransom Broker" occupation="RansomBroker" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="ransom_broker_berber" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}کارگزار فدیه" occupation="RansomBroker" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_local"/>
 		</face>
@@ -2704,7 +2704,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="rural_notable_notary_berber" default_group="Infantry" name="{=AlmaRAib}Rural Notable Notary" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="rural_notable_notary_berber" default_group="Infantry" name="{=AlmaRAib}کاتب بزرگان روستا" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_local"/>
 		</face>
@@ -2788,7 +2788,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="shop_worker_berber" default_group="Infantry" name="{=275LD0Gh}Shop Worker" occupation="ShopWorker" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="shop_worker_berber" default_group="Infantry" name="{=275LD0Gh}مغازه‌دار" occupation="ShopWorker" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_deep"/>
 		</face>
@@ -3103,7 +3103,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="tavern_wench_berber" default_group="Infantry" name="{=z6RMWTaA}Tavern Maid" is_female="true" is_hero="false" occupation="TavernWench" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="tavern_wench_berber" default_group="Infantry" name="{=z6RMWTaA}خدمتکار میخانه" is_female="true" is_hero="false" occupation="TavernWench" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_berber_deep"/>
 		</face>
@@ -3140,7 +3140,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="taverngamehost_berber" default_group="Infantry" is_hero="false" name="{=twCIejxn}Game Host" occupation="TavernGameHost" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="taverngamehost_berber" default_group="Infantry" is_hero="false" name="{=twCIejxn}گردانندهٔ بازی" occupation="TavernGameHost" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_roman"/>
 		</face>
@@ -3167,7 +3167,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="tavernkeeper_berber" default_group="Infantry" is_hero="false" name="{=CsjtWt1g}Tavern Keeper" occupation="Tavernkeeper" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="tavernkeeper_berber" default_group="Infantry" is_hero="false" name="{=CsjtWt1g}میخانه‌دار" occupation="Tavernkeeper" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_local"/>
 		</face>
@@ -3191,7 +3191,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="tournament_master_berber" default_group="Infantry" is_hero="false" occupation="ArenaMaster" culture="Culture.berber" name="{=IHKXNP9H}Tournament Master" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="tournament_master_berber" default_group="Infantry" is_hero="false" occupation="ArenaMaster" culture="Culture.berber" name="{=IHKXNP9H}استاد مسابقات" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_roman"/>
 		</face>
@@ -3205,7 +3205,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_child_berber" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_child_berber" name="{=malechild}کودک" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_berber_local"/>
 		</face>
@@ -3225,7 +3225,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_infant_berber" name="{=maleinfant}Infant" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_infant_berber" name="{=maleinfant}نوزاد" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_berber_local"/>
 		</face>
@@ -3237,7 +3237,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_berber" default_group="Infantry" name="{=muu5cofb}Townsman" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_berber" default_group="Infantry" name="{=muu5cofb}مرد شهرنشین" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_townsman_berber_roman"/>
 		</face>
@@ -3321,7 +3321,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_teenager_berber" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_teenager_berber" name="{=maleteenager}نوجوان" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_berber_local"/>
 		</face>
@@ -3341,7 +3341,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_child_berber" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_child_berber" name="{=femalechild}کودک" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_berber_deep"/>
 		</face>
@@ -3361,7 +3361,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_infant_berber" name="{=femaleinfant}Infant" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_infant_berber" name="{=femaleinfant}نوزاد" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_berber_local"/>
 		</face>
@@ -3373,7 +3373,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_berber" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_townswoman}Townswoman" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_berber" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_townswoman}زن شهرنشین" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_berber_roman"/>
 		</face>
@@ -3439,7 +3439,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_teenager_berber" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_teenager_berber" name="{=femaleteenager}نوجوان" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_berber_roman"/>
 		</face>
@@ -3459,7 +3459,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="veteran_caravan_guard_berber" default_group="Cavalry" level="26" name="{=arab_npc_veteran_caravan_guard}Veteran Caravan Guard" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.berber">
+	<NPCCharacter id="veteran_caravan_guard_berber" default_group="Cavalry" level="26" name="{=arab_npc_veteran_caravan_guard}نگهبان کهنه‌کار کاروان" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.berber">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_fighter_berber_local"/>
 		</face>
@@ -3524,7 +3524,7 @@
 			<equipment slot="HorseHarness" id="Item.be_sas_saddle_2"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="village_woman_child_berber" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="village_woman_child_berber" name="{=femalechild}کودک" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_berber_roman"/>
 		</face>
@@ -3540,7 +3540,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="village_woman_berber" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_peasant_woman}Peasant Woman" occupation="Villager" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="village_woman_berber" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_peasant_woman}زن روستایی" occupation="Villager" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_f_townswoman_berber_local"/>
 		</face>
@@ -3606,7 +3606,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="village_woman_teenager_berber" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="village_woman_teenager_berber" name="{=femaleteenager}نوجوان" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_berber_roman"/>
 		</face>
@@ -3626,7 +3626,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="villager_child_berber" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="villager_child_berber" name="{=malechild}کودک" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_berber_deep"/>
 		</face>
@@ -3642,7 +3642,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="villager_berber" default_group="Infantry" level="1" name="{=arab_npc_peasant}Peasant" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="villager_berber" default_group="Infantry" level="1" name="{=arab_npc_peasant}روستایی" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_roman"/>
 		</face>
@@ -3784,7 +3784,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="villager_teenager_berber" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="villager_teenager_berber" name="{=maleteenager}نوجوان" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_berber_roman"/>
 		</face>
@@ -3804,7 +3804,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="weaponsmith_berber" default_group="Infantry" is_hero="false" occupation="Weaponsmith" culture="Culture.berber" name="{=UaN2lfwi}Weaponsmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="weaponsmith_berber" default_group="Infantry" is_hero="false" occupation="Weaponsmith" culture="Culture.berber" name="{=UaN2lfwi}اسلحه‌ساز" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_deep"/>
 		</face>
@@ -3829,7 +3829,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_berber_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="be_temple_priest_berber" default_group="Infantry" name="{=BETemplePriestName}Priest" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+	<NPCCharacter id="be_temple_priest_berber" default_group="Infantry" name="{=BETemplePriestName}کشیش" occupation="Townsfolk" culture="Culture.berber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_berber_m_villager_berber_deep"/>
 		</face>
@@ -4688,7 +4688,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_berber_civilian" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="armed_trader_afriqi" default_group="Ranged" level="16" name="{=arab_npc_armed_trader}Armed Trader" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.afriqi" is_basic_troop="true">
+	<NPCCharacter id="armed_trader_afriqi" default_group="Ranged" level="16" name="{=arab_npc_armed_trader}تاجر مسلح" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.afriqi" is_basic_troop="true">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_roman"/>
 		</face>
@@ -4743,7 +4743,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="armorer_afriqi" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.afriqi" name="{=jx8ohENz}Armorer" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="armorer_afriqi" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.afriqi" name="{=jx8ohENz}زره‌ساز" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_deep"/>
 		</face>
@@ -4763,7 +4763,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="artisan_notary_afriqi" default_group="Infantry" name="{=ECxiXTbF}Artisan Notary" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="artisan_notary_afriqi" default_group="Infantry" name="{=ECxiXTbF}کاتب پیشه‌ور" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman"/>
 		</face>
@@ -4848,7 +4848,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="barber_afriqi" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" name="{=WH7EGGIg}Barber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="barber_afriqi" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" name="{=WH7EGGIg}سلمانی" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local"/>
 		</face>
@@ -4870,7 +4870,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="beggar_afriqi" default_group="Infantry" name="{=malebeggar}Beggar" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="beggar_afriqi" default_group="Infantry" name="{=malebeggar}گدا" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman"/>
 		</face>
@@ -4889,7 +4889,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="blacksmith_afriqi" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.afriqi" name="{=bNnQt4jN}Blacksmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="blacksmith_afriqi" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.afriqi" name="{=bNnQt4jN}آهنگر" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman"/>
 		</face>
@@ -4914,7 +4914,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="caravan_guard_afriqi" default_group="Cavalry" level="21" name="{=arab_npc_caravan_guard}Caravan Guard" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.afriqi">
+	<NPCCharacter id="caravan_guard_afriqi" default_group="Cavalry" level="21" name="{=arab_npc_caravan_guard}نگهبان کاروان" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.afriqi">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_roman"/>
 		</face>
@@ -4978,7 +4978,7 @@
 			<equipment slot="HorseHarness" id="Item.light_harness"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="caravan_master_afriqi" default_group="Infantry" level="26" name="{=arab_npc_caravan_master}Caravan Master" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.afriqi">
+	<NPCCharacter id="caravan_master_afriqi" default_group="Infantry" level="26" name="{=arab_npc_caravan_master}سرپرست کاروان" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.afriqi">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_roman"/>
 		</face>
@@ -5020,7 +5020,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="female_beggar_afriqi" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}Beggar" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="female_beggar_afriqi" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}گدا" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_roman"/>
 		</face>
@@ -5039,7 +5039,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="female_dancer_afriqi" default_group="Infantry" name="{=X3KYysuv}Dancer" is_female="true" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="female_dancer_afriqi" default_group="Infantry" name="{=X3KYysuv}رقصنده" is_female="true" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_roman"/>
 		</face>
@@ -5056,7 +5056,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="gangleader_bodyguard_afriqi" default_group="Infantry" name="{=LNNXiPyV}Gang Leader Bodyguard" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
+	<NPCCharacter id="gangleader_bodyguard_afriqi" default_group="Infantry" name="{=LNNXiPyV}محافظ سرکردهٔ باند" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_roman"/>
 		</face>
@@ -5134,7 +5134,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="merchant_afriqi" default_group="Infantry" is_hero="false" occupation="GoodsTrader" culture="Culture.afriqi" name="{=thbcgVVO}Trader" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="merchant_afriqi" default_group="Infantry" is_hero="false" occupation="GoodsTrader" culture="Culture.afriqi" name="{=thbcgVVO}بازرگان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local"/>
 		</face>
@@ -5176,7 +5176,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="merchant_notary_afriqi" default_group="Infantry" name="{=reoVAtrE}Merchant Notary" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="merchant_notary_afriqi" default_group="Infantry" name="{=reoVAtrE}کاتب بازرگان" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman"/>
 		</face>
@@ -5261,7 +5261,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="musician_afriqi" default_group="Infantry" is_hero="false" name="{=zfCoeglY}Musician" occupation="Musician" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="musician_afriqi" default_group="Infantry" is_hero="false" name="{=zfCoeglY}نوازنده" occupation="Musician" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman"/>
 		</face>
@@ -5290,7 +5290,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="preacher_notary_afriqi" default_group="Infantry" name="{=bLMGbLF8}Preacher Notary" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="preacher_notary_afriqi" default_group="Infantry" name="{=bLMGbLF8}کاتب واعظ" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local"/>
 		</face>
@@ -5374,7 +5374,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="prison_guard_afriqi" default_group="Infantry" level="4" culture="Culture.afriqi" occupation="PrisonGuard" name="{=XgjXfmM1}Prison Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="prison_guard_afriqi" default_group="Infantry" level="4" culture="Culture.afriqi" occupation="PrisonGuard" name="{=XgjXfmM1}زندانبان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_roman"/>
 		</face>
@@ -5402,7 +5402,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="ransom_broker_afriqi" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}Ransom Broker" occupation="RansomBroker" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="ransom_broker_afriqi" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}کارگزار فدیه" occupation="RansomBroker" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman"/>
 		</face>
@@ -5430,7 +5430,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="rural_notable_notary_afriqi" default_group="Infantry" name="{=AlmaRAib}Rural Notable Notary" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="rural_notable_notary_afriqi" default_group="Infantry" name="{=AlmaRAib}کاتب بزرگان روستا" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman"/>
 		</face>
@@ -5514,7 +5514,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="shop_worker_afriqi" default_group="Infantry" name="{=275LD0Gh}Shop Worker" occupation="ShopWorker" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="shop_worker_afriqi" default_group="Infantry" name="{=275LD0Gh}مغازه‌دار" occupation="ShopWorker" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local"/>
 		</face>
@@ -5972,7 +5972,7 @@
 			<EquipmentSet id="npc_companion_equipment_template_afriqi_civilian" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="tavern_wench_afriqi" default_group="Infantry" name="{=z6RMWTaA}Tavern Maid" is_female="true" is_hero="false" occupation="TavernWench" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="tavern_wench_afriqi" default_group="Infantry" name="{=z6RMWTaA}خدمتکار میخانه" is_female="true" is_hero="false" occupation="TavernWench" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_local"/>
 		</face>
@@ -6009,7 +6009,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="taverngamehost_afriqi" default_group="Infantry" is_hero="false" name="{=twCIejxn}Game Host" occupation="TavernGameHost" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="taverngamehost_afriqi" default_group="Infantry" is_hero="false" name="{=twCIejxn}گردانندهٔ بازی" occupation="TavernGameHost" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local"/>
 		</face>
@@ -6036,7 +6036,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="tavernkeeper_afriqi" default_group="Infantry" is_hero="false" name="{=CsjtWt1g}Tavern Keeper" occupation="Tavernkeeper" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="tavernkeeper_afriqi" default_group="Infantry" is_hero="false" name="{=CsjtWt1g}میخانه‌دار" occupation="Tavernkeeper" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_deep"/>
 		</face>
@@ -6060,7 +6060,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="tournament_master_afriqi" default_group="Infantry" is_hero="false" occupation="ArenaMaster" culture="Culture.afriqi" name="{=IHKXNP9H}Tournament Master" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="tournament_master_afriqi" default_group="Infantry" is_hero="false" occupation="ArenaMaster" culture="Culture.afriqi" name="{=IHKXNP9H}استاد مسابقات" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local"/>
 		</face>
@@ -6074,7 +6074,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_afriqi" default_group="Infantry" name="{=muu5cofb}Townsman" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_afriqi" default_group="Infantry" name="{=muu5cofb}مرد شهرنشین" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townsman_afriqi_roman"/>
 		</face>
@@ -6158,7 +6158,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_child_afriqi" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_child_afriqi" name="{=malechild}کودک" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman"/>
 		</face>
@@ -6178,7 +6178,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_infant_afriqi" name="{=maleinfant}Infant" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_infant_afriqi" name="{=maleinfant}نوزاد" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman"/>
 		</face>
@@ -6190,7 +6190,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_teenager_afriqi" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_teenager_afriqi" name="{=maleteenager}نوجوان" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_deep"/>
 		</face>
@@ -6210,7 +6210,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_afriqi" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_townswoman}Townswoman" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_afriqi" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_townswoman}زن شهرنشین" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_roman"/>
 		</face>
@@ -6276,7 +6276,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_child_afriqi" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_child_afriqi" name="{=femalechild}کودک" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_local"/>
 		</face>
@@ -6296,7 +6296,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_infant_afriqi" name="{=femaleinfant}Infant" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_infant_afriqi" name="{=femaleinfant}نوزاد" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_local"/>
 		</face>
@@ -6308,7 +6308,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_teenager_afriqi" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_teenager_afriqi" name="{=femaleteenager}نوجوان" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_local"/>
 		</face>
@@ -6328,7 +6328,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="veteran_caravan_guard_afriqi" default_group="Cavalry" level="26" name="{=arab_npc_veteran_caravan_guard}Veteran Caravan Guard" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.afriqi">
+	<NPCCharacter id="veteran_caravan_guard_afriqi" default_group="Cavalry" level="26" name="{=arab_npc_veteran_caravan_guard}نگهبان کهنه‌کار کاروان" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.afriqi">
 		<face>
 			<face_key_template value="BodyProperty.fighter_afriqi_roman"/>
 		</face>
@@ -6393,7 +6393,7 @@
 			<equipment slot="HorseHarness" id="Item.be_sas_saddle_2"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="village_woman_afriqi" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_peasant_woman}Peasant Woman" occupation="Villager" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="village_woman_afriqi" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_peasant_woman}زن روستایی" occupation="Villager" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_deep"/>
 		</face>
@@ -6459,7 +6459,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="village_woman_child_afriqi" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="village_woman_child_afriqi" name="{=femalechild}کودک" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_local"/>
 		</face>
@@ -6475,7 +6475,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="village_woman_teenager_afriqi" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="village_woman_teenager_afriqi" name="{=femaleteenager}نوجوان" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_roman"/>
 		</face>
@@ -6495,7 +6495,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_afriqi_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="villager_afriqi" default_group="Infantry" level="1" name="{=arab_npc_peasant}Peasant" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="villager_afriqi" default_group="Infantry" level="1" name="{=arab_npc_peasant}روستایی" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman"/>
 		</face>
@@ -6637,7 +6637,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="villager_child_afriqi" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="villager_child_afriqi" name="{=malechild}کودک" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local"/>
 		</face>
@@ -6653,7 +6653,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="villager_teenager_afriqi" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="villager_teenager_afriqi" name="{=maleteenager}نوجوان" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local"/>
 		</face>
@@ -6673,7 +6673,7 @@
 			<EquipmentSet id="salihid_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="weaponsmith_afriqi" default_group="Infantry" is_hero="false" occupation="Weaponsmith" culture="Culture.afriqi" name="{=UaN2lfwi}Weaponsmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="weaponsmith_afriqi" default_group="Infantry" is_hero="false" occupation="Weaponsmith" culture="Culture.afriqi" name="{=UaN2lfwi}اسلحه‌ساز" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local"/>
 		</face>
@@ -7452,7 +7452,7 @@
 			<EquipmentSet id="mapungubwe_lord_civ" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="tournament_master_mapungubwe" default_group="Infantry" is_hero="false" occupation="ArenaMaster" culture="Culture.mapungubwe" name="{=IHKXNP9H}Tournament Master" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="tournament_master_mapungubwe" default_group="Infantry" is_hero="false" occupation="ArenaMaster" culture="Culture.mapungubwe" name="{=IHKXNP9H}استاد مسابقات" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_local"/>
 		</face>
@@ -7466,7 +7466,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian" civilian="true"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="villager_mapungubwe" default_group="Infantry" level="1" name="{=arab_npc_peasant}Peasant" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="villager_mapungubwe" default_group="Infantry" level="1" name="{=arab_npc_peasant}روستایی" occupation="Villager" is_hidden_encyclopedia="true" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_roman"/>
 		</face>
@@ -7608,7 +7608,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="caravan_master_mapungubwe" default_group="Infantry" level="26" name="{=arab_npc_caravan_master}Caravan Master" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mapungubwe">
+	<NPCCharacter id="caravan_master_mapungubwe" default_group="Infantry" level="26" name="{=arab_npc_caravan_master}سرپرست کاروان" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mapungubwe">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_roman"/>
 		</face>
@@ -7650,7 +7650,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="armed_trader_mapungubwe" default_group="Ranged" level="16" name="{=arab_npc_armed_trader}Armed Trader" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mapungubwe" is_basic_troop="true">
+	<NPCCharacter id="armed_trader_mapungubwe" default_group="Ranged" level="16" name="{=arab_npc_armed_trader}تاجر مسلح" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mapungubwe" is_basic_troop="true">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_roman"/>
 		</face>
@@ -7705,7 +7705,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="caravan_guard_mapungubwe" default_group="Cavalry" level="21" name="{=arab_npc_caravan_guard}Caravan Guard" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mapungubwe">
+	<NPCCharacter id="caravan_guard_mapungubwe" default_group="Cavalry" level="21" name="{=arab_npc_caravan_guard}نگهبان کاروان" upgrade_requires="ItemCategory.horse" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mapungubwe">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_roman"/>
 		</face>
@@ -7769,7 +7769,7 @@
 			<equipment slot="HorseHarness" id="Item.light_harness"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="veteran_caravan_guard_mapungubwe" default_group="Cavalry" level="26" name="{=arab_npc_veteran_caravan_guard}Veteran Caravan Guard" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mapungubwe">
+	<NPCCharacter id="veteran_caravan_guard_mapungubwe" default_group="Cavalry" level="26" name="{=arab_npc_veteran_caravan_guard}نگهبان کهنه‌کار کاروان" occupation="CaravanGuard" is_hidden_encyclopedia="true" culture="Culture.mapungubwe">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_roman"/>
 		</face>
@@ -7834,7 +7834,7 @@
 			<equipment slot="HorseHarness" id="Item.be_sas_saddle_2"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="prison_guard_mapungubwe" default_group="Infantry" level="4" culture="Culture.mapungubwe" occupation="PrisonGuard" name="{=XgjXfmM1}Prison Guard" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="prison_guard_mapungubwe" default_group="Infantry" level="4" culture="Culture.mapungubwe" occupation="PrisonGuard" name="{=XgjXfmM1}زندانبان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_roman"/>
 		</face>
@@ -7862,7 +7862,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="blacksmith_mapungubwe" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.mapungubwe" name="{=bNnQt4jN}Blacksmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="blacksmith_mapungubwe" default_group="Infantry" is_hero="false" occupation="Blacksmith" culture="Culture.mapungubwe" name="{=bNnQt4jN}آهنگر" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_roman"/>
 		</face>
@@ -7887,7 +7887,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="weaponsmith_mapungubwe" default_group="Infantry" is_hero="false" occupation="Weaponsmith" culture="Culture.mapungubwe" name="{=UaN2lfwi}Weaponsmith" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="weaponsmith_mapungubwe" default_group="Infantry" is_hero="false" occupation="Weaponsmith" culture="Culture.mapungubwe" name="{=UaN2lfwi}اسلحه‌ساز" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_local"/>
 		</face>
@@ -7912,7 +7912,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_mapungubwe" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_townswoman}Townswoman" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_mapungubwe" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_townswoman}زن شهرنشین" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_f_townswoman_afriqi_roman"/>
 		</face>
@@ -7978,7 +7978,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_infant_mapungubwe" name="{=femaleinfant}Infant" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_infant_mapungubwe" name="{=femaleinfant}نوزاد" age="3" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_local"/>
 		</face>
@@ -7990,7 +7990,7 @@
 			<EquipmentSet id="mapungubwe_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_child_mapungubwe" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_child_mapungubwe" name="{=femalechild}کودک" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_local"/>
 		</face>
@@ -8010,7 +8010,7 @@
 			<EquipmentSet id="mapungubwe_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townswoman_teenager_mapungubwe" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townswoman_teenager_mapungubwe" name="{=femaleteenager}نوجوان" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_local"/>
 		</face>
@@ -8030,7 +8030,7 @@
 			<EquipmentSet id="mapungubwe_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_mapungubwe" default_group="Infantry" name="{=muu5cofb}Townsman" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_mapungubwe" default_group="Infantry" name="{=muu5cofb}مرد شهرنشین" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_townsman_afriqi_roman"/>
 		</face>
@@ -8114,7 +8114,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_infant_mapungubwe" name="{=maleinfant}Infant" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_infant_mapungubwe" name="{=maleinfant}نوزاد" age="3" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman"/>
 		</face>
@@ -8126,7 +8126,7 @@
 			<EquipmentSet id="mapungubwe_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_child_mapungubwe" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_child_mapungubwe" name="{=malechild}کودک" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_roman"/>
 		</face>
@@ -8146,7 +8146,7 @@
 			<EquipmentSet id="mapungubwe_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="townsman_teenager_mapungubwe" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="townsman_teenager_mapungubwe" name="{=maleteenager}نوجوان" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_deep"/>
 		</face>
@@ -8166,7 +8166,7 @@
 			<EquipmentSet id="mapungubwe_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="village_woman_mapungubwe" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_peasant_woman}Peasant Woman" occupation="Villager" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="village_woman_mapungubwe" default_group="Infantry" is_female="true" level="1" name="{=arab_npc_peasant_woman}زن روستایی" occupation="Villager" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_f_townswoman_afriqi_deep"/>
 		</face>
@@ -8232,7 +8232,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="villager_child_mapungubwe" name="{=malechild}Child" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="villager_child_mapungubwe" name="{=malechild}کودک" age="6" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local"/>
 		</face>
@@ -8248,7 +8248,7 @@
 			<EquipmentSet id="mapungubwe_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="villager_teenager_mapungubwe" name="{=maleteenager}Teenager" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="villager_teenager_mapungubwe" name="{=maleteenager}نوجوان" age="14" is_female="false" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local"/>
 		</face>
@@ -8268,7 +8268,7 @@
 			<EquipmentSet id="mapungubwe_bat_template_medium"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="village_woman_child_mapungubwe" name="{=femalechild}Child" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="village_woman_child_mapungubwe" name="{=femalechild}کودک" age="6" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_local"/>
 		</face>
@@ -8284,7 +8284,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="village_woman_teenager_mapungubwe" name="{=femaleteenager}Teenager" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="village_woman_teenager_mapungubwe" name="{=femaleteenager}نوجوان" age="14" is_female="true" default_group="Infantry" is_hero="false" occupation="Villager" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.townswoman_afriqi_roman"/>
 		</face>
@@ -8304,7 +8304,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="ransom_broker_mapungubwe" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}Ransom Broker" occupation="RansomBroker" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="ransom_broker_mapungubwe" default_group="Infantry" is_hero="false" name="{=W2WXkiAh}کارگزار فدیه" occupation="RansomBroker" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_roman"/>
 		</face>
@@ -8332,7 +8332,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="gangleader_bodyguard_mapungubwe" default_group="Infantry" name="{=LNNXiPyV}Gang Leader Bodyguard" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
+	<NPCCharacter id="gangleader_bodyguard_mapungubwe" default_group="Infantry" name="{=LNNXiPyV}محافظ سرکردهٔ باند" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level16_template_skills" level="16">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_fighter_afriqi_roman"/>
 		</face>
@@ -8410,7 +8410,7 @@
 			</EquipmentRoster>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="merchant_notary_mapungubwe" default_group="Infantry" name="{=reoVAtrE}Merchant Notary" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="merchant_notary_mapungubwe" default_group="Infantry" name="{=reoVAtrE}کاتب بازرگان" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_roman"/>
 		</face>
@@ -8495,7 +8495,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="artisan_notary_mapungubwe" default_group="Infantry" name="{=ECxiXTbF}Artisan Notary" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="artisan_notary_mapungubwe" default_group="Infantry" name="{=ECxiXTbF}کاتب پیشه‌ور" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_roman"/>
 		</face>
@@ -8580,7 +8580,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="preacher_notary_mapungubwe" default_group="Infantry" name="{=bLMGbLF8}Preacher Notary" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="preacher_notary_mapungubwe" default_group="Infantry" name="{=bLMGbLF8}کاتب واعظ" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_local"/>
 		</face>
@@ -8664,7 +8664,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="rural_notable_notary_mapungubwe" default_group="Infantry" name="{=AlmaRAib}Rural Notable Notary" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="rural_notable_notary_mapungubwe" default_group="Infantry" name="{=AlmaRAib}کاتب بزرگان روستا" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_roman"/>
 		</face>
@@ -8748,7 +8748,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="shop_worker_mapungubwe" default_group="Infantry" name="{=275LD0Gh}Shop Worker" occupation="ShopWorker" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="shop_worker_mapungubwe" default_group="Infantry" name="{=275LD0Gh}مغازه‌دار" occupation="ShopWorker" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_local"/>
 		</face>
@@ -8781,7 +8781,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="tavernkeeper_mapungubwe" default_group="Infantry" is_hero="false" name="{=CsjtWt1g}Tavern Keeper" occupation="Tavernkeeper" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="tavernkeeper_mapungubwe" default_group="Infantry" is_hero="false" name="{=CsjtWt1g}میخانه‌دار" occupation="Tavernkeeper" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_deep"/>
 		</face>
@@ -8805,7 +8805,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="taverngamehost_mapungubwe" default_group="Infantry" is_hero="false" name="{=twCIejxn}Game Host" occupation="TavernGameHost" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="taverngamehost_mapungubwe" default_group="Infantry" is_hero="false" name="{=twCIejxn}گردانندهٔ بازی" occupation="TavernGameHost" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_local"/>
 		</face>
@@ -8832,7 +8832,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="musician_mapungubwe" default_group="Infantry" is_hero="false" name="{=zfCoeglY}Musician" occupation="Musician" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="musician_mapungubwe" default_group="Infantry" is_hero="false" name="{=zfCoeglY}نوازنده" occupation="Musician" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_roman"/>
 		</face>
@@ -8861,7 +8861,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="tavern_wench_mapungubwe" default_group="Infantry" name="{=z6RMWTaA}Tavern Maid" is_female="true" is_hero="false" occupation="TavernWench" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="tavern_wench_mapungubwe" default_group="Infantry" name="{=z6RMWTaA}خدمتکار میخانه" is_female="true" is_hero="false" occupation="TavernWench" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_f_townswoman_afriqi_local"/>
 		</face>
@@ -8898,7 +8898,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="armorer_mapungubwe" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.mapungubwe" name="{=jx8ohENz}Armorer" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="armorer_mapungubwe" default_group="Infantry" is_hero="false" occupation="Armorer" culture="Culture.mapungubwe" name="{=jx8ohENz}زره‌ساز" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_deep"/>
 		</face>
@@ -8939,7 +8939,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="barber_mapungubwe" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" name="{=WH7EGGIg}Barber" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="barber_mapungubwe" default_group="Infantry" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" name="{=WH7EGGIg}سلمانی" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_local"/>
 		</face>
@@ -8961,7 +8961,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="merchant_mapungubwe" default_group="Infantry" is_hero="false" occupation="GoodsTrader" culture="Culture.mapungubwe" name="{=thbcgVVO}Trader" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="merchant_mapungubwe" default_group="Infantry" is_hero="false" occupation="GoodsTrader" culture="Culture.mapungubwe" name="{=thbcgVVO}بازرگان" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_local"/>
 		</face>
@@ -9003,7 +9003,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="beggar_mapungubwe" default_group="Infantry" name="{=malebeggar}Beggar" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="beggar_mapungubwe" default_group="Infantry" name="{=malebeggar}گدا" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_m_villager_afriqi_roman"/>
 		</face>
@@ -9022,7 +9022,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="female_beggar_mapungubwe" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}Beggar" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="female_beggar_mapungubwe" default_group="Infantry" is_female="true" level="1" name="{=femalebeggar}گدا" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_f_townswoman_afriqi_roman"/>
 		</face>
@@ -9041,7 +9041,7 @@
 			<EquipmentSet id="npc_wanderer_equipment_template_mapungubwe_civilian"/>
 		</Equipments>
 	</NPCCharacter>
-	<NPCCharacter id="female_dancer_mapungubwe" default_group="Infantry" name="{=X3KYysuv}Dancer" is_female="true" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
+	<NPCCharacter id="female_dancer_mapungubwe" default_group="Infantry" name="{=X3KYysuv}رقصنده" is_female="true" is_hero="false" occupation="Townsfolk" culture="Culture.mapungubwe" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills">
 		<face>
 			<face_key_template value="BodyProperty.xionite_0484_mapungubwe_f_townswoman_afriqi_roman"/>
 		</face>
@@ -9060,7 +9060,7 @@
 	</NPCCharacter>
 
 <!-- v0.49.4: generic BE temple priest for this culture -->
-<NPCCharacter id="be_temple_priest_afriqi" default_group="Infantry" name="{=BETemplePriestName}Priest" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+<NPCCharacter id="be_temple_priest_afriqi" default_group="Infantry" name="{=BETemplePriestName}کشیش" occupation="Townsfolk" culture="Culture.afriqi" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
 		<face>
 			<face_key_template value="BodyProperty.villager_afriqi_local"/>
 		</face>
