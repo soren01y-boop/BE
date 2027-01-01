@@ -966,7 +966,7 @@
         <string id="9mWxhzDG" text="تأمین آذوقه کرد."/>
         <string id="9NbAzOER" text="برخورد با شرکای تجاری."/>
         <string id="9nxTUZkO" text="ما واقعا یک مشکل داریم. زمستان گذشته برای حیوانات ما سخت بود. تعدادی بر اثر بیماری مردند و تعدادی دیگر توسط گرگ‌ها گرفته شدند. ما به شهر می‌رفتیم تا بیشتر بخریم، اما، خب، گله‌ها هدف وسوسه انگیزی برای راهزنان هستند و ما واقعا برای جنگیدن با آن‌ها مناسب نیستیم. نمی‌توانیم حتی پیرترین و ضعیف‌ترین حیوانات خود را بکشیم زیرا برای کشیدن گاوآهن به آن‌ها نیاز داریم. شاید بتوانید به ما کمک کنید؟[if:convo_grave][ib:demure2]"/>
-        <string id="9O8a1Yz8" text="من در بازار شنیدم که {NOTABLE.LINK} در {.%}{SHOP_TYPE}{.%} {?NOTABLE.GENDER}{?}{\?} نیرو استخدام می‌کند. آن‌ها می‌گویند او با کارگران {?NOTABLE.GENDER}{?}{\?} به خوبی رفتار می‌کند."/>
+        <string id="9O8a1Yz8" text="من در بازار شنیدم که {NOTABLE.LINK} در {.%}{SHOP_TYPE}{.%} نیرو استخدام می‌کند. می‌گویند {?NOTABLE.GENDER}او{?}او{\?} با کارگرانش به‌خوبی رفتار می‌کند." />
         <string id="9Obe3S6L" text="{LORD.FIRSTNAME} عضوی از {CLAN_NAME}، {CLAN_DESCRIPTION} از سرزمین‌های {FACTION_NAME} است. {?LORD.GENDER}او{?}او{\?} به {REPUTATION} شهرت دارد." />
         <string id="9P3atGKL" text="فقط یک رهبر جناح می‌تواند واسال گری اعطا کند. رابطه شما با آن رهبر باید حداقل {RELATION} باشد و به سطح قبیله {TIER} نیاز دارید."/>
         <string id="9QLPm1o6" text="به یک زیارت پیوست."/>
@@ -1124,7 +1124,7 @@
         <string id="aHlcBLYB" text="این تورنمنت را در دور سوم ببازید"/>
         <string id="ahpSGaow" text="می‌شنوید که همراه شما {COMPANION.LINK}، که پس از یک نبرد از شما جدا شده بود، در حال حاضر در این سکونت گاه است."/>
         <string id="AHtFRv5T" text="نادیده گرفتن درد"/>
-        <string id="ahydRFKe" text="کسی بود که {?INQUIRY_COMPANION.GENDER}{?}{\?} را {INQUIRY_COMPANION.LINK} می‌نامید. به نظر می‌رسد او از آن دست افرادی است که ممکن است برای شما جالب باشد، این طور نیست؟ {?INQUIRY_COMPANION.GENDER}{?}{\?} به سمت {COMPANION_SETTLEMENT} می‌رفت.[rb:positive]"/>
+        <string id="ahydRFKe" text="کسی بود که {INQUIRY_COMPANION.LINK} را {?INQUIRY_COMPANION.GENDER}او{?}او{\?} می‌نامید. به نظر می‌رسد او از آن دست افرادی است که ممکن است برای شما جالب باشد، این‌طور نیست؟ {?INQUIRY_COMPANION.GENDER}او{?}او{\?} به سمت {COMPANION_SETTLEMENT} می‌رفت.[rb:positive]" />
         <string id="AIABabCI" text="اسب و دو اسب دیگر را که با آن در یک اصطبل بودند، بکشید."/>
         <string id="aIaRIsw4" text="{FIRSTNAME} پوسته پوسته"/>
         <string id="aiBQo2MR" text="یک شورش ناآرامی"/>
@@ -1394,7 +1394,7 @@
         <string id="BGgDjRcW" text="فکر می‌کنم کافی باشد. این هم‌پولت."/>
         <string id="BGJpwxvm" text="ما مشکلاتی داریم. [ib:demure][if:convo_dismayed] ماه پیش بیماری در اینجا شیوع پیدا کرد. آسمان‌ها را شکر، فقط چند نفر مردند، اما بسیاری ضعیف شدند و نتوانستیم کار زیادی انجام دهیم. حالا باید از آبادی‌های نزدیک کارگر استخدام کنیم تا کمبود را جبران کنیم، اما ابزار لازم برای آنها را نداریم. کمی عجله داریم - فکر می‌کنی بتوانی برایمان ابزار پیدا کنی؟"/>
         <string id="bgVZcd1I" text="{HERO.NAME} یک فرماندار است."/>
-        <string id="bgXebaRF" text="فقط می‌توانی {X} زندانی {?IS_PLURAL}{?}{\?}."/>
+        <string id="bgXebaRF" text="فقط می‌توانی {X} زندانی {?IS_PLURAL} { ?}{\?}." />
         <string id="bGxsp5Le" text="افتخار به دشمن کشته شده"/>
         <string id="bgy8LVvY" text="پزشک"/>
         <string id="BH17ZNSe" text="فکر نمی‌کنم دیگر در {TARGET_SETTLEMENT} مشکلی داشته باشیم، به لطف مردانت. لطفا تشکر ما را به آنها برسان، {?PLAYER.GENDER}خانم{?}آقا{\?}.[if:convo_mocking_teasing][ib:hip]"/>
@@ -1681,7 +1681,7 @@
         <string id="Ckj7L2Sz" text="{ABS(AMOUNT)} {CHARACTER.NAME} {?AMOUNT &gt; 0}به گروهت پیوست{?}از گروهت جدا شد{\?}"/>
         <string id="CkJarFvq" text="{VALUE} تجربه به سربازان هنگام استخدام."/>
         <string id="CKKIJZcB" text="برخی از مردانت را وادار کن سوپ بپزند. مراقب همه ی گدایان باش، به ویژه{newline}آنهایی که بیش از حد به جلو صف حرکت می‌کنند، و فقط به کسانی که واقعا{newline}برای کار ضعیف به نظر می‌رسند، خدمت کن."/>
-        <string id="Ckou6bfg" text="آدم خسیس کهنه کار {NOTABLE.FIRSTNAME} پسر عموی پدر من است، و در روزگار سختی او {?NOTABLE.GENDER}{?}{\?} حتی یک سکه ناچیز هم به من نخواهد داد."/>
+        <string id="Ckou6bfg" text="آدم خسیس و کهنه‌کار، {NOTABLE.FIRSTNAME}، پسرعموی پدر من است و در روزگار سختی، {?NOTABLE.GENDER}او{?}او{\?} حتی یک سکهٔ ناچیز هم به من نخواهد داد." />
         <string id="cKtJBdPD" text="آرزو دارم دست خود را در ازدواج به تو پیشنهاد دهم."/>
         <string id="cL9BX7ph" text="تا زمانی که پاداش خوب باشد، موافقم."/>
         <string id="CLBXxPdh" text="{VALUE}% هزینه ی استخدام سربازان دوربرد."/>
@@ -2192,7 +2192,7 @@
         <string id="ezfehKrT" text="به عنوان شاگرد."/>
         <string id="EzpB6hJG" text="سعی کنید با تا حد امکان دوستانه بودن در بازدید بعدی خود از شهر، تصویر یک دیوانه را کمرنگ کنید."/>
         <string id="eZYtkDff" text="این قهرمان در حال حاضر فراری است."/>
-        <string id="F16k4H7R" text="{QUEST_GIVER.LINK} به شما گفت که {?QUEST_GIVER.GENDER}{?}{\?} به {.%}{?(REQUESTED_ANIMAL_AMOUNT &gt; 1)}{PLURAL(SELECTED_ANIMAL)}{?}{SELECTED_ANIMAL}{\?}{.%} برای روستای {?QUEST_GIVER.GENDER}{?}{\?} نیاز دارد. {?QUEST_GIVER.GENDER}{?}{\?} پس از تحویل حیوانات، {REWARD_GOLD}{GOLD_ICON} دینار به شما پرداخت خواهد کرد. شما از {COMPANION.LINK} و {ALTERNATIVE_TROOP_AMOUNT} نفر از مردانتان خواستید تا {REQUESTED_ANIMAL_AMOUNT} {.%}{?(REQUESTED_ANIMAL_AMOUNT &gt; 1)}{PLURAL(SELECTED_ANIMAL)}{?}{SELECTED_ANIMAL}{\?}{.%} را به {QUEST_GIVER.LINK} تحویل دهند. آن‌ها در {RETURN_DAYS} روز به گروه شما ملحق خواهند شد."/>
+        <string id="F16k4H7R" text="{QUEST_GIVER.LINK} به تو گفت که {?QUEST_GIVER.GENDER}او{?}او{\?} برای روستای {?QUEST_GIVER.GENDER}او{?}او{\?} به {.%}{?(REQUESTED_ANIMAL_AMOUNT &amp;gt; 1)}{PLURAL(SELECTED_ANIMAL)}{?}{SELECTED_ANIMAL}{\?}{.%} نیاز دارد. {?QUEST_GIVER.GENDER}او{?}او{\?} پس از تحویل حیوانات، {REWARD_GOLD}{GOLD_ICON} دینار به تو پرداخت خواهد کرد. تو از {COMPANION.LINK} و {ALTERNATIVE_TROOP_AMOUNT} نفر از مردانت خواستی تا {REQUESTED_ANIMAL_AMOUNT} {.%}{?(REQUESTED_ANIMAL_AMOUNT &amp;gt; 1)}{PLURAL(SELECTED_ANIMAL)}{?}{SELECTED_ANIMAL}{\?}{.%} را به {QUEST_GIVER.LINK} تحویل دهند. آن‌ها در {RETURN_DAYS} روز به گروهت ملحق خواهند شد." />
         <string id="F1CJo2wX" text="{VALUE}٪ نقاط جان سپر."/>
         <string id="f1etg9oL" text="به چیز دیگری فکر کن."/>
         <string id="F1syZDs4" text="{newline}+{VALUE} به {TRAIT_NAME_ONE} و {TRAIT_NAME_TWO}"/>
@@ -2477,7 +2477,7 @@
         <string id="GjpJN2xE" text="دیگر به تو به عنوان مباشر نیاز ندارم."/>
         <string id="GJRcFc0V" text="{VALUE}% شانس بازیابی مرکبان سربازان سواره ی کشته شده در نبرد‌ها."/>
         <string id="gkuS35ly" text="مراقبت از اسب هایت."/>
-        <string id="GkwOyJn9" text="{newline}شما بعد‌ها متوجه می‌شوید که {?PRISONER.GENDER}{?}{\?} بر اثر جراحات {?PRISONER.GENDER}{?}{\?} درگذشته است."/>
+        <string id="GkwOyJn9" text="{newline}بعدها متوجه می‌شوی که {?PRISONER.GENDER}او{?}او{\?} بر اثر جراحات {?PRISONER.GENDER}خودش{?}خودش{\?} درگذشته است." />
         <string id="GKX59dO2" text="خوب. می‌توانی عبور کنی."/>
         <string id="GL0jmbbJ" text="وقت سوگواری نیست"/>
         <string id="gL7Ltjpc" text="باد تند"/>
@@ -2935,7 +2935,7 @@
         <string id="j0HmgDOA" text="حق خود را بر زمین حفظ کن، اما به کشاورزان اجازه بده با اجاره ی نمادین از آن استفاده کنند."/>
         <string id="j0QKnNqK" text="آموزش {YOUNG_HERO.LINK} با موفقیت به پایان رسیده است. هم‌او و هم‌قبیله اش از تو سپاسگزارند."/>
         <string id="j0UDi2AN" text="درجه ی قبیله باید حداقل {TIER} باشد."/>
-        <string id="J1aEaygO" text="شما برنامه‌ای برای جنگیدن از میان مهاجمان و فرار از دژ طراحی کردید. شما و بیشتر مردانتان ممکن است زنده بمانید، اما ممکن است تا {POSSIBLE_CASUALTIES} {?PLURAL}{?}{\?} از دست بروند."/>
+        <string id="J1aEaygO" text="تو نقشه‌ای برای جنگیدن از میان مهاجمان و فرار از دژ طراحی کردی. تو و بیشتر مردانتان ممکن است زنده بمانید، اما ممکن است تا {POSSIBLE_CASUALTIES} {?PLURAL} نفر{?} نفر{\?} از دست بروند." />
         <string id="J1GSW0yk" text="آهنگر کنجکاو"/>
         <string id="J2Iok9lT" text="یک متحد فدیه ی شما را پرداخت کرده است."/>
         <string id="j3Hcp9RQ" text="{VALUE} پیچ در هر تیردان برای سربازان گروه شما."/>
@@ -3084,7 +3084,7 @@
         <string id="jqb0q3Gp" text="شما در این شهر یک ارتباط دارید، می‌توانید مبدل پوشیده و به کار خود برسید."/>
         <string id="JQKCPllJ" text="حرفت را فهمیدم."/>
         <string id="JQligd8z" text="شورای {KINGDOM}، {KING.NAME} را به عنوان حاکم جدید انتخاب کرد."/>
-        <string id="JqN5BSjN" text="به عنوان مجری عدالت در منطقه، شما تصمیم گرفتید به {TARGET_NOTABLE.LINK} اجازه دهید تا انتقام خویشاوند {?TARGET_NOTABLE.GENDER}{?}{\?} را بگیرد. شما آن طور که قول داده بودید نتوانستید از مقصر محافظت کنید. {QUEST_GIVER.LINK} بسیار عصبانی است."/>
+        <string id="JqN5BSjN" text="به‌عنوان مجری عدالت در منطقه، تصمیم گرفتی به {TARGET_NOTABLE.LINK} اجازه دهی انتقام خویشاوند {?TARGET_NOTABLE.GENDER}او{?}او{\?} را بگیرد. نتوانستی آن‌طور که قول داده بودی از مقصر محافظت کنی. {QUEST_GIVER.LINK} بسیار عصبانی است." />
         <string id="JQNKrAI3" text="جناح بی‌طرف"/>
         <string id="jQpeuHIE" text="ما در حال حاضر با صلح{newline}مخالفیم."/>
         <string id="jqstr7ZL" text="یاد بگیرید که غرور مردان را برانگیزید، خشم آن‌ها را شعله ور کنید و ترس هایشان را پراکنده کنید، و آن‌ها از انسان به شیرانی تبدیل می‌شوند که هر کاری برای شما انجام می‌دهند."/>
@@ -3255,7 +3255,7 @@
         <string id="knWgaYdk" text="لبه تیز شده"/>
         <string id="knwId8DG" text="نمی‌توانید یک زندانی را به عنوان فرماندار یک سکونت گاه منصوب کنید."/>
         <string id="kNXet6Um" text="شما یک ماجراجویی معروف در شهر داشتید."/>
-        <string id="ko2Nb5im" text="من می‌دانم روزگار سختی است، اما {NOTABLE.LINK} می‌گوید که {?OWNER.GENDER}بانو{?}سرور{\?} {OWNER.LINK} هر کاری که {?OWNER.GENDER}{?}{\?} بتواند انجام می‌دهد، و من به {NOTABLE.FIRSTNAME} اعتماد دارم."/>
+        <string id="ko2Nb5im" text="می‌دانم روزگار سختی است، اما {NOTABLE.LINK} می‌گوید که {?OWNER.GENDER}لیدی{?}لورد{\?} {OWNER.LINK} هر کاری که از دست {?OWNER.GENDER}او{?}او{\?} برمی‌آید انجام می‌دهد و من به {NOTABLE.FIRSTNAME} اعتماد دارم." />
         <string id="KODafKT7" text="سفارش‌های معماری"/>
         <string id="kolBffjD" text="در راهپیمایی"/>
         <string id="KOlw0Na1" text="{VALUE}٪ سرعت بارگذاری مجدد به نیرو‌های در آرایش شما."/>
@@ -3499,7 +3499,7 @@
         <string id="LuLttpc5" text="من می‌خواهم یکی از کارگاه‌های شما را بخرم."/>
         <string id="LUNcUV2I" text="پیشنهاد باج"/>
         <string id="LUro3Sqr" text="در حالی که با {?PLAYER_CHILD}تو{?}آن{\?} خود وقت می‌گذرانید، متوجه می‌شوید که {?CHILD.GENDER}او{?}او{\?} توانایی واقعی در {RANDOM_OUTCOME} نشان می‌دهد." />
-        <string id="lustkZ7s" text="شاید {?QUEST_GIVER.GENDER}{?}{\?} آن نقشه‌ها را طراحی کرده است زیرا {?QUEST_GIVER.GENDER}{?}{\?} شما را دوست دارد."/>
+        <string id="lustkZ7s" text="شاید {?QUEST_GIVER.GENDER}او{?}او{\?} آن نقشه‌ها را طراحی کرده، چون {?QUEST_GIVER.GENDER}او{?}او{\?} تو را دوست دارد." />
         <string id="lutYwHwt" text="{VALUE}٪ تجربه برای نیرو‌ها، زمانی که برای رویارویی با دشمن اعزام می‌شوند."/>
         <string id="Lv2pbg8c" text="ساخت اردوگاه"/>
         <string id="LV6VL5Us" text="علاوه بر این، اگر فقط مرا باج بدهید، می‌توانید پول خوبی به دست آورید."/>
@@ -4727,7 +4727,7 @@
         <string id="scjHmuyF" text="تکمیل سفارشات صنعتگری"/>
         <string id="scmTEn90" text="می‌توانی به آنها بگویی. {TARGET_SETTLEMENT} ظرف ۶۰ روز از آن ما خواهد بود."/>
         <string id="SCpINAZ1" text="راهزنان را شکار کرد."/>
-        <string id="sd15CQHI" text="شما برنامه‌ای برای منحرف کردن محاصره کنندگان طراحی کردید تا بتوانید به دروازه‌های دژ هجوم ببرید و انتظار داشته باشید که مدافعان به شما راه دهند. شما و بیشتر مردانتان ممکن است عبور کنید، اما ممکن است تا {POSSIBLE_CASUALTIES} {?PLURAL}{?}{\?} از دست بروند."/>
+        <string id="sd15CQHI" text="تو نقشه‌ای برای منحرف کردن محاصره‌کنندگان طراحی کردی تا بتوانی به دروازه‌های دژ هجوم ببری و انتظار داشته باشی مدافعان راهت بدهند. تو و بیشتر مردانتان ممکن است عبور کنید، اما ممکن است تا {POSSIBLE_CASUALTIES} {?PLURAL} نفر{?} نفر{\?} از دست بروند." />
         <string id="SdK678BT" text="{FIRSTNAME} غار"/>
         <string id="SdQEKdeo" text="سر خمره‌ها را بشکن و بگذار هر چه می‌خواهند بنوشند."/>
         <string id="sdQoXkKq" text="تا راه {?CHILD.GENDER}او{?}او{\?} را پیدا کند." />
@@ -5334,7 +5334,7 @@
         <string id="vo8fmqwC" text="هی... ما فقط بازرگانان صادقی هستیم که در این روز‌های سخت سعی می‌کنیم گذران کنیم."/>
         <string id="VO8qBWrv" text="هی رئیس، آمدی سر و وضع کار رو ببینی؟"/>
         <string id="vOHc5dxC" text="اکنون به اندازه ی کافی تخم غله برای تکمیل مأموریت داری. برای تحویل آنها به {QUEST_SETTLEMENT} برگرد."/>
-        <string id="VOr3uoRZ" text="فقط می‌توانید {X} سرباز تازه کار {?IS_PLURAL}{?}{\?}."/>
+        <string id="VOr3uoRZ" text="فقط می‌توانی {X} سرباز تازه‌کار {?IS_PLURAL} نفر{?} نفر{\?}." />
         <string id="VOtKthQU" text="بله. یک پادشاهی که از قانون {CULTURE_ADJECTIVE} استفاده می‌کند، موارد زیر را وضع می‌کند: {INITIAL_POLICY_NAMES}."/>
         <string id="voXpzZdH" text="تحویل درآمد"/>
         <string id="vp0FClX1" text="{FIRSTNAME} رئیس بار"/>
@@ -6061,7 +6061,7 @@
         <string id="z9pbB0K5" text="شما با موفقیت آذوقه را طبق درخواست تحویل دادید."/>
         <string id="Z9pq58h4" text="من به مهارت دیگری فکر می‌کنم."/>
         <string id="Z9Rey6LC" text="ساعت سازی"/>
-        <string id="Z9sp21rl" text="{QUEST_GIVER.LINK}، لوردی از خاندان {QUEST_GIVER_CLAN}، از شما خواست تا خویشاوند {?QUEST_GIVER.GENDER}{?}{\?} را آزاد کنید. آن مرد جوان در حال حاضر به دلیل بدهی هایش توسط {TARGET_HERO.LINK} که یک رهبر اوباش محلی است نگهداری می‌شود. {?QUEST_GIVER.GENDER}بانو{?}لورد{\?} {QUEST_GIVER.LINK} به اندازه کافی به شما طلا داده است تا بدهی‌های {?QUEST_GIVER.GENDER}{?}{\?} را تسویه کنید، اما {?QUEST_GIVER.GENDER}{?}{\?} شما را تشویق می‌کند تا آن پول را برای خودتان نگه دارید و این جنایتکاران را مایه عبرت کنید تا هیچ کس جرات نکند دوباره یک اشراف زاده را بازداشت کند. شما {COMPANION.LINK} و {NEEDED_MEN_COUNT} مرد را فرستاده‌اید تا اوضاع را برای شما ردیف کنند. آن‌ها باید تا {ALTERNATIVE_SOLUTION_DURATION} روز دیگر بازگردند."/>
+        <string id="Z9sp21rl" text="{QUEST_GIVER.LINK}، لوردی از خاندان {QUEST_GIVER_CLAN}، از تو خواست خویشاوند {?QUEST_GIVER.GENDER}او{?}او{\?} را آزاد کنی. آن مرد جوان به‌دلیل بدهی‌هایش نزد {TARGET_HERO.LINK}، رهبر اوباش محلی، نگهداری می‌شود. {QUEST_GIVER.GENDER}لیدی{?}لورد{\?} {QUEST_GIVER.LINK} به‌اندازهٔ کافی طلا به تو داده تا بدهی‌های {?QUEST_GIVER.GENDER}او{?}او{\?} را تسویه کنی، اما {?QUEST_GIVER.GENDER}او{?}او{\?} تشویقت می‌کند پول را برای خودت نگه داری و این جنایتکاران را مایهٔ عبرت کنی تا کسی جرئت نکند دوباره یک اشراف‌زاده را بازداشت کند. تو {COMPANION.LINK} و {NEEDED_MEN_COUNT} مرد را فرستادی تا اوضاع را روبه‌راه کنند. آن‌ها باید تا {ALTERNATIVE_SOLUTION_DURATION} روز دیگر بازگردند." />
         <string id="Za6Du9Kf" text="پس باید با خون بپردازید!"/>
         <string id="za78F8gO" text="حمله نکنید! ما تسلیم می‌شویم."/>
         <string id="ZaBiC5XV" text="حساب‌های خود را مرور کنید تا ببینید چه کسی ممکن است به شما{newline}مالیات معوق بدهکار باشد."/>
