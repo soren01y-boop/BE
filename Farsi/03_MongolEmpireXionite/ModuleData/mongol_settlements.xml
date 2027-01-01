@@ -67,7 +67,7 @@
 		<Area type="Clearing" name="{=LWHIVshb}فضای باز"/>
 		<Area type="Waterfront" name="{=Rr1cy5Sk}کنارهٔ آب"/>
 	</CommonAreas>
-</Settlement><Settlement id="castle_mongol_kucha" name="{=mongol_kucha}قلعه کوچا" owner="Faction.clan_mongol_padeshah" posX="1424.000" posY="1320.000" culture="Culture.mongol" gate_posX="1422.035" gate_posY="1320.667" text="{=mongol_kucha_description}کوچا در لبهٔ شمالی تکله‌مکان قرار داره؛ واحه‌ای از باغ‌ها و کانال‌های آبیاری در جادهٔ ابریشم. مردمش کشاورز و کاروان‌دارن و قلعه‌اش گذرگاه‌های حوضهٔ تاریم رو زیر نظر داره. هر که کوچا رو داشته باشه، جادهٔ شرق رو در اختیار داره.">
+</Settlement><Settlement id="castle_mongol_kucha" name="{=mongol_kucha}قلعه کوچا" owner="Faction.clan_mongol_padeshah" posX="1424.000" posY="1320.000" culture="Culture.mongol" gate_posX="1422.035" gate_posY="1320.667" text="{=mongol_kucha_description}کوچا در لبهٔ شمالی بیابان تکله‌مکان قرار دارد؛ واحه‌ای با باغ‌ها و کانال‌های آبیاری در مسیر جادهٔ ابریشم. ساکنانش به کشاورزی و خدمات کاروانی مشغول‌اند و قلعهٔ آن بر گذرگاه‌های حوضهٔ تاریم نظارت دارد. هر کس بر کوچا فرمان براند، راه‌های منتهی به شرق را در اختیار خواهد داشت.">
 	<Components>
 		<Town id="castle_comp_mongol_kucha" is_castle="true" background_crop_position="0.0" background_mesh="menu_aserai_3" wait_mesh="wait_aserai_town" gate_rotation="0.908" prosperity="500">
 			<Buildings>
