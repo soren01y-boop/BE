@@ -180,7 +180,7 @@
 </NPCCharacter>
   
 <!-- v0.49.4: generic BE temple priest for this culture -->
-<NPCCharacter id="be_temple_priest_finnic" default_group="Infantry" name="{=BETemplePriestName}Priest" occupation="Townsfolk" culture="Culture.finnic" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
+<NPCCharacter id="be_temple_priest_finnic" default_group="Infantry" name="{=BETemplePriestName}کشیش" occupation="Townsfolk" culture="Culture.finnic" skill_template="SkillSet.infantry_heavyinfantry_level1_template_skills" is_hidden_encyclopedia="true">
 	<face>
 		<face_key_template value="BodyProperty.be_slavic_man"/>
 	</face>
