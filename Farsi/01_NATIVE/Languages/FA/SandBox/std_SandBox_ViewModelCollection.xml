@@ -14,14 +14,14 @@
         <string id="AdgAJbAP" text="بازگشت به نقشه"/>
         <string id="aG6XMhA1" text="یک فایل ذخیره با این نام از قبل وجود دارد."/>
         <string id="Ahy035gM" text="هزینه ساخت"/>
-        <string id="ANoYN1yZ" text="سردیسِ کشتی {A0} در دسترس قرار گرفت."/>
-        <string id="azJulvrp" text="{?IS_BETTING}اگر انصراف دهی، {BET_AMOUNT}{GOLD_ICON} را از دست خواهی داد.{newline}{?}{\?}آیا واقعا می‌خواهی انصراف دهی؟"/>
+        <string id="ANoYN1yZ" text="تندیسِ دماغهٔ کشتی {A0} را آزاد کردی."/>
+        <string id="azJulvrp" text="{?IS_BETTING}اگر انصراف بدهی، {BET_AMOUNT}{GOLD_ICON} را از دست می‌دهی.{newline}{?}{\?}واقعاً می‌خواهی انصراف بدهی؟"/>
         <string id="B3W6fcQX" text="متن ورودی نمی‌تواند بیشتر از {MAX_LENGTH} کاراکتر باشد."/>
         <string id="CiIWjF3f" text="+{PRISONERAMOUNT} اسیر"/>
         <string id="cp2XDjeq" text="در حال ذخیره..."/>
         <string id="CqAhj27p" text="{ITEM_NAME} x{ITEM_NUMBER}"/>
         <string id="deleteaction" text="حذف"/>
-        <string id="DeXfSjgY" text="نمی‌توان ذخیرهٔ جدیدی ساخت؛ به سقف تعداد ذخیره‌ها رسیده‌ای."/>
+        <string id="DeXfSjgY" text="نمی‌توان ذخیرهٔ جدیدی ساخت؛ به سقف تعداد فایل‌های ذخیره رسیده‌ای."/>
         <string id="eiWQoW9j" text="شما {A0} آوازه به دست آوردید."/>
         <string id="eL8nhkhQ" text="ایجاد جایگاه ذخیرهٔ جدید"/>
         <string id="FFiPLPbs" text="به‌روزرسانی ذخیره"/>
@@ -38,9 +38,9 @@
         <string id="hZrwUIaq" text="سلامت"/>
         <string id="IwhpeT8C" text="سطح: {PLAYER_LEVEL}"/>
         <string id="KdT0PM8Y" text="نگهبان"/>
-        <string id="KgTFCWG8" text="شما مشکوک هستید"/>
+        <string id="KgTFCWG8" text="شما مظنون هستید"/>
         <string id="kXRdeawC" text="متن ورودی نباید شامل نویسه‌های ویژه باشد."/>
-        <string id="kXy4R7ca" text="در آستانهٔ گم کردن هدف هستی."/>
+        <string id="kXy4R7ca" text="در آستانهٔ گم کردن هدف هستید."/>
         <string id="L9GnQvsq" text="شرط: {BETTED_DENARS}"/>
         <string id="lPMYSSAa" text="ابزارهای لازم"/>
         <string id="M1AEHJ76" text="توجه داشته باش که این ذخیره مربوط به یک نشست با حالت مرد آهنین است. برای این نشست هیچ فایل ذخیرهٔ دیگری وجود ندارد. مطمئنی که می‌خواهی این فایل ذخیره را حذف کنی؟"/>
@@ -51,12 +51,12 @@
         <string id="o9PIe7am" text="آسیب‌دیده"/>
         <string id="OYtysXzk" text="تقلب‌ها"/>
         <string id="PY00wRz4" text="حذف فایل ذخیره ناموفق بود."/>
-        <string id="pY8lnL11" text="ماموریت تا {SEC} دیگر شکست می‌خورد."/>
+        <string id="pY8lnL11" text="زمان باقی‌مانده تا شکست مأموریت: {SEC}"/>
         <string id="Q1HIlJxe" text="بازنویسی"/>
         <string id="QHV8aeEg" text="حذف ذخیره"/>
         <string id="qIeDZoSx" text="خریداری شده{ITEMS}"/>
         <string id="R3Zn7x07" text="باید یک گزینه انتخاب کنید"/>
-        <string id="RoYPofhK" text="ذخیره خراب"/>
+        <string id="RoYPofhK" text="فایل ذخیرهٔ خراب"/>
         <string id="Rtakaivj" text="متن ورودی باید دست‌کم یک نویسهٔ غیرِ فاصله داشته باشد."/>
         <string id="SRjrhb0A" text="تعداد تیول‌های تحت مالکیت"/>
         <string id="str_save_text_ps4" text="در حال ذخیره. لطفا کنسول خود را خاموش نکنید."/>
@@ -73,6 +73,6 @@
         <string id="xzzSaN4b" text="مورد انتظار: {OVERALL_EXPECTED_DENARS}"/>
         <string id="yF5fpwNE" text="مجموع: {TOTAL}"/>
         <string id="YgyHVu8S" text="فروخته شده{ITEMS}"/>
-        <string id="ZDPIq4hi" text="فایل ذخیرهٔ انتخاب‌شده را بارگذاری کن، آن را با نسخهٔ فعلی بازی بازنویسی کن و به این صفحه برگرد."/>
+        <string id="ZDPIq4hi" text="فایل ذخیرهٔ انتخاب‌شده را بارگذاری کن، آن را با نسخهٔ فعلی بازی بازنویسی کن و سپس به این صفحه برگرد."/>
     </strings>
 </base>
