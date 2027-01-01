@@ -153,7 +153,7 @@
         <string id="8gmne3b9" text="نه به من {?PLAYER.GENDER}خانم{?}آقا{\?}، نه. ولی شنیدم که یه نفر با یه بازرگان دیگه درباره چنین چیزایی حرف می‌زد. اون رو به خاطر دارم چون یه شمشیر زشت به پهلو داشت.[if:convo_disbelief]"/>
         <string id="8hNYr2VX" text="داشتم رد می‌شدم."/>
         <string id="8LghFfQO" text="به {ISSUE_GIVER.NAME} کمک کن تا با نقش محافظ، {TARGET_MERCHANT.NAME} رو بدزده."/>
-        <string id="8N3cs42a" text="خب... می‌گویند {NOTABLE.LINK} می‌خواهد هزینه‌های {?.} {NOTABLE.GENDER}{?}او{\?} {.%}{SHOP_TYPE}{.%} را کاهش دهد. می‌گویند {NOTABLE.GENDER}{?}او{?}او{\?} مدام از دستمزد کارگران کم می‌کند." />
+        <string id="8N3cs42a" text="خب... می‌گویند {NOTABLE.LINK} می‌خواهد هزینه‌های {?NOTABLE.GENDER}او{?}او{\?} {.%}{SHOP_TYPE}{.%} را کاهش دهد. می‌گویند {?NOTABLE.GENDER}او{?}او{\?} مدام از دستمزد کارگران کم می‌کند." />
         <string id="8NDuezga" text="داشتم با {RANDOM_RELATIVE} حرف می‌زدم، و بهم گفت که چند تا {._}{PLURAL(ITEM_NAME)} رو اینجا ارزون خریده و به {TOWN_NAME} برده. گفت که به ازای هر کدوم {PRICE_DIFF}{GOLD_ICON} سود کرده."/>
         <string id="8SK2BZum" text="شما یک کوچه رو که متعلق به رئیس باند بود پاکسازی کردید. حالا می‌تونید یا خودتون اون رو برای منافع خودتون تصاحب کنید یا خالی بذارید تا به شهر کمک کنید. برای مالکیت یک کوچه، باید یکی از اعضای مناسب قبیله و چند نیرو رو برای نگهبانی از اون اختصاص بدید. این کار برای قبیله شما دینار به ارمغان میاره، اما رتبه جنایت شما رو هم‌افزایش میده."/>
 <string id="8Wy1OCsr" text="{WEAPON} مربوط به {BESIEGER} به دیوار {SETTLEMENT} اصابت کرد!"/>
@@ -234,10 +234,10 @@
         <string id="arena_master_36" text="تأمل کردم، فعلا نه."/>
         <string id="arena_master_37" text="آماده خواهم بود."/>
         <string id="arena_master_38" text="در واقع، مهم نیست."/>
-<string id="aRPLW15x" text="سپاسگزارم. می‌دانستم که آدم معقولی هستی؛ یک {PLAYER.GENDER}{?}زن{?}مرد{\?} معقول.[ib:aggressive][if:convo_evil_smile]" />
+<string id="aRPLW15x" text="سپاسگزارم. می‌دانستم که آدم معقولی هستی، {?PLAYER.GENDER}زن{?}مرد{\?} عاقل.[ib:aggressive][if:convo_evil_smile]" />
         <string id="ArseaKsm" text="بسیار خب. از وقتی که گذاشتی متشکرم."/>
         <string id="ASOW1MuQ" text="سکونت گاهت {SETTLEMENT} مورد حمله {PARTY} از {FACTION} قرار گرفته!"/>
-        <string id="asVE53ac" text="دختر به نزد {QUEST_GIVER.LINK} بازمی‌گردد. {QUEST_GIVER.GENDER}{?}او{?}او{\?} خوشحال است و {QUEST_GIVER.GENDER}{?}احتراماتش{?}احتراماتش{\?} را همراه با کیسه‌ای بزرگ حاوی {BASE_REWARD}{GOLD_ICON} می‌فرستد." />
+        <string id="asVE53ac" text="دختر به نزد {QUEST_GIVER.LINK} بازمی‌گردد. {?QUEST_GIVER.GENDER}او{?}او{\?} خوشحال است و {?QUEST_GIVER.GENDER}احتراماتش{?}احتراماتش{\?} را همراه با کیسه‌ای بزرگ حاوی {BASE_REWARD}{GOLD_ICON} می‌فرستد." />
         <string id="ASVkuYHG" text="چند نفر رو می‌شناسم. به دنبال چه جور آدمی هستی؟"/>
         <string id="aSZvZRYC" text="یکی از خویشاوندان {QUEST_GIVER.NAME} یکی از خویشاوندان {TARGET_NOTABLE.NAME} رو می‌کشه. {QUEST_GIVER.NAME} پیشنهاد پرداخت خون ب‌ها رو میده ولی {TARGET_NOTABLE.NAME} به دنبال انتقامه."/>
         <string id="AULqrp7D" text="یک لیوان شراب کالرادیک"/>
@@ -361,7 +361,7 @@
         <string id="DYq30shK" text="سپاسگزارم، {?PLAYER.GENDER}بانوی من{?}آقا{\?}."/>
         <string id="dzWioKRa" text="سلام، به دنبال یه مسابقه دوستانه‌ای؟ شاید یه شرط بندی؟[if:convo_mocking_aristocratic]"/>
         <string id="E57VFXqU" text="اون رو می‌گیرم."/>
-<string id="e9bLGCQu" text="می‌گویند {NOTABLE.LINK} در {NOTABLE.GENDER}{?}کارگاهِ او{?}کارگاهِ او{\?} {.%}{SHOP_TYPE}{.%} نیرو استخدام می‌کند. {NOTABLE.GENDER}{?}او{?}او{\?} آدم زیرکی است." />
+<string id="e9bLGCQu" text="می‌گویند {NOTABLE.LINK} در {?NOTABLE.GENDER}کارگاه او{?}کارگاه او{\?} {.%}{SHOP_TYPE}{.%} نیرو استخدام می‌کند. {?NOTABLE.GENDER}او{?}او{\?} آدم حیله‌گری است." />
         <string id="EA2JcVcb" text="همونطور که باید باشه! اون‌ها یه رسم باستانی امپراتوری هستن که حالا در سراسر کالرادیا گسترش پیدا کرده. در روزگار قدیم، به صد تا محکوم به مرگ شمشیر می‌دادن و ازشون می‌خواستن که به هم‌حمله کنن تا وقتی که شن‌ها به خون آغشته بشه![if:convo_merry]"/>
 <string id="EAPYyktd" text="یکی از کوچه‌های شما رهبر خود را از دست داده یا نیروی کافی ندارد"/>
 <string id="Eb7KG1bi" text="{HERO.LINK} باید همین حوالی باشه...[ib:normal]"/>
@@ -505,7 +505,7 @@
         <string id="iSNrQKEN" text="می‌خواهم به چیزی که قبلا گفتی برگردم..."/>
         <string id="iVJlUlOg" text="نگاه کن، دوست، اگر به جای دیگری بروی، امشب هر دوی ما بهتر شام می‌خوریم. زیادی جمع می‌شویم، و بزرگان و بانوان از ما دوری می‌کنند."/>
         <string id="ivNVRP69" text="ترجیح می‌دهم خودت این کار را بکنی، اما یکی از همراهان مورد اعتمادت با بازوی قوی[if:convo_evil_smile] و مغزی کافی برای راه اندازی یک کمین، با {TROOP_COUNT} مبارز می‌تواند کار را انجام دهد. غنیمت را تقسیم می‌کنیم، و یک پاداش اضافی هم برای تو در نظر می‌گیرم."/>
-        <string id="IXnvQ8kG" text="{COMPANION.LINK} و مردانی که با {COMPANION.GENDER}{?}او{?}او{\?} فرستاده بودی، با خبر موفقیت به سلامت بازمی‌گردند. {QUEST_GIVER.LINK} خوشحال است و {QUEST_GIVER.GENDER}{?}احتراماتش{?}احتراماتش{\?} را همراه با {REWARD}{GOLD_ICON} پولی که قول داده بود، برایت می‌فرستد." />
+        <string id="IXnvQ8kG" text="{COMPANION.LINK} و مردانی که با {?COMPANION.GENDER}او{?}او{\?} فرستاده بودی، با خبر موفقیت به سلامت بازمی‌گردند. {QUEST_GIVER.LINK} خوشحال است و {?QUEST_GIVER.GENDER}احتراماتش{?}احتراماتش{\?} را همراه با {REWARD}{GOLD_ICON} پولی که قول داده بود، برایت می‌فرستد." />
         <string id="IY5b9vZV" text="همه چیز اشتباه است. [if:convo_annoyed]او از خانواده‌ای پست است، از همان نوع که همیشه درگیر کلاهبرداری زمین می‌شوند، یا با راهزنان شناخته شده دیده می‌شوند. هر روستایی یک گوسفند سیاه دارد ولی هرگز تصور نمی‌کردم که او بتواند چنگال هایش را به دختر من بیندازد!"/>
         <string id="J1TykdEn" text="شنیده‌ام که جلسات سری در جنگل برگزار می‌شود. سوگند‌های سخت، امضا با خون. باد بزرگی به زودی خواهد وزید - حرف مرا به خاطر بسپار."/>
         <string id="J5cQPqGQ" text="حق با توست. تو آزادی که هر طور صلاح می‌دانی عدالت را اجرا کنی."/>
@@ -618,7 +618,7 @@
         <string id="M0vxXQGB" text="بله؟ حرفی داری؟[ib:closed][if:convo_nonchalant]"/>
         <string id="M3K8wUOO" text="پس... آیا این شما را خشنود می‌کند، {?PLAYER.GENDER}لیدی{?}لرد من{\?}؟"/>
         <string id="MaGPKGHA" text="سپاسگزارم {?PLAYER.GENDER}لیدی{?}لرد من{\?}. [if:convo_pondering]مطمئنم مردانت از پسر محافظت خواهند کرد و {TARGET_NOTABLE.LINK} کاری جز پذیرش پول خون نخواهد داشت. باید اضافه کنم، حاضرم به خاطر زحمت تان {REWARD_GOLD}{GOLD_ICON} دینار بپردازم."/>
-        <string id="MaXA5HJi" text="همراهانت خبر می‌دهند که دختر {ISSUE_GIVER.LINK} سالم و سلامت به نزد {ISSUE_GIVER.GENDER}{?}او{?}او{\?} بازگشته است. {ISSUE_GIVER.GENDER}{?}او{?}او{\?} خوشحال است و {ISSUE_GIVER.GENDER}{?}احتراماتش{?}احتراماتش{\?} را همراه با کیسه‌ای بزرگ حاوی {BASE_REWARD_GOLD}{GOLD_ICON} می‌فرستد." />
+        <string id="MaXA5HJi" text="همراهانت خبر می‌دهند که دختر {ISSUE_GIVER.LINK} سالم و سلامت به نزد {?ISSUE_GIVER.GENDER}او{?}او{\?} بازگشته است. {?ISSUE_GIVER.GENDER}او{?}او{\?} خوشحال است و {?ISSUE_GIVER.GENDER}احتراماتش{?}احتراماتش{\?} را همراه با کیسه‌ای بزرگ حاوی {BASE_REWARD_GOLD}{GOLD_ICON} می‌فرستد." />
         <string id="mBPcZddA" text="{?PLAYER.GENDER}خانم{?}آقا{\?}، ما هنوز [ib:demure][if:convo_undecided_open]منتظریم تا مردانت دخترم را برگردانند. برای موفقیتشان دعا می‌کنم."/>
         <string id="MbwG7Gy8" text="آیا می‌توانم سختی را تغییر دهم؟"/>
 <string id="mdJapWRd" text="درست… چیزی به من می‌گوید که تو یک گدا معمولی نیستی. نگاه کن، اگر به آن نیاز داری، می‌توانم به تو کمک کنم تا مدتی پنهان شوی و از دید دور بمانی."/>
@@ -649,7 +649,7 @@
         <string id="N7BFbQmT" text="علاقه‌ای ندارم."/>
         <string id="n9QRnxbC" text="شکی ندارم که {TARGET_NOTABLE.LINK} مجبور خواهد شد[ib:closed][if:convo_grateful] پیشنهاد را بعد از دیدن پسر با آن همه مرد مسلح پشت سرش بپذیرد. متشکرم، {?PLAYER.GENDER}خانم{?}آقا{\?}، برای کمک به پایان دادن به این ماجرا بدون خون ریزی بیشتر."/>
         <string id="nAM821Fb" text="این هم‌آن."/>
-        <string id="NazK9rwF" text="{NOTABLE.GENDER}{?}یک زن{?}یک مرد{\?} آبرومند است؛ {NOTABLE.FIRSTNAME}، دست‌کم در میان ثروتمندان. همیشه مقداری غله نگه می‌دارد تا به کسانی کمک کند که در زمستان بذرشان را خورده‌اند. {NOTABLE.GENDER}{?}او{?}او{\?} ارزش خوش‌نامی را می‌داند." />
+        <string id="NazK9rwF" text="یک {?NOTABLE.GENDER}زن{?}مرد{\?} آبرومند است، {NOTABLE.FIRSTNAME}؛ دست‌کم در میان ثروتمندان. همیشه مقداری غله نگه می‌دارد تا به کسانی کمک کند که در زمستان بذرشان را خورده‌اند. ارزش خوش‌نامی را می‌داند، {?NOTABLE.GENDER}او{?}او{\?}." />
         <string id="ncvB4XRL" text="می‌توانی به من بپیوندی."/>
         <string id="ndDpjT8s" text="آیا توانستی با پسرم صحبت کنی؟[if:convo_innocent_smile]"/>
         <string id="NESB0CVc" text="به خاطر تورنمنت، تمرین مبارزه وجود ندارد."/>
@@ -852,7 +852,7 @@
         <string id="sIfL5Vnx" text="چیزی برای گزارش نیست، حضرت عالی."/>
         <string id="SIxE2LGn" text="{ISSUE_GIVER_1.LINK} اشاره کرد که به کسی نیاز داره که کاری انجام بده. و فکر می‌کنم {ISSUE_GIVER_2.LINK} و {ISSUE_GIVER_3.LINK} هم به دنبال کسی بودن."/>
         <string id="SJHtVaNa" text="جاسوس در میان ما"/>
-        <string id="skMoB7c6" text="تو بدهی {PRODIGAL_SON.LINK} را پرداختی. {TARGET_HERO.GENDER}{?}او{?}او{\?} به قول {TARGET_HERO.LINK} وفا کرد و پسر را فوراً آزاد کرد. اندکی بعد، {QUEST_GIVER.GENDER}{?}لیدی{?}لورد{\?} {QUEST_GIVER.LINK} {QUEST_GIVER.GENDER}{?}بهترین آرزوهایش{?}بهترین آرزوهایش{\?} را همراه با مبلغ {REWARD}{GOLD_ICON} به‌عنوان پاداش فرستاد." />
+        <string id="skMoB7c6" text="تو بدهی {PRODIGAL_SON.LINK} را پرداختی. به قولش وفا کرد و {TARGET_HERO.LINK} پسر را فوراً آزاد کرد. اندکی بعد، {?QUEST_GIVER.GENDER}لیدی{?}لورد{\?} {QUEST_GIVER.LINK} {?QUEST_GIVER.GENDER}بهترین آرزوهایش{?}بهترین آرزوهایش{\?} را همراه با مبلغ {REWARD}{GOLD_ICON} به‌عنوان پاداش فرستاد." />
         <string id="SkzM5eSv" text="دختر {ISSUE_GIVER.LINK} ناپدید شده. {?ISSUE_GIVER.GENDER}{?}{\?} پاداش قابل توجهی برای پیدا کردن دختر جوان و برگردوندن سالمش ارائه میده."/>
         <string id="SliFGAX4" text="{TARGET_MERCHANT.NAME} همیشه به دنبال شمشیر‌های اضافی برای محافظت از کاروان‌های [if:convo_evil_smile] {?TARGET_MERCHANT.GENDER}{?}{\?} است. شاید بتوان گفت که شرور‌ها بیش از همه از شرارت می‌ترسند. اگر آن نگهبانان معلوم شود که دزد هستند چه؟ {TARGET_MERCHANT.NAME} به هر کسی اعتماد نمی‌کند، اما فکر می‌کنم {?TARGET_MERCHANT.GENDER}{?}{\?} ممکن است جنگجوی سرشناسی مثل تو را استخدام کند. و اگر آن جنگجو کاروان را به یک کمین بکشاند… آه، فکر می‌کنم همه اینها کمی بی‌شرفانه است، اما زیاد نگران شهرتت نباش. {TARGET_MERCHANT.NAME} به کلاهبرداری از شرکای {?TARGET_MERCHANT.GENDER}{?}{\?} معروف است. اگر برای یکی از کاروان‌های {?TARGET_MERCHANT.GENDER}{?}{\?} اتفاقی بیفتد - خب، بیشتر مردم نمی‌دانند به誰 اعتماد کنند و واقعا هم‌برایشان مهم نیست."/>
         <string id="sm6ckPnp" text="فصل بهاره، دوست من. فصل باد‌ها. فصل دیوانگی. خب حالا، فکر می‌کنم یه نوشیدنی دیگه بخورم."/>
@@ -889,7 +889,7 @@
         <string id="tirG1BB2" text="{QUEST_GIVER.LINK} بهت گفت که سند زمینی رو در حین بازی در یک میخانه در {TARGET_SETTLEMENT} باخته. ازت میخواد که بری پیش میزبان بازی و سند رو پس بگیری. بهش گفتی که خودت از عهده این کار برمیایی."/>
         <string id="TIVHLAjy" text="شاید حق با تو باشه. به این وسیله تصمیم قبلی خودم رو لغو میکنم."/>
         <string id="TkYk5yxn" text="بله؟ دیگه برو. پسر ما رو برگردون.[if:convo_excited]"/>
-        <string id="TMhUM4tz" text="شنیده‌ام {NOTABLE.LINK} از {NOTABLE.GENDER}{?}کارگاهِ او{?}کارگاهِ او{\?} {.%}{SHOP_TYPE}{.%} پول خوبی به جیب می‌زند. {NOTABLE.GENDER}{?}او{?}او{\?} آدم زیرکی است." />
+        <string id="TMhUM4tz" text="شنیده‌ام {NOTABLE.LINK} از {?NOTABLE.GENDER}کارگاه او{?}کارگاه او{\?} {.%}{SHOP_TYPE}{.%} پول خوبی به جیب می‌زند. آدم زیرکی است، {?NOTABLE.GENDER}او{?}او{\?}." />
         <string id="Tn9g83ry" text="از نوشیدنی ات لذت می‌بری، {?PLAYER.GENDER}خانم{?}آقا{\?}؟"/>
 <string id="toHJ01dX" text="در عوض چی میخوای؟"/>
         <string id="Tol5zRgG" text="این زمستون... بچه‌ها همه سرفه و خس خس میکنن. مادر پیرم یه ماهه بستریه. شب‌ها نمیتونم برای بخاری ذغال بخرم. آب شدن برف بهار برام به اندازه کافی زود نمیاد."/>
@@ -957,7 +957,7 @@
 <string id="VP6s1YFW" text="خیلی از شرکت کننده‌ها شمشیر به پشت دارن. با این حال این اطلاعات ممکنه مفید باشه."/>
         <string id="VPGkIqlh" text="حمله ات به باند {QUEST_GIVER.LINK} باعث عصبانیت {?QUEST_GIVER.GENDER}{?}{\?} شده و {?QUEST_GIVER.GENDER}{?}{\?} قراردادی که با هم‌داشتید رو برهم زده."/>
         <string id="vpUl7xcy" text="شما باند رقیب رو شکست دادید و از منافع {QUEST_GIVER.LINK} در {SETTLEMENT} محافظت کردید."/>
-        <string id="vS6oZJPA" text="همراهت {COMPANION.LINK} و مردانت با خبر موفقیت بازمی‌گردند. ظاهراً {TARGET_NOTABLE.LINK} و اوباش {TARGET_NOTABLE.GENDER}{?}او{?}او{\?} مجرم را پیدا می‌کنند و قصد کشتنش را دارند، اما مردانت آن‌ها را فراری می‌دهند. {COMPANION.LINK} می‌گوید چنان حسابی کتکشان زده‌اند که دیگر جرئت تکرار این کار را ندارند. {QUEST_GIVER.LINK} سپاسگزار است و {QUEST_GIVER.GENDER}{?}احتراماتش{?}احتراماتش{\?} را همراه با کیسه‌ای پر از {REWARD}{GOLD_ICON} دینار می‌فرستد." />
+        <string id="vS6oZJPA" text="همراهت {COMPANION.LINK} و مردانت با خبر موفقیت بازمی‌گردند. ظاهراً {TARGET_NOTABLE.LINK} و اوباش {?TARGET_NOTABLE.GENDER}او{?}او{\?} مجرم را پیدا می‌کنند و قصد کشتنش را دارند، اما مردانت آن‌ها را فراری می‌دهند. {COMPANION.LINK} می‌گوید چنان حسابی کتکشان زده‌اند که دیگر جرئت تکرار این کار را ندارند. {QUEST_GIVER.LINK} سپاسگزار است و {?QUEST_GIVER.GENDER}احتراماتش{?}احتراماتش{\?} را همراه با کیسه‌ای پر از {REWARD}{GOLD_ICON} دینار می‌فرستد." />
         <string id="Vs9DfZmJ" text="نه. حرف من قطعیست. باید خون ب‌ها رو بپذیری."/>
         <string id="VuqZuSe2" text="قبیله شما اکنون با جناح {QUEST_GIVER.LINK} در جنگ است. توافق شما لغو شد."/>
         <string id="vVH7wT07" text="این مردان کی هستن؟ مواظب باش {PLAYER.NAME}، بوی دردسر میاد![if:convo_confused_annoyed]"/>
@@ -1009,7 +1009,7 @@
         <string id="XN0XZAkI" text="نمی‌تونم بذارم وارد شی. {?SETTLEMENT_OWNER.GENDER}لیدی{?}لرد{\?} {SETTLEMENT_OWNER.NAME} من خیلی عصبانی میشن."/>
         <string id="xNyLPMnx" text="سپاسگزارم، {?PLAYER.GENDER}لیدی من{?}لرد من{\?}، سپاسگزارم."/>
         <string id="Xo5lc6sz" text="اگه تو خونه ات تعداد دهن‌های بیشتری از چیزی که زمینت بتونه تغذیه کنه داری، {NOTABLE.FIRSTNAME} بهت اجازه میده که روی یه تکه از زمین {?NOTABLE.GENDER}{?}{\?} کار کنی - ولی یه سوم محصولت رو میگیره، حتی اگه خویشاوند باشی."/>
-        <string id="xP8cKZFE" text="می‌گویند بازرگان {NOTABLE.LINK} در {NOTABLE.GENDER}{?}کارگاهِ او{?}کارگاهِ او{\?} {.%}{SHOP_TYPE}{.%} نیرو استخدام می‌کند. می‌گویند {NOTABLE.GENDER}{?}او{?}او{\?} سخت‌گیر، اما منصف است." />
+        <string id="xP8cKZFE" text="می‌گویند بازرگان {NOTABLE.LINK} در {?NOTABLE.GENDER}کارگاه او{?}کارگاه او{\?} {.%}{SHOP_TYPE}{.%} نیرو استخدام می‌کند. می‌گویند {?NOTABLE.GENDER}او{?}او{\?} سخت‌گیر، اما منصف است." />
         <string id="xPAAZAaI" text="مو‌های من همونطور که هست خوبه، متشکرم."/>
         <string id="xPTxkzVM" text="به دنبال یک جاسوس هستم. آیا جنگجویانی رو در تورنمنت دیدی که زیاد پرسه بزنن و سوالات مشکوک زیادی بپرسن؟"/>
 <string id="XqsrsjiL" text="من کاری رو که باید انجام میدادم انجام دادم. وسایلت رو جمع کن، باید بری."/>
@@ -1084,12 +1084,12 @@
         <string id="zxonBgY2" text="آه، فکر می‌کنم بتونم اون‌ها رو به جمهوری‌های جرویا بفروشم، برای پارو زدن قایق هاشون، هرچند حتی در جرویا هم‌این روز‌ها پاروزنان آزاد رو ترجیح می‌دن... ولی به ندرت به اینجا میرسه. متعجب میشی اگه بدونی یه دهقان چه گنج‌هایی می‌تونه از گاودونی ش یا از پسرعموهاش بیرون بکشه!"/>
         <string id="zXQwb3lj" text="اضافه کردن ۱۰۰ شهرت"/>
 <string id="wql79Eta" text="بسیار خب! دریافتیم که جاسوس به {TARGET_SETTLEMENT} می‌رود. اگر آنان در حال گردآوری اطلاعات باشند، [ib:aggressive2][if:convo_undecided_open] در بازار پرسه می‌زنند و به بهانهٔ گفتگوهای روزمره، پرسش‌هایی مطرح می‌کنند. تنها کافی است با مردم شهر به گفتگو بنشینی، و خواهی توانست او را شناسایی کنی."/>
-        <string id="9O8a1Yz8" text="در بازار شنیدم که {NOTABLE.LINK} در {NOTABLE.GENDER}{?}کارگاهِ او{?}کارگاهِ او{\?} {.%}{SHOP_TYPE}{.%} دنبال کارگر می‌گردد. می‌گویند با کارگرانش خوب رفتار می‌کند." />
+        <string id="9O8a1Yz8" text="در بازار شنیدم که {NOTABLE.LINK} می‌خواهد در {?NOTABLE.GENDER}کارگاه او{?}کارگاه او{\?} {.%}{SHOP_TYPE}{.%} کارگر استخدام کند. می‌گویند {?NOTABLE.GENDER}با کارگرانش{?}با کارگرانش{\?} خوب رفتار می‌کند." />
         <string id="ahydRFKe" text="کسی بود که خودش را {?INQUIRY_COMPANION.GENDER}خودش{?}خودش{\?} معرفی می‌کرد؛ اسمش {INQUIRY_COMPANION.LINK} بود. به نظر آدمی میاد که شاید برات جالب باشه، نه؟ {?INQUIRY_COMPANION.GENDER}او{?}او{\?} به سمت {COMPANION_SETTLEMENT} می‌رفت.[rb:positive]"/>
         <string id="Ckou6bfg" text="اون خسیس پیر، {NOTABLE.FIRSTNAME}، پسرعموی پدربزرگمه و {?NOTABLE.GENDER}او{?}او{\?} تو روزهای سخت حتی یه پنی هم بهم نمی‌ده."/>
         <string id="GkwOyJn9" text="{newline}بعدها فهمیدی که {?PRISONER.GENDER}او{?}او{\?} بر اثر جراحات {?PRISONER.GENDER}او{?}او{\?} جان داده."/>
         <string id="JqN5BSjN" text="به‌عنوان مجری عدالت در این ناحیه، تصمیم گرفتی به {TARGET_NOTABLE.LINK} اجازه بدی انتقام خویشاوند {?TARGET_NOTABLE.GENDER}او{?}او{\?} رو بگیره. نتونستی طبق قولت از متهم محافظت کنی. {QUEST_GIVER.LINK} خشمگینه."/>
-        <string id="ko2Nb5im" text="می‌دانم اوضاع سخت است، اما {NOTABLE.LINK} می‌گوید {OWNER.GENDER}{?}لیدی{?}لورد{\?} {OWNER.LINK} هر کاری از دست {OWNER.GENDER}{?}او{?}او{\?} برمی‌آید انجام می‌دهد و من به {NOTABLE.FIRSTNAME} اعتماد دارم." />
+        <string id="ko2Nb5im" text="می‌دانم اوضاع سخت است، اما {NOTABLE.LINK} می‌گوید {?OWNER.GENDER}لیدی{?}لورد{\?} {OWNER.LINK} هر کاری از دست {?OWNER.GENDER}او{?}او{\?} برمی‌آید انجام می‌دهد و من به {NOTABLE.FIRSTNAME} اعتماد دارم." />
         <string id="lustkZ7s" text="شاید {?QUEST_GIVER.GENDER}او{?}او{\?} اون نقشه‌ها رو کشیده چون {?QUEST_GIVER.GENDER}او{?}او{\?} دوستت داشته."/>
         <string id="VLLAOXve" text="صبر کن تا شب بشه و یواشکی وارد شو"/>
         <string id="Z9sp21rl" text="{QUEST_GIVER.LINK}، لوردی از کلن {QUEST_GIVER_CLAN}، ازت خواست {?QUEST_GIVER.GENDER}خویشاوندش{?}خویشاوندش{\?} رو آزاد کنی. این جوون به‌خاطر بدهی‌هاش پیش {TARGET_HERO.LINK}، رئیس یکی از باندهای محلی، زندانیه. {?QUEST_GIVER.GENDER}لیدی{?}لورد{\?} {QUEST_GIVER.LINK} به اندازه کافی طلا بهت داده تا بدهی {?QUEST_GIVER.GENDER}او{?}او{\?} رو تسویه کنی، اما {?QUEST_GIVER.GENDER}او{?}او{\?} تشویقت می‌کنه پول رو برای خودت نگه داری و از این خلافکارها زهرچشم بگیری تا دیگه کسی جرئت نکنه یه نجیب‌زاده رو گروگان بگیره. {COMPANION.LINK} و {NEEDED_MEN_COUNT} نفر رو فرستادی تا مشکل رو حل کنن. باید بعد از {ALTERNATIVE_SOLUTION_DURATION} روز برگردن."/>
