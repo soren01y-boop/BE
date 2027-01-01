@@ -5,7 +5,7 @@
     </tags>
     <strings>
         <string id="03G5GPec" text="کاروان‌های در اختیار: {CARAVAN_COUNT}"/>
-        <string id="05fdfc6e238429753ef282f2ce97c1f8" text="تعداد توده: "/>
+        <string id="05fdfc6e238429753ef282f2ce97c1f8" text="مقدار دسته: "/>
         <string id="08abd5af7774d311cadc3ed900b47754" text="نوع: "/>
         <string id="0mqdFC2x" text="سلاح ساخته شد!"/>
         <string id="0Q4Xo2BQ" text="رهبر گروه جدید را انتخاب کنید"/>
@@ -34,7 +34,7 @@
         <string id="43HYUImy" text="محاصره ی {SETTLEMENT}"/>
         <string id="4p0M9T0N" text="نمی‌توان در یک روستا اعضا منصوب کرد."/>
         <string id="4U9EnZt5" text="موفقیت چشمگیر!"/>
-        <string id="4uMWNDoi" text="سرعت نیزه"/>
+        <string id="4uMWNDoi" text="سرعت ضربهٔ مستقیم"/>
         <string id="4vPm9bFW" text="این پیشنهاد اتحاد دیگر معتبر نیست."/>
         <string id="4vZLpzPi" text="+۱ آوازه / روز"/>
         <string id="4Y8u4JKO" text="در حالی که در ارتش هستید نمی‌توانید پادشاهی را ترک کنید."/>
@@ -47,7 +47,7 @@
         <string id="6ayEZQE1" text="در {DAYS} {?DAYS &gt; 1}روز{?}روز{\?} منقضی می‌شود."/>
         <string id="6DuCoCc2" text="برای شروع مکالمه باید تغییرات خود را تأیید کنید."/>
         <string id="74dc1908cb0b990e80fb977b5a0ef10d" text="سرعت: "/>
-        <string id="7dXs9c2b" text="ظرفیت دریایی تکمیل شد"/>
+        <string id="7dXs9c2b" text="ظرفیت بارگیری دریایی بیش از حد مجاز"/>
         <string id="7l0LGKRk" text="تاریخ شروع"/>
         <string id="7tBOCHm6" text="رنگ نشان: "/>
         <string id="7tKjfMSb" text="کوچه‌ها"/>
@@ -105,7 +105,7 @@
         <string id="c7638a0869219ae845de0f660fd57a9d" text="آسیب یورش: "/>
         <string id="c9c5dfed2ca6bcb7a73d905004c97b23" text="آسیب: "/>
         <string id="C9tKA0ul" text="نام شخصیت نمی‌تواند خالی باشد."/>
-        <string id="ca8b1e8956057b831dfc665f54bae4b0" text="نحوهٔ کنترل: "/>
+        <string id="ca8b1e8956057b831dfc665f54bae4b0" text="کنترل‌پذیری: "/>
         <string id="CaRbMaZY" text="حقوق روزانه"/>
         <string id="cbbUzYX3" text="سختی: {DIFFICULTY}"/>
         <string id="cblOOivk" text="بار"/>
@@ -122,7 +122,7 @@
         <string id="cnmRwV4s" text="محدودیت مهمات"/>
         <string id="CnsIzaWo" text="نبرد میدانی"/>
         <string id="CRi905Ao" text="در گروه شما"/>
-        <string id="cUUI8u2G" text="انرژی آهنگری"/>
+        <string id="cUUI8u2G" text="استقامت آهنگری"/>
         <string id="cZCOa00c" text="حامیان {SUPPORTER_RANK} ({NUM})"/>
         <string id="d2K6gMsZ" text="ترک اعضا. حداقل به ۱ همراه نیاز است."/>
         <string id="d8jrv3nA" text="افزودن به نشانک‌ها"/>
@@ -135,7 +135,7 @@
         <string id="DKJIp6xG" text="اثرات"/>
         <string id="DNq9bdvV" text="{THRUST_DAMAGE_FACTOR}"/>
         <string id="DNXD37JL" text="تعداد روزهای باقی‌مانده تا تمام شدن غذای سکونتگاه"/>
-        <string id="dO95yR9b" text="آسیب نیزه"/>
+        <string id="dO95yR9b" text="آسیب ضربهٔ مستقیم"/>
         <string id="dOa7frHR" text="نمایش فقط قطعات بازشده"/>
         <string id="DRJOxrRF" text="سربازان در ارتش"/>
         <string id="dVqowrRz" text="- {STAT} {REQUIREMENT}"/>
@@ -168,7 +168,7 @@
         <string id="Gd6zuUwh" text="ساخت رایگان"/>
         <string id="gduqxfck" text="همه ی مواد مورد نیاز را ندارید!"/>
         <string id="Gp2vmZGZ" text="{PERKS}"/>
-        <string id="GP3jpU0X" text="نفوذ به طور دوره‌ای برای قبیله‌های مزدور به دینار تبدیل می‌شود."/>
+        <string id="GP3jpU0X" text="نفوذ به‌طور دوره‌ای برای کلن‌های مزدور به دینار تبدیل می‌شود."/>
         <string id="GSiE1FPj" text="انتساب اعضا"/>
         <string id="gTbE6t9I" text="الزامات زیر برآورده نشده‌اند:"/>
         <string id="gu5xmV0E" text="هیچ {WORKSHOP_NAME} دیگری در این شهر وجود ندارد."/>
@@ -377,7 +377,7 @@
         <string id="TeZ3QzN6" text="افزودن طلا به ذخیره"/>
         <string id="tf7301NC" text="نرخ بهبودی"/>
         <string id="tnbCJyax" text="برخی از زندانیان شما قابل استخدام هستند."/>
-        <string id="twtbH1zv" text="تعداد توده"/>
+        <string id="twtbH1zv" text="مقدار دسته"/>
         <string id="Tx9Mynbt" text="- نوع آسیب نیزه مطابقت ندارد. باید: {TYPE}"/>
         <string id="txjiykNa" text="مرور"/>
         <string id="tYz4D8Or" text="زندانی"/>
@@ -391,7 +391,7 @@
         <string id="URbKirPS" text="تعداد کشتی‌ها"/>
         <string id="US7UmBbt" text="سطح زره"/>
         <string id="UUaW0dba" text="در حال حرکت به {SETTLEMENT_NAME}"/>
-        <string id="v3OF6vBg" text="تولید"/>
+        <string id="v3OF6vBg" text="بازده"/>
         <string id="vdKiLwaf" text="در حال سفر"/>
         <string id="Ve5jkJqf" text="پیشنهاد خودکار"/>
         <string id="VEss9aG5" text="{ITEM_NAME} را نمی‌توان با تجهیزات مخفی کاری تجهیز کرد."/>
@@ -425,7 +425,7 @@
         <string id="xtlIFKaa" text="آیا مطمئن هستید که می‌خواهید پادشاهی را ترک کنید؟{newline}اگر چنین است، نحوه ی ترک پادشاهی را انتخاب کنید."/>
         <string id="xtt9Oxer" text="تولیدات"/>
         <string id="XUtiwiYP" text="طول: "/>
-        <string id="xW4BPVLX" text="تاریخچه ی صنعتگری"/>
+        <string id="xW4BPVLX" text="تاریخچهٔ آهنگری"/>
         <string id="xwRWjlar" text="رنگ پس‌زمینه:"/>
         <string id="y2M014jI" text="نمی‌توان اعضا را در یک روستا ترک کرد."/>
         <string id="y6qCNFQj" text="ذخیره ی خروجی‌ها در انبار"/>
