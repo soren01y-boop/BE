@@ -234,7 +234,7 @@
         <string id="arena_master_36" text="تأمل کردم، فعلا نه."/>
         <string id="arena_master_37" text="آماده خواهم بود."/>
         <string id="arena_master_38" text="در واقع، مهم نیست."/>
-<string id="aRPLW15x" text="سپاسگزارم. می‌دانستم که آدم معقولی هستی، {?PLAYER.GENDER}زن{?}مرد{\?} عاقل.[ib:aggressive][if:convo_evil_smile]" />
+<string id="aRPLW15x" text="سپاسگزارم. می‌دانستم که آدم معقولی هستی، یک {?PLAYER.GENDER}زن{?}مرد{\?} عاقل.[ib:aggressive][if:convo_evil_smile]" />
         <string id="ArseaKsm" text="بسیار خب. از وقتی که گذاشتی متشکرم."/>
         <string id="ASOW1MuQ" text="سکونت گاهت {SETTLEMENT} مورد حمله {PARTY} از {FACTION} قرار گرفته!"/>
         <string id="asVE53ac" text="دختر به نزد {QUEST_GIVER.LINK} بازمی‌گردد. {?QUEST_GIVER.GENDER}او{?}او{\?} خوشحال است و {?QUEST_GIVER.GENDER}احتراماتش{?}احتراماتش{\?} را همراه با کیسه‌ای بزرگ حاوی {BASE_REWARD}{GOLD_ICON} می‌فرستد." />
@@ -644,7 +644,7 @@
         <string id="MzHbdTYe" text="خب خب خب، انتظار نداشتم تو را آنجا ببینم. حتما پرنده‌های کوچکی هستند که از نقشه هایم به تو خبر می‌دهند. اما این چیزی را تغییر نمی‌دهد. باز هم‌تو را در هم می‌کوبم."/>
         <string id="MZJhzaUJ" text="شما اکنون در این شهر یک آشنا دارید."/>
 <string id="n1qrbQVa" text="الان به آنها نیاز ندارم."/>
-        <string id="N1ZiaLRL" text="همان‌طور که {QUEST_GIVER.LINK} خواسته بود، با {TARGET_MERCHANT.LINK} صحبت کردی. کاروان بیرون دروازه منتظر است تا آن را تا {TARGET_SETTLEMENT} همراهی کنی." />
+        <string id="N1ZiaLRL" text="با {TARGET_MERCHANT.LINK} همان‌طور که {QUEST_GIVER.LINK} خواسته بود، صحبت کردی. کاروان بیرون دروازه منتظر است تا آن را تا {TARGET_SETTLEMENT} همراهی کنی." />
 <string id="N6UeziT8" text="شروع ({COST}{GOLD_ICON})"/>
         <string id="N7BFbQmT" text="علاقه‌ای ندارم."/>
         <string id="n9QRnxbC" text="شکی ندارم که {TARGET_NOTABLE.LINK} مجبور خواهد شد[ib:closed][if:convo_grateful] پیشنهاد را بعد از دیدن پسر با آن همه مرد مسلح پشت سرش بپذیرد. متشکرم، {?PLAYER.GENDER}خانم{?}آقا{\?}، برای کمک به پایان دادن به این ماجرا بدون خون ریزی بیشتر."/>
@@ -852,7 +852,7 @@
         <string id="sIfL5Vnx" text="چیزی برای گزارش نیست، حضرت عالی."/>
         <string id="SIxE2LGn" text="{ISSUE_GIVER_1.LINK} اشاره کرد که به کسی نیاز داره که کاری انجام بده. و فکر می‌کنم {ISSUE_GIVER_2.LINK} و {ISSUE_GIVER_3.LINK} هم به دنبال کسی بودن."/>
         <string id="SJHtVaNa" text="جاسوس در میان ما"/>
-        <string id="skMoB7c6" text="تو بدهی {PRODIGAL_SON.LINK} را پرداختی. به قولش وفا کرد و {TARGET_HERO.LINK} پسر را فوراً آزاد کرد. اندکی بعد، {?QUEST_GIVER.GENDER}لیدی{?}لورد{\?} {QUEST_GIVER.LINK} {?QUEST_GIVER.GENDER}بهترین آرزوهایش{?}بهترین آرزوهایش{\?} را همراه با مبلغ {REWARD}{GOLD_ICON} به‌عنوان پاداش فرستاد." />
+        <string id="skMoB7c6" text="تو بدهی {PRODIGAL_SON.LINK} را پرداختی. {?TARGET_HERO.GENDER}قولش{?}قولش{\?} را حفظ کرد و {TARGET_HERO.LINK} پسر را فوراً آزاد کرد. اندکی بعد، {?QUEST_GIVER.GENDER}لیدی{?}لورد{\?} {QUEST_GIVER.LINK} {?QUEST_GIVER.GENDER}بهترین آرزوهایش{?}بهترین آرزوهایش{\?} را همراه با مبلغ {REWARD}{GOLD_ICON} به‌عنوان پاداش فرستاد." />
         <string id="SkzM5eSv" text="دختر {ISSUE_GIVER.LINK} ناپدید شده. {?ISSUE_GIVER.GENDER}{?}{\?} پاداش قابل توجهی برای پیدا کردن دختر جوان و برگردوندن سالمش ارائه میده."/>
         <string id="SliFGAX4" text="{TARGET_MERCHANT.NAME} همیشه به دنبال شمشیر‌های اضافی برای محافظت از کاروان‌های [if:convo_evil_smile] {?TARGET_MERCHANT.GENDER}{?}{\?} است. شاید بتوان گفت که شرور‌ها بیش از همه از شرارت می‌ترسند. اگر آن نگهبانان معلوم شود که دزد هستند چه؟ {TARGET_MERCHANT.NAME} به هر کسی اعتماد نمی‌کند، اما فکر می‌کنم {?TARGET_MERCHANT.GENDER}{?}{\?} ممکن است جنگجوی سرشناسی مثل تو را استخدام کند. و اگر آن جنگجو کاروان را به یک کمین بکشاند… آه، فکر می‌کنم همه اینها کمی بی‌شرفانه است، اما زیاد نگران شهرتت نباش. {TARGET_MERCHANT.NAME} به کلاهبرداری از شرکای {?TARGET_MERCHANT.GENDER}{?}{\?} معروف است. اگر برای یکی از کاروان‌های {?TARGET_MERCHANT.GENDER}{?}{\?} اتفاقی بیفتد - خب، بیشتر مردم نمی‌دانند به誰 اعتماد کنند و واقعا هم‌برایشان مهم نیست."/>
         <string id="sm6ckPnp" text="فصل بهاره، دوست من. فصل باد‌ها. فصل دیوانگی. خب حالا، فکر می‌کنم یه نوشیدنی دیگه بخورم."/>
