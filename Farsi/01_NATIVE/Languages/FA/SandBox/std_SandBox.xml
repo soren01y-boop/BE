@@ -1084,14 +1084,14 @@
         <string id="zxonBgY2" text="آه، فکر می‌کنم بتونم اون‌ها رو به جمهوری‌های جرویا بفروشم، برای پارو زدن قایق هاشون، هرچند حتی در جرویا هم‌این روز‌ها پاروزنان آزاد رو ترجیح می‌دن... ولی به ندرت به اینجا میرسه. متعجب میشی اگه بدونی یه دهقان چه گنج‌هایی می‌تونه از گاودونی ش یا از پسرعموهاش بیرون بکشه!"/>
         <string id="zXQwb3lj" text="اضافه کردن ۱۰۰ شهرت"/>
 <string id="wql79Eta" text="بسیار خب! دریافتیم که جاسوس به {TARGET_SETTLEMENT} می‌رود. اگر آنان در حال گردآوری اطلاعات باشند، [ib:aggressive2][if:convo_undecided_open] در بازار پرسه می‌زنند و به بهانهٔ گفتگوهای روزمره، پرسش‌هایی مطرح می‌کنند. تنها کافی است با مردم شهر به گفتگو بنشینی، و خواهی توانست او را شناسایی کنی."/>
-        <string id="9O8a1Yz8" text="تو بازار شنیدم که {NOTABLE.LINK} در {.%}{SHOP_TYPE}{.%} دنبال کارگر می‌گرده. می‌گن با کارگرهاش خوب رفتار می‌کنه."/>
+        <string id="9O8a1Yz8" text="تو بازار شنیدم که {NOTABLE.LINK} در {.%}{SHOP_TYPE}{.%} دنبال کارگر می‌گرده. می‌گن با کارگرهاش، چه زن و چه مرد، خوب رفتار می‌کنه."/>
         <string id="ahydRFKe" text="کسی بود که خودش را {INQUIRY_COMPANION.GENDER}خودش{?}خودش{\?} معرفی می‌کرد؛ اسمش {INQUIRY_COMPANION.LINK} بود. به نظر آدمی میاد که شاید برات جالب باشه، نه؟ {INQUIRY_COMPANION.GENDER}او{?}او{\?} به سمت {COMPANION_SETTLEMENT} می‌رفت.[rb:positive]"/>
         <string id="Ckou6bfg" text="اون خسیس پیر، {NOTABLE.FIRSTNAME}، پسرعموی پدربزرگمه و تو روزهای سخت حتی یه پنی هم بهم نمی‌ده."/>
-        <string id="GkwOyJn9" text="{newline}بعدها فهمیدی که زندانی بر اثر جراحاتش جان داده."/>
+        <string id="GkwOyJn9" text="{newline}بعدها فهمیدی که {PRISONER.GENDER}او{?}او{\?} بر اثر جراحاتش جان داده."/>
         <string id="JqN5BSjN" text="به‌عنوان مجری عدالت در این ناحیه، تصمیم گرفتی به {TARGET_NOTABLE.LINK} اجازه بدی انتقام خویشاوندش رو بگیره. نتونستی طبق قولت از متهم محافظت کنی. {QUEST_GIVER.LINK} خشمگینه."/>
-        <string id="ko2Nb5im" text="می‌دونم اوضاع سخته، اما {NOTABLE.LINK} می‌گه {OWNER.LINK} داره هر کاری از دستش برمیاد انجام می‌ده و من به {NOTABLE.FIRSTNAME} اعتماد دارم."/>
-        <string id="lustkZ7s" text="شاید اون نقشه‌ها رو کشیده چون دوستت داشته."/>
+        <string id="ko2Nb5im" text="می‌دونم اوضاع سخته، اما {NOTABLE.LINK} می‌گه {OWNER.GENDER}لیدی{?}لورد{\?} {OWNER.LINK} داره هر کاری از دستش برمیاد انجام می‌ده و من به {NOTABLE.FIRSTNAME} اعتماد دارم."/>
+        <string id="lustkZ7s" text="شاید {QUEST_GIVER.GENDER}او{?}او{\?} اون نقشه‌ها رو کشیده چون {QUEST_GIVER.GENDER}او{?}او{\?} دوستت داشته."/>
         <string id="VLLAOXve" text="صبر کن تا شب بشه و یواشکی وارد شو"/>
-        <string id="Z9sp21rl" text="{QUEST_GIVER.LINK}، لوردی از کلن {QUEST_GIVER_CLAN}، ازت خواست خویشاوندش رو آزاد کنی. این جوون به‌خاطر بدهی‌هاش پیش {TARGET_HERO.LINK}، رئیس یکی از باندهای محلی، زندانیه. {QUEST_GIVER.LINK} به اندازه کافی طلا بهت داده تا بدهی رو تسویه کنی، اما تشویقت می‌کنه پول رو برای خودت نگه داری و از این خلافکارها زهرچشم بگیری تا دیگه کسی جرئت نکنه یه نجیب‌زاده رو گروگان بگیره. {COMPANION.LINK} و {NEEDED_MEN_COUNT} نفر رو فرستادی تا مشکل رو حل کنن. باید بعد از {ALTERNATIVE_SOLUTION_DURATION} روز برگردن."/>
+        <string id="Z9sp21rl" text="{QUEST_GIVER.LINK}، لوردی از کلن {QUEST_GIVER_CLAN}، ازت خواست خویشاوندش رو آزاد کنی. این جوون به‌خاطر بدهی‌هاش پیش {TARGET_HERO.LINK}، رئیس یکی از باندهای محلی، زندانیه. {QUEST_GIVER.GENDER}لیدی{?}لورد{\?} {QUEST_GIVER.LINK} به اندازه کافی طلا بهت داده تا بدهی {QUEST_GIVER.GENDER}او{?}او{\?} رو تسویه کنی، اما {QUEST_GIVER.GENDER}او{?}او{\?} تشویقت می‌کنه پول رو برای خودت نگه داری و از این خلافکارها زهرچشم بگیری تا دیگه کسی جرئت نکنه یه نجیب‌زاده رو گروگان بگیره. {COMPANION.LINK} و {NEEDED_MEN_COUNT} نفر رو فرستادی تا مشکل رو حل کنن. باید بعد از {ALTERNATIVE_SOLUTION_DURATION} روز برگردن."/>
     </strings>
 </base>
