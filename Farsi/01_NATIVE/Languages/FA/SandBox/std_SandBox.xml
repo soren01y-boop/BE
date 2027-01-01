@@ -42,7 +42,7 @@
         <string id="2aXYYNBG" text="برای کوتاه کردن مو آمدی، {?PLAYER.GENDER}لیدی من{?}لرد من{\?}؟ یه ظاهر جدید برای یه روز جدید؟"/>
         <string id="2dL6j8Hp" text="می‌خوای با یه جسد ازدواج کنی؟ چون اگه گوش ندی، عاشقت رو می‌کشم."/>
         <string id="2eydhtcz" text="در حال حاضر، {PRISONER_NAMES} {?IS_PLURAL}اینجا زندانی هستن{?}اینجا زندانی هست{\?}."/>
-        <string id="2fbLBXtT" text="«بر فراز راه نهنگ تاخت{newline}او را مردگان هدایت{newline}می‌کردند و ابر‌ها سیاه{newline}در پی اش می آمدند»"/>
+        <string id="2fbLBXtT" text="«بر فراز راه نهنگ شتاب گرفت{newline}خدمه‌اش مردگان بودند{newline}و ابرها در پی‌اش سیاه می‌شدند»"/>
         <string id="2Fxva3RY" text="من از کسانی مثل تو دستور نمی‌گیرم."/>
         <string id="2g03vuC7" text="پیدا کردن اردوگاه اصلی"/>
 <string id="2haJj9mp" text="بله، ولی قبل از رهبری کاروان باید چند مشکل دیگه رو حل کنم."/>
@@ -70,8 +70,8 @@
         <string id="3FzBTb3w" text="از این اطلاعات متشکرم. {COMPANION_INQUIRY_COST}{GOLD_ICON} خوب خرج شد."/>
         <string id="3hv4P5OO" text="مایلید با یه بازی {GAME_NAME} وقت بگذرونید؟"/>
         <string id="3kHmtbVZ" text="کاری که مرد من کرد اشتباه بود، انکار نداره. اما اون رو دار زدن، و حالا من چی کار کنم؟ آیا بچه هاش باید گناه اون رو به دوش بکشن؟"/>
-        <string id="3n1KRLpZ" text="«دورم عشق من{newline}نمی‌دانم{newline}کجاست شاید{newline}باد‌ها به من{newline}بگویند»"/>
-        <string id="3oaVUNdr" text="امیدوارم از تصمیمت پشیمون نشی، {?PLAYER.GENDER}بانوی من{?}ارباب من{\?}."/>
+        <string id="3n1KRLpZ" text="«عشقم دور از من است{newline}نمی‌دانم کجاست{newline}شاید بادها{newline}به من خبر دهند»"/>
+        <string id="3oaVUNdr" text="امیدوارم از تصمیمت پشیمون نشی، [if:convo_disbelief]{?PLAYER.GENDER}لیدی من{?}لورد من{\?}."/>
 <string id="3sfjBnaJ" text="سکوت کرده. زیادی سکوت. اوضاع اینجا هیچوقت زیاد ساکت نمی‌مونه."/>
         <string id="3tmXBpRH" text="حق با توست. نمی‌تونم این کار رو بکنم. پیش خانواده م برمی گردم."/>
         <string id="3UX334MB" text="هومم.. بسیار خب. ببخشید که مزاحمت شدم."/>
@@ -285,7 +285,7 @@
         <string id="bqg2gS7i" text="آه، دوست یک دوست. چطور می‌تونم کمکت کنم؟"/>
         <string id="bQnVtegC" text="خوب، حتی بهتر. [ib:confident][if:convo_astonished]وقتی به {SETTLEMENT} رفتی و تو میدون شهر گشتی، به راحتی خونه رو پیدا می‌کنی. یا می‌تونی با این رئیس باند، {TARGET_HERO.LINK}، صحبت کنی و به {?TARGET_HERO.GENDER}{?}{\?} بفهمونی که پسرم رو آزاد کنه. موفق باشی. منتظر خبر خوب هستم."/>
         <string id="bRMLn0jj" text="خب، اگه به شهر دیگه‌ای بره، یا گلوش بریده بشه، [if:convo_pondering] یا سند رو گم کنه، اون موقع زمان اشتباهی میشه، اینطور نیست؟"/>
-        <string id="bs8ayCGX" text="«جنگجوی دلیری که به نظر می‌رسی{newline}با تیغ و کلاهخود و اسب تندروت{newline}ولی بهت هشداری می‌دم که{newline}عاقلانه به گوشش بگیری با ماهی{newline}فروش‌های {RANDOM_TOWN} شوخی نکن»"/>
+        <string id="bs8ayCGX" text="«شاید جنگجوی دلیری باشی{newline}با تیغ و کلاهخود و اسب آتشینت{newline}اما هشداری بهت می‌دم که بهتره جدی بگیری{newline}با ماهی‌فروش‌های {RANDOM_TOWN} شوخی نکن»"/>
         <string id="bSDIHQzO" text="لطفا این کار رو بکن. دوست ندارم خبری درز کنه.[if:convo_nervous]"/>
         <string id="BSeplVwe" text="این زیادی بود. بعدا برمی گردم."/>
         <string id="btA10FML" text="برای یه زندانی چی می‌تونم بگیرم؟"/>
@@ -313,7 +313,7 @@
         <string id="ck36TZFP" text="۴۰۰{GOLD_ICON}"/>
         <string id="CkaSSJz1" text="{NOTABLE.LINK}..."/>
 <string id="ClyaDhGU" text="تغییر رهبر کوچه"/>
-        <string id="CM8Tr3lL" text="«آه جیبم رو زدن{newline}و پیراهنم از قی{newline}آلوده ست و سرم{newline}انگار در حال{newline}ترکیدن است»"/>
+        <string id="CM8Tr3lL" text="«آه، جیبم رو زدن{newline}و پیراهنم به استفراغ آلوده‌ست{newline}سرم هم انگار{newline}در آستانه ترکیدنه»"/>
         <string id="CMu4B9fZ" text="مأموریت ناموفق"/>
         <string id="cPmV8S4e" text="ما میدان رو برای هرکسی که بخواد تمرین کنه باز می‌ذاریم. هیچ قوانینی نیست، هیچ تیمی نیست. همه به هم می‌زنن تا وقتی که فقط یه مبارز باقی بمونه. به نظر سرگرم کننده می‌رسه، نه؟[ib:confident2]"/>
         <string id="cpTMttNb" text="اینطوره؟ هی، سروان کاروان، هر اسمی که داری… [if:convo_contemptuous]تا وقتی که همه اینجا داریم طرف عوض می‌کنیم، چطوره من با تو متحد بشم تا این شرور رو که به هر دوتای ما خیانت کرده شکست بدیم؟ هر کدوم از ما که با بیشترین مرد باقی بمونه، کالا‌های تو مال اونه."/>
@@ -332,7 +332,7 @@
 <string id="dC6YhgPP" text="آه. یه مسابقه خوب."/>
         <string id="ddYWbO8b" text="مثل همیشه؟"/>
         <string id="DeoalRXY" text="یکی از سگ‌های شکاری {NOTABLE.FIRSTNAME} گوسفند پسرعمومو گرفت، ولی {NOTABLE.FIRSTNAME} دو برابر ارزش حیوان رو به عنوان غرامت پرداخت کرد -- خیلی منصفانه، به نظرم، خیلی منصفانه."/>
-        <string id="DFkzQHRQ" text="«برای تمام ابریشم‌های پادیشاه{newline}برای تمام طلا‌های امپراتور{newline}برای تمام ادویه‌های شرق{newline}دور...»"/>
+        <string id="DFkzQHRQ" text="«برای همه ابریشم‌های پادیشاه{newline}برای همه طلای امپراتور{newline}برای همه ادویه‌های شرق دور...»"/>
 <string id="DGKgQycl" text="{WORKSHOP_INTRO_LINE}"/>
         <string id="dgNCuuUL" text="سلام، {PLAYER.NAME}. خوشحالم دوباره می‌بینمت."/>
         <string id="DgxVa0OP" text="{?NOTABLE.GENDER}لیدی{?}لرد{\?} {NOTABLE.LINK}..."/>
@@ -670,7 +670,7 @@
         <string id="NoxFbtEa" text="اینجا صبر کن. می‌بینیم که {?ALLEY_BOSS.GENDER}{?}{\?} آیا می‌خواهد با تو صحبت کند یا نه. (پیاده سازی نشده)"/>
         <string id="NPhnQgQS" text="این روز‌ها درست بیرون از دیوار‌ها راهزنان کمین کرده‌اند. مالیاتی که می‌دهیم را چه می‌کنند؟ چرا مردان {?OWNER.GENDER}لیدی{?}لرد{\?} {OWNER.LINK} به وظایفشان عمل نمی‌کنند؟"/>
         <string id="NPuHiggC" text="پسرعمو"/>
-        <string id="NQOQb0C9" text="«و هزاران جسد در آفتاب می‌پوسیدند{newline}اما چنین چیز‌هایی، می‌دانی، برای{newline}پیروزی پادشاهی‌ها لازم است.»"/>
+        <string id="NQOQb0C9" text="«هزاران جسد زیر آفتاب افتاده و می‌پوسیدند{newline}اما برای فتح پادشاهی‌ها، می‌دونی، چنین چیزهایی اجتناب‌ناپذیره»"/>
         <string id="nRVrXSbv" text="هنوز نه {?PLAYER.GENDER}لیدی{?}لرد من{\?}، ولی دارم رویش کار می‌کنم. بهتر است هفته ی آینده دوباره سر بزنی."/>
         <string id="Ns6Svjsn" text="فکر می‌کنی این یکی برای سال‌ها به تو وفادار بماند؟ من یک نادرست را وقتی می‌بینم، می‌شناسمش."/>
 <string id="NVvfxdIc" text="بهتر است با رئیس صحبت کنی."/>
@@ -1031,7 +1031,7 @@
         <string id="YDMlCaaz" text="خان بزرگ مونچوگ دستش رو بلند میکنه. همه به فرمانش گوش می‌دیم!{newline}خان بزرگ مونچوگ دور میشه. ما برمی گردیم به چرت و بازی."/>
         <string id="YdwLnWa1" text="جهت دختر و ولگرد"/>
         <string id="ye4oqBFB" text="بازی تخته‌ای رو باختی و نتونستی به {QUEST_GIVER.LINK} کمک کنی. &quot;ممنون که تلاش کردی، {PLAYER.NAME}، ولی حدس می‌زنم که من آدم اشتباهی رو برای این کار انتخاب کردم.&quot;"/>
-        <string id="YequZz6U" text="«آه دوشیزگان {RANDOM_TOWN} شاد و زیبا هستن{newline}با گل در موهاشون نقشه شیطنت{newline}می‌کشن اگه هنوز جوان بودم حتما{newline}اونجا بودم ولی حالا گرما رو به{newline}دردسر ترجیح میدم»"/>
+        <string id="YequZz6U" text="«آه، دوشیزگان {RANDOM_TOWN} شاد و زیبان{newline}با گل‌هایی در موهاشون، نقشه شیطنت می‌کشن{newline}اگه هنوز جوون بودم، حتماً اونجا بودم{newline}اما حالا گرما رو به دردسر ترجیح می‌دم»"/>
         <string id="YGVTXNrf" text="{SETTLEMENT} مورد حمله قرار گرفت، توافق تو با {QUEST_GIVER.LINK} لغو شد."/>
         <string id="Yh0danUf" text="سپاسگزارم و روز به خیر، {?PLAYER.GENDER}لیدی من{?}لرد من{\?}."/>
         <string id="YHTTPKMb" text="۵۰۰{GOLD_ICON}"/>
@@ -1084,5 +1084,23 @@
         <string id="zxonBgY2" text="آه، فکر می‌کنم بتونم اون‌ها رو به جمهوری‌های جرویا بفروشم، برای پارو زدن قایق هاشون، هرچند حتی در جرویا هم‌این روز‌ها پاروزنان آزاد رو ترجیح می‌دن... ولی به ندرت به اینجا میرسه. متعجب میشی اگه بدونی یه دهقان چه گنج‌هایی می‌تونه از گاودونی ش یا از پسرعموهاش بیرون بکشه!"/>
         <string id="zXQwb3lj" text="اضافه کردن ۱۰۰ شهرت"/>
 <string id="wql79Eta" text="بسیار خب! دریافتیم که جاسوس به {TARGET_SETTLEMENT} می‌رود. اگر آنان در حال گردآوری اطلاعات باشند، [ib:aggressive2][if:convo_undecided_open] در بازار پرسه می‌زنند و به بهانهٔ گفتگوهای روزمره، پرسش‌هایی مطرح می‌کنند. تنها کافی است با مردم شهر به گفتگو بنشینی، و خواهی توانست او را شناسایی کنی."/>
+        <string id="9O8a1Yz8" text="تو بازار شنیدم که {NOTABLE.LINK} در {.%}{SHOP_TYPE}{.%} دنبال کارگر می‌گرده. می‌گن با کارگرهاش خوب رفتار می‌کنه."/>
+        <string id="ahydRFKe" text="یکی بود که خودش رو {INQUIRY_COMPANION.LINK} معرفی می‌کرد. به نظر آدم جالبی میاد، نه؟ {INQUIRY_COMPANION.LINK} به سمت {COMPANION_SETTLEMENT} می‌رفت.[rb:positive]"/>
+        <string id="Ckou6bfg" text="اون خسیس پیر، {NOTABLE.FIRSTNAME}، پسرعموی پدربزرگمه و تو روزهای سخت حتی یه پنی هم بهم نمی‌ده."/>
+        <string id="GkwOyJn9" text="{newline}بعدها فهمیدی که زندانی بر اثر جراحاتش جان داده."/>
+        <string id="JqN5BSjN" text="به‌عنوان مجری عدالت در این ناحیه، تصمیم گرفتی به {TARGET_NOTABLE.LINK} اجازه بدی انتقام خویشاوندش رو بگیره. نتونستی طبق قولت از متهم محافظت کنی. {QUEST_GIVER.LINK} خشمگینه."/>
+        <string id="ko2Nb5im" text="می‌دونم اوضاع سخته، اما {NOTABLE.LINK} می‌گه {OWNER.LINK} داره هر کاری از دستش برمیاد انجام می‌ده و من به {NOTABLE.FIRSTNAME} اعتماد دارم."/>
+        <string id="lustkZ7s" text="شاید اون نقشه‌ها رو کشیده چون دوستت داشته."/>
+        <string id="VLLAOXve" text="صبر کن تا شب بشه و یواشکی وارد شو"/>
+        <string id="Z9sp21rl" text="{QUEST_GIVER.LINK}، لوردی از کلن {QUEST_GIVER_CLAN}، ازت خواست خویشاوندش رو آزاد کنی. این جوون به‌خاطر بدهی‌هاش پیش {TARGET_HERO.LINK}، رئیس یکی از باندهای محلی، زندانیه. {QUEST_GIVER.LINK} به اندازه کافی طلا بهت داده تا بدهی رو تسویه کنی، اما تشویقت می‌کنه پول رو برای خودت نگه داری و از این خلافکارها زهرچشم بگیری تا دیگه کسی جرئت نکنه یه نجیب‌زاده رو گروگان بگیره. {COMPANION.LINK} و {NEEDED_MEN_COUNT} نفر رو فرستادی تا مشکل رو حل کنن. باید بعد از {ALTERNATIVE_SOLUTION_DURATION} روز برگردن."/>
+
+
+
+
+
+
+
+
+
     </strings>
 </base>
