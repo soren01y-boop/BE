@@ -1476,7 +1476,7 @@
         <string id="BO9QV55x" text="نمی‌توانم آنچه را که می‌خواهی انجام دهم.[if:convo_grave]"/>
         <string id="BOAaF6x5" text="{ISSUE_OWNER.NAME} برای افزایش سطح سربازان در {SETTLEMENT} کمک می‌خواهد"/>
         <string id="bOhbWapX" text="رهبری با الگو"/>
-        <string id="BOp61V4A" text="{QUEST_GIVER.LINK} به تو گفت که {?QUEST_GIVER.GENDER}او{?}او{\?} برای روستای {?QUEST_GIVER.GENDER}او{?}او{\?} به {._}{REQUIRED_ITEM} نیاز دارد. {?QUEST_GIVER.GENDER}او{?}او{\?} از تو خواست که {ITEM_COUNT} {.%}{?(ITEM_COUNT &amp;amp;gt; 1)}{PLURAL(REQUIRED_ITEM)}{?}{REQUIRED_ITEM}{\?}{.%} برای {?QUEST_GIVER.GENDER}او{?}او{\?} بیاوری. {PAYMENT_DESCRIPTION}" />
+        <string id="BOp61V4A" text="{QUEST_GIVER.LINK} به تو گفت که {?QUEST_GIVER.GENDER}او{?}او{\?} برای روستای {?QUEST_GIVER.GENDER}او{?}او{\?} به {._}{REQUIRED_ITEM} نیاز دارد. {?QUEST_GIVER.GENDER}او{?}او{\?} از تو خواست که {ITEM_COUNT} {.%}{?(ITEM_COUNT &gt; 1)}{PLURAL(REQUIRED_ITEM)}{?}{REQUIRED_ITEM}{\?}{.%} برای {?QUEST_GIVER.GENDER}او{?}او{\?} بیاوری. {PAYMENT_DESCRIPTION}" />
         <string id="bOQEc7jA" text="من یک {?PLAYER.GENDER}زن{?}مرد{\?} باوفا هستم. امیدوارم که کافی باشد."/>
         <string id="bOTQ7Pta" text="شهر"/>
         <string id="bOtYmSP8" text="عوارض جاده"/>
@@ -2834,7 +2834,7 @@
         <string id="iKYSgoZx" text="تأیید می‌کنم که خوش تیپ هستی."/>
         <string id="IKzqzPDS" text="بخشش نشان دهنده ی وفاداری شما به خویشاوندان و کسانی است که به شما خدمت می‌کنند، و قدردانی شما از کسانی که به شما لطف کرده‌اند."/>
         <string id="il2khBNl" text="شما همین الان این گروه را غارت کردید."/>
-        <string id="IL3QWZ93" text="{QUEST_GIVER.LINK}، صنعتگری از {SETTLEMENT}، به تو گفته که بازرگان محلی برای مواد اولیه‌ای که {?QUEST_GIVER.GENDER}او{?}او{\?} برای ادامه کار {?QUEST_GIVER.GENDER}او{?}او{\?} نیاز دارد، مبالغ گزافی طلب می‌کند. تو گفتی که می‌توانی {REQUESTED_AMOUNT} {.%}{?REQUESTED_AMOUNT &amp;amp;gt; 1}{PLURAL(REQUESTED_GOOD)}{?}{REQUESTED_GOOD}{\?}{.%} برای {?QUEST_GIVER.GENDER}او{?}او{\?} بیاوری. {?QUEST_GIVER.GENDER}او{?}او{\?} حاضر است برای این اقلام {REWARD_AMOUNT}{GOLD_ICON} بپردازد." />
+        <string id="IL3QWZ93" text="{QUEST_GIVER.LINK}، صنعتگری از {SETTLEMENT}، به تو گفته که بازرگان محلی برای مواد اولیه‌ای که {?QUEST_GIVER.GENDER}او{?}او{\?} برای ادامه کار {?QUEST_GIVER.GENDER}او{?}او{\?} نیاز دارد، مبالغ گزافی طلب می‌کند. تو گفتی که می‌توانی {REQUESTED_AMOUNT} {.%}{?REQUESTED_AMOUNT &gt; 1}{PLURAL(REQUESTED_GOOD)}{?}{REQUESTED_GOOD}{\?}{.%} برای {?QUEST_GIVER.GENDER}او{?}او{\?} بیاوری. {?QUEST_GIVER.GENDER}او{?}او{\?} حاضر است برای این اقلام {REWARD_AMOUNT}{GOLD_ICON} بپردازد." />
         <string id="Il7pDS8i" text="مردم درباره اینکه چقدر {?PLAYER_CHILD}فرزند شما{?}آن فرزند{\?} شبیه والدین {?CHILD.GENDER}او{?}او{\?} است، حرف می‌زنند. {CHILD.NAME} قطعا پدر {?PLAYER_IS_FATHER}شما{?}{?CHILD.GENDER}او{?}او{\?}{\?} را دارد..." />
         <string id="IlRC9Drl" text="یک فرقه ی مذهبی"/>
         <string id="IM05Jahy" text="{VALUE}% آسیب با سلاح‌های دو دست به ازای هر امتیاز مهارت بالای ۲۵۰."/>
@@ -5249,7 +5249,7 @@
         <string id="v7OCHday" text="گمان می‌کنم پشت سرمان مجبور شدیم فرار کنیم تا روز دیگری بجنگیم، همان طور که قهرمان کاتالاک زمانی انجام داد. اگر داستان را به خاطر داشته باشی، با این حال، سه سال بعد او تنها در یک مرداب نشست و نتوانست به چشمان کسی نگاه کند. پس بیایید این کار را زیاد تکرار نکنیم، خوب؟"/>
         <string id="V7qF7uas" text="من باید مردممان را رهبری کنم، نه {CURRENT_LIEGE.NAME}."/>
         <string id="v7sfiv5m" text="{INSULT_NEWS} {GAME_ACTION_NOTES}"/>
-        <string id="V7YG3nKb" text="{QUEST_GIVER.LINK} به تو گفت که {?QUEST_GIVER.GENDER}او{?}او{\?} برای روستای {?QUEST_GIVER.GENDER}او{?}او{\?} به {.%}{?(REQUESTED_ANIMAL_AMOUNT &amp;amp;gt; 1)}{PLURAL(SELECTED_ANIMAL)}{?}{SELECTED_ANIMAL}{\?}{.%} نیاز دارد. {?QUEST_GIVER.GENDER}او{?}او{\?} از تو خواست {REQUESTED_ANIMAL_AMOUNT} {.%}{?(REQUESTED_ANIMAL_AMOUNT &amp;amp;gt; 1)}{PLURAL(SELECTED_ANIMAL)}{?}{SELECTED_ANIMAL}{\?}{.%} برای {?QUEST_GIVER.GENDER}او{?}او{\?} بیاوری." />
+        <string id="V7YG3nKb" text="{QUEST_GIVER.LINK} به تو گفت که {?QUEST_GIVER.GENDER}او{?}او{\?} برای روستای {?QUEST_GIVER.GENDER}او{?}او{\?} به {.%}{?(REQUESTED_ANIMAL_AMOUNT &gt; 1)}{PLURAL(SELECTED_ANIMAL)}{?}{SELECTED_ANIMAL}{\?}{.%} نیاز دارد. {?QUEST_GIVER.GENDER}او{?}او{\?} از تو خواست {REQUESTED_ANIMAL_AMOUNT} {.%}{?(REQUESTED_ANIMAL_AMOUNT &gt; 1)}{PLURAL(SELECTED_ANIMAL)}{?}{SELECTED_ANIMAL}{\?}{.%} برای {?QUEST_GIVER.GENDER}او{?}او{\?} بیاوری." />
         <string id="V8bxlnSl" text="آیا راهی برای تشکیل یک کاروان تجاری با سربازان بهتر وجود دارد؟"/>
         <string id="v8RwzwqD" text="سوراخ کننده"/>
         <string id="V97vqbIb" text="{VALUE}% تجربه به سربازان گروه شما پس از نبرد."/>
@@ -6019,7 +6019,7 @@
         <string id="yz78jqbx" text="مراسم در حال آماده سازی است و در اسرع وقت برگزار خواهد شد."/>
         <string id="yz8xogMc" text="{VALUE}٪ آسیب با کمان پولادی توسط نیرو‌های در آرایش شما."/>
         <string id="yZarNiMq" text="{VALUE}٪ کسب تجربه برای راهزنان در گروه شما."/>
-        <string id="YZeKScP5" text="{QUEST_GIVER.LINK} به شما گفت که آهنگر محلی {?QUEST_GIVER.GENDER}او{?}او{\?} برای آهنگری ابزار‌های بیشتر به {REQUESTED_ITEM} نیاز دارد. {?QUEST_GIVER.GENDER}او{?}او{\?} از شما خواسته است که {REQUESTED_ITEM_AMOUNT} {?(REQUESTED_ITEM_AMOUNT &amp;amp;gt; 1)}{PLURAL(REQUESTED_ITEM)}{?}{REQUESTED_ITEM}{\?} را برای {?QUEST_GIVER.GENDER}او{?}او{\?} بیاورید." />
+        <string id="YZeKScP5" text="{QUEST_GIVER.LINK} به شما گفت که آهنگر محلی {?QUEST_GIVER.GENDER}او{?}او{\?} برای آهنگری ابزار‌های بیشتر به {REQUESTED_ITEM} نیاز دارد. {?QUEST_GIVER.GENDER}او{?}او{\?} از شما خواسته است که {REQUESTED_ITEM_AMOUNT} {?(REQUESTED_ITEM_AMOUNT &gt; 1)}{PLURAL(REQUESTED_ITEM)}{?}{REQUESTED_ITEM}{\?} را برای {?QUEST_GIVER.GENDER}او{?}او{\?} بیاورید." />
         <string id="yZWBDAG0" text="شما به عنوان یک {?LORD.GENDER}زن{?}مرد{\?} شریف شناخته می‌شوید. شما نیز ممکن است مرا به عنوان چنین شخصی بشناسید."/>
         <string id="yzybG5rl" text="شاگردی"/>
         <string id="YZZ4zjxU" text="به روستاییان بگویید که با توجه به سختی هایشان، بدهی شان بخشیده شده است."/>
